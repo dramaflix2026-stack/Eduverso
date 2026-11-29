@@ -135,6 +135,10 @@ export async function downloadStudyPdf(request:PdfDocumentRequest):Promise<void>
  if(request.coverPage)drawCover();
  else{topBar(page);y=749;}
  let chapterNumber=0;
+ const bookletToc=!!request.coverPage&&request.expectedContentPages===undefined;
+ const chapterEntries:{heading:string;page:number}[]=[];
+ const tocPages:typeof page[]=[];
+ if(bookletToc){const count=request.sections.filter(s=>s.kind==="chapter"&&/^\d{2}\s/.test(s.heading)).length;if(count){for(let i=0;i<Math.ceil(count/18);i++){tocPages.push(page);newPage();}}}
  if(request.responseFields){
   ensure(140);
   textBlock(request.title,22,{bold:true,leading:27,after:8});
@@ -153,7 +157,7 @@ export async function downloadStudyPdf(request:PdfDocumentRequest):Promise<void>
   if(section.pageBreakBefore&&y<720)newPage();
   const bodySize=kind==="answer"?10.3:kind==="question"?11:fontSize;
   const plainQuestion=!!request.examLayout&&kind==="question";
-  const isPanel=kind==="example"||kind==="highlight"||(kind==="question"&&!plainQuestion);
+  const isPanel=kind==="example"||kind==="highlight"||(kind==="question"&&!plainQuestion&&!request.coverPage);
   const contentWidth=isPanel?WIDTH-32:WIDTH;
   const contentX=isPanel?LEFT+16:LEFT;
   const headingSize=kind==="chapter"?20:plainQuestion?11.5:13.4;
@@ -167,6 +171,7 @@ export async function downloadStudyPdf(request:PdfDocumentRequest):Promise<void>
    // Capítulos curtos continuam na mesma página; mudanças ocorrem pelo espaço real.
    ensure(Math.min(totalHeight,155));
    chapterNumber++;
+   if(bookletToc&&/^\d{2}\s/.test(section.heading))chapterEntries.push({heading:section.heading,page:doc.getPageCount()});
    page.drawRectangle({x:LEFT,y:y-6,width:42,height:21,color:purple});
    page.drawText(String(chapterNumber).padStart(2,"0"),{x:LEFT+11,y:y,font:bold,size:10,color:white});
    y-=34;
@@ -190,7 +195,7 @@ export async function downloadStudyPdf(request:PdfDocumentRequest):Promise<void>
   const panelCanFit=isPanel&&totalHeight<650&&y-totalHeight>MIN;
   if(panelCanFit){
    page.drawRectangle({x:LEFT,y:y-totalHeight+2,width:WIDTH,height:totalHeight,
-    color:kind==="highlight"?rgb(.991,.970,.936):subtle,
+    color:kind==="highlight"?rgb(.991,.970,.936):request.coverPage?rgb(.975,.975,.98):subtle,
     borderColor:kind==="question"?line:rgb(.87,.82,.95),borderWidth:.8});
   }
   if(kind==="summary"){
@@ -214,6 +219,7 @@ export async function downloadStudyPdf(request:PdfDocumentRequest):Promise<void>
   textBlock("NOTA EDITORIAL",10,{bold:true,color:purple,after:7});
   textBlock(request.note,9.5,{color:muted,leading:14.5,after:5});
  }
+ tocPages.forEach((p,i)=>{p.drawText(i===0?"Sumário":"Sumário - continuação",{x:LEFT,y:735,font:bold,size:25,color:navy});let ty=690;chapterEntries.slice(i*18,(i+1)*18).forEach(entry=>{const rows=wrap(entry.heading,11,bold,WIDTH-55).slice(0,2);rows.forEach((row,j)=>p.drawText(row,{x:LEFT,y:ty-j*13,font:bold,size:11,color:ink}));const number=String(entry.page);p.drawText(number,{x:RIGHT-bold.widthOfTextAtSize(number,11),y:ty,font:bold,size:11,color:purple});p.drawLine({start:{x:LEFT,y:ty-19},end:{x:RIGHT,y:ty-19},color:line,thickness:.5});ty-=34;});});
  const pages=doc.getPages();
  // Never quietly export a thin or padded document when the user asked for
  // a precise number of substantive theory pages. The cover is excluded.
