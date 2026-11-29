@@ -92,7 +92,7 @@ function validatedChapters(document:PdfDocumentRequest,titles:string[]):{missing
   const next=starts[index+1]?.index??(end>=0?end:sections.length);
   if(start===undefined){missing.push(title);return;}
   const body=sections.slice(start,next);
-  const text=body.filter(s=>s.kind!=="summary").flatMap(s=>s.paragraphs);
+  const text=Array.from(new Set(body.filter(s=>s.kind!=="summary"&&s.heading!=="Revisão ativa").flatMap(s=>s.paragraphs).map(p=>p.trim().replace(/\s+/g," ")).filter(Boolean)));
   const words=count(text.join(" "));
   const isApplied=body.some(s=>s.kind==="example"||/exemplo|resolução|aplicação|prátic/i.test(s.heading));
   // Automatic criteria are structural, not factual or pedagogical certification.
