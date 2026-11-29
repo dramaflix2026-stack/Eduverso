@@ -98,10 +98,19 @@ function downloadExamWord(pdf:PdfDocumentRequest){
  const enc=new TextEncoder();
  const esc=(v:string)=>v.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&apos;"}[c]||c));
  const para=(v:string,bold=false)=>'<w:p><w:r>'+(bold?'<w:rPr><w:b/></w:rPr>':'')+'<w:t xml:space="preserve">'+esc(v)+'</w:t></w:r></w:p>';
+ const booklet=!!pdf.coverPage&&!pdf.examLayout;
+ const styled=(v:string,kind:"title"|"subtitle"|"chapter"|"heading"|"body"|"caption"="body")=>{
+ const size={title:56,subtitle:24,chapter:36,heading:27,body:22,caption:19}[kind];
+ const heading=kind==="chapter"||kind==="heading";
+ const color=kind==="title"||heading?"30234D":kind==="subtitle"||kind==="caption"?"655D70":"25232B";
+ return '<w:p><w:pPr>'+(heading?'<w:keepNext/><w:keepLines/><w:outlineLvl w:val="'+(kind==="chapter"?0:1)+'"/>':'')+'<w:spacing w:before="'+(heading?240:0)+'" w:after="'+(kind==="body"?140:220)+'" w:line="300" w:lineRule="auto"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Calibri" w:hAnsi="Calibri"/><w:color w:val="'+color+'"/><w:sz w:val="'+size+'"/>'+(heading||kind==="title"?'<w:b/>':'')+'</w:rPr><w:t xml:space="preserve">'+esc(v)+'</w:t></w:r></w:p>';
+ };
+ const pageBreak='<w:p><w:r><w:br w:type="page"/></w:r></w:p>';
+ const bookletBody=()=>styled("EDUVERSO | MATERIAL DIDÁTICO","caption")+styled(pdf.title,"title")+styled(pdf.subtitle||"","subtitle")+pageBreak+pdf.sections.map(sec=>(sec.pageBreakBefore?pageBreak:"")+styled(sec.heading,sec.kind==="chapter"?"chapter":"heading")+sec.paragraphs.map(p=>styled(p)).join("")+(sec.diagram?styled(sec.diagram.title,"heading")+styled(sec.diagram.labels.join(" → "))+styled(sec.diagram.caption,"caption"):"")).join("")+(pdf.note?styled("Nota editorial","heading")+styled(pdf.note,"caption"):"");
  const files:Record<string,string>={
  "[Content_Types].xml":'<?xml version="1.0"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Override PartName="/word/document.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml"/></Types>',
  "_rels/.rels":'<?xml version="1.0"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="word/document.xml"/></Relationships>',
- "word/document.xml":'<?xml version="1.0" encoding="UTF-8"?><w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><w:body>'+para(pdf.title,true)+para(pdf.subtitle||"")+(pdf.responseFields?para("Aluno(a): __________________________  Data: __________"):"")+pdf.sections.map(sec=>(sec.pageBreakBefore?'<w:p><w:r><w:br w:type="page"/></w:r></w:p>':'')+para(sec.heading,true)+sec.paragraphs.map(p=>para(p)).join("")).join("")+'<w:sectPr><w:pgSz w:w="11906" w:h="16838"/><w:pgMar w:top="1134" w:right="1134" w:bottom="1134" w:left="1134"/></w:sectPr></w:body></w:document>'
+ "word/document.xml":'<?xml version="1.0" encoding="UTF-8"?><w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><w:body>'+(booklet?bookletBody():para(pdf.title,true)+para(pdf.subtitle||"")+(pdf.responseFields?para("Aluno(a): __________________________  Data: __________"):"")+pdf.sections.map(sec=>(sec.pageBreakBefore?'<w:p><w:r><w:br w:type="page"/></w:r></w:p>':'')+para(sec.heading,true)+sec.paragraphs.map(p=>para(p)).join("")).join(""))+'<w:sectPr><w:pgSz w:w="11906" w:h="16838"/><w:pgMar w:top="1134" w:right="1134" w:bottom="1134" w:left="1134"/></w:sectPr></w:body></w:document>'
  };
  const chunks:Uint8Array<ArrayBuffer>[]=[];const central:Uint8Array<ArrayBuffer>[]=[];let offset=0,centralSize=0;
  for(const [name,value] of Object.entries(files)){
