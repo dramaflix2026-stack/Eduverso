@@ -79,6 +79,7 @@ const descriptions:Record<QualityMode,{headline:string;scope:string;level:string
 };
 export default function LearningQuality({mode,compact=false}:{mode:QualityMode;compact?:boolean}){
  const item=descriptions[mode];
+ if(mode==="criacao"&&compact)return <details className={styles.panel+" "+styles.compact} style={{padding:"12px 16px"}}><summary style={{cursor:"pointer",fontSize:13,fontWeight:700,color:"#d8c4ff"}}>✦ Origem e rigor pedagógico</summary><div className={styles.criterion}><strong>Exigência da matéria</strong><p>{item.level}</p></div><div className={styles.criterion}><strong>Origem das questões e explicações</strong><p>{item.method}</p></div></details>;
  return <aside className={styles.panel+" "+(compact?styles.compact:"")} aria-label="Origem e rigor pedagógico do conteúdo">
   <div className={styles.top}><span className={styles.symbol} aria-hidden="true">✦</span><span className={styles.eyebrow}>PADRÃO EDUVERSO · ORIGEM E RIGOR</span></div>
   <h2>{item.headline}</h2>
