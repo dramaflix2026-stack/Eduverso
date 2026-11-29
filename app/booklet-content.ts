@@ -88,7 +88,7 @@ export function makeBooklet(subject:string,topic:string,limit:number,items:Lesso
   const heading=String(i+1).padStart(2,"0")+"  "+lesson.title;
   // Nunca apresentar um resumo de uma linha como se fosse uma aula aprofundada.
   // O banco de questões fornece a base; os capítulos editoriais complementam a teoria.
-  const theory=deep?.theory?.length?deep.theory:[explanation];
+  const theory=deep?.theory?.length?[...deep.theory,...(explanation&&!deep.theory.some(p=>sentence(p)===explanation)?[explanation]:[])]:[explanation];
   sections.push({heading,kind:"chapter",paragraphs:theory});
   if(deep?.worked?.length)sections.push({heading:"Resolução orientada passo a passo",kind:"example",paragraphs:deep.worked});
   else if(example)sections.push({heading:"Exemplo aplicado",kind:"example",paragraphs:[example]});
