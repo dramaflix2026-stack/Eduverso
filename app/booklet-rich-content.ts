@@ -286,9 +286,103 @@ const equations:Record<string,DeepChapter>={
     ]
   }
 };
+const schoolEditorial=[
+  {
+    "subject": "Matemática",
+    "title": "função afim",
+    "chapter": {
+      "theory": [
+        "Uma função afim associa a cada x o valor ax+b. O coeficiente a representa a variação de y por unidade de x; b é a interseção com o eixo vertical."
+      ],
+      "worked": [
+        "Para f(x)=2x+3, f(4)=11. O zero é obtido por 2x+3=0, portanto x=−1,5."
+      ],
+      "warnings": [
+        "Não confunda o zero da função com o coeficiente linear."
+      ],
+      "check": [
+        "Determine o zero de f(x)=3x−12. Resposta: 4."
+      ]
+    }
+  },
+  {
+    "subject": "Física",
+    "title": "lei de ohm",
+    "chapter": {
+      "theory": [
+        "Em um resistor ôhmico mantido em condições físicas constantes, a diferença de potencial é proporcional à corrente: U=RI. A resistência é expressa em ohms."
+      ],
+      "worked": [
+        "Um resistor de 20 Ω submetido a 10 V conduz 10/20=0,5 A. A potência dissipada é UI=5 W."
+      ],
+      "warnings": [
+        "A relação linear não descreve todos os componentes elétricos."
+      ],
+      "check": [
+        "Calcule a corrente em 30 Ω sob 12 V. Resposta: 0,4 A."
+      ]
+    }
+  },
+  {
+    "subject": "Química",
+    "title": "estrutura atômica",
+    "chapter": {
+      "theory": [
+        "O número atômico Z corresponde ao número de prótons. O número de massa A é a soma de prótons e nêutrons. Em um átomo neutro, o número de elétrons é igual a Z."
+      ],
+      "worked": [
+        "Um átomo com Z=17 e A=35 possui 17 prótons, 18 nêutrons e 17 elétrons quando neutro."
+      ],
+      "warnings": [
+        "Não confunda número de massa com massa atômica média da tabela periódica."
+      ],
+      "check": [
+        "Determine os nêutrons para Z=6 e A=14. Resposta: 8."
+      ]
+    }
+  },
+  {
+    "subject": "Biologia",
+    "title": "primeira lei de mendel",
+    "chapter": {
+      "theory": [
+        "Os dois alelos de um gene segregam durante a formação dos gametas. Em um cruzamento monohíbrido com dominância completa, o genótipo heterozigoto apresenta o fenótipo dominante."
+      ],
+      "worked": [
+        "No cruzamento Aa × Aa, os genótipos esperados são AA, Aa, Aa e aa. A proporção genotípica é 1:2:1 e a fenotípica é 3:1 sob dominância completa."
+      ],
+      "warnings": [
+        "Dominância não significa maior frequência populacional."
+      ],
+      "check": [
+        "Em Aa × aa, qual a probabilidade de aa? Resposta: 50%."
+      ]
+    }
+  },
+  {
+    "subject": "Português",
+    "title": "interpretação de texto",
+    "chapter": {
+      "theory": [
+        "Interpretar um texto envolve distinguir informações explícitas de inferências sustentadas por pistas linguísticas. O contexto, a finalidade comunicativa e os conectivos orientam a leitura."
+      ],
+      "worked": [
+        "Na frase 'Embora estivesse cansado, continuou estudando', embora introduz concessão: o cansaço não impediu a ação."
+      ],
+      "warnings": [
+        "Não atribua ao autor opiniões que não encontram apoio no texto."
+      ],
+      "check": [
+        "Identifique a relação em 'Estudou, portanto aprendeu'. Resposta: conclusão."
+      ]
+    }
+  }
+];
 function norm(s:string){return s.toLocaleLowerCase("pt-BR").normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim();}
 export function getDeepChapter(subject:string,topic:string,heading:string):DeepChapter|undefined{
  const key=norm(heading);
+ const school=schoolEditorial.find(x=>norm(x.subject)===norm(subject)&&norm(x.title)===key);
+ if(school)return school.chapter;
  if(norm(subject)==="matematica"&&norm(topic).includes("porcentagem"))return Object.entries(pct).find(([label])=>norm(label)===key)?.[1];
  if(norm(subject)==="matematica"&&norm(topic)==="fracoes")return Object.entries(fractions).find(([label])=>norm(label)===key)?.[1];
  if(norm(subject)==="matematica"&&norm(topic).includes("equac"))return Object.entries(equations).find(([label])=>norm(label)===key)?.[1];
