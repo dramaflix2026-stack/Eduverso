@@ -44,17 +44,18 @@ function allLessons(subject:string,topic:string):LessonSource[]{
  if(subject==="Matemática")return getMathLessons(topic).map(l=>({...l,explain:l.body}));
  return getLessons(subject,topic).map(l=>({...l,body:l.explain}));
 }
-function makeExam(subject:string,topic:string,items:ExerciseItem[],onlyAnswerKey=false,studentOnly=false,school="",teacher="",className="",totalPoints=10):PdfDocumentRequest{
+function makeExam(subject:string,topic:string,items:ExerciseItem[],onlyAnswerKey=false,studentOnly=false,school="",teacher="",className="",totalPoints=10,format:"objetiva"|"discursiva"|"mista"="objetiva"):PdfDocumentRequest{
  const limited=items.slice(0,100);
+ const open=(i:number)=>format==="discursiva"||(format==="mista"&&i%2===1);
  const questionSections:PdfSection[]=limited.map((q,i)=>({
   heading:"Questão "+String(i+1).padStart(2,"0")+" ("+(Math.floor(totalPoints*100/limited.length)+(i<Math.round(totalPoints*100)%limited.length?1:0))/100+" ponto(s)",
   kind:"question",
-  paragraphs:[q.question,...q.options.map((choice,j)=>options[j]+") "+choice)]
+  paragraphs:open(i)?[q.question,"Justifique sua resposta.","________________________________________________","________________________________________________","________________________________________________"]:[q.question,...q.options.map((choice,j)=>options[j]+") "+choice)]
  }));
  const summaryRows=Array.from({length:Math.ceil(limited.length/10)},(_,row)=>{
   const from=row*10;
   return limited.slice(from,from+10).map((q,i)=>{
-   return String(from+i+1).padStart(2,"0")+" - "+options[q.correct];
+   return String(from+i+1).padStart(2,"0")+" - "+(open(from+i)?"Discursiva":options[q.correct]);
   }).join("     ");
  });
  const commentarySections:PdfSection[]=limited.map((q,i)=>{
@@ -62,10 +63,10 @@ function makeExam(subject:string,topic:string,items:ExerciseItem[],onlyAnswerKey
   const correct=q.options[q.correct]??"";
   const rationale=q.explanation.trim();
   return {
-   heading:"Questão "+String(i+1).padStart(2,"0")+" — alternativa "+letter,
+   heading:"Questão "+String(i+1).padStart(2,"0")+(open(i)?" — resposta esperada":" — alternativa "+letter),
    kind:"answer",
    paragraphs:[
-    "Resposta correta: "+letter+") "+correct,
+    (open(i)?"Resposta esperada: ":"Resposta correta: "+letter+") ")+correct,
     "Justificativa e resolução: "+(rationale||"A explicação específica ainda não está registrada no catálogo desta questão; confira o material da disciplina antes de usar este gabarito."),
     "Conteúdo para revisão: "+q.sourceTitle
    ]
@@ -82,7 +83,7 @@ function makeExam(subject:string,topic:string,items:ExerciseItem[],onlyAnswerKey
   subtitle:subject+" · "+limited.length+" questões · Eduverso",
   fileName:"eduverso-"+(onlyAnswerKey?"gabarito":studentOnly?"prova":"prova-com-gabarito")+"-"+fileSafe(topic)+".pdf",
   responseFields:!onlyAnswerKey,
-  sections:onlyAnswerKey?answerKey:studentOnly?[{heading:"Identificação e instruções",paragraphs:[...([school&&"Instituição: "+school,teacher&&"Professor(a): "+teacher,className&&"Turma: "+className].filter(Boolean)),"Leia cada questão e assinale apenas uma alternativa."]},...questionSections]:[{heading:"Origem e critérios de estudo",kind:"chapter",paragraphs:[
+  sections:onlyAnswerKey?answerKey:studentOnly?[{heading:"Identificação e instruções",paragraphs:[...([school&&"Instituição: "+school,teacher&&"Professor(a): "+teacher,className&&"Turma: "+className].filter(Boolean)),"Responda às questões discursivas com justificativa e assinale uma alternativa nas objetivas."]},...questionSections]:[{heading:"Origem e critérios de estudo",kind:"chapter",paragraphs:[
     "Questões de treinamento originadas do banco editorial Eduverso. Não são provas oficiais de universidades, do ENEM, do Revalida ou de outras instituições, salvo quando identificadas expressamente como documento oficial.",
     "Dificuldade: a seleção considera o acervo existente e a abrangência escolhida. O material pode reunir níveis diferentes e não deve ser apresentado como máxima complexidade sem revisão pedagógica específica.",
     "O gabarito comentado está reunido ao final. Confira cada resolução, a pertinência das alternativas e a matriz do processo seletivo ou curso antes de aplicar a prova."
@@ -113,6 +114,7 @@ export default function CreationCenter({tool,onNavigate,subjects,initialProfessi
  const [totalPoints,setTotalPoints]=useState(10);
  const [edits,setEdits]=useState<Record<string,string>>({});
  const [version,setVersion]=useState("A");
+ const [examFormat,setExamFormat]=useState<"objetiva"|"discursiva"|"mista">("objetiva");
  const [seed,setSeed]=useState(0);
  const [lessonLimit,setLessonLimit]=useState(5);
  const [customSubject,setCustomSubject]=useState("");
@@ -330,16 +332,16 @@ export default function CreationCenter({tool,onNavigate,subjects,initialProfessi
        <div>{(offlineMaterial.document?.sections.filter(s=>s.kind==="chapter"&&/^\d{2}  /.test(s.heading)).map(s=>s.heading.replace(/^\d{2}  /,""))||lessons.slice(0,lessonLimit).map(l=>l.title)).map((name,i)=><small key={i}>{String(i+1).padStart(2,"0")} · {name}</small>)}</div>
      </div>
     </div>}
-   {tool==="provas"&&<><div className={styles.formGrid}><label>Nível editorial<select value={level} onChange={e=>{setLevel(e.target.value as typeof level);setExcluded([]);}}><option value="all">Todos os níveis</option><option value="fundamentos">Fundamentos</option><option value="aprofundado">Aprofundado</option></select></label></div>{sourceArea==="escolar"&&<details><summary>Adicionar outros assuntos ({extraTopics.length})</summary>{topics.filter(t=>t.name!==resolvedTopic).map(t=><label key={t.name} style={{display:"flex",gap:8,padding:"8px 0"}}><input type="checkbox" checked={extraTopics.includes(t.name)} onChange={e=>{setExtraTopics(v=>e.target.checked?[...v,t.name]:v.filter(x=>x!==t.name));setExcluded([]);}}/>{t.name}</label>)}</details>}<details><summary>Personalizar identificação da prova</summary><div className={styles.formGrid}><label>Instituição<input value={school} onChange={e=>setSchool(e.target.value)} maxLength={100}/></label><label>Professor(a)<input value={teacher} onChange={e=>setTeacher(e.target.value)} maxLength={100}/></label><label>Turma<input value={className} onChange={e=>setClassName(e.target.value)} maxLength={60}/></label><label>Valor total da prova<input type="number" min="1" max="100" step="0.5" value={totalPoints} onChange={e=>setTotalPoints(Math.max(1,Math.min(100,Number(e.target.value)||1)))}/></label><label>Identificação da versão<select value={version} onChange={e=>{setVersion(e.target.value);setSeed(v=>v+37);setExcluded([]);setEdits({});}}><option>A</option><option>B</option></select></label></div></details><button type="button" className={styles.secondary} aria-expanded={preview} onClick={()=>setPreview(v=>!v)}>{preview?"Ocultar prévia":"Visualizar questões"}</button>{preview&&<ol>{exam.map((q,i)=><li key={i}><label>Enunciado<textarea aria-label={"Editar questão "+(i+1)} value={q.question} onChange={e=>setEdits(v=>({...v,[rawExam[i].question]:e.target.value}))}/></label><small>Revise a coerência do enunciado com as alternativas e o gabarito após editar.</small><button type="button" className={styles.secondary} onClick={()=>setExcluded(v=>[...v,rawExam[i].question])}>Substituir questão</button>{q.options.map((o,j)=><p key={j}>{options[j]}) {o}</p>)}</li>)}</ol>}</>}
+   {tool==="provas"&&<><div className={styles.formGrid}><label>Nível editorial<select value={level} onChange={e=>{setLevel(e.target.value as typeof level);setExcluded([]);}}><option value="all">Todos os níveis</option><option value="fundamentos">Fundamentos</option><option value="aprofundado">Aprofundado</option></select></label></div>{sourceArea==="escolar"&&<details><summary>Adicionar outros assuntos ({extraTopics.length})</summary>{topics.filter(t=>t.name!==resolvedTopic).map(t=><label key={t.name} style={{display:"flex",gap:8,padding:"8px 0"}}><input type="checkbox" checked={extraTopics.includes(t.name)} onChange={e=>{setExtraTopics(v=>e.target.checked?[...v,t.name]:v.filter(x=>x!==t.name));setExcluded([]);}}/>{t.name}</label>)}</details>}<details><summary>Personalizar identificação da prova</summary><div className={styles.formGrid}><label>Instituição<input value={school} onChange={e=>setSchool(e.target.value)} maxLength={100}/></label><label>Professor(a)<input value={teacher} onChange={e=>setTeacher(e.target.value)} maxLength={100}/></label><label>Turma<input value={className} onChange={e=>setClassName(e.target.value)} maxLength={60}/></label><label>Formato das questões<select value={examFormat} onChange={e=>setExamFormat(e.target.value as typeof examFormat)}><option value="objetiva">Objetivas</option><option value="discursiva">Discursivas adaptadas</option><option value="mista">Mistas</option></select></label><small>Discursivas adaptadas do banco objetivo: revise o enunciado e a resposta esperada antes de aplicar.</small><label>Valor total da prova<input type="number" min="1" max="100" step="0.5" value={totalPoints} onChange={e=>setTotalPoints(Math.max(1,Math.min(100,Number(e.target.value)||1)))}/></label><label>Identificação da versão<select value={version} onChange={e=>{setVersion(e.target.value);setSeed(v=>v+37);setExcluded([]);setEdits({});}}><option>A</option><option>B</option></select></label></div></details><button type="button" className={styles.secondary} aria-expanded={preview} onClick={()=>setPreview(v=>!v)}>{preview?"Ocultar prévia":"Visualizar questões"}</button>{preview&&<ol>{exam.map((q,i)=><li key={i}><label>Enunciado<textarea aria-label={"Editar questão "+(i+1)} value={q.question} onChange={e=>setEdits(v=>({...v,[rawExam[i].question]:e.target.value}))}/></label><small>Revise a coerência do enunciado com as alternativas e o gabarito após editar.</small><button type="button" className={styles.secondary} onClick={()=>setExcluded(v=>[...v,rawExam[i].question])}>Substituir questão</button>{examFormat==="discursiva"||(examFormat==="mista"&&i%2===1)?<p>Resposta aberta com justificativa.</p>:q.options.map((o,j)=><p key={j}>{options[j]}) {o}</p>)}</li>)}</ol>}</>}
    <p className={styles.hint}>{tool==="provas"?"Questões distintas disponíveis nesta rodada: "+exam.length+" de "+quantity+". Os PDFs de provas utilizam o banco editorial existente.":"Gerador sem IA. Capítulos que atendem aos critérios mínimos: "+offlineMaterial.reviewed+" de "+offlineMaterial.requested+" solicitados. Se faltar algum, o PDF aprofundado será bloqueado, sem repetir ou inventar conteúdo."}</p>
    {tool==="apostilas"&&!offlineMaterial.document&&<p className={styles.notice} role="status">{offlineMaterial.reason}{offlineMaterial.missing.length?" Pendências: "+offlineMaterial.missing.slice(0,6).join("; "):""}</p>}
    {tool==="provas"&&exam.length<quantity&&<p className={styles.notice} role="status">Este recorte possui {exam.length} questões distintas disponíveis. O PDF terá somente essas {exam.length} questões — sem repetir perguntas para atingir {quantity}. Para ampliar o banco, selecione todos os assuntos ou outra disciplina.</p>}
    {tool==="provas"&&<button type="button" className={styles.secondary} onClick={()=>{setSeed(v=>v+37);setExcluded([]);setEdits({});setNotice("");}}>↻ Sortear outra versão</button>}
    <div className={styles.actions}>
     {tool==="provas"?<>
-      <button disabled={busy||!exam.length} className={styles.primary} onClick={()=>create(makeExam(activeSubject,activeTopic+" — Versão "+version,exam,false,true,school,teacher,className,totalPoints),"Prova sem gabarito")}>↓ Baixar somente a prova (PDF)</button>
-      <button disabled={busy||!exam.length} className={styles.secondary} onClick={()=>create(makeExam(activeSubject,activeTopic+" — Versão "+version,exam,false,false,school,teacher,className,totalPoints),"Prova")}>↓ Baixar prova + gabarito comentado (PDF)</button>
-      <button disabled={busy||!exam.length} className={styles.secondary} onClick={()=>create(makeExam(activeSubject,activeTopic+" — Versão "+version,exam,true,false,school,teacher,className,totalPoints),"Gabarito")}>↓ Baixar somente o gabarito (PDF)</button>
+      <button disabled={busy||!exam.length} className={styles.primary} onClick={()=>create(makeExam(activeSubject,activeTopic+" — Versão "+version,exam,false,true,school,teacher,className,totalPoints,examFormat),"Prova sem gabarito")}>↓ Baixar somente a prova (PDF)</button>
+      <button disabled={busy||!exam.length} className={styles.secondary} onClick={()=>create(makeExam(activeSubject,activeTopic+" — Versão "+version,exam,false,false,school,teacher,className,totalPoints,examFormat),"Prova")}>↓ Baixar prova + gabarito comentado (PDF)</button>
+      <button disabled={busy||!exam.length} className={styles.secondary} onClick={()=>create(makeExam(activeSubject,activeTopic+" — Versão "+version,exam,true,false,school,teacher,className,totalPoints,examFormat),"Gabarito")}>↓ Baixar somente o gabarito (PDF)</button>
      </>:<>
       <button disabled={busy||!offlineMaterial.document} className={styles.primary} onClick={()=>{void createEditorialBooklet();}}>↓ Gerar apostila editorial sem IA (PDF)</button>
       <button disabled={busy||!lessons.length} className={styles.secondary} onClick={()=>create(summaryLabel(professionalMode?makeProfessionalBooklet(professional,lessonLimit,bookletFormat):makeBooklet(activeSubject,activeTopic,lessonLimit,lessons,bookletFormat)) ,"Resumo rápido")}>↓ Baixar resumo do catálogo (sem IA)</button>
