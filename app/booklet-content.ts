@@ -80,7 +80,6 @@ export function makeBooklet(subject:string,topic:string,limit:number,items:Lesso
  }
  lessons.forEach((lesson,i)=>{
   const professional=lesson as ProfessionalLesson;
-  const explanation=sentence(lesson.body||lesson.explain||"");
   const example=sentence(lesson.example||"");
   const ownContext=typeof professional.context==="string"?professional.context:"";
   const pitfall=typeof professional.pitfall==="string"?professional.pitfall:"";
@@ -88,7 +87,7 @@ export function makeBooklet(subject:string,topic:string,limit:number,items:Lesso
   const heading=String(i+1).padStart(2,"0")+"  "+lesson.title;
   // Nunca apresentar um resumo de uma linha como se fosse uma aula aprofundada.
   // O banco de questões fornece a base; os capítulos editoriais complementam a teoria.
-  const theory=deep?.theory?.length?[...deep.theory,...(explanation&&!deep.theory.some(p=>sentence(p)===explanation)?[explanation]:[])]:[explanation];
+  const theory=Array.from(new Set([...(deep?.theory||[]),...(lesson.body||lesson.explain||"").split(/\n\s*\n/).map(sentence)].filter(Boolean).map(sentence)));
   sections.push({heading,kind:"chapter",paragraphs:theory});
   if(deep?.worked?.length)sections.push({heading:"Resolução orientada passo a passo",kind:"example",paragraphs:deep.worked});
   else if(example)sections.push({heading:"Exemplo aplicado",kind:"example",paragraphs:[example]});
@@ -96,6 +95,7 @@ export function makeBooklet(subject:string,topic:string,limit:number,items:Lesso
   const caution=deep?.warnings?.length?deep.warnings:(pitfall?[pitfall]:[]);
   if(caution.length)sections.push({heading:"Erros que merecem atenção",kind:"highlight",paragraphs:caution});
   if(deep?.check?.length)sections.push({heading:"Verifique se compreendeu",kind:"standard",paragraphs:deep.check});
+  else if(lesson.question&&lesson.options[lesson.correct])sections.push({heading:"Revisão ativa",kind:"standard",paragraphs:[lesson.question,"Confira sua resposta após tentar: "+lesson.options[lesson.correct],...(lesson.feedback?[lesson.feedback]:[])]});
  });
  if(isActivities){
   sections.push({heading:"Atividades de fixação",kind:"chapter",pageBreakBefore:true,
