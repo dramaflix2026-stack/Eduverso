@@ -48,7 +48,7 @@ function makeExam(subject:string,topic:string,items:ExerciseItem[],onlyAnswerKey
  const limited=items.slice(0,100);
  const open=(i:number)=>format==="discursiva"||(format==="mista"&&i%2===1);
  const questionSections:PdfSection[]=limited.map((q,i)=>({
-  heading:"Questão "+String(i+1).padStart(2,"0")+" ("+(Math.floor(Math.round(totalPoints*100)/limited.length)+(i<Math.round(totalPoints*100)%limited.length?1:0))/100+" ponto(s)",
+  heading:"Questão "+String(i+1).padStart(2,"0")+" ("+((Math.floor(Math.round(totalPoints*100)/limited.length)+(i<Math.round(totalPoints*100)%limited.length?1:0))/100).toLocaleString("pt-BR",{maximumFractionDigits:2})+" ponto(s)",
   kind:"question",
   paragraphs:open(i)?[q.question,"Justifique sua resposta.","________________________________________________","________________________________________________","________________________________________________"]:[q.question,...q.options.map((choice,j)=>options[j]+") "+choice)]
  }));
@@ -79,11 +79,12 @@ function makeExam(subject:string,topic:string,items:ExerciseItem[],onlyAnswerKey
   ...commentarySections
  ];
  return {
-  title:(onlyAnswerKey?"Gabarito comentado":studentOnly?"Prova":"Prova com gabarito comentado")+" — "+topic,
+  examLayout:true,examTopics:topic,includesAnswerKey:!studentOnly,
+  title:(onlyAnswerKey?"Gabarito comentado":studentOnly?"Prova":"Prova com gabarito comentado")+" — "+subject+(topic.match(/Versão [AB]$/)?.[0]?" · "+topic.match(/Versão [AB]$/)?.[0]:""),
   subtitle:subject+" · "+limited.length+" questões · Eduverso",
   fileName:"eduverso-"+(onlyAnswerKey?"gabarito":studentOnly?"prova":"prova-com-gabarito")+"-"+fileSafe(topic)+".pdf",
   responseFields:!onlyAnswerKey,
-  sections:onlyAnswerKey?answerKey:studentOnly?[{heading:"Identificação e instruções",paragraphs:[...([school&&"Instituição: "+school,teacher&&"Professor(a): "+teacher,className&&"Turma: "+className].filter(Boolean)),"Responda às questões discursivas com justificativa e assinale uma alternativa nas objetivas."]},...questionSections]:[{heading:"Origem e critérios de estudo",kind:"chapter",paragraphs:[
+  sections:onlyAnswerKey?answerKey:studentOnly?[{heading:"Identificação e instruções",paragraphs:[...([school&&"Instituição: "+school,teacher&&"Professor(a): "+teacher,className&&"Turma: "+className].filter(Boolean)),format==="objetiva"?"Assinale uma alternativa por questão.":format==="discursiva"?"Responda às questões com justificativa.":"Responda às questões discursivas com justificativa e assinale uma alternativa nas objetivas."]},...questionSections]:[{heading:"Origem e critérios de estudo",kind:"chapter",paragraphs:[
     "Questões de treinamento originadas do banco editorial Eduverso. Não são provas oficiais de universidades, do ENEM, do Revalida ou de outras instituições, salvo quando identificadas expressamente como documento oficial.",
     "Dificuldade: a seleção considera o acervo existente e a abrangência escolhida. O material pode reunir níveis diferentes e não deve ser apresentado como máxima complexidade sem revisão pedagógica específica.",
     "O gabarito comentado está reunido ao final. Confira cada resolução, a pertinência das alternativas e a matriz do processo seletivo ou curso antes de aplicar a prova."
