@@ -6,6 +6,8 @@ export async function GET(request:NextRequest){
  try{
   const session=await authenticate(request);
   if(!session)return NextResponse.json({authenticated:false,hasAccess:false,status:"guest"},{headers});
+  // Initial free access for authenticated Eduverso users; set ATLAS_FREE_ACCESS=false to restore paid entitlements.
+  if(process.env.ATLAS_FREE_ACCESS!=="false")return NextResponse.json({authenticated:true,hasAccess:true,status:"active"},{headers});
   // Server-side entitlement gate, isolated from Estudante/Professor plans.
   const base=process.env.SUPABASE_URL||"";
   const key=process.env.SUPABASE_SERVICE_ROLE_KEY||"";
