@@ -301,11 +301,7 @@ export default function CreationCenter({tool,onNavigate,subjects,initialProfessi
   {(tool==="provas"||tool==="apostilas")&&section(tool==="provas"?"Monte sua prova":"Crie sua apostila",
    <><div className={styles.subjectPicker}>
      <span className={styles.subjectTitle}>Área de conhecimento</span>
-     {tool==="provas"?<label><select aria-label="Área de conhecimento" value={sourceArea} onChange={e=>switchArea(e.target.value as "escolar"|MedicalTrack)}><option value="escolar">Fundamental e Médio</option>{medicalTracks.map(item=><option key={item.id} value={item.id}>{item.name}</option>)}</select></label>:<div className={styles.areaChoices} role="group" aria-label="Escolher área de estudo">
-       <button type="button" aria-pressed={sourceArea==="escolar"} className={styles.subjectChoice+" "+(sourceArea==="escolar"?styles.subjectChoiceActive:"")} onClick={()=>switchArea("escolar")}>📘 Fundamental e Médio</button>
-       {tool==="apostilas"&&<button type="button" aria-pressed={sourceArea==="profissional"} className={styles.subjectChoice+" "+(sourceArea==="profissional"?styles.subjectChoiceActive:"")} onClick={()=>switchArea("profissional")}>💻 Formação profissional</button>}
-       {medicalTracks.map(item=><button key={item.id} type="button" aria-pressed={sourceArea===item.id} className={styles.subjectChoice+" "+(sourceArea===item.id?styles.subjectChoiceActive:"")} onClick={()=>switchArea(item.id)}>{item.id==="vestibular"?"🎓":item.id==="faculdade"?"🫀":item.id==="revalida"?"⚕️":"🦴"} {item.name}</button>)}
-     </div>}
+     <label><select aria-label="Área de conhecimento" value={sourceArea} onChange={e=>switchArea(e.target.value as typeof sourceArea)}><option value="escolar">Fundamental e Médio</option>{tool==="apostilas"&&<option value="profissional">Formação profissional</option>}{medicalTracks.map(item=><option key={item.id} value={item.id}>{item.name}</option>)}</select></label>
    </div>
    {professionalMode?<div className={styles.professionalArea}>
      <div className={styles.subjectPicker}>
@@ -321,9 +317,7 @@ export default function CreationCenter({tool,onNavigate,subjects,initialProfessi
      </div>
     </div>:sourceArea==="escolar"?<div className={styles.subjectPicker}>
      <span className={styles.subjectTitle}>Selecione a disciplina <small>· {choices.length} disponíveis</small></span>
-     {tool==="provas"?<label><select aria-label="Disciplina" value={subject} onChange={e=>switchSubject(e.target.value)}>{choices.map(item=><option key={item.name}>{item.name}</option>)}</select></label>:<div className={styles.subjectChoices} role="group" aria-label="Escolher disciplina para gerar materiais">
-       {choices.map(item=><button type="button" key={item.name} aria-pressed={subject===item.name} className={styles.subjectChoice+" "+(subject===item.name?styles.subjectChoiceActive:"")} onClick={()=>switchSubject(item.name)}>{item.name}</button>)}
-     </div>}
+     <label><select aria-label="Disciplina" value={subject} onChange={e=>switchSubject(e.target.value)}>{choices.map(item=><option key={item.name}>{item.name}</option>)}</select></label>
    </div>:<div className={styles.subjectPicker}>
      <span className={styles.subjectTitle}>{sourceArea==="vestibular"?"Matérias do vestibular":sourceArea==="atlas"?"Módulo de Atlas":"Disciplinas de Medicina"} <small>· {medChoices.length} opções</small></span>
      <div className={styles.subjectChoices} role="group" aria-label="Escolher disciplina ou módulo de Medicina">
@@ -346,15 +340,7 @@ export default function CreationCenter({tool,onNavigate,subjects,initialProfessi
      <label>Outro assunto (opcional)<input value={customTopic} onChange={e=>{setCustomTopic(e.target.value);setNotice("");}} placeholder="Ex.: Biomas e vegetação" maxLength={110}/></label>
    </div>}
    {tool==="apostilas"&&<div className={styles.bookletMode}>
-     <div className={styles.bookletIntro}><span>ESCOLHA O FORMATO</span><strong>Você quer estudar ou aplicar atividades?</strong>
-      <p>Apostilas começam com teoria e explicação. As perguntas são opcionais e nunca aparecem misturadas às explicações.</p></div>
-     <div className={styles.bookletChoices} role="group" aria-label="Formato da apostila">
-      <button type="button" className={styles.bookletChoice} aria-pressed={bookletFormat==="teoria"} onClick={()=>setBookletFormat("teoria")}>
-       <span>📖</span><strong>Apostila teórica</strong><small>Conceitos, contextualização, capítulos, exemplos e referências. Sem perguntas obrigatórias.</small></button>
-      <button type="button" className={styles.bookletChoice} aria-pressed={bookletFormat==="com-atividades"} onClick={()=>setBookletFormat("com-atividades")}>
-       <span>📝</span><strong>Teoria + atividades</strong><small>O mesmo conteúdo teórico, com exercícios ao final e gabarito comentado em seção separada.</small></button>
-     </div>
-     <div className={styles.bookletPreview}><span>PRÉVIA DOS CAPÍTULOS CADASTRADOS</span><strong>{customTopic.trim()||activeTopic}</strong>
+     <div className={styles.formGrid}><label>Formato da apostila<select value={bookletFormat} onChange={e=>setBookletFormat(e.target.value as BookletFormat)}><option value="teoria">Apostila teórica</option><option value="com-atividades">Teoria + atividades e gabarito</option></select></label></div><div className={styles.bookletPreview}><span>PRÉVIA DOS CAPÍTULOS CADASTRADOS</span><strong>{customTopic.trim()||activeTopic}</strong>
        <div>{(offlineMaterial.document?.sections.filter(s=>s.kind==="chapter"&&/^\d{2}  /.test(s.heading)).map(s=>s.heading.replace(/^\d{2}  /,""))||lessons.slice(0,lessonLimit).map(l=>l.title)).map((name,i)=><small key={i}>{String(i+1).padStart(2,"0")} · {name}</small>)}</div>
      </div>
     </div>}
@@ -373,8 +359,8 @@ export default function CreationCenter({tool,onNavigate,subjects,initialProfessi
       <button type="button" disabled={busy||!exam.length} className={styles.secondary} onClick={()=>downloadExamWord(makeExam(activeSubject,activeTopic+" — Versão "+version,exam,true,false,school,teacher,className,totalPoints,examFormat))}>↓ Baixar gabarito editável (Word)</button>
       </div></details>
      </>:<>
-      <button disabled={busy||!offlineMaterial.document} className={styles.primary} onClick={()=>{void createEditorialBooklet();}}>↓ Gerar apostila editorial sem IA (PDF)</button>
-      <button disabled={busy||!lessons.length} className={styles.secondary} onClick={()=>create(summaryLabel(professionalMode?makeProfessionalBooklet(professional,lessonLimit,bookletFormat):makeBooklet(activeSubject,activeTopic,lessonLimit,lessons,bookletFormat)) ,"Resumo rápido")}>↓ Baixar resumo do catálogo (sem IA)</button>
+      <button disabled={busy||!offlineMaterial.document} className={styles.primary} onClick={()=>{void createEditorialBooklet();}}>↓ Baixar apostila completa (PDF)</button>
+      <button disabled={busy||!lessons.length} className={styles.secondary} onClick={()=>create(summaryLabel(professionalMode?makeProfessionalBooklet(professional,lessonLimit,bookletFormat):makeBooklet(activeSubject,activeTopic,lessonLimit,lessons,bookletFormat)) ,"Resumo rápido")}>↓ Baixar resumo rápido (PDF)</button>
      </>}
    </div></>)}
   {tool==="arquivos"&&section("Importar material de estudo",
