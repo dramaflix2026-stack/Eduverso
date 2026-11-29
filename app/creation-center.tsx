@@ -160,6 +160,8 @@ export default function CreationCenter({tool,onNavigate,subjects,initialProfessi
  const [customTopic,setCustomTopic]=useState("");
  const [saved,setSaved]=useState<SavedMaterial[]>([]);
  const [busy,setBusy]=useState(false);
+ const [aiAvailable,setAiAvailable]=useState(false);
+ useEffect(()=>{fetch("/api/apostilas/gerar",{cache:"no-store"}).then(r=>r.json()).then(r=>setAiAvailable(r.available===true)).catch(()=>setAiAvailable(false));},[]);
  const [notice,setNotice]=useState("");
  const [fileText,setFileText]=useState("");
  const [fileName,setFileName]=useState("");
@@ -282,6 +284,28 @@ export default function CreationCenter({tool,onNavigate,subjects,initialProfessi
    subject:override.subject,topic:override.topic,limit:lessonLimit,
    lessons:override.chapters,professional:override.professional,format:bookletFormat
   }):offlineMaterial;
+  if(!result.document&&!override&&aiAvailable){
+   setBusy(true);
+   try{
+    const sections:PdfSection[]=[];let chapter=0;
+    for(const part of bookletParts){
+     let doc=part.result.document;
+     if(!doc){
+      setNotice("Complementando "+part.name+"…");
+      const count=part.result.requested;
+      if(count>10)throw new Error("Para complementação por IA, selecione até 10 capítulos por assunto.");
+      const response=await fetch("/api/apostilas/gerar",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({subject:activeSubject,topic:part.name,pageCount:count,format:bookletFormat,chapters:part.result.missing})});
+      const data=await response.json();
+      if(!response.ok||!data.document)throw new Error(data.error||"Não foi possível complementar "+part.name);
+      doc=data.document as PdfDocumentRequest;
+     }
+     sections.push({heading:part.name,kind:"chapter",pageBreakBefore:true,paragraphs:["Bloco de estudo: "+part.name]});
+     sections.push(...doc.sections.map(sec=>({...sec,heading:sec.kind==="chapter"&&/^\d+\s{2}/.test(sec.heading)?String(++chapter).padStart(2,"0")+"  "+sec.heading.replace(/^\d+\s{2}/,""):sec.heading})));
+    }
+    await create(personalizeBooklet({title:"Apostila de estudos — "+activeSubject,subtitle:bookletParts.map(p=>p.name).join(" · ")+" · Conteúdo assistido por IA",fileName:"eduverso-apostila-"+fileSafe(activeSubject)+".pdf",coverPage:true,sections,note:"Conteúdo assistido por IA. Revise a precisão pedagógica antes de distribuir."}),"Apostila híbrida");
+   }catch(e){setNotice(e instanceof Error?e.message:"Não foi possível gerar a apostila.");}finally{setBusy(false);}
+   return;
+  }
   if(!result.document){
    setNotice(result.reason+" "+(result.missing.length?" Pendências: "+result.missing.slice(0,5).join("; ")+(result.missing.length>5?" e outros.":"."):""));
    return;
@@ -403,7 +427,7 @@ export default function CreationCenter({tool,onNavigate,subjects,initialProfessi
       <button type="button" disabled={busy||!exam.length} className={styles.secondary} onClick={()=>downloadExamWord(makeExam(activeSubject,activeTopic+" — Versão "+version,exam,true,false,school,teacher,className,totalPoints,examFormat))}>↓ Baixar gabarito editável (Word)</button>
       </div></details>
      </>:<>
-      <button disabled={busy||!offlineMaterial.document} className={styles.primary} onClick={()=>{void createEditorialBooklet();}}>↓ Baixar apostila completa (PDF)</button>
+      <button disabled={busy||(!offlineMaterial.document&&!aiAvailable)} className={styles.primary} onClick={()=>{void createEditorialBooklet();}}>{busy?"Preparando apostila…":!offlineMaterial.document&&aiAvailable?"Gerar apostila completa com IA":"↓ Baixar apostila completa (PDF)"}</button>
       {offlineMaterial.document&&<><button type="button" className={styles.secondary} aria-expanded={bookletPreviewOpen} onClick={()=>setBookletPreviewOpen(v=>!v)}>{bookletPreviewOpen?"Ocultar prévia":"Visualizar conteúdo"}</button>{bookletPreviewOpen&&<div className={styles.bookletPreview} aria-label="Prévia do documento"><strong>{offlineMaterial.document.title}</strong><p className={styles.hint}>{offlineMaterial.document.subtitle}</p>{offlineMaterial.document.sections.map((sec,i)=><details key={i}><summary>{sec.heading}</summary>{sec.paragraphs.map((p,j)=><p key={j}>{p}</p>)}</details>)}</div>}<button type="button" className={styles.secondary} disabled={busy} onClick={()=>{if(offlineMaterial.document)downloadExamWord(personalizeBooklet(offlineMaterial.document));}}>↓ Baixar apostila editável (Word)</button></>}
       <details className={styles.examDetails}><summary>Outros formatos</summary><button disabled={busy||!lessons.length||(selectedBookletExtras.length>0&&!offlineMaterial.document)} className={styles.secondary} onClick={()=>create(summaryLabel(selectedBookletExtras.length?offlineMaterial.document:professionalMode?makeProfessionalBooklet(professional,lessonLimit,bookletFormat):makeBooklet(activeSubject,activeTopic,lessonLimit,lessons,bookletFormat)) ,"Resumo rápido")}>↓ Baixar resumo rápido (PDF)</button></details>
      </>}
