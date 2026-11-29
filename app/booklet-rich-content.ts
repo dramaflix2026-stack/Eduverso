@@ -378,6 +378,152 @@ const schoolEditorial=[
     }
   }
 ];
+schoolEditorial.push(...[
+  {
+    "subject": "Matemática",
+    "title": "função quadrática",
+    "chapter": {
+      "theory": [
+        "A função quadrática f(x)=ax²+bx+c, com a≠0, tem gráfico parabólico. O sinal de a determina a concavidade; o discriminante determina as interseções reais com o eixo horizontal. O vértice tem abscissa −b/(2a)."
+      ],
+      "worked": [
+        "Para f(x)=x²−6x+5, o vértice ocorre em x=3 e y=−4. As raízes são 1 e 5."
+      ],
+      "warnings": [
+        "O vértice não é necessariamente uma raiz."
+      ],
+      "check": [
+        "Encontre o mínimo de x²−4x+7. Resposta: 3."
+      ]
+    }
+  },
+  {
+    "subject": "Matemática",
+    "title": "função exponencial",
+    "chapter": {
+      "theory": [
+        "Uma função exponencial f(x)=a^x tem base positiva diferente de 1. É crescente quando a>1 e decrescente quando 0<a<1. Seu domínio real é todo R e seus valores são positivos."
+      ],
+      "worked": [
+        "Uma população inicial de 200 que dobra a cada período é P(t)=200·2^t. Após três períodos há 1600 indivíduos."
+      ],
+      "warnings": [
+        "Crescimento exponencial não significa crescimento por incremento constante."
+      ],
+      "check": [
+        "Resolva 3^x=81. Resposta: 4."
+      ]
+    }
+  },
+  {
+    "subject": "Matemática",
+    "title": "logaritmos",
+    "chapter": {
+      "theory": [
+        "O logaritmo log_a(b) é o expoente ao qual a base a deve ser elevada para obter b. Exige a>0, a≠1 e b>0. O logaritmo de um produto é a soma dos logaritmos dos fatores positivos."
+      ],
+      "worked": [
+        "log₂(32)=5 porque 2⁵=32. Para log₂(8·4), somamos 3+2=5."
+      ],
+      "warnings": [
+        "O logaritmo de uma soma não é a soma dos logaritmos."
+      ],
+      "check": [
+        "Calcule log₃(1/9). Resposta: −2."
+      ]
+    }
+  },
+  {
+    "subject": "Matemática",
+    "title": "progressão aritmética",
+    "chapter": {
+      "theory": [
+        "Uma PA possui diferença constante r entre termos consecutivos. O termo geral é a_n=a_1+(n−1)r e a soma dos n primeiros termos é n(a_1+a_n)/2."
+      ],
+      "worked": [
+        "Na PA 4,7,10,..., o décimo termo é 31 e a soma dos dez primeiros é 175."
+      ],
+      "warnings": [
+        "O primeiro termo corresponde a n=1, não n=0."
+      ],
+      "check": [
+        "Determine o oitavo termo da PA 2,7,12,... Resposta: 37."
+      ]
+    }
+  },
+  {
+    "subject": "Matemática",
+    "title": "progressão geométrica",
+    "chapter": {
+      "theory": [
+        "Uma PG é definida pela multiplicação de cada termo por uma razão constante q. O termo geral é a_n=a_1 q^(n−1). Para q≠1, a soma finita é a_1(q^n−1)/(q−1)."
+      ],
+      "worked": [
+        "Na PG 3,6,12,..., o quinto termo é 48 e a soma dos cinco primeiros é 93."
+      ],
+      "warnings": [
+        "A razão é multiplicativa, não uma diferença."
+      ],
+      "check": [
+        "Calcule o sexto termo de 2,6,18,... Resposta: 486."
+      ]
+    }
+  },
+  {
+    "subject": "Matemática",
+    "title": "teorema de pitágoras",
+    "chapter": {
+      "theory": [
+        "Em um triângulo retângulo, a soma dos quadrados dos catetos é igual ao quadrado da hipotenusa. A hipotenusa fica oposta ao ângulo reto."
+      ],
+      "worked": [
+        "Com catetos de 9 e 12 cm, a hipotenusa mede √(81+144)=15 cm."
+      ],
+      "warnings": [
+        "Não aplique diretamente o teorema a triângulos sem ângulo reto."
+      ],
+      "check": [
+        "Uma hipotenusa de 13 cm e um cateto de 5 cm determinam outro cateto de 12 cm."
+      ]
+    }
+  },
+  {
+    "subject": "Matemática",
+    "title": "probabilidade",
+    "chapter": {
+      "theory": [
+        "Em um espaço amostral finito equiprovável, a probabilidade de um evento é a razão entre resultados favoráveis e possíveis. O complemento tem probabilidade 1−P(A)."
+      ],
+      "worked": [
+        "Em dois lançamentos independentes de moeda justa, a chance de pelo menos uma cara é 1−1/4=3/4."
+      ],
+      "warnings": [
+        "Não suponha equiprobabilidade sem justificar."
+      ],
+      "check": [
+        "Em um dado justo, qual a chance de obter número maior que 4? Resposta: 1/3."
+      ]
+    }
+  },
+  {
+    "subject": "Matemática",
+    "title": "média mediana e moda",
+    "chapter": {
+      "theory": [
+        "A média aritmética é a soma dos valores dividida pela quantidade. A mediana ocupa o centro dos dados ordenados, ou é a média dos dois centrais quando a quantidade é par. A moda é o valor de maior frequência."
+      ],
+      "worked": [
+        "Para 2,3,3,8,14, a média é 6, a mediana é 3 e a moda é 3."
+      ],
+      "warnings": [
+        "Ordene os dados antes de calcular a mediana."
+      ],
+      "check": [
+        "Para 1,4,7,12, determine a mediana. Resposta: 5,5."
+      ]
+    }
+  }
+]);
 function norm(s:string){return s.toLocaleLowerCase("pt-BR").normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim();}
 export function getDeepChapter(subject:string,topic:string,heading:string):DeepChapter|undefined{
  const key=norm(heading);
