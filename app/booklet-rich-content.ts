@@ -172,10 +172,31 @@ const cell:Record<string,DeepChapter>={
   check:["Explique a diferença entre armazenar informação genética e utilizar essa informação para produzir proteínas."]
  }
 };
+const fractions:Record<string,DeepChapter>={
+ "conceito de fração":{
+ theory:["Uma fração a/b, com b diferente de zero, representa o quociente de a por b. Quando descreve partes de um inteiro, o denominador indica em quantas partes iguais o inteiro foi dividido e o numerador indica quantas foram consideradas.","A mesma fração pode representar uma medida, uma divisão ou uma razão. Por exemplo, 3/4 de litro é uma medida, enquanto dividir três pizzas igualmente entre quatro pessoas produz três quartos de pizza para cada pessoa.","Frações maiores que um representam mais de uma unidade. A interpretação depende da unidade de referência, que deve permanecer constante durante a comparação."],
+ worked:["Divida duas barras iguais de chocolate em quatro partes cada. Cinco pedaços representam 5/4 de uma barra, isto é, uma barra inteira e mais um quarto.","Para verificar, divida 5 por 4: o quociente é 1,25, equivalente a uma unidade mais 0,25."],
+ warnings:["Partes de tamanhos diferentes não podem ser contadas como se fossem frações iguais do inteiro."],
+ check:["Represente 7/4 como número misto e explique qual é a unidade de referência."]
+ },
+ "frações equivalentes":{
+ theory:["Duas frações são equivalentes quando representam o mesmo número racional. Multiplicar ou dividir numerador e denominador pelo mesmo número não nulo preserva o quociente.","Para verificar a equivalência entre a/b e c/d, com denominadores não nulos, compare os produtos a x d e b x c. A igualdade desses produtos é condição necessária e suficiente.","A equivalência permite escrever frações com denominadores comuns, simplificar resultados e comparar medidas sem alterar seu valor."],
+ worked:["Compare 6/8 e 9/12. Os produtos cruzados são 6 x 12 = 72 e 8 x 9 = 72. Logo, são equivalentes.","Simplificando ambas, obtemos 3/4. Em uma reta numérica, ocupam exatamente o mesmo ponto."],
+ warnings:["Somar o mesmo número ao numerador e ao denominador geralmente altera a fração."],
+ check:["Verifique se 14/21 e 10/15 são equivalentes por dois métodos."]
+ },
+ "simplificação de frações":{
+ theory:["Simplificar uma fração significa encontrar uma representação equivalente com numerador e denominador menores em valor absoluto. Para isso, dividimos ambos por um divisor comum positivo maior que um.","Uma fração é irredutível quando o máximo divisor comum entre os valores absolutos de numerador e denominador é um. Podemos chegar a essa forma em etapas ou dividir diretamente pelo máximo divisor comum.","A simplificação não é arredondamento: o valor permanece exatamente igual. Em resultados de operações, a forma irredutível facilita a interpretação."],
+ worked:["Simplifique 42/56. O máximo divisor comum é 14. Dividindo os dois termos por 14, encontramos 3/4.","Verificação: 42 x 4 = 168 e 56 x 3 = 168. A igualdade confirma que não houve alteração de valor."],
+ warnings:["Nunca divida somente um dos termos. O denominador não pode ser zero."],
+ check:["Simplifique 84/126 e justifique por que o resultado é irredutível."]
+ }
+};
 function norm(s:string){return s.toLocaleLowerCase("pt-BR").normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim();}
 export function getDeepChapter(subject:string,topic:string,heading:string):DeepChapter|undefined{
  const key=norm(heading);
  if(norm(subject)==="matematica"&&norm(topic).includes("porcentagem"))return Object.entries(pct).find(([label])=>norm(label)===key)?.[1];
+ if(norm(subject)==="matematica"&&norm(topic)==="fracoes")return Object.entries(fractions).find(([label])=>norm(label)===key)?.[1];
  if(norm(subject)==="biologia"&&norm(topic).includes("celul"))return Object.entries(cell).find(([label])=>norm(label)===key)?.[1];
  return undefined;
 }
