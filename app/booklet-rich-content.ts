@@ -254,11 +254,44 @@ Object.assign(fractions,{
     ]
   }
 });
+const equations:Record<string,DeepChapter>={
+  "equação do primeiro grau": {
+    "theory": [
+      "Uma equação do primeiro grau em uma incógnita pode ser escrita como ax + b = 0, com a diferente de zero. Resolver significa encontrar o valor que torna a igualdade verdadeira.",
+      "Aplicar a mesma operação aos dois membros preserva a igualdade. Isolando x, obtemos x = −b/a."
+    ],
+    "worked": [
+      "Resolva 3x + 7 = 22. Subtraia 7 dos dois membros: 3x = 15. Divida por 3: x = 5. Confira: 3 × 5 + 7 = 22."
+    ],
+    "warnings": [
+      "Ao dividir uma igualdade, o divisor deve ser diferente de zero."
+    ],
+    "check": [
+      "Resolva 4x − 9 = 19. Resposta: x = 7."
+    ]
+  },
+  "equação do segundo grau": {
+    "theory": [
+      "Uma equação quadrática tem forma ax² + bx + c = 0, com a diferente de zero. O discriminante Δ = b² − 4ac determina a quantidade de raízes reais.",
+      "Quando Δ é positivo, existem duas raízes reais distintas; quando é zero, existe uma raiz real dupla. Se negativo, não existem raízes reais. A fórmula é x = (−b ± √Δ)/(2a)."
+    ],
+    "worked": [
+      "Para x² − 5x + 6 = 0, Δ = 25 − 24 = 1. As raízes são (5 + 1)/2 = 3 e (5 − 1)/2 = 2. A fatoração (x − 2)(x − 3) confirma ambas."
+    ],
+    "warnings": [
+      "Identifique os coeficientes com seus sinais e não esqueça o denominador 2a."
+    ],
+    "check": [
+      "Resolva x² − 9 = 0. Resposta: x = 3 ou x = −3."
+    ]
+  }
+};
 function norm(s:string){return s.toLocaleLowerCase("pt-BR").normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim();}
 export function getDeepChapter(subject:string,topic:string,heading:string):DeepChapter|undefined{
  const key=norm(heading);
  if(norm(subject)==="matematica"&&norm(topic).includes("porcentagem"))return Object.entries(pct).find(([label])=>norm(label)===key)?.[1];
  if(norm(subject)==="matematica"&&norm(topic)==="fracoes")return Object.entries(fractions).find(([label])=>norm(label)===key)?.[1];
+ if(norm(subject)==="matematica"&&norm(topic).includes("equac"))return Object.entries(equations).find(([label])=>norm(label)===key)?.[1];
  if(norm(subject)==="biologia"&&norm(topic).includes("celul"))return Object.entries(cell).find(([label])=>norm(label)===key)?.[1];
  return undefined;
 }
