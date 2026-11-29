@@ -196,7 +196,7 @@ export default function CreationCenter({tool,onNavigate,subjects,initialProfessi
  const singleBooklet=useMemo(()=>createOfflineBooklet({
   subject:customSubject.trim()||activeSubject,
   topic:customTopic.trim()||activeTopic,
-  limit:lessonLimit,lessons,format:bookletFormat,
+  limit:Math.min(lessonLimit,Math.max(1,lessons.length)),lessons,format:bookletFormat,
   professional:professionalMode?professional:undefined,
   sourceSubject:activeSubject,sourceTopic:activeTopic
  }),[customSubject,customTopic,activeSubject,activeTopic,lessonLimit,lessons,bookletFormat,professionalMode,professional]);
@@ -204,13 +204,15 @@ export default function CreationCenter({tool,onNavigate,subjects,initialProfessi
 
  const extraBookletChoices=professionalMode?professionalTracks.filter(t=>t.id!==professional.id).map(t=>({id:t.id,name:t.name})):sourceArea==="escolar"?topics.filter(t=>t.name!==resolvedTopic).map(t=>({id:t.name,name:t.name})):medTopics.filter(t=>t.id!==resolvedMedTopic).map(t=>({id:t.id,name:t.name}));
  const selectedBookletExtras=extraBookletChoices.filter(t=>bookletTopics.includes(t.id));
+ const explicitMedicalTopics=!professionalMode&&sourceArea!=="escolar"&&!resolvedMedTopic&&selectedBookletExtras.length>0;
+ const bookletTopicCount=selectedBookletExtras.length+(explicitMedicalTopics?0:1);
  const offlineMaterial=useMemo(()=>{
   if(tool!=="apostilas"||!selectedBookletExtras.length)return singleBooklet;
-  const parts=[{name:activeTopic,result:singleBooklet},...selectedBookletExtras.map(t=>{
+  const parts=[...(explicitMedicalTopics?[]:[{name:activeTopic,result:singleBooklet}]),...selectedBookletExtras.map(t=>{
    const track=professionalMode?getProfessionalTrack(t.id):undefined;
    const med=sourceArea!=="escolar"&&sourceArea!=="profissional"?getMedicalContent(sourceArea,resolvedMedChoice,t.id,entranceTopics):null;
    const items=track?.lessons??med?.lessons??allLessons(subject,t.id);
-   return {name:t.name,result:createOfflineBooklet({subject:track?.category??med?.subjectLabel??activeSubject,topic:track?.name??med?.label??t.name,limit:lessonLimit,lessons:items,format:bookletFormat,professional:track})};
+   return {name:t.name,result:createOfflineBooklet({subject:track?.category??med?.subjectLabel??activeSubject,topic:track?.name??med?.label??t.name,limit:Math.min(lessonLimit,Math.max(1,items.length)),lessons:items,format:bookletFormat,professional:track})};
   })];
   const requested=parts.reduce((n,p)=>n+p.result.requested,0),reviewed=parts.reduce((n,p)=>n+p.result.reviewed,0);
   const missing=parts.flatMap(p=>p.result.document?[]:[p.name+": "+p.result.reason,...p.result.missing.map(m=>p.name+" — "+m)]);
@@ -219,7 +221,7 @@ export default function CreationCenter({tool,onNavigate,subjects,initialProfessi
   const sections:PdfSection[]=parts.flatMap(p=>[{heading:p.name,kind:"chapter" as const,pageBreakBefore:true,paragraphs:["Bloco de estudo: "+p.name]},...p.result.document!.sections.map(sec=>({...sec,heading:sec.kind==="chapter"&&/^\d{2,}\s{2}/.test(sec.heading)?String(++chapter).padStart(2,"0")+"  "+sec.heading.replace(/^\d{2,}\s{2}/,""):sec.heading}))]);
   const document:PdfDocumentRequest={title:"Apostila de estudos — "+activeSubject,subtitle:parts.map(p=>p.name).join(" · "),fileName:"eduverso-apostila-"+fileSafe(activeSubject)+"-multitemas.pdf",coverPage:true,sections,note:"Material editorial organizado por assunto. Confira as referências e a precisão pedagógica antes de distribuir."};
   return {document,requested,reviewed,missing:[],reason:"Cobertura estrutural verificada para todos os assuntos."};
- },[tool,singleBooklet,selectedBookletExtras,professionalMode,sourceArea,resolvedMedChoice,entranceTopics,subject,activeSubject,activeTopic,lessonLimit,bookletFormat]);
+ },[tool,singleBooklet,selectedBookletExtras,explicitMedicalTopics,professionalMode,sourceArea,resolvedMedChoice,entranceTopics,subject,activeSubject,activeTopic,lessonLimit,bookletFormat]);
  function switchSubject(next:string){setBookletTopics([]);setVersionDrafts({});setEdits({});setExtraTopics([]);setExcluded([]);setSubject(next);setTopic(choices.find(s=>s.name===next)?.topics[0]?.name||"");setCustomSubject("");setCustomTopic("");setSeed(0);setNotice("");}
  function switchArea(next:"escolar"|"profissional"|MedicalTrack){setBookletTopics([]);setVersionDrafts({});setEdits({});setExtraTopics([]);setExcluded([]);setLevel("all");setSourceArea(next);setCustomSubject("");setCustomTopic("");setMedChoice(next==="vestibular"?"biologia":next==="atlas"?"esqueleto":"geral");setMedTopic("");setSeed(0);setNotice("");}
  function switchMedicineChoice(next:string){setBookletTopics([]);setVersionDrafts({});setExcluded([]);setEdits({});setMedChoice(next);setCustomSubject("");setCustomTopic("");setMedTopic("");setSeed(0);setNotice("");}
@@ -371,7 +373,7 @@ export default function CreationCenter({tool,onNavigate,subjects,initialProfessi
       <><label>Quantidade de capítulos {selectedBookletExtras.length?"por assunto":"solicitados"}<select value={lessonLimit} onChange={e=>{setLessonLimit(Number(e.target.value));setNotice("");}}>{Array.from(new Set([lessonLimit,...Array.from({length:Math.min(20,lessons.length)},(_,i)=>i+1)])).sort((a,b)=>a-b).map(n=><option key={n} value={n}>{n} {n===1?"capítulo":"capítulos"}{n>lessons.length?" (acima do disponível)":""}</option>)}</select></label>
       <div className={styles.hint}>{lessons.length} capítulos no assunto selecionado. A quantidade de páginas depende do conteúdo disponível.</div></>}
    </div>
-   {tool==="apostilas"&&extraBookletChoices.length>0&&<details className={styles.examDetails}><summary>Adicionar outros {professionalMode?"cursos":"assuntos"} ({selectedBookletExtras.length+1} no total)</summary><p className={styles.hint}>Cada assunto terá a quantidade de capítulos solicitada, sujeita à validação do acervo.</p>{extraBookletChoices.map(t=><label key={t.id} style={{display:"flex",alignItems:"center",gap:10,padding:"10px 0"}}><input type="checkbox" style={{width:20,height:20,minHeight:20,flexShrink:0,accentColor:"#a78bfa"}} checked={bookletTopics.includes(t.id)} onChange={e=>setBookletTopics(v=>e.target.checked?[...v,t.id]:v.filter(id=>id!==t.id))}/>{t.name}</label>)}</details>}
+   {tool==="apostilas"&&extraBookletChoices.length>0&&<details className={styles.examDetails}><summary>Adicionar outros {professionalMode?"cursos":"assuntos"} ({bookletTopicCount} no total)</summary><p className={styles.hint}>A quantidade selecionada é o máximo por assunto. Temas com menos capítulos usam apenas o acervo disponível, sujeito à validação. Ao marcar temas específicos de Medicina, a opção Todos os assuntos deixa de ser incluída.</p>{extraBookletChoices.map(t=><label key={t.id} style={{display:"flex",alignItems:"center",gap:10,padding:"10px 0"}}><input type="checkbox" style={{width:20,height:20,minHeight:20,flexShrink:0,accentColor:"#a78bfa"}} checked={bookletTopics.includes(t.id)} onChange={e=>setBookletTopics(v=>e.target.checked?[...v,t.id]:v.filter(id=>id!==t.id))}/>{t.name}</label>)}</details>}
    {tool==="apostilas"&&<details className={styles.examDetails}><summary>Assunto personalizado (avançado)</summary><div className={styles.formGrid}>
      <label>Outra disciplina (opcional)<input value={customSubject} onChange={e=>{setCustomSubject(e.target.value);setNotice("");}} placeholder="Ex.: Filosofia, Sociologia, Engenharia" maxLength={90}/></label>
      <label>Outro assunto (opcional)<input value={customTopic} onChange={e=>{setCustomTopic(e.target.value);setNotice("");}} placeholder="Ex.: Biomas e vegetação" maxLength={110}/></label>
