@@ -72,9 +72,9 @@ export default function PremiumAtlasClient({mode="home",systemId="esqueletico"}:
  const selectedSystem=atlasAreas.find(a=>a.id===systemId)??atlasAreas[0];
  const selectedPoint=skullLandmarks.find(p=>p.id===active)||null;
  const changeView=(next:View)=>{setView(next);setActive(null);setQuiz(null)};
- return <main className={styles.root}>
+ return <div className={styles.root}>
   <div className={styles.wrap}>
-   <header className={styles.header}><Link href={mode==="home"?"/plataforma":mode==="lab"?"/atlas-premium/sistema/esqueletico":"/atlas-premium"} className={styles.back}>← {mode==="home"?"Voltar ao Eduverso":mode==="lab"?"Sistema Esquelético":"Todos os sistemas"}</Link><div className={styles.brand}>✦ EDUVERSO <span>ATLAS PREMIUM</span></div><span className={styles.status}>{gate.hasAccess?"Acesso liberado":"Complemento exclusivo"}</span></header>
+   {mode!=="home"&&<div className={styles.returnLink}><Link href={mode==="lab"?"/atlas-premium/sistema/esqueletico":"/atlas-premium"}>← {mode==="lab"?"Sistema Esquelético":"Todos os sistemas"}</Link></div>}
 
    {mode==="home"&&<>
     <section className={styles.hero+" "+styles.catalogHero}><div className={styles.heroCopy}><span className={styles.eyebrow}>ATLAS PREMIUM</span><h1>Anatomia em <em>cada detalhe.</em></h1><p>Explore estruturas, imagens interativas e desafios anatômicos.</p><a className={styles.primary} href="#catalog-title">Explorar sistemas <span aria-hidden="true">↓</span></a></div><div className={styles.heroPortrait} aria-hidden="true"><img src="/atlas-premium/nervoso/cerebro/lateral.png" alt="" width={1056} height={1408} decoding="async"/><span>ANATOMIA INTERATIVA</span></div><div className={styles.heroStats}><div><strong>{atlasAreas.length}</strong><small>Sistemas</small></div><div><strong>{atlasAreas.reduce((total,item)=>total+item.topics.length,0)}</strong><small>Áreas de estudo</small></div><div><strong>{16+Object.keys(nervosoLabs).length+Object.keys(cardiovascularLabs).length}</strong><small>Laboratórios disponíveis</small></div></div></section>
@@ -119,5 +119,5 @@ export default function PremiumAtlasClient({mode="home",systemId="esqueletico"}:
 
    <footer className={styles.footer}>Atlas Premium Eduverso · <Link href="/plataforma">Voltar ao Eduverso</Link></footer>
   </div>
- </main>;
+ </div>;
 }
