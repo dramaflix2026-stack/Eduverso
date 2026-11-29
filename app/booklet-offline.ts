@@ -127,7 +127,7 @@ const climatePractice:Practice[]=[
   answer:"Leia os eixos e unidades, o período de observação e a distribuição da precipitação pelos doze meses, identificando meses mais secos e chuvosos."}
 ];
 function curatedBooklet(args:{
- topic:string;limit:number;format:BookletFormat;chapters:ReviewedChapter[];
+ topic:string;limit:number;format:BookletFormat;chapters:ReviewedChapter[];subject?:string;
  practice:Practice[];file:string;sourceLines:string[];
 }):OfflineBookletResult{
  const requested=args.limit,available=args.chapters.length;
@@ -159,12 +159,14 @@ function curatedBooklet(args:{
  sections.push({heading:"Fontes para estudo e verificação",kind:"standard",paragraphs:args.sourceLines});
  return {document:{
   title:"Apostila editorial — "+args.topic,
-  subtitle:"Geografia · "+chapters.length+" capítulos · "+(args.format==="teoria"?"Somente teoria":"Teoria e atividades")+" · Sem IA",
+  subtitle:(args.subject||"Geografia")+" · "+chapters.length+" capítulos · "+(args.format==="teoria"?"Somente teoria":"Teoria e atividades")+" · Sem IA",
   fileName:args.file.replace(".pdf",args.format==="teoria"?"-teoria.pdf":"-atividades.pdf"),
   coverPage:true,sections,
   note:"Material didático do acervo Eduverso. Diagramas esquemáticos, sem escala ou dados medidos. Confira fontes e precisão antes do uso em sala."
  },reviewed:chapters.length,requested,missing:[],reason:"Acervo editorial disponível para a quantidade selecionada."};
 }
+
+const percentageSupplement:Record<string,string[]> = {"Conceito de porcentagem":["Porcentagem expressa uma razão com denominador 100. Assim, 18% significa 18 de cada 100 unidades. A base de comparação precisa ser identificada antes de calcular.","Em uma turma de 40 alunos, 25% correspondem a 40 × 25/100 = 10 alunos. A mesma taxa em uma turma de 80 corresponde a 20 alunos. A taxa permanece igual, mas a quantidade muda.","Não confunda porcentagem com quantidade absoluta. Uma diferença entre 20% e 30% equivale a 10 pontos percentuais; relativamente à taxa inicial, o aumento é de 50%."],"Porcentagem e frações":["Para converter uma porcentagem em fração, escreva a taxa sobre 100 e simplifique dividindo numerador e denominador pelo mesmo divisor não nulo.","Exemplo resolvido: 75% = 75/100 = 3/4. No sentido inverso, 3/8 = 0,375 = 37,5%. Em uma caixa com 32 peças, 3/8 correspondem a 12 peças.","Frações equivalentes representam a mesma proporção. Uma fração imprópria também pode representar uma porcentagem superior a 100%: 5/4 = 125%."],"Porcentagem e decimais":["Para transformar uma taxa percentual em decimal, divida por 100. Para transformar um decimal em porcentagem, multiplique por 100 e acrescente o símbolo percentual.","Exemplo resolvido: 8% = 0,08; 0,8 = 80%; 0,008 = 0,8%. Para calcular 8% de R$ 250, multiplique 250 por 0,08, obtendo R$ 20.","A posição da vírgula é essencial. Usar 0,8 em vez de 0,08 produz um resultado dez vezes maior. Verifique a ordem de grandeza antes de concluir."],"Cálculo de porcentagens":["O valor correspondente a uma taxa p% de uma base B é B × p/100. Para aumentos, use o fator 1 + p/100; para descontos, 1 − p/100.","Exemplo resolvido: um produto de R$ 200 com desconto de 15% custa 200 × 0,85 = R$ 170. Se depois houver aumento de 15%, o novo preço será 170 × 1,15 = R$ 195,50.","Taxas sucessivas não devem ser simplesmente somadas quando a base muda. Multiplique os fatores para obter a variação acumulada."],"Descobrir a taxa percentual":["Quando a parte e o total são conhecidos, a taxa percentual é calculada por 100 × parte/total, desde que o total seja diferente de zero.","Exemplo resolvido: 18 acertos em 24 questões correspondem a 100 × 18/24 = 75%. Se um preço passa de R$ 80 para R$ 100, a variação é 100 × (100 − 80)/80 = 25%.","A base da variação é o valor inicial. Uma redução de R$ 100 para R$ 80 equivale a 20%, embora a diferença absoluta seja a mesma do exemplo anterior."]};
 /** Sem API: seleciona somente capítulos existentes, sem inventar para preencher o número solicitado. */
 export function createOfflineBooklet(args:{
  subject:string;topic:string;limit:number;lessons:LessonSource[];format:BookletFormat;
@@ -216,7 +218,7 @@ export function createOfflineBooklet(args:{
    reason:"Este assunto possui "+all.length+" tópicos de referência, mas você solicitou "+limit+
     ". Não criaremos capítulos artificiais nem repetidos."};
  }
- const lessons=all.slice(0,limit);
+ const lessons=all.slice(0,limit).map(lesson=>{if(subject!=="matematica"||topic!=="porcentagem")return lesson;const extra=percentageSupplement[lesson.title];if(!extra)return lesson;return {...lesson,body:[lesson.body, ...extra].filter(Boolean).join("\n\n")};});
  const doc=args.professional?makeProfessionalBooklet(args.professional,limit,args.format):
   makeBooklet(args.subject,args.topic,limit,lessons,args.format);
  if(!doc)return {document:null,reviewed:0,requested:limit,missing:lessons.map(l=>l.title),
