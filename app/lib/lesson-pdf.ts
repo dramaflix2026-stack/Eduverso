@@ -159,7 +159,7 @@ export async function downloadStudyPdf(request:PdfDocumentRequest):Promise<void>
   const headingSize=kind==="chapter"?20:plainQuestion?11.5:13.4;
   const headingLines=wrap(section.heading,headingSize,bold,contentWidth);
   const lineH=bodySize+5.7;
-  const pAfter=plainQuestion?2:kind==="question"?6:9;
+  const pAfter=plainQuestion?7:kind==="question"?6:9;
   const textHeight=section.paragraphs.reduce((sum,p)=>sum+wrap(p,bodySize,font,contentWidth).length*lineH+pAfter,0);
   const headingHeight=headingLines.length*(kind==="chapter"?27:22);
   const totalHeight=headingHeight+textHeight+(kind==="chapter"?53:isPanel?35:25);
