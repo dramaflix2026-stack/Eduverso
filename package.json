@@ -7,8 +7,9 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint .",
-    "prebuild": "node scripts/test-apostilas-offline.cjs && npm run test:seo",
-    "test:seo": "node scripts/test-seo-tools.cjs"
+    "prebuild": "node scripts/test-apostilas-offline.cjs && npm run test:seo && npm run test:exercises",
+    "test:seo": "node scripts/test-seo-tools.cjs",
+    "test:exercises": "node scripts/test-exercise-bank.cjs"
   },
   "dependencies": {
     "next": "^16.1.6",
