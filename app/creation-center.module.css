@@ -116,3 +116,22 @@
 .examDetails{width:100%;box-sizing:border-box}
 .root[data-exam="true"] .hint{font-size:12px;line-height:1.5}
 @media(max-width:600px){.root[data-exam="true"] .hero,.root[data-exam="true"] .panel{padding:16px}.root[data-exam="true"] .panel{gap:14px}.root[data-exam="true"] .eyebrow{font-size:10px;letter-spacing:1px}.root[data-exam="true"] .formGrid{gap:9px}}
+
+.examPreview{display:grid;gap:12px;min-width:0}
+.examPreviewHeader{display:flex;align-items:baseline;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.examPreviewHeader strong{font-size:18px;color:#f5edff}
+.examPreviewHeader small{font-size:12px;color:#b8a7d0}
+.examQuestionList{list-style:none;padding:0;margin:0;display:grid;gap:12px;min-width:0}
+.examQuestion{display:grid;gap:12px;min-width:0;padding:16px;background:#211b30;border:1px solid #514263;border-radius:14px}
+.examQuestionHeader{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.examQuestionHeader>span{font-size:11px;font-weight:800;letter-spacing:.08em;color:#bca1f5}
+.examReplace{background:transparent;border:1px solid #65517d;border-radius:8px;color:#d8c4ff;font:inherit;font-size:12px;font-weight:650;padding:8px 10px;min-height:40px;cursor:pointer}
+.examPrompt{font-size:15px;line-height:1.55;font-weight:650;color:#f5efff;margin:0;white-space:pre-wrap;overflow-wrap:anywhere}
+.examOptions{display:grid;gap:6px}
+.examOptions>div{display:flex;align-items:flex-start;gap:10px;padding:8px 10px;border-radius:8px;background:#292238;min-width:0}
+.examOptions>div>span{flex:none;width:24px;height:24px;display:grid;place-items:center;border:1px solid #66537e;border-radius:6px;font-size:12px;color:#d4bfff}
+.examOptions p{margin:2px 0 0;font-size:14px;line-height:1.5;overflow-wrap:anywhere;min-width:0}
+.root[data-exam="true"] .examEdit{padding:0;border:0;background:transparent}
+.root[data-exam="true"] .examEdit summary{font-size:12px;color:#bda4f3;padding:8px 0}
+.examEdit textarea{display:block;width:100%;box-sizing:border-box;min-height:100px;resize:vertical;padding:12px;background:#171326;color:#f8f4ff;border:1px solid #8063a7;border-radius:10px;font:inherit;font-size:16px;line-height:1.5}
+@media(max-width:600px){.examQuestion{padding:12px;gap:10px}.examQuestionList{gap:10px}}
