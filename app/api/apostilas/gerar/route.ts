@@ -16,7 +16,7 @@ export async function GET(){
 type ContentPage={heading:string;paragraphs:string[]};
 type Activity={question:string;answer:string};
 type Draft={pages:ContentPage[];activities:Activity[]};
-const LENGTHS=new Set([3,5,8,10]);
+const LENGTHS=new Set(Array.from({length:10},(_,i)=>i+1));
 const uniqueWords=(value:string)=>value.trim().split(/\s+/).filter(Boolean).length;
 const clean=(value:string,max=8000)=>value.replace(/[\x00-\x08\x0B\x0C\x0E-\x1F]/g," ").trim().slice(0,max);
 const fileSafe=(value:string)=>value.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"").slice(0,54)||"estudos";
@@ -124,27 +124,32 @@ export async function POST(request:NextRequest){
    "Formato: "+format
   ].join("\n");
   const controller=new AbortController();
-  const timer=setTimeout(()=>controller.abort(),100000);
-  let response:Response;
+  const timer=setTimeout(()=>controller.abort(),110000);
+  let draft:Draft|undefined;
+  let correction="";
   try{
+  for(let attempt=0;attempt<2;attempt++){
+   let response:Response;
    response=await fetch("https://api.openai.com/v1/chat/completions",{
     method:"POST",signal:controller.signal,
     headers:{"Authorization":"Bearer "+process.env.EDUVERSO_AI_API_KEY,"Content-Type":"application/json"},
     body:JSON.stringify({
      model:process.env.EDUVERSO_AI_MODEL||"gpt-4.1-mini",
-     messages:[{role:"system",content:instructions},{role:"user",content:prompt}],
+     messages:[{role:"system",content:instructions},{role:"user",content:prompt+correction}],
      response_format:{type:"json_schema",json_schema:{name:"eduverso_apostila",strict:true,schema:responseSchema}},
      max_completion_tokens:Math.min(15000,pageCount*1000+1300)
     }),
     cache:"no-store"
    });
-  }finally{clearTimeout(timer);}
   if(!response.ok)throw new Error(response.status===429?"O serviço de IA está com o limite de uso atingido.":"O serviço de IA não respondeu corretamente.");
   const result=await response.json() as {choices?:Array<{message?:{content?:string;refusal?:string}}>};
   if(result.choices?.[0]?.message?.refusal)throw new Error("O serviço não conseguiu redigir este conteúdo.");
   let raw:unknown;
   try{raw=JSON.parse(result.choices?.[0]?.message?.content||"");}catch{throw new Error("O serviço de IA retornou dados incompletos.");}
-  const draft=validDraft(raw,pageCount,format);
+  try{draft=validDraft(raw,pageCount,format);break;}catch(error){correction="\nA tentativa anterior falhou na validação: "+(error instanceof Error?error.message:"estrutura inválida")+". Reescreva integralmente respeitando todas as contagens de palavras, títulos distintos e exemplos. Cada parágrafo deve ter 55 a 85 palavras; use exatamente quatro parágrafos de 70 a 80 palavras por capítulo.";if(attempt===1)throw error;}
+  }
+  }finally{clearTimeout(timer);}
+  if(!draft)throw new Error("Não foi possível validar o conteúdo.");
   const sections:PdfSection[]=draft.pages.map((item,i)=>({
    heading:String(i+1).padStart(2,"0")+"  "+clean(item.heading,110),
    kind:"chapter",pageBreakBefore:i>0,paragraphs:item.paragraphs.map(p=>clean(p,1900))
