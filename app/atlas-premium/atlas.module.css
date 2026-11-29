@@ -141,3 +141,11 @@ a.topicCard:hover{transform:translateY(-3px);border-color:#b18aff}
 }
 @media(max-width:350px){.catalogHero{grid-template-columns:minmax(0,1fr) minmax(0,.58fr)}.compactLock .price{font-size:12px}.card strong{font-size:12px}}
 @media(prefers-reduced-motion:reduce){.card,.topicCard{transition:none}.card:hover,a.topicCard:hover{transform:none}}
+
+/* System artwork: consistent composition while retaining the existing responsive catalogue. */
+.cards .cardTop{position:relative;overflow:hidden;align-items:center;margin-bottom:5px;border-radius:12px;background:radial-gradient(ellipse at 50% 48%,#62409942,transparent 72%);}
+.cardIllustration{display:grid;place-items:center;width:100%;height:clamp(120px,13vw,172px);overflow:hidden;}
+.cardIllustration img{display:block;width:100%;height:100%;object-fit:contain;object-position:center;filter:drop-shadow(0 5px 10px #09051370);}
+.cards .cardArrow{position:absolute;right:5px;top:5px;z-index:1;color:#d0b4ff;}
+.cards .card strong{overflow-wrap:anywhere;}
+@media(max-width:640px){.cardIllustration{height:clamp(94px,28vw,142px)}.cards .cardTop{margin-bottom:4px;border-radius:9px}.cards .cardArrow{right:2px;top:2px}}

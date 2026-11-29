@@ -7,6 +7,23 @@ import {muscularLabs} from "./muscular-data";
 import {nervosoLabs} from "./nervoso-data";
 import AtlasIcon from "./atlas-icon";
 
+
+const systemIllustrations:Record<string,string>={
+  "esqueletico": "/atlas-premium/sistemas/file_00000000612c820e92eb83856f80db99.webp",
+  "muscular": "/atlas-premium/sistemas/file_00000000e784820ea3917caa54194331.webp",
+  "nervoso": "/atlas-premium/sistemas/file_000000004838820ea9bccca0f9e8a4c3.webp",
+  "cardiovascular": "/atlas-premium/sistemas/file_00000000bb44820eb24080b0c10bf5e6.webp",
+  "respiratorio": "/atlas-premium/sistemas/file_00000000ca84820e95986e857b4eab82.webp",
+  "digestorio": "/atlas-premium/sistemas/file_000000005108820e8adb7b4db56dc2ae.webp",
+  "urinario": "/atlas-premium/sistemas/file_00000000db20820eba0355fc066effe9.webp",
+  "endocrino": "/atlas-premium/sistemas/file_00000000c4a0820e9063a05a0cde5500.webp",
+  "linfatico": "/atlas-premium/sistemas/file_00000000631c820e95410f0d1a6cb52f.webp",
+  "reprodutor": "/atlas-premium/sistemas/file_0000000054b4820eaef4e61e56ce8f41.webp",
+  "tegumentar": "/atlas-premium/sistemas/file_000000007de4820ea67d46bdb7c3b204.webp",
+  "sentidos": "/atlas-premium/sistemas/file_000000000c48820e9b9ac7ac08e08c88.webp"
+};
+function SystemIllustration({id}:{id:string}){const [failed,setFailed]=useState(false);return <span className={styles.cardIllustration} aria-hidden="true">{systemIllustrations[id]&&!failed?<img src={systemIllustrations[id]} alt="" width={512} height={512} loading="lazy" decoding="async" onError={()=>setFailed(true)}/>:<span className={styles.cardIcon}><AtlasIcon id={id}/></span>}</span>}
+
 type Gate={authenticated:boolean;hasAccess:boolean;status:"guest"|"locked"|"active"|"unavailable"};
 type View=typeof atlasViews[number]["id"];
 function SkullDiagram({view,select,active,unlocked}:{view:View;select:(id:string)=>void;active:string|null;unlocked:boolean}){
@@ -63,7 +80,7 @@ export default function PremiumAtlasClient({mode="home",systemId="esqueletico"}:
     {!gate.hasAccess&&<div className={styles.lockbar+" "+styles.compactLock}><span className={styles.lockIcon}><AtlasIcon id="lock"/></span><div><strong>{gate.authenticated?"Atlas Premium não adquirido":"Conheça o Atlas Premium"}</strong><p>Explore a demonstração. Acesso completo mediante liberação do complemento.</p></div><span className={styles.price}>R$ 29,90</span></div>}
     <section className={styles.catalog} aria-labelledby="catalog-title">
      <div className={styles.sectionHead}><div><span className={styles.eyebrow}>CATÁLOGO ANATÔMICO</span><h2 id="catalog-title">Escolha um sistema</h2></div><label className={styles.searchField}><AtlasIcon id="search"/><input value={query} onChange={e=>setQuery(e.target.value)} placeholder="Buscar sistema ou estrutura" aria-label="Buscar sistema ou estrutura"/></label></div>
-     <div className={styles.cards}>{filtered.map(item=><Link href={"/atlas-premium/sistema/"+item.id} key={item.id} className={styles.card}><span className={styles.cardTop}><span className={styles.cardIcon}><AtlasIcon id={item.id}/></span><span className={styles.cardArrow} aria-hidden="true">↗</span></span><strong>{item.name}</strong><small>{item.description}</small><span className={styles.cardBottom}><span>{item.id==="nervoso"?Object.keys(nervosoLabs).length+"/"+item.topics.length:item.topics.length} {item.id==="nervoso"?"laboratórios":"subitens"}</span><span className={item.available?styles.availableDot:styles.pendingDot}>{item.available?"Disponível":"Em preparação"}</span></span></Link>)}</div>
+     <div className={styles.cards}>{filtered.map(item=><Link href={"/atlas-premium/sistema/"+item.id} key={item.id} className={styles.card}><span className={styles.cardTop}><SystemIllustration id={item.id}/><span className={styles.cardArrow} aria-hidden="true">↗</span></span><strong>{item.name}</strong><small>{item.description}</small><span className={styles.cardBottom}><span>{item.id==="nervoso"?Object.keys(nervosoLabs).length+"/"+item.topics.length:item.topics.length} {item.id==="nervoso"?"laboratórios":"subitens"}</span><span className={item.available?styles.availableDot:styles.pendingDot}>{item.available?"Disponível":"Em preparação"}</span></span></Link>)}</div>
      {filtered.length===0&&<p className={styles.empty}>Nenhum sistema encontrado. Tente outra palavra.</p>}
     </section>
    </>}
