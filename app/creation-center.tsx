@@ -91,6 +91,30 @@ function makeExam(subject:string,topic:string,items:ExerciseItem[],onlyAnswerKey
   note:"Questões e explicações organizadas a partir do acervo Eduverso. Antes da aplicação, revise enunciados, alternativas, resoluções e adequação à turma. Não se trata de uma avaliação oficial."
  };
 }
+
+// Minimal OOXML package using uncompressed ZIP entries, no external dependency.
+function downloadExamWord(pdf:PdfDocumentRequest){
+ const enc=new TextEncoder();
+ const esc=(v:string)=>v.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&apos;"}[c]||c));
+ const para=(v:string,bold=false)=>'<w:p><w:r>'+(bold?'<w:rPr><w:b/></w:rPr>':'')+'<w:t xml:space="preserve">'+esc(v)+'</w:t></w:r></w:p>';
+ const files:Record<string,string>={
+ "[Content_Types].xml":'<?xml version="1.0"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Override PartName="/word/document.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml"/></Types>',
+ "_rels/.rels":'<?xml version="1.0"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="word/document.xml"/></Relationships>',
+ "word/document.xml":'<?xml version="1.0" encoding="UTF-8"?><w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><w:body>'+para(pdf.title,true)+para(pdf.subtitle||"")+para("Aluno(a): __________________________  Data: __________")+pdf.sections.map(sec=>(sec.pageBreakBefore?'<w:p><w:r><w:br w:type="page"/></w:r></w:p>':'')+para(sec.heading,true)+sec.paragraphs.map(p=>para(p)).join("")).join("")+'<w:sectPr><w:pgSz w:w="11906" w:h="16838"/><w:pgMar w:top="1134" w:right="1134" w:bottom="1134" w:left="1134"/></w:sectPr></w:body></w:document>'
+ };
+ const chunks:Uint8Array<ArrayBuffer>[]=[];const central:Uint8Array<ArrayBuffer>[]=[];let offset=0,centralSize=0;
+ for(const [name,value] of Object.entries(files)){
+ const n=enc.encode(name),d=enc.encode(value);let crc=0xffffffff;
+ for(const b of d){crc^=b;for(let k=0;k<8;k++)crc=(crc>>>1)^((crc&1)?0xedb88320:0);}crc=(crc^0xffffffff)>>>0;
+ const h=new Uint8Array(30+n.length),v=new DataView(h.buffer);
+ v.setUint32(0,0x04034b50,true);v.setUint16(4,20,true);v.setUint32(14,crc,true);v.setUint32(18,d.length,true);v.setUint32(22,d.length,true);v.setUint16(26,n.length,true);h.set(n,30);
+ const c=new Uint8Array(46+n.length),w=new DataView(c.buffer);w.setUint32(0,0x02014b50,true);w.setUint16(4,20,true);w.setUint16(6,20,true);w.setUint32(16,crc,true);w.setUint32(20,d.length,true);w.setUint32(24,d.length,true);w.setUint16(28,n.length,true);w.setUint32(42,offset,true);c.set(n,46);
+ chunks.push(h,d);central.push(c);offset+=h.length+d.length;centralSize+=c.length;
+ }
+ const end=new Uint8Array(22),e=new DataView(end.buffer);e.setUint32(0,0x06054b50,true);e.setUint16(8,central.length,true);e.setUint16(10,central.length,true);e.setUint32(12,centralSize,true);e.setUint32(16,offset,true);
+ const url=URL.createObjectURL(new Blob([...chunks,...central,end],{type:"application/vnd.openxmlformats-officedocument.wordprocessingml.document"}));const a=document.createElement("a");a.href=url;a.download=pdf.fileName.replace(/\.pdf$/i,".docx");a.click();setTimeout(()=>URL.revokeObjectURL(url),30000);
+}
+
 function readSaved():SavedMaterial[]{
  try{const raw=JSON.parse(localStorage.getItem(STORAGE)||"[]");return Array.isArray(raw)?raw.filter(x=>x&&typeof x.id==="string"&&typeof x.title==="string"&&x.pdf&&Array.isArray(x.pdf.sections)).slice(0,12):[];}catch{return [];}
 }
@@ -339,6 +363,8 @@ export default function CreationCenter({tool,onNavigate,subjects,initialProfessi
    {tool==="provas"&&<button type="button" className={styles.secondary} onClick={()=>{setSeed(v=>v+37);setExcluded([]);setEdits({});setNotice("");}}>↻ Sortear outra versão</button>}
    <div className={styles.actions}>
     {tool==="provas"?<>
+      <button type="button" disabled={busy||!exam.length} className={styles.secondary} onClick={()=>downloadExamWord(makeExam(activeSubject,activeTopic+" — Versão "+version,exam,false,true,school,teacher,className,totalPoints,examFormat))}>↓ Baixar prova editável (Word)</button>
+      <button type="button" disabled={busy||!exam.length} className={styles.secondary} onClick={()=>downloadExamWord(makeExam(activeSubject,activeTopic+" — Versão "+version,exam,true,false,school,teacher,className,totalPoints,examFormat))}>↓ Baixar gabarito editável (Word)</button>
       <button disabled={busy||!exam.length} className={styles.primary} onClick={()=>create(makeExam(activeSubject,activeTopic+" — Versão "+version,exam,false,true,school,teacher,className,totalPoints,examFormat),"Prova sem gabarito")}>↓ Baixar somente a prova (PDF)</button>
       <button disabled={busy||!exam.length} className={styles.secondary} onClick={()=>create(makeExam(activeSubject,activeTopic+" — Versão "+version,exam,false,false,school,teacher,className,totalPoints,examFormat),"Prova")}>↓ Baixar prova + gabarito comentado (PDF)</button>
       <button disabled={busy||!exam.length} className={styles.secondary} onClick={()=>create(makeExam(activeSubject,activeTopic+" — Versão "+version,exam,true,false,school,teacher,className,totalPoints,examFormat),"Gabarito")}>↓ Baixar somente o gabarito (PDF)</button>
