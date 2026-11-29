@@ -54,6 +54,19 @@ function calculatedMath(topic:string,n:number,seed:number):ExerciseItem|null{
  if(topic==="Estatística"){const x=a*3,y=b*3,z=c*3;const ans=(x+y+z)/3;return numberQuestion(`Qual é a média aritmética de ${x}, ${y} e ${z}?`,ans,ans+3,ans-3,`Some os valores e divida por 3: (${x} + ${y} + ${z})/3 = ${ans}.`);}
  return null;
 }
+function calculatedScience(subject:string,topic:string,n:number,seed:number):ExerciseItem|null{
+ const a=2+(n*7+seed)%39,b=2+(n*11+seed)%23;
+ if(subject==="Física"&&topic==="Mecânica"){
+ const distance=a*b;return numberQuestion(`Um móvel percorre ${distance} metros em ${b} segundos. Qual é sua velocidade média em m/s?`,a,distance,b,`Velocidade média escalar = distância percorrida / tempo = ${distance}/${b} = ${a} m/s.`);
+ }
+ if(subject==="Química"&&/estequiometria/i.test(topic)){
+ const mol=a, mass=18*mol;return numberQuestion(`Considerando a massa molar da água igual a 18 g/mol, qual é a massa em gramas de ${mol} mol de água?`,mass,mol,mass+18,`Massa = quantidade de matéria × massa molar = ${mol} × 18 = ${mass} g.`);
+ }
+ if(subject==="Biologia"&&topic==="Genética"){
+ const offspring=4*a;return numberQuestion(`Em um cruzamento Aa × Aa, com segregação mendeliana, quantos indivíduos aa são esperados estatisticamente entre ${offspring} descendentes?`,a,2*a,3*a,`A proporção esperada de aa é 1/4. Assim, ${offspring}/4 = ${a}. Trata-se de uma expectativa, não de uma garantia.`);
+ }
+ return null;
+}
 export function buildExercises(lessons:LessonSource[],requested:number,seed:number,focusIndices?:number[],subject?:string,topic?:string):ExerciseItem[]{
  if(!lessons.length)return [];
  const all=lessons.map((_,i)=>i),selected=focusIndices?.length?focusIndices.filter(i=>i>=0&&i<lessons.length):all;
@@ -71,9 +84,9 @@ export function buildExercises(lessons:LessonSource[],requested:number,seed:numb
   }
  }
  originals(first);
- if(result.length<requested&&subject==="Matemática"){
+ if(result.length<requested&&subject){
   for(let i=0;i<requested*6&&result.length<requested;i++){
-   const q=calculatedMath(topic||"",i+Math.abs(seed)*59,Math.abs(seed)%97);
+   const q=subject==="Matemática"?calculatedMath(topic||"",i+Math.abs(seed)*59,Math.abs(seed)%97):calculatedScience(subject,topic||"",i+Math.abs(seed)*59,Math.abs(seed)%97);
    if(q)add(q);
   }
  }
