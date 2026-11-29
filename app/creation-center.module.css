@@ -135,3 +135,31 @@
 .root[data-exam="true"] .examEdit summary{font-size:12px;color:#bda4f3;padding:8px 0}
 .examEdit textarea{display:block;width:100%;box-sizing:border-box;min-height:100px;resize:vertical;padding:12px;background:#171326;color:#f8f4ff;border:1px solid #8063a7;border-radius:10px;font:inherit;font-size:16px;line-height:1.5}
 @media(max-width:600px){.examQuestion{padding:12px;gap:10px}.examQuestionList{gap:10px}}
+
+
+/* Booklet workspace: neutral surfaces, one accent, responsive controls. */
+.root[data-booklet="true"]{gap:16px;color-scheme:dark}
+.root[data-booklet="true"] .hero{background:#181725;border:1px solid #393348;box-shadow:none;padding:24px;border-radius:18px}
+.root[data-booklet="true"] .hero h1{font-size:clamp(27px,4vw,40px);margin:10px 0}
+.root[data-booklet="true"] .hero p{margin:0;line-height:1.55}
+.root[data-booklet="true"] .back{background:transparent;border:0;padding:8px 0;color:#c5a9ff}
+.root[data-booklet="true"] .panel{background:#181725;border-color:#393348;border-radius:18px;gap:16px}
+.root[data-booklet="true"] .subjectChoices[hidden]{display:none}
+.root[data-booklet="true"] .subjectPicker label{display:block;min-width:0}
+.root[data-booklet="true"] select,.root[data-booklet="true"] input:not([type="checkbox"]){box-sizing:border-box;width:100%;min-height:48px;font-size:16px}
+.root[data-booklet="true"] .formGrid select,.root[data-booklet="true"] .formGrid input{background:#211f2e;border-color:#51485f}
+.root[data-booklet="true"] .bookletPreview{background:#14131e;border-color:#393348;padding:18px;gap:12px}
+.root[data-booklet="true"] .bookletPreview>div{grid-template-columns:1fr;gap:0}
+.root[data-booklet="true"] .bookletPreview small{background:transparent;border-left:0;border-bottom:1px solid #393348;border-radius:0;padding:11px 0;font-size:14px}
+.root[data-booklet="true"] .bookletPreview small:last-child{border-bottom:0}
+.root[data-booklet="true"] .bookletPreview details{border-bottom:1px solid #393348;padding:10px 0}
+.root[data-booklet="true"] .bookletPreview p{font-size:14px;line-height:1.75;color:#d6cfdf;overflow-wrap:anywhere}
+.root[data-booklet="true"] .examDetails{border:1px solid #393348;border-radius:12px;padding:12px 14px;background:#1c1a29}
+.root[data-booklet="true"] .examDetails summary{cursor:pointer;font-size:14px;font-weight:650}
+.root[data-booklet="true"] .examDetails[open] summary{margin-bottom:12px}
+.root[data-booklet="true"] .actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.root[data-booklet="true"] .actions>.primary,.root[data-booklet="true"] .actions>.bookletPreview,.root[data-booklet="true"] .actions>details{grid-column:1/-1}
+.root[data-booklet="true"] .secondary{background:#211f2e;border-color:#51485f;color:#e7e0f2}
+.root[data-booklet="true"] .primary,.root[data-booklet="true"] .secondary{min-height:48px;font-size:14px}
+.root[data-booklet="true"] :focus-visible{outline:2px solid #b99aff;outline-offset:3px}
+@media(max-width:600px){.root[data-booklet="true"] .hero,.root[data-booklet="true"] .panel{padding:16px}.root[data-booklet="true"] .actions{grid-template-columns:1fr}.root[data-booklet="true"] .bookletPreview{padding:14px}.root[data-booklet="true"] .formGrid{grid-template-columns:minmax(0,1fr)}}
