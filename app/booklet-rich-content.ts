@@ -192,6 +192,68 @@ const fractions:Record<string,DeepChapter>={
  check:["Simplifique 84/126 e justifique por que o resultado é irredutível."]
  }
 };
+Object.assign(fractions,{
+  "adição e subtração de frações": {
+    "theory": [
+      "Para somar ou subtrair frações, as parcelas precisam representar partes da mesma unidade e ter denominadores iguais. Quando os denominadores diferem, encontre um múltiplo comum e reescreva cada parcela como fração equivalente.",
+      "O mínimo múltiplo comum reduz o tamanho dos números intermediários. Depois de igualar denominadores, opere somente os numeradores e simplifique o resultado."
+    ],
+    "worked": [
+      "Calcule 2/3 + 1/4: o MMC de 3 e 4 é 12. Assim, 8/12 + 3/12 = 11/12. Para 2/3 − 1/4, obtenha 5/12."
+    ],
+    "warnings": [
+      "Não some denominadores: 1/2 + 1/2 = 1, e não 2/4."
+    ],
+    "check": [
+      "Calcule 5/6 − 1/4. Resposta: 10/12 − 3/12 = 7/12."
+    ]
+  },
+  "multiplicação de frações": {
+    "theory": [
+      "Multiplicar frações significa aplicar uma proporção a outra quantidade. O produto de a/b por c/d é ac/bd, com denominadores não nulos.",
+      "É possível simplificar fatores do numerador com fatores do denominador antes de multiplicar. Essa simplificação preserva o valor e facilita a conta."
+    ],
+    "worked": [
+      "Calcule 3/4 de 2/5 de litro: 3/4 × 2/5 = 6/20 = 3/10 de litro."
+    ],
+    "warnings": [
+      "Não é necessário igualar denominadores para multiplicar."
+    ],
+    "check": [
+      "Calcule 7/9 × 3/14. Resposta: 1/6."
+    ]
+  },
+  "divisão de frações": {
+    "theory": [
+      "Dividir por uma fração não nula equivale a multiplicar pelo seu inverso. O inverso de c/d é d/c, desde que c e d sejam diferentes de zero.",
+      "A divisão pode indicar quantas porções de determinado tamanho cabem em uma quantidade. O resultado pode superar o dividendo quando o divisor positivo é menor que um."
+    ],
+    "worked": [
+      "Quantas porções de 1/8 de litro cabem em 3/4 de litro? 3/4 ÷ 1/8 = 3/4 × 8 = 6 porções."
+    ],
+    "warnings": [
+      "Inverta apenas o divisor. Divisão por zero não é definida."
+    ],
+    "check": [
+      "Calcule 5/6 ÷ 10/9. Resposta: 5/6 × 9/10 = 3/4."
+    ]
+  },
+  "comparação de frações": {
+    "theory": [
+      "Frações com denominadores positivos podem ser comparadas por produtos cruzados ou por denominadores comuns. Para denominadores iguais, basta comparar numeradores.",
+      "A reta numérica oferece interpretação geométrica: o número mais à direita é maior. Para numeradores positivos iguais, o maior denominador representa uma fração menor."
+    ],
+    "worked": [
+      "Compare 5/8 e 2/3: 5 × 3 = 15 e 2 × 8 = 16. Portanto, 5/8 é menor que 2/3."
+    ],
+    "warnings": [
+      "Comparar apenas numeradores quando os denominadores diferem pode produzir conclusões erradas."
+    ],
+    "check": [
+      "Ordene 1/2, 3/4 e 2/3. Resposta: 1/2, 2/3, 3/4."
+    ]
+  }
+});
 function norm(s:string){return s.toLocaleLowerCase("pt-BR").normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim();}
 export function getDeepChapter(subject:string,topic:string,heading:string):DeepChapter|undefined{
  const key=norm(heading);
