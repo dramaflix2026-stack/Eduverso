@@ -138,7 +138,7 @@ export async function downloadStudyPdf(request:PdfDocumentRequest):Promise<void>
  const bookletToc=!!request.coverPage&&request.expectedContentPages===undefined;
  const chapterEntries:{heading:string;page:number}[]=[];
  const tocPages:typeof page[]=[];
- if(bookletToc){const count=request.sections.filter(s=>s.kind==="chapter"&&/^\d{2}\s/.test(s.heading)).length;if(count){for(let i=0;i<Math.ceil(count/18);i++){tocPages.push(page);newPage();}}}
+ if(bookletToc){const count=request.sections.filter(s=>s.kind==="chapter"&&/^\d{2,}\s/.test(s.heading)).length;if(count){for(let i=0;i<Math.ceil(count/18);i++){tocPages.push(page);newPage();}}}
  if(request.responseFields){
   ensure(140);
   textBlock(request.title,22,{bold:true,leading:27,after:8});
@@ -171,7 +171,7 @@ export async function downloadStudyPdf(request:PdfDocumentRequest):Promise<void>
    // Capítulos curtos continuam na mesma página; mudanças ocorrem pelo espaço real.
    ensure(Math.min(totalHeight,155));
    chapterNumber++;
-   if(bookletToc&&/^\d{2}\s/.test(section.heading))chapterEntries.push({heading:section.heading,page:doc.getPageCount()});
+   if(bookletToc&&/^\d{2,}\s/.test(section.heading))chapterEntries.push({heading:section.heading,page:doc.getPageCount()});
    page.drawRectangle({x:LEFT,y:y-6,width:42,height:21,color:purple});
    page.drawText(String(chapterNumber).padStart(2,"0"),{x:LEFT+11,y:y,font:bold,size:10,color:white});
    y-=34;
