@@ -6,7 +6,7 @@ export type PdfSection={
 };
 export type PdfDocumentRequest={
  title:string;subtitle:string;fileName:string;
- sections:PdfSection[];note?:string;responseFields?:boolean;coverPage?:boolean;expectedContentPages?:number;
+ sections:PdfSection[];examLayout?:boolean;examTopics?:string;includesAnswerKey?:boolean;note?:string;responseFields?:boolean;coverPage?:boolean;expectedContentPages?:number;
 };
 function clean(value:string):string{
  return (value||"").replace(/[\r\t]+/g," ")
@@ -14,8 +14,8 @@ function clean(value:string):string{
   .replace(/[—–−]/g," - ").replace(/[→⇒↗]/g," -> ").replace(/←/g," <- ")
   .replace(/×/g," x ").replace(/÷/g," / ")
   .replace(/≥/g,">=").replace(/≤/g,"<=").replace(/√/g,"raiz de ").replace(/∑/g,"soma")
-  .replace(/π/g,"pi").replace(/[₀₁₂₃]/g,"").replace(/ᵀ/g,"T")
-  .replace(/²/g,"2").replace(/³/g,"3")
+  .replace(/π/g,"pi").replace(/[₀₁₂₃₄₅₆₇₈₉]/g,c=>"_"+("₀₁₂₃₄₅₆₇₈₉".indexOf(c))).replace(/ᵀ/g,"T")
+  
   .replace(/[^\x20-\xFF\n]/g," ").replace(/ {2,}/g," ").trim();
 }
 export async function downloadStudyPdf(request:PdfDocumentRequest):Promise<void>{
@@ -53,9 +53,9 @@ export async function downloadStudyPdf(request:PdfDocumentRequest):Promise<void>
   return out;
  }
  function topBar(p:typeof page){
-  p.drawRectangle({x:0,y:H-15,width:W,height:15,color:purple});
+  p.drawRectangle({x:0,y:H-(request.examLayout?4:15),width:W,height:request.examLayout?4:15,color:purple});
   p.drawText("EDUVERSO",{x:LEFT,y:791,font:bold,size:11,color:purple});
-  p.drawText("BIBLIOTECA DE CONHECIMENTO",{x:RIGHT-202,y:791,font:bold,size:7.4,color:muted});
+  p.drawText(request.examLayout?"AVALIAÇÃO PEDAGÓGICA":"BIBLIOTECA DE CONHECIMENTO",{x:RIGHT-202,y:791,font:bold,size:7.4,color:muted});
   p.drawLine({start:{x:LEFT,y:780},end:{x:RIGHT,y:780},color:line,thickness:.75});
  }
  function newPage(){page=doc.addPage([W,H]);topBar(page);y=749;}
@@ -138,12 +138,13 @@ export async function downloadStudyPdf(request:PdfDocumentRequest):Promise<void>
  if(request.responseFields){
   ensure(140);
   textBlock(request.title,22,{bold:true,leading:27,after:8});
-  textBlock(request.subtitle,10.5,{color:muted,after:18});
+  textBlock(request.subtitle,10.5,{color:muted,after:8});
+  if(request.examTopics)textBlock("Conteúdos: "+request.examTopics,9.5,{color:muted,after:12});
   textBlock("ALUNO(A): _____________________________________________   TURMA: ______________",9.5,{after:6});
   textBlock("DATA: ____/____/________   PROFESSOR(A): _________________________________",9.5,{after:9});
-  page.drawRectangle({x:LEFT,y:y-25,width:WIDTH,height:40,color:subtle});
+  if(!request.examLayout)page.drawRectangle({x:LEFT,y:y-25,width:WIDTH,height:40,color:subtle});
   y-=9;
-  textBlock("Leia as questões com atenção. O gabarito está em seção separada ao final do arquivo.",9.3,{x:LEFT+11,width:WIDTH-22,after:20,color:muted});
+  textBlock(request.examLayout&&!request.includesAnswerKey?"Leia as questões com atenção.": "Leia as questões com atenção. O gabarito está em seção separada ao final do arquivo.",9.3,{x:LEFT+11,width:WIDTH-22,after:20,color:muted});
  }else if(!request.coverPage){
   ensure(88);textBlock(request.title,21,{bold:true,leading:26,after:8});textBlock(request.subtitle,11,{color:muted,after:14});
  }
@@ -151,13 +152,14 @@ export async function downloadStudyPdf(request:PdfDocumentRequest):Promise<void>
   const kind=section.kind||"standard";
   if(section.pageBreakBefore&&y<720)newPage();
   const bodySize=kind==="answer"?10.3:kind==="question"?11:fontSize;
-  const isPanel=kind==="example"||kind==="highlight"||kind==="question";
+  const plainQuestion=!!request.examLayout&&kind==="question";
+  const isPanel=kind==="example"||kind==="highlight"||(kind==="question"&&!plainQuestion);
   const contentWidth=isPanel?WIDTH-32:WIDTH;
   const contentX=isPanel?LEFT+16:LEFT;
-  const headingSize=kind==="chapter"?20:13.4;
+  const headingSize=kind==="chapter"?20:plainQuestion?11.5:13.4;
   const headingLines=wrap(section.heading,headingSize,bold,contentWidth);
   const lineH=bodySize+5.7;
-  const pAfter=kind==="question"?6:9;
+  const pAfter=plainQuestion?2:kind==="question"?6:9;
   const textHeight=section.paragraphs.reduce((sum,p)=>sum+wrap(p,bodySize,font,contentWidth).length*lineH+pAfter,0);
   const headingHeight=headingLines.length*(kind==="chapter"?27:22);
   const totalHeight=headingHeight+textHeight+(kind==="chapter"?53:isPanel?35:25);
@@ -196,7 +198,8 @@ export async function downloadStudyPdf(request:PdfDocumentRequest):Promise<void>
    page.drawLine({start:{x:LEFT,y:y+8},end:{x:RIGHT,y:y+8},color:line,thickness:.8});
   }
   y-=isPanel?14:6;
-  const tone=kind==="highlight"?rgb(.52,.29,.19):purple;
+  if(plainQuestion)page.drawLine({start:{x:LEFT,y:y+9},end:{x:RIGHT,y:y+9},color:line,thickness:.5});
+  const tone=plainQuestion?ink:kind==="highlight"?rgb(.52,.29,.19):purple;
   for(const row of headingLines){ensure(24);page.drawText(row,{x:contentX,y,size:headingSize,font:bold,color:tone});y-=22;}
   y-=5;
   for(const paragraph of section.paragraphs){
@@ -220,7 +223,7 @@ export async function downloadStudyPdf(request:PdfDocumentRequest):Promise<void>
  pages.forEach((p,index)=>{
   if(index<coverPages)return;
   p.drawLine({start:{x:LEFT,y:62},end:{x:RIGHT,y:62},color:line,thickness:.8});
-  p.drawText("EDUVERSO  /  MATERIAL DE ESTUDO",{x:LEFT,y:44,size:8,font:bold,color:muted});
+  p.drawText(request.examLayout?"EDUVERSO  /  AVALIAÇÃO":"EDUVERSO  /  MATERIAL DE ESTUDO",{x:LEFT,y:44,size:8,font:bold,color:muted});
   p.drawText("Página "+(index+1)+" de "+pages.length,{x:RIGHT-87,y:44,size:8,font,color:muted});
  });
  const bytes=await doc.save();
