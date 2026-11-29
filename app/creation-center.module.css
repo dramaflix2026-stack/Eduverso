@@ -97,3 +97,22 @@
 .highlightFeature>button{width:fit-content;cursor:pointer;border-radius:11px;background:#845bd9;border:1px solid #bc9ef7;color:white;padding:12px 17px;font-weight:850}
 @media(max-width:940px){.professionalGrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.bookletChoices{grid-template-columns:1fr}.bookletPreview>div{grid-template-columns:1fr}.professionalGrid{grid-template-columns:1fr}.professionalCard{padding:13px}.bookletIntro,.bookletPreview{padding:17px}.highlightFeature{padding:21px}}
+
+/* Exam workspace: compact, consistent and isolated from other creation tools. */
+.root[data-exam="true"]{gap:16px;color-scheme:dark}
+.root[data-exam="true"] .hero{padding:24px;border-radius:18px;box-shadow:none}
+.root[data-exam="true"] .hero h1{margin:10px 0;font-size:clamp(28px,4vw,40px)}
+.root[data-exam="true"] .hero p{margin:0;line-height:1.55}
+.root[data-exam="true"] .back{background:transparent;border:0;padding:8px 0;color:#c5a9ff}
+.root[data-exam="true"] .panel{gap:16px;border-radius:18px}
+.root[data-exam="true"] .subjectPicker{gap:8px}
+.root[data-exam="true"] select{display:block;width:100%;min-width:0;min-height:44px;padding:11px 12px;border:1px solid #66537e;border-radius:10px;background:#292238;color:#f8f4ff;font:inherit;font-size:14px}
+.root[data-exam="true"] .primary,.root[data-exam="true"] .secondary{font-size:14px;min-height:44px;padding:10px 14px;border-radius:10px}
+.root[data-exam="true"] .secondary{background:#292238;border-color:#65517d}
+.root[data-exam="true"] .actions{display:grid;grid-template-columns:1fr;gap:10px}
+.root[data-exam="true"] details{min-width:0;border:1px solid #514263;border-radius:12px;padding:12px;background:#211b30}
+.root[data-exam="true"] details summary{cursor:pointer;font-size:14px;font-weight:650;color:#e5d8f8}
+.root[data-exam="true"] details[open] summary{margin-bottom:12px}
+.examDetails{width:100%;box-sizing:border-box}
+.root[data-exam="true"] .hint{font-size:12px;line-height:1.5}
+@media(max-width:600px){.root[data-exam="true"] .hero,.root[data-exam="true"] .panel{padding:16px}.root[data-exam="true"] .panel{gap:14px}.root[data-exam="true"] .eyebrow{font-size:10px;letter-spacing:1px}.root[data-exam="true"] .formGrid{gap:9px}}
