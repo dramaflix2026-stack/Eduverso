@@ -44,7 +44,7 @@ function allLessons(subject:string,topic:string):LessonSource[]{
  if(subject==="Matemática")return getMathLessons(topic).map(l=>({...l,explain:l.body}));
  return getLessons(subject,topic).map(l=>({...l,body:l.explain}));
 }
-function makeExam(subject:string,topic:string,items:ExerciseItem[],onlyAnswerKey=false):PdfDocumentRequest{
+function makeExam(subject:string,topic:string,items:ExerciseItem[],onlyAnswerKey=false,studentOnly=false,school="",teacher="",className=""):PdfDocumentRequest{
  const limited=items.slice(0,100);
  const questionSections:PdfSection[]=limited.map((q,i)=>({
   heading:"Questão "+String(i+1).padStart(2,"0"),
@@ -78,11 +78,11 @@ function makeExam(subject:string,topic:string,items:ExerciseItem[],onlyAnswerKey
   ...commentarySections
  ];
  return {
-  title:(onlyAnswerKey?"Gabarito comentado":"Prova com gabarito comentado")+" — "+topic,
+  title:(onlyAnswerKey?"Gabarito comentado":studentOnly?"Prova":"Prova com gabarito comentado")+" — "+topic,
   subtitle:subject+" · "+limited.length+" questões · Eduverso",
-  fileName:"eduverso-"+(onlyAnswerKey?"gabarito":"prova-com-gabarito")+"-"+fileSafe(topic)+".pdf",
+  fileName:"eduverso-"+(onlyAnswerKey?"gabarito":studentOnly?"prova":"prova-com-gabarito")+"-"+fileSafe(topic)+".pdf",
   responseFields:!onlyAnswerKey,
-  sections:onlyAnswerKey?answerKey:[{heading:"Origem e critérios de estudo",kind:"chapter",paragraphs:[
+  sections:onlyAnswerKey?answerKey:studentOnly?[{heading:"Identificação e instruções",paragraphs:[...([school&&"Instituição: "+school,teacher&&"Professor(a): "+teacher,className&&"Turma: "+className].filter(Boolean)),"Leia cada questão e assinale apenas uma alternativa."]},...questionSections]:[{heading:"Origem e critérios de estudo",kind:"chapter",paragraphs:[
     "Questões de treinamento originadas do banco editorial Eduverso. Não são provas oficiais de universidades, do ENEM, do Revalida ou de outras instituições, salvo quando identificadas expressamente como documento oficial.",
     "Dificuldade: a seleção considera o acervo existente e a abrangência escolhida. O material pode reunir níveis diferentes e não deve ser apresentado como máxima complexidade sem revisão pedagógica específica.",
     "O gabarito comentado está reunido ao final. Confira cada resolução, a pertinência das alternativas e a matriz do processo seletivo ou curso antes de aplicar a prova."
@@ -103,6 +103,10 @@ export default function CreationCenter({tool,onNavigate,subjects,initialProfessi
  const [subject,setSubject]=useState("Matemática");
  const [topic,setTopic]=useState("Porcentagem");
  const [quantity,setQuantity]=useState(10);
+ const [school,setSchool]=useState("");
+ const [teacher,setTeacher]=useState("");
+ const [className,setClassName]=useState("");
+ const [preview,setPreview]=useState(false);
  const [seed,setSeed]=useState(0);
  const [lessonLimit,setLessonLimit]=useState(5);
  const [customSubject,setCustomSubject]=useState("");
@@ -253,11 +257,11 @@ export default function CreationCenter({tool,onNavigate,subjects,initialProfessi
   {(tool==="provas"||tool==="apostilas")&&section(tool==="provas"?"Monte sua prova":"Crie sua apostila",
    <><div className={styles.subjectPicker}>
      <span className={styles.subjectTitle}>Área de conhecimento</span>
-     <div className={styles.areaChoices} role="group" aria-label="Escolher área de estudo">
+     {tool==="provas"?<label><select aria-label="Área de conhecimento" value={sourceArea} onChange={e=>switchArea(e.target.value as "escolar"|MedicalTrack)}><option value="escolar">Fundamental e Médio</option>{medicalTracks.map(item=><option key={item.id} value={item.id}>{item.name}</option>)}</select></label>:<div className={styles.areaChoices} role="group" aria-label="Escolher área de estudo">
        <button type="button" aria-pressed={sourceArea==="escolar"} className={styles.subjectChoice+" "+(sourceArea==="escolar"?styles.subjectChoiceActive:"")} onClick={()=>switchArea("escolar")}>📘 Fundamental e Médio</button>
        {tool==="apostilas"&&<button type="button" aria-pressed={sourceArea==="profissional"} className={styles.subjectChoice+" "+(sourceArea==="profissional"?styles.subjectChoiceActive:"")} onClick={()=>switchArea("profissional")}>💻 Formação profissional</button>}
        {medicalTracks.map(item=><button key={item.id} type="button" aria-pressed={sourceArea===item.id} className={styles.subjectChoice+" "+(sourceArea===item.id?styles.subjectChoiceActive:"")} onClick={()=>switchArea(item.id)}>{item.id==="vestibular"?"🎓":item.id==="faculdade"?"🫀":item.id==="revalida"?"⚕️":"🦴"} {item.name}</button>)}
-     </div>
+     </div>}
    </div>
    {professionalMode?<div className={styles.professionalArea}>
      <div className={styles.subjectPicker}>
@@ -273,9 +277,9 @@ export default function CreationCenter({tool,onNavigate,subjects,initialProfessi
      </div>
     </div>:sourceArea==="escolar"?<div className={styles.subjectPicker}>
      <span className={styles.subjectTitle}>Selecione a disciplina <small>· {choices.length} disponíveis</small></span>
-     <div className={styles.subjectChoices} role="group" aria-label="Escolher disciplina para gerar materiais">
+     {tool==="provas"?<label><select aria-label="Disciplina" value={subject} onChange={e=>switchSubject(e.target.value)}>{choices.map(item=><option key={item.name}>{item.name}</option>)}</select></label>:<div className={styles.subjectChoices} role="group" aria-label="Escolher disciplina para gerar materiais">
        {choices.map(item=><button type="button" key={item.name} aria-pressed={subject===item.name} className={styles.subjectChoice+" "+(subject===item.name?styles.subjectChoiceActive:"")} onClick={()=>switchSubject(item.name)}>{item.name}</button>)}
-     </div>
+     </div>}
    </div>:<div className={styles.subjectPicker}>
      <span className={styles.subjectTitle}>{sourceArea==="vestibular"?"Matérias do vestibular":sourceArea==="atlas"?"Módulo de Atlas":"Disciplinas de Medicina"} <small>· {medChoices.length} opções</small></span>
      <div className={styles.subjectChoices} role="group" aria-label="Escolher disciplina ou módulo de Medicina">
@@ -310,13 +314,15 @@ export default function CreationCenter({tool,onNavigate,subjects,initialProfessi
        <div>{(offlineMaterial.document?.sections.filter(s=>s.kind==="chapter"&&/^\d{2}  /.test(s.heading)).map(s=>s.heading.replace(/^\d{2}  /,""))||lessons.slice(0,lessonLimit).map(l=>l.title)).map((name,i)=><small key={i}>{String(i+1).padStart(2,"0")} · {name}</small>)}</div>
      </div>
     </div>}
+   {tool==="provas"&&<><details><summary>Personalizar identificação da prova</summary><div className={styles.formGrid}><label>Instituição<input value={school} onChange={e=>setSchool(e.target.value)} maxLength={100}/></label><label>Professor(a)<input value={teacher} onChange={e=>setTeacher(e.target.value)} maxLength={100}/></label><label>Turma<input value={className} onChange={e=>setClassName(e.target.value)} maxLength={60}/></label></div></details><button type="button" className={styles.secondary} aria-expanded={preview} onClick={()=>setPreview(v=>!v)}>{preview?"Ocultar prévia":"Visualizar questões"}</button>{preview&&<ol>{exam.map((q,i)=><li key={i}><p>{q.question}</p>{q.options.map((o,j)=><p key={j}>{options[j]}) {o}</p>)}</li>)}</ol>}</>}
    <p className={styles.hint}>{tool==="provas"?"Questões distintas disponíveis nesta rodada: "+exam.length+" de "+quantity+". Os PDFs de provas utilizam o banco editorial existente.":"Gerador sem IA. Capítulos que atendem aos critérios mínimos: "+offlineMaterial.reviewed+" de "+offlineMaterial.requested+" solicitados. Se faltar algum, o PDF aprofundado será bloqueado, sem repetir ou inventar conteúdo."}</p>
    {tool==="apostilas"&&!offlineMaterial.document&&<p className={styles.notice} role="status">{offlineMaterial.reason}{offlineMaterial.missing.length?" Pendências: "+offlineMaterial.missing.slice(0,6).join("; "):""}</p>}
    {tool==="provas"&&exam.length<quantity&&<p className={styles.notice} role="status">Este recorte possui {exam.length} questões distintas disponíveis. O PDF terá somente essas {exam.length} questões — sem repetir perguntas para atingir {quantity}. Para ampliar o banco, selecione todos os assuntos ou outra disciplina.</p>}
    {tool==="provas"&&<button type="button" className={styles.secondary} onClick={()=>{setSeed(v=>v+37);setNotice("");}}>↻ Sortear outra versão</button>}
    <div className={styles.actions}>
     {tool==="provas"?<>
-      <button disabled={busy||!exam.length} className={styles.primary} onClick={()=>create(makeExam(activeSubject,activeTopic,exam),"Prova")}>↓ Baixar prova + gabarito comentado (PDF)</button>
+      <button disabled={busy||!exam.length} className={styles.primary} onClick={()=>create(makeExam(activeSubject,activeTopic,exam,false,true,school,teacher,className),"Prova sem gabarito")}>↓ Baixar somente a prova (PDF)</button>
+      <button disabled={busy||!exam.length} className={styles.secondary} onClick={()=>create(makeExam(activeSubject,activeTopic,exam),"Prova")}>↓ Baixar prova + gabarito comentado (PDF)</button>
       <button disabled={busy||!exam.length} className={styles.secondary} onClick={()=>create(makeExam(activeSubject,activeTopic,exam,true),"Gabarito")}>↓ Baixar somente o gabarito (PDF)</button>
      </>:<>
       <button disabled={busy||!offlineMaterial.document} className={styles.primary} onClick={()=>{void createEditorialBooklet();}}>↓ Gerar apostila editorial sem IA (PDF)</button>
