@@ -1373,7 +1373,92 @@ const geometryEditorial:Record<string,DeepChapter>={
     "check": [
       "Calcule a área de um losango cujas diagonais medem 10 e 14 cm."
     ]
-  }
+  },
+"Polígonos": {
+  "theory": [
+    "Um polígono simples é delimitado por uma sequência fechada de segmentos que se encontram apenas em extremidades consecutivas. Os encontros são vértices e os segmentos são lados. Uma diagonal liga dois vértices não consecutivos. Polígonos convexos contêm todo segmento que liga dois de seus pontos; os côncavos não satisfazem essa propriedade.",
+    "Em um polígono convexo de n lados, traçar diagonais a partir de um vértice produz n − 2 triângulos. Portanto, a soma dos ângulos internos é (n − 2) × 180°. Cada vértice possui n − 3 diagonais possíveis; dividindo a contagem total por dois, obtemos n(n − 3)/2 diagonais.",
+    "Um polígono regular tem lados e ângulos internos iguais. Cada ângulo interno mede (n − 2) × 180°/n. Ao percorrer o contorno de um polígono convexo, os ângulos externos de giro somam 360°, de modo que cada giro de um polígono regular mede 360°/n."
+  ],
+  "worked": [
+    "Um hexágono convexo tem 6 − 2 = 4 triângulos na decomposição, logo seus ângulos internos somam 720°. Se regular, cada ângulo mede 120° e cada giro externo mede 60°.",
+    "Um octógono possui 8 × 5/2 = 20 diagonais. A divisão por dois evita contar a mesma diagonal a partir de ambas as extremidades."
+  ],
+  "warnings": [
+    "Não confunda número de diagonais a partir de um vértice com o total. Lados iguais, isoladamente, não garantem regularidade."
+  ],
+  "check": [
+    "Calcule a soma dos ângulos internos de um decágono convexo: (10 − 2) × 180° = 1440°."
+  ]
+},
+"Perímetro": {
+  "theory": [
+    "O perímetro mede o comprimento total do contorno de uma figura plana. Em polígonos, é obtido pela soma dos comprimentos dos lados externos, todos expressos na mesma unidade. Em figuras compostas, segmentos compartilhados entre partes internas não pertencem ao contorno exterior.",
+    "Em um retângulo de dimensões a e b, o perímetro é 2(a + b); em um polígono regular de n lados de comprimento l, é n × l. Quando todas as dimensões lineares são multiplicadas por um fator k positivo, o perímetro também é multiplicado por k.",
+    "Perímetro e área descrevem grandezas diferentes. Figuras de mesmo perímetro podem ter áreas distintas. Em problemas de cercamento, acabamento ou molduras, é necessário identificar se há aberturas, bordas internas ou trechos que não receberão material."
+  ],
+  "worked": [
+    "Um terreno retangular de 12 m por 8 m tem perímetro 2(12 + 8) = 40 m. Se houver um portão de 3 m sem cerca, serão necessários 37 m de cerca.",
+    "Dois retângulos de dimensões 2 × 8 e 4 × 6 têm perímetro 20, mas áreas 16 e 24 unidades quadradas, respectivamente."
+  ],
+  "warnings": [
+    "Não multiplique base por altura para calcular perímetro. Converta centímetros e metros antes de somar."
+  ],
+  "check": [
+    "Um hexágono regular de lado 4,5 cm possui perímetro 6 × 4,5 = 27 cm."
+  ]
+},
+"Área de quadrados": {
+  "theory": [
+    "A área mede a extensão de uma região plana. Um quadrado de lado l pode ser decomposto em unidades quadradas; por isso sua área é l². Se o lado for expresso em centímetros, a área será expressa em centímetros quadrados, não em centímetros.",
+    "A diagonal d divide o quadrado em dois triângulos retângulos congruentes. Pelo teorema de Pitágoras, d² = 2l², portanto a área também pode ser calculada por d²/2. Quando a área é conhecida, o lado é sua raiz quadrada positiva.",
+    "Uma ampliação de fator k multiplica a área por k². A conversão de unidades segue o mesmo princípio: como um metro equivale a cem centímetros, um metro quadrado equivale a dez mil centímetros quadrados. Essa diferença é essencial em cálculos de revestimento."
+  ],
+  "worked": [
+    "Uma placa quadrada de lado 30 cm tem área 900 cm², ou 0,09 m². Para cobrir 9 m² sem perdas, são necessárias 9/0,09 = 100 placas.",
+    "Um quadrado de diagonal 10 cm tem área 100/2 = 50 cm² e lado √50 = 5√2 cm."
+  ],
+  "warnings": [
+    "Dobrar o lado quadruplica a área. Não use a diagonal como se fosse o lado."
+  ],
+  "check": [
+    "Um quadrado de área 81 m² tem lado √81 = 9 m e perímetro 36 m."
+  ]
+},
+"Área de retângulos": {
+  "theory": [
+    "Um retângulo possui quatro ângulos retos e lados opostos de mesmo comprimento. Sua área corresponde ao produto de duas dimensões perpendiculares, base e altura. A fórmula pode ser interpretada como a quantidade de unidades quadradas organizadas em linhas e colunas.",
+    "Para calcular áreas compostas, podemos dividir uma região em retângulos sem sobreposição e somar suas áreas, ou subtrair recortes de um retângulo maior. A escolha depende das medidas disponíveis e deve evitar contar uma mesma região duas vezes.",
+    "Se apenas uma dimensão dobra, a área dobra; se ambas dobram, a área quadruplica. Em aplicações de pintura e revestimento, é necessário distinguir área geométrica, quantidade de material e perdas, que dependem do rendimento e do processo de instalação."
+  ],
+  "worked": [
+    "Uma parede de 5 m por 3 m contém uma porta de 0,8 m por 2 m. A área a pintar é 15 − 1,6 = 13,4 m².",
+    "Uma sala de 4,5 m por 3,2 m tem área 14,4 m². Com margem de compra de 10%, são necessários 15,84 m² de revestimento, antes de arredondar para embalagens inteiras."
+  ],
+  "warnings": [
+    "Use dimensões perpendiculares e unidades compatíveis. Não confunda margem de material com área física."
+  ],
+  "check": [
+    "Um retângulo de área 48 cm² e base 8 cm tem altura 48/8 = 6 cm."
+  ]
+},
+"Área de triângulos": {
+  "theory": [
+    "A área de um triângulo é metade do produto de uma base pela altura perpendicular correspondente. Dois triângulos congruentes podem formar um paralelogramo de mesma base e altura, justificando a divisão por dois. Qualquer lado pode ser escolhido como base.",
+    "A altura é a distância perpendicular entre o vértice oposto e a reta que contém a base. Em triângulos obtusângulos, o pé de algumas alturas fica fora da figura. Triângulos com mesma base e mesma altura têm áreas iguais, ainda que apresentem formas diferentes.",
+    "Quando são conhecidos os três lados a, b e c de um triângulo não degenerado, a fórmula de Heron fornece a área √[s(s − a)(s − b)(s − c)], em que s = (a + b + c)/2. Quando dois lados e o ângulo entre eles são conhecidos, a área é ab sen(θ)/2."
+  ],
+  "worked": [
+    "Um triângulo de base 12 cm e altura 7 cm tem área 12 × 7/2 = 42 cm². Deslocar o vértice paralelamente à base sem alterar a altura mantém essa área.",
+    "Para lados 5, 5 e 6 cm, o semiperímetro é 8 cm. Pela fórmula de Heron, a área é √(8 × 3 × 3 × 2) = 12 cm²."
+  ],
+  "warnings": [
+    "Não utilize um lado inclinado como altura sem verificar perpendicularidade. Na fórmula trigonométrica, use o ângulo compreendido entre os lados."
+  ],
+  "check": [
+    "Um triângulo de área 30 cm² e base 10 cm tem altura 2 × 30/10 = 6 cm."
+  ]
+}
 };
 function norm(s:string){return s.toLocaleLowerCase("pt-BR").normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim();}
 export function getDeepChapter(subject:string,topic:string,heading:string):DeepChapter|undefined{
