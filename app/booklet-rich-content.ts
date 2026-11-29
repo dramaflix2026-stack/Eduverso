@@ -1034,6 +1034,260 @@ schoolEditorial.push(...[
     }
   }
 ]);
+schoolEditorial.push(...[
+  {
+    "subject": "Português",
+    "title": "concordância verbal",
+    "chapter": {
+      "theory": [
+        "O verbo concorda em pessoa e número com o sujeito. Verbos impessoais, como haver no sentido de existir, permanecem na terceira pessoa do singular."
+      ],
+      "worked": [
+        "Em 'Existem problemas', problemas é sujeito plural. Em 'Há problemas', haver é impessoal."
+      ],
+      "warnings": [
+        "Não flexione haver existencial no plural."
+      ],
+      "check": [
+        "Corrija 'Haviam dúvidas': Havia dúvidas."
+      ]
+    }
+  },
+  {
+    "subject": "Português",
+    "title": "crase",
+    "chapter": {
+      "theory": [
+        "A crase indica a fusão da preposição a com o artigo feminino a ou determinados demonstrativos. A regência do termo anterior e a presença do artigo determinam sua ocorrência."
+      ],
+      "worked": [
+        "Em 'Fui à escola', ir exige a preposição a e escola admite o artigo a."
+      ],
+      "warnings": [
+        "Não use crase automaticamente antes de palavras femininas."
+      ],
+      "check": [
+        "Complete 'Entreguei o livro ___ professora': à."
+      ]
+    }
+  },
+  {
+    "subject": "Português",
+    "title": "figuras de linguagem",
+    "chapter": {
+      "theory": [
+        "Metáfora estabelece uma associação por semelhança implícita; metonímia substitui um termo por outro associado; hipérbole intensifica expressivamente uma ideia."
+      ],
+      "worked": [
+        "Em 'A vida é uma viagem', há metáfora. Em 'Li Machado de Assis', há metonímia pelo uso do autor em lugar da obra."
+      ],
+      "warnings": [
+        "Considere o contexto antes de classificar a expressão."
+      ],
+      "check": [
+        "Em 'Chorei rios de lágrimas', predomina hipérbole."
+      ]
+    }
+  },
+  {
+    "subject": "Português",
+    "title": "coesão e coerência",
+    "chapter": {
+      "theory": [
+        "Coesão reúne mecanismos linguísticos que conectam partes do texto, como pronomes e conectivos. Coerência diz respeito à construção de sentido compatível com o contexto e a organização das ideias."
+      ],
+      "worked": [
+        "Em 'Ana estudou. Por isso, passou', o conectivo estabelece uma relação de consequência."
+      ],
+      "warnings": [
+        "Um texto pode conter conectivos e ainda apresentar contradições."
+      ],
+      "check": [
+        "Qual a relação expressa por 'contudo'? Oposição."
+      ]
+    }
+  },
+  {
+    "subject": "História",
+    "title": "revolução industrial",
+    "chapter": {
+      "theory": [
+        "A industrialização iniciada na Grã-Bretanha no século XVIII envolveu mecanização, expansão fabril e transformações no trabalho. A urbanização e a formação de novas relações entre capital e trabalho acompanharam esse processo."
+      ],
+      "worked": [
+        "A mecanização têxtil ampliou a produção e alterou a organização do trabalho, antes frequentemente doméstico."
+      ],
+      "warnings": [
+        "Não trate a industrialização como processo simultâneo em todos os países."
+      ],
+      "check": [
+        "Cite uma transformação social: expansão do trabalho assalariado fabril."
+      ]
+    }
+  },
+  {
+    "subject": "História",
+    "title": "revolução francesa",
+    "chapter": {
+      "theory": [
+        "A Revolução Francesa iniciada em 1789 ocorreu em meio a crise fiscal, desigualdades jurídicas e conflitos políticos. Questionou privilégios do Antigo Regime e passou por diferentes fases institucionais."
+      ],
+      "worked": [
+        "A Declaração dos Direitos do Homem e do Cidadão de 1789 afirmou princípios de liberdade e igualdade jurídica, embora sua aplicação histórica fosse limitada."
+      ],
+      "warnings": [
+        "Não confunda o início da Revolução com a proclamação da República em 1792."
+      ],
+      "check": [
+        "Em que ano começou a Revolução Francesa? 1789."
+      ]
+    }
+  },
+  {
+    "subject": "História",
+    "title": "brasil colonial",
+    "chapter": {
+      "theory": [
+        "A colonização portuguesa articulou exploração econômica, ocupação territorial e administração metropolitana. A escravização indígena e africana marcou profundamente a sociedade colonial, que também apresentou resistências e diversidades regionais."
+      ],
+      "worked": [
+        "A economia açucareira nordestina combinou grandes propriedades, produção exportadora e trabalho escravizado."
+      ],
+      "warnings": [
+        "Não reduza toda a economia colonial à produção de açúcar."
+      ],
+      "check": [
+        "Cite uma atividade econômica colonial além do açúcar: mineração."
+      ]
+    }
+  },
+  {
+    "subject": "História",
+    "title": "independência do brasil",
+    "chapter": {
+      "theory": [
+        "A independência proclamada em 1822 relacionou-se à transferência da corte portuguesa em 1808 e às tensões com as Cortes de Lisboa. A separação política foi acompanhada por conflitos em diferentes províncias."
+      ],
+      "worked": [
+        "A independência na Bahia consolidou-se militarmente em 2 de julho de 1823."
+      ],
+      "warnings": [
+        "A independência não aboliu a escravidão nem eliminou desigualdades sociais."
+      ],
+      "check": [
+        "Qual regime político foi estabelecido após a independência? Monarquia."
+      ]
+    }
+  },
+  {
+    "subject": "História",
+    "title": "era vargas",
+    "chapter": {
+      "theory": [
+        "O período de 1930 a 1945 compreendeu Governo Provisório, Governo Constitucional e Estado Novo. A centralização política, a legislação trabalhista e a industrialização coexistiram com práticas autoritárias, sobretudo na ditadura instaurada em 1937."
+      ],
+      "worked": [
+        "A CLT foi promulgada em 1943, consolidando normas trabalhistas."
+      ],
+      "warnings": [
+        "Não confunda esse período com o mandato presidencial de 1951 a 1954."
+      ],
+      "check": [
+        "Em que ano começou o Estado Novo? 1937."
+      ]
+    }
+  },
+  {
+    "subject": "Inglês",
+    "title": "simple present",
+    "chapter": {
+      "theory": [
+        "O simple present expressa hábitos, fatos gerais e estados. Na terceira pessoa singular, verbos afirmativos geralmente recebem -s ou -es. Perguntas e negativas empregam do ou does, salvo construções como as do verbo be."
+      ],
+      "worked": [
+        "She studies every day. Does she study every day? She does not study on Sundays."
+      ],
+      "warnings": [
+        "Após does, use o verbo principal na forma base."
+      ],
+      "check": [
+        "Complete 'He ___ English every day' (study): studies."
+      ]
+    }
+  },
+  {
+    "subject": "Inglês",
+    "title": "simple past",
+    "chapter": {
+      "theory": [
+        "O simple past descreve ações ou estados situados no passado. Verbos regulares geralmente recebem -ed; irregulares têm formas próprias. Did introduz perguntas e negativas com o verbo principal na forma base."
+      ],
+      "worked": [
+        "They went home yesterday. Did they go home yesterday?"
+      ],
+      "warnings": [
+        "Não use went depois de did."
+      ],
+      "check": [
+        "Complete 'She ___ a book yesterday' (buy): bought."
+      ]
+    }
+  },
+  {
+    "subject": "Inglês",
+    "title": "present perfect",
+    "chapter": {
+      "theory": [
+        "O present perfect combina have ou has com o particípio passado. Pode expressar experiências, resultados presentes e situações iniciadas no passado que continuam relevantes."
+      ],
+      "worked": [
+        "I have lived here since 2020 indica uma situação que começou em 2020 e continua até o presente."
+      ],
+      "warnings": [
+        "Since indica ponto inicial; for indica duração."
+      ],
+      "check": [
+        "Complete 'She ___ finished her work': has."
+      ]
+    }
+  },
+  {
+    "subject": "Inglês",
+    "title": "modal verbs",
+    "chapter": {
+      "theory": [
+        "Verbos modais como can, must, should e may expressam capacidade, obrigação, conselho ou possibilidade. Normalmente são seguidos pela forma base do verbo sem to."
+      ],
+      "worked": [
+        "You should study expressa conselho; You must study expressa obrigação."
+      ],
+      "warnings": [
+        "Não acrescente -s ao modal na terceira pessoa."
+      ],
+      "check": [
+        "Traduza 'She can swim': Ela sabe ou consegue nadar."
+      ]
+    }
+  },
+  {
+    "subject": "Inglês",
+    "title": "reading comprehension",
+    "chapter": {
+      "theory": [
+        "Skimming identifica a ideia geral; scanning localiza informações específicas. Cognatos, conectivos e contexto ajudam a inferir significados sem traduzir cada palavra."
+      ],
+      "worked": [
+        "Em 'Although it rained, the match continued', although sinaliza contraste entre chuva e continuidade da partida."
+      ],
+      "warnings": [
+        "Cuidado com falsos cognatos: actually significa na verdade."
+      ],
+      "check": [
+        "Qual técnica é adequada para localizar uma data? Scanning."
+      ]
+    }
+  }
+]);
 function norm(s:string){return s.toLocaleLowerCase("pt-BR").normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim();}
 export function getDeepChapter(subject:string,topic:string,heading:string):DeepChapter|undefined{
  const key=norm(heading);
