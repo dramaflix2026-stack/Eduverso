@@ -670,6 +670,188 @@ schoolEditorial.push(...[
     }
   }
 ]);
+schoolEditorial.push(...[
+  {
+    "subject": "Física",
+    "title": "potência elétrica",
+    "chapter": {
+      "theory": [
+        "Potência elétrica é a energia transferida por unidade de tempo. Em corrente contínua, P=UI; em resistores ôhmicos também P=RI² e P=U²/R."
+      ],
+      "worked": [
+        "Um aparelho de 1200 W ligado por meia hora consome 0,6 kWh."
+      ],
+      "warnings": [
+        "Não confunda potência em watts com energia em watt-hora."
+      ],
+      "check": [
+        "Um aparelho de 500 W ligado por 2 h consome 1 kWh."
+      ]
+    }
+  },
+  {
+    "subject": "Física",
+    "title": "associação de resistores",
+    "chapter": {
+      "theory": [
+        "Em série, a corrente é comum e as resistências somam. Em paralelo, a tensão é comum e os inversos das resistências somam."
+      ],
+      "worked": [
+        "Resistores de 6 Ω e 3 Ω em paralelo equivalem a 2 Ω; em série, a 9 Ω."
+      ],
+      "warnings": [
+        "A resistência equivalente de resistores positivos em paralelo é menor que a menor resistência individual."
+      ],
+      "check": [
+        "Dois resistores de 8 Ω em paralelo equivalem a 4 Ω."
+      ]
+    }
+  },
+  {
+    "subject": "Física",
+    "title": "calorimetria",
+    "chapter": {
+      "theory": [
+        "Calor sensível altera a temperatura sem mudança de fase, segundo Q=mcΔT quando o calor específico é constante. Calor latente é Q=mL durante a mudança de fase."
+      ],
+      "worked": [
+        "Aquecer 200 g de água em 10 °C, com c=1 cal/(g·°C), requer 2000 cal."
+      ],
+      "warnings": [
+        "Não use calor sensível para descrever uma mudança de fase isotérmica."
+      ],
+      "check": [
+        "100 g de água aquecidos em 5 °C absorvem 500 cal."
+      ]
+    }
+  },
+  {
+    "subject": "Física",
+    "title": "refração da luz",
+    "chapter": {
+      "theory": [
+        "A refração decorre da mudança de velocidade da luz entre meios. A lei de Snell relaciona índices e ângulos medidos a partir da normal: n₁ sen θ₁=n₂ sen θ₂."
+      ],
+      "worked": [
+        "Da região de índice 1 para índice 1,5, com incidência de 30°, sen θ₂=1/3, portanto θ₂≈19,5°."
+      ],
+      "warnings": [
+        "Meça os ângulos a partir da normal, não da superfície."
+      ],
+      "check": [
+        "Na incidência normal, o ângulo refratado é zero."
+      ]
+    }
+  },
+  {
+    "subject": "Física",
+    "title": "ondas",
+    "chapter": {
+      "theory": [
+        "A frequência indica oscilações por segundo, o comprimento de onda é a distância entre pontos consecutivos de mesma fase e a velocidade é v=λf."
+      ],
+      "worked": [
+        "Uma onda de 5 Hz com comprimento de 2 m propaga-se a 10 m/s."
+      ],
+      "warnings": [
+        "A frequência não muda na passagem entre meios estacionários."
+      ],
+      "check": [
+        "Para v=340 m/s e f=170 Hz, λ=2 m."
+      ]
+    }
+  },
+  {
+    "subject": "Química",
+    "title": "ligações químicas",
+    "chapter": {
+      "theory": [
+        "Ligações iônicas envolvem atração entre íons de cargas opostas; covalentes envolvem compartilhamento de elétrons. Ligações metálicas apresentam elétrons deslocalizados."
+      ],
+      "worked": [
+        "NaCl forma uma rede iônica; H₂ apresenta ligação covalente entre átomos de hidrogênio."
+      ],
+      "warnings": [
+        "Compostos iônicos sólidos normalmente não conduzem corrente como quando fundidos."
+      ],
+      "check": [
+        "Classifique a ligação em Cl₂: covalente."
+      ]
+    }
+  },
+  {
+    "subject": "Química",
+    "title": "estequiometria",
+    "chapter": {
+      "theory": [
+        "Os coeficientes de uma equação balanceada expressam proporções molares. Converta massas em mols usando n=m/M antes de aplicar a proporção."
+      ],
+      "worked": [
+        "Em 2H₂+O₂→2H₂O, 4 mol de H₂ consomem 2 mol de O₂ e produzem 4 mol de água, se houver reagente suficiente."
+      ],
+      "warnings": [
+        "Não altere índices das fórmulas para balancear."
+      ],
+      "check": [
+        "Para 3 mol de O₂, são necessários 6 mol de H₂."
+      ]
+    }
+  },
+  {
+    "subject": "Química",
+    "title": "soluções e concentração",
+    "chapter": {
+      "theory": [
+        "A concentração em massa é C=m/V; a concentração molar é n/V, normalmente com volume em litros. Na diluição sem perda de soluto, C₁V₁=C₂V₂."
+      ],
+      "worked": [
+        "Diluindo 100 mL de solução 2 mol/L até 400 mL, obtemos 0,5 mol/L."
+      ],
+      "warnings": [
+        "Volume final não é necessariamente o volume de solvente adicionado."
+      ],
+      "check": [
+        "10 g de soluto em 0,5 L de solução: 20 g/L."
+      ]
+    }
+  },
+  {
+    "subject": "Química",
+    "title": "ácidos e bases",
+    "chapter": {
+      "theory": [
+        "Segundo Brønsted-Lowry, ácidos doam prótons e bases os recebem. Em soluções aquosas diluídas, pH≈−log₁₀[H₃O⁺]. A neutralidade da água pura corresponde a pH 7 a 25 °C."
+      ],
+      "worked": [
+        "Uma solução com [H₃O⁺]=10⁻³ mol/L tem pH aproximadamente 3."
+      ],
+      "warnings": [
+        "Força de um ácido não equivale à sua concentração."
+      ],
+      "check": [
+        "Para [H₃O⁺]=10⁻⁵ mol/L, pH≈5."
+      ]
+    }
+  },
+  {
+    "subject": "Química",
+    "title": "termoquímica",
+    "chapter": {
+      "theory": [
+        "A variação de entalpia a pressão constante corresponde ao calor trocado pelo sistema quando há apenas trabalho de expansão. Reações exotérmicas têm ΔH negativo; endotérmicas, positivo."
+      ],
+      "worked": [
+        "Se uma reação libera 100 kJ por mol, dois mols na mesma proporção liberam 200 kJ."
+      ],
+      "warnings": [
+        "Ao inverter uma reação, inverta o sinal de ΔH."
+      ],
+      "check": [
+        "Se ΔH=+50 kJ, a reação é endotérmica."
+      ]
+    }
+  }
+]);
 function norm(s:string){return s.toLocaleLowerCase("pt-BR").normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim();}
 export function getDeepChapter(subject:string,topic:string,heading:string):DeepChapter|undefined{
  const key=norm(heading);
