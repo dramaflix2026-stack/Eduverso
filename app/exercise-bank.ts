@@ -28,7 +28,7 @@ function numberQuestion(question:string,answer:number,wrong1:number,wrong2:numbe
  while(new Set(answers).size!==3&&offset<20){answers[1]=answer+offset;answers[2]=answer-offset;offset++;}
  const position=Math.abs(answer+wrong1+wrong2)%3;
  const choices=[...answers.slice(position),...answers.slice(0,position)].map(String);
- return {question,options:choices,correct:(3-position)%3,explanation,sourceTitle:"Exercício calculado",kind:"calculado",sourceIndex};
+ return {question,options:choices,correct:(3-position)%3,explanation,sourceTitle:"Exercício calculado",kind:"calculado",sourceIndex,level:"fundamentos"};
 }
 function calculatedMath(topic:string,n:number,seed:number):ExerciseItem|null{
  const a=2+(n*7+seed)%43,b=1+(n*5+seed)%19,c=1+(n*7+seed)%17,d=3+(n*11+seed)%31;
@@ -45,6 +45,10 @@ function calculatedMath(topic:string,n:number,seed:number):ExerciseItem|null{
  if(topic==="Álgebra"||topic==="Equações e inequações"||topic==="Sistemas lineares"){const x=1+n%11,coef=2+n%7,intercept=1+(n*3+seed)%12;return numberQuestion(`Resolva a equação ${coef}x + ${intercept} = ${coef*x+intercept}.`,x,x+1,x+2,`Isolando a variável: ${coef}x = ${coef*x}; logo x = ${x}.`);}
  if(topic==="Funções"||topic==="Função afim"){const x=1+n%12,coef=2+n%7;const ans=coef*x+b;return numberQuestion(`Para f(x) = ${coef}x + ${b}, calcule f(${x}).`,ans,coef+b,ans+x,`Substitua x por ${x}: f(${x}) = ${coef}×${x} + ${b} = ${ans}.`);}
  if(topic==="Geometria"||topic==="Geometria espacial"){const ans=a*d;return numberQuestion(`Um retângulo tem base ${a} cm e altura ${d} cm. Qual é a sua área, em cm²?`,ans,2*(a+d),a+d,`Área do retângulo = base × altura = ${a}×${d} = ${ans} cm².`);}
+ if(topic==="Razões e proporções"){const unit=2+n%17,qty=2+n%13,price=unit*qty,target=qty+2+n%9;return numberQuestion(`Se ${qty} unidades custam R$ ${price}, quanto custam ${target} unidades ao mesmo preço unitário?`,unit*target,unit*target+unit,price,`Preço unitário = ${price}/${qty} = ${unit}. Multiplique por ${target}: R$ ${unit*target}.`);}
+ if(topic==="Progressões PA e PG"){const start=a,step=b,index=2+n%15,ans=start+(index-1)*step;return numberQuestion(`Uma progressão aritmética começa em ${start} e tem razão ${step}. Qual é o termo de posição ${index}?`,ans,ans+step,ans-step,`Use aₙ = a₁ + (n − 1)r: ${start} + (${index} − 1) × ${step} = ${ans}.`);}
+ if(topic==="Potenciação e radiciação"){const base=2+n%18,exp=2+n%3,ans=base**exp;return numberQuestion(`Calcule ${base} elevado à potência ${exp}.`,ans,base*(exp+1),ans+base,`Multiplique ${base} por si mesmo ${exp} vezes: ${ans}.`);}
+ if(topic==="Probabilidade"){const red=1+n%15,blue=1+(n*7+seed)%17,total=red+blue;return numberQuestion(`Uma urna contém ${red} bolas vermelhas e ${blue} azuis. Quantos resultados elementares equiprováveis existem ao retirar uma única bola, distinguindo cada bola individualmente?`,total,red,blue,`Cada bola individual corresponde a um resultado elementar. Total = ${red} + ${blue} = ${total}.`);}
  if(topic==="Estatística"){const x=a*3,y=b*3,z=c*3;const ans=(x+y+z)/3;return numberQuestion(`Qual é a média aritmética de ${x}, ${y} e ${z}?`,ans,ans+3,ans-3,`Some os valores e divida por 3: (${x} + ${y} + ${z})/3 = ${ans}.`);}
  return null;
 }
