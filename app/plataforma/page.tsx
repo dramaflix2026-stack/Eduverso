@@ -253,9 +253,9 @@ return <div className="app-shell">
       <button type="button" className={"nav-nested-item "+(active==="Central de Criação"&&creationTool==="biblioteca"?"active":"")} onClick={()=>navigateCreation("biblioteca")}><span className="nav-item-icon" aria-hidden="true">▤</span><span className="nav-child-label">Biblioteca de materiais prontos</span></button>
     </div>}
   </div>
-  <div className="side-caption" style={{marginTop:18,marginBottom:9}}>COMPLEMENTOS PREMIUM</div>
-  <Link href="/atlas-premium" onClick={()=>setMenu(false)} className="nav-group-toggle nav-paid-link" aria-label="Atlas Premium, conteúdo pago, R$ 29,90"><span className="nav-group-icon" aria-hidden="true">🦴</span><span className="nav-group-title">Atlas Premium</span><span className="nav-paid-price" aria-hidden="true">🔒 R$ 29,90</span></Link>
-  <Link href="/redacao-premium" onClick={()=>setMenu(false)} className="nav-group-toggle nav-paid-link" aria-label="Laboratório de Redação ENEM, conteúdo pago, R$ 19,90, em desenvolvimento"><span className="nav-group-icon" aria-hidden="true">✍️</span><span className="nav-group-title">Lab. de Redação ENEM</span><span className="nav-paid-price" aria-hidden="true">🔒 R$ 19,90</span></Link>
+  <div className="side-caption" style={{marginTop:18,marginBottom:9}}>BÔNUS PREMIUM</div>
+  <Link href="/atlas-premium" onClick={()=>setMenu(false)} className="nav-group-toggle nav-paid-link" aria-label="Atlas Premium, bônus"><span className="nav-group-icon" aria-hidden="true">🦴</span><span className="nav-group-title">Atlas Premium</span><span className="nav-paid-price" aria-hidden="true">BÔNUS</span></Link>
+  <Link href="/redacao-premium" onClick={()=>setMenu(false)} className="nav-group-toggle nav-paid-link" aria-label="Laboratório de Redação ENEM, bônus, em desenvolvimento"><span className="nav-group-icon" aria-hidden="true">✍️</span><span className="nav-group-title">Lab. de Redação ENEM</span><span className="nav-paid-price" aria-hidden="true">BÔNUS</span></Link>
 </nav>
 <div className="side-caption bottom-caption">MINHA ÁREA</div>
 <nav className="side-nav" aria-label="Minha área">
