@@ -524,6 +524,152 @@ schoolEditorial.push(...[
     }
   }
 ]);
+schoolEditorial.push(...[
+  {
+    "subject": "Matemática",
+    "title": "áreas de figuras planas",
+    "chapter": {
+      "theory": [
+        "A área mede a extensão de uma superfície em unidades quadradas. Retângulos têm área bh, triângulos bh/2 e círculos πr²."
+      ],
+      "worked": [
+        "Um terreno triangular de base 12 m e altura perpendicular 8 m tem área 48 m²."
+      ],
+      "warnings": [
+        "Não confunda perímetro com área."
+      ],
+      "check": [
+        "Área de círculo de raio 3: 9π."
+      ]
+    }
+  },
+  {
+    "subject": "Matemática",
+    "title": "geometria espacial",
+    "chapter": {
+      "theory": [
+        "O volume de um prisma é a área da base multiplicada pela altura perpendicular. Pirâmides com mesma base e altura têm um terço desse volume."
+      ],
+      "worked": [
+        "Uma caixa de 4 por 5 por 6 cm tem volume 120 cm³."
+      ],
+      "warnings": [
+        "Converta todas as medidas para a mesma unidade."
+      ],
+      "check": [
+        "Volume de cubo de aresta 5: 125 cm³."
+      ]
+    }
+  },
+  {
+    "subject": "Matemática",
+    "title": "razões trigonométricas",
+    "chapter": {
+      "theory": [
+        "No triângulo retângulo, seno é cateto oposto sobre hipotenusa, cosseno é adjacente sobre hipotenusa e tangente é oposto sobre adjacente."
+      ],
+      "worked": [
+        "Uma escada de 10 m inclinada a 30° em relação ao solo alcança 10 sen 30° = 5 m de altura."
+      ],
+      "warnings": [
+        "Identifique os catetos em relação ao ângulo escolhido."
+      ],
+      "check": [
+        "Se tan θ=3/4 e o adjacente mede 8, o oposto mede 6."
+      ]
+    }
+  },
+  {
+    "subject": "Matemática",
+    "title": "análise combinatória",
+    "chapter": {
+      "theory": [
+        "O princípio multiplicativo conta escolhas sucessivas multiplicando o número de opções disponíveis em cada etapa. Permutações de n elementos distintos totalizam n!."
+      ],
+      "worked": [
+        "Com 4 camisetas e 3 calças há 12 combinações de roupas."
+      ],
+      "warnings": [
+        "Verifique se a ordem importa e se a repetição é permitida."
+      ],
+      "check": [
+        "Quantas filas de 5 pessoas distintas? 120."
+      ]
+    }
+  },
+  {
+    "subject": "Matemática",
+    "title": "combinação simples",
+    "chapter": {
+      "theory": [
+        "Escolher k elementos entre n distintos sem considerar a ordem produz C(n,k)=n!/[k!(n−k)!]."
+      ],
+      "worked": [
+        "Uma comissão de 3 entre 5 pessoas pode ser formada de 5!/(3!2!)=10 maneiras."
+      ],
+      "warnings": [
+        "Não conte a mesma comissão em ordens diferentes."
+      ],
+      "check": [
+        "Escolha 2 entre 8: 28 maneiras."
+      ]
+    }
+  },
+  {
+    "subject": "Matemática",
+    "title": "variância e desvio padrão",
+    "chapter": {
+      "theory": [
+        "A variância populacional é a média dos quadrados dos desvios em relação à média. O desvio padrão é sua raiz quadrada e tem a mesma unidade dos dados."
+      ],
+      "worked": [
+        "Para 2,4,6, a média é 4, a variância populacional é 8/3 e o desvio padrão é √(8/3)."
+      ],
+      "warnings": [
+        "A variância amostral usual divide por n−1, não n."
+      ],
+      "check": [
+        "Dados 5,5,5: desvio padrão zero."
+      ]
+    }
+  },
+  {
+    "subject": "Matemática",
+    "title": "juros compostos",
+    "chapter": {
+      "theory": [
+        "O montante de um capital C aplicado a uma taxa i por período durante n períodos é M=C(1+i)^n. Os juros acumulados são M−C."
+      ],
+      "worked": [
+        "R$1000 a 10% por período durante dois períodos resultam em R$1210."
+      ],
+      "warnings": [
+        "Taxa e prazo precisam usar a mesma unidade temporal."
+      ],
+      "check": [
+        "R$200 a 5% por dois períodos: R$220,50."
+      ]
+    }
+  },
+  {
+    "subject": "Matemática",
+    "title": "sistemas de equações",
+    "chapter": {
+      "theory": [
+        "Resolver um sistema significa encontrar valores que satisfazem simultaneamente todas as equações. Substituição e eliminação são métodos algébricos úteis."
+      ],
+      "worked": [
+        "Para x+y=10 e x−y=2, somando obtemos 2x=12; logo x=6 e y=4."
+      ],
+      "warnings": [
+        "Confira a solução em todas as equações."
+      ],
+      "check": [
+        "Resolva x+y=7 e x−y=1: x=4, y=3."
+      ]
+    }
+  }
+]);
 function norm(s:string){return s.toLocaleLowerCase("pt-BR").normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim();}
 export function getDeepChapter(subject:string,topic:string,heading:string):DeepChapter|undefined{
  const key=norm(heading);
