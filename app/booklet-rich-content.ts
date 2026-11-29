@@ -1288,9 +1288,97 @@ schoolEditorial.push(...[
     }
   }
 ]);
+const geometryEditorial:Record<string,DeepChapter>={
+  "Pontos, retas e planos": {
+    "theory": [
+      "Na geometria euclidiana, ponto, reta e plano são conceitos primitivos: não são definidos a partir de objetos mais simples. Um ponto não possui dimensão, uma reta possui uma dimensão e um plano possui duas. Marcas feitas com lápis são representações físicas desses objetos ideais, e não os próprios objetos.",
+      "Dois pontos distintos determinam uma única reta. Três pontos não colineares determinam um único plano. Se dois pontos de uma reta pertencem a um plano, toda a reta pertence a esse plano. Essas propriedades permitem construir figuras e justificar relações de incidência sem depender da aparência de um desenho.",
+      "Retas coplanares distintas podem ser paralelas ou concorrentes. No espaço, também existem retas reversas, que não se encontram e não pertencem a um mesmo plano. A distinção é importante ao interpretar estruturas tridimensionais, pois duas retas que parecem cruzar em uma fotografia podem estar em profundidades diferentes."
+    ],
+    "worked": [
+      "Considere os vértices A, B e C de um triângulo não degenerado. A e B determinam a reta AB; A e C determinam outra reta, AC. Ambas pertencem ao plano determinado pelos três vértices e se encontram em A.",
+      "Em uma caixa retangular, duas arestas opostas de uma mesma face são paralelas. Uma aresta vertical e uma aresta horizontal de outra face podem ser reversas, desde que não compartilhem vértice nem plano."
+    ],
+    "warnings": [
+      "Não confunda uma reta ilimitada com o segmento desenhado no papel. Três pontos colineares não determinam um plano único."
+    ],
+    "check": [
+      "Explique por que dois pontos distintos determinam uma reta, mas não determinam um plano único."
+    ]
+  },
+  "Segmentos e semirretas": {
+    "theory": [
+      "Um segmento AB é a parte da reta compreendida entre os pontos A e B, incluindo ambas as extremidades. Seu comprimento é uma grandeza não negativa, medida em unidades como centímetros ou metros. Trocar a ordem dos extremos não altera o segmento nem seu comprimento.",
+      "Uma semirreta AB começa em A, passa por B e continua indefinidamente nessa direção. A semirreta BA tem outra origem e direção oposta. Duas semirretas de mesma origem e sentidos opostos formam uma reta completa. Essa distinção fundamenta a definição geométrica de ângulo.",
+      "Se C está entre A e B, vale a adição de segmentos: AB = AC + CB. O ponto médio divide um segmento em duas partes de igual comprimento. Em uma reta numérica, a distância entre coordenadas a e b é o valor absoluto de b menos a, independentemente da ordem."
+    ],
+    "worked": [
+      "Em uma régua, A está na posição 2 cm, B na posição 11 cm e C na posição 5 cm. Calculamos AB = 11 − 2 = 9 cm, AC = 5 − 2 = 3 cm e CB = 11 − 5 = 6 cm. A soma 3 + 6 confirma o comprimento total.",
+      "O ponto médio de AB tem coordenada (2 + 11)/2 = 6,5 cm. A distância de cada extremo ao ponto médio é 4,5 cm."
+    ],
+    "warnings": [
+      "A semirreta não possui comprimento finito. Não confunda coordenada de um ponto com distância entre dois pontos."
+    ],
+    "check": [
+      "Determine o ponto médio de um segmento cujas extremidades estão nas coordenadas −4 e 8."
+    ]
+  },
+  "Ângulos e medidas": {
+    "theory": [
+      "Um ângulo é determinado por duas semirretas com origem comum, chamada vértice. Sua medida descreve a abertura entre os lados, não o comprimento das semirretas desenhadas. Uma volta completa corresponde a 360 graus ou 2π radianos; meia volta corresponde a 180 graus ou π radianos.",
+      "Ângulos agudos medem mais de zero e menos de 90 graus; retos medem 90 graus; obtusos ficam entre 90 e 180 graus; rasos medem 180 graus. Dois ângulos são complementares quando somam 90 graus e suplementares quando somam 180 graus. Ângulos opostos pelo vértice possuem medidas iguais.",
+      "A conversão entre graus e radianos usa a relação 180° = π radianos. Multiplicar uma medida em graus por π/180 fornece radianos. A medida em radianos relaciona o comprimento de um arco ao raio da circunferência, sendo particularmente útil na trigonometria."
+    ],
+    "worked": [
+      "Duas retas concorrentes formam um ângulo de 65°. O ângulo adjacente suplementar mede 180° − 65° = 115°. O ângulo oposto ao primeiro mede 65°, e o quarto mede 115°. A soma das quatro medidas é 360°.",
+      "Para converter 60° em radianos, calculamos 60π/180 = π/3. Em uma circunferência de raio 6 cm, o arco correspondente mede 6π/3 = 2π cm."
+    ],
+    "warnings": [
+      "Não confunda complementar com suplementar. Verifique se a calculadora está em graus ou radianos antes de calcular funções trigonométricas."
+    ],
+    "check": [
+      "Calcule o suplemento de 38° e converta 90° em radianos."
+    ]
+  },
+  "Triângulos": {
+    "theory": [
+      "Um triângulo é um polígono formado por três vértices não colineares e três segmentos. Na geometria plana euclidiana, seus ângulos internos somam 180 graus. Essa propriedade pode ser demonstrada traçando por um vértice uma reta paralela ao lado oposto e identificando ângulos alternos internos.",
+      "Quanto aos lados, triângulos podem ser equiláteros, isósceles ou escalenos. Quanto aos ângulos, podem ser acutângulos, retângulos ou obtusângulos. A desigualdade triangular exige que cada lado seja menor que a soma dos outros dois; caso contrário, os segmentos não fecham uma figura triangular não degenerada.",
+      "A área é metade do produto de uma base pela altura perpendicular correspondente. Em triângulos retângulos, o teorema de Pitágoras relaciona os catetos e a hipotenusa. A semelhança permite determinar comprimentos por proporcionalidade quando os ângulos correspondentes são iguais."
+    ],
+    "worked": [
+      "Um triângulo possui ângulos de 40° e 60°. O terceiro mede 180° − 40° − 60° = 80°. Como todos são menores que 90°, o triângulo é acutângulo.",
+      "Um triângulo retângulo tem catetos de 6 e 8 cm. A hipotenusa mede √(36 + 64) = 10 cm. Sua área é 6 × 8 / 2 = 24 cm². Os lados satisfazem a desigualdade triangular, pois 6 + 8 > 10."
+    ],
+    "warnings": [
+      "A altura não é necessariamente um lado do triângulo. Pitágoras só se aplica diretamente a triângulos retângulos."
+    ],
+    "check": [
+      "Verifique se segmentos de 3, 4 e 8 cm podem formar um triângulo. Justifique."
+    ]
+  },
+  "Quadriláteros": {
+    "theory": [
+      "Quadriláteros simples possuem quatro lados e quatro vértices. Uma diagonal interna de um quadrilátero convexo o divide em dois triângulos, demonstrando que a soma dos ângulos internos é 360 graus. As propriedades particulares dependem do paralelismo, da igualdade de lados e das medidas angulares.",
+      "Paralelogramos possuem dois pares de lados opostos paralelos. Retângulos são paralelogramos com quatro ângulos retos; losangos possuem quatro lados iguais; quadrados satisfazem simultaneamente as propriedades de retângulo e losango. As diagonais de um paralelogramo se cortam ao meio, mas não são necessariamente iguais nem perpendiculares.",
+      "A área de um paralelogramo é base vezes altura perpendicular. A área do trapézio é a média das bases paralelas multiplicada pela altura. Para losangos, metade do produto das diagonais fornece a área. Essas fórmulas expressam decomposições ou rearranjos de figuras, e não apenas regras de memorização."
+    ],
+    "worked": [
+      "Um trapézio possui bases de 12 e 8 cm e altura de 5 cm. Sua área é (12 + 8) × 5 / 2 = 50 cm². A média das bases é 10 cm, equivalente à base de um retângulo de mesma altura e área.",
+      "Um retângulo de lados 6 e 8 cm tem área de 48 cm², perímetro de 28 cm e diagonal de 10 cm pelo teorema de Pitágoras. As unidades distinguem comprimento de área."
+    ],
+    "warnings": [
+      "Nem todo losango é quadrado. A altura de um trapézio não deve ser confundida com o comprimento de seu lado inclinado."
+    ],
+    "check": [
+      "Calcule a área de um losango cujas diagonais medem 10 e 14 cm."
+    ]
+  }
+};
 function norm(s:string){return s.toLocaleLowerCase("pt-BR").normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim();}
 export function getDeepChapter(subject:string,topic:string,heading:string):DeepChapter|undefined{
  const key=norm(heading);
+ if(norm(subject)==="matematica"&&norm(topic)==="geometria"){const entry=Object.entries(geometryEditorial).find(([label])=>norm(label)===key);if(entry)return entry[1];}
  const school=schoolEditorial.find(x=>norm(x.subject)===norm(subject)&&norm(x.title)===key);
  if(school)return school.chapter;
  if(norm(subject)==="matematica"&&norm(topic).includes("porcentagem"))return Object.entries(pct).find(([label])=>norm(label)===key)?.[1];
