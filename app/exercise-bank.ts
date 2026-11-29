@@ -10,8 +10,8 @@ export type ExerciseItem={
 };
 /** Integridade estrutural: ainda exige conferência editorial do conhecimento. */
 export function isValidExercise(q:Pick<ExerciseItem,"question"|"options"|"correct"|"explanation">):boolean{
- const norm=(v:string)=>v.normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim().toLowerCase();
- if(q.question.trim().length<16||q.options.length<3||q.correct<0||q.correct>=q.options.length)return false;
+ const norm=(v:string)=>v.normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim().replace(/\s+/g," ").toLowerCase();
+ if(q.question.trim().length<16||q.options.length<3||!Number.isInteger(q.correct)||q.correct<0||q.correct>=q.options.length)return false;
  if(!q.options[q.correct]||q.explanation.trim().length<24)return false;
  if(q.options.some(o=>!o||!o.trim()))return false;
  return new Set(q.options.map(norm)).size===q.options.length;
@@ -26,7 +26,7 @@ function numberQuestion(question:string,answer:number,wrong1:number,wrong2:numbe
  // Nunca exibir alternativas numericamente iguais.
  let offset=1;
  while(new Set(answers).size!==3&&offset<20){answers[1]=answer+offset;answers[2]=answer-offset;offset++;}
- const position=Math.abs(answer+wrong1+wrong2)%3;
+ const position=Math.abs(Math.trunc(answer+wrong1+wrong2))%3;
  const choices=[...answers.slice(position),...answers.slice(0,position)].map(String);
  return {question,options:choices,correct:(3-position)%3,explanation,sourceTitle:"Exercício calculado",kind:"calculado",sourceIndex,level:"fundamentos"};
 }
@@ -42,9 +42,11 @@ function calculatedMath(topic:string,n:number,seed:number):ExerciseItem|null{
   return numberQuestion(`A = [[${a},${b}],[${c},${d}]]. Na matriz transposta Aᵀ, quanto vale o elemento a₁₂?`,c,b,a,`Transpor troca linhas e colunas. Aᵀ₁₂ = A₂₁ = ${c}.`);
  }
  if(topic==="Porcentagem"){const pct=5*(1+n%16),value=20*(2+(n*7+seed)%211),answer=pct*value/100;return numberQuestion(`Calcule ${pct}% de ${value}.`,answer,answer+value/20,answer+pct,`Multiplique ${value} por ${pct}/100: resultado = ${answer}.`);}
- if(topic==="Álgebra"||topic==="Equações e inequações"||topic==="Sistemas lineares"){const x=1+n%11,coef=2+n%7,intercept=1+(n*3+seed)%12;return numberQuestion(`Resolva a equação ${coef}x + ${intercept} = ${coef*x+intercept}.`,x,x+1,x+2,`Isolando a variável: ${coef}x = ${coef*x}; logo x = ${x}.`);}
+ if(topic==="Sistemas lineares"){const x=1+n%19,y=1+(n*7+seed)%23;return numberQuestion(`No sistema x + y = ${x+y} e x − y = ${x-y}, qual é o valor de x?`,x,y,x+y,`Somando as equações, 2x = ${2*x}; portanto x = ${x}.`);}
+ if(topic==="Álgebra"||topic==="Equações e inequações"){const x=1+n%11,coef=2+n%7,intercept=1+(n*3+seed)%12;return numberQuestion(`Resolva a equação ${coef}x + ${intercept} = ${coef*x+intercept}.`,x,x+1,x+2,`Isolando a variável: ${coef}x = ${coef*x}; logo x = ${x}.`);}
  if(topic==="Funções"||topic==="Função afim"){const x=1+n%12,coef=2+n%7;const ans=coef*x+b;return numberQuestion(`Para f(x) = ${coef}x + ${b}, calcule f(${x}).`,ans,coef+b,ans+x,`Substitua x por ${x}: f(${x}) = ${coef}×${x} + ${b} = ${ans}.`);}
- if(topic==="Geometria"||topic==="Geometria espacial"){const ans=a*d;return numberQuestion(`Um retângulo tem base ${a} cm e altura ${d} cm. Qual é a sua área, em cm²?`,ans,2*(a+d),a+d,`Área do retângulo = base × altura = ${a}×${d} = ${ans} cm².`);}
+ if(topic==="Geometria espacial"){const h=2+n%13,ans=a*d*h;return numberQuestion(`Um paralelepípedo retângulo mede ${a} cm, ${d} cm e ${h} cm. Qual é seu volume em cm³?`,ans,a*d,2*(a*d+a*h+d*h),`Volume = comprimento × largura × altura = ${a} × ${d} × ${h} = ${ans} cm³.`);}
+ if(topic==="Geometria"){const ans=a*d;return numberQuestion(`Um retângulo tem base ${a} cm e altura ${d} cm. Qual é a sua área, em cm²?`,ans,2*(a+d),a+d,`Área do retângulo = base × altura = ${a}×${d} = ${ans} cm².`);}
  if(topic==="Razões e proporções"){const unit=2+n%17,qty=2+n%13,price=unit*qty,target=qty+2+n%9;return numberQuestion(`Se ${qty} unidades custam R$ ${price}, quanto custam ${target} unidades ao mesmo preço unitário?`,unit*target,unit*target+unit,price,`Preço unitário = ${price}/${qty} = ${unit}. Multiplique por ${target}: R$ ${unit*target}.`);}
  if(topic==="Progressões PA e PG"){const start=a,step=b,index=2+n%15,ans=start+(index-1)*step;return numberQuestion(`Uma progressão aritmética começa em ${start} e tem razão ${step}. Qual é o termo de posição ${index}?`,ans,ans+step,ans-step,`Use aₙ = a₁ + (n − 1)r: ${start} + (${index} − 1) × ${step} = ${ans}.`);}
  if(topic==="Potenciação e radiciação"){const base=2+n%18,exp=2+n%3,ans=base**exp;return numberQuestion(`Calcule ${base} elevado à potência ${exp}.`,ans,base*(exp+1),ans+base,`Multiplique ${base} por si mesmo ${exp} vezes: ${ans}.`);}
