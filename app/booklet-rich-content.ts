@@ -852,6 +852,188 @@ schoolEditorial.push(...[
     }
   }
 ]);
+schoolEditorial.push(...[
+  {
+    "subject": "Biologia",
+    "title": "fotossíntese",
+    "chapter": {
+      "theory": [
+        "A fotossíntese converte energia luminosa em energia química. Nas plantas, as reações luminosas nos tilacoides produzem ATP e NADPH; o ciclo de Calvin utiliza esses produtos na fixação de carbono."
+      ],
+      "worked": [
+        "Uma planta iluminada utiliza CO₂ e água na produção de compostos orgânicos; o oxigênio liberado provém da água."
+      ],
+      "warnings": [
+        "Plantas também realizam respiração celular."
+      ],
+      "check": [
+        "Onde ocorre o ciclo de Calvin? No estroma do cloroplasto."
+      ]
+    }
+  },
+  {
+    "subject": "Biologia",
+    "title": "respiração celular",
+    "chapter": {
+      "theory": [
+        "A glicólise ocorre no citosol e converte glicose em piruvato. Em células eucarióticas aeróbias, etapas mitocondriais oxidam derivados do piruvato e produzem ATP por fosforilação oxidativa."
+      ],
+      "worked": [
+        "Na cadeia respiratória aeróbia, o oxigênio atua como aceptor final de elétrons, contribuindo para a formação de água."
+      ],
+      "warnings": [
+        "Não confunda respiração celular com ventilação pulmonar."
+      ],
+      "check": [
+        "Onde ocorre a glicólise? No citosol."
+      ]
+    }
+  },
+  {
+    "subject": "Biologia",
+    "title": "mitose e meiose",
+    "chapter": {
+      "theory": [
+        "A mitose conserva o número cromossômico das células-filhas. A meiose inclui duas divisões após uma replicação do DNA e reduz a ploidia, favorecendo a variabilidade genética."
+      ],
+      "worked": [
+        "Uma célula diploide humana com 46 cromossomos pode originar células haploides com 23 cromossomos por meiose."
+      ],
+      "warnings": [
+        "A duplicação do DNA não duplica imediatamente o número de cromossomos contado pelos centrômeros."
+      ],
+      "check": [
+        "Em qual divisão meiótica se separam os homólogos? Meiose I."
+      ]
+    }
+  },
+  {
+    "subject": "Biologia",
+    "title": "cadeias alimentares",
+    "chapter": {
+      "theory": [
+        "Produtores incorporam energia ao sistema por autotrofia; consumidores obtêm matéria e energia pela alimentação. Decompositores participam da reciclagem de nutrientes. A energia disponível tende a diminuir entre níveis tróficos."
+      ],
+      "worked": [
+        "Na cadeia capim → gafanhoto → sapo, o gafanhoto é consumidor primário e o sapo é secundário."
+      ],
+      "warnings": [
+        "Energia flui; matéria circula."
+      ],
+      "check": [
+        "Qual o nível trófico do capim? Produtor."
+      ]
+    }
+  },
+  {
+    "subject": "Biologia",
+    "title": "seleção natural",
+    "chapter": {
+      "theory": [
+        "A seleção natural resulta de diferenças hereditárias no sucesso reprodutivo em determinado ambiente. Ao longo das gerações, frequências de variantes podem mudar na população."
+      ],
+      "worked": [
+        "Em uma população bacteriana com variantes resistentes, um antibiótico pode favorecer a reprodução relativa das resistentes sobreviventes."
+      ],
+      "warnings": [
+        "Indivíduos não evoluem por necessidade; populações mudam ao longo das gerações."
+      ],
+      "check": [
+        "A seleção natural exige variação hereditária? Sim, para produzir resposta evolutiva."
+      ]
+    }
+  },
+  {
+    "subject": "Geografia",
+    "title": "urbanização",
+    "chapter": {
+      "theory": [
+        "Urbanização é o aumento da participação da população urbana na população total. Pode envolver migração, crescimento demográfico e reclassificação territorial. Infraestrutura e acesso a serviços são dimensões centrais da análise urbana."
+      ],
+      "worked": [
+        "Uma cidade que cresce rapidamente sem expansão proporcional do saneamento pode apresentar maior desigualdade no acesso a serviços."
+      ],
+      "warnings": [
+        "Crescimento absoluto da população urbana não é necessariamente aumento da taxa de urbanização."
+      ],
+      "check": [
+        "Se 80 de 100 habitantes vivem em áreas urbanas, a taxa é 80%."
+      ]
+    }
+  },
+  {
+    "subject": "Geografia",
+    "title": "globalização",
+    "chapter": {
+      "theory": [
+        "A globalização intensifica fluxos de mercadorias, capitais, informações e pessoas. Redes logísticas e digitais conectam territórios de maneira desigual, formando cadeias produtivas internacionais."
+      ],
+      "worked": [
+        "Um celular pode ser projetado em um país, utilizar componentes de outros e ser montado em um terceiro."
+      ],
+      "warnings": [
+        "Integração econômica não implica distribuição igualitária de benefícios."
+      ],
+      "check": [
+        "Cite uma infraestrutura facilitadora: redes de telecomunicações."
+      ]
+    }
+  },
+  {
+    "subject": "Geografia",
+    "title": "cartografia e escalas",
+    "chapter": {
+      "theory": [
+        "A escala expressa a relação entre distância no mapa e distância real em unidades iguais. Em 1:100.000, uma unidade no mapa representa 100.000 unidades no terreno."
+      ],
+      "worked": [
+        "Em um mapa 1:50.000, 4 cm representam 200.000 cm, ou 2 km."
+      ],
+      "warnings": [
+        "Escalas com denominadores menores representam áreas com maior detalhamento, em condições comparáveis."
+      ],
+      "check": [
+        "Em 1:200.000, 3 cm representam 6 km."
+      ]
+    }
+  },
+  {
+    "subject": "Geografia",
+    "title": "dinâmica demográfica",
+    "chapter": {
+      "theory": [
+        "O crescimento populacional resulta do saldo natural, nascimentos menos mortes, e do saldo migratório, entradas menos saídas. A estrutura etária ajuda a interpretar demandas por educação, trabalho e saúde."
+      ],
+      "worked": [
+        "Com 120 nascimentos, 80 mortes, 30 entradas e 20 saídas, a população cresce em 50 pessoas."
+      ],
+      "warnings": [
+        "Taxa de natalidade e número absoluto de nascimentos são medidas diferentes."
+      ],
+      "check": [
+        "Se nascimentos e mortes se igualam e o saldo migratório é zero, o crescimento é zero."
+      ]
+    }
+  },
+  {
+    "subject": "Geografia",
+    "title": "recursos hídricos",
+    "chapter": {
+      "theory": [
+        "Uma bacia hidrográfica reúne áreas que drenam para um sistema fluvial comum. Relevo, cobertura vegetal, solos e uso da terra influenciam infiltração e escoamento superficial."
+      ],
+      "worked": [
+        "A impermeabilização urbana pode reduzir a infiltração e acelerar o escoamento, aumentando o risco de alagamentos."
+      ],
+      "warnings": [
+        "Disponibilidade de água não equivale automaticamente a acesso à água potável."
+      ],
+      "check": [
+        "Cite uma medida de redução do escoamento urbano: ampliar superfícies permeáveis."
+      ]
+    }
+  }
+]);
 function norm(s:string){return s.toLocaleLowerCase("pt-BR").normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim();}
 export function getDeepChapter(subject:string,topic:string,heading:string):DeepChapter|undefined{
  const key=norm(heading);
