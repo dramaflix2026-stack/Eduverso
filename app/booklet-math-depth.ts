@@ -1451,6 +1451,94 @@ export const mathDepthSupplement: Record<string, Record<string, Pick<DeepChapter
       "worked": [
         "Na sequência 1, 3, 9, 27, o quinto termo é 3⁴=81. A soma dos cinco primeiros termos é 121. Se são distribuídos dois materiais na primeira etapa e o número triplica em cada etapa seguinte, na quarta etapa são distribuídos 2·3³=54 materiais; o total acumulado é 2+6+18+54=80. Uma resposta de 162 para a quarta etapa indicaria uma multiplicação a mais. A contagem das transições começa somente após o termo inicial."
       ]
+    },
+    "Conceitos e fundamentos": {
+      "theory": [
+        "Uma sequência pode ser definida por uma regra explícita ou por uma relação entre termos consecutivos. Na progressão aritmética, acrescenta-se sempre a mesma diferença r. Na progressão geométrica, multiplica-se sempre pelo mesmo fator q. Uma PA crescente pode apresentar incrementos pequenos ou grandes, mas esses incrementos permanecem iguais. Em uma PG de primeiro termo positivo e razão maior que um, os incrementos absolutos aumentam. Uma sequência constante não nula pode pertencer às duas classes, com r=0 e q=1. Nem toda sequência numérica apresenta um desses padrões."
+      ],
+      "worked": [
+        "A sequência 3, 6, 12 possui razão geométrica dois, portanto seu próximo termo é 24. As diferenças são três e seis, de modo que não formam uma PA. Compare 3, 6, 9, 12: nesse caso as diferenças são sempre três e a sequência é aritmética. Um salário que aumenta R$ 100 por ano segue uma PA se não houver outras alterações; um salário que cresce 10% a cada ano segue uma PG com razão 1,1. Em ambos os casos, o primeiro termo deve representar claramente o valor inicial ou o valor do primeiro período, conforme o enunciado."
+      ]
+    },
+    "Termo geral da PA": {
+      "theory": [
+        "A fórmula do termo geral de uma PA decorre da contagem de deslocamentos entre posições. Se a primeira posição contém a₁, a segunda contém a₁+r e a terceira contém a₁+2r. Portanto a posição n contém a₁+(n−1)r. Para recuperar uma posição anterior, a diferença de índices pode ser negativa. Também podemos determinar a razão a partir de dois termos conhecidos em posições distintas, sem listar todos os valores intermediários. A fórmula vale para qualquer razão real e índices inteiros positivos; o domínio dos índices não deve ser confundido com os valores que os termos podem assumir."
+      ],
+      "worked": [
+        "Na PA 2, 5, 8, a razão é 3. O sexto termo vale 2+(6−1)·3=17. Se conhecemos a quarta posição, cujo valor é 11, podemos avançar diretamente dois passos e obter 11+2·3=17. Para uma PA em que a₃=10 e a₇=26, a razão é (26−10)/(7−3)=4. O primeiro termo é 10−2·4=2. A fórmula passa a ser aₙ=2+4(n−1). Conferindo a sétima posição, encontramos 2+24=26. A distinção entre seis termos e cinco intervalos evita o erro de adicionar a razão uma vez a mais."
+      ]
+    },
+    "Termo geral da PG": {
+      "theory": [
+        "Cada avanço de posição em uma PG corresponde à multiplicação pelo fator q. Partindo de a₁, o segundo termo é a₁q e o terceiro é a₁q². Na posição n, existem n−1 aplicações do fator. Se o primeiro termo é não nulo, podemos recuperar a razão dividindo termos consecutivos sempre que o denominador for não nulo. Razões negativas provocam alternância de sinais; uma razão positiva inferior a um reduz o módulo dos termos não nulos. A escolha da unidade temporal do índice precisa ser coerente com o fator de evolução quando a sequência representa uma situação real."
+      ],
+      "worked": [
+        "Na PG 3, 6, 12, a razão é dois. O quinto termo vale 3·2⁴=48. Observe que quatro multiplicações separam a primeira posição da quinta. Para uma PG de primeiro termo 81 e razão 1/3, os primeiros valores são 81, 27, 9, 3 e 1. O quinto termo é 81·(1/3)⁴=1. Se a razão fosse −2 e o primeiro termo fosse 3, a sequência seria 3, −6, 12, −24, 48. Embora o quinto termo coincida com o exemplo inicial, os termos intermediários são diferentes. Identificar a razão e seu sinal é indispensável."
+      ]
+    },
+    "Soma dos termos da PA": {
+      "theory": [
+        "Uma soma aritmética pode ser calculada pela média dos termos extremos multiplicada pela quantidade de termos. Essa média coincide com a média de toda a sequência porque cada par de posições simétricas apresenta a mesma soma. A demonstração consiste em escrever os termos na ordem original e na ordem inversa, somando as duas listas posição por posição. A identidade resultante é 2Sₙ=n(a₁+aₙ). Quando o último termo não é conhecido, determine-o antes pelo termo geral. A fórmula também funciona para razões negativas e para uma sequência constante, mas pressupõe que os termos incluídos pertençam a uma PA."
+      ],
+      "worked": [
+        "Para somar os cinco primeiros termos de 1, 2, 3, 4, 5, calcule 5·(1+5)/2=15. A média dos termos é três e a quantidade é cinco. Uma pessoa guarda R$ 20 na primeira semana e aumenta o depósito em R$ 5 semanalmente durante oito semanas. O oitavo depósito vale 20+7·5=55. O total guardado é 8·(20+55)/2=300 reais. Não confunda o último depósito de R$ 55 com o total de R$ 300. Se a sequência estiver em ordem decrescente, os extremos podem ser invertidos sem alterar sua soma."
+      ]
+    },
+    "Identificando uma PA": {
+      "theory": [
+        "O teste para reconhecer uma progressão aritmética consiste em calcular as diferenças entre cada termo e o imediatamente anterior. Todas devem apresentar o mesmo valor, incluindo o sinal. Uma amostra finita de termos pode ser compatível com uma PA sem determinar necessariamente a regra de uma sequência desconhecida; em exercícios escolares, normalmente o padrão é indicado ou inferido pelo contexto. Uma razão positiva implica crescimento, uma razão negativa implica decrescimento e uma razão nula produz uma sequência constante. O valor da razão não depende da posição inicial da lista."
+      ],
+      "worked": [
+        "Na sequência 12, 9, 6, 3, temos 9−12=−3, 6−9=−3 e 3−6=−3. A razão é −3, portanto o próximo termo, segundo a regra da PA, é zero. Compare 12, 9, 6, 2: as duas primeiras diferenças valem −3, mas a terceira vale −4, de modo que a lista inteira não é aritmética. Uma sequência 4, 4, 4 possui razão zero. Em uma tabela de consumo de água, quedas de cinco litros a cada período representam uma PA enquanto o padrão for mantido; se o reservatório esvaziar, a extrapolação para volumes negativos deixa de fazer sentido físico."
+      ]
+    },
+    "PA decrescente": {
+      "theory": [
+        "Uma PA com razão negativa diminui a cada posição por uma quantidade fixa. Seu termo geral conserva a forma aₙ=a₁+(n−1)r, mas o produto envolvendo r reduz o valor inicial. Uma progressão matemática pode atravessar zero e assumir termos negativos sem violar sua definição. Contudo, se os termos representam estoques, comprimentos ou quantidades de pessoas, pode existir um limite físico que impede continuar aplicando a regra. Para determinar quando a sequência cruza um limite, resolva uma inequação envolvendo o índice e interprete a resposta considerando que os índices são inteiros positivos."
+      ],
+      "worked": [
+        "Na PA 15, 10, 5, 0, a razão é −5 e o próximo termo matemático é −5. O termo geral é 15−5(n−1). Para n=7, obtemos −15. Se esses valores representassem litros restantes em um recipiente, o modelo de retirada constante terminaria na quarta posição, quando o volume chega a zero. Em outra sequência, com a₁=40 e r=−6, queremos localizar o primeiro termo menor que dez. Resolva 40−6(n−1)<10, obtendo n−1>5, isto é, n>6. A primeira posição inteira admissível é sete, cujo valor é quatro."
+      ]
+    },
+    "Identificando uma PG": {
+      "theory": [
+        "Uma progressão geométrica apresenta relação multiplicativa constante entre termos sucessivos. Se todos os termos examinados são não nulos, calcule o quociente de cada termo pelo anterior e compare os resultados. A razão pode ser maior que um, estar entre zero e um ou ser negativa. Uma razão negativa produz alternância de sinais quando o primeiro termo não é zero. Se q=0, todos os termos após o primeiro são nulos, e os quocientes posteriores deixam de estar definidos; nesse caso, utilize a relação de recorrência aₙ₊₁=q·aₙ em vez da divisão."
+      ],
+      "worked": [
+        "Na sequência 2, 10, 50, os quocientes são 10/2=5 e 50/10=5. Logo q=5 e o próximo termo é 250. Já em 16, 8, 4, a razão é 1/2, produzindo decaimento. Em 3, −6, 12, a razão é −2, de modo que o próximo termo é −24. Compare com 2, 10, 40: os quocientes cinco e quatro são distintos, portanto a lista não é uma PG. Uma razão multiplicativa de 1,25 corresponde a aumento de 25% por etapa quando os valores iniciais são positivos. Sempre identifique o fator aplicado ao valor anterior."
+      ]
+    },
+    "Soma finita da PG": {
+      "theory": [
+        "A soma de uma quantidade finita de termos de uma PG pode ser deduzida multiplicando a soma original pela razão. Escreva S=a₁+a₁q+…+a₁qⁿ⁻¹. Então qS=a₁q+…+a₁qⁿ. Subtraindo a primeira igualdade da segunda, os termos intermediários se cancelam e obtemos (q−1)S=a₁(qⁿ−1). Para q diferente de um, a divisão fornece a fórmula da soma finita. Quando q=1, essa divisão não é possível, mas todos os termos são iguais ao primeiro e a soma é n vezes a₁. A fórmula vale para razões negativas e não depende de os termos crescerem ou diminuírem."
+      ],
+      "worked": [
+        "Para 2, 4, 8, 16, temos a₁=2, q=2 e n=4. O total é 2·(2⁴−1)/(2−1)=30, confirmado por 2+4+8+16. Em uma PG com a₁=9 e q=1/3, os quatro primeiros termos são 9, 3, 1 e 1/3, cuja soma vale 40/3. Aplicando 9·(1−(1/3)⁴)/(1−1/3), obtemos o mesmo valor. Para uma sequência constante de cinco termos iguais a sete, a soma é 35. Não aplique a fórmula com denominador q−1 igual a zero, nem confunda qⁿ, que aparece na soma, com qⁿ⁻¹, que aparece no termo geral."
+      ]
+    },
+    "Soma de PG infinita": {
+      "theory": [
+        "Uma série geométrica infinita é analisada como o limite de suas somas parciais. Para primeiro termo não nulo, a condição |q|<1 garante que qⁿ tende a zero quando n aumenta. Aplicando essa propriedade à fórmula da soma finita, obtemos S=a₁/(1−q). Se a razão possui módulo maior ou igual a um, os termos não tendem a zero, portanto a série não converge nesse caso. A convergência não significa que exista um último termo: a soma é um valor limite aproximado por somas com cada vez mais parcelas. Razões negativas com módulo inferior a um também permitem convergência, apesar da alternância dos sinais."
+      ],
+      "worked": [
+        "Na série 3+1,5+0,75+…, a razão é 1/2 e a soma infinita é 3/(1−1/2)=6. As primeiras somas parciais são 3, 4,5, 5,25 e 5,625. Elas se aproximam de seis sem alcançá-lo em uma quantidade finita de termos. Após quatro parcelas, a diferença até o limite é 0,375. Para a série 4−2+1−0,5+…, temos q=−1/2, logo a soma é 4/(1+1/2)=8/3. Já a série 1+2+4+8+… não possui soma real finita, pois suas parcelas crescem. A substituição mecânica na fórmula de convergência não é válida quando sua condição não é satisfeita."
+      ]
+    },
+    "Interpolação aritmética": {
+      "theory": [
+        "Interpolar meios aritméticos significa inserir números entre dois extremos para que a sequência completa tenha diferença constante. Se são inseridos k termos entre os extremos, a sequência terá k+2 termos e k+1 intervalos. A razão é a diferença entre o extremo final e o inicial dividida pelo número de intervalos. Depois de obtê-la, construa cada posição adicionando sucessivamente essa diferença. Os valores inseridos podem ser fracionários ou negativos, a depender dos extremos e da quantidade de meios. A condição fundamental é a igualdade das diferenças, e não a obrigação de produzir inteiros."
+      ],
+      "worked": [
+        "Para inserir um número entre quatro e dez, existem dois intervalos. A razão é (10−4)/2=3 e o termo intermediário vale sete. Para inserir três meios entre 2 e 18, existem quatro intervalos e a razão é 4, fornecendo 2, 6, 10, 14, 18. Se os extremos forem 20 e 5 e quisermos dois meios, temos três intervalos e razão −5, portanto a sequência é 20, 15, 10, 5. Confirme que o último valor construído coincide com o extremo solicitado. Se fossem exigidos termos inteiros e a razão calculada não fosse inteira, essa exigência adicional poderia tornar o problema impossível."
+      ]
+    },
+    "Progressões em situações reais": {
+      "theory": [
+        "A seleção entre PA e PG depende do mecanismo de variação descrito. Acréscimos ou reduções absolutos constantes produzem uma progressão aritmética; alterações proporcionais constantes ao valor atual produzem uma progressão geométrica. Identifique a quantidade inicial, o intervalo de tempo e a unidade da variação. Um aumento anual de cem reais é diferente de um aumento anual de dez por cento. O primeiro altera o valor por uma parcela fixa, enquanto o segundo depende do valor já acumulado. Um modelo matemático descreve hipóteses e não deve ser usado fora das condições em que essas hipóteses são razoáveis."
+      ],
+      "worked": [
+        "Uma população hipotética de 200 indivíduos que dobra anualmente segue uma PG de razão dois. Após três anos, o modelo fornece 200·2³=1600. Se aumentasse 200 indivíduos por ano, os valores seriam 200, 400, 600 e 800, formando uma PA. Em uma sequência de pagamentos, também é necessário distinguir o pagamento de um período da soma acumulada dos pagamentos. Se os depósitos começam em R$ 100 e crescem R$ 20 por mês, o quarto é R$ 160, mas a soma dos quatro é R$ 520. A interpretação correta da pergunta evita usar o termo geral quando o objetivo é calcular um total."
+      ]
     }
   },
   "Matrizes e determinantes": {
