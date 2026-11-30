@@ -91,6 +91,8 @@ function validatedChapters(document:PdfDocumentRequest,titles:string[]):{missing
   const start=starts[index]?.index;
   const next=starts[index+1]?.index??(end>=0?end:sections.length);
   if(start===undefined){missing.push(title);return;}
+  const actual=sections[start].heading.replace(/^\d{2,}\s{2}/,"").replace(/^Capítulo \d+\s*[-–]\s*/,"");
+  if(normalize(actual.trim())!==normalize(title.trim())){missing.push(title);return;}
   const body=sections.slice(start,next);
   const text=Array.from(new Set(body.filter(s=>s.kind!=="summary"&&s.heading!=="Revisão ativa").flatMap(s=>s.paragraphs).map(p=>p.trim().replace(/\s+/g," ")).filter(Boolean)));
   const words=count(text.join(" "));
@@ -191,7 +193,7 @@ export function createOfflineBooklet(args:{
     "Esquemas vetoriais autorais e simplificados, não são mapas, fotografias ou medições."
    ]});
  }
- if(subject==="fisica"&&topic==="mecanica"){
+ if(args.lessons.length===0&&!args.professional&&subject==="fisica"&&topic==="mecanica"){
   if(limit>mechanicsChapters.length)return {
    document:null,reviewed:mechanicsChapters.length,requested:limit,
    missing:Array.from({length:limit-mechanicsChapters.length},(_,i)=>
@@ -230,4 +232,57 @@ export function createOfflineBooklet(args:{
  return {document:{...doc,subtitle:doc.subtitle+" · Material editorial sem IA"},
   reviewed:audit.reviewed,requested:limit,missing:[],
   reason:"Cobertura estrutural mínima verificada. A precisão pedagógica exige revisão editorial."};
+}
+
+/** Combine verified subjects without restarting chapter or exercise numbering. */
+export function combineOfflineBooklets(subject:string,parts:ReadonlyArray<{name:string;result:OfflineBookletResult}>):OfflineBookletResult{
+ const requested=parts.reduce((n,p)=>n+p.result.requested,0);
+ const reviewed=parts.reduce((n,p)=>n+p.result.reviewed,0);
+ const blocked=(missing:string[]):OfflineBookletResult=>({document:null,requested,reviewed,missing,
+  reason:"Um ou mais assuntos não possuem cobertura suficiente ou estrutura compatível. Ajuste a quantidade ou os temas selecionados."});
+ if(!parts.length)return blocked(["Nenhum assunto selecionado."]);
+ const missing=parts.flatMap(p=>p.result.document?[]:[p.name+": "+p.result.reason,...p.result.missing.map(m=>p.name+" — "+m)]);
+ if(missing.length)return blocked(missing);
+ const sections:PdfSection[]=[],questions:PdfSection[]=[],answers:PdfSection[]=[],refs:PdfSection[]=[],index:string[]=[];
+ let chapter=0,activity=0;
+ for(const part of parts){
+  const doc=part.result.document!;
+  const localQuestions=doc.sections.filter(s=>s.kind==="question"),localAnswers=doc.sections.filter(s=>s.kind==="answer");
+  if(localQuestions.length!==localAnswers.length)return blocked([part.name+": quantidade de questões e respostas incompatível."]);
+  sections.push({heading:part.name,kind:"chapter",pageBreakBefore:true,paragraphs:["Bloco de estudo: "+part.name]});
+  let localChapters=0;
+  for(const section of doc.sections){
+   if(section.kind==="question"||section.kind==="answer"||section.kind==="summary")continue;
+   if(/^(Atividades de (fixação|revisão)|Caderno de exercícios|Gabarito|Orientações para conferência)/i.test(section.heading))continue;
+   if(/^(Referências|Leitura[s]? (de referência|para aprofundar)|Fontes para estudo)/i.test(section.heading)){
+    refs.push({...section,heading:part.name+" — "+section.heading,pageBreakBefore:false});continue;
+   }
+   const isChapter=section.kind==="chapter"&&(/^\d{2,}\s{2}/.test(section.heading)||/^Capítulo \d+\s*[-–]/.test(section.heading));
+   if(isChapter){
+    const title=section.heading.replace(/^\d{2,}\s{2}/,"").replace(/^Capítulo \d+\s*[-–]\s*/,"");
+    const heading=String(++chapter).padStart(2,"0")+"  "+title;
+    localChapters++;index.push(heading+" — "+part.name);
+    sections.push({...section,heading});
+   }else sections.push({...section});
+  }
+  if(localChapters!==part.result.requested||part.result.reviewed!==part.result.requested)return blocked([part.name+": quantidade de capítulos divergente da solicitação."]);
+  localQuestions.forEach((question,i)=>{
+   const label="Atividade "+String(++activity).padStart(2,"0")+" — "+part.name;
+   questions.push({...question,heading:label,pageBreakBefore:false});
+   answers.push({...localAnswers[i],heading:label,pageBreakBefore:false});
+  });
+ }
+ if(chapter!==requested)return blocked(["Quantidade total de capítulos divergente."]);
+ const combined:PdfSection[]=[{heading:"Índice geral",kind:"summary",paragraphs:index},...sections];
+ if(questions.length)combined.push(
+  {heading:"Atividades de fixação — todos os assuntos",kind:"chapter",pageBreakBefore:true,paragraphs:["Resolva todas as atividades antes de consultar o gabarito."]},
+  ...questions,
+  {heading:"Gabarito comentado — todos os assuntos",kind:"chapter",pageBreakBefore:true,paragraphs:["Confira as respostas pelo número da atividade e pelo assunto indicado."]},
+  ...answers);
+ if(refs.length)combined.push({heading:"Referências por assunto",kind:"chapter",pageBreakBefore:true,paragraphs:["Leituras complementares dos blocos selecionados."]},...refs);
+ const slug=normalize(subject).toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"").slice(0,55)||"estudos";
+ return {document:{title:"Apostila de estudos — "+subject,subtitle:parts.map(p=>p.name).join(" · "),
+  fileName:"eduverso-apostila-"+slug+"-multitemas.pdf",coverPage:true,sections:combined,
+  note:"Material editorial organizado por assunto. Confira as referências e a precisão pedagógica antes de distribuir."},
+  requested,reviewed,missing:[],reason:"Cobertura estrutural verificada para todos os assuntos."};
 }
