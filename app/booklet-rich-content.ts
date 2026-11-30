@@ -3135,6 +3135,322 @@ const highSchoolEditorial:Record<string,Record<string,DeepChapter>>={
         "Calcule a projeção horizontal de um segmento de 10 m inclinado a 60°: 5 m."
       ]
     }
+  },
+  "Matrizes e determinantes": {
+    "Conceitos e fundamentos": {
+      "theory": [
+        "Matrizes são tabelas retangulares de elementos organizados em linhas e colunas. Sua ordem m×n informa primeiro o número de linhas e depois o de colunas.",
+        "Matrizes quadradas possuem igual número de linhas e colunas. O determinante associa um escalar a uma matriz quadrada e permite investigar sua invertibilidade.",
+        "Operações matriciais obedecem a restrições dimensionais: a soma exige ordens iguais, enquanto o produto exige compatibilidade entre colunas do primeiro fator e linhas do segundo."
+      ],
+      "worked": [
+        "Uma tabela de três produtos e quatro meses pode ser representada por matriz 3×4.",
+        "A matriz identidade 2×2 tem diagonal principal 1,1 e demais elementos zero."
+      ],
+      "warnings": [
+        "Não confunda matriz com seu determinante, que é um número."
+      ],
+      "check": [
+        "Uma matriz com 4 linhas e 2 colunas tem ordem 4×2 e oito elementos."
+      ]
+    },
+    "Ordem e elementos de uma matriz": {
+      "theory": [
+        "O elemento aᵢⱼ ocupa a linha i e a coluna j. Os índices permitem identificar posições independentemente dos valores armazenados.",
+        "Uma matriz linha tem uma linha; uma matriz coluna tem uma coluna. A transposição troca linhas por colunas e transforma uma matriz m×n em n×m.",
+        "Em matrizes quadradas, a diagonal principal reúne elementos com i=j. A diagonal secundária reúne aqueles com i+j=n+1."
+      ],
+      "worked": [
+        "Em [[2,7],[4,9]], a₂₁=4.",
+        "A transposta de [[1,2,3],[4,5,6]] é [[1,4],[2,5],[3,6]]."
+      ],
+      "warnings": [
+        "Não troque os índices de linha e coluna."
+      ],
+      "check": [
+        "Em [[3,8],[6,1]], a₁₂=8."
+      ]
+    },
+    "Adição de matrizes": {
+      "theory": [
+        "A soma de matrizes de mesma ordem é definida elemento a elemento: cᵢⱼ=aᵢⱼ+bᵢⱼ. A matriz resultante mantém a ordem dos operandos.",
+        "A adição é comutativa e associativa; a matriz nula é seu elemento neutro. A subtração equivale à soma da matriz oposta.",
+        "A multiplicação por escalar altera cada elemento pelo mesmo fator e distribui-se sobre a adição. Essas operações permitem combinar tabelas de dados compatíveis."
+      ],
+      "worked": [
+        "[[1,2],[3,4]]+[[5,6],[7,8]]=[[6,8],[10,12]].",
+        "2[[1,−2],[0,3]]=[[2,−4],[0,6]]."
+      ],
+      "warnings": [
+        "Não some matrizes de ordens diferentes."
+      ],
+      "check": [
+        "[[2,3],[1,0]]−[[1,1],[4,2]]=[[1,2],[−3,−2]]."
+      ]
+    },
+    "Determinante de ordem dois": {
+      "theory": [
+        "Para uma matriz quadrada [[a,b],[c,d]], o determinante é ad−bc. O resultado pode ser positivo, negativo ou zero.",
+        "Determinante não nulo indica que a matriz possui inversa e que o sistema linear associado tem solução única para qualquer vetor de termos independentes.",
+        "Geometricamente, o módulo do determinante representa o fator de escala de áreas da transformação linear. Determinante zero indica perda de dimensão."
+      ],
+      "worked": [
+        "det([[3,2],[1,4]])=12−2=10.",
+        "det([[2,4],[1,2]])=4−4=0; a matriz não é invertível."
+      ],
+      "warnings": [
+        "Subtraia o produto da diagonal secundária, não some."
+      ],
+      "check": [
+        "det([[5,2],[3,4]])=20−6=14."
+      ]
+    }
+  },
+  "Sistemas lineares": {
+    "Conceitos e fundamentos": {
+      "theory": [
+        "Um sistema linear reúne equações que devem ser satisfeitas simultaneamente. Cada solução atribui valores às incógnitas de modo que todas as igualdades sejam verdadeiras.",
+        "Substituição e eliminação são métodos equivalentes quando preservam o conjunto de soluções. Podemos trocar equações, multiplicá-las por constantes não nulas e adicionar múltiplos de uma a outra.",
+        "Sistemas de duas equações em duas incógnitas podem ser interpretados como interseções de retas, desde que cada equação represente uma reta."
+      ],
+      "worked": [
+        "x+y=7 e x−y=1 dão x=4 e y=3.",
+        "y=2x e x+y=12 dão x=4 e y=8."
+      ],
+      "warnings": [
+        "Uma solução precisa satisfazer todas as equações."
+      ],
+      "check": [
+        "x+y=10 e x−y=4 dão x=7 e y=3."
+      ]
+    },
+    "Método da adição": {
+      "theory": [
+        "A eliminação consiste em combinar equações para cancelar uma incógnita. Quando os coeficientes são opostos, basta somar as equações.",
+        "Se os coeficientes não forem opostos, multiplique uma ou ambas as equações por constantes adequadas. Todos os termos, inclusive o independente, devem receber o mesmo fator.",
+        "Resolva a equação reduzida e substitua o resultado em uma equação original. Verifique o par encontrado nas duas igualdades."
+      ],
+      "worked": [
+        "x+y=11 e x−y=5: 2x=16, x=8, y=3.",
+        "2x+3y=13 e x−y=4: multiplicando a segunda por 3 e somando, 5x=25, x=5, y=1."
+      ],
+      "warnings": [
+        "Não multiplique somente o coeficiente que deseja eliminar."
+      ],
+      "check": [
+        "3x+y=14 e x−y=2: 4x=16, x=4, y=2."
+      ]
+    },
+    "Classificação de sistemas": {
+      "theory": [
+        "Um sistema possível determinado tem solução única; um possível indeterminado possui infinitas soluções; um impossível não possui solução.",
+        "Para duas retas, a solução única ocorre quando elas se cruzam, infinitas soluções quando coincidem e nenhuma quando são paralelas distintas.",
+        "Na eliminação, uma igualdade como 0=0 indica redundância; uma contradição como 0=3 indica incompatibilidade. Para classificar sistemas maiores, considere todas as equações restantes."
+      ],
+      "worked": [
+        "x+y=2 e 2x+2y=4 representam a mesma reta.",
+        "x+y=2 e x+y=5 são incompatíveis."
+      ],
+      "warnings": [
+        "Determinante zero não implica automaticamente ausência de solução."
+      ],
+      "check": [
+        "Classifique x−y=1 e 2x−2y=2: infinitas soluções."
+      ]
+    }
+  },
+  "Análise combinatória": {
+    "Conceitos e fundamentos": {
+      "theory": [
+        "A análise combinatória conta possibilidades sem enumerá-las individualmente. O princípio multiplicativo aplica-se a escolhas sucessivas com quantidades fixas de opções em cada etapa.",
+        "O princípio aditivo soma quantidades de casos mutuamente exclusivos. Se houver sobreposição, é necessário descontar a interseção para evitar contagem dupla.",
+        "A escolha da técnica depende de repetição, ordem e quantidade de elementos selecionados. Permutações ordenam todos os elementos; combinações selecionam subconjuntos sem ordem."
+      ],
+      "worked": [
+        "Três camisetas e duas calças formam 3×2=6 conjuntos.",
+        "Escolher um item de dois grupos disjuntos de 4 e 5 itens oferece 9 possibilidades."
+      ],
+      "warnings": [
+        "Não some escolhas sucessivas que precisam ocorrer juntas."
+      ],
+      "check": [
+        "Quatro entradas e três pratos principais formam 12 refeições."
+      ]
+    },
+    "Permutações simples": {
+      "theory": [
+        "Uma permutação simples ordena todos os n elementos distintos, sem repetição. Existem n escolhas para a primeira posição, n−1 para a segunda e assim sucessivamente.",
+        "O produto dessas quantidades é n!, com 0!=1. A fórmula pressupõe elementos distinguíveis; se houver repetições indistinguíveis, é necessário dividir pelos fatoriais das multiplicidades.",
+        "Restrições de posição podem ser tratadas fixando elementos ou agrupando elementos que precisam ficar juntos, antes de contar as ordenações restantes."
+      ],
+      "worked": [
+        "Quatro livros distintos podem ser ordenados de 4!=24 formas.",
+        "Cinco pessoas em fila, com uma pessoa específica na primeira posição: 4!=24 formas."
+      ],
+      "warnings": [
+        "Não use n! quando apenas parte dos elementos é selecionada."
+      ],
+      "check": [
+        "Seis objetos distintos podem ser ordenados de 720 formas."
+      ]
+    },
+    "Combinações sem ordem": {
+      "theory": [
+        "Uma combinação seleciona k elementos dentre n distintos, sem considerar ordem nem permitir repetição. Sua quantidade é C(n,k)=n!/[k!(n−k)!].",
+        "O denominador k! elimina as diferentes ordenações do mesmo grupo. A simetria C(n,k)=C(n,n−k) corresponde a escolher participantes ou escolher os excluídos.",
+        "Quando existem categorias ou restrições, conte as escolhas de cada categoria e combine casos disjuntos. Se os papéis forem distintos, a ordem ou atribuição de funções passa a importar."
+      ],
+      "worked": [
+        "C(5,2)=5×4/2=10 duplas.",
+        "Escolher dois alunos dentre quatro e um professor dentre três dá C(4,2)×3=18 grupos."
+      ],
+      "warnings": [
+        "Uma dupla sem funções não distingue AB de BA."
+      ],
+      "check": [
+        "C(8,3)=8×7×6/6=56."
+      ]
+    }
+  },
+  "Probabilidade": {
+    "Conceitos e fundamentos": {
+      "theory": [
+        "Probabilidade quantifica a chance de ocorrência de eventos em um modelo aleatório. Seus valores variam de zero a um, e a probabilidade do espaço amostral é um.",
+        "Em um espaço finito equiprovável, a probabilidade de um evento é a razão entre casos favoráveis e possíveis. Sem equiprobabilidade, é preciso considerar os pesos dos resultados.",
+        "Eventos disjuntos não ocorrem simultaneamente. Para eventos gerais, P(A∪B)=P(A)+P(B)−P(A∩B), evitando contar a interseção duas vezes."
+      ],
+      "worked": [
+        "Em dado honesto, P(número maior que 4)=2/6=1/3.",
+        "Em urna com três bolas vermelhas e duas azuis, retirada uniforme dá P(vermelha)=3/5."
+      ],
+      "warnings": [
+        "Não suponha equiprobabilidade apenas porque há dois resultados possíveis."
+      ],
+      "check": [
+        "Em dado honesto, P(múltiplo de 3)=2/6=1/3."
+      ]
+    },
+    "Espaço amostral e eventos": {
+      "theory": [
+        "O espaço amostral Ω contém todos os resultados possíveis de um experimento. Um evento é um subconjunto de Ω, definido por uma condição.",
+        "O evento impossível é vazio e o evento certo é o espaço inteiro. A interseção representa ocorrência conjunta; a união representa ocorrência de pelo menos um evento.",
+        "Ao construir espaços amostrais compostos, considere se os resultados são ordenados e se são equiprováveis. Resultados agregados podem possuir probabilidades diferentes."
+      ],
+      "worked": [
+        "Dois lançamentos de moeda: Ω={CC,CK,KC,KK}; exatamente uma cara ocorre em dois dos quatro resultados.",
+        "Em dado honesto, A={2,4,6} e B={4,5,6}; A∩B={4,6}."
+      ],
+      "warnings": [
+        "As somas de dois dados não são equiprováveis."
+      ],
+      "check": [
+        "Em dado honesto, P(A∩B) para os eventos anteriores é 1/3."
+      ]
+    },
+    "Evento complementar": {
+      "theory": [
+        "O complemento Aᶜ reúne todos os resultados do espaço amostral que não pertencem a A. Os eventos A e Aᶜ são disjuntos e sua união é Ω.",
+        "Como as probabilidades de eventos disjuntos se somam, P(Aᶜ)=1−P(A). Essa regra é especialmente útil para calcular eventos como pelo menos um sucesso.",
+        "Em experimentos repetidos independentes, a chance de pelo menos um sucesso é um menos a chance de todos os ensaios falharem. A independência deve ser justificada antes de multiplicar."
+      ],
+      "worked": [
+        "Se P(A)=0,25, então P(Aᶜ)=0,75.",
+        "Em três moedas honestas independentes, P(pelo menos uma cara)=1−(1/2)³=7/8."
+      ],
+      "warnings": [
+        "O complemento de pelo menos um é nenhum, não exatamente um."
+      ],
+      "check": [
+        "Se a chance de falha é 0,08, a chance de não falhar é 0,92."
+      ]
+    },
+    "Eventos independentes": {
+      "theory": [
+        "Eventos A e B são independentes quando P(A∩B)=P(A)P(B). Se P(B)>0, isso equivale a P(A|B)=P(A).",
+        "A independência não é o mesmo que exclusão mútua: eventos disjuntos de probabilidade positiva não são independentes.",
+        "Em retiradas sem reposição, as probabilidades geralmente mudam após cada retirada. Nesses casos, use P(A∩B)=P(A)P(B|A)."
+      ],
+      "worked": [
+        "Duas moedas honestas independentes: P(duas coroas)=1/4.",
+        "Urna com três vermelhas e duas azuis, sem reposição: P(duas vermelhas)=3/5×2/4=3/10."
+      ],
+      "warnings": [
+        "Não multiplique probabilidades marginais sem verificar independência."
+      ],
+      "check": [
+        "Dois dados independentes: P(dois seis)=1/36."
+      ]
+    }
+  },
+  "Geometria espacial": {
+    "Conceitos e fundamentos": {
+      "theory": [
+        "A geometria espacial estuda sólidos tridimensionais. Poliedros possuem faces poligonais; cilindros, cones e esferas apresentam superfícies curvas.",
+        "Área superficial mede a extensão da superfície em unidades quadradas, enquanto volume mede o espaço ocupado em unidades cúbicas. São grandezas diferentes.",
+        "Em sólidos semelhantes, multiplicar comprimentos por k multiplica áreas por k² e volumes por k³. Essa relação explica o efeito de mudanças de escala."
+      ],
+      "worked": [
+        "Um cubo de aresta 3 cm possui área 54 cm² e volume 27 cm³.",
+        "Dobrar todas as dimensões de uma caixa multiplica seu volume por oito."
+      ],
+      "warnings": [
+        "Não use unidades quadradas para volumes."
+      ],
+      "check": [
+        "Um cubo de aresta 5 cm possui volume 125 cm³."
+      ]
+    },
+    "Volume de prismas": {
+      "theory": [
+        "Um prisma possui duas bases congruentes e paralelas. Seu volume é V=A_bh, em que h é a distância perpendicular entre os planos das bases.",
+        "A fórmula decorre da constância da área das seções paralelas à base. Ela vale também para prismas oblíquos, desde que se utilize a altura perpendicular.",
+        "Calcule a área da base conforme sua forma e converta todas as medidas para unidades compatíveis antes de multiplicar."
+      ],
+      "worked": [
+        "Base triangular de área 15 cm² e altura 8 cm: V=120 cm³.",
+        "Caixa de 2×3×5 cm: V=30 cm³."
+      ],
+      "warnings": [
+        "Não confunda a aresta lateral de um prisma oblíquo com sua altura."
+      ],
+      "check": [
+        "Base de 24 cm² e altura 7 cm: V=168 cm³."
+      ]
+    },
+    "Volume de cilindros": {
+      "theory": [
+        "Um cilindro circular possui bases circulares congruentes e paralelas. Sua área de base é πr² e seu volume é πr²h, com altura perpendicular h.",
+        "O raio é metade do diâmetro. Como o raio aparece ao quadrado, dobrá-lo mantendo a altura multiplica o volume por quatro.",
+        "Em problemas de capacidade, 1 cm³ corresponde a 1 mL e 1 dm³ a 1 L. Mantenha π na resposta exata e aproxime somente quando necessário."
+      ],
+      "worked": [
+        "Raio 3 cm e altura 2 cm: V=18π cm³.",
+        "Diâmetro 10 cm e altura 20 cm: V=500π cm³, aproximadamente 1,57 L."
+      ],
+      "warnings": [
+        "Não substitua o raio pelo diâmetro."
+      ],
+      "check": [
+        "Raio 4 cm e altura 5 cm: V=80π cm³."
+      ]
+    },
+    "Volume de pirâmides": {
+      "theory": [
+        "Uma pirâmide possui base poligonal e faces laterais triangulares que se encontram em um vértice. A altura é a distância perpendicular do vértice ao plano da base.",
+        "Seu volume é V=A_bh/3, um terço do volume de um prisma com a mesma área de base e altura. Seções paralelas à base diminuem quadraticamente com a distância ao vértice.",
+        "Para bases quadradas, use A_b=l²; para bases triangulares, use metade do produto entre base e altura do triângulo. A altura da base não é a altura espacial da pirâmide."
+      ],
+      "worked": [
+        "Base de 12 cm² e altura 9 cm: V=36 cm³.",
+        "Base quadrada de lado 6 cm e altura 10 cm: V=36×10/3=120 cm³."
+      ],
+      "warnings": [
+        "Não use a altura inclinada da face lateral no lugar da altura perpendicular."
+      ],
+      "check": [
+        "Base de 30 cm² e altura 12 cm: V=120 cm³."
+      ]
+    }
   }
 };
 function norm(s:string){return s.toLocaleLowerCase("pt-BR").normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim();}
