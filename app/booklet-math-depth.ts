@@ -1293,6 +1293,118 @@ export const mathDepthSupplement: Record<string, Record<string, Pick<DeepChapter
       "worked": [
         "Uma população inicial de 200 indivíduos cresce dez por cento por período. Após o primeiro período, obtemos 200·1,10=220. Após o segundo, 220·1,10=242; após o terceiro, 242·1,10=266,2. O aumento acumulado após três períodos é 33,1%, não 30%. Em uma projeção populacional, o valor fracionário indica uma estimativa, não uma contagem física exata. Para comparar duas taxas diferentes, como 20% seguidos de 5%, multiplique os fatores: 1,20·1,05=1,26, o que corresponde a 26%. Se uma quantidade aumenta dez por cento e depois diminui dez por cento, o fator combinado é 1,10·0,90=0,99. A perda de um por cento ocorre porque o segundo percentual incide sobre uma base diferente."
       ]
+    },
+    "Conceitos e fundamentos": {
+      "theory": [
+        "A função exponencial possui a variável no expoente e base positiva diferente de um. Seu resultado é sempre positivo, embora a entrada possa ser qualquer real. A função logarítmica realiza a operação inversa: dado um resultado positivo, identifica qual expoente da base o produz. Assim, o domínio da logarítmica corresponde à imagem da exponencial, e vice-versa. As duas funções de mesma base possuem gráficos simétricos em relação à reta y=x. Essa relação é útil para resolver problemas em que a incógnita representa tempo ou número de períodos de uma transformação multiplicativa."
+      ],
+      "worked": [
+        "Como 10²=100, temos log₁₀(100)=2. Analogamente, 2³=8 implica log₂(8)=3, e 2⁻³=1/8 implica log₂(1/8)=−3. O expoente negativo é admissível e produz um argumento positivo menor que um. Em um modelo de duplicação Q(t)=50·2ᵗ, a quantidade após três períodos é 400. Para encontrar quando ela chega a 800, resolvemos 2ᵗ=16, ou t=log₂(16)=4. A exponencial calcula a quantidade a partir do tempo; o logaritmo recupera o tempo a partir da quantidade. Um argumento zero ou negativo não admite logaritmo real nessas condições."
+      ]
+    },
+    "Crescimento exponencial": {
+      "theory": [
+        "Para uma base maior que um, a função exponencial é estritamente crescente. Quando a entrada aumenta uma unidade, a saída é multiplicada pela base, e não acrescida de um valor fixo. Esse mecanismo caracteriza modelos de crescimento por fatores sucessivos. A taxa percentual por período é obtida subtraindo um da base multiplicativa. Se o valor inicial for Q₀, a expressão Q₀·aᵗ modela a evolução com fator a constante. O domínio prático pode conter apenas períodos inteiros, mesmo quando a função matemática está definida para entradas reais."
+      ],
+      "worked": [
+        "Na função f(x)=3ˣ, temos f(0)=1, f(1)=3, f(2)=9 e f(3)=27. As diferenças são 2, 6 e 18, enquanto a razão entre valores consecutivos é sempre três. Em uma população inicialmente igual a 200 que triplica a cada período, o modelo prevê 600, 1800 e 5400 nos três períodos seguintes. Para crescimento de 10% por período, a base é 1,10, não 0,10. Após dois períodos, 200·1,10²=242, representando aumento total de 21%. Um modelo exponencial não deve ser extrapolado indefinidamente quando existem limitações de recursos, espaço ou capacidade."
+      ]
+    },
+    "Logaritmo como expoente": {
+      "theory": [
+        "A definição de logaritmo transforma uma pergunta sobre expoentes em uma expressão numérica. Se a é uma base positiva diferente de um e b é positivo, logₐb é o único número real c que satisfaz aᶜ=b. A unicidade decorre da monotonicidade da exponencial. Um logaritmo pode ser positivo, nulo ou negativo; seu argumento, porém, precisa ser estritamente positivo. Para uma base maior que um, argumentos superiores a um possuem logaritmo positivo e argumentos entre zero e um possuem logaritmo negativo. Para bases entre zero e um, essa comparação se inverte."
+      ],
+      "worked": [
+        "Para calcular log₃81, escreva 81=3⁴. Portanto o resultado é 4. Em log₃(1/9), reconheça 1/9=3⁻² e obtenha −2. Como toda base válida elevada a zero é um, log₃1=0. Para log₁⁄₂8, procuramos c tal que (1/2)ᶜ=8; como 8=2³, obtemos c=−3. A verificação consiste em elevar a base ao resultado encontrado. Não confunda log₃81 com 81/3: o logaritmo representa um expoente, não uma divisão. Para log₃(−9), não existe resultado real, porque uma potência real de base três é positiva."
+      ]
+    },
+    "Equações exponenciais": {
+      "theory": [
+        "Uma equação exponencial possui a incógnita em um expoente. Quando os dois membros podem ser escritos com a mesma base positiva diferente de um, a injetividade da função exponencial permite igualar os expoentes. Para alcançar uma base comum, utilize fatoração numérica e propriedades de potências. Se um membro for negativo ou zero enquanto o outro for uma potência positiva, não haverá solução real. Quando as bases não são facilmente relacionadas, os logaritmos permitem resolver a equação, desde que as condições de existência estejam satisfeitas. A solução encontrada precisa ser conferida na expressão original."
+      ],
+      "worked": [
+        "Em 3ˣ=81, escreva 81=3⁴ e conclua x=4. Para 4ˣ=32, transforme ambos os membros em potências de dois: 2²ˣ=2⁵. Logo 2x=5 e x=5/2. Em 5ˣ⁻¹=125, reconheça 125=5³, então x−1=3 e x=4. Já 2ˣ=7 não possui solução inteira, mas a solução real é log₂7. Esse valor está entre 2 e 3 porque 4<7<8. A ausência de um expoente inteiro não significa inexistência de solução. Em 2ˣ=−3, ao contrário, nenhuma entrada real produz uma saída negativa."
+      ]
+    },
+    "Propriedade do produto dos logaritmos": {
+      "theory": [
+        "A propriedade do produto deriva da multiplicação de potências de mesma base. Se u=logₐx e v=logₐy, então x=aᵘ e y=aᵛ. Seu produto é aᵘ⁺ᵛ, de modo que logₐ(xy)=u+v. A regra exige argumentos individualmente positivos e a mesma base em todos os logaritmos. Ela não pode ser aplicada à soma dos argumentos: logₐ(x+y) não equivale, em geral, à soma dos logaritmos. A transformação de produtos em somas é especialmente útil para simplificar expressões com fatores conhecidos e para separar multiplicações envolvendo incógnitas, mantendo as restrições do domínio original."
+      ],
+      "worked": [
+        "Para log₁₀(1000), decomponha 1000 em 100·10. Assim log₁₀(1000)=log₁₀100+log₁₀10=2+1=3. Em log₂(8·4), obtemos 3+2=5, confirmado por 2⁵=32. Para log₃(x)+log₃(2)=2, reúna os argumentos: log₃(2x)=2, com x>0. Então 2x=9 e x=9/2. A solução satisfaz a condição inicial. Compare log₂(2+2)=2 com log₂2+log₂2=2: nesse caso particular os valores coincidem, mas isso não demonstra uma regra geral. Para 2 e 4, log₂6 é diferente de 1+2. Uma identidade matemática precisa valer para todos os argumentos admissíveis, não apenas exemplos escolhidos."
+      ]
+    },
+    "Potências de base positiva": {
+      "theory": [
+        "A exigência de base positiva permite definir a função exponencial para qualquer expoente real. Bases negativas não produzem uma potência real para todos os expoentes, como mostra a raiz quadrada de um número negativo. A base zero também não define uma função exponencial sobre todos os reais, devido a expoentes negativos e outras restrições. A base um produz uma função constante e não possui inversa logarítmica. Para toda base exponencial válida, a potência de expoente zero é um, e a imagem consiste nos reais positivos. Bases entre zero e um geram decrescimento; bases superiores a um geram crescimento."
+      ],
+      "worked": [
+        "Na expressão 3⁰, o resultado é 1. A tabela de 3ˣ para x=−2,−1,0,1,2 fornece 1/9, 1/3, 1, 3 e 9. Para g(x)=(1/3)ˣ, as saídas correspondentes são 9, 3, 1, 1/3 e 1/9. Ambas passam pelo ponto (0,1), mas possuem sentidos de variação opostos. A relação (1/3)ˣ=3⁻ˣ mostra a simetria dos gráficos em relação ao eixo vertical. A função nunca assume zero, embora possa se aproximar dele arbitrariamente em uma direção. Esse comportamento distingue uma assíntota horizontal de um ponto efetivamente pertencente ao gráfico."
+      ]
+    },
+    "Decaimento exponencial": {
+      "theory": [
+        "O decaimento exponencial ocorre quando uma quantidade é reduzida pelo mesmo fator em cada período. Para perda percentual de p em forma decimal, o fator restante é 1−p, entre zero e um. O modelo Q(t)=Q₀(1−p)ᵗ descreve reduções sucessivas sobre a quantidade atual, não sobre a inicial. O valor absoluto perdido diminui à medida que a quantidade restante fica menor, mesmo que a taxa percentual permaneça constante. A meia-vida representa o intervalo necessário para reduzir uma quantidade à metade em um modelo que mantém o mesmo mecanismo de decaimento."
+      ],
+      "worked": [
+        "Uma amostra de 120 unidades perde 50% em um período, portanto restam 120·0,5=60. Após dois períodos restam 30 e após três, 15. Uma redução de 25% por período utiliza fator 0,75: de 120 passamos a 90 e depois a 67,5. A perda acumulada é 52,5 unidades, correspondente a 43,75% da quantidade inicial, e não 50%. Se a quantidade representa objetos indivisíveis, o modelo pode fornecer uma expectativa ou aproximação, exigindo interpretação adequada. Para determinar o tempo até certo limite positivo, podemos resolver uma equação exponencial com logaritmos, verificando se a taxa constante é uma hipótese válida para o problema."
+      ]
+    },
+    "Equações exponenciais com mesma base": {
+      "theory": [
+        "A igualdade aᵐ=aⁿ implica m=n quando a é positiva e diferente de um. A justificativa é que a função exponencial é injetiva: duas entradas diferentes não podem produzir a mesma saída. A propriedade vale para funções crescentes e decrescentes, pois ambas são estritamente monótonas. Antes de igualar expoentes, confirme que as bases são realmente iguais e que as expressões estão definidas. Uma potência de base composta pode ser transformada em potência de uma base mais simples mediante a regra de potência de potência. O caso a=1 deve ser excluído porque toda entrada produz a mesma saída."
+      ],
+      "worked": [
+        "Para 3ˣ=81, reescreva 81 como 3⁴ e obtenha x=4. Em 9ˣ⁺¹=27, escreva 9=3² e 27=3³. Assim 3²⁽ˣ⁺¹⁾=3³, de onde 2(x+1)=3 e x=1/2. Para (1/2)ˣ=8, converta a expressão para 2⁻ˣ=2³ e conclua x=−3. Substituindo, (1/2)⁻³=8. Não iguale os expoentes em 2ˣ=3², porque as bases são diferentes; use logaritmos quando não houver transformação conveniente para uma base comum. A propriedade trata de uma igualdade de potências, não de qualquer expressão com expoentes."
+      ]
+    },
+    "Equações exponenciais por substituição": {
+      "theory": [
+        "Quando uma equação envolve potências como a²ˣ e aˣ, uma substituição pode transformar o problema em uma equação polinomial. Defina y=aˣ, observando que y>0 para uma base exponencial válida. Então a²ˣ=(aˣ)²=y². Resolva a equação resultante para y e descarte valores nulos ou negativos, porque não podem ser saídas da exponencial. Depois, para cada valor positivo encontrado, resolva aˣ=y. A substituição reduz a complexidade algébrica, mas a condição de positividade é indispensável para que as soluções possam retornar à variável original."
+      ],
+      "worked": [
+        "Em 2²ˣ=16, temos 2²ˣ=2⁴, então 2x=4 e x=2. Podemos também usar y=2ˣ: y²=16 fornece y=4 ou y=−4, mas somente y=4 é admissível; logo x=2. Em 4ˣ−5·2ˣ+4=0, substitua y=2ˣ e obtenha y²−5y+4=0. A fatoração (y−1)(y−4)=0 produz y=1 ou y=4. As soluções em x são 0 e 2. Conferindo x=0, temos 1−5+4=0; para x=2, temos 16−20+4=0. Se a equação auxiliar apresentasse y=0, esse candidato também precisaria ser rejeitado, pois nenhuma potência real de base positiva vale zero."
+      ]
+    },
+    "Definição de logaritmo": {
+      "theory": [
+        "O logaritmo de um argumento positivo em uma base válida é definido como o expoente necessário para obter esse argumento. As condições a>0, a≠1 e b>0 asseguram uma função real inversa bem definida. A condição sobre a base elimina a função constante de base um, que não permite recuperar uma entrada única. A condição sobre o argumento decorre da imagem positiva da exponencial. A equivalência entre as formas logarítmica e exponencial permite converter uma representação em outra sem alterar a relação matemática. Essa técnica também esclarece a interpretação de logaritmos de argumentos fracionários e bases menores que um."
+      ],
+      "worked": [
+        "Para log₃27, procure x tal que 3ˣ=27. Como 27=3³, a resposta é 3. Em log₅(1/25), temos 5⁻²=1/25, portanto o resultado é −2. Já log₁⁄₃9 equivale a (1/3)ˣ=9 e fornece x=−2. Em qualquer base válida a, logₐ1=0 e logₐa=1. Para log₂√2, escreva √2=2^(1/2) e obtenha 1/2. Essas verificações demonstram que o resultado de um logaritmo não precisa ser inteiro ou positivo. O argumento deve permanecer positivo: log₂0 e log₂(−4) não possuem valores reais. A notação log sem base explícita depende da convenção do contexto, por isso a base deve ser identificada antes dos cálculos."
+      ]
+    },
+    "Logaritmo do quociente": {
+      "theory": [
+        "A propriedade do quociente decorre da divisão de potências de mesma base. Se x=aᵘ e y=aᵛ, então x/y=aᵘ⁻ᵛ. Aplicando o logaritmo de base a, encontramos logₐ(x/y)=logₐx−logₐy. Os dois argumentos originais precisam ser positivos; não basta que o quociente seja positivo. Essa distinção é importante quando há expressões com incógnitas. O denominador não pode ser zero, e o logaritmo separado de uma expressão negativa não possui valor real. A regra permite transformar uma divisão em uma diferença de logaritmos de mesma base, mas não se aplica diretamente a uma subtração entre argumentos."
+      ],
+      "worked": [
+        "Para log₁₀(100/10), utilize log₁₀100−log₁₀10=2−1=1. O quociente é 10, confirmando o resultado. Em log₂(64/8), temos 6−3=3, e 2³=8. Resolva log₃x−log₃2=2: reúna os termos como log₃(x/2)=2, com x>0; então x/2=9 e x=18. A substituição confirma log₃9=2. Em uma expressão como log₂((x−1)/(x−3)), a transformação em dois logaritmos separados exige que ambos os argumentos sejam positivos. Para x<1, o quociente pode ser positivo mesmo com os dois fatores negativos. Portanto a expansão não é equivalente em todo o domínio da expressão original; as condições precisam ser examinadas antes de usar a identidade."
+      ]
+    },
+    "Logaritmo da potência": {
+      "theory": [
+        "A propriedade da potência permite transformar o expoente do argumento em um fator que multiplica o logaritmo. Para x>0 e expoente real n, se x=aᵘ, então xⁿ=aⁿᵘ. Logo logₐ(xⁿ)=n·logₐx. O argumento positivo é condição essencial dessa forma da identidade. Se uma base interna negativa estiver elevada a um expoente inteiro par, o logaritmo da potência pode existir, embora o logaritmo da base interna não exista nos reais. Nesses casos, não aplique a propriedade sem adaptar a expressão corretamente. A técnica é particularmente útil para resolver equações em que a incógnita aparece no expoente."
+      ],
+      "worked": [
+        "Em log₂(4³), a propriedade fornece 3·log₂4=3·2=6. De fato, 4³=64=2⁶. Para log₅(25^(1/2)), obtemos (1/2)·log₅25=1. Em 3ˣ=10, aplicamos logaritmo decimal aos dois membros: x·log₁₀3=1, resultando em x=1/log₁₀3. Para log₂((−4)²), o argumento é 16 e a resposta é 4; seria incorreto escrever 2·log₂(−4), porque esse logaritmo não existe nos reais. Para x real não nulo, logₐ(x²)=2logₐ|x| é uma forma que conserva o domínio. A análise de existência deve preceder toda transformação algébrica envolvendo logaritmos."
+      ]
+    },
+    "Mudança de base": {
+      "theory": [
+        "A mudança de base permite calcular um logaritmo utilizando outra base disponível. Se c=logₐx, temos aᶜ=x. Aplicando logaritmo de uma base b válida, obtemos c·log_ba=log_bx. Como a≠1, log_ba não é zero, e podemos isolar c pela divisão. Assim logₐx=log_bx/log_ba. O argumento x precisa ser positivo e ambas as bases devem ser positivas e diferentes de um. Essa relação explica por que uma calculadora com logaritmo decimal ou natural é suficiente para calcular logaritmos de outras bases. A ordem do numerador e do denominador deve ser preservada."
+      ],
+      "worked": [
+        "Para log₄16, podemos utilizar base dois: log₂16/log₂4=4/2=2. Em log₉27, utilize base três: log₃27/log₃9=3/2. Verifique que 9^(3/2)=27. Para calcular log₅7 aproximadamente, utilize ln7/ln5 ou log₁₀7/log₁₀5; ambos produzem o mesmo resultado. Uma estimativa é suficiente para concluir que está entre um e dois, pois 5<7<25. A mudança de base também permite demonstrar logₐb·log_ba=1 para bases válidas a e b. Não inverta a fração: a razão invertida representa log_xa quando x também é uma base válida, e geralmente não responde à pergunta original."
+      ]
+    },
+    "Equações logarítmicas": {
+      "theory": [
+        "Resolver uma equação logarítmica exige começar pelas condições de existência de todos os argumentos e bases envolvidos. Depois, utilize a equivalência logₐf(x)=c se e somente se f(x)=aᶜ, desde que o domínio seja respeitado. Quando há dois logaritmos de mesma base válida igualados, a injetividade permite igualar os argumentos positivos. Propriedades de produto e quociente podem simplificar expressões, mas não devem eliminar restrições da equação inicial. Ao final, cada solução candidata deve ser testada tanto nas condições de existência quanto na igualdade original. Uma solução algébrica que produz argumento nulo ou negativo não é admissível."
+      ],
+      "worked": [
+        "Em log₃(x+2)=2, a condição é x>−2. Convertendo para forma exponencial, x+2=9 e x=7, valor permitido. Para log₂x+log₂(x−2)=3, exigimos x>2. Reunindo os argumentos, x(x−2)=8, ou x²−2x−8=0. As raízes algébricas são 4 e −2; somente 4 satisfaz a condição. A conferência é log₂4+log₂2=2+1=3. Em log₅(2x−1)=log₅(x+3), os dois argumentos devem ser positivos. Igualando, 2x−1=x+3 fornece x=4, que satisfaz ambas as restrições. Essa verificação final impede aceitar valores introduzidos por manipulações algébricas que ampliam o domínio."
+      ]
     }
   },
   "Progressões PA e PG": {
