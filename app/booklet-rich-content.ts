@@ -19833,10 +19833,13 @@ function getBaseDeepChapter(subject:string,topic:string,heading:string):DeepChap
 }
 export function getDeepChapter(subject:string,topic:string,heading:string):DeepChapter|undefined{
  const base=getBaseDeepChapter(subject,topic,heading);
- if(norm(subject)!=="matematica"||!base)return base;
+ if(norm(subject)!=="matematica")return base;
  const group=Object.entries(mathDepthSupplement).find(([label])=>norm(label)===norm(topic))?.[1];
  const supplement=group&&Object.entries(group).find(([label])=>norm(label)===norm(heading))?.[1];
  if(!supplement)return base;
+ // Exact subject/topic/title editorial additions can be complete chapters in their own right.
+ // The offline engine still validates density and applied examples; no generic fallback.
+ if(!base)return {...supplement,warnings:[],check:[]};
  return {...base,theory:[...base.theory,...supplement.theory],worked:[...base.worked,...supplement.worked]};
 }
 export function richChapterCount(subject:string,topic:string,headings:string[]):number{
