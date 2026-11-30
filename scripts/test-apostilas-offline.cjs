@@ -198,11 +198,12 @@ async function main(){
    assert.equal(tested.document.sections.filter(s=>s.kind==="answer").length,format==="com-atividades"?limit:0);
   }
  }
- // Verify all new Geography editorial sources, including Biomas, which has a separate curated PDF route.
+ // Verify every Geography catalog entry and both booklet formats, including full legacy-route subjects.
  const {geographyEditorial}=require("../app/booklet-geography-editorial.ts");
- for(const topic of ["Introdução à Geografia","Geologia e Relevo","Hidrografia","Biomas e Vegetação","População e Demografia","Urbanização","Geografia do Brasil","Geografia Econômica","Globalização","Questões Ambientais","Energia e Recursos Naturais","Geografia Agrária","Regionalização Mundial"]){
+ for(const topic of ["Introdução à Geografia","Geologia e Relevo","Hidrografia","Biomas e Vegetação","População e Demografia","Urbanização","Geografia do Brasil","Geografia Econômica","Globalização","Questões Ambientais","Energia e Recursos Naturais","Geografia Agrária","Regionalização Mundial","Cartografia","Clima","Geopolítica"]){
   const lessons=getLessons("Geografia",topic).map(l=>({...l,body:l.explain}));
-  assert.equal(lessons.length,10,topic+": quantidade inesperada de capítulos");
+  const expected=["Cartografia","Clima","Geopolítica"].includes(topic)?20:10;
+  assert.equal(lessons.length,expected,topic+": quantidade inesperada de capítulos");
   for(const lesson of lessons){
    const chapter=geographyEditorial[topic]?.[lesson.title];
    assert.ok(chapter,topic+": capítulo editorial ausente: "+lesson.title);
@@ -210,13 +211,12 @@ async function main(){
    assert.ok(words>=200,topic+": densidade insuficiente em "+lesson.title);
    assert.ok(chapter.theory.length>=2&&chapter.worked.length>=2,topic+": aprofundamento incompleto em "+lesson.title);
   }
-  // The legacy Biomas route has its own existing curated-PDF tests and does not yet use these titles.
-  if(topic==="Biomas e Vegetação")continue;
-  for(const limit of [5,10])for(const format of ["teoria","com-atividades"]){
+  for(const limit of (expected===20?[5,10,15,20]:[5,10]))for(const format of ["teoria","com-atividades"]){
    const tested=createOfflineBooklet({subject:"Geografia",topic,limit,lessons,format});
    assert.ok(tested.document,topic+": "+tested.reason+" "+tested.missing.join(", "));
    assert.equal(tested.reviewed,limit);
    const chapters=tested.document.sections.filter(s=>s.kind==="chapter"&&/^\d{2}\s{2}/.test(s.heading));
+   assert.equal(chapters.length,limit);
    assert.deepEqual(chapters.map(s=>s.heading.replace(/^\d{2}\s{2}/,"")),lessons.slice(0,limit).map(l=>l.title));
    assert.equal(tested.document.sections.filter(s=>s.kind==="question").length,format==="com-atividades"?limit:0);
    assert.equal(tested.document.sections.filter(s=>s.kind==="answer").length,format==="com-atividades"?limit:0);
