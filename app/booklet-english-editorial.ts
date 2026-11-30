@@ -852,5 +852,999 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
         "Revise Yesterday I go home early: Yesterday I went home early."
       ]
     }
+  },
+  "Compreensão Oral": {
+    "Reconhecimento de palavras-chave": {
+      "theory": [
+        "Na escuta, palavras de conteúdo, como substantivos, verbos e adjetivos, frequentemente recebem destaque prosódico. Identificá-las permite construir uma hipótese sobre o assunto, mesmo sem compreender todos os elementos gramaticais."
+      ],
+      "worked": [
+        "Em The meeting starts at nine in room five, meeting, nine e room five permitem recuperar o evento, o horário e o local."
+      ],
+      "warnings": [
+        "Não ignore palavras de negação ou restrição, que podem inverter o sentido da mensagem."
+      ],
+      "check": [
+        "Identifique as informações essenciais de The train leaves at six from platform two."
+      ]
+    },
+    "Números ouvidos": {
+      "theory": [
+        "A compreensão de números exige distinguir dezenas, unidades e agrupamentos, especialmente pares como thirteen/thirty e fourteen/forty. A posição do acento pode ajudar, mas varia com o contexto."
+      ],
+      "worked": [
+        "The ticket costs fourteen dollars indica 14 dólares; forty dollars indica 40. Em caso de dúvida, pergunte Did you say fourteen or forty?"
+      ],
+      "warnings": [
+        "Não dependa apenas do acento: confirme o número em interações importantes."
+      ],
+      "check": [
+        "Pratique distinguir 16 e 60 em frases: sixteen passengers; sixty passengers."
+      ]
+    },
+    "Datas e horários": {
+      "theory": [
+        "Datas e horários são expressos por convenções variadas: at seven thirty, half past seven e a quarter to eight. Datas podem seguir ordens diferentes em variedades britânicas e estadunidenses."
+      ],
+      "worked": [
+        "Meet me on the fifth of May at a quarter past three indica 5 de maio às 15h15 ou 3h15, conforme contexto."
+      ],
+      "warnings": [
+        "Não interprete datas numéricas ambíguas sem confirmar o formato e o período do dia."
+      ],
+      "check": [
+        "Interprete ten to six: dez minutos para as seis, 5h50."
+      ]
+    },
+    "Contrações na fala": {
+      "theory": [
+        "Contrações unem elementos gramaticais e são comuns na fala natural, como I'm, she's, we've e won't. Algumas formas são ambíguas: she'd pode significar she had ou she would, conforme o verbo seguinte."
+      ],
+      "worked": [
+        "She's working = she is working; she's finished = she has finished, no contexto de conclusão de uma tarefa."
+      ],
+      "warnings": [
+        "Não trate toda ocorrência de 's como possessivo nem toda ocorrência de 'd como would."
+      ],
+      "check": [
+        "Expanda I'd like some tea: I would like some tea."
+      ]
+    },
+    "Acentos e variação": {
+      "theory": [
+        "O inglês possui variedades regionais e sociais com diferenças de pronúncia, ritmo e vocabulário. Exposição a falantes diversos ajuda a reconhecer padrões sem pressupor um único sotaque correto."
+      ],
+      "worked": [
+        "A pronúncia do r após vogais varia entre variedades; water também apresenta diferentes realizações do t."
+      ],
+      "warnings": [
+        "Diferença de sotaque não é evidência de menor competência linguística."
+      ],
+      "check": [
+        "Compare duas gravações da mesma frase e anote diferenças que não alterem seu significado."
+      ]
+    },
+    "Intenção do falante": {
+      "theory": [
+        "Intenção comunicativa é inferida a partir de palavras, entonação, contexto e relação entre interlocutores. Uma pergunta aparentemente literal pode funcionar como pedido indireto."
+      ],
+      "worked": [
+        "Can you close the window? normalmente solicita uma ação, não uma avaliação abstrata da habilidade física."
+      ],
+      "warnings": [
+        "Não atribua ironia ou hostilidade apenas a uma entonação isolada."
+      ],
+      "check": [
+        "Identifique a intenção de Would you mind speaking more slowly?: pedido cortês."
+      ]
+    },
+    "Informação explícita": {
+      "theory": [
+        "Informação explícita é declarada diretamente pelo falante. Na escuta seletiva, procure respostas a perguntas específicas e registre unidades, nomes, negações e referências temporais."
+      ],
+      "worked": [
+        "The shop opens at ten on Sundays fornece diretamente o dia e o horário de abertura."
+      ],
+      "warnings": [
+        "Não confunda informação declarada com conclusão inferida."
+      ],
+      "check": [
+        "Em The bus is delayed by twenty minutes, identifique o atraso explícito."
+      ]
+    },
+    "Inferência auditiva": {
+      "theory": [
+        "Inferência auditiva integra pistas ouvidas, contexto e conhecimentos linguísticos para deduzir informação não enunciada diretamente. A interpretação deve permanecer sustentada pelas pistas."
+      ],
+      "worked": [
+        "I forgot my umbrella, and now my clothes are wet permite inferir exposição à água, possivelmente à chuva, mas não prova onde ocorreu."
+      ],
+      "warnings": [
+        "Evite apresentar como certeza uma hipótese que possui alternativas plausíveis."
+      ],
+      "check": [
+        "Em I can't find my boarding pass and my flight leaves soon, identifique a provável preocupação do falante."
+      ]
+    },
+    "Sequência de eventos": {
+      "theory": [
+        "Marcadores como first, then, after that e finally organizam a cronologia. Tempos verbais e expressões como before e by the time também indicam relações entre eventos."
+      ],
+      "worked": [
+        "First we checked in, then we went through security, and finally we boarded the plane."
+      ],
+      "warnings": [
+        "A ordem em que fatos são narrados nem sempre corresponde à ordem em que aconteceram."
+      ],
+      "check": [
+        "Em Before I called, she had left, determine qual ação aconteceu primeiro: a saída."
+      ]
+    },
+    "Escuta ativa": {
+      "theory": [
+        "Escuta ativa envolve antecipar o assunto, formular perguntas, monitorar compreensão e verificar informações. Reescutar em etapas permite passar de sentido geral a detalhes e análise de expressões."
+      ],
+      "worked": [
+        "Ouça um anúncio uma vez para identificar o tema; na segunda escuta, registre horário e local; na terceira, confira as informações."
+      ],
+      "warnings": [
+        "Não tente traduzir cada palavra simultaneamente, pois isso pode prejudicar a compreensão global."
+      ],
+      "check": [
+        "Pratique resumir uma mensagem curta e depois confirmar dois detalhes em nova escuta."
+      ]
+    }
+  },
+  "Inglês no Dia a Dia": {
+    "Rotina matinal": {
+      "theory": [
+        "Rotinas normalmente são descritas com simple present e marcadores de frequência, como usually e every morning. Verbos como wake up, get up e get dressed descrevem ações distintas."
+      ],
+      "worked": [
+        "I usually wake up at six, get dressed and have breakfast before work."
+      ],
+      "warnings": [
+        "Não confunda wake up (acordar) com get up (levantar-se)."
+      ],
+      "check": [
+        "Descreva três ações matinais com horários usando at."
+      ]
+    },
+    "Refeições": {
+      "theory": [
+        "Breakfast, lunch e dinner designam refeições, embora hábitos e horários variem culturalmente. Have é frequente em combinações como have lunch e have breakfast."
+      ],
+      "worked": [
+        "I have lunch at noon. For dinner, I usually eat rice and vegetables."
+      ],
+      "warnings": [
+        "Não traduza almoço como dinner automaticamente; o sentido pode variar conforme a comunidade."
+      ],
+      "check": [
+        "Pergunte o horário do almoço: What time do you have lunch?"
+      ]
+    },
+    "Compras": {
+      "theory": [
+        "Em compras, expressões de preço, quantidade, tamanho e pagamento permitem negociar informações. How much pergunta preço; how many pergunta quantidade de itens contáveis."
+      ],
+      "worked": [
+        "How much is this shirt? — It's twenty dollars. Do you have it in a larger size?"
+      ],
+      "warnings": [
+        "Não use how many para perguntar o preço total de um produto."
+      ],
+      "check": [
+        "Formule um pedido para experimentar roupa: Can I try it on?"
+      ]
+    },
+    "Pedidos em restaurantes": {
+      "theory": [
+        "Pedidos podem usar I'd like, Could I have...? e Can I get...?, conforme o registro. Expressões como for here e to go distinguem consumo no local e retirada, especialmente em inglês americano."
+      ],
+      "worked": [
+        "I'd like a sandwich and a glass of water, please. Could we have the bill?"
+      ],
+      "warnings": [
+        "Não confunda bill (conta, em muitos contextos) com menu (cardápio)."
+      ],
+      "check": [
+        "Peça uma refeição e solicite a conta de modo cortês."
+      ]
+    },
+    "Direções": {
+      "theory": [
+        "Direções usam imperativos, preposições e pontos de referência: turn left, go straight, next to, across from e between. A clareza depende da ordem dos passos."
+      ],
+      "worked": [
+        "Go straight for two blocks, then turn right. The bank is next to the pharmacy."
+      ],
+      "warnings": [
+        "Left e right dependem da orientação de quem se desloca."
+      ],
+      "check": [
+        "Explique como chegar a um local usando dois passos e um ponto de referência."
+      ]
+    },
+    "Transporte": {
+      "theory": [
+        "Vocabulário de transporte inclui fare, ticket, stop, station, platform e schedule. Usam-se frequentemente by bus, by train e on foot para indicar modo de deslocamento."
+      ],
+      "worked": [
+        "Which platform does the train leave from? — Platform three. I usually go to work by bus."
+      ],
+      "warnings": [
+        "Não use by foot como forma padrão: a expressão usual é on foot."
+      ],
+      "check": [
+        "Pergunte o horário da próxima saída: When does the next bus leave?"
+      ]
+    },
+    "Saúde": {
+      "theory": [
+        "Para comunicar sintomas e necessidades, use estruturas como I have a headache, I feel dizzy e I need medical help. A finalidade linguística é transmitir informações, não estabelecer diagnóstico."
+      ],
+      "worked": [
+        "I have had a cough for three days comunica sintoma e duração. I'm allergic to penicillin informa uma alergia."
+      ],
+      "warnings": [
+        "Não confunda actually com currently ao informar sintomas atuais."
+      ],
+      "check": [
+        "Formule uma frase para solicitar atendimento: I need to see a doctor."
+      ]
+    },
+    "Telefone": {
+      "theory": [
+        "Conversas telefônicas incluem identificação, solicitação de interlocutor, confirmação de informações e encerramento. Expressões como Could I speak to...? e Could you repeat that? ajudam na comunicação."
+      ],
+      "worked": [
+        "Hello, this is Ana speaking. Could I speak to Mr. Brown, please?"
+      ],
+      "warnings": [
+        "Em contexto telefônico, This is Ana é uma apresentação natural; evite traduções literais como Here is Ana."
+      ],
+      "check": [
+        "Peça que o interlocutor repita um número mais devagar."
+      ]
+    },
+    "Clima em inglês": {
+      "theory": [
+        "Weather descreve condições atmosféricas, e climate descreve padrões de longo prazo. Adjetivos como sunny, cloudy, windy e rainy caracterizam o tempo; it atua como sujeito gramatical."
+      ],
+      "worked": [
+        "It's cloudy today. It might rain later. What's the weather like?"
+      ],
+      "warnings": [
+        "Weather é geralmente incontável: não use a weather para descrever um dia."
+      ],
+      "check": [
+        "Descreva a condição atual e uma possibilidade para mais tarde usando might."
+      ]
+    },
+    "Compromissos": {
+      "theory": [
+        "Agendar compromissos envolve datas, disponibilidade, confirmação e remarcação. Present continuous pode expressar planos combinados; at, on e in situam horários, dias e períodos."
+      ],
+      "worked": [
+        "I'm meeting Julia on Friday at two. Could we reschedule for Monday?"
+      ],
+      "warnings": [
+        "Não confunda appointment (compromisso marcado) com compromisso no sentido de obligation em todos os contextos."
+      ],
+      "check": [
+        "Confirme dia e horário de uma reunião e pergunte se o horário é conveniente."
+      ]
+    }
+  },
+  "Phrasal Verbs e Expressões": {
+    "Wake up": {
+      "theory": [
+        "Wake up significa acordar ou despertar alguém. Pode ser intransitivo ou transitivo separável; quando o objeto é pronome, ele aparece entre verbo e partícula."
+      ],
+      "worked": [
+        "I wake up early. Please wake me up at seven."
+      ],
+      "warnings": [
+        "Não confunda wake up com get up, que normalmente significa sair da cama."
+      ],
+      "check": [
+        "Complete com pronome: The alarm woke me up."
+      ]
+    },
+    "Turn on": {
+      "theory": [
+        "Turn on pode significar ligar um aparelho ou ativar algo. Nesse sentido, é geralmente transitivo separável: turn on the light ou turn the light on."
+      ],
+      "worked": [
+        "It's dark. Could you turn the light on? Turn it on, please."
+      ],
+      "warnings": [
+        "Com pronome objeto, use turn it on, não turn on it."
+      ],
+      "check": [
+        "Formule um pedido para ligar o ventilador: Could you turn on the fan?"
+      ]
+    },
+    "Turn off": {
+      "theory": [
+        "Turn off significa desligar um equipamento ou interromper seu funcionamento, entre outros sentidos. É separável no uso com aparelhos."
+      ],
+      "worked": [
+        "Turn off the TV before leaving. Turn it off."
+      ],
+      "warnings": [
+        "Não confunda turn off (desligar) com turn down (reduzir intensidade ou recusar)."
+      ],
+      "check": [
+        "Reescreva Turn off the radio usando pronome: Turn it off."
+      ]
+    },
+    "Look for": {
+      "theory": [
+        "Look for significa procurar algo ou alguém. O complemento vem após for; não se separa a expressão colocando o objeto entre look e for."
+      ],
+      "worked": [
+        "I'm looking for my keys. Have you seen them?"
+      ],
+      "warnings": [
+        "Look for é procurar, enquanto find é encontrar."
+      ],
+      "check": [
+        "Traduza 'Estou procurando meu telefone': I'm looking for my phone."
+      ]
+    },
+    "Look after": {
+      "theory": [
+        "Look after significa cuidar de alguém ou algo. Nesse sentido, mantém a partícula após look e antes do objeto."
+      ],
+      "worked": [
+        "She looks after her younger brother. Could you look after my dog?"
+      ],
+      "warnings": [
+        "Não confunda look after (cuidar) com look for (procurar)."
+      ],
+      "check": [
+        "Substitua the children por them: She looks after them."
+      ]
+    },
+    "Give up": {
+      "theory": [
+        "Give up pode significar desistir, abandonar um hábito ou deixar de tentar. Quando seguido por outro verbo no sentido de abandonar uma atividade, usa-se frequentemente a forma -ing."
+      ],
+      "worked": [
+        "He gave up smoking. Don't give up! She gave it up last year."
+      ],
+      "warnings": [
+        "Não use gave up to smoke para expressar abandono do hábito de fumar."
+      ],
+      "check": [
+        "Complete: She gave up eating sweets every day."
+      ]
+    },
+    "Find out": {
+      "theory": [
+        "Find out significa descobrir ou obter uma informação. Pode introduzir uma oração com what, why, how ou that, além de objetos nominais."
+      ],
+      "worked": [
+        "We found out that the train was canceled. Can you find out why?"
+      ],
+      "warnings": [
+        "Find out não é normalmente usado para localizar um objeto perdido; nesse caso, find é mais adequado."
+      ],
+      "check": [
+        "Traduza 'Descubra quando começa': Find out when it starts."
+      ]
+    },
+    "Put off": {
+      "theory": [
+        "Put off significa adiar, entre outros sentidos. No sentido de adiamento, pode receber objeto nominal ou verbo em -ing e é separável com objeto nominal."
+      ],
+      "worked": [
+        "They put off the meeting until Friday. Stop putting it off."
+      ],
+      "warnings": [
+        "Não confunda put off (adiar) com call off (cancelar)."
+      ],
+      "check": [
+        "Reescreva We postponed the meeting usando put off."
+      ]
+    },
+    "Run out of": {
+      "theory": [
+        "Run out of significa ficar sem algo porque o estoque se esgotou. A expressão mantém of antes do recurso; run out sem complemento também pode expressar esgotamento."
+      ],
+      "worked": [
+        "We've run out of milk. Time is running out."
+      ],
+      "warnings": [
+        "Não coloque o objeto entre run e out nesse uso."
+      ],
+      "check": [
+        "Complete: We need to buy batteries because we've run out of them."
+      ]
+    },
+    "Break down": {
+      "theory": [
+        "Break down pode indicar falha de máquina ou veículo, colapso de comunicação ou divisão em partes, conforme construção. O sentido de falhar mecanicamente costuma ser intransitivo."
+      ],
+      "worked": [
+        "Our car broke down yesterday. Let's break the problem down into three steps."
+      ],
+      "warnings": [
+        "Não interprete todo break down como dano físico; o contexto determina o sentido."
+      ],
+      "check": [
+        "Identifique o sentido em The elevator broke down: deixou de funcionar."
+      ]
+    }
+  },
+  "Inglês para Viagens": {
+    "Check-in": {
+      "theory": [
+        "Check in é registrar chegada ou confirmar presença em voo, hotel ou outro serviço; check-in com hífen funciona usualmente como substantivo ou modificador. O atendimento pode incluir identificação e confirmação de reserva."
+      ],
+      "worked": [
+        "I'd like to check in. Here is my passport. What time is check-in?"
+      ],
+      "warnings": [
+        "Não confunda check in com check out, que em hotéis normalmente indica encerramento da estadia."
+      ],
+      "check": [
+        "Solicite o check-in informando que possui reserva."
+      ]
+    },
+    "Boarding pass": {
+      "theory": [
+        "Boarding pass é o cartão de embarque, que identifica dados como voo, assento e informações de embarque. O gate pode mudar, portanto confirme avisos e painéis."
+      ],
+      "worked": [
+        "May I see your boarding pass? — Here it is. Where is my boarding gate?"
+      ],
+      "warnings": [
+        "Boarding time não é necessariamente departure time."
+      ],
+      "check": [
+        "Identifique gate, seat e boarding time em um cartão de embarque fictício."
+      ]
+    },
+    "Passport": {
+      "theory": [
+        "Passport significa passaporte, documento de identificação para viagens internacionais. Expressões como passport number, expiry date e nationality aparecem em formulários e interações."
+      ],
+      "worked": [
+        "Could I see your passport, please? What is your nationality?"
+      ],
+      "warnings": [
+        "Passport e visa não são documentos equivalentes."
+      ],
+      "check": [
+        "Pratique responder a uma solicitação de passaporte: Here is my passport."
+      ]
+    },
+    "Departure e arrival": {
+      "theory": [
+        "Departure indica partida e arrival indica chegada. Departures e arrivals identificam setores ou painéis de transporte. Horários podem estar em fusos locais diferentes."
+      ],
+      "worked": [
+        "Departure: 09:00. Arrival: 11:30. The flight departs at nine."
+      ],
+      "warnings": [
+        "Não presuma que a diferença dos horários publicados sempre corresponde à duração, devido aos fusos."
+      ],
+      "check": [
+        "Pergunte quando o voo chega: What time does the flight arrive?"
+      ]
+    },
+    "Reservation": {
+      "theory": [
+        "Reservation e booking são termos comuns para reservas. Confirmações podem envolver nome, datas, número de pessoas e condições de alteração."
+      ],
+      "worked": [
+        "I have a reservation under the name Silva for two nights."
+      ],
+      "warnings": [
+        "Reservation também pode ter outros significados fora de hotelaria; o contexto determina a tradução."
+      ],
+      "check": [
+        "Solicite confirmação de uma reserva para duas pessoas."
+      ]
+    },
+    "Luggage": {
+      "theory": [
+        "Luggage e baggage são geralmente substantivos incontáveis. Para unidades individuais, use bag, suitcase ou piece of luggage; carry-on luggage indica bagagem de mão."
+      ],
+      "worked": [
+        "I have two suitcases and one carry-on bag. Where is baggage claim?"
+      ],
+      "warnings": [
+        "Não use two luggages no inglês padrão."
+      ],
+      "check": [
+        "Traduza 'duas peças de bagagem': two pieces of luggage."
+      ]
+    },
+    "Asking directions": {
+      "theory": [
+        "Pedidos de direção combinam abertura cortês, destino e confirmação de percurso. Excuse me e Could you tell me how to get to...? são construções frequentes."
+      ],
+      "worked": [
+        "Excuse me, how do I get to the nearest station? Is it within walking distance?"
+      ],
+      "warnings": [
+        "Em perguntas indiretas, use ordem declarativa: Could you tell me where the station is?"
+      ],
+      "check": [
+        "Pergunte de forma cortês onde fica a estação e se é possível ir a pé."
+      ]
+    },
+    "Hotel requests": {
+      "theory": [
+        "Solicitações de hotel usam expressões como Could I have...? e Is it possible to...? para pedir serviços, informar problemas ou confirmar condições."
+      ],
+      "worked": [
+        "Could I have an extra towel, please? The air conditioning isn't working."
+      ],
+      "warnings": [
+        "Não confunda room service com housekeeping em todos os contextos: têm funções distintas."
+      ],
+      "check": [
+        "Formule um pedido para trocar de quarto por causa de barulho."
+      ]
+    },
+    "Emergency assistance": {
+      "theory": [
+        "Em emergências, priorize frases claras que indiquem necessidade, localização e natureza do problema. Help, emergency, ambulance e police são termos úteis; números de emergência variam conforme o país."
+      ],
+      "worked": [
+        "I need help. There has been an accident. Please call an ambulance. We are near the main entrance."
+      ],
+      "warnings": [
+        "Não presuma que um único número de emergência funcione em todos os destinos."
+      ],
+      "check": [
+        "Pratique comunicar necessidade de ajuda e um ponto de referência, sem depender de frases complexas."
+      ]
+    },
+    "Customs and immigration": {
+      "theory": [
+        "Immigration trata de controles relacionados à entrada de pessoas; customs, de mercadorias e declarações. Perguntas podem solicitar finalidade, duração e bens transportados."
+      ],
+      "worked": [
+        "What is the purpose of your visit? — Tourism. Do you have anything to declare?"
+      ],
+      "warnings": [
+        "Não confunda autorização migratória com regras aduaneiras nem invente respostas em controles oficiais."
+      ],
+      "check": [
+        "Pratique responder com informações verdadeiras sobre finalidade e duração de uma viagem fictícia."
+      ]
+    }
+  },
+  "Inglês Profissional": {
+    "Job titles": {
+      "theory": [
+        "Job titles identificam funções profissionais, como engineer, analyst, teacher e project manager. Artigos a/an são usados normalmente ao declarar uma profissão singular."
+      ],
+      "worked": [
+        "I'm an engineer. She works as a financial analyst. He's a project manager."
+      ],
+      "warnings": [
+        "Não use I am engineer sem artigo na construção padrão."
+      ],
+      "check": [
+        "Apresente sua função usando I work as a/an..."
+      ]
+    },
+    "Professional introductions": {
+      "theory": [
+        "Apresentações profissionais incluem nome, função, organização e responsabilidades relevantes. O registro pode ser direto e cortês, adaptado ao público."
+      ],
+      "worked": [
+        "Hello, I'm Alex. I work as a data analyst, and I focus on reporting and process improvement."
+      ],
+      "warnings": [
+        "Evite listar informações pessoais irrelevantes ou exagerar qualificações."
+      ],
+      "check": [
+        "Prepare uma apresentação de duas frases com função e principal responsabilidade."
+      ]
+    },
+    "Job interviews": {
+      "theory": [
+        "Entrevistas usam perguntas sobre experiência, competências e situações concretas. A estrutura STAR (situation, task, action, result) ajuda a organizar exemplos reais de forma compreensível."
+      ],
+      "worked": [
+        "In my previous role, I identified a reporting error, reviewed the data and corrected the process. This reduced repeated mistakes."
+      ],
+      "warnings": [
+        "Não confunda fluência linguística com necessidade de inventar resultados ou experiências."
+      ],
+      "check": [
+        "Responda Tell me about a challenge you faced usando situação, ação e resultado."
+      ]
+    },
+    "Skills": {
+      "theory": [
+        "Skills são competências desenvolvidas, como communication, problem-solving e data analysis. Can, be able to e have experience in permitem descrever capacidades com diferentes nuances."
+      ],
+      "worked": [
+        "I'm proficient in Excel. I have experience in managing projects. I can analyze technical data."
+      ],
+      "warnings": [
+        "Após preposição in, use substantivo ou forma -ing, não infinitivo com to."
+      ],
+      "check": [
+        "Descreva uma habilidade técnica e uma habilidade interpessoal com exemplos."
+      ]
+    },
+    "Meetings": {
+      "theory": [
+        "Reuniões envolvem agenda, contribuições, decisões e encaminhamentos. Expressões como Let's move on, Could you clarify...? e To sum up... organizam a interação."
+      ],
+      "worked": [
+        "Could you clarify the deadline? Let's move on to the next item. I'll send the summary after the meeting."
+      ],
+      "warnings": [
+        "Não confunda agenda (pauta) com schedule (cronograma) em qualquer contexto."
+      ],
+      "check": [
+        "Pratique solicitar esclarecimento e resumir uma decisão em duas frases."
+      ]
+    },
+    "Deadlines": {
+      "theory": [
+        "Deadline indica prazo limite; due date também expressa data de entrega. By marca o limite temporal, enquanto until normalmente indica continuidade até um momento."
+      ],
+      "worked": [
+        "Please submit the report by Friday. I'll be working on it until Thursday."
+      ],
+      "warnings": [
+        "Não use until Friday para transmitir inequívoca data-limite de entrega."
+      ],
+      "check": [
+        "Informe que um relatório será entregue até segunda-feira: I'll submit it by Monday."
+      ]
+    },
+    "E-mail profissional": {
+      "theory": [
+        "E-mails profissionais devem apresentar assunto claro, objetivo, contexto necessário, ação esperada e fechamento adequado. Tom e nível de formalidade dependem do destinatário."
+      ],
+      "worked": [
+        "Subject: Report review. Hi Jordan, could you review the attached report by Thursday? Please let me know if you have any questions. Best regards, Alex."
+      ],
+      "warnings": [
+        "Não deixe prazo ou responsabilidade implícitos quando forem essenciais."
+      ],
+      "check": [
+        "Escreva uma mensagem pedindo confirmação de recebimento e indicando prazo."
+      ]
+    },
+    "Polite requests": {
+      "theory": [
+        "Pedidos corteses usam could, would, please e expressões indiretas. A construção deve preservar clareza e especificar a ação necessária."
+      ],
+      "worked": [
+        "Could you send me the file, please? Would you mind checking the figures?"
+      ],
+      "warnings": [
+        "Após Would you mind, use -ing para a ação: checking, não to check."
+      ],
+      "check": [
+        "Transforme Send the report today em pedido cortês mantendo o prazo."
+      ]
+    },
+    "Feedback": {
+      "theory": [
+        "Feedback eficaz descreve observações específicas, impactos e possibilidades de melhoria. Estruturas como I noticed, It would help if e One suggestion is reduzem ambiguidades."
+      ],
+      "worked": [
+        "I noticed that two figures were missing. It would help if we added the sources before publishing."
+      ],
+      "warnings": [
+        "Não use avaliações pessoais vagas quando o problema pode ser descrito objetivamente."
+      ],
+      "check": [
+        "Dê uma sugestão de melhoria sobre um relatório, indicando ação concreta."
+      ]
+    },
+    "Remote work": {
+      "theory": [
+        "Trabalho remoto envolve comunicação síncrona e assíncrona, coordenação de tarefas e compartilhamento de arquivos. Expressões como join the call, share your screen e mute your microphone são frequentes."
+      ],
+      "worked": [
+        "Can you join the call at ten? I'll share my screen and explain the changes."
+      ],
+      "warnings": [
+        "Não confunda I'm on mute (microfone silenciado) com I'm offline (desconectado)."
+      ],
+      "check": [
+        "Avise que está com problema de conexão e que voltará à chamada."
+      ]
+    }
+  },
+  "Cultura e Literatura": {
+    "Países anglófonos": {
+      "theory": [
+        "Países anglófonos são contextos em que o inglês possui uso social significativo, como língua oficial, principal ou de comunicação institucional, conforme o caso. As situações linguísticas são diversas e frequentemente multilíngues."
+      ],
+      "worked": [
+        "Inglês é amplamente utilizado no Reino Unido, na Nigéria e na Índia, mas seus papéis sociais e variedades não são idênticos."
+      ],
+      "warnings": [
+        "Não trate países anglófonos como culturalmente homogêneos ou exclusivamente monolíngues."
+      ],
+      "check": [
+        "Compare o papel do inglês em dois contextos nacionais, sem generalizar seus habitantes."
+      ]
+    },
+    "Variedades do inglês": {
+      "theory": [
+        "Variedades do inglês apresentam diferenças sistemáticas de vocabulário, pronúncia, gramática e convenções escritas. Adequação depende do contexto comunicativo, não de hierarquia intrínseca entre variedades."
+      ],
+      "worked": [
+        "Lift e elevator são escolhas frequentes em variedades britânica e estadunidense, respectivamente; ambas podem ser compreendidas em muitos contextos."
+      ],
+      "warnings": [
+        "Não classifique uma variedade linguística como inferior simplesmente por divergir de outra."
+      ],
+      "check": [
+        "Identifique pares de variantes como flat/apartment e colour/color."
+      ]
+    },
+    "Literatura inglesa": {
+      "theory": [
+        "Literatura inglesa abrange tradições literárias associadas à Inglaterra, com períodos, gêneros e movimentos variados. A leitura considera contexto, linguagem, narrador, temas e recepção."
+      ],
+      "worked": [
+        "Ao analisar uma peça de Shakespeare, distinga fala de personagem, ação dramática e perspectiva do autor."
+      ],
+      "warnings": [
+        "Não use literatura inglesa como sinônimo automático de toda literatura escrita em inglês."
+      ],
+      "check": [
+        "Identifique como gênero e contexto histórico podem influenciar a interpretação de uma obra."
+      ]
+    },
+    "Literatura estadunidense": {
+      "theory": [
+        "Literatura estadunidense compreende diversas tradições, incluindo narrativas indígenas, afro-americanas, de imigração e múltiplos movimentos literários. Textos podem discutir identidade, desigualdade e transformações sociais."
+      ],
+      "worked": [
+        "Ao ler um conto sobre migração, examine como narrador e cenário constroem pertencimento e conflito."
+      ],
+      "warnings": [
+        "Não suponha uma única experiência cultural representativa de todo o país."
+      ],
+      "check": [
+        "Compare dois textos com perspectivas distintas, usando evidências internas."
+      ]
+    },
+    "Contos e narrativas": {
+      "theory": [
+        "Narrativas organizam eventos por meio de personagens, tempo, espaço, conflito e perspectiva narrativa. Contos frequentemente concentram efeitos em extensão relativamente curta."
+      ],
+      "worked": [
+        "Em The door was open, but nobody was inside, o contraste pode estabelecer suspense; o contexto definirá seu papel na trama."
+      ],
+      "warnings": [
+        "Narrador não equivale automaticamente ao autor real."
+      ],
+      "check": [
+        "Identifique narrador, conflito e cenário em um trecho narrativo curto."
+      ]
+    },
+    "Poemas": {
+      "theory": [
+        "Poemas podem explorar ritmo, imagens, sonoridade, organização em versos e linguagem figurada. O sentido resulta da interação entre escolhas formais e conteúdo."
+      ],
+      "worked": [
+        "No verso original The street sleeps under silver rain, personificação e imagem visual sugerem silêncio noturno."
+      ],
+      "warnings": [
+        "Nem todo poema possui rima regular, métrica fixa ou interpretação única."
+      ],
+      "check": [
+        "Identifique a figura de linguagem no exemplo: a rua recebe a ação humana de dormir."
+      ]
+    },
+    "Metáfora": {
+      "theory": [
+        "Metáfora estabelece relação figurada entre domínios sem exigir comparação explícita com like ou as. A interpretação depende das características transferidas e do contexto."
+      ],
+      "worked": [
+        "Time is a river associa tempo a fluxo contínuo; não afirma literalmente que tempo seja água."
+      ],
+      "warnings": [
+        "Não confunda metáfora com afirmação factual ou tradução palavra por palavra."
+      ],
+      "check": [
+        "Explique o sentido figurado de Her words were a bridge."
+      ]
+    },
+    "Estereótipos culturais": {
+      "theory": [
+        "Estereótipos são generalizações simplificadoras sobre grupos. A leitura crítica examina quem fala, quais evidências utiliza e quais experiências são omitidas, distinguindo tendência contextual de atributo universal."
+      ],
+      "worked": [
+        "Um anúncio que apresenta todos os habitantes de um país com o mesmo comportamento pode reproduzir estereótipos."
+      ],
+      "warnings": [
+        "Não transforme observações culturais limitadas em características fixas de indivíduos."
+      ],
+      "check": [
+        "Identifique generalizações absolutas e proponha formulação contextualizada."
+      ]
+    },
+    "Música em inglês": {
+      "theory": [
+        "Canções podem ajudar a perceber ritmo, vocabulário e figuras de linguagem, mas a pronúncia cantada e a sintaxe poética podem diferir da fala cotidiana. Analise contexto e gênero."
+      ],
+      "worked": [
+        "Em um verso original, I carry the morning in my hands, a imagem figurada pode evocar esperança ou começo."
+      ],
+      "warnings": [
+        "Não trate escolhas poéticas como regras gerais de gramática ou pronúncia."
+      ],
+      "check": [
+        "Identifique uma imagem figurada em verso próprio e explique seu efeito."
+      ]
+    },
+    "Mídia global": {
+      "theory": [
+        "Mídia global circula informações e representações por plataformas, organizações e redes transnacionais. Textos em inglês podem alcançar públicos diversos e combinar imagem, som e linguagem escrita."
+      ],
+      "worked": [
+        "Uma manchete sobre o mesmo evento pode enfatizar aspectos diferentes conforme veículo e público."
+      ],
+      "warnings": [
+        "Popularidade e compartilhamento não garantem veracidade ou neutralidade."
+      ],
+      "check": [
+        "Compare manchete, fonte, data e evidências antes de aceitar uma afirmação."
+      ]
+    }
+  },
+  "Inglês para o ENEM": {
+    "Tema central do texto": {
+      "theory": [
+        "O tema central sintetiza o assunto predominante, enquanto a ideia principal expressa o que o texto afirma sobre ele. Título, recorrências lexicais e progressão argumentativa ajudam a identificar ambos."
+      ],
+      "worked": [
+        "Em um texto sobre ônibus elétricos, a ideia principal pode ser que a eletrificação reduz emissões urbanas, e não simplesmente transportes."
+      ],
+      "warnings": [
+        "Não escolha uma alternativa verdadeira sobre um detalhe quando a pergunta exige o tema geral."
+      ],
+      "check": [
+        "Resuma assunto e ideia principal em uma frase, verificando se cobre os parágrafos relevantes."
+      ]
+    },
+    "Gêneros textuais": {
+      "theory": [
+        "Gêneros textuais são formas de comunicação associadas a finalidades, públicos e situações, como anúncio, artigo, tirinha, poema e instrução. Sua estrutura fornece pistas interpretativas."
+      ],
+      "worked": [
+        "Um cartaz com imperativos, imagem e chamada de ação pode configurar campanha de conscientização."
+      ],
+      "warnings": [
+        "Não determine o gênero apenas pela presença de uma imagem ou palavra isolada."
+      ],
+      "check": [
+        "Compare características comunicativas de anúncio comercial e notícia."
+      ]
+    },
+    "Objetivo comunicativo": {
+      "theory": [
+        "O objetivo comunicativo indica a ação que o texto procura realizar: informar, persuadir, alertar, divertir, criticar ou orientar. A identificação requer observar linguagem e público."
+      ],
+      "worked": [
+        "A frase Bring your own bag em uma campanha ambiental procura estimular comportamento, além de informar."
+      ],
+      "warnings": [
+        "Não confunda objetivo com tópico: reciclagem é assunto, incentivar reciclagem é possível finalidade."
+      ],
+      "check": [
+        "Identifique verbo de ação que descreva o propósito de um texto e indique uma evidência."
+      ]
+    },
+    "Humor e ironia": {
+      "theory": [
+        "Humor pode surgir de ambiguidade, quebra de expectativa, exagero ou contraste verbal e visual. Ironia envolve discrepância entre enunciado e sentido contextual pretendido."
+      ],
+      "worked": [
+        "Em uma cena de chuva intensa, Great weather for a picnic! pode expressar ironia pelo contraste com a situação."
+      ],
+      "warnings": [
+        "Nem toda afirmação falsa ou exagerada é irônica; o contexto é indispensável."
+      ],
+      "check": [
+        "Explique a expectativa criada e a pista que permite perceber sua quebra."
+      ]
+    },
+    "Inferência de vocabulário": {
+      "theory": [
+        "Inferir vocabulário exige usar palavras próximas, relações lógicas, formação de palavras e contexto global. É possível chegar a um sentido funcional sem tradução exata."
+      ],
+      "worked": [
+        "The device is portable, so you can carry it anywhere. A consequência esclarece que portable indica facilidade de transporte."
+      ],
+      "warnings": [
+        "Não escolha tradução só porque uma palavra se parece com termo português."
+      ],
+      "check": [
+        "Use a relação causal para deduzir o significado provável de um termo desconhecido."
+      ]
+    },
+    "Cognatos e falsos cognatos": {
+      "theory": [
+        "Cognatos podem facilitar leitura, mas palavras formalmente semelhantes podem apresentar sentidos diferentes. A interpretação deve ser confirmada pela função e pelo contexto."
+      ],
+      "worked": [
+        "Actually, the library is closed significa Na verdade, a biblioteca está fechada; library não é livraria."
+      ],
+      "warnings": [
+        "Não assuma que toda palavra terminada em -tion possui tradução idêntica em qualquer contexto."
+      ],
+      "check": [
+        "Diferencie pretend (fingir) de intend (pretender) em exemplos próprios."
+      ]
+    },
+    "Conectivos argumentativos": {
+      "theory": [
+        "Conectivos organizam relações de adição, contraste, causa, consequência e exemplificação. Identificá-los ajuda a reconstruir tese, justificativas e contrapontos."
+      ],
+      "worked": [
+        "Although the plan is expensive, it may reduce costs later apresenta concessão; therefore introduziria uma consequência."
+      ],
+      "warnings": [
+        "Não confunda however (contraste) com therefore (consequência)."
+      ],
+      "check": [
+        "Classifique moreover, nevertheless e because: adição, contraste e causa."
+      ]
+    },
+    "Referência no texto": {
+      "theory": [
+        "Elementos referenciais como it, they, this e those podem retomar entidades ou proposições anteriores. A interpretação usa compatibilidade de número, sentido e estrutura."
+      ],
+      "worked": [
+        "Many people work remotely. This can reduce commuting time. This retoma a situação de trabalhar remotamente."
+      ],
+      "warnings": [
+        "O referente não precisa ser uma única palavra ou o substantivo imediatamente anterior."
+      ],
+      "check": [
+        "Identifique o referente de this em duas frases ligadas por uma consequência."
+      ]
+    },
+    "Multimodalidade": {
+      "theory": [
+        "Textos multimodais constroem sentido pela combinação de palavras, imagens, cores, disposição espacial e outros recursos. Elementos podem se reforçar, complementar ou contradizer."
+      ],
+      "worked": [
+        "Uma tirinha pode apresentar fala otimista e imagem contraditória, produzindo ironia por contraste."
+      ],
+      "warnings": [
+        "Não interprete apenas a legenda quando a pergunta depende da relação entre imagem e texto."
+      ],
+      "check": [
+        "Descreva o que cada modo comunica e como a combinação modifica o sentido."
+      ]
+    },
+    "Diversidade cultural": {
+      "theory": [
+        "Textos sobre diversidade cultural abordam identidades, práticas, direitos, migração e relações de poder. A leitura deve identificar perspectivas, evitar estereótipos e reconhecer a pluralidade de falantes de inglês."
+      ],
+      "worked": [
+        "Um artigo que valoriza línguas de comunidades migrantes pode defender preservação cultural, sem rejeitar o aprendizado de outras línguas."
+      ],
+      "warnings": [
+        "Não confunda a perspectiva de um personagem ou autor com a opinião de todo um grupo."
+      ],
+      "check": [
+        "Identifique a posição defendida no texto e a evidência usada para sustentá-la."
+      ]
+    }
   }
 };
