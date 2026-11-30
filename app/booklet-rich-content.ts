@@ -12237,6 +12237,168 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
         "Uma única interface com γ=0,07 N/m e linha de 0,1 m exerce componente máxima de 0,007 N."
       ]
     }
+  },
+  "Termologia": {
+    "Temperatura e equilíbrio": {
+      "theory": [
+        "A temperatura caracteriza o estado térmico e determina o sentido espontâneo da transferência de calor entre sistemas em contato.",
+        "A lei zero estabelece que, se A e B estão em equilíbrio térmico com C, estão em equilíbrio entre si; isso fundamenta a termometria."
+      ],
+      "worked": [
+        "Um termômetro inicialmente a 20 °C em água a 40 °C recebe energia até estabilizar, supondo água suficientemente abundante.",
+        "Dois corpos a 30 °C podem ter massas e energias internas diferentes, mas não apresentam fluxo líquido de calor entre si."
+      ],
+      "warnings": [
+        "Temperatura não é quantidade de calor armazenada."
+      ],
+      "check": [
+        "Se A e B estão em equilíbrio com C, A e B têm a mesma temperatura."
+      ]
+    },
+    "Escalas Celsius e Kelvin": {
+      "theory": [
+        "A escala Kelvin usa o zero absoluto como origem; T=t+273,15, com t em °C e T em K.",
+        "Intervalos têm o mesmo tamanho nas duas escalas: ΔT em K é numericamente igual a Δt em °C."
+      ],
+      "worked": [
+        "−20 °C equivalem a 253,15 K.",
+        "Aquecer de 10 a 35 °C corresponde a uma variação de 25 K."
+      ],
+      "warnings": [
+        "Não some 273,15 a uma diferença de temperatura."
+      ],
+      "check": [
+        "300 K equivalem a 26,85 °C."
+      ]
+    },
+    "Calor e energia interna": {
+      "theory": [
+        "Calor é energia transferida por diferença de temperatura, não uma propriedade armazenada no corpo.",
+        "Energia interna inclui contribuições microscópicas cinéticas e potenciais; pode variar por calor ou trabalho."
+      ],
+      "worked": [
+        "Uma compressão adiabática de gás pode aumentar sua energia interna sem receber calor.",
+        "Uma colher fria em contato com sopa quente recebe calor até aproximar-se do equilíbrio."
+      ],
+      "warnings": [
+        "Não confunda energia interna com temperatura ou calor."
+      ],
+      "check": [
+        "É possível aumentar a energia interna sem transferência de calor? Sim, por trabalho."
+      ]
+    },
+    "Calor sensível": {
+      "theory": [
+        "Sem mudança de fase e com calor específico aproximadamente constante, Q=mcΔT.",
+        "A capacidade térmica C=mc expressa a energia necessária por unidade de variação térmica; em um sistema isolado, a soma das trocas de calor é zero."
+      ],
+      "worked": [
+        "500 g de água com c=4200 J/(kg·K), aquecidos 20 K, recebem 42 kJ.",
+        "Misturar massas iguais de água a 20 e 60 °C em recipiente ideal isolado produz 40 °C."
+      ],
+      "warnings": [
+        "Compatibilize unidades de massa e calor específico."
+      ],
+      "check": [
+        "2 kg de água resfriados 5 K cedem 42 kJ."
+      ]
+    },
+    "Calor latente": {
+      "theory": [
+        "Durante uma transição de fase de substância pura à pressão constante, a temperatura pode permanecer constante enquanto energia é trocada.",
+        "Q=mL, sendo L o calor latente específico; fusão e vaporização absorvem energia, solidificação e condensação liberam energia."
+      ],
+      "worked": [
+        "Fundir 0,25 kg de gelo a 0 °C requer 83,5 kJ se L=334 kJ/kg.",
+        "Para aquecer gelo abaixo de 0 °C e depois fundi-lo, some mcΔT e mL."
+      ],
+      "warnings": [
+        "Não aplique mcΔT à etapa de mudança de fase isotérmica."
+      ],
+      "check": [
+        "Solidificar 0,5 kg de água libera 167 kJ."
+      ]
+    },
+    "Dilatação linear": {
+      "theory": [
+        "Para pequenas variações de temperatura, ΔL=αL₀ΔT; α é o coeficiente de dilatação linear.",
+        "O comprimento final é L₀+ΔL; restrições mecânicas podem produzir tensões térmicas."
+      ],
+      "worked": [
+        "Uma barra de 2 m com α=12×10⁻⁶ K⁻¹ aquecida 50 K alonga 1,2 mm.",
+        "Uma junta de expansão permite acomodar a variação de comprimento de uma ponte."
+      ],
+      "warnings": [
+        "Não use o comprimento final no lugar de L₀ na aproximação usual."
+      ],
+      "check": [
+        "Uma barra de 1 m com α=10⁻⁵ K⁻¹ e ΔT=30 K alonga 0,3 mm."
+      ]
+    },
+    "Dilatação volumétrica": {
+      "theory": [
+        "Para sólidos isotrópicos e pequenas deformações, β≈3α e ΔV=βV₀ΔT.",
+        "Em líquidos contidos, a dilatação aparente depende também da expansão do recipiente; aproximadamente βaparente=βlíquido−βrecipiente."
+      ],
+      "worked": [
+        "Um sólido de 2 L com β=60×10⁻⁶ K⁻¹ aquecido 50 K aumenta 6 mL.",
+        "Um líquido de 1 L com β=800×10⁻⁶ K⁻¹ em recipiente com β=30×10⁻⁶ K⁻¹, aquecido 10 K, apresenta expansão aparente de 7,7 mL."
+      ],
+      "warnings": [
+        "A relação β≈3α não é universal para materiais anisotrópicos."
+      ],
+      "check": [
+        "Se α=20×10⁻⁶ K⁻¹, β≈60×10⁻⁶ K⁻¹."
+      ]
+    },
+    "Condução térmica": {
+      "theory": [
+        "A condução transfere energia por interações microscópicas, sem transporte macroscópico de matéria.",
+        "Em uma parede plana homogênea em regime estacionário, a taxa de transferência é kAΔT/L, sendo k a condutividade térmica."
+      ],
+      "worked": [
+        "Uma placa com k=0,5 W/(m·K), A=2 m², L=0,1 m e ΔT=10 K conduz 100 W.",
+        "Dobrar a espessura da placa reduz à metade a taxa, mantendo as demais condições."
+      ],
+      "warnings": [
+        "Condutividade térmica não é calor específico."
+      ],
+      "check": [
+        "Se a área dobra, a taxa de condução dobra nas mesmas condições."
+      ]
+    },
+    "Convecção térmica": {
+      "theory": [
+        "A convecção transporta energia pelo movimento de um fluido; pode ser natural, por diferenças de densidade sob gravidade, ou forçada, por ventiladores e bombas.",
+        "Uma camada de fluido junto a uma superfície troca calor e é renovada pelo escoamento."
+      ],
+      "worked": [
+        "Um ventilador aumenta a troca térmica entre a pele e o ar quando as condições favorecem a perda de calor.",
+        "Água aquecida por baixo pode estabelecer circulação devido ao empuxo sobre regiões menos densas."
+      ],
+      "warnings": [
+        "Convecção não ocorre por escoamento macroscópico em sólidos rígidos."
+      ],
+      "check": [
+        "Um radiador com ventilador exemplifica convecção forçada."
+      ]
+    },
+    "Radiação térmica": {
+      "theory": [
+        "A radiação térmica é transferência de energia por ondas eletromagnéticas e pode ocorrer no vácuo.",
+        "Para uma superfície cinzenta em ambiente isotérmico ideal, a potência líquida é εσA(T⁴−Tamb⁴), com temperaturas absolutas."
+      ],
+      "worked": [
+        "Um corpo negro a 600 K emite 16 vezes a potência por área de outro a 300 K.",
+        "Superfícies de baixa emissividade podem reduzir trocas radiativas em isolamento térmico."
+      ],
+      "warnings": [
+        "Use kelvin nas relações de quarta potência; emissão e absorção ocorrem simultaneamente."
+      ],
+      "check": [
+        "Dois corpos à mesma temperatura em equilíbrio radiativo têm troca líquida nula."
+      ]
+    }
   }
 };
 function norm(s:string){return s.toLocaleLowerCase("pt-BR").normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim();}
