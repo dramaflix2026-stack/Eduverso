@@ -17570,6 +17570,1000 @@ const biologyEditorial:Record<string,Record<string,DeepChapter>> = {
         "O líquido amniótico contribui para proteção mecânica do embrião e feto."
       ]
     }
+  },
+  "Fisiologia Humana": {
+    "Digestão": {
+      "theory": [
+        "Digestão mecânica fragmenta alimentos; digestão química hidrolisa macromoléculas por enzimas. A maior parte da absorção de nutrientes ocorre no intestino delgado, cuja superfície é ampliada por vilosidades e microvilosidades."
+      ],
+      "worked": [
+        "Amilases iniciam a hidrólise do amido; proteases atuam sobre proteínas e lipases sobre lipídios. A bile emulsifica gorduras e favorece a ação das lipases."
+      ],
+      "warnings": [
+        "Bile não é enzima digestiva."
+      ],
+      "check": [
+        "Qual estrutura amplia a área absortiva intestinal? Vilosidades e microvilosidades."
+      ]
+    },
+    "Respiração pulmonar": {
+      "theory": [
+        "Ventilação movimenta ar devido a diferenças de pressão geradas por músculos respiratórios. Nos alvéolos, O₂ e CO₂ difundem-se conforme gradientes de pressão parcial; hemoglobina transporta grande parte do oxigênio."
+      ],
+      "worked": [
+        "Na inspiração tranquila, contração do diafragma aumenta o volume torácico, reduz pressão alveolar abaixo da atmosférica e permite entrada de ar."
+      ],
+      "warnings": [
+        "Ventilação pulmonar não é sinônimo de respiração celular."
+      ],
+      "check": [
+        "O CO₂ é transportado no sangue principalmente na forma de bicarbonato."
+      ]
+    },
+    "Circulação sanguínea": {
+      "theory": [
+        "O coração humano possui quatro câmaras e sustenta circuitos pulmonar e sistêmico em série. Válvulas favorecem fluxo unidirecional; capilares permitem trocas entre sangue e tecidos."
+      ],
+      "worked": [
+        "Com frequência cardíaca de 75 batimentos/min e volume sistólico de 70 mL, débito cardíaco=75×70=5250 mL/min, ou 5,25 L/min."
+      ],
+      "warnings": [
+        "Artérias são definidas pelo fluxo para fora do coração, não pelo teor de oxigênio."
+      ],
+      "check": [
+        "A artéria pulmonar transporta sangue aos pulmões."
+      ]
+    },
+    "Sistema urinário": {
+      "theory": [
+        "Néfrons regulam composição dos líquidos corporais por filtração glomerular, reabsorção e secreção tubular. Excreção urinária depende do balanço desses processos."
+      ],
+      "worked": [
+        "Uma substância filtrada e totalmente reabsorvida, sem secreção adicional, tem excreção renal líquida zero no modelo ideal. Glicose costuma ser amplamente reabsorvida em condições fisiológicas."
+      ],
+      "warnings": [
+        "Filtrado glomerular não é urina final."
+      ],
+      "check": [
+        "ADH aumenta a permeabilidade à água em segmentos do ducto coletor."
+      ]
+    },
+    "Sistema nervoso": {
+      "theory": [
+        "Neurônios transmitem sinais por potenciais de membrana e sinapses. O sistema central integra informações e o periférico conecta receptores, músculos e outros efetores."
+      ],
+      "worked": [
+        "Em um reflexo de retirada, aferências sensoriais ativam circuitos medulares que recrutam neurônios motores, enquanto informações também chegam ao encéfalo."
+      ],
+      "warnings": [
+        "Intensidade de estímulo não é codificada simplesmente por maior amplitude do potencial de ação individual."
+      ],
+      "check": [
+        "Sinapses químicas usam neurotransmissores."
+      ]
+    },
+    "Sistema endócrino": {
+      "theory": [
+        "Hormônios são mensageiros químicos que alcançam células com receptores apropriados. Eixos endócrinos frequentemente operam com retroalimentação negativa e ritmos temporais."
+      ],
+      "worked": [
+        "Após elevação da glicemia, insulina tende a favorecer captação de glicose em tecidos sensíveis e armazenamento energético; glucagon participa da resposta à queda de glicemia."
+      ],
+      "warnings": [
+        "Hormônios não afetam todas as células igualmente."
+      ],
+      "check": [
+        "A presença de receptor e de vias de sinalização condiciona a resposta hormonal."
+      ]
+    },
+    "Sistema imune": {
+      "theory": [
+        "Imunidade inata reconhece padrões e responde rapidamente; imunidade adaptativa envolve especificidade, expansão clonal e memória de linfócitos. Ambas cooperam na defesa."
+      ],
+      "worked": [
+        "Células apresentadoras de antígeno podem ativar linfócitos T; linfócitos B diferenciados em plasmócitos secretam anticorpos específicos."
+      ],
+      "warnings": [
+        "Anticorpos não constituem toda a resposta imune."
+      ],
+      "check": [
+        "Memória imunológica favorece resposta mais eficiente após reencontro com antígeno."
+      ]
+    },
+    "Sistema locomotor": {
+      "theory": [
+        "O movimento depende da interação entre ossos, articulações, músculos esqueléticos e controle neural. Músculos exercem tração por tendões; grupos agonistas e antagonistas coordenam movimentos."
+      ],
+      "worked": [
+        "Na flexão do cotovelo, o bíceps braquial contribui para aproximar antebraço e braço; o tríceps participa da extensão e do controle do movimento."
+      ],
+      "warnings": [
+        "Músculos esqueléticos geram força por tração, não por empurrão ativo dos tendões."
+      ],
+      "check": [
+        "Articulações sinoviais permitem movimento entre superfícies articulares."
+      ]
+    },
+    "Termorregulação": {
+      "theory": [
+        "O balanço térmico depende da produção metabólica de calor e das trocas por radiação, condução, convecção e evaporação. Circuitos hipotalâmicos coordenam respostas fisiológicas e comportamentais."
+      ],
+      "worked": [
+        "Em ambiente quente, sudorese pode favorecer resfriamento por evaporação; umidade elevada reduz sua eficiência evaporativa."
+      ],
+      "warnings": [
+        "Produzir suor sem evaporação suficiente não assegura resfriamento eficaz."
+      ],
+      "check": [
+        "Tremores musculares podem aumentar a produção de calor."
+      ]
+    },
+    "Homeostase integrada": {
+      "theory": [
+        "A manutenção das variáveis internas exige integração entre sistemas nervoso, endócrino, cardiovascular, respiratório e renal. Sensores e efetores respondem a perturbações com escalas temporais distintas."
+      ],
+      "worked": [
+        "Durante exercício, elevação da demanda muscular de O₂ acompanha aumento de ventilação e débito cardíaco; termorregulação favorece dissipação do calor produzido."
+      ],
+      "warnings": [
+        "Homeostase não significa manter cada variável rigorosamente fixa em todas as situações."
+      ],
+      "check": [
+        "Feedback negativo tende a reduzir desvios da variável regulada."
+      ]
+    }
+  },
+  "Reprodução Humana": {
+    "Sistema reprodutor masculino": {
+      "theory": [
+        "Testículos produzem células germinativas e hormônios; epidídimo participa da maturação espermática, ductos conduzem gametas e glândulas acessórias contribuem para o sêmen."
+      ],
+      "worked": [
+        "Células de Leydig produzem testosterona sob estímulo de LH; células de Sertoli sustentam o desenvolvimento germinativo e respondem a sinais hormonais."
+      ],
+      "warnings": [
+        "Sêmen não é composto exclusivamente de espermatozoides."
+      ],
+      "check": [
+        "A espermatogênese ocorre nos túbulos seminíferos."
+      ]
+    },
+    "Sistema reprodutor feminino": {
+      "theory": [
+        "Ovários participam da formação e maturação de oócitos e produção hormonal. Tubas uterinas conduzem o complexo oocitário; útero possui endométrio e miométrio; vagina comunica-se com o exterior."
+      ],
+      "worked": [
+        "Durante um ciclo ovulatório, o oócito liberado pelo ovário pode ser captado pelas fímbrias da tuba uterina, que participa de seu transporte."
+      ],
+      "warnings": [
+        "Ovulação não é liberação do oócito diretamente no interior do útero."
+      ],
+      "check": [
+        "O endométrio é a camada interna uterina."
+      ]
+    },
+    "Espermatogênese": {
+      "theory": [
+        "Espermatogônias proliferam por mitose; espermatócitos passam por meiose e espermátides diferenciam-se em espermatozoides por espermiogênese."
+      ],
+      "worked": [
+        "Um espermatócito primário diploide pode originar quatro espermátides haploides após duas divisões meióticas normais."
+      ],
+      "warnings": [
+        "Espermiogênese é diferenciação, não nova divisão meiótica."
+      ],
+      "check": [
+        "Espermátides humanas possuem 23 cromossomos."
+      ]
+    },
+    "Ovogênese": {
+      "theory": [
+        "Na espécie humana, oócitos primários iniciam meiose antes do nascimento e permanecem em pausa prolongada. A retomada meiótica e as divisões assimétricas preservam citoplasma na célula principal."
+      ],
+      "worked": [
+        "Em ciclo ovulatório típico, libera-se um oócito secundário geralmente parado em metáfase II; a conclusão dessa divisão costuma depender da fecundação."
+      ],
+      "warnings": [
+        "Ovulação não corresponde necessariamente à liberação de um óvulo que já completou a meiose II."
+      ],
+      "check": [
+        "Corpúsculos polares resultam de divisões assimétricas."
+      ]
+    },
+    "Ciclo menstrual": {
+      "theory": [
+        "O ciclo integra eixo hipotálamo-hipófise-ovário e alterações endometriais. FSH e LH regulam desenvolvimento folicular; elevação sustentada de estradiol pode desencadear pico de LH e ovulação."
+      ],
+      "worked": [
+        "Após ovulação, corpo lúteo secreta progesterona, favorecendo estado secretor do endométrio. Sem manutenção hormonal, sua regressão contribui para menstruação."
+      ],
+      "warnings": [
+        "Ciclos variam; ovulação não ocorre obrigatoriamente no dia 14."
+      ],
+      "check": [
+        "A fase lútea sucede a ovulação."
+      ]
+    },
+    "Fecundação humana": {
+      "theory": [
+        "Fecundação geralmente ocorre na tuba uterina, envolvendo reconhecimento, interação e fusão entre gametas. Ativação do oócito e mecanismos de bloqueio à poliespermia acompanham o processo."
+      ],
+      "worked": [
+        "Os genomas haploides parentais contribuem para estabelecer o genoma diploide do embrião; clivagens iniciais sucedem a fecundação."
+      ],
+      "warnings": [
+        "Fecundação não significa que implantação e gestação evoluirão necessariamente."
+      ],
+      "check": [
+        "A região ampular da tuba é um local frequente de fecundação."
+      ]
+    },
+    "Implantação e gestação": {
+      "theory": [
+        "Implantação estabelece interação entre blastocisto e endométrio; posteriormente, placenta desempenha funções de troca e sinalização endócrina. O desenvolvimento fetal depende de condições maternas e placentárias."
+      ],
+      "worked": [
+        "O hCG produzido por células trofoblásticas contribui para manutenção inicial do corpo lúteo, sustentando secreção de progesterona."
+      ],
+      "warnings": [
+        "Circulações materna e fetal normalmente permanecem separadas, embora haja trocas pela interface placentária."
+      ],
+      "check": [
+        "Fecundação, implantação e desenvolvimento fetal são etapas distintas."
+      ]
+    },
+    "Contracepção de barreira": {
+      "theory": [
+        "Métodos de barreira dificultam o encontro de gametas. Preservativos externos e internos também reduzem o risco de diversas infecções sexualmente transmissíveis quando usados corretamente."
+      ],
+      "worked": [
+        "Preservativo íntegro e usado adequadamente constitui barreira física; sua efetividade depende da consistência e correção do uso."
+      ],
+      "warnings": [
+        "Métodos de barreira não eliminam completamente todos os riscos de IST e gravidez."
+      ],
+      "check": [
+        "Preservativos oferecem proteção dupla contra gravidez e várias IST."
+      ]
+    },
+    "Contracepção hormonal": {
+      "theory": [
+        "Métodos hormonais podem inibir ovulação, alterar muco cervical e modificar endométrio conforme a formulação e via de administração. Sua indicação depende de características individuais e avaliação profissional."
+      ],
+      "worked": [
+        "Métodos combinados utilizam estrogênio e progestagênio para suprimir sinais gonadotróficos; métodos apenas com progestagênio variam em seus efeitos predominantes."
+      ],
+      "warnings": [
+        "Contraceptivos hormonais não protegem contra IST; este conteúdo não substitui avaliação clínica."
+      ],
+      "check": [
+        "O mecanismo depende do tipo de contraceptivo."
+      ]
+    },
+    "Infecções sexualmente transmissíveis": {
+      "theory": [
+        "IST podem ser causadas por vírus, bactérias ou outros agentes. Transmissão, manifestações e tratamento variam; algumas permanecem assintomáticas. Prevenção combina barreiras, vacinação quando disponível, testagem e assistência."
+      ],
+      "worked": [
+        "HPV e hepatite B possuem vacinas preventivas; sífilis é bacteriana e requer diagnóstico e tratamento adequados."
+      ],
+      "warnings": [
+        "Ausência de sintomas não exclui infecção; não realize automedicação."
+      ],
+      "check": [
+        "Preservativos reduzem riscos, mas não eliminam toda transmissão por contato de pele."
+      ]
+    }
+  },
+  "Evolução": {
+    "Fixismo e transformismo": {
+      "theory": [
+        "Fixismo sustentava a imutabilidade das espécies; teorias transformistas propuseram mudanças ao longo do tempo. A síntese evolutiva moderna integra seleção natural com genética populacional."
+      ],
+      "worked": [
+        "Fósseis e comparação anatômica apoiam mudanças históricas de linhagens; dados moleculares permitem testar hipóteses de ancestralidade."
+      ],
+      "warnings": [
+        "A ideia histórica de herança de caracteres adquiridos não equivale ao mecanismo genético moderno."
+      ],
+      "check": [
+        "Evolução envolve mudança hereditária nas populações ao longo de gerações."
+      ]
+    },
+    "Darwin e seleção natural": {
+      "theory": [
+        "Seleção natural ocorre quando variantes hereditárias estão associadas a diferenças de sobrevivência ou reprodução em determinado ambiente. Isso pode alterar frequências de variantes ao longo das gerações."
+      ],
+      "worked": [
+        "Em população de insetos com resistência hereditária variável, indivíduos resistentes podem deixar mais descendentes sob exposição a determinado agente seletivo."
+      ],
+      "warnings": [
+        "A seleção não cria deliberadamente a característica necessária."
+      ],
+      "check": [
+        "Vantagem adaptativa depende do ambiente."
+      ]
+    },
+    "Variabilidade genética": {
+      "theory": [
+        "Mutações introduzem novas variantes; recombinação e segregação reorganizam alelos; fluxo gênico pode introduzir variantes em populações. A variabilidade é matéria-prima de processos evolutivos."
+      ],
+      "worked": [
+        "Dois heterozigotos Aa podem gerar descendentes AA, Aa e aa em proporções esperadas de 1:2:1 sob segregação mendeliana simples."
+      ],
+      "warnings": [
+        "Nem toda mutação é benéfica ou altera o fenótipo."
+      ],
+      "check": [
+        "Recombinação pode gerar novas combinações de alelos existentes."
+      ]
+    },
+    "Adaptação evolutiva": {
+      "theory": [
+        "Adaptação é característica hereditária moldada por seleção natural que favorece aptidão em determinado contexto. Aclimatação é ajuste fenotípico individual, frequentemente reversível."
+      ],
+      "worked": [
+        "Pelagem com coloração que reduz detecção por predadores pode ser favorecida em ambiente específico quando a característica é hereditária."
+      ],
+      "warnings": [
+        "Não atribua finalidade consciente à evolução."
+      ],
+      "check": [
+        "Uma característica vantajosa em um ambiente pode ser desvantajosa em outro."
+      ]
+    },
+    "Deriva genética": {
+      "theory": [
+        "Deriva é mudança estocástica das frequências alélicas por amostragem entre gerações. Seus efeitos tendem a ser mais fortes em populações pequenas."
+      ],
+      "worked": [
+        "Se poucos indivíduos fundam uma população, suas frequências alélicas podem diferir ao acaso da população de origem, caracterizando efeito fundador."
+      ],
+      "warnings": [
+        "Deriva não exige diferença adaptativa entre alelos."
+      ],
+      "check": [
+        "Gargalos populacionais podem reduzir diversidade genética."
+      ]
+    },
+    "Fluxo gênico": {
+      "theory": [
+        "Fluxo gênico é transferência de alelos entre populações por movimento e reprodução de indivíduos ou gametas. Pode reduzir diferenciação genética e introduzir variantes."
+      ],
+      "worked": [
+        "Em uma população de 100 indivíduos diploides com frequência alélica A=0,2, a chegada reprodutiva de 20 indivíduos todos AA altera a frequência inicial conjunta para (40+40)/240≈0,333."
+      ],
+      "warnings": [
+        "Migração sem contribuição genética à população receptora não garante fluxo gênico efetivo."
+      ],
+      "check": [
+        "Fluxo gênico pode contrariar divergência promovida por deriva ou seleção local."
+      ]
+    },
+    "Especiação": {
+      "theory": [
+        "Especiação envolve divergência de linhagens e estabelecimento de barreiras à troca genética, conforme o conceito de espécie adotado. Pode ocorrer com separação geográfica ou em outros contextos."
+      ],
+      "worked": [
+        "Populações isoladas por uma barreira geográfica podem acumular diferenças genéticas e desenvolver incompatibilidades reprodutivas."
+      ],
+      "warnings": [
+        "Isolamento geográfico não garante automaticamente especiação."
+      ],
+      "check": [
+        "Barreiras pré-zigóticas podem impedir acasalamento ou fecundação."
+      ]
+    },
+    "Homologia e analogia": {
+      "theory": [
+        "Homologia indica correspondência por ancestralidade comum; analogia funcional pode resultar de evolução convergente. A comparação deve especificar o caráter analisado."
+      ],
+      "worked": [
+        "Membros anteriores de morcegos e baleias compartilham plano ósseo homólogo; asas de insetos e aves são análogas quanto à função de voo."
+      ],
+      "warnings": [
+        "Semelhança funcional isolada não demonstra ancestralidade próxima."
+      ],
+      "check": [
+        "A análise filogenética prioriza homologias informativas."
+      ]
+    },
+    "Evidências fósseis": {
+      "theory": [
+        "Fósseis documentam organismos e vestígios do passado. Estratigrafia e métodos de datação auxiliam reconstrução temporal; preservação é seletiva e produz lacunas."
+      ],
+      "worked": [
+        "Sequências sedimentares podem registrar mudanças de formas ao longo do tempo, quando sua ordem e contexto geológico são corretamente estabelecidos."
+      ],
+      "warnings": [
+        "Ausência de fóssil não prova ausência histórica de um organismo."
+      ],
+      "check": [
+        "Datação relativa e radiométrica são métodos complementares."
+      ]
+    },
+    "Filogenia": {
+      "theory": [
+        "Filogenia representa hipóteses de relações evolutivas entre linhagens. Nós internos indicam ancestrais comuns inferidos; caracteres derivados compartilhados e dados moleculares ajudam a reconstruí-las."
+      ],
+      "worked": [
+        "Em árvore ((A,B),C), A e B compartilham ancestral comum mais recente entre si do que com C."
+      ],
+      "warnings": [
+        "A posição visual esquerda-direita dos ramos não define grau de evolução."
+      ],
+      "check": [
+        "Rotacionar ramos em torno de um nó preserva a topologia."
+      ]
+    }
+  },
+  "Classificação dos Seres Vivos": {
+    "Taxonomia": {
+      "theory": [
+        "Taxonomia descreve, identifica, nomeia e classifica organismos. Sistemática investiga relações evolutivas e fornece base para classificações que reflitam ancestralidade."
+      ],
+      "worked": [
+        "Comparações morfológicas e sequências de DNA podem revelar que espécies antes reunidas por aparência pertencem a linhagens distintas."
+      ],
+      "warnings": [
+        "Classificação científica pode ser revisada com novas evidências."
+      ],
+      "check": [
+        "Taxonomia e filogenética possuem objetivos relacionados, mas não idênticos."
+      ]
+    },
+    "Nomenclatura binomial": {
+      "theory": [
+        "Nomes científicos de espécies seguem códigos nomenclaturais e incluem nome genérico e epíteto específico. Na convenção usual, gênero começa com maiúscula e epíteto com minúscula, ambos em itálico."
+      ],
+      "worked": [
+        "Homo sapiens: Homo é gênero e sapiens é epíteto específico; juntos formam o nome da espécie."
+      ],
+      "warnings": [
+        "O epíteto sozinho não identifica universalmente uma espécie."
+      ],
+      "check": [
+        "Pan troglodytes segue a convenção binomial."
+      ]
+    },
+    "Categorias taxonômicas": {
+      "theory": [
+        "Categorias tradicionais incluem domínio, reino, filo, classe, ordem, família, gênero e espécie. Grupos hierárquicos podem conter categorias intermediárias."
+      ],
+      "worked": [
+        "Humanos pertencem a Animalia, Chordata, Mammalia, Primates, Hominidae, Homo e Homo sapiens."
+      ],
+      "warnings": [
+        "Categorias de mesmo nível não implicam necessariamente mesma idade evolutiva ou diversidade."
+      ],
+      "check": [
+        "Gênero é categoria mais abrangente que espécie."
+      ]
+    },
+    "Três domínios": {
+      "theory": [
+        "O modelo dos três domínios distingue Bacteria, Archaea e Eukarya a partir de características moleculares e celulares. Relações profundas entre esses grupos continuam sendo estudadas."
+      ],
+      "worked": [
+        "Bactérias e arqueias não possuem núcleo membranoso; eucariontes possuem núcleo e organelas características."
+      ],
+      "warnings": [
+        "Procarionte descreve organização celular, não um domínio único."
+      ],
+      "check": [
+        "Archaea é distinto de Bacteria."
+      ]
+    },
+    "Bactérias e arqueias": {
+      "theory": [
+        "Bactérias e arqueias são organismos celulares sem núcleo membranoso, mas diferem em componentes de membrana, parede celular e maquinaria molecular. Arqueias incluem formas de ambientes comuns e extremos."
+      ],
+      "worked": [
+        "Muitas bactérias possuem peptidoglicano na parede; arqueias não apresentam peptidoglicano bacteriano típico."
+      ],
+      "warnings": [
+        "Nem toda arqueia é extremófila e nem toda bactéria é patogênica."
+      ],
+      "check": [
+        "Ambos os grupos possuem ribossomos e material genético."
+      ]
+    },
+    "Protistas": {
+      "theory": [
+        "Protistas é designação tradicional para diversos eucariontes que não se enquadram nos grupos animais, plantas e fungos em classificações escolares. Não representa necessariamente um clado único."
+      ],
+      "worked": [
+        "Amebas heterotróficas e diversas algas fotossintéticas exemplificam a diversidade de formas reunidas nesse termo."
+      ],
+      "warnings": [
+        "Nem todos os protistas são unicelulares ou fotossintéticos."
+      ],
+      "check": [
+        "Protistas possuem organização celular eucariótica."
+      ]
+    },
+    "Fungos": {
+      "theory": [
+        "Fungos são eucariontes heterotróficos por absorção, frequentemente com paredes celulares contendo quitina. Leveduras são unicelulares; muitos fungos formam hifas e micélios."
+      ],
+      "worked": [
+        "Fungo decompositor secreta enzimas no substrato e absorve moléculas resultantes, participando da ciclagem de nutrientes."
+      ],
+      "warnings": [
+        "Fungos não são plantas sem clorofila."
+      ],
+      "check": [
+        "Hifas são estruturas filamentosas que podem formar micélio."
+      ]
+    },
+    "Plantas": {
+      "theory": [
+        "Plantas terrestres constituem linhagem eucariótica com características como alternância de gerações e, geralmente, fotossíntese com cloroplastos. Grupos diferem em vascularização, sementes e flores."
+      ],
+      "worked": [
+        "Briófitas não possuem sistema vascular lignificado típico das traqueófitas; angiospermas produzem flores e sementes associadas a frutos."
+      ],
+      "warnings": [
+        "Nem toda planta depende exclusivamente de fotossíntese para nutrição."
+      ],
+      "check": [
+        "Xilema e floema são tecidos vasculares das traqueófitas."
+      ]
+    },
+    "Animais": {
+      "theory": [
+        "Animais são eucariontes multicelulares heterotróficos pertencentes a Metazoa, com desenvolvimento e organização celular característicos. Muitos apresentam tecidos especializados e mobilidade em alguma fase."
+      ],
+      "worked": [
+        "Esponjas possuem organização multicelular sem tecidos verdadeiros típicos de outros animais; cnidários apresentam tecidos organizados e cnidócitos."
+      ],
+      "warnings": [
+        "Nem todo animal possui sistema nervoso, órgãos ou locomoção na fase adulta."
+      ],
+      "check": [
+        "Poríferos pertencem ao reino Animalia."
+      ]
+    },
+    "Cladística": {
+      "theory": [
+        "Cladística agrupa organismos em clados com ancestral comum e todos os seus descendentes, usando caracteres derivados compartilhados para inferir relações."
+      ],
+      "worked": [
+        "Se A e B compartilham uma novidade evolutiva exclusiva em relação a C, essa sinapomorfia pode sustentar um clado A+B, dependendo de evidências adicionais."
+      ],
+      "warnings": [
+        "Similaridade por convergência pode gerar homoplasia e confundir inferências."
+      ],
+      "check": [
+        "Grupo monofilético inclui ancestral e todos os descendentes."
+      ]
+    }
+  },
+  "Microbiologia": {
+    "Mundo microbiano": {
+      "theory": [
+        "Microbiologia estuda organismos microscópicos e agentes infecciosos acelulares, abrangendo bactérias, arqueias, fungos microscópicos, protistas e vírus. Microrganismos têm funções ecológicas, industriais e clínicas."
+      ],
+      "worked": [
+        "Bactérias decompositoras reciclam nutrientes; leveduras participam de fermentações; microbiota humana interage com o organismo hospedeiro."
+      ],
+      "warnings": [
+        "Microrganismo não é sinônimo de patógeno."
+      ],
+      "check": [
+        "Vírus são agentes acelulares dependentes de hospedeiro para replicação."
+      ]
+    },
+    "Estrutura bacteriana": {
+      "theory": [
+        "Bactérias possuem membrana, citoplasma, ribossomos e material genético no nucleoide; muitas apresentam parede de peptidoglicano. Cápsulas, flagelos e plasmídeos variam entre espécies."
+      ],
+      "worked": [
+        "Bactérias Gram-positivas frequentemente apresentam camada espessa de peptidoglicano; Gram-negativas possuem membrana externa e camada mais fina."
+      ],
+      "warnings": [
+        "Nem toda bactéria possui parede celular ou flagelo."
+      ],
+      "check": [
+        "Plasmídeos são elementos genéticos que podem portar genes acessórios."
+      ]
+    },
+    "Reprodução bacteriana": {
+      "theory": [
+        "Bactérias geralmente se multiplicam por fissão binária. Em condições favoráveis, crescimento populacional pode ser aproximadamente exponencial; transferência horizontal amplia variabilidade genética."
+      ],
+      "worked": [
+        "Uma população ideal de 100 células que dobra a cada 30 min alcança 100×2⁴=1600 células após duas horas, sem limitações de recursos."
+      ],
+      "warnings": [
+        "Conjugação bacteriana é transferência genética, não aumento direto do número de indivíduos."
+      ],
+      "check": [
+        "O crescimento exponencial não continua indefinidamente em ambiente limitado."
+      ]
+    },
+    "Vírus": {
+      "theory": [
+        "Vírus contêm genoma de DNA ou RNA envolvido por capsídeo, com envelope lipídico em alguns grupos. Dependem de células hospedeiras para replicação de seus componentes."
+      ],
+      "worked": [
+        "Um vírus de RNA pode utilizar enzimas próprias e maquinaria celular para produzir novas cópias genômicas e proteínas, conforme sua estratégia replicativa."
+      ],
+      "warnings": [
+        "Vírus não possuem metabolismo celular autônomo; antibióticos antibacterianos não tratam diretamente infecções virais."
+      ],
+      "check": [
+        "Capsídeo é estrutura proteica associada à proteção do genoma."
+      ]
+    },
+    "Ciclo viral": {
+      "theory": [
+        "Replicação viral geralmente envolve reconhecimento e entrada na célula, disponibilidade do genoma, síntese de componentes, montagem e liberação. Estratégias variam entre grupos."
+      ],
+      "worked": [
+        "Em bacteriófagos temperados, o genoma viral pode permanecer associado à célula hospedeira em estado de lisogenia e posteriormente entrar em ciclo produtivo."
+      ],
+      "warnings": [
+        "Nem todo vírus rompe imediatamente a célula hospedeira."
+      ],
+      "check": [
+        "Receptores celulares influenciam tropismo viral."
+      ]
+    },
+    "Fungos microscópicos": {
+      "theory": [
+        "Leveduras e bolores são eucariontes com organização e metabolismo diversos. Leveduras podem fermentar açúcares; bolores frequentemente formam hifas e esporos."
+      ],
+      "worked": [
+        "Saccharomyces pode converter glicose em etanol e CO₂ em condições fermentativas; a liberação de CO₂ contribui para expansão de massas alimentares."
+      ],
+      "warnings": [
+        "Nem todo fungo microscópico produz toxinas ou causa doença."
+      ],
+      "check": [
+        "Leveduras são predominantemente unicelulares."
+      ]
+    },
+    "Protozoários": {
+      "theory": [
+        "Protozoários é termo tradicional para diversos protistas heterotróficos, geralmente unicelulares. Estratégias de alimentação, locomoção e ciclos de vida variam amplamente."
+      ],
+      "worked": [
+        "Amebas podem emitir pseudópodes e capturar partículas por fagocitose; outros protistas utilizam cílios ou flagelos."
+      ],
+      "warnings": [
+        "Protozoários não constituem necessariamente um grupo filogenético único."
+      ],
+      "check": [
+        "Algumas espécies são de vida livre; outras são parasitas."
+      ]
+    },
+    "Antibióticos": {
+      "theory": [
+        "Antibióticos antibacterianos atuam sobre alvos como síntese de parede, ribossomos e processos metabólicos ou genéticos. O espectro e os riscos variam com o medicamento e a espécie."
+      ],
+      "worked": [
+        "Beta-lactâmicos interferem na síntese de peptidoglicano em bactérias suscetíveis; vírus não possuem essa parede celular."
+      ],
+      "warnings": [
+        "Não use antibióticos por conta própria nem para tratar viroses sem indicação clínica."
+      ],
+      "check": [
+        "A escolha de antibiótico depende de diagnóstico e suscetibilidade, entre outros fatores."
+      ]
+    },
+    "Resistência antimicrobiana": {
+      "theory": [
+        "Resistência resulta de características intrínsecas ou adquiridas que reduzem suscetibilidade a antimicrobianos. Mutações e transferência horizontal podem gerar variantes selecionadas durante exposição."
+      ],
+      "worked": [
+        "Em uma população bacteriana variável, um antibiótico pode eliminar preferencialmente células suscetíveis e favorecer a sobrevivência relativa das resistentes."
+      ],
+      "warnings": [
+        "O organismo humano não se torna resistente ao antibiótico; a resistência é característica do microrganismo."
+      ],
+      "check": [
+        "Uso responsável e medidas de controle de infecção ajudam a limitar disseminação."
+      ]
+    },
+    "Vacinação e prevenção": {
+      "theory": [
+        "Vacinas apresentam antígenos ou instruções para sua produção, induzindo respostas imunes e memória sem exigir a doença natural. Proteção individual e coletiva depende de características da vacina, cobertura e transmissão."
+      ],
+      "worked": [
+        "Linfócitos de memória gerados após vacinação podem responder mais eficientemente a exposição subsequente ao antígeno correspondente."
+      ],
+      "warnings": [
+        "Vacinas não oferecem necessariamente proteção absoluta contra toda infecção; medidas preventivas são complementares."
+      ],
+      "check": [
+        "Memória imunológica é uma base da proteção vacinal."
+      ]
+    }
+  },
+  "Botânica": {
+    "Célula vegetal": {
+      "theory": [
+        "Células vegetais apresentam membrana plasmática, parede rica em celulose, vacúolos e plastídios. Cloroplastos estão presentes em células fotossintéticas; mitocôndrias participam da respiração."
+      ],
+      "worked": [
+        "Em célula vegetal hidratada, entrada de água aumenta pressão de turgor contra a parede, contribuindo para sustentação de tecidos."
+      ],
+      "warnings": [
+        "Nem toda célula vegetal possui cloroplastos, como ocorre em muitos tecidos radiculares."
+      ],
+      "check": [
+        "Plasmodesmos possibilitam comunicação entre células adjacentes."
+      ]
+    },
+    "Tecidos vegetais": {
+      "theory": [
+        "Meristemas contêm células com capacidade proliferativa e originam tecidos diferenciados. Sistemas dérmico, fundamental e vascular desempenham proteção, metabolismo, sustentação e transporte."
+      ],
+      "worked": [
+        "Meristema apical contribui para crescimento em comprimento; câmbio vascular participa do crescimento secundário em plantas que o apresentam."
+      ],
+      "warnings": [
+        "Nem todas as plantas apresentam crescimento secundário típico."
+      ],
+      "check": [
+        "Parênquima pode desempenhar fotossíntese e armazenamento."
+      ]
+    },
+    "Raiz": {
+      "theory": [
+        "Raízes geralmente fixam plantas, absorvem água e minerais e podem armazenar reservas. A endoderme regula passagem de substâncias em direção ao cilindro vascular."
+      ],
+      "worked": [
+        "Pelos radiculares aumentam área de contato com o solo; estrias de Caspary restringem fluxo apoplástico e favorecem controle seletivo na endoderme."
+      ],
+      "warnings": [
+        "Nem toda raiz é subterrânea nem todo órgão subterrâneo é raiz."
+      ],
+      "check": [
+        "Raízes não apresentam normalmente nós e entrenós típicos de caules."
+      ]
+    },
+    "Caule": {
+      "theory": [
+        "Caule sustenta folhas e estruturas reprodutivas, conecta tecidos vasculares e pode armazenar reservas. Nós, entrenós e gemas auxiliam sua identificação."
+      ],
+      "worked": [
+        "Batata-inglesa é tubérculo caulinar com gemas; mandioca apresenta raízes tuberosas de reserva."
+      ],
+      "warnings": [
+        "Localização subterrânea não basta para classificar órgão como raiz."
+      ],
+      "check": [
+        "Gemas caulinares podem originar novos ramos."
+      ]
+    },
+    "Folha": {
+      "theory": [
+        "Folhas frequentemente realizam fotossíntese e trocas gasosas. Mesofilo contém células fotossintéticas; estômatos regulam trocas de gases e perda de água, enquanto cutícula reduz evaporação."
+      ],
+      "worked": [
+        "Células-guarda modificam abertura estomática em resposta a sinais ambientais e fisiológicos, equilibrando entrada de CO₂ e conservação de água."
+      ],
+      "warnings": [
+        "Folhas modificadas podem desempenhar outras funções e nem todas são verdes."
+      ],
+      "check": [
+        "Estômatos participam da transpiração."
+      ]
+    },
+    "Fotossíntese": {
+      "theory": [
+        "Fotossíntese oxigênica usa energia luminosa para impulsionar produção de ATP e NADPH e assimilação de CO₂. Reações luminosas ocorrem nos tilacoides; ciclo de Calvin no estroma."
+      ],
+      "worked": [
+        "O balanço simplificado associa CO₂ e água à formação de matéria orgânica e O₂; o oxigênio liberado deriva da água. O ciclo de Calvin produz intermediários de três carbonos."
+      ],
+      "warnings": [
+        "O ciclo de Calvin não depende diretamente de fótons, mas depende de produtos e regulação das reações luminosas."
+      ],
+      "check": [
+        "Plantas também realizam respiração celular."
+      ]
+    },
+    "Xilema e floema": {
+      "theory": [
+        "Xilema transporta predominantemente água e minerais das raízes para partes aéreas, auxiliado pelo gradiente de potencial hídrico. Floema distribui compostos orgânicos entre fontes e drenos."
+      ],
+      "worked": [
+        "Folha madura pode exportar sacarose pelo floema para raízes em crescimento ou frutos; fluxos em diferentes tubos podem ocorrer em sentidos distintos."
+      ],
+      "warnings": [
+        "Floema não transporta invariavelmente apenas para baixo."
+      ],
+      "check": [
+        "Elementos condutores maduros do xilema típico são frequentemente mortos."
+      ]
+    },
+    "Transpiração": {
+      "theory": [
+        "Transpiração é perda de água na forma de vapor, principalmente por estômatos. Coesão entre moléculas de água e tensão no xilema contribuem para o transporte hídrico."
+      ],
+      "worked": [
+        "Em ar seco, o gradiente de vapor pode aumentar a perda de água; sinais de déficit hídrico podem induzir fechamento estomático e reduzir transpiração."
+      ],
+      "warnings": [
+        "Maior temperatura não assegura aumento de transpiração se estômatos fecharem."
+      ],
+      "check": [
+        "Fechamento estomático também pode limitar assimilação de CO₂."
+      ]
+    },
+    "Reprodução das flores": {
+      "theory": [
+        "Flores de angiospermas possuem estruturas reprodutivas relacionadas à produção e transferência de pólen e formação de gametófitos. Polinização precede o crescimento do tubo polínico e a dupla fecundação típica."
+      ],
+      "worked": [
+        "Um gameta masculino funde-se à oosfera formando zigoto; outro contribui para formação do endosperma, geralmente triploide em angiospermas típicas."
+      ],
+      "warnings": [
+        "Polinização não é sinônimo de fecundação."
+      ],
+      "check": [
+        "Pólen é o gametófito masculino ou estrutura que o contém, não simplesmente um espermatozoide."
+      ]
+    },
+    "Sementes e frutos": {
+      "theory": [
+        "Sementes desenvolvem-se de óvulos e contêm embrião, envoltórios e reservas ou acesso a tecidos nutritivos. Frutos de angiospermas desenvolvem-se geralmente do ovário, podendo incluir tecidos acessórios."
+      ],
+      "worked": [
+        "Na germinação, hidratação ativa processos metabólicos; condições de água, temperatura e oxigênio influenciam o sucesso, variando por espécie."
+      ],
+      "warnings": [
+        "Existem frutos sem sementes e frutos acessórios; não generalize a origem exclusivamente ovariana de toda parte carnosa."
+      ],
+      "check": [
+        "Dispersão de sementes pode ocorrer por vento, água ou animais."
+      ]
+    }
+  },
+  "Zoologia": {
+    "Características dos animais": {
+      "theory": [
+        "Metazoários são organismos eucariontes multicelulares heterotróficos com desenvolvimento característico. Simetria, tecidos, cavidade corporal e estruturas embrionárias ajudam na comparação de grupos."
+      ],
+      "worked": [
+        "Cnidários apresentam organização radial ou birradial em muitas formas; numerosos bilatérios possuem simetria bilateral e diferenciação anteroposterior."
+      ],
+      "warnings": [
+        "Nem todos os animais possuem tecidos verdadeiros ou simetria bilateral."
+      ],
+      "check": [
+        "A ausência de locomoção adulta não exclui um organismo do reino Animalia."
+      ]
+    },
+    "Poríferos": {
+      "theory": [
+        "Poríferos ou esponjas são animais predominantemente aquáticos com sistema de canais, poros e coanócitos envolvidos na circulação de água e captura de alimento. Possuem organização celular sem tecidos verdadeiros típicos dos eumetazoários."
+      ],
+      "worked": [
+        "Flagelos dos coanócitos contribuem para fluxo de água; partículas são capturadas e processadas por células."
+      ],
+      "warnings": [
+        "Esponjas não possuem sistema digestório com cavidade intestinal típica."
+      ],
+      "check": [
+        "Ósculo é abertura de saída de água em muitas esponjas."
+      ]
+    },
+    "Cnidários": {
+      "theory": [
+        "Cnidários possuem cnidócitos, células especializadas que contêm estruturas como nematocistos. Muitos apresentam formas pólipo e medusa e cavidade gastrovascular."
+      ],
+      "worked": [
+        "Anêmonas são pólipos; águas-vivas apresentam forma medusa em muitos grupos. Cnidócitos participam da captura de presas e defesa."
+      ],
+      "warnings": [
+        "Nem toda espécie apresenta ambas as formas no ciclo de vida."
+      ],
+      "check": [
+        "Corais pertencem a Cnidaria."
+      ]
+    },
+    "Platelmintos": {
+      "theory": [
+        "Platelmintos são bilatérios de corpo geralmente achatado, sem celoma verdadeiro na descrição escolar. Incluem formas de vida livre e parasitas; sistemas digestórios variam ou podem estar ausentes."
+      ],
+      "worked": [
+        "Planárias possuem cavidade digestiva ramificada com abertura única; tênias absorvem nutrientes através do tegumento e não possuem tubo digestório."
+      ],
+      "warnings": [
+        "Nem todo platelminto é parasita."
+      ],
+      "check": [
+        "Taenia pertence ao grupo dos cestódeos."
+      ]
+    },
+    "Nematelmintos": {
+      "theory": [
+        "Nematódeos possuem corpo cilíndrico não segmentado, cutícula e cavidade corporal pseudocelomática. A maioria apresenta tubo digestório completo e músculos longitudinais."
+      ],
+      "worked": [
+        "Ascaris é nematódeo parasita; Caenorhabditis elegans é nematódeo de vida livre usado como modelo biológico."
+      ],
+      "warnings": [
+        "Forma vermiforme não implica parentesco próximo entre nematódeos, anelídeos e platelmintos."
+      ],
+      "check": [
+        "Nematódeos realizam mudas da cutícula durante desenvolvimento."
+      ]
+    },
+    "Anelídeos": {
+      "theory": [
+        "Anelídeos apresentam segmentação corporal característica e celoma em muitos grupos. A organização de sistemas circulatório, locomotor e excretor varia entre linhagens."
+      ],
+      "worked": [
+        "Minhocas movimentam-se pela ação coordenada de musculatura circular e longitudinal sobre compartimentos hidrostáticos, auxiliadas por cerdas."
+      ],
+      "warnings": [
+        "Nem todo anelídeo é terrestre; muitos são marinhos."
+      ],
+      "check": [
+        "Segmentação permite coordenação regional do movimento."
+      ]
+    },
+    "Moluscos": {
+      "theory": [
+        "Moluscos apresentam plano corporal que inclui manto, massa visceral e pé muscular em formas típicas. Concha, rádula e sistema circulatório variam entre classes."
+      ],
+      "worked": [
+        "Bivalves filtram partículas e não possuem rádula; cefalópodes possuem pé modificado e circulação fechada, diferindo de muitos outros moluscos."
+      ],
+      "warnings": [
+        "Concha externa não é obrigatória em todos os moluscos."
+      ],
+      "check": [
+        "Polvos pertencem aos cefalópodes."
+      ]
+    },
+    "Artrópodes": {
+      "theory": [
+        "Artrópodes apresentam exoesqueleto, apêndices articulados e segmentação com especialização regional. O crescimento envolve muda; estruturas respiratórias variam."
+      ],
+      "worked": [
+        "Insetos possuem três pares de pernas e geralmente sistema traqueal; aracnídeos apresentam quatro pares de pernas na fase adulta típica."
+      ],
+      "warnings": [
+        "Nem todo artrópode é inseto."
+      ],
+      "check": [
+        "Crustáceos e aracnídeos também pertencem a Arthropoda."
+      ]
+    },
+    "Equinodermos": {
+      "theory": [
+        "Equinodermos são animais marinhos deuterostômios com endoesqueleto calcário e sistema ambulacrário. Adultos frequentemente exibem simetria pentarradial, enquanto larvas são bilateralmente simétricas."
+      ],
+      "worked": [
+        "Estrelas-do-mar utilizam pés ambulacrais na locomoção e outras funções, por mecanismos hidráulicos do sistema vascular aquífero."
+      ],
+      "warnings": [
+        "Simetria radial adulta não implica que equinodermos sejam próximos dos cnidários."
+      ],
+      "check": [
+        "Ouriços-do-mar e pepinos-do-mar pertencem a Echinodermata."
+      ]
+    },
+    "Cordados e vertebrados": {
+      "theory": [
+        "Cordados apresentam, em algum estágio, notocorda, tubo nervoso dorsal oco, fendas ou bolsas faríngeas, cauda pós-anal e endóstilo ou estrutura homóloga. Vertebrados constituem linhagem dentro de Chordata."
+      ],
+      "worked": [
+        "Tunicados larvais apresentam notocorda; vertebrados possuem crânio e estruturas vertebrais em graus variados, associadas ao desenvolvimento axial."
+      ],
+      "warnings": [
+        "Nem todo cordado é vertebrado."
+      ],
+      "check": [
+        "Anfioxos são cordados não vertebrados."
+      ]
+    }
   }
 };
 function norm(s:string){return s.toLocaleLowerCase("pt-BR").normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim();}
