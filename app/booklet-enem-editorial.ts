@@ -346,10 +346,13 @@ export const enemEditorial: Record<string, Record<string, DeepChapter>> = {
   "Ciências da Natureza": {
     "Interpretação de experimentos": {
       "theory": [
-        "Experimentos investigam relações mediante hipóteses, variáveis e controles. A variável independente é manipulada; a dependente é medida; fatores de confusão devem ser controlados ou reconhecidos."
+        "Experimentos investigam relações mediante hipóteses, variáveis e controles. A variável independente é manipulada; a dependente é medida; fatores de confusão devem ser controlados ou reconhecidos.",
+        "Uma hipótese científica deve permitir confrontar uma previsão com observações. O grupo controle estabelece uma condição de comparação, enquanto os grupos experimentais recebem tratamentos definidos. A distribuição aleatória dos participantes ou amostras, quando viável, reduz a influência sistemática de diferenças anteriores ao tratamento. A repetição com unidades experimentais independentes permite avaliar a variabilidade dos resultados.",
+        "Um experimento pode produzir resultados incompatíveis com a hipótese inicial sem ser um fracasso científico. Examine a qualidade das medições, a amplitude da amostra e os limites do desenho experimental. Correlação descreve associação entre variáveis; atribuir causalidade exige considerar explicações alternativas. Um gráfico de médias sem informação sobre dispersão não revela a consistência das observações individuais."
       ],
       "worked": [
-        "Para investigar efeito da luz no crescimento de plantas, mantenha espécie, água e solo semelhantes e compare grupos com diferentes condições de iluminação."
+        "Para investigar efeito da luz no crescimento de plantas, mantenha espécie, água e solo semelhantes e compare grupos com diferentes condições de iluminação.",
+        "Em um experimento hipotético, 30 mudas semelhantes são distribuídas aleatoriamente em três grupos de dez, recebendo quatro, oito ou doze horas diárias de iluminação. A temperatura, o substrato e a irrigação são mantidos semelhantes. Após três semanas, as médias de crescimento são 3, 6 e 7 cm. A duração da iluminação é a variável independente e o crescimento, a dependente. Os resultados sugerem maior crescimento nas condições testadas com mais luz, mas a diferença entre oito e doze horas não demonstra que doze horas sejam ideais em qualquer situação. Seria necessário avaliar a dispersão das medidas e repetir o procedimento antes de generalizar."
       ],
       "warnings": [
         "Um único resultado não demonstra causalidade universal; replicação e controle importam."
@@ -360,10 +363,13 @@ export const enemEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Unidades e conversões": {
       "theory": [
-        "Grandezas físicas devem ser expressas em unidades coerentes antes de aplicar relações matemáticas. Prefixos representam potências de dez; unidades compostas exigem converter numerador e denominador."
+        "Grandezas físicas devem ser expressas em unidades coerentes antes de aplicar relações matemáticas. Prefixos representam potências de dez; unidades compostas exigem converter numerador e denominador.",
+        "O Sistema Internacional organiza unidades de base e unidades derivadas. Por exemplo, velocidade utiliza metro por segundo, aceleração utiliza metro por segundo ao quadrado e força utiliza newton, equivalente a quilograma vezes metro por segundo ao quadrado. Escrever as unidades durante os cálculos permite identificar relações dimensionalmente incompatíveis, mesmo antes de obter um resultado numérico.",
+        "Prefixos como quilo, centi, mili e micro correspondem, respectivamente, aos fatores 10³, 10⁻², 10⁻³ e 10⁻⁶. Em conversões de área e volume, o fator linear precisa ser elevado à potência correspondente. Quando uma unidade aparece no denominador, sua conversão atua de forma inversa sobre o valor numérico. Use razões equivalentes a um para cancelar unidades sucessivamente."
       ],
       "worked": [
-        "72 km/h = 72 × 1000/3600 m/s = 20 m/s. Para áreas, 1 m² = 10.000 cm²."
+        "72 km/h = 72 × 1000/3600 m/s = 20 m/s. Para áreas, 1 m² = 10.000 cm².",
+        "Um veículo consome combustível à taxa de 8 litros a cada 100 km. O consumo por quilômetro é 0,08 L/km. Em um trajeto de 250 km, serão consumidos 20 L, se a taxa permanecer constante. Em unidades de volume, 20 L correspondem a 0,020 m³. Em outra situação, uma amostra de massa 250 g ocupa 100 cm³: sua densidade é 2,5 g/cm³. Convertendo a massa para 0,250 kg e o volume para 0,000100 m³, obtemos 2.500 kg/m³. Os dois resultados representam a mesma densidade; a diferença numérica decorre exclusivamente da escolha das unidades."
       ],
       "warnings": [
         "Não aplique o fator linear de comprimento diretamente a áreas e volumes."
@@ -374,10 +380,13 @@ export const enemEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Gráficos científicos": {
       "theory": [
-        "Gráficos relacionam variáveis e permitem identificar tendências, taxas e valores. Eixos, unidades, escalas e legendas definem a leitura; inclinação representa razão de variação em um gráfico linear."
+        "Gráficos relacionam variáveis e permitem identificar tendências, taxas e valores. Eixos, unidades, escalas e legendas definem a leitura; inclinação representa razão de variação em um gráfico linear.",
+        "A variável independente costuma ser representada no eixo horizontal e a variável dependente no vertical, embora a convenção possa variar. Em gráficos com várias curvas, consulte a legenda antes de comparar os resultados. Uma escala que não começa em zero pode destacar variações pequenas; em escalas logarítmicas, intervalos iguais representam fatores multiplicativos, não diferenças absolutas iguais.",
+        "A inclinação entre dois pontos é a razão entre a variação vertical e a horizontal. Em curvas não lineares, essa razão corresponde à inclinação média no intervalo. A área sob uma curva também pode ter interpretação física, dependendo das unidades: em velocidade versus tempo, a área algébrica corresponde ao deslocamento. Interpolar entre observações e extrapolar além delas exigem hipóteses diferentes."
       ],
       "worked": [
-        "Em posição versus tempo, aumento de 30 m em 5 s indica velocidade média de 6 m/s."
+        "Em posição versus tempo, aumento de 30 m em 5 s indica velocidade média de 6 m/s.",
+        "Considere um gráfico de velocidade em função do tempo no qual um móvel parte do repouso e atinge 12 m/s em seis segundos, com crescimento linear. A inclinação é 12/6=2 m/s², correspondente à aceleração. A área triangular sob o gráfico é 6×12/2=36 m, correspondente ao deslocamento. Se o móvel mantiver 12 m/s por mais quatro segundos, a área retangular adicional será 48 m. O deslocamento total nos dez segundos será 84 m. O valor máximo do gráfico, 12 m/s, não representa a distância percorrida. A interpretação depende das grandezas e das operações geometricamente associadas aos eixos."
       ],
       "warnings": [
         "Não interprete toda inclinação como velocidade: depende das grandezas dos eixos."
@@ -388,10 +397,13 @@ export const enemEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Movimento e velocidade": {
       "theory": [
-        "Velocidade média é deslocamento dividido pelo intervalo temporal; rapidez média utiliza distância percorrida. O sinal da velocidade depende do referencial adotado."
+        "Velocidade média é deslocamento dividido pelo intervalo temporal; rapidez média utiliza distância percorrida. O sinal da velocidade depende do referencial adotado.",
+        "A descrição cinemática exige definir um referencial, uma origem espacial e um sentido positivo. Em uma dimensão, deslocamento é a diferença entre posição final e inicial. A distância percorrida considera toda a trajetória, independentemente de mudanças de sentido. Em mais dimensões, a velocidade média é uma grandeza vetorial, cuja direção é a do deslocamento.",
+        "No movimento uniforme, a velocidade permanece constante e a posição pode ser expressa por x=x₀+vt. Em movimentos com variação de velocidade, a velocidade média não coincide necessariamente com a média aritmética das velocidades observadas em trechos. Calcule o deslocamento total e divida pelo tempo total, incluindo intervalos de parada quando fizerem parte da situação."
       ],
       "worked": [
-        "Uma pessoa percorre 100 m para leste e retorna 40 m em 20 s: deslocamento 60 m a leste, velocidade média 3 m/s a leste e rapidez média 7 m/s."
+        "Uma pessoa percorre 100 m para leste e retorna 40 m em 20 s: deslocamento 60 m a leste, velocidade média 3 m/s a leste e rapidez média 7 m/s.",
+        "Um motorista percorre 60 km em uma hora, permanece parado por meia hora e depois percorre outros 90 km no mesmo sentido em uma hora e meia. O deslocamento total é 150 km, e a duração total é três horas. A velocidade média nesse referencial é 50 km/h. Se a parada for excluída, a rapidez média durante o movimento será 150/2,5=60 km/h. A resposta depende de qual intervalo o enunciado solicita. Em uma viagem de ida e volta ao mesmo ponto, a velocidade média vetorial pode ser zero, ainda que o veículo tenha percorrido uma distância considerável."
       ],
       "warnings": [
         "Distância e deslocamento não são equivalentes em trajetórias com mudança de direção."
@@ -402,10 +414,13 @@ export const enemEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Força e aceleração": {
       "theory": [
-        "A segunda lei de Newton relaciona força resultante e aceleração por F = ma, para massa constante em referencial inercial. Forças são vetoriais; seu equilíbrio implica aceleração nula."
+        "A segunda lei de Newton relaciona força resultante e aceleração por F = ma, para massa constante em referencial inercial. Forças são vetoriais; seu equilíbrio implica aceleração nula.",
+        "Para aplicar as leis de Newton, identifique o corpo ou sistema analisado e represente as forças externas relevantes. Peso, força normal, atrito e tração possuem origens e direções distintas. O peso próximo à superfície terrestre é aproximadamente mg, enquanto a normal depende da interação com a superfície e não é necessariamente igual ao peso em qualquer situação.",
+        "Uma força isolada não determina a aceleração quando existem outras forças atuando. Some as componentes vetoriais em cada eixo, adotando sinais coerentes. A terceira lei de Newton estabelece pares de interação com mesma intensidade e sentidos opostos que atuam em corpos diferentes; por isso, essas forças não se cancelam automaticamente no diagrama de um único corpo."
       ],
       "worked": [
-        "Forças horizontais de 12 N à direita e 4 N à esquerda sobre massa de 2 kg resultam em 8 N e aceleração de 4 m/s² à direita."
+        "Forças horizontais de 12 N à direita e 4 N à esquerda sobre massa de 2 kg resultam em 8 N e aceleração de 4 m/s² à direita.",
+        "Um bloco de 5 kg é puxado horizontalmente por uma força de 30 N sobre uma superfície, enquanto o atrito cinético vale 10 N. No eixo horizontal, a resultante é 30−10=20 N, portanto a aceleração é 20/5=4 m/s². No eixo vertical, supondo superfície horizontal e ausência de outras forças verticais, peso e normal se equilibram. Se a força aplicada passar a 10 N enquanto o bloco continua deslizando, a resultante horizontal será zero. Nesse instante, o bloco não precisa parar: poderá continuar com velocidade constante, enquanto as condições consideradas persistirem. A diferença entre velocidade e aceleração explica por que equilíbrio de forças não significa necessariamente repouso."
       ],
       "warnings": [
         "Força resultante nula não implica repouso obrigatório; velocidade constante também é possível."
@@ -416,10 +431,13 @@ export const enemEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Energia e potência": {
       "theory": [
-        "Energia quantifica a capacidade de produzir transformações; potência mede a taxa de transferência ou transformação de energia. No SI, 1 W = 1 J/s."
+        "Energia quantifica a capacidade de produzir transformações; potência mede a taxa de transferência ou transformação de energia. No SI, 1 W = 1 J/s.",
+        "A energia pode aparecer em formas associadas ao movimento, à posição, à estrutura química e a estados térmicos. A energia cinética de um corpo de massa m e rapidez v é mv²/2; a energia potencial gravitacional próxima à superfície terrestre pode ser representada por mgh em relação a um nível de referência. A conservação da energia exige considerar todas as transferências e transformações relevantes.",
+        "Potência média corresponde à energia transferida dividida pelo intervalo de tempo. Em uma máquina, parte da energia fornecida pode ser convertida na forma desejada e parte transferida ao ambiente por mecanismos dissipativos. O rendimento é a razão entre energia útil e energia fornecida, ou entre potências correspondentes quando avaliadas no mesmo intervalo."
       ],
       "worked": [
-        "Um motor transfere 600 J em 3 s: potência média de 200 W. Um aparelho de maior potência pode consumir menos energia se funcionar por menos tempo."
+        "Um motor transfere 600 J em 3 s: potência média de 200 W. Um aparelho de maior potência pode consumir menos energia se funcionar por menos tempo.",
+        "Um elevador de demonstração eleva uma carga de 100 kg por 6 m em 12 s, com velocidade inicial e final nulas. Adotando g=10 m/s², o aumento da energia potencial é 100×10×6=6.000 J. A potência útil média é 6.000/12=500 W. Se o motor recebe potência elétrica média de 800 W durante a operação, a energia fornecida é 9.600 J e o rendimento é 6.000/9.600=62,5%. A diferença de 3.600 J corresponde a outras transferências e transformações consideradas no sistema. A energia não desaparece: o rendimento indica quanto da energia fornecida se converte no efeito útil definido."
       ],
       "warnings": [
         "Não confunda joule com watt nem potência com energia acumulada."
@@ -430,10 +448,13 @@ export const enemEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Circuitos e Lei de Ohm": {
       "theory": [
-        "Em resistor ôhmico sob condições constantes, tensão, corrente e resistência relacionam-se por U = RI. Em série, a corrente é comum; em paralelo, a tensão é comum aos ramos."
+        "Em resistor ôhmico sob condições constantes, tensão, corrente e resistência relacionam-se por U = RI. Em série, a corrente é comum; em paralelo, a tensão é comum aos ramos.",
+        "Corrente elétrica corresponde à taxa de passagem de carga por uma seção do circuito; tensão representa diferença de potencial entre dois pontos. A resistência caracteriza a relação entre tensão e corrente em um componente ôhmico. A potência elétrica pode ser calculada por P=UI e, para resistores ôhmicos, também por P=RI² ou P=U²/R.",
+        "Em uma associação em série, a resistência equivalente é a soma das resistências e a tensão total se distribui entre os componentes. Em paralelo, a resistência equivalente satisfaz 1/Req=1/R₁+1/R₂+..., sendo menor que a menor resistência positiva dos ramos. A corrente total é a soma das correntes nos ramos, conforme conservação da carga. Os modelos pressupõem conexões e fontes idealizadas quando não há outras informações."
       ],
       "worked": [
-        "Um resistor de 6 Ω submetido a 12 V conduz 2 A. Dois resistores de 6 Ω em série apresentam resistência equivalente de 12 Ω."
+        "Um resistor de 6 Ω submetido a 12 V conduz 2 A. Dois resistores de 6 Ω em série apresentam resistência equivalente de 12 Ω.",
+        "Dois resistores de 6 Ω e 3 Ω são ligados em paralelo a uma fonte ideal de 12 V. O primeiro conduz 12/6=2 A e o segundo conduz 12/3=4 A. A corrente total é 6 A e a resistência equivalente é 12/6=2 Ω. As potências dos ramos são 24 W e 48 W, totalizando 72 W. Se os mesmos resistores fossem ligados em série, Req=9 Ω e a corrente seria 12/9≈1,33 A. A fonte entregaria 16 W. Assim, mudar a associação altera a resistência total e a potência exigida. Trata-se de um cálculo didático, não de uma instrução para montar circuitos energizados."
       ],
       "warnings": [
         "A lei de Ohm com resistência constante não descreve todo componente eletrônico em qualquer condição."
@@ -444,10 +465,13 @@ export const enemEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Consumo elétrico": {
       "theory": [
-        "Energia elétrica consumida pode ser calculada por E = P × t. Com potência em kW e tempo em horas, o resultado é kWh, unidade usual de faturamento."
+        "Energia elétrica consumida pode ser calculada por E = P × t. Com potência em kW e tempo em horas, o resultado é kWh, unidade usual de faturamento.",
+        "O quilowatt-hora representa energia, embora seu nome inclua uma unidade de potência e outra de tempo. Como um quilowatt equivale a mil watts e uma hora contém 3.600 segundos, 1 kWh equivale a 3,6 milhões de joules. Para aparelhos que variam sua potência durante o funcionamento, o consumo depende da potência média ou da integral da potência ao longo do tempo.",
+        "Em problemas de economia de energia, compare períodos equivalentes e considere tanto a potência quanto a duração de uso. Aparelhos de potência elevada podem ter consumo mensal menor que equipamentos de potência reduzida ligados continuamente. Quando a tarifa por kWh é fornecida, multiplique a energia consumida por essa tarifa, observando se o enunciado inclui outras cobranças."
       ],
       "worked": [
-        "Um aparelho de 1,5 kW ligado por 2 h consome 3 kWh. Em 10 dias de uso igual, consome 30 kWh."
+        "Um aparelho de 1,5 kW ligado por 2 h consome 3 kWh. Em 10 dias de uso igual, consome 30 kWh.",
+        "Uma residência utiliza um chuveiro de 5,5 kW durante 20 minutos por dia, em um mês hipotético de 30 dias. O tempo total é 10 horas, e o consumo é 5,5×10=55 kWh. Uma redução de cinco minutos por dia economiza 150 minutos no mês, equivalentes a 2,5 horas; a economia é 13,75 kWh. Com tarifa hipotética de R$ 0,90/kWh, isso representa R$ 12,375, aproximadamente R$ 12,38. O cálculo considera potência constante e apenas a parcela variável da tarifa. Se o aparelho operar em diferentes configurações, é necessário ajustar a potência correspondente a cada período."
       ],
       "warnings": [
         "Não confunda kW (potência) com kWh (energia)."
@@ -458,10 +482,13 @@ export const enemEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Calor e temperatura": {
       "theory": [
-        "Temperatura caracteriza o estado térmico; calor é energia transferida em razão de diferença de temperatura. Para aquecimento sem mudança de fase, Q = mcΔT em condições adequadas."
+        "Temperatura caracteriza o estado térmico; calor é energia transferida em razão de diferença de temperatura. Para aquecimento sem mudança de fase, Q = mcΔT em condições adequadas.",
+        "Dois corpos em contato térmico tendem a trocar energia até atingir equilíbrio térmico, quando possuem a mesma temperatura. A transferência espontânea líquida de calor ocorre do corpo de maior temperatura para o de menor temperatura. A condução envolve interações microscópicas, a convecção envolve movimento de fluido e a radiação envolve ondas eletromagnéticas.",
+        "O calor específico informa a energia necessária para variar a temperatura de uma unidade de massa por uma unidade térmica, sob condições definidas. Durante uma mudança de fase de uma substância pura, à pressão constante, a energia transferida pode alterar o estado físico sem modificar a temperatura. Nesse caso, utiliza-se Q=mL para a energia associada à transformação de fase."
       ],
       "worked": [
-        "500 g de água, com c = 4,2 J/(g·°C), aquecidos em 10 °C absorvem aproximadamente 21.000 J."
+        "500 g de água, com c = 4,2 J/(g·°C), aquecidos em 10 °C absorvem aproximadamente 21.000 J.",
+        "Em um recipiente idealmente isolado, misturam-se 200 g de água a 80 °C com 300 g de água a 20 °C. Desprezando a capacidade térmica do recipiente e mudanças de fase, o calor perdido pela água quente iguala o ganho pela fria: 200c(80−T)=300c(T−20). Cancelando c, obtemos 16.000−200T=300T−6.000, então T=44 °C. A temperatura de equilíbrio fica entre os valores iniciais e mais próxima de 20 °C porque a massa fria é maior. A média aritmética simples de 50 °C seria inadequada. Se o recipiente absorvesse energia de forma relevante, sua capacidade térmica também precisaria entrar no balanço."
       ],
       "warnings": [
         "Calor não é uma substância armazenada no corpo, e mudança de fase pode ocorrer sem variação de temperatura."
@@ -472,10 +499,13 @@ export const enemEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Misturas e separação": {
       "theory": [
-        "Misturas combinam substâncias sem exigir reação química. Métodos de separação exploram propriedades físicas como tamanho de partículas, densidade, solubilidade e temperatura de ebulição."
+        "Misturas combinam substâncias sem exigir reação química. Métodos de separação exploram propriedades físicas como tamanho de partículas, densidade, solubilidade e temperatura de ebulição.",
+        "Uma mistura homogênea apresenta uma única fase macroscópica nas condições observadas; uma heterogênea apresenta duas ou mais. O número de componentes não determina necessariamente o número de fases. Água e sal dissolvido podem formar uma única fase, enquanto água líquida e gelo constituem duas fases da mesma substância.",
+        "Processos de separação são escolhidos pela diferença de propriedades físicas. Decantação utiliza diferenças de densidade e sedimentação ou imiscibilidade; centrifugação acelera certos processos de separação. Evaporação pode recuperar um soluto não volátil, enquanto destilação permite coletar componentes voláteis por vaporização e condensação. A destilação fracionada é útil quando componentes líquidos miscíveis possuem volatilidades suficientemente distintas, respeitando os limites do equilíbrio de fases."
       ],
       "worked": [
-        "Filtração separa areia suspensa em água; destilação simples pode recuperar água de uma solução de sal."
+        "Filtração separa areia suspensa em água; destilação simples pode recuperar água de uma solução de sal.",
+        "Uma amostra hipotética contém areia, sal dissolvido em água e pequenas partículas de ferro. Uma separação magnética pode remover as partículas ferromagnéticas. Depois, a filtração retém a areia insolúvel, enquanto a solução salina atravessa o filtro. Se o objetivo final for recuperar somente o sal, a evaporação controlada da água pode favorecer sua cristalização. Se também for necessário recuperar a água, a destilação simples permite coletar o vapor condensado, deixando o sal na fração não volatilizada. Cada etapa utiliza uma propriedade diferente; tentar resolver toda a mistura por filtração não separaria os íons dissolvidos. O procedimento é conceitual e deve ser realizado apenas em contexto laboratorial apropriado."
       ],
       "warnings": [
         "Filtração comum não separa sal dissolvido da água."
@@ -486,10 +516,13 @@ export const enemEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Átomos e íons": {
       "theory": [
-        "Átomos são identificados pelo número de prótons; íons apresentam carga líquida devido à diferença entre prótons e elétrons. Cátions têm carga positiva e ânions, negativa."
+        "Átomos são identificados pelo número de prótons; íons apresentam carga líquida devido à diferença entre prótons e elétrons. Cátions têm carga positiva e ânions, negativa.",
+        "O número atômico Z indica a quantidade de prótons, característica que define o elemento químico. O número de massa A corresponde à soma de prótons e nêutrons de um nuclídeo. Isótopos de um elemento possuem o mesmo Z e diferentes números de nêutrons. A massa atômica apresentada na tabela periódica geralmente representa uma média ponderada das massas isotópicas, não necessariamente um número inteiro.",
+        "A carga de um íon monoatômico, em unidades da carga elementar, resulta de número de prótons menos número de elétrons. Átomos neutros possuem esses números iguais. A formação de cátions e ânions envolve mudanças na população eletrônica, não na identidade nuclear do elemento. Reações químicas ordinárias reorganizam elétrons e ligações, enquanto transformações nucleares envolvem o núcleo."
       ],
       "worked": [
-        "Na neutro possui 11 prótons e 11 elétrons; Na⁺ possui 11 prótons e 10 elétrons."
+        "Na neutro possui 11 prótons e 11 elétrons; Na⁺ possui 11 prótons e 10 elétrons.",
+        "Considere um nuclídeo hipotético de magnésio com Z=12 e A=24. Ele possui 12 prótons e 24−12=12 nêutrons. O átomo neutro possui 12 elétrons; o cátion Mg²⁺ possui dez elétrons. Para um nuclídeo de oxigênio com Z=8 e A=16, há oito prótons e oito nêutrons, e o ânion O²⁻ possui dez elétrons. Os dois íons possuem a mesma quantidade de elétrons, mas pertencem a elementos diferentes porque seus números de prótons são distintos. A igualdade do número de elétrons não significa igualdade de massa, carga ou tamanho. Esse exemplo ajuda a distinguir identidade química, composição nuclear e estado de ionização."
       ],
       "warnings": [
         "Formar um íon por perda de elétrons não altera o número atômico."
@@ -500,10 +533,13 @@ export const enemEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Tabela periódica": {
       "theory": [
-        "Elementos são organizados por número atômico crescente. Grupos reúnem elementos com propriedades relacionadas; tendências periódicas, como raio atômico e eletronegatividade, dependem da estrutura eletrônica."
+        "Elementos são organizados por número atômico crescente. Grupos reúnem elementos com propriedades relacionadas; tendências periódicas, como raio atômico e eletronegatividade, dependem da estrutura eletrônica.",
+        "Os períodos correspondem às linhas da tabela e os grupos, às colunas. Nos elementos representativos, a organização em grupos está relacionada a padrões de elétrons de valência e a propriedades químicas semelhantes. Metais, ametais e semimetais apresentam tendências gerais, mas a classificação não elimina diferenças de comportamento entre elementos individuais.",
+        "A carga nuclear efetiva e a blindagem eletrônica ajudam a interpretar tendências. Ao longo de um período, o aumento da atração nuclear efetiva geralmente reduz o raio atômico; ao descer um grupo, a ocupação de camadas adicionais tende a aumentá-lo. Energia de ionização é a energia necessária para remover um elétron de uma espécie gasosa isolada, e eletronegatividade descreve a tendência de atrair densidade eletrônica em uma ligação. Essas propriedades não são sinônimas."
       ],
       "worked": [
-        "Em um período, o raio atômico geralmente diminui da esquerda para a direita devido ao aumento da carga nuclear efetiva."
+        "Em um período, o raio atômico geralmente diminui da esquerda para a direita devido ao aumento da carga nuclear efetiva.",
+        "Compare sódio e cloro, ambos do terceiro período. O cloro apresenta, em geral, raio atômico menor e eletronegatividade maior que o sódio. O sódio tende a formar Na⁺ em muitos compostos, enquanto o cloro pode formar Cl⁻. Ao comparar sódio e potássio, ambos do grupo 1, o potássio possui uma camada eletrônica ocupada adicional e tende a apresentar maior raio atômico. A análise permite prever tendências qualitativas sem supor que todos os elementos de um grupo reajam de maneira idêntica. A posição na tabela ajuda a explicar propriedades, mas a previsão quantitativa requer dados específicos."
       ],
       "warnings": [
         "Tendências periódicas possuem exceções e não substituem análise da propriedade específica."
@@ -514,10 +550,13 @@ export const enemEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Balanceamento químico": {
       "theory": [
-        "Uma equação química balanceada conserva o número de átomos de cada elemento. Ajustam-se coeficientes estequiométricos, sem modificar fórmulas das substâncias."
+        "Uma equação química balanceada conserva o número de átomos de cada elemento. Ajustam-se coeficientes estequiométricos, sem modificar fórmulas das substâncias.",
+        "Os coeficientes estequiométricos indicam proporções entre partículas ou quantidades de matéria representadas na equação. O balanceamento exige conservar cada elemento, e em equações iônicas também deve conservar a carga total. Após ajustar os coeficientes, procure a menor proporção inteira positiva quando esse for o formato solicitado.",
+        "Uma estratégia é começar pelos elementos presentes em menor número de substâncias e deixar para depois aqueles que aparecem em muitos reagentes ou produtos. Em combustões completas de hidrocarbonetos, é comum balancear carbono, hidrogênio e, por último, oxigênio. Coeficientes fracionários intermediários podem ser úteis, desde que todos sejam multiplicados pelo mesmo fator para obter números inteiros."
       ],
       "worked": [
-        "H₂ + O₂ → H₂O torna-se 2 H₂ + O₂ → 2 H₂O; há quatro H e dois O em cada lado."
+        "H₂ + O₂ → H₂O torna-se 2 H₂ + O₂ → 2 H₂O; há quatro H e dois O em cada lado.",
+        "Na combustão completa do propano, escreva C₃H₈ + O₂ → CO₂ + H₂O. Para conservar três átomos de carbono, coloque 3 antes de CO₂. Para conservar oito hidrogênios, coloque 4 antes de H₂O. Os produtos possuem 3×2+4=10 átomos de oxigênio, exigindo 5 O₂ nos reagentes. A equação final é C₃H₈ + 5 O₂ → 3 CO₂ + 4 H₂O. Um mol de propano reage estequiometricamente com cinco mols de oxigênio, produzindo três mols de dióxido de carbono e quatro mols de água, sob as condições assumidas. Os coeficientes não representam diretamente proporções de massas; para obtê-las, são necessárias as massas molares."
       ],
       "warnings": [
         "Alterar índices de uma fórmula muda a identidade química da substância."
@@ -528,10 +567,13 @@ export const enemEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Soluções e concentração": {
       "theory": [
-        "Concentração expressa quantidade de soluto por uma quantidade de solução. Concentração comum pode ser dada em g/L; molaridade em mol/L. Em diluição sem perda de soluto, C₁V₁ = C₂V₂ para a mesma forma de concentração."
+        "Concentração expressa quantidade de soluto por uma quantidade de solução. Concentração comum pode ser dada em g/L; molaridade em mol/L. Em diluição sem perda de soluto, C₁V₁ = C₂V₂ para a mesma forma de concentração.",
+        "Soluto é o componente dissolvido e solvente é o meio em que a dissolução ocorre. Uma solução pode ser descrita por diferentes grandezas de concentração, que devem ser distinguidas pela unidade. A concentração comum em massa por volume utiliza a massa do soluto dividida pelo volume final da solução; a concentração molar utiliza quantidade de matéria em mol por litro.",
+        "Para converter massa em quantidade de matéria, utilize n=m/M, sendo M a massa molar. Se uma solução for diluída apenas pela adição de solvente, a quantidade de soluto permanece constante, desde que não haja reação, precipitação ou perda. A concentração diminui conforme aumenta o volume final. A mistura de soluções requer considerar as quantidades de soluto e as condições de volume; não se deve simplesmente tirar a média das concentrações quando os volumes são diferentes."
       ],
       "worked": [
-        "10 g de soluto em 0,5 L de solução correspondem a 20 g/L. Diluir até 1 L reduz a concentração a 10 g/L."
+        "10 g de soluto em 0,5 L de solução correspondem a 20 g/L. Diluir até 1 L reduz a concentração a 10 g/L.",
+        "Uma solução hipotética de NaCl contém 5,85 g de soluto em volume final de 500 mL. Usando massa molar aproximada de 58,5 g/mol, a quantidade de matéria é 5,85/58,5=0,10 mol. O volume é 0,50 L, portanto a concentração molar é 0,20 mol/L. Uma alíquota de 100 mL contém 0,020 mol de NaCl. Se essa alíquota for diluída até 400 mL sem perda de soluto, a concentração final será 0,020/0,40=0,050 mol/L. Pela relação C₁V₁=C₂V₂, obtemos o mesmo resultado. A água acrescentada não altera a quantidade de sal presente na alíquota."
       ],
       "warnings": [
         "Volume final da solução não é necessariamente a soma exata de volumes dos componentes."
@@ -542,10 +584,13 @@ export const enemEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "pH e acidez": {
       "theory": [
-        "pH é definido a partir da atividade dos íons hidrogênio; em soluções diluídas, pode ser aproximado por −log₁₀[H⁺]. A escala é logarítmica; neutralidade corresponde a pH 7 aproximadamente a 25 °C."
+        "pH é definido a partir da atividade dos íons hidrogênio; em soluções diluídas, pode ser aproximado por −log₁₀[H⁺]. A escala é logarítmica; neutralidade corresponde a pH 7 aproximadamente a 25 °C.",
+        "Ácidos e bases podem ser descritos por diferentes modelos químicos. No modelo de Brønsted-Lowry, ácidos doam prótons e bases os recebem. Em água, a acidez depende das espécies presentes, de suas concentrações e dos equilíbrios químicos. Força de um ácido e concentração de uma solução são conceitos distintos: um ácido forte pode estar diluído, enquanto um ácido fraco pode estar relativamente concentrado.",
+        "A escala de pH é logarítmica. Uma diferença de duas unidades corresponde a um fator cem na atividade de H⁺. Em soluções diluídas próximas da idealidade, a aproximação por concentração permite calcular valores simples. Misturar soluções ácidas e básicas envolve reações e equilíbrios; o pH resultante não é, em geral, a média aritmética dos valores iniciais."
       ],
       "worked": [
-        "Solução de pH 3 tem atividade de H⁺ cerca de dez vezes maior que uma de pH 4."
+        "Solução de pH 3 tem atividade de H⁺ cerca de dez vezes maior que uma de pH 4.",
+        "Considere uma solução idealizada de ácido forte monoprótico com concentração de 0,001 mol/L e dissociação praticamente completa. Admitindo atividade próxima da concentração e desprezando a contribuição da água, pH=−log₁₀(10⁻³)=3. Se uma alíquota for diluída dez vezes, a concentração se torna aproximadamente 10⁻⁴ mol/L e o pH sobe para 4. O pH aumentou uma unidade porque a atividade de H⁺ diminuiu por um fator dez. Essa regra não deve ser extrapolada indefinidamente até concentrações extremamente baixas, nas quais a autoionização da água se torna relevante. Também não se aplica automaticamente a ácidos fracos, pois a fração dissociada pode variar."
       ],
       "warnings": [
         "Diferença de uma unidade de pH não significa diferença linear de uma unidade de concentração."
@@ -556,10 +601,13 @@ export const enemEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Membrana e osmose": {
       "theory": [
-        "A membrana celular controla trocas por mecanismos passivos e ativos. Osmose é o movimento líquido de água através de membrana seletivamente permeável devido a diferenças de potencial da água."
+        "A membrana celular controla trocas por mecanismos passivos e ativos. Osmose é o movimento líquido de água através de membrana seletivamente permeável devido a diferenças de potencial da água.",
+        "A membrana plasmática apresenta uma bicamada lipídica associada a proteínas que participam de transporte, comunicação e reconhecimento celular. Moléculas pequenas e apolares podem atravessar a bicamada com relativa facilidade, enquanto íons e muitas substâncias polares dependem de proteínas. Transporte passivo ocorre a favor de gradientes eletroquímicos; transporte ativo pode manter gradientes mediante fornecimento de energia.",
+        "A tonicidade descreve o efeito de uma solução sobre o volume celular e depende especialmente dos solutos que não atravessam livremente a membrana nas condições analisadas. Em meio hipotônico, células animais tendem a ganhar água; em meio hipertônico, tendem a perdê-la. Células vegetais possuem parede celular, que limita a expansão e pode permitir o desenvolvimento de pressão de turgor."
       ],
       "worked": [
-        "Uma célula animal em meio hipotônico pode ganhar água e inchar; em célula vegetal, a parede contribui para formação de pressão de turgor."
+        "Uma célula animal em meio hipotônico pode ganhar água e inchar; em célula vegetal, a parede contribui para formação de pressão de turgor.",
+        "Em um ensaio hipotético, três amostras de tecido vegetal com massas iniciais semelhantes são colocadas em soluções de diferentes concentrações de sacarose. Após um período padronizado, uma amostra ganha massa, outra perde e a terceira apresenta pequena variação. O ganho sugere entrada líquida de água; a perda sugere saída. A pequena variação pode indicar uma condição próxima do equilíbrio nas circunstâncias do experimento, mas não comprova igualdade de todas as concentrações celulares. Controle tempo de exposição, tamanho dos fragmentos e secagem superficial antes da pesagem. O raciocínio relaciona variação de massa ao movimento de água, sem concluir que toda substância dissolvida atravessou a membrana."
       ],
       "warnings": [
         "Osmose não significa passagem obrigatória do soluto através da membrana."
@@ -570,10 +618,13 @@ export const enemEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Fotossíntese": {
       "theory": [
-        "A fotossíntese converte energia luminosa em energia química. Nas plantas, reações luminosas produzem ATP e NADPH, utilizados na fixação de carbono pelo ciclo de Calvin."
+        "A fotossíntese converte energia luminosa em energia química. Nas plantas, reações luminosas produzem ATP e NADPH, utilizados na fixação de carbono pelo ciclo de Calvin.",
+        "Nos cloroplastos das plantas, as reações dependentes de luz ocorrem principalmente nas membranas dos tilacoides. A absorção de energia luminosa inicia transferências de elétrons que contribuem para a formação de um gradiente de prótons, utilizado na síntese de ATP. A redução de NADP⁺ fornece NADPH. Na fotossíntese oxigênica, a oxidação da água está associada à liberação de oxigênio.",
+        "O ciclo de Calvin ocorre no estroma e utiliza ATP e NADPH para incorporar carbono de CO₂ em moléculas orgânicas. Uma equação global simplificada resume entradas e produtos, mas não representa uma reação única. A taxa fotossintética pode ser limitada por intensidade luminosa, disponibilidade de CO₂, temperatura e outros fatores. A respiração celular também ocorre nas plantas e influencia a troca líquida de gases observada."
       ],
       "worked": [
-        "A água fornece elétrons nas reações luminosas e origina o oxigênio liberado; o carbono dos compostos orgânicos provém do CO₂."
+        "A água fornece elétrons nas reações luminosas e origina o oxigênio liberado; o carbono dos compostos orgânicos provém do CO₂.",
+        "Em uma experiência com plantas aquáticas, a produção líquida de oxigênio é estimada sob diferentes intensidades de luz, mantendo-se outras condições semelhantes. Em baixa iluminação, a taxa observada aumenta à medida que se eleva a intensidade. Em iluminação mais intensa, o aumento pode se estabilizar, indicando que outro fator passou a limitar a fotossíntese ou que o sistema atingiu saturação nas condições testadas. O oxigênio produzido não permite determinar sozinho toda a quantidade de carbono fixado sem hipóteses adicionais. Se a planta estiver respirando simultaneamente, a troca líquida de oxigênio reflete produção fotossintética menos consumo respiratório. A interpretação deve distinguir taxa líquida e taxa bruta."
       ],
       "warnings": [
         "Plantas também respiram; fotossíntese não substitui respiração celular."
@@ -584,10 +635,13 @@ export const enemEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Genética mendeliana": {
       "theory": [
-        "A segregação de alelos durante formação dos gametas explica proporções esperadas em cruzamentos simples. Em um loco com dominância completa, heterozigotos podem apresentar o fenótipo dominante."
+        "A segregação de alelos durante formação dos gametas explica proporções esperadas em cruzamentos simples. Em um loco com dominância completa, heterozigotos podem apresentar o fenótipo dominante.",
+        "Genes podem apresentar versões denominadas alelos. Em organismos diploides, um indivíduo geralmente possui duas cópias de um loco autossômico. Homozigotos possuem alelos iguais e heterozigotos, diferentes. Na dominância completa, o fenótipo do heterozigoto coincide com o do homozigoto dominante para a característica analisada, sob as condições do modelo.",
+        "A primeira lei de Mendel descreve a segregação dos alelos durante a formação dos gametas. O quadro de Punnett organiza combinações possíveis na fecundação, desde que as probabilidades dos gametas e as condições do cruzamento sejam consideradas. Dominância não significa que um alelo seja mais frequente, vantajoso ou biologicamente superior. Características com penetrância variável, múltiplos genes ou influências ambientais exigem modelos mais abrangentes."
       ],
       "worked": [
-        "Aa × Aa produz probabilidades genotípicas de 1/4 AA, 1/2 Aa e 1/4 aa; a proporção fenotípica esperada é 3:1."
+        "Aa × Aa produz probabilidades genotípicas de 1/4 AA, 1/2 Aa e 1/4 aa; a proporção fenotípica esperada é 3:1.",
+        "Em um cruzamento hipotético Aa × aa, supondo segregação regular, o primeiro genitor produz gametas A e a em proporções iguais, e o segundo produz apenas gametas a. Metade das combinações esperadas será Aa e metade aa. Com dominância completa, a probabilidade de fenótipo recessivo é 1/2. Se forem analisados dois descendentes independentes, a probabilidade de ambos apresentarem o fenótipo recessivo é 1/2×1/2=1/4; a de pelo menos um é 1−1/4=3/4. Essas probabilidades não determinam o número exato de indivíduos em uma família pequena. São previsões condicionadas às hipóteses do modelo genético utilizado."
       ],
       "warnings": [
         "Probabilidade esperada não garante que quatro descendentes reais reproduzam exatamente a proporção."
@@ -598,10 +652,13 @@ export const enemEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Ecologia e energia": {
       "theory": [
-        "Energia entra em muitos ecossistemas por produtores e flui por níveis tróficos, sendo parte dissipada como calor a cada transferência. Matéria, diferentemente da energia, participa de ciclos biogeoquímicos."
+        "Energia entra em muitos ecossistemas por produtores e flui por níveis tróficos, sendo parte dissipada como calor a cada transferência. Matéria, diferentemente da energia, participa de ciclos biogeoquímicos.",
+        "Produtores incorporam energia a moléculas orgânicas por processos como fotossíntese ou quimiossíntese. Consumidores obtêm matéria e energia de outros organismos. Decompositores transformam matéria orgânica e contribuem para a disponibilidade de nutrientes. Uma cadeia alimentar representa uma sequência simplificada de transferências, enquanto uma teia alimentar reúne relações interligadas.",
+        "A produtividade primária bruta corresponde à taxa de incorporação de energia pelos produtores; a produtividade primária líquida desconta a energia utilizada em sua respiração. Em cada nível trófico, apenas parte da energia disponível se converte em biomassa acessível aos níveis seguintes. Pirâmides de energia expressam fluxos por área e tempo e apresentam redução entre níveis; pirâmides de biomassa ou número podem ter outras configurações."
       ],
       "worked": [
-        "Capim → gafanhoto → sapo representa fluxo de energia; decompositores atuam sobre matéria orgânica de diferentes níveis."
+        "Capim → gafanhoto → sapo representa fluxo de energia; decompositores atuam sobre matéria orgânica de diferentes níveis.",
+        "Considere um ecossistema hipotético em que produtores disponibilizam 10.000 kJ de energia por unidade de área em determinado período. Se a eficiência de transferência para consumidores primários for 15%, esse nível incorpora 1.500 kJ. Se a transferência seguinte tiver eficiência de 10%, consumidores secundários incorporarão 150 kJ. A diferença não representa destruição de energia: parte foi utilizada no metabolismo, dissipada como calor ou permaneceu em materiais que seguem outras vias ecológicas. As eficiências adotadas pertencem ao exemplo e não constituem constantes universais. Alterações na abundância de organismos podem modificar relações alimentares, mas as consequências dependem da estrutura da teia e das interações existentes."
       ],
       "warnings": [
         "A eficiência trófica varia; não trate a regra aproximada de 10% como constante universal."
@@ -612,10 +669,13 @@ export const enemEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Saúde pública e evidências": {
       "theory": [
-        "Saúde pública utiliza dados populacionais e intervenções coletivas para prevenir doenças e promover condições de vida. Evidências devem considerar desenho de estudo, denominadores, comparação e vieses."
+        "Saúde pública utiliza dados populacionais e intervenções coletivas para prevenir doenças e promover condições de vida. Evidências devem considerar desenho de estudo, denominadores, comparação e vieses.",
+        "Indicadores de saúde precisam explicitar a população e o período de observação. Incidência descreve a ocorrência de casos novos em uma população sob risco durante um intervalo, enquanto prevalência descreve a proporção de pessoas que apresentam determinada condição em um momento ou período definido. As duas medidas respondem a perguntas diferentes e podem variar conforme duração da condição e dinâmica populacional.",
+        "Estudos observacionais identificam associações e podem contribuir para decisões quando seus limites são compreendidos. Experimentos controlados, quando éticos e aplicáveis, ajudam a avaliar efeitos de intervenções. Confundimento, seleção de participantes e diferenças de acesso ao diagnóstico podem influenciar os resultados. Políticas de saúde também precisam considerar equidade, viabilidade e características da população, não apenas uma estimativa numérica isolada."
       ],
       "worked": [
-        "Se 50 de 1.000 pessoas apresentam um desfecho, a proporção observada é 5%; comparar grupos exige considerar período e características semelhantes."
+        "Se 50 de 1.000 pessoas apresentam um desfecho, a proporção observada é 5%; comparar grupos exige considerar período e características semelhantes.",
+        "Em um exemplo hipotético, uma comunidade com 2.000 pessoas inicialmente sem determinada condição registra 40 casos novos em um ano. A incidência acumulada observada é 40/2000=2% naquele período, assumindo acompanhamento completo. Outra comunidade registra 30 casos entre 1.000 pessoas, correspondendo a 3%. Embora a primeira tenha mais casos absolutos, a segunda apresenta maior proporção de casos novos. Isso não permite concluir automaticamente qual fator causou a diferença. Idade, exposição, condições ambientais e identificação dos casos podem variar. Uma comparação responsável verifica critérios diagnósticos, denominadores e intervalos antes de propor medidas coletivas. Os números são exclusivamente didáticos e não descrevem dados epidemiológicos reais."
       ],
       "warnings": [
         "Uma correlação observacional não comprova automaticamente a eficácia de uma intervenção."
