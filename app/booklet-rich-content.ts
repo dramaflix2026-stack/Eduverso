@@ -4154,6 +4154,263 @@ const highSchoolEditorial:Record<string,Record<string,DeepChapter>>={
         "(4x²−x+2)−(x²+3x−1)=3x²−4x+3."
       ]
     }
+  },
+  "Estatística": {
+    "Conceitos e fundamentos": {
+      "theory": [
+        "A estatística organiza, resume e interpreta dados. A estatística descritiva caracteriza observações disponíveis, enquanto a inferencial utiliza amostras para estudar populações sob hipóteses explícitas.",
+        "A escolha de uma medida depende do tipo de variável e da distribuição. Médias descrevem centros, mas podem ocultar diferenças importantes na dispersão.",
+        "Uma análise responsável identifica a origem dos dados, o tamanho da amostra e as limitações da coleta antes de formular conclusões."
+      ],
+      "worked": [
+        "As notas 4,6,8 têm média 6.",
+        "Os conjuntos 5,5,5 e 1,5,9 têm média igual, mas dispersões diferentes."
+      ],
+      "warnings": [
+        "Não interprete associação estatística como prova de causalidade."
+      ],
+      "check": [
+        "Qual conjunto é mais disperso: 2,4,6 ou 4,4,4? O primeiro."
+      ]
+    },
+    "População e amostra": {
+      "theory": [
+        "População é o conjunto de unidades sobre o qual se deseja obter informação. Amostra é um subconjunto observado dessa população.",
+        "Um censo procura observar todas as unidades. Uma amostra probabilística utiliza um mecanismo aleatório conhecido, permitindo avaliar a incerteza da estimação.",
+        "A representatividade depende do desenho amostral, da cobertura e das perdas de resposta. Uma amostra grande não elimina automaticamente vieses de seleção."
+      ],
+      "worked": [
+        "Em escola de 800 alunos, entrevistar 80 selecionados aleatoriamente constitui amostragem.",
+        "Consultar somente alunos de uma turma pode enviesar uma pesquisa sobre toda a escola."
+      ],
+      "warnings": [
+        "Não confunda tamanho da amostra com representatividade."
+      ],
+      "check": [
+        "Pesquisa com 120 de 2000 funcionários: população 2000, amostra 120."
+      ]
+    },
+    "Variáveis qualitativas e quantitativas": {
+      "theory": [
+        "Variáveis qualitativas descrevem categorias; podem ser nominais, sem ordem natural, ou ordinais, com categorias ordenadas.",
+        "Variáveis quantitativas expressam magnitudes numéricas. As discretas assumem valores contáveis, enquanto as contínuas podem assumir valores em intervalos.",
+        "A classificação depende do significado da variável, não apenas de sua codificação. Códigos numéricos de categorias não tornam essas categorias quantitativas."
+      ],
+      "worked": [
+        "Tipo sanguíneo é qualitativa nominal; nível de satisfação é ordinal.",
+        "Número de filhos é quantitativa discreta; altura é contínua."
+      ],
+      "warnings": [
+        "Não calcule média de códigos nominais como se fossem medidas."
+      ],
+      "check": [
+        "Classifique massa corporal: quantitativa contínua."
+      ]
+    },
+    "Frequência absoluta e relativa": {
+      "theory": [
+        "Frequência absoluta é a quantidade de observações em uma categoria ou classe. A soma das frequências absolutas corresponde ao total n.",
+        "Frequência relativa é f/n, podendo ser expressa como fração, decimal ou percentual. As frequências relativas somam um, salvo diferenças de arredondamento.",
+        "Frequência acumulada soma frequências até determinada classe ordenada. Ela permite localizar percentis e identificar proporções abaixo de limites."
+      ],
+      "worked": [
+        "Em 40 respostas, 12 positivas representam 12/40=30%.",
+        "Frequências 5,8,7 geram acumuladas 5,13,20."
+      ],
+      "warnings": [
+        "Use o total de observações pertinente como denominador."
+      ],
+      "check": [
+        "18 de 60 respostas equivalem a 30%."
+      ]
+    },
+    "Média aritmética": {
+      "theory": [
+        "A média aritmética é a soma dos valores dividida pela quantidade de observações. Ela representa o ponto de equilíbrio numérico do conjunto.",
+        "A média utiliza todos os valores e é sensível a observações extremas. Adicionar uma constante a todos os dados desloca a média pela mesma constante.",
+        "Quando dados são agrupados por valores e frequências, a média é a soma dos produtos valor×frequência dividida pela frequência total."
+      ],
+      "worked": [
+        "A média de 4,7,10 é 21/3=7.",
+        "Valores 2 e 8 com frequências 3 e 1 dão média (6+8)/4=3,5."
+      ],
+      "warnings": [
+        "Não divida pelo número de valores distintos quando há frequências."
+      ],
+      "check": [
+        "Média de 5,6,9,12: 8."
+      ]
+    },
+    "Média ponderada": {
+      "theory": [
+        "A média ponderada atribui pesos a cada valor e calcula Σ(wᵢxᵢ)/Σwᵢ. Os pesos devem representar a importância ou frequência definida no problema.",
+        "Se todos os pesos são iguais e positivos, a média ponderada coincide com a aritmética. Multiplicar todos os pesos pelo mesmo fator positivo não altera o resultado.",
+        "Ao combinar médias de grupos, utilize seus tamanhos como pesos quando o objetivo for obter a média de todas as observações."
+      ],
+      "worked": [
+        "Notas 6 e 9 com pesos 2 e 3: (12+27)/5=7,8.",
+        "Turmas de 10 e 30 alunos com médias 8 e 6: média geral 6,5."
+      ],
+      "warnings": [
+        "Não faça média simples de médias de grupos com tamanhos diferentes."
+      ],
+      "check": [
+        "Notas 7 e 10 com pesos 3 e 1: 7,75."
+      ]
+    },
+    "Mediana": {
+      "theory": [
+        "A mediana divide os dados ordenados em duas metades. Para quantidade ímpar, é o valor central; para quantidade par, é a média dos dois valores centrais em dados quantitativos.",
+        "A mediana é menos sensível a extremos que a média, sendo útil em distribuições assimétricas, como rendas.",
+        "Em tabelas de frequência, localize as posições centrais usando frequências acumuladas, sem precisar listar todas as observações."
+      ],
+      "worked": [
+        "Em 2,4,9, a mediana é 4.",
+        "Em 1,3,7,20, a mediana é (3+7)/2=5."
+      ],
+      "warnings": [
+        "Ordene os dados antes de identificar as posições centrais."
+      ],
+      "check": [
+        "Mediana de 8,2,5,10,3: 5."
+      ]
+    },
+    "Moda": {
+      "theory": [
+        "A moda é o valor ou categoria com maior frequência. Pode ser usada tanto para dados quantitativos quanto qualitativos.",
+        "Uma distribuição pode ter uma moda ou várias modas empatadas. Quando todas as frequências são iguais, costuma-se descrevê-la como sem moda destacada.",
+        "A moda identifica a ocorrência mais comum, mas não necessariamente o centro numérico da distribuição. Em dados contínuos agrupados, identifica-se a classe modal."
+      ],
+      "worked": [
+        "Em 2,3,3,8, a moda é 3.",
+        "Em 1,1,4,4,7, as modas são 1 e 4."
+      ],
+      "warnings": [
+        "Não confunda maior frequência com maior valor observado."
+      ],
+      "check": [
+        "Moda de 5,5,9,10,10,10: 10."
+      ]
+    },
+    "Mediana e moda": {
+      "theory": [
+        "Mediana e moda descrevem aspectos diferentes da distribuição: posição central e frequência máxima, respectivamente.",
+        "A mediana exige uma ordenação significativa; a moda pode ser identificada mesmo em categorias nominais. Para dados quantitativos pares, a mediana pode não ser um valor observado.",
+        "Comparar média, mediana e moda ajuda a compreender assimetrias e concentrações, mas não substitui a inspeção da distribuição completa."
+      ],
+      "worked": [
+        "Em 1,2,2,9, mediana=2 e moda=2.",
+        "Em 1,1,4,8, mediana=2,5 e moda=1."
+      ],
+      "warnings": [
+        "Não suponha que mediana e moda sejam sempre iguais."
+      ],
+      "check": [
+        "Em 2,2,5,7,9, mediana=5 e moda=2."
+      ]
+    },
+    "Amplitude total": {
+      "theory": [
+        "A amplitude total é a diferença entre o maior e o menor valor observado. Ela expressa a extensão do intervalo dos dados na unidade original.",
+        "Por depender somente dos extremos, a amplitude é sensível a valores atípicos e não descreve como as observações se distribuem internamente.",
+        "Para comparar dispersões, considere também variância, desvio padrão ou amplitude interquartil, conforme o objetivo e a distribuição."
+      ],
+      "worked": [
+        "Em 3,5,12, amplitude=12−3=9.",
+        "Em −4,0,6, amplitude=6−(−4)=10."
+      ],
+      "warnings": [
+        "Não some os extremos para calcular amplitude."
+      ],
+      "check": [
+        "Amplitude de 12,18,21,30: 18."
+      ]
+    },
+    "Variância populacional": {
+      "theory": [
+        "A variância populacional é a média dos quadrados dos desvios em relação à média: σ²=Σ(xᵢ−μ)²/N.",
+        "Elevar os desvios ao quadrado impede cancelamentos e atribui maior peso a desvios grandes. A variância é não negativa e vale zero quando todos os valores coincidem.",
+        "A variância populacional utiliza N no denominador. A variância amostral usual para estimar a variância populacional utiliza n−1, sob condições apropriadas."
+      ],
+      "worked": [
+        "Para 2,4,6, média 4 e variância populacional (4+0+4)/3=8/3.",
+        "Para 3,3,3, variância zero."
+      ],
+      "warnings": [
+        "Não misture denominadores populacional e amostral."
+      ],
+      "check": [
+        "Variância populacional de 1,3: 1."
+      ]
+    },
+    "Desvio padrão": {
+      "theory": [
+        "O desvio padrão populacional é a raiz quadrada da variância. Ele expressa dispersão na mesma unidade dos dados originais.",
+        "Um desvio padrão maior indica maior dispersão quadrática em torno da média, quando as unidades e contextos são comparáveis.",
+        "Somar uma constante a todos os dados não altera o desvio padrão. Multiplicar os dados por k multiplica o desvio padrão por |k|."
+      ],
+      "worked": [
+        "Se a variância é 9 cm², o desvio padrão é 3 cm.",
+        "Para 2,4, o desvio padrão populacional é 1."
+      ],
+      "warnings": [
+        "Não interprete o desvio padrão como distância máxima à média."
+      ],
+      "check": [
+        "Se todos os dados são multiplicados por 3 e σ=2, o novo σ=6."
+      ]
+    },
+    "Leitura de gráficos": {
+      "theory": [
+        "Gráficos de barras comparam categorias, histogramas representam distribuições quantitativas agrupadas e gráficos de linhas evidenciam mudanças em uma sequência ordenada.",
+        "Leia títulos, unidades, escalas, legendas e fontes antes de interpretar tendências. Eixos truncados podem exagerar diferenças visuais.",
+        "Em histogramas com classes de larguras diferentes, a área das barras deve representar frequência, utilizando densidade de frequência na altura."
+      ],
+      "worked": [
+        "Uma série que passa de 80 para 100 cresce 25%.",
+        "Barras com valores 20 e 30 representam diferença absoluta de 10 e aumento relativo de 50%."
+      ],
+      "warnings": [
+        "Não compare alturas sem conferir a escala e a unidade."
+      ],
+      "check": [
+        "Uma taxa cai de 40% para 30%: queda de 10 pontos percentuais, ou 25% em termos relativos."
+      ]
+    },
+    "Frequência relativa": {
+      "theory": [
+        "Frequência absoluta é a quantidade de observações em uma categoria ou classe. A soma das frequências absolutas corresponde ao total n.",
+        "Frequência relativa é f/n, podendo ser expressa como fração, decimal ou percentual. As frequências relativas somam um, salvo diferenças de arredondamento.",
+        "Frequência acumulada soma frequências até determinada classe ordenada. Ela permite localizar percentis e identificar proporções abaixo de limites."
+      ],
+      "worked": [
+        "Em 40 respostas, 12 positivas representam 12/40=30%.",
+        "Frequências 5,8,7 geram acumuladas 5,13,20."
+      ],
+      "warnings": [
+        "Use o total de observações pertinente como denominador."
+      ],
+      "check": [
+        "18 de 60 respostas equivalem a 30%."
+      ]
+    },
+    "Amplitude e interpretação": {
+      "theory": [
+        "A amplitude total é a diferença entre o maior e o menor valor observado. Ela expressa a extensão do intervalo dos dados na unidade original.",
+        "Por depender somente dos extremos, a amplitude é sensível a valores atípicos e não descreve como as observações se distribuem internamente.",
+        "Para comparar dispersões, considere também variância, desvio padrão ou amplitude interquartil, conforme o objetivo e a distribuição."
+      ],
+      "worked": [
+        "Em 3,5,12, amplitude=12−3=9.",
+        "Em −4,0,6, amplitude=6−(−4)=10."
+      ],
+      "warnings": [
+        "Não some os extremos para calcular amplitude."
+      ],
+      "check": [
+        "Amplitude de 12,18,21,30: 18."
+      ]
+    }
   }
 };
 function norm(s:string){return s.toLocaleLowerCase("pt-BR").normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim();}
