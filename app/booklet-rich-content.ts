@@ -2450,6 +2450,108 @@ const algebraEditorial:Record<string,DeepChapter>={
     "check": [
       "Resolva x+y=9 e 2x−y=3: 3x=12, logo x=4 e y=5."
     ]
+  },
+  "Produtos notáveis": {
+    "theory": [
+      "Produtos notáveis são identidades algébricas que permitem expandir produtos recorrentes. O quadrado da soma é (a+b)²=a²+2ab+b², obtido distribuindo os dois fatores iguais.",
+      "O quadrado da diferença é (a−b)²=a²−2ab+b². O produto da soma pela diferença é (a+b)(a−b)=a²−b², pois os termos mistos se cancelam.",
+      "Essas identidades valem para números reais e expressões algébricas em seu domínio. Também facilitam cálculo mental, fatoração e transformação de equações."
+    ],
+    "worked": [
+      "(2x+3)²=4x²+12x+9.",
+      "98²=(100−2)²=10000−400+4=9604."
+    ],
+    "warnings": [
+      "Não omita o termo misto 2ab no quadrado de um binômio."
+    ],
+    "check": [
+      "Expanda (3x−2)²: 9x²−12x+4."
+    ]
+  },
+  "Fatoração por evidência": {
+    "theory": [
+      "Fatorar consiste em escrever uma expressão como produto de fatores. Na fatoração por evidência, identificamos um fator comum a todos os termos e aplicamos a distributividade no sentido inverso.",
+      "Para monômios com coeficientes inteiros, podemos extrair o máximo divisor comum dos módulos dos coeficientes e as variáveis comuns com seus menores expoentes. Dividimos cada termo pelo fator extraído para obter o conteúdo dos parênteses.",
+      "A fatoração pode simplificar frações algébricas e resolver equações por meio da propriedade do produto nulo. Ao cancelar fatores em frações, mantenha as restrições do denominador original."
+    ],
+    "worked": [
+      "12x³−18x²=6x²(2x−3).",
+      "x²+5x=x(x+5); se o produto vale zero, x=0 ou x=−5."
+    ],
+    "warnings": [
+      "O fator extraído deve dividir todos os termos. Confira expandindo o produto."
+    ],
+    "check": [
+      "Fatore 15a²b−10ab²: 5ab(3a−2b)."
+    ]
+  },
+  "Diferença de quadrados": {
+    "theory": [
+      "A identidade a²−b²=(a−b)(a+b) resulta da distributividade: os produtos cruzados ab e −ab se anulam. Ela permite transformar uma diferença de quadrados em dois fatores conjugados.",
+      "Para aplicar a identidade, reconheça os quadrados de cada termo, incluindo seus coeficientes e expoentes. Uma soma de quadrados não admite essa mesma fatoração sobre os reais.",
+      "A fatoração auxilia na resolução de equações e na simplificação de quocientes. Se houver fator comum adicional, extraia-o primeiro e verifique se os fatores restantes podem ser decompostos novamente."
+    ],
+    "worked": [
+      "9x²−25=(3x−5)(3x+5).",
+      "(x²−16)/(x−4)=x+4, somente para x diferente de 4."
+    ],
+    "warnings": [
+      "Não confunda a²−b² com (a−b)²."
+    ],
+    "check": [
+      "Fatore 4x²−36: 4(x−3)(x+3)."
+    ]
+  },
+  "Equação do segundo grau": {
+    "theory": [
+      "Uma equação quadrática pode ser escrita como ax²+bx+c=0, com a diferente de zero. Seus coeficientes incluem os sinais dos termos e podem ser nulos, exceto a.",
+      "A fatoração resolve equações quando é possível escrever o polinômio como produto de fatores lineares. Completando o quadrado, obtemos (2ax+b)²=b²−4ac, o que conduz à fórmula x=(−b±√Δ)/(2a) para Δ não negativo.",
+      "Equações incompletas podem ser resolvidas diretamente: se c=0, coloque x em evidência; se b=0, isole x² e examine o sinal do resultado. Verifique as raízes e eventuais restrições do problema original."
+    ],
+    "worked": [
+      "2x²−7x+3=0: Δ=49−24=25; x=(7±5)/4, logo x=3 ou x=1/2.",
+      "3x²−12x=0: 3x(x−4)=0, portanto x=0 ou x=4."
+    ],
+    "warnings": [
+      "Não divida a equação por x sem considerar a possibilidade x=0."
+    ],
+    "check": [
+      "Resolva x²−8x+15=0: (x−3)(x−5)=0, raízes 3 e 5."
+    ]
+  },
+  "Discriminante": {
+    "theory": [
+      "O discriminante de ax²+bx+c=0 é Δ=b²−4ac. Ele determina a existência e a quantidade de raízes reais distintas porque aparece sob a raiz quadrada na fórmula resolutiva.",
+      "Se Δ>0, existem duas raízes reais distintas; se Δ=0, existe uma raiz real dupla; se Δ<0, não existem raízes reais. No conjunto complexo, o último caso admite duas raízes complexas conjugadas para coeficientes reais.",
+      "No gráfico da função quadrática correspondente, o discriminante indica se a parábola cruza, toca ou não intercepta o eixo horizontal. A ordenada do vértice é −Δ/(4a), relacionando a posição do extremo ao discriminante."
+    ],
+    "worked": [
+      "Para 2x²−4x+2=0, Δ=16−16=0 e a raiz dupla é x=1.",
+      "Para x²+2x+5=0, Δ=4−20=−16; não há raízes reais."
+    ],
+    "warnings": [
+      "Calcule b² com o sinal de b entre parênteses e preserve o sinal de ac."
+    ],
+    "check": [
+      "Classifique 3x²−5x−2=0: Δ=25+24=49, portanto duas raízes reais distintas."
+    ]
+  },
+  "Problemas com equações": {
+    "theory": [
+      "A modelagem por equações começa definindo uma incógnita, sua unidade e seu domínio. Traduza as relações do enunciado em expressões e estabeleça uma igualdade que represente a condição solicitada.",
+      "Problemas de soma, diferença e taxas constantes frequentemente geram equações lineares. Relações envolvendo produtos de incógnitas, áreas ou quadrados podem gerar equações quadráticas. A escolha depende das relações matemáticas, não de palavras isoladas.",
+      "Resolva a equação e interprete cada candidato no contexto. Comprimentos devem ser positivos, contagens devem ser inteiras não negativas e denominadores não podem ser nulos. Substitua a resposta nas condições originais para confirmar sua validade."
+    ],
+    "worked": [
+      "O dobro de um número mais 9 é 35: 2x+9=35, então x=13. Conferência: 26+9=35.",
+      "Um retângulo tem largura x, comprimento x+3 e área 40 m². x²+3x−40=0=(x+8)(x−5). A largura é 5 m e o comprimento 8 m; descartamos −8 por ser comprimento negativo."
+    ],
+    "warnings": [
+      "Não aceite automaticamente todas as raízes algébricas em problemas contextualizados."
+    ],
+    "check": [
+      "Dois inteiros consecutivos somam 51: x+(x+1)=51, logo são 25 e 26."
+    ]
   }
 };
 function norm(s:string){return s.toLocaleLowerCase("pt-BR").normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim();}
