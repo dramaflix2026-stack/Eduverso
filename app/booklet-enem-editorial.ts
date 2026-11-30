@@ -888,10 +888,13 @@ export const enemEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Função afim": {
       "theory": [
-        "A função f(x)=ax+b tem taxa de variação constante a e intercepto b=f(0). É crescente se a>0 e decrescente se a<0. Seu domínio aplicado pode ser restrito a números não negativos ou inteiros."
+        "A função f(x)=ax+b tem taxa de variação constante a e intercepto b=f(0). É crescente se a>0 e decrescente se a<0. Seu domínio aplicado pode ser restrito a números não negativos ou inteiros.",
+        "Uma situação descrita por uma taxa constante pode ser modelada por uma função afim, desde que a relação permaneça válida no domínio de interesse. A taxa de variação entre dois pontos distintos é a=(y₂−y₁)/(x₂−x₁). Conhecendo a taxa e um dos pontos, determine b substituindo as coordenadas na expressão y=ax+b. Se o domínio for discreto, o gráfico representa pontos, ainda que uma reta auxilie a visualização.",
+        "O intercepto horizontal é a raiz da função quando a é não nulo. Em problemas de custo, receita e lucro, a raiz pode representar o ponto de equilíbrio, mas apenas se estiver dentro do domínio admissível. Para comparar duas funções afins, iguale suas expressões e analise os intervalos de cada lado do ponto encontrado. O coeficiente angular informa a variação por unidade, e não a quantidade acumulada."
       ],
       "worked": [
-        "C(x)=45+6x indica tarifa fixa de R$ 45 e R$ 6 por unidade. C(10)=R$ 105. Com orçamento de R$ 165, x=(165−45)/6=20 unidades."
+        "C(x)=45+6x indica tarifa fixa de R$ 45 e R$ 6 por unidade. C(10)=R$ 105. Com orçamento de R$ 165, x=(165−45)/6=20 unidades.",
+        "Um reservatório contém inicialmente 600 litros e perde 15 litros por minuto em ritmo constante. O volume é V(t)=600−15t, para 0≤t≤40. Após 12 minutos, V(12)=420 litros. Para descobrir quando restarão 150 litros, resolva 600−15t=150, obtendo t=30 minutos. A raiz é t=40, quando o volume se torna zero. Não estenda a expressão para tempos maiores como se o volume pudesse ser negativo; a condição física determina o fim do modelo."
       ],
       "warnings": [
         "Não confunda inclinação e intercepto, nem extrapole sem verificar o domínio."
@@ -902,10 +905,13 @@ export const enemEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Função quadrática": {
       "theory": [
-        "A função f(x)=ax²+bx+c, a não nulo, tem gráfico parabólico. O vértice possui abscissa −b/(2a); sua ordenada é o valor da função nesse ponto. Concavidade determina máximo ou mínimo, quando o vértice pertence ao domínio."
+        "A função f(x)=ax²+bx+c, a não nulo, tem gráfico parabólico. O vértice possui abscissa −b/(2a); sua ordenada é o valor da função nesse ponto. Concavidade determina máximo ou mínimo, quando o vértice pertence ao domínio.",
+        "A forma fatorada, quando existem raízes reais, pode ser escrita como a(x−r₁)(x−r₂). A forma de vértice a(x−h)²+k permite identificar diretamente o eixo de simetria x=h e a ordenada extrema k. Essas representações descrevem a mesma função, mas cada uma facilita uma tarefa diferente: localizar zeros, identificar o máximo ou analisar o gráfico.",
+        "Para encontrar raízes pela fórmula quadrática, utilize o discriminante Δ=b²−4ac. Se Δ>0, existem duas raízes reais distintas; se Δ=0, há uma raiz real dupla; se Δ<0, não há raiz real. Na resolução contextualizada, examine se as raízes possuem significado físico. Um tempo negativo ou uma quantidade fora do intervalo permitido pode não servir como resposta. Em domínio fechado, compare o vértice admissível com as extremidades."
       ],
       "worked": [
-        "R(x)=−2x²+40x, para 0≤x≤20, tem vértice x=10 e máximo R(10)=200. As raízes são 0 e 20, por fatoração −2x(x−20)."
+        "R(x)=−2x²+40x, para 0≤x≤20, tem vértice x=10 e máximo R(10)=200. As raízes são 0 e 20, por fatoração −2x(x−20).",
+        "Um agricultor dispõe de 40 metros de cerca para três lados de uma horta retangular junto a um muro. Se x representa cada lado perpendicular ao muro, o terceiro lado mede 40−2x. A área é A(x)=x(40−2x)=−2x²+40x. O vértice ocorre em x=10 m; o lado paralelo ao muro mede 20 m e a área máxima é 200 m². A validade depende de dimensões positivas, portanto 0<x<20. Os zeros correspondem aos limites degenerados, não a hortas utilizáveis."
       ],
       "warnings": [
         "O vértice só representa máximo quando a<0; examine também as restrições do domínio."
@@ -916,10 +922,13 @@ export const enemEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Média aritmética": {
       "theory": [
-        "A média simples é a soma dos valores dividida pela quantidade de observações. A ponderada divide a soma de valor×peso pela soma dos pesos. Valores extremos podem deslocar a média."
+        "A média simples é a soma dos valores dividida pela quantidade de observações. A ponderada divide a soma de valor×peso pela soma dos pesos. Valores extremos podem deslocar a média.",
+        "A média simples pode ser interpretada como o valor que cada observação teria se a soma total fosse distribuída igualmente. Sua unidade é a mesma dos valores observados. Quando se conhece a média e a quantidade de elementos, é possível recuperar a soma multiplicando ambos. Essa propriedade ajuda a resolver questões em que uma observação está ausente ou é acrescentada ao conjunto.",
+        "Em tabelas de frequência, multiplique cada valor pelo número de ocorrências e divida pela frequência total. Para classes agrupadas em intervalos, o ponto médio de cada classe fornece uma aproximação da média, pois os valores individuais não são conhecidos. Não compare médias de períodos ou grupos sem verificar se suas unidades, critérios de coleta e populações são compatíveis."
       ],
       "worked": [
-        "Notas 6, 8 e 10 têm média 8. Com pesos 1, 2 e 3, a média é (6+16+30)/6=52/6≈8,67. Médias de grupos de tamanhos diferentes exigem ponderação pelos tamanhos."
+        "Notas 6, 8 e 10 têm média 8. Com pesos 1, 2 e 3, a média é (6+16+30)/6=52/6≈8,67. Médias de grupos de tamanhos diferentes exigem ponderação pelos tamanhos.",
+        "Uma turma de 20 estudantes possui média de 7,5; outra turma, com 30 estudantes, possui média de 8,5. A soma das notas da primeira turma é 20×7,5=150; a da segunda é 30×8,5=255. Reunindo 50 estudantes, obtemos média de (150+255)/50=8,1. A média simples das duas médias, igual a 8, seria incorreta nesse caso. Se posteriormente uma nota 9 for adicionada ao grupo combinado, a nova média será (405+9)/51≈8,12. O peso de cada grupo deve refletir sua quantidade de observações."
       ],
       "warnings": [
         "Não divida soma ponderada pela quantidade de notas quando os pesos não somam esse número."
@@ -930,10 +939,13 @@ export const enemEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Mediana": {
       "theory": [
-        "A mediana é o valor central de observações ordenadas. Para quantidade ímpar, selecione o termo central; para quantidade par, use a média dos dois centrais, conforme definição escolar. É menos sensível a extremos que a média."
+        "A mediana é o valor central de observações ordenadas. Para quantidade ímpar, selecione o termo central; para quantidade par, use a média dos dois centrais, conforme definição escolar. É menos sensível a extremos que a média.",
+        "Em uma distribuição ordenada com n elementos, quando n é ímpar, a posição central é (n+1)/2. Quando n é par, as posições centrais são n/2 e n/2+1. Na presença de valores repetidos, cada ocorrência conta como uma observação. A mediana pode não coincidir com um valor efetivamente observado se a quantidade de elementos for par.",
+        "Para calcular a mediana em uma tabela de frequência de valores discretos, utilize as frequências acumuladas para localizar as posições centrais sem precisar expandir toda a lista. A mediana não informa a dispersão dos dados: dois conjuntos com o mesmo valor central podem ter amplitudes muito diferentes. Quando os dados são apresentados apenas em intervalos de classes, a mediana exata não pode necessariamente ser recuperada."
       ],
       "worked": [
-        "Ordenando 4, 20, 6, 8, 7, obtemos 4, 6, 7, 8, 20: mediana 7 e média 9. Para 4, 6, 8, 20, a mediana é (6+8)/2=7."
+        "Ordenando 4, 20, 6, 8, 7, obtemos 4, 6, 7, 8, 20: mediana 7 e média 9. Para 4, 6, 8, 20, a mediana é (6+8)/2=7.",
+        "Uma pesquisa sobre tempo de deslocamento registra três pessoas com 10 minutos, quatro com 20 minutos, duas com 30 minutos e uma com 90 minutos. Há dez observações; as posições centrais são a quinta e a sexta. Ambas estão no grupo de 20 minutos, então a mediana é 20 minutos. A média vale (3×10+4×20+2×30+90)/10=26 minutos. O deslocamento de 90 minutos eleva a média sem alterar a mediana. Se a questão pede a medida central menos influenciada por esse extremo, a mediana é mais adequada, embora não revele sozinha a desigualdade dos tempos."
       ],
       "warnings": [
         "Não escolha o elemento central sem ordenar a lista nem confunda mediana com moda."
@@ -944,10 +956,13 @@ export const enemEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Probabilidade simples": {
       "theory": [
-        "Em espaço amostral finito equiprovável, P(A)=casos favoráveis/casos possíveis. A probabilidade varia de zero a um e P(não A)=1−P(A). Para resultados não equiprováveis, some suas probabilidades."
+        "Em espaço amostral finito equiprovável, P(A)=casos favoráveis/casos possíveis. A probabilidade varia de zero a um e P(não A)=1−P(A). Para resultados não equiprováveis, some suas probabilidades.",
+        "Um espaço amostral reúne os resultados possíveis de um experimento aleatório. Eventos são subconjuntos desses resultados. Para calcular a probabilidade de uma união, some as probabilidades dos eventos e subtraia a interseção, evitando contar duas vezes os resultados comuns. Se os eventos forem mutuamente exclusivos, a interseção é vazia e a soma direta é válida.",
+        "Em experimentos sucessivos, a retirada com reposição pode conservar as probabilidades quando os sorteios são independentes. Sem reposição, as quantidades disponíveis mudam e a segunda chance depende do primeiro resultado. Multiplique probabilidades condicionais ao calcular uma sequência de resultados. O complemento é particularmente útil para questões que pedem pelo menos uma ocorrência: calcule primeiro a chance de nenhuma ocorrência."
       ],
       "worked": [
-        "Uma urna com cinco bolas azuis e três vermelhas, sorteadas uniformemente, tem P(azul)=5/8=62,5%. Em dado justo, P(par)=3/6=1/2."
+        "Uma urna com cinco bolas azuis e três vermelhas, sorteadas uniformemente, tem P(azul)=5/8=62,5%. Em dado justo, P(par)=3/6=1/2.",
+        "Em uma caixa com quatro cartões verdes e seis azuis, são sorteados dois cartões ao acaso, sem reposição. A chance de ambos serem verdes é (4/10)×(3/9)=2/15. A chance de pelo menos um ser verde é o complemento de ambos serem azuis: 1−(6/10)×(5/9)=1−1/3=2/3. Caso houvesse reposição entre sorteios independentes, a chance de ambos verdes seria (4/10)²=4/25. O procedimento de sorteio altera os resultados e precisa ser considerado antes de escolher a fórmula."
       ],
       "warnings": [
         "Não use contagem simples quando os resultados possuem probabilidades diferentes."
@@ -958,10 +973,13 @@ export const enemEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Área do retângulo": {
       "theory": [
-        "A área de um retângulo é base×altura perpendicular, em unidades quadradas. Revestimentos podem exigir divisão pela área de cada peça e arredondamento, além de perdas quando informadas."
+        "A área de um retângulo é base×altura perpendicular, em unidades quadradas. Revestimentos podem exigir divisão pela área de cada peça e arredondamento, além de perdas quando informadas.",
+        "Uma figura composta por retângulos pode ser decomposta em partes sem sobreposição, somando suas áreas, ou calculada pela diferença entre uma região maior e um recorte. Essa estratégia é frequente em plantas de imóveis, terrenos e projetos de revestimento. A escolha da decomposição deve respeitar as dimensões efetivamente disponíveis.",
+        "Quando as dimensões de um retângulo são multiplicadas por fatores diferentes, a área é multiplicada pelo produto desses fatores. Por exemplo, aumentar a largura em 20% e reduzir o comprimento em 10% gera fator de área 1,20×0,90=1,08. O perímetro não varia necessariamente na mesma proporção. Em problemas de compra de material, considere a quantidade vendida por pacote, o aproveitamento das peças e as perdas previstas, sem presumir que a divisão de áreas garante um encaixe geométrico."
       ],
       "worked": [
-        "Piso de 5 m por 4 m possui 20 m². Placas de 50 cm de lado possuem 0,25 m². Sem perdas e com encaixe exato, são necessárias 80 placas. Perímetro do piso: 18 m."
+        "Piso de 5 m por 4 m possui 20 m². Placas de 50 cm de lado possuem 0,25 m². Sem perdas e com encaixe exato, são necessárias 80 placas. Perímetro do piso: 18 m.",
+        "Uma sala retangular mede 6 m por 4 m e possui um recorte de 1 m por 2 m que não será revestido. A área útil é 24−2=22 m². O orçamento prevê 10% de material adicional, resultando em 22×1,10=24,2 m². Cada caixa cobre 1,5 m²; a divisão 24,2/1,5≈16,13 exige comprar 17 caixas inteiras. Serão adquiridos 25,5 m². O arredondamento para cima decorre da venda por caixas, não da regra de arredondamento para o inteiro mais próximo. Se o material custa R$ 72 por caixa, o gasto será R$ 1.224."
       ],
       "warnings": [
         "Não confunda área com perímetro e converta comprimentos antes de multiplicar."
@@ -972,10 +990,13 @@ export const enemEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Área do triângulo": {
       "theory": [
-        "A área triangular é A=b×h/2, com altura perpendicular à reta que contém a base. A fórmula pode ser deduzida pela composição de dois triângulos congruentes em um paralelogramo."
+        "A área triangular é A=b×h/2, com altura perpendicular à reta que contém a base. A fórmula pode ser deduzida pela composição de dois triângulos congruentes em um paralelogramo.",
+        "A altura relativa à base nem sempre fica no interior do triângulo. Em um triângulo obtusângulo, pode ser necessário prolongar a reta que contém a base para construir a perpendicular que passa pelo vértice oposto. A fórmula da área continua válida, pois depende da distância perpendicular entre o vértice e essa reta, não da posição interna do pé da altura.",
+        "Triângulos com bases iguais e alturas iguais possuem áreas iguais, mesmo que suas formas sejam diferentes. Em uma ampliação semelhante de fator k, todas as medidas lineares se multiplicam por k e a área por k². Em figuras compostas, calcule separadamente as regiões triangulares, garantindo que não sejam contadas duas vezes. Quando um desenho apresenta somente lados inclinados, a altura pode precisar ser obtida por relações geométricas, como o teorema de Pitágoras em um triângulo retângulo."
       ],
       "worked": [
-        "Terreno de base 24 m e altura 15 m tem área de 180 m². A R$ 50/m², o custo é R$ 9.000."
+        "Terreno de base 24 m e altura 15 m tem área de 180 m². A R$ 50/m², o custo é R$ 9.000.",
+        "Uma fachada é formada por um retângulo de largura 8 m e altura 3 m, sobre o qual há um triângulo de base 8 m e altura 2 m. A área retangular é 24 m² e a triangular é 8×2/2=8 m², totalizando 32 m². Se existe uma janela retangular de 1,5 m por 1 m que não será pintada, a área líquida é 30,5 m². Uma tinta cobre 10 m² por litro em uma demão. Para duas demãos, são necessários 61/10=6,1 litros, sob a hipótese de cobertura uniforme. A quantidade de embalagens dependerá do volume comercial disponível."
       ],
       "warnings": [
         "Não use um lado inclinado como altura sem verificar perpendicularidade."
@@ -986,10 +1007,13 @@ export const enemEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Volume do paralelepípedo": {
       "theory": [
-        "O volume do paralelepípedo retângulo é comprimento×largura×altura, com unidades compatíveis. Para capacidade, 1 dm³=1 L e 1 m³=1.000 L. Use medidas internas quando houver espessura das paredes."
+        "O volume do paralelepípedo retângulo é comprimento×largura×altura, com unidades compatíveis. Para capacidade, 1 dm³=1 L e 1 m³=1.000 L. Use medidas internas quando houver espessura das paredes.",
+        "O volume mede o espaço tridimensional ocupado por um sólido. No paralelepípedo retângulo, as três dimensões são mutuamente perpendiculares e o produto equivale à área da base multiplicada pela altura. Se todas as dimensões forem ampliadas pelo mesmo fator k, o volume será multiplicado por k³. Já a área da superfície será multiplicada por k².",
+        "É importante distinguir capacidade interna de volume externo e de quantidade efetivamente armazenada. A conversão entre unidades cúbicas deve elevar o fator linear ao cubo: como um metro equivale a cem centímetros, um metro cúbico equivale a um milhão de centímetros cúbicos. Como 1 cm³ equivale a 1 mL, é possível relacionar dimensões geométricas e capacidades de recipientes."
       ],
       "worked": [
-        "Um reservatório de 2×1,5×0,8 m possui 2,4 m³=2.400 L. Com 75% da capacidade preenchida, contém 1.800 L."
+        "Um reservatório de 2×1,5×0,8 m possui 2,4 m³=2.400 L. Com 75% da capacidade preenchida, contém 1.800 L.",
+        "Um aquário possui base interna de 80 cm por 40 cm e altura de 50 cm. Sua capacidade geométrica é 80×40×50=160.000 cm³, ou 160 litros. Para manter a água 5 cm abaixo da borda, use altura útil de 45 cm: 80×40×45=144.000 cm³, ou 144 litros. Se uma bomba fornece 12 litros por minuto e o tanque está vazio, serão necessários 144/12=12 minutos, desprezando perdas e deslocamento por objetos internos. O volume calculado depende da altura efetiva do líquido, não necessariamente da altura total do recipiente."
       ],
       "warnings": [
         "Não confunda volume com área e não converta unidades cúbicas por fator linear."
@@ -1000,10 +1024,13 @@ export const enemEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Escalas e mapas": {
       "theory": [
-        "Escala 1:N significa que uma unidade no mapa equivale a N unidades reais. Ambas devem estar na mesma unidade. Em figuras semelhantes, áreas variam pelo quadrado do fator linear e volumes pelo cubo."
+        "Escala 1:N significa que uma unidade no mapa equivale a N unidades reais. Ambas devem estar na mesma unidade. Em figuras semelhantes, áreas variam pelo quadrado do fator linear e volumes pelo cubo.",
+        "Em uma escala numérica, o numerador e o denominador expressam a mesma unidade de comprimento. Uma escala 1:25.000 indica que um centímetro representa 25.000 centímetros reais, equivalentes a 250 metros. Mapas de maior escala possuem denominador menor e normalmente permitem representar uma área menor com mais detalhes. Essa nomenclatura se refere à razão, não ao tamanho físico da folha.",
+        "A escala gráfica permanece utilizável quando a imagem e sua barra são redimensionadas na mesma proporção; uma escala numérica impressa pode deixar de corresponder à reprodução. Em mapas, medidas em linha reta não representam necessariamente o comprimento de um trajeto, que pode acompanhar curvas e obstáculos. A projeção cartográfica também influencia a precisão de medições, sobretudo em grandes extensões."
       ],
       "worked": [
-        "Em 1:100.000, 3,5 cm equivalem a 3,5 km. Em planta 1:200, um retângulo de 3×4 cm representa 6×8 m, área de 48 m²."
+        "Em 1:100.000, 3,5 cm equivalem a 3,5 km. Em planta 1:200, um retângulo de 3×4 cm representa 6×8 m, área de 48 m².",
+        "Uma planta de um jardim utiliza escala 1:250. Um canteiro retangular mede 4 cm por 6 cm no desenho. As medidas reais são 4×250=1.000 cm e 6×250=1.500 cm, equivalentes a 10 m e 15 m. A área real é 150 m², enquanto o desenho tem 24 cm². O fator de área é 250²=62.500; portanto, 24×62.500=1.500.000 cm², também equivalentes a 150 m². Se o percurso ao redor do canteiro for retangular, seu comprimento é 2(10+15)=50 metros. Área e perímetro exigem procedimentos e unidades diferentes."
       ],
       "warnings": [
         "Não misture unidades nem aplique diretamente o fator linear a áreas."
@@ -1014,10 +1041,13 @@ export const enemEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Juros simples": {
       "theory": [
-        "Juros simples incidem sempre sobre o capital inicial: J=C×i×t, com taxa decimal e tempo na mesma unidade. O montante é M=C+J=C(1+it). O crescimento dos juros é linear."
+        "Juros simples incidem sempre sobre o capital inicial: J=C×i×t, com taxa decimal e tempo na mesma unidade. O montante é M=C+J=C(1+it). O crescimento dos juros é linear.",
+        "No regime de juros simples, a parcela adicionada em cada período completo permanece constante quando capital e taxa não mudam. O gráfico do montante em função do tempo é uma reta com intercepto igual ao capital inicial e inclinação igual a C×i. Em juros compostos, por contraste, a base é atualizada e o montante cresce por fatores multiplicativos.",
+        "Quando se conhece o montante e deseja recuperar o capital, utilize C=M/(1+it), desde que o denominador seja não nulo. A taxa pode ser encontrada por i=(M−C)/(Ct), se capital e tempo forem positivos. Em questões escolares com regime simples e conversão proporcional explicitada, 2% ao mês corresponde a 24% ao ano; essa relação não deve ser aplicada indistintamente a taxas efetivas compostas. Encargos, tarifas e calendários podem alterar problemas financeiros reais."
       ],
       "worked": [
-        "R$ 1.200 a 2% ao mês por cinco meses rende 1200×0,02×5=R$ 120. Montante: R$ 1.320. Em dez meses, os juros seriam R$ 240."
+        "R$ 1.200 a 2% ao mês por cinco meses rende 1200×0,02×5=R$ 120. Montante: R$ 1.320. Em dez meses, os juros seriam R$ 240.",
+        "Uma pessoa dispõe de duas propostas hipotéticas de empréstimo de R$ 2.000, ambas por seis meses e sem encargos extras. A primeira cobra juros simples de 2% ao mês, totalizando J=2000×0,02×6=R$ 240 e montante de R$ 2.240. A segunda cobra 1,5% ao mês mais uma tarifa fixa de R$ 80: juros de R$ 180, custo total de R$ 260 e pagamento de R$ 2.260. A primeira custa R$ 20 a menos, embora possua taxa mensal maior. Compare custos totais equivalentes em vez de escolher apenas pela taxa anunciada."
       ],
       "warnings": [
         "Não aplique juros compostos quando o enunciado especifica regime simples; converta a taxa percentual."
