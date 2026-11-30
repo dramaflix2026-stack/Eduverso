@@ -1783,6 +1783,125 @@ const functionsEditorial:Record<string,DeepChapter>={
     "check": [
       "Classifique f(x)=7−2x: estritamente decrescente, pois a=−2."
     ]
+  },
+  "Função quadrática": {
+    "theory": [
+      "Uma função quadrática tem expressão f(x)=ax²+bx+c, com a diferente de zero. Seu gráfico é uma parábola cuja concavidade depende do sinal de a: para cima quando positivo e para baixo quando negativo. O coeficiente c determina a interseção com o eixo vertical.",
+      "A forma canônica f(x)=a(x−h)²+k evidencia o vértice (h,k) e o eixo de simetria x=h. Completando o quadrado, obtemos h=−b/(2a) e k=f(h). A imagem é limitada inferiormente ou superiormente conforme a concavidade.",
+      "Modelos quadráticos aparecem em áreas de retângulos com perímetro fixo e trajetórias idealizadas sob aceleração constante. O domínio físico deve ser analisado separadamente do domínio algébrico, que é o conjunto dos reais."
+    ],
+    "worked": [
+      "Para f(x)=x²−6x+5, completamos o quadrado: (x−3)²−4. O vértice é (3,−4) e a imagem é [−4,+∞).",
+      "Um retângulo de perímetro 20 m tem lados x e 10−x. Sua área é A(x)=−x²+10x, máxima em x=5, quando A=25 m²."
+    ],
+    "warnings": [
+      "Se a=0, a expressão não é quadrática. Não confunda concavidade com sinal da função."
+    ],
+    "check": [
+      "Para f(x)=−2x²+8, a concavidade é para baixo e o máximo é 8 em x=0."
+    ]
+  },
+  "Vértice da parábola": {
+    "theory": [
+      "O vértice é o ponto de mudança de monotonicidade da parábola. Para f(x)=ax²+bx+c, sua abscissa é h=−b/(2a) e sua ordenada é k=f(h). O eixo de simetria é a reta vertical x=h.",
+      "A forma f(x)=a(x−h)²+k demonstra que k é mínimo quando a>0 e máximo quando a<0, pois o quadrado nunca é negativo. Também podemos calcular k=−Δ/(4a), com Δ=b²−4ac.",
+      "Em otimização aplicada, o vértice só fornece o extremo procurado se pertencer ao domínio admissível. Em um intervalo fechado, compare também os extremos do intervalo; para entradas inteiras, examine os inteiros admissíveis próximos ao vértice."
+    ],
+    "worked": [
+      "Para f(x)=−x²+6x+2, h=3 e k=−9+18+2=11. O máximo é 11.",
+      "Para f(x)=x²−8x+20 restrita a [0,3], o vértice x=4 está fora do domínio. A função decresce nesse intervalo e o mínimo ocorre em x=3, com valor 5."
+    ],
+    "warnings": [
+      "Não troque as coordenadas do vértice nem esqueça o sinal negativo em −b/(2a)."
+    ],
+    "check": [
+      "Determine o vértice de f(x)=2x²−8x+1: h=2 e k=−7."
+    ]
+  },
+  "Zeros da função quadrática": {
+    "theory": [
+      "Os zeros de f(x)=ax²+bx+c são as soluções reais de ax²+bx+c=0. O discriminante Δ=b²−4ac determina quantas raízes reais distintas existem: duas se positivo, uma se zero e nenhuma se negativo.",
+      "A fórmula resolutiva é x=(−b±√Δ)/(2a), quando Δ é não negativo. Fatoração e extração de raízes podem simplificar casos particulares. Quando existem duas raízes reais, a forma fatorada é a(x−x₁)(x−x₂).",
+      "As raízes delimitam intervalos de sinal: com duas raízes distintas, a função tem o sinal de a fora do intervalo entre elas e sinal oposto dentro. Uma raiz dupla toca o eixo horizontal sem mudança de sinal."
+    ],
+    "worked": [
+      "Para x²−5x+6=0, Δ=25−24=1. As raízes são (5±1)/2, isto é, 2 e 3.",
+      "Para x²+4x+4=0, Δ=0 e x=−2. A expressão (x+2)² confirma que a função nunca é negativa."
+    ],
+    "warnings": [
+      "Divida todo o numerador por 2a. Discriminante negativo não significa que a função não exista."
+    ],
+    "check": [
+      "Resolva 2x²−8=0: x²=4, portanto x=−2 ou x=2."
+    ]
+  },
+  "Função exponencial": {
+    "theory": [
+      "A função exponencial básica é f(x)=aˣ, com a>0 e a diferente de 1. Seu domínio é real e sua imagem é o conjunto dos reais positivos. O gráfico passa por (0,1) e possui assíntota horizontal y=0.",
+      "Quando a>1, a função cresce estritamente; quando 0<a<1, decresce estritamente. Em intervalos unitários, a saída é multiplicada por a. Isso distingue crescimento exponencial de crescimento afim, que acrescenta uma quantidade constante.",
+      "Um modelo N(t)=N₀aᵗ representa evolução multiplicativa com valor inicial N₀ positivo. Uma taxa percentual constante por período corresponde ao fator 1+r no crescimento ou 1−r no decaimento, com r escrito na forma decimal."
+    ],
+    "worked": [
+      "Um capital de R$ 1000 cresce 2% por período, sem aportes: C(n)=1000(1,02)ⁿ. Após dois períodos, C=1040,40 reais.",
+      "Uma quantidade inicial de 80 unidades cai pela metade a cada hora: N(t)=80(1/2)ᵗ. Após três horas, restam 10 unidades."
+    ],
+    "warnings": [
+      "Não confunda taxa percentual com fator multiplicativo. Uma exponencial básica nunca atinge zero em tempo finito."
+    ],
+    "check": [
+      "Calcule 200(1,1)²: 242."
+    ]
+  },
+  "Função logarítmica": {
+    "theory": [
+      "O logaritmo logₐ(x) é o expoente y que satisfaz aʸ=x, com a>0, a diferente de 1 e x>0. A função logarítmica é inversa da exponencial de mesma base; seu domínio é positivo e sua imagem é real.",
+      "As propriedades logₐ(uv)=logₐ(u)+logₐ(v), logₐ(u/v)=logₐ(u)−logₐ(v) e logₐ(uᵏ)=k logₐ(u) valem para argumentos positivos. A mudança de base permite calcular logₐ(x)=log_b(x)/log_b(a), com base b válida.",
+      "O gráfico passa por (1,0) e possui assíntota vertical x=0. Cresce para a>1 e decresce para 0<a<1. Logaritmos são úteis para resolver equações exponenciais e representar grandezas que variam em várias ordens de magnitude."
+    ],
+    "worked": [
+      "log₂(32)=5, pois 2⁵=32. Já log₂(1/8)=−3, pois 2⁻³=1/8.",
+      "Para resolver 3ˣ=20, aplicamos logaritmos: x=log(20)/log(3), aproximadamente 2,73."
+    ],
+    "warnings": [
+      "Não distribua logaritmo sobre uma soma. Verifique a positividade dos argumentos antes de resolver."
+    ],
+    "check": [
+      "Resolva log₃(x−1)=2: x−1=9, logo x=10, que satisfaz o domínio."
+    ]
+  },
+  "Interpretação de gráficos": {
+    "theory": [
+      "Interpretar um gráfico exige identificar variáveis, unidades, escalas e domínio representado. A altura de um ponto informa a saída, enquanto a inclinação descreve a variação da saída em relação à entrada. Essas informações não são equivalentes.",
+      "A taxa média de variação entre dois pontos é Δy/Δx. Em um gráfico de posição versus tempo, essa razão representa velocidade média; em um gráfico de custo versus quantidade, representa custo adicional médio por unidade.",
+      "Interseções, máximos, mínimos e intervalos de crescimento ajudam a interpretar fenômenos. Uma escala truncada pode exagerar diferenças visuais, e uma escala logarítmica transforma razões iguais em espaçamentos iguais. Observe sempre a legenda antes de concluir."
+    ],
+    "worked": [
+      "Uma posição passa de 20 m a 80 m entre t=2 s e t=8 s. A velocidade média é (80−20)/(8−2)=10 m/s.",
+      "Duas tarifas C₁(x)=20+2x e C₂(x)=10+4x se cruzam quando 20+2x=10+4x, isto é, x=5. Acima de cinco unidades, C₁ é menor."
+    ],
+    "warnings": [
+      "Não confunda inclinação com altura. Um gráfico crescente não prova causalidade entre variáveis."
+    ],
+    "check": [
+      "Se y passa de 12 a 6 enquanto x passa de 1 a 4, a taxa média é (6−12)/3=−2."
+    ]
+  },
+  "Modelagem de problemas": {
+    "theory": [
+      "Modelar um problema consiste em selecionar variáveis, explicitar hipóteses e construir uma relação matemática que represente o fenômeno. Identifique unidades, valores iniciais, restrições e a pergunta antes de escolher a expressão.",
+      "Uma taxa aditiva constante sugere modelo afim; um fator multiplicativo constante sugere exponencial; produtos de grandezas lineares podem produzir modelos quadráticos. A escolha deve ser justificada pelo mecanismo ou pelos dados, não apenas pela aparência de alguns pontos.",
+      "Depois de resolver o modelo, interprete a resposta no contexto e verifique sua plausibilidade. Modelos têm limites: extrapolar além dos dados, ignorar restrições físicas ou tratar estimativas como certezas pode gerar conclusões incorretas."
+    ],
+    "worked": [
+      "Uma fábrica tem custo fixo de R$ 500 e custo variável de R$ 8 por unidade, vendida a R$ 18. O lucro é L(q)=10q−500; o equilíbrio ocorre em 50 unidades.",
+      "Uma população inicial de 400 cresce 5% ao ano sob hipótese de taxa constante. P(t)=400(1,05)ᵗ; após dois anos, o modelo prevê 441 indivíduos."
+    ],
+    "warnings": [
+      "Não arredonde prematuramente. Declare hipóteses e não extrapole sem avaliar sua validade."
+    ],
+    "check": [
+      "Uma conta tem tarifa fixa de R$ 12 e R$ 3 por unidade. Para 9 unidades, C(9)=12+27=39 reais."
+    ]
   }
 };
 function norm(s:string){return s.toLocaleLowerCase("pt-BR").normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim();}
