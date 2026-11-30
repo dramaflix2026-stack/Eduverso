@@ -364,6 +364,49 @@ async function main(){
   }
  }
 
+ // Reproduce the reported four-topic selection, 5 chapters per topic, in both formats.
+ // Synthetic paragraphs verify only structure, ordering and preservation, not factual content or real AI.
+ for(const format of ["teoria","com-atividades"]){
+  const topics=["Porcentagem","Geometria","Funções","Operações"];
+  let initiallyReviewed=0, pending=0;
+  const expected=[];
+  const parts=topics.map((topic,t)=>{
+   const lessons=getMathLessons(topic).map(l=>({...l,explain:l.body})).slice(0,5);
+   assert.equal(lessons.length,5,topic+": seleção não possui cinco capítulos");
+   expected.push(...lessons);
+   const original=createOfflineBooklet({subject:"Matemática",topic,limit:5,lessons,format,sourceSubject:"Matemática",sourceTopic:topic});
+   initiallyReviewed+=original.reviewed;
+   pending+=5-original.reviewed;
+   if(original.document)return {name:topic,result:original};
+   assert.ok(original.completion,topic+": faltou rascunho para complementação");
+   const pages=original.missing.map((heading,h)=>({heading,paragraphs:Array.from({length:4},(_,p)=>Array.from({length:72},(_,w)=>"fixture_"+t+"_"+h+"_"+p+"_"+w).join(" "))}));
+   const completed=completeOfflineBooklet(original,pages);
+   assert.ok(completed.document,topic+": "+completed.reason);
+   assert.equal(completed.reviewed,5);
+   assert.deepEqual(completed.document.sections.filter(s=>s.kind==="question"||s.kind==="answer"),original.completion.document.sections.filter(s=>s.kind==="question"||s.kind==="answer"));
+   return {name:topic,result:completed};
+  });
+  assert.equal(initiallyReviewed+pending,20);
+  const merged=combineOfflineBooklets("Matemática",parts);
+  assert.ok(merged.document,merged.reason);
+  assert.equal(merged.reviewed,20);
+  assert.equal(merged.requested,20);
+  const sections=merged.document.sections;
+  assert.deepEqual(sections.filter(s=>s.kind==="chapter"&&/^\d{2,}\s{2}/.test(s.heading)).map(s=>s.heading),expected.map((l,i)=>String(i+1).padStart(2,"0")+"  "+l.title));
+  const indexes=sections.filter(s=>s.kind==="summary");
+  assert.equal(indexes.length,1);assert.equal(indexes[0].paragraphs.length,20);
+  const questions=sections.filter(s=>s.kind==="question"),answers=sections.filter(s=>s.kind==="answer");
+  assert.equal(questions.length,format==="com-atividades"?20:0);assert.equal(answers.length,questions.length);
+  if(questions.length){
+   assert.ok(sections.indexOf(questions.at(-1))<sections.indexOf(answers[0]));
+   questions.forEach((q,i)=>{
+    assert.equal(q.paragraphs[0],expected[i].question);
+    assert.ok(answers[i].paragraphs.includes("Resposta: "+String.fromCharCode(65+expected[i].correct)+") "+expected[i].options[expected[i].correct]));
+   });
+  }
+  console.log("Matemática quatro assuntos: "+format+"; "+initiallyReviewed+" disponíveis, "+pending+" pendentes, 20 após complementação simulada");
+ }
+
  // Deterministic fixture: supplement one short chapter without replacing its title or exercise.
  // These synthetic paragraphs test structure only, never factual accuracy or a live AI provider.
  const original=createOfflineBooklet({subject:"Teste editorial",topic:"Complementação",limit:1,format:"com-atividades",lessons:[{
