@@ -2348,6 +2348,108 @@ const algebraEditorial:Record<string,DeepChapter>={
     "check": [
       "Simplifique (3a²b)²: 9a⁴b²."
     ]
+  },
+  "Equações do primeiro grau": {
+    "theory": [
+      "Uma equação é uma igualdade que contém incógnitas. Uma solução é um valor do domínio que torna a igualdade verdadeira. Uma equação do primeiro grau em uma incógnita pode ser reduzida à forma ax+b=0, com a diferente de zero.",
+      "Somar ou subtrair a mesma quantidade nos dois membros preserva a igualdade. Multiplicar ou dividir ambos os membros pelo mesmo número não nulo também preserva o conjunto de soluções. Essas operações justificam o isolamento da incógnita.",
+      "Após reunir os termos semelhantes, a solução de ax+b=0 é x=−b/a. Se o coeficiente da incógnita se anular durante a simplificação, examine a igualdade restante: uma identidade admite todo o domínio, enquanto uma contradição não admite solução."
+    ],
+    "worked": [
+      "Resolva 5x−7=18: somando 7, obtemos 5x=25; dividindo por 5, x=5. Verificação: 25−7=18.",
+      "Para 3x+2=x+10, subtraímos x e 2 dos dois membros: 2x=8, portanto x=4."
+    ],
+    "warnings": [
+      "Não altere apenas um membro da igualdade. Confira a solução na expressão original."
+    ],
+    "check": [
+      "Resolva 7x−9=26: 7x=35, logo x=5."
+    ]
+  },
+  "Equações com multiplicação": {
+    "theory": [
+      "Em uma equação ax=b, o coeficiente a multiplica a incógnita. Se a é diferente de zero, dividir os dois membros por a fornece a solução única x=b/a.",
+      "Quando a=0, a equação se reduz a 0=b. Se b=0, qualquer valor do domínio satisfaz a igualdade; se b é diferente de zero, não há solução. Essa distinção evita divisões inválidas.",
+      "Coeficientes podem ser negativos, decimais ou fracionários. Dividir por uma fração não nula equivale a multiplicar pelo seu inverso. Em aplicações, confira também se a solução respeita as unidades e restrições do problema."
+    ],
+    "worked": [
+      "−4x=28 implica x=28/(−4)=−7; o produto original confirma 28.",
+      "(3/5)x=12 implica x=12×5/3=20."
+    ],
+    "warnings": [
+      "Não divida por zero nem ignore o sinal do coeficiente."
+    ],
+    "check": [
+      "Resolva 0,25x=9: x=9÷0,25=36."
+    ]
+  },
+  "Equações com parênteses": {
+    "theory": [
+      "Parênteses agrupam termos e podem indicar multiplicação por um fator externo. A distributividade permite remover o agrupamento multiplicando cada parcela pelo fator correspondente.",
+      "Um sinal negativo antes de parênteses equivale à multiplicação por −1, alterando o sinal de todos os termos internos. Em agrupamentos aninhados, simplifique cuidadosamente do interior para o exterior.",
+      "Depois de expandir os agrupamentos, reúna termos semelhantes e aplique operações equivalentes nos dois membros. A substituição na equação original verifica se a expansão e o isolamento foram corretos."
+    ],
+    "worked": [
+      "3(x−2)=15: 3x−6=15, então 3x=21 e x=7.",
+      "2(x+4)−(x−3)=18: 2x+8−x+3=18, logo x+11=18 e x=7."
+    ],
+    "warnings": [
+      "Distribua o fator sobre todos os termos e preserve os sinais."
+    ],
+    "check": [
+      "Resolva 4(x−1)=2(x+3): 4x−4=2x+6, então x=5."
+    ]
+  },
+  "Equações com frações": {
+    "theory": [
+      "Equações com denominadores numéricos não nulos podem ser simplificadas multiplicando ambos os membros pelo mínimo múltiplo comum dos denominadores. Isso elimina as frações sem modificar as soluções.",
+      "Quando uma incógnita aparece no denominador, determine primeiro os valores proibidos. Multiplicar pela expressão denominadora é válido somente no domínio em que ela não se anula.",
+      "Após eliminar denominadores, resolva a equação resultante e confira cada candidato na expressão original. Uma solução algébrica que viola uma restrição de domínio deve ser descartada."
+    ],
+    "worked": [
+      "x/3+x/4=7: multiplicando por 12, temos 4x+3x=84, logo x=12.",
+      "2/(x−1)=1, com x diferente de 1. Multiplicando por x−1, obtemos 2=x−1 e x=3, valor admissível."
+    ],
+    "warnings": [
+      "Multiplique todos os termos pelo denominador comum e nunca aceite denominador nulo."
+    ],
+    "check": [
+      "Resolva (x−2)/5=3: x−2=15, portanto x=17."
+    ]
+  },
+  "Inequações": {
+    "theory": [
+      "Uma inequação compara expressões por desigualdades estritas ou não estritas. Sua solução geralmente é um conjunto de valores, representável por intervalos ou pela reta numérica.",
+      "Somar ou subtrair a mesma expressão nos dois membros preserva o sentido da desigualdade. Multiplicar ou dividir por número positivo também preserva o sentido; por número negativo, inverte-o.",
+      "Em desigualdades estritas, o ponto de fronteira é excluído; nas não estritas, pode ser incluído. Quando o domínio é discreto, como uma contagem de objetos, selecione apenas os valores admissíveis do intervalo obtido."
+    ],
+    "worked": [
+      "−3x+2>11 implica −3x>9 e, dividindo por −3, x<−3.",
+      "Um orçamento de R$ 100 com taxa fixa de R$ 20 e custo de R$ 12 por item exige 20+12n≤100. Logo n≤80/12 e podem ser comprados até seis itens."
+    ],
+    "warnings": [
+      "Inverta o sinal apenas ao multiplicar ou dividir por valor negativo, não ao somar ou subtrair."
+    ],
+    "check": [
+      "Resolva 5−2x≤11: −2x≤6, portanto x≥−3."
+    ]
+  },
+  "Sistemas lineares": {
+    "theory": [
+      "Um sistema linear reúne equações de primeiro grau que devem ser satisfeitas simultaneamente. Para duas incógnitas, uma solução é um par ordenado que satisfaz todas as equações.",
+      "Na substituição, isolamos uma incógnita em uma equação e substituímos sua expressão na outra. Na eliminação, somamos equações ou múltiplos delas para cancelar uma incógnita. Ambos os métodos preservam as soluções quando aplicados corretamente.",
+      "Geometricamente, duas equações lineares não degeneradas representam retas: retas concorrentes têm uma solução, paralelas distintas não têm solução e coincidentes têm infinitas soluções. A classificação pode ser confirmada pela igualdade ou contradição obtida na eliminação."
+    ],
+    "worked": [
+      "x+y=12 e x−y=4: somando, 2x=16, logo x=8 e y=4. Ambos satisfazem as equações.",
+      "2x+y=11 e x−y=1: somando, 3x=12, então x=4 e y=3."
+    ],
+    "warnings": [
+      "Não verifique apenas uma equação. Ao multiplicar uma equação, multiplique todos os seus termos."
+    ],
+    "check": [
+      "Resolva x+y=9 e 2x−y=3: 3x=12, logo x=4 e y=5."
+    ]
   }
 };
 function norm(s:string){return s.toLocaleLowerCase("pt-BR").normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim();}
