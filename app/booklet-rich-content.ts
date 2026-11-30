@@ -14862,6 +14862,858 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
         "Maior poder calorífico não implica automaticamente menor emissão por energia útil."
       ]
     }
+  },
+  "Cinética Química": {
+    "Velocidade de reação": {
+      "theory": [
+        "A velocidade média de consumo de um reagente é −Δ[A]/Δt. Para comparar espécies com coeficientes diferentes, divide-se essa variação pelo coeficiente estequiométrico."
+      ],
+      "worked": [
+        "Para 2A→B, se [A] cai de 0,8 para 0,4 mol/L em 20 s, a velocidade média de reação é 0,4/(2×20)=0,01 mol/(L·s)."
+      ],
+      "warnings": [
+        "Não confunda velocidade de consumo de uma espécie com velocidade normalizada da reação."
+      ],
+      "check": [
+        "Se [B] aumenta 0,2 mol/L em 20 s, v=0,01 mol/(L·s)."
+      ]
+    },
+    "Teoria das colisões": {
+      "theory": [
+        "Colisões entre partículas podem produzir reação quando possuem energia suficiente e orientação apropriada. A frequência de colisões eficazes depende das condições do sistema."
+      ],
+      "worked": [
+        "Em uma mistura gasosa, aumentar a concentração dos reagentes tende a elevar a frequência de encontros entre partículas, se as demais condições forem mantidas."
+      ],
+      "warnings": [
+        "Nem toda colisão resulta em reação."
+      ],
+      "check": [
+        "O que distingue uma colisão eficaz? Energia e orientação compatíveis com a transformação."
+      ]
+    },
+    "Energia de ativação": {
+      "theory": [
+        "Energia de ativação caracteriza a dependência da constante cinética com a temperatura. No modelo de Arrhenius, k=A exp(−Ea/RT)."
+      ],
+      "worked": [
+        "Com Ea positiva, elevar T reduz o módulo do expoente negativo e aumenta k, para A aproximadamente constante."
+      ],
+      "warnings": [
+        "Ea não é a variação de entalpia da reação."
+      ],
+      "check": [
+        "Uma reação exotérmica também pode apresentar barreira de ativação."
+      ]
+    },
+    "Temperatura": {
+      "theory": [
+        "A temperatura modifica a distribuição de energias das partículas e, em muitas reações, a constante cinética. T deve ser expressa em kelvin na equação de Arrhenius."
+      ],
+      "worked": [
+        "De 300 para 310 K, uma reação com Ea=50 kJ/mol tem k₂/k₁≈exp[(50000/8,314)(1/300−1/310)]≈1,91."
+      ],
+      "warnings": [
+        "Não adote a regra de duplicação a cada 10 °C como lei universal."
+      ],
+      "check": [
+        "Para Ea positiva e demais condições constantes, elevar T aumenta k no modelo de Arrhenius."
+      ]
+    },
+    "Concentração": {
+      "theory": [
+        "A dependência da velocidade com a concentração é expressa por uma lei experimental, como v=k[A]^m[B]^n. As ordens não são automaticamente os coeficientes da reação global."
+      ],
+      "worked": [
+        "Se v=k[A]²[B], duplicar [A] mantendo [B] constante quadruplica v."
+      ],
+      "warnings": [
+        "Concentração maior não implica aumento da velocidade para toda lei cinética."
+      ],
+      "check": [
+        "Em uma reação de ordem zero em A, alterar [A] não altera v dentro do regime válido."
+      ]
+    },
+    "Superfície de contato": {
+      "theory": [
+        "Em reações heterogêneas, a transformação pode ocorrer nas interfaces. Maior área exposta tende a aumentar o número de locais disponíveis para reação."
+      ],
+      "worked": [
+        "A divisão de um sólido em partículas menores aumenta sua área total para a mesma massa, podendo acelerar sua reação com um líquido."
+      ],
+      "warnings": [
+        "A área não altera por si só a constante de equilíbrio termodinâmico."
+      ],
+      "check": [
+        "Por que um sólido finamente dividido pode reagir mais rapidamente? Maior área de interface."
+      ]
+    },
+    "Catalisadores": {
+      "theory": [
+        "Catalisadores participam do mecanismo e são regenerados no ciclo ideal. Oferecem caminhos cinéticos alternativos, acelerando a aproximação ao equilíbrio."
+      ],
+      "worked": [
+        "Uma enzima pode acelerar a transformação de um substrato ao estabilizar estados de transição e orientar grupos reativos."
+      ],
+      "warnings": [
+        "Catalisador não altera ΔG° nem a composição de equilíbrio a temperatura fixa."
+      ],
+      "check": [
+        "Um catalisador acelera a reação direta e a inversa em um sistema reversível."
+      ]
+    },
+    "Lei de velocidade": {
+      "theory": [
+        "A lei de velocidade relaciona a taxa de reação às concentrações por meio de uma constante k e ordens determinadas experimentalmente."
+      ],
+      "worked": [
+        "Para v=k[A][B]², com k=2 L²/(mol²·s), [A]=0,1 e [B]=0,2 mol/L, v=2×0,1×0,04=0,008 mol/(L·s)."
+      ],
+      "warnings": [
+        "Não deduza a lei de uma equação global sem conhecer o mecanismo ou dados experimentais."
+      ],
+      "check": [
+        "Mantendo A constante, triplicar B multiplica essa velocidade por nove."
+      ]
+    },
+    "Ordem de reação": {
+      "theory": [
+        "A ordem parcial é o expoente da concentração na lei de velocidade; a ordem global é a soma dos expoentes. Ordens podem ser fracionárias ou negativas em certos mecanismos."
+      ],
+      "worked": [
+        "Para v=k[A]²[B], a ordem em A é dois, em B é um e a global é três."
+      ],
+      "warnings": [
+        "Ordem de reação não é necessariamente molecularidade."
+      ],
+      "check": [
+        "Para v=k[A], duplicar [A] duplica v."
+      ]
+    },
+    "Perfil energético": {
+      "theory": [
+        "Um perfil energético representa a energia ao longo da coordenada de reação, incluindo reagentes, produtos, estados de transição e eventuais intermediários."
+      ],
+      "worked": [
+        "Se reagentes estão a 20 kJ/mol, máximo a 90 e produtos a 5, a barreira direta é 70 kJ/mol e a diferença final é −15 kJ/mol nessa escala."
+      ],
+      "warnings": [
+        "O eixo horizontal não representa necessariamente tempo."
+      ],
+      "check": [
+        "Nesse perfil, a barreira inversa é 85 kJ/mol."
+      ]
+    }
+  },
+  "Equilíbrio Químico": {
+    "Equilíbrio dinâmico": {
+      "theory": [
+        "Em sistema fechado em condições constantes, equilíbrio químico corresponde à igualdade das velocidades direta e inversa. As concentrações macroscópicas permanecem constantes."
+      ],
+      "worked": [
+        "Em A⇌B, podem ocorrer continuamente conversões nos dois sentidos sem mudança líquida nas concentrações."
+      ],
+      "warnings": [
+        "Equilíbrio não exige concentrações iguais de reagentes e produtos."
+      ],
+      "check": [
+        "No equilíbrio, a velocidade líquida de reação é zero."
+      ]
+    },
+    "Constante Kc": {
+      "theory": [
+        "Para aA+bB⇌cC+dD em solução ideal, Kc=[C]^c[D]^d/([A]^a[B]^b), com concentrações de equilíbrio. A formulação termodinâmica rigorosa utiliza atividades."
+      ],
+      "worked": [
+        "Para A⇌2B com [A]=0,5 e [B]=0,2 mol/L, o valor numérico de Kc é 0,2²/0,5=0,08 na convenção de concentração adotada."
+      ],
+      "warnings": [
+        "Sólidos e líquidos puros não aparecem explicitamente na expressão de atividades."
+      ],
+      "check": [
+        "Inverter a equação transforma K em 1/K."
+      ]
+    },
+    "Quociente Q": {
+      "theory": [
+        "O quociente de reação Q tem a mesma forma algébrica de K, mas usa a composição instantânea. A comparação com K permite prever o sentido líquido de evolução."
+      ],
+      "worked": [
+        "Para A⇌B, K=4 e Q=[B]/[A]=1, a reação avança no sentido de formar B até alcançar equilíbrio."
+      ],
+      "warnings": [
+        "Q não é necessariamente igual a K fora do equilíbrio."
+      ],
+      "check": [
+        "Quando Q>K, o sentido líquido favorece os reagentes."
+      ]
+    },
+    "Le Chatelier": {
+      "theory": [
+        "O princípio de Le Chatelier descreve qualitativamente como um equilíbrio responde a perturbações de composição, pressão ou temperatura."
+      ],
+      "worked": [
+        "Em A⇌B, adicionar A reduz Q inicialmente e favorece a formação de B até que Q volte a K, mantendo T constante."
+      ],
+      "warnings": [
+        "A perturbação não é necessariamente anulada integralmente."
+      ],
+      "check": [
+        "Adicionar catalisador não desloca a composição de equilíbrio."
+      ]
+    },
+    "Pressão e gases": {
+      "theory": [
+        "Para equilíbrios gasosos ideais, reduzir o volume a temperatura constante favorece o lado com menor soma de coeficientes gasosos, quando há diferença entre os lados."
+      ],
+      "worked": [
+        "Em N₂O₄(g)⇌2NO₂(g), compressão favorece N₂O₄, pois esse lado possui menor quantidade estequiométrica de gás."
+      ],
+      "warnings": [
+        "Adicionar gás inerte a volume constante não altera as pressões parciais ideais dos reagentes."
+      ],
+      "check": [
+        "Se ambos os lados têm igual quantidade estequiométrica de gás, a compressão ideal não desloca o equilíbrio."
+      ]
+    },
+    "Temperatura no equilíbrio": {
+      "theory": [
+        "A constante de equilíbrio depende da temperatura. Pela relação de van't Hoff, para reação endotérmica, K tende a aumentar com T; para exotérmica, tende a diminuir."
+      ],
+      "worked": [
+        "Em uma transformação direta endotérmica, aquecimento favorece relativamente os produtos e aumenta K, considerando a faixa de temperatura pertinente."
+      ],
+      "warnings": [
+        "A temperatura altera K; variações de concentração a T fixa alteram Q, não K."
+      ],
+      "check": [
+        "Resfriar uma reação direta exotérmica tende a aumentar K."
+      ]
+    },
+    "pH e pOH": {
+      "theory": [
+        "pH=−log₁₀ a(H₃O⁺) e pOH=−log₁₀ a(OH⁻). Em água a 25 °C, pH+pOH≈14; em outras temperaturas, a constante de autoionização muda."
+      ],
+      "worked": [
+        "Para [OH⁻]≈10⁻⁴ mol/L em solução diluída a 25 °C, pOH=4 e pH=10."
+      ],
+      "warnings": [
+        "Não imponha pH neutro 7 em toda temperatura."
+      ],
+      "check": [
+        "A 25 °C, pH 3 corresponde a pOH 11."
+      ]
+    },
+    "Ácidos fortes e fracos": {
+      "theory": [
+        "A força de um ácido está ligada à sua tendência de doar prótons. Ácidos fracos estabelecem equilíbrio de ionização com Ka finita; ácidos fortes ionizam-se extensamente em água diluída."
+      ],
+      "worked": [
+        "Para HA 0,1 M com Ka=10⁻⁵, a aproximação [H₃O⁺]≈√(Ka·c)=10⁻³ M fornece pH≈3, com ionização de aproximadamente 1%."
+      ],
+      "warnings": [
+        "Ácido fraco concentrado pode ser corrosivo; força não equivale a segurança."
+      ],
+      "check": [
+        "Quanto maior Ka, maior a tendência de ionização nas mesmas condições."
+      ]
+    },
+    "Produto de solubilidade": {
+      "theory": [
+        "Kps descreve equilíbrio entre sólido iônico e íons dissolvidos. Para AB(s)⇌A⁺+B⁻, Kps=a(A⁺)a(B⁻)."
+      ],
+      "worked": [
+        "Para AB com Kps=10⁻¹⁰ em água ideal sem íons comuns, s²=10⁻¹⁰, então s=10⁻⁵ mol/L."
+      ],
+      "warnings": [
+        "Para sais com proporções diferentes, Kps não é simplesmente s²."
+      ],
+      "check": [
+        "Se o produto iônico supera Kps, a precipitação é termodinamicamente favorecida."
+      ]
+    },
+    "Soluções tampão": {
+      "theory": [
+        "Tampões contêm par ácido fraco/base conjugada ou base fraca/ácido conjugado. Resistência a alterações de pH é limitada pela capacidade do sistema."
+      ],
+      "worked": [
+        "Com pKa=4,76 e [A⁻]=[HA], Henderson–Hasselbalch dá pH≈4,76. Se a razão passa a 10, pH≈5,76."
+      ],
+      "warnings": [
+        "Tampão não mantém pH rigorosamente constante perante qualquer quantidade de ácido ou base."
+      ],
+      "check": [
+        "Quando [A⁻]=[HA], pH≈pKa na aproximação ideal."
+      ]
+    }
+  },
+  "Eletroquímica": {
+    "Oxidação e redução": {
+      "theory": [
+        "Oxidação corresponde à perda de elétrons ou aumento de NOX; redução corresponde ao ganho de elétrons ou diminuição de NOX. Os processos são acoplados."
+      ],
+      "worked": [
+        "Zn+Cu²⁺→Zn²⁺+Cu: Zn passa de 0 a +2 e perde dois elétrons; Cu²⁺ ganha dois elétrons."
+      ],
+      "warnings": [
+        "Oxidação não exige presença de oxigênio."
+      ],
+      "check": [
+        "Fe²⁺→Fe³⁺+e⁻ é oxidação."
+      ]
+    },
+    "Agente oxidante": {
+      "theory": [
+        "Agente oxidante aceita elétrons e é reduzido; agente redutor fornece elétrons e é oxidado."
+      ],
+      "worked": [
+        "Em Zn+Cu²⁺→Zn²⁺+Cu, Cu²⁺ é oxidante e Zn é redutor."
+      ],
+      "warnings": [
+        "O agente oxidante não é a espécie que sofre oxidação."
+      ],
+      "check": [
+        "Na reação, qual espécie tem NOX diminuído? Cu²⁺."
+      ]
+    },
+    "Número de oxidação": {
+      "theory": [
+        "NOX é uma atribuição formal baseada em regras de distribuição eletrônica. A soma dos NOX equivale à carga total da espécie."
+      ],
+      "worked": [
+        "Em SO₄²⁻, tomando O=−2, x+4(−2)=−2, logo S=+6."
+      ],
+      "warnings": [
+        "NOX não representa necessariamente carga real localizada; peróxidos e hidretos possuem exceções usuais."
+      ],
+      "check": [
+        "Em MnO₄⁻, Mn tem NOX +7."
+      ]
+    },
+    "Pilhas galvânicas": {
+      "theory": [
+        "Pilhas galvânicas convertem energia livre de reação redox espontânea em energia elétrica. Elétrons percorrem o circuito externo do ânodo ao cátodo."
+      ],
+      "worked": [
+        "Na pilha ideal Zn/Zn²⁺ e Cu²⁺/Cu, Zn é oxidado no ânodo e Cu²⁺ reduzido no cátodo; a ddp padrão é aproximadamente 1,10 V."
+      ],
+      "warnings": [
+        "A corrente convencional tem sentido oposto ao fluxo de elétrons no circuito metálico."
+      ],
+      "check": [
+        "Uma pilha galvânica em operação espontânea tem E da célula positivo."
+      ]
+    },
+    "Ânodo e cátodo": {
+      "theory": [
+        "Ânodo é sempre o eletrodo de oxidação e cátodo o de redução. Na pilha galvânica o ânodo é negativo; na célula eletrolítica usual, positivo."
+      ],
+      "worked": [
+        "Em uma pilha Zn/Cu, Zn→Zn²⁺+2e⁻ ocorre no ânodo; Cu²⁺+2e⁻→Cu no cátodo."
+      ],
+      "warnings": [
+        "Não memorize a polaridade como definição universal dos eletrodos."
+      ],
+      "check": [
+        "Em eletrólise, a redução continua ocorrendo no cátodo."
+      ]
+    },
+    "Ponte salina": {
+      "theory": [
+        "A ponte salina permite migração de íons entre semicélulas, mantendo eletroneutralidade e completando o circuito interno sem mistura direta significativa."
+      ],
+      "worked": [
+        "Na pilha Zn/Cu, ânions migram predominantemente para a semicélula do Zn, onde se formam cátions; cátions compensam a perda de Cu²⁺ na outra."
+      ],
+      "warnings": [
+        "Elétrons não atravessam a ponte salina como portadores principais de corrente."
+      ],
+      "check": [
+        "Retirar a ponte salina interrompe rapidamente a corrente sustentada."
+      ]
+    },
+    "Potencial da célula": {
+      "theory": [
+        "Com potenciais padrão de redução, E°célula=E°cátodo−E°ânodo. A relação com energia livre é ΔG°=−nFE°."
+      ],
+      "worked": [
+        "Para E°(Cu²⁺/Cu)=+0,34 V e E°(Zn²⁺/Zn)=−0,76 V, E°=1,10 V. Com n=2, ΔG°≈−212 kJ/mol."
+      ],
+      "warnings": [
+        "Não multiplique potenciais de eletrodo pelos coeficientes ao balancear elétrons."
+      ],
+      "check": [
+        "E° positivo implica ΔG° negativo para a reação como escrita."
+      ]
+    },
+    "Eletrólise": {
+      "theory": [
+        "Eletrólise usa energia elétrica externa para promover transformação redox não espontânea nas condições escolhidas. Produtos dependem de espécies presentes, potenciais e condições cinéticas."
+      ],
+      "worked": [
+        "Em um modelo ideal de deposição, Cu²⁺+2e⁻→Cu no cátodo; cada mol de cobre depositado corresponde a dois mols de elétrons."
+      ],
+      "warnings": [
+        "Não suponha que o soluto seja sempre descarregado preferencialmente em solução aquosa; solvente também pode reagir."
+      ],
+      "check": [
+        "Qual eletrodo recebe elétrons para reduzir cátions? Cátodo."
+      ]
+    },
+    "Lei de Faraday": {
+      "theory": [
+        "A carga transferida é Q=It para corrente constante. Quantidade de elétrons nₑ=Q/F, com F≈96485 C/mol; a massa teórica depositada é m=MQ/(zF)."
+      ],
+      "worked": [
+        "Para uma transferência de 19297 C e reação que exige dois elétrons por íon, n de produto=19297/(2×96485)=0,10 mol, se a eficiência faradaica é 100%."
+      ],
+      "warnings": [
+        "Eficiência faradaica inferior a 100% reduz a quantidade real do produto desejado."
+      ],
+      "check": [
+        "Duplicar Q duplica a massa teórica para a mesma reação."
+      ]
+    },
+    "Corrosão": {
+      "theory": [
+        "Corrosão envolve degradação de materiais por interações químicas ou eletroquímicas. No ferro em ambiente úmido, regiões anódicas sofrem oxidação enquanto reações catódicas consomem elétrons."
+      ],
+      "worked": [
+        "Revestimentos podem reduzir contato com eletrólito; proteção galvânica usa material que se oxida preferencialmente em configuração adequada."
+      ],
+      "warnings": [
+        "Ferrugem não é simplesmente ferro dissolvido: inclui óxidos e hidróxidos hidratados."
+      ],
+      "check": [
+        "Umidade e sais podem favorecer corrosão ao facilitar condução iônica."
+      ]
+    }
+  },
+  "Química Orgânica": {
+    "Carbono e tetravalência": {
+      "theory": [
+        "O carbono forma usualmente quatro ligações covalentes em estruturas orgânicas neutras. Pode estabelecer ligações simples, duplas e triplas e formar cadeias."
+      ],
+      "worked": [
+        "Em CH₄, o carbono estabelece quatro ligações simples; em CO₂, duas ligações duplas completam a valência quatro."
+      ],
+      "warnings": [
+        "Nem todo composto que contém carbono é classificado como orgânico."
+      ],
+      "check": [
+        "No eteno, cada carbono participa de uma ligação dupla e duas ligações simples C–H."
+      ]
+    },
+    "Cadeias carbônicas": {
+      "theory": [
+        "Cadeias podem ser abertas ou fechadas, normais ou ramificadas, saturadas ou insaturadas, homogêneas ou heterogêneas segundo critérios estruturais."
+      ],
+      "worked": [
+        "CH₃–CH(CH₃)–CH₃ é aberta, ramificada, saturada e homogênea. CH₃–O–CH₃ apresenta heteroátomo entre carbonos."
+      ],
+      "warnings": [
+        "Um heteroátomo fora da sequência da cadeia não torna automaticamente a cadeia heterogênea."
+      ],
+      "check": [
+        "Uma ligação C=C caracteriza insaturação na cadeia."
+      ]
+    },
+    "Alcanos": {
+      "theory": [
+        "Alcanos acíclicos saturados possuem fórmula geral CₙH₂ₙ₊₂. As ligações C–C são simples e os carbonos apresentam geometria aproximadamente tetraédrica."
+      ],
+      "worked": [
+        "Para n=5, a fórmula é C₅H₁₂. A combustão completa ideal é C₅H₁₂+8O₂→5CO₂+6H₂O."
+      ],
+      "warnings": [
+        "Cicloalcanos não seguem a mesma fórmula dos alcanos acíclicos."
+      ],
+      "check": [
+        "O propano possui fórmula C₃H₈."
+      ]
+    },
+    "Alcenos e alcinos": {
+      "theory": [
+        "Alcenos apresentam ligação C=C e alcinos apresentam C≡C. Para uma única insaturação desse tipo em cadeia acíclica, as fórmulas são CₙH₂ₙ e CₙH₂ₙ₋₂, respectivamente."
+      ],
+      "worked": [
+        "Com quatro carbonos, um alceno acíclico com uma dupla tem C₄H₈; um alcino acíclico com uma tripla tem C₄H₆."
+      ],
+      "warnings": [
+        "As fórmulas pressupõem ausência de outras insaturações ou ciclos."
+      ],
+      "check": [
+        "O etino tem fórmula C₂H₂."
+      ]
+    },
+    "Aromáticos": {
+      "theory": [
+        "Aromaticidade envolve sistemas cíclicos conjugados aproximadamente planos com deslocalização eletrônica. Para sistemas monocíclicos usuais, a regra de Hückel prevê 4n+2 elétrons π."
+      ],
+      "worked": [
+        "Benzeno contém seis elétrons π deslocalizados, correspondendo a n=1 na regra de Hückel."
+      ],
+      "warnings": [
+        "Aromaticidade não significa simplesmente presença de odor nem qualquer anel com duplas."
+      ],
+      "check": [
+        "Um anel benzênico possui seis carbonos e seis elétrons π."
+      ]
+    },
+    "Álcoois": {
+      "theory": [
+        "Álcoois possuem grupo hidroxila ligado a carbono saturado. Ligações de hidrogênio influenciam solubilidade e ebulição; a cadeia carbônica também afeta essas propriedades."
+      ],
+      "worked": [
+        "Etanol CH₃CH₂OH forma ligações de hidrogênio com água. Um álcool com cadeia muito maior pode ter solubilidade aquosa menor."
+      ],
+      "warnings": [
+        "Fenóis possuem OH ligado diretamente a carbono aromático e constituem função distinta."
+      ],
+      "check": [
+        "CH₃OH é metanol, um álcool."
+      ]
+    },
+    "Aldeídos e cetonas": {
+      "theory": [
+        "Ambas as funções possuem carbonila C=O. Aldeídos apresentam carbonila ligada a pelo menos um H; cetonas têm carbonila entre dois grupos carbônicos."
+      ],
+      "worked": [
+        "CH₃CHO é etanal, um aldeído; CH₃COCH₃ é propanona, uma cetona."
+      ],
+      "warnings": [
+        "Não confunda carbonila C=O com carboxila COOH."
+      ],
+      "check": [
+        "CH₃CH₂CHO é propanal."
+      ]
+    },
+    "Ácidos carboxílicos": {
+      "theory": [
+        "Ácidos carboxílicos possuem grupo –COOH. A desprotonação produz carboxilato estabilizado por deslocalização eletrônica."
+      ],
+      "worked": [
+        "CH₃COOH+H₂O⇌CH₃COO⁻+H₃O⁺. A espécie conjugada é o acetato."
+      ],
+      "warnings": [
+        "O grupo OH da carboxila não caracteriza a função álcool."
+      ],
+      "check": [
+        "HCOOH é ácido metanoico."
+      ]
+    },
+    "Ésteres": {
+      "theory": [
+        "Ésteres carboxílicos possuem estrutura R–C(=O)–O–R'. Podem resultar de esterificação entre ácido carboxílico e álcool, uma transformação reversível."
+      ],
+      "worked": [
+        "Ácido etanoico e etanol podem formar etanoato de etila e água; o balanço mostra conservação de todos os átomos."
+      ],
+      "warnings": [
+        "Não confunda éster RCOOR' com éter ROR'."
+      ],
+      "check": [
+        "CH₃COOCH₃ é etanoato de metila."
+      ]
+    },
+    "Isomeria": {
+      "theory": [
+        "Isômeros compartilham fórmula molecular, mas diferem na conectividade ou disposição espacial. Isomeria constitucional e estereoisomeria são classes distintas."
+      ],
+      "worked": [
+        "Etanol e dimetil éter têm fórmula C₂H₆O, porém conectividades e funções diferentes: CH₃CH₂OH e CH₃OCH₃."
+      ],
+      "warnings": [
+        "Mesma fórmula molecular não garante propriedades iguais."
+      ],
+      "check": [
+        "Butano e metilpropano são isômeros constitucionais de cadeia."
+      ]
+    }
+  },
+  "Polímeros e Materiais": {
+    "Monômeros e polímeros": {
+      "theory": [
+        "Polímeros são macromoléculas constituídas por unidades estruturais repetidas. Monômeros são espécies capazes de participar da formação dessas cadeias ou redes."
+      ],
+      "worked": [
+        "O eteno CH₂=CH₂ pode originar polietileno cuja unidade repetitiva é –CH₂–CH₂–."
+      ],
+      "warnings": [
+        "Unidade repetitiva e monômero não são necessariamente idênticos em composição."
+      ],
+      "check": [
+        "Uma cadeia com 1000 unidades de massa molar 28 g/mol tem massa molar aproximada de 28000 g/mol, desprezando extremidades."
+      ]
+    },
+    "Polimerização por adição": {
+      "theory": [
+        "Na classificação escolar, polimerização por adição incorpora monômeros sem eliminar molécula pequena a cada incorporação; muitos exemplos envolvem crescimento em cadeia de alcenos."
+      ],
+      "worked": [
+        "Eteno forma polietileno pela abertura da ligação π e formação de novas ligações C–C entre unidades."
+      ],
+      "warnings": [
+        "Nem todo polímero de crescimento em cadeia deriva de alceno, nem todo crescimento em etapas elimina moléculas pequenas."
+      ],
+      "check": [
+        "Polipropileno deriva de unidades de propeno."
+      ]
+    },
+    "Polimerização por condensação": {
+      "theory": [
+        "Policondensação é crescimento em etapas com formação de moléculas pequenas em reações entre grupos funcionais. Monômeros multifuncionais podem formar redes."
+      ],
+      "worked": [
+        "Diácidos e dióis podem formar poliésteres pela criação de ligações éster e eliminação de água em uma rota direta idealizada."
+      ],
+      "warnings": [
+        "Não classifique todo polímero de crescimento em etapas como policondensação."
+      ],
+      "check": [
+        "Grupos funcionais em ambas as extremidades favorecem a formação de cadeias longas."
+      ]
+    },
+    "Polietileno": {
+      "theory": [
+        "Polietileno é polímero de eteno. Ramificações e organização das cadeias influenciam cristalinidade, densidade, rigidez e processamento."
+      ],
+      "worked": [
+        "PEAD tem cadeias geralmente menos ramificadas e maior cristalinidade que PEBD, o que ajuda a explicar maior rigidez típica."
+      ],
+      "warnings": [
+        "Não trate todos os tipos de polietileno como tendo propriedades idênticas."
+      ],
+      "check": [
+        "PEBD costuma apresentar maior flexibilidade que PEAD."
+      ]
+    },
+    "PET": {
+      "theory": [
+        "Polietileno tereftalato é poliéster com segmentos aromáticos e ligações éster. Orientação molecular e cristalinidade afetam resistência e transparência."
+      ],
+      "worked": [
+        "Garrafas de PET usam propriedades de barreira e resistência mecânica; fibras de PET podem ser utilizadas em tecidos."
+      ],
+      "warnings": [
+        "PET não é polietileno simples apesar da semelhança parcial do nome."
+      ],
+      "check": [
+        "A função química característica da cadeia de PET é éster."
+      ]
+    },
+    "Termoplásticos": {
+      "theory": [
+        "Termoplásticos amolecem ao aquecer e podem ser remodelados dentro de uma faixa adequada, pois não possuem rede covalente permanente altamente reticulada."
+      ],
+      "worked": [
+        "Polipropileno pode ser processado por fusão e moldagem; ciclos térmicos repetidos podem degradar suas propriedades."
+      ],
+      "warnings": [
+        "Remoldabilidade não garante reciclagem indefinida nem ausência de degradação."
+      ],
+      "check": [
+        "PE e PP são exemplos de termoplásticos."
+      ]
+    },
+    "Termofixos": {
+      "theory": [
+        "Termofixos desenvolvem redes reticuladas durante cura. Após cura, não fundem e fluem como termoplásticos; aquecimento excessivo pode degradá-los."
+      ],
+      "worked": [
+        "Uma resina epóxi curada mantém sua rede tridimensional; não volta ao estado líquido inicial por simples reaquecimento."
+      ],
+      "warnings": [
+        "Termofixo não significa material imune ao calor."
+      ],
+      "check": [
+        "A reticulação permanente limita remoldagem por fusão."
+      ]
+    },
+    "Elastômeros": {
+      "theory": [
+        "Elastômeros apresentam grandes deformações reversíveis em faixa adequada de temperatura. Mobilidade de cadeias e reticulação moderada ajudam na recuperação elástica."
+      ],
+      "worked": [
+        "Em uma borracha vulcanizada, as cadeias se reorganizam sob tração e tendem a recuperar configurações após retirada da força."
+      ],
+      "warnings": [
+        "Elasticidade depende da temperatura e da estrutura; deformações excessivas podem causar dano."
+      ],
+      "check": [
+        "A reticulação ajuda a impedir o deslizamento irreversível das cadeias."
+      ]
+    },
+    "Biopolímeros": {
+      "theory": [
+        "Biopolímeros incluem macromoléculas produzidas por organismos, como proteínas, celulose e polissacarídeos. Materiais de fonte biológica não são necessariamente biodegradáveis em qualquer ambiente."
+      ],
+      "worked": [
+        "Celulose é polímero natural de glicose; PLA pode ser obtido de matérias-primas renováveis, mas sua degradação depende das condições."
+      ],
+      "warnings": [
+        "Não confunda origem renovável, biodegradabilidade e compostabilidade certificada."
+      ],
+      "check": [
+        "O amido é um polímero natural de unidades de glicose."
+      ]
+    },
+    "Reciclagem de polímeros": {
+      "theory": [
+        "Reciclagem mecânica envolve triagem e reprocessamento; rotas químicas podem converter certos materiais em moléculas menores. A viabilidade depende de composição, contaminação e infraestrutura."
+      ],
+      "worked": [
+        "Misturas incompatíveis de plásticos podem prejudicar propriedades do reciclado; separar por tipo e aplicação melhora o controle de qualidade."
+      ],
+      "warnings": [
+        "Símbolo de identificação do polímero não garante reciclagem local."
+      ],
+      "check": [
+        "Reutilização e redução do consumo também fazem parte da gestão de materiais."
+      ]
+    }
+  },
+  "Química Ambiental": {
+    "Ciclo da água": {
+      "theory": [
+        "O ciclo hidrológico envolve evaporação, transpiração, condensação, precipitação, infiltração e escoamento. Energia solar e gravidade sustentam os fluxos naturais."
+      ],
+      "worked": [
+        "Em solo impermeabilizado, menor infiltração e maior escoamento superficial podem elevar vazões de pico após chuva."
+      ],
+      "warnings": [
+        "A evaporação não garante ausência de todos os contaminantes voláteis na água condensada."
+      ],
+      "check": [
+        "A infiltração contribui para recarga de águas subterrâneas."
+      ]
+    },
+    "Tratamento de água": {
+      "theory": [
+        "Tratamento de água potável combina processos adequados à qualidade da água bruta, como coagulação, floculação, sedimentação, filtração e desinfecção."
+      ],
+      "worked": [
+        "Coagulação desestabiliza partículas finas; floculação favorece agregação; filtração retém partículas residuais; desinfecção reduz risco microbiológico."
+      ],
+      "warnings": [
+        "Água visualmente límpida não é necessariamente potável; controle analítico é necessário."
+      ],
+      "check": [
+        "Desinfecção e filtração exercem funções distintas."
+      ]
+    },
+    "Tratamento de esgoto": {
+      "theory": [
+        "Tratamento de esgoto remove sólidos, matéria orgânica e, conforme o sistema, nutrientes e patógenos. Processos primários, biológicos e complementares possuem funções diferentes."
+      ],
+      "worked": [
+        "Se DBO de entrada é 200 mg/L e saída 40 mg/L, a remoção é (200−40)/200×100=80%, considerando vazões comparáveis."
+      ],
+      "warnings": [
+        "Redução de DBO não prova remoção completa de patógenos ou contaminantes específicos."
+      ],
+      "check": [
+        "DBO representa demanda de oxigênio associada à biodegradação em condições padronizadas."
+      ]
+    },
+    "Poluição atmosférica": {
+      "theory": [
+        "Poluentes atmosféricos incluem material particulado, CO, NOx, SO₂ e compostos orgânicos voláteis. Poluentes secundários formam-se por reações na atmosfera."
+      ],
+      "worked": [
+        "NOx e compostos orgânicos voláteis podem participar da formação fotoquímica de ozônio troposférico sob condições favoráveis."
+      ],
+      "warnings": [
+        "Não confunda ozônio estratosférico protetor com ozônio troposférico poluente."
+      ],
+      "check": [
+        "Material particulado fino pode penetrar profundamente no sistema respiratório."
+      ]
+    },
+    "Chuva ácida": {
+      "theory": [
+        "Deposição ácida intensificada decorre sobretudo de transformações atmosféricas de SO₂ e NOx que originam compostos ácidos. Inclui deposição úmida e seca."
+      ],
+      "worked": [
+        "Comparando águas de pH 5 e pH 4, a segunda tem atividade de H₃O⁺ dez vezes maior."
+      ],
+      "warnings": [
+        "Chuva natural já pode ser levemente ácida devido ao CO₂; acidez intensificada possui causas adicionais."
+      ],
+      "check": [
+        "Carbonatos em rochas podem reagir com ácidos, sofrendo alteração química."
+      ]
+    },
+    "Efeito estufa": {
+      "theory": [
+        "Gases de efeito estufa absorvem e emitem radiação infravermelha, alterando o balanço energético terrestre. O efeito natural contribui para temperaturas habitáveis."
+      ],
+      "worked": [
+        "Aumentar a concentração de CO₂ altera a transferência de radiação térmica, produzindo forçamento radiativo e resposta climática."
+      ],
+      "warnings": [
+        "Efeito estufa não é o mesmo que destruição da camada de ozônio."
+      ],
+      "check": [
+        "CO₂, CH₄ e vapor de água interagem com radiação infravermelha."
+      ]
+    },
+    "Aquecimento global": {
+      "theory": [
+        "Aquecimento global refere-se ao aumento de longo prazo da temperatura média do sistema climático. O aumento antropogênico de gases de efeito estufa é a principal causa do aquecimento contemporâneo."
+      ],
+      "worked": [
+        "Uma série de médias de várias décadas permite avaliar tendência climática mesmo quando um ano isolado é mais frio que o anterior."
+      ],
+      "warnings": [
+        "Tempo meteorológico de um único dia não refuta uma tendência climática global."
+      ],
+      "check": [
+        "Mitigação reduz emissões ou amplia remoções; adaptação reduz vulnerabilidades."
+      ]
+    },
+    "Eutrofização": {
+      "theory": [
+        "Excesso de nutrientes, especialmente fósforo e nitrogênio, pode estimular proliferação de algas e cianobactérias. Decomposição da biomassa pode reduzir oxigênio dissolvido."
+      ],
+      "worked": [
+        "Em lago que recebe esgoto rico em nutrientes, a produção de biomassa aumenta; sua decomposição pode elevar demanda de oxigênio e provocar hipóxia."
+      ],
+      "warnings": [
+        "Nem toda floração é tóxica, mas algumas cianobactérias produzem toxinas."
+      ],
+      "check": [
+        "Reduzir aportes de nutrientes atua na causa da eutrofização."
+      ]
+    },
+    "Resíduos e logística reversa": {
+      "theory": [
+        "Gestão de resíduos prioriza prevenção, redução, reutilização, reciclagem e destinação adequada. Logística reversa organiza o retorno de produtos ou materiais após uso."
+      ],
+      "worked": [
+        "Pilhas usadas podem seguir fluxos específicos de coleta e tratamento, evitando mistura com resíduos comuns e recuperando materiais quando viável."
+      ],
+      "warnings": [
+        "Não suponha que qualquer resíduo perigoso possa ser reciclado em casa."
+      ],
+      "check": [
+        "Segregação na origem facilita destinação e recuperação adequadas."
+      ]
+    },
+    "Química verde": {
+      "theory": [
+        "Química verde busca prevenir resíduos e reduzir perigos por projeto de produtos e processos. Economia atômica, eficiência energética e seleção de insumos são critérios complementares."
+      ],
+      "worked": [
+        "Uma reação que incorpora 80 g de átomos de reagentes ao produto desejado entre 100 g de reagentes estequiométricos possui economia atômica de 80%."
+      ],
+      "warnings": [
+        "Economia atômica não equivale a rendimento experimental nem garante baixa toxicidade."
+      ],
+      "check": [
+        "Prevenir geração de resíduos é diferente de tratar resíduos após sua formação."
+      ]
+    }
   }
 };
 function norm(s:string){return s.toLocaleLowerCase("pt-BR").normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim();}
