@@ -2690,10 +2690,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
   "Geopolítica": {
     "Estados e territórios": {
       "theory": [
-        "Estados organizam instituições de governo, população e território, exercendo autoridade segundo uma ordem jurídica. Relações internacionais envolvem reconhecimento, fronteiras e capacidades desiguais."
+        "Estados organizam instituições de governo, população e território, exercendo autoridade segundo uma ordem jurídica. Relações internacionais envolvem reconhecimento, fronteiras e capacidades desiguais.",
+        "O Estado é uma organização político-jurídica que exerce autoridade sobre uma população e um território por meio de instituições. Governo designa o conjunto de autoridades que conduz determinadas funções estatais, enquanto o Estado possui continuidade institucional para além de mudanças governamentais. País, Estado e nação não são sinônimos perfeitos. As relações internacionais envolvem reconhecimento, capacidade de atuação, compromissos jurídicos e diferenças materiais de poder. A organização territorial pode distribuir competências entre níveis de governo, conforme a estrutura institucional adotada."
       ],
       "worked": [
-        "A existência de fronteiras formalizadas não impede disputas sobre áreas ou jurisdições."
+        "A existência de fronteiras formalizadas não impede disputas sobre áreas ou jurisdições.",
+        "Imagine dois Estados fictícios que compartilham um rio transfronteiriço. Cada um exerce jurisdição sobre seu território, mas decisões sobre captação e obras podem produzir efeitos do outro lado da fronteira. Um acordo de cooperação pode estabelecer troca de informações e procedimentos para administrar interesses comuns. A existência do acordo não significa fusão dos Estados nem desaparecimento de suas instituições. Em um mapa, represente separadamente limites políticos e a bacia hidrográfica, identificando como os recortes se sobrepõem. Para analisar decisões, investigue quais autoridades possuem competência e quais compromissos foram assumidos. O exemplo demonstra que território, jurisdição e cooperação são dimensões relacionadas e que fronteiras políticas não interrompem automaticamente processos físicos ou econômicos."
       ],
       "warnings": [
         "Estado não equivale a governo temporário nem a nação."
@@ -2704,10 +2706,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Estado e território": {
       "theory": [
-        "Território é a base espacial sobre a qual um Estado exerce jurisdição, abrangendo áreas terrestres e, conforme regras aplicáveis, espaços marítimos e aéreos. A soberania convive com compromissos internacionais."
+        "Território é a base espacial sobre a qual um Estado exerce jurisdição, abrangendo áreas terrestres e, conforme regras aplicáveis, espaços marítimos e aéreos. A soberania convive com compromissos internacionais.",
+        "O território estatal constitui uma base espacial de exercício da autoridade, cuja delimitação depende de processos históricos e regras jurídicas. Áreas terrestres, espaços marítimos e espaço aéreo possuem regimes distintos. Nem toda área marítima em que um Estado possui determinados direitos está submetida ao mesmo regime de soberania de seu território terrestre. A capacidade efetiva de administrar um território depende de instituições, infraestrutura, presença de serviços e condições políticas. Território não equivale simplesmente à superfície desenhada dentro de uma fronteira."
       ],
       "worked": [
-        "Um Estado pode estabelecer regras administrativas distintas em regiões internas sem deixar de constituir uma unidade política."
+        "Um Estado pode estabelecer regras administrativas distintas em regiões internas sem deixar de constituir uma unidade política.",
+        "Considere um Estado costeiro fictício que organiza atividades pesqueiras, instalações portuárias e proteção de ambientes marinhos. Um mapa pode representar sua área terrestre e diferentes espaços marítimos, cada qual com regras e direitos específicos. Para interpretar a representação, consulte a legenda e a definição jurídica aplicável; não trate toda área colorida como propriedade territorial idêntica. Em uma região de fronteira terrestre, populações podem manter vínculos econômicos e familiares com comunidades de outro Estado, apesar da divisão política. A gestão territorial precisa considerar circulação, serviços e compromissos internacionais. O exercício distingue delimitação espacial, exercício de autoridade e relações transfronteiriças. Não permite determinar direitos sobre áreas reais sem consultar os instrumentos jurídicos pertinentes e o contexto de cada caso."
       ],
       "warnings": [
         "Não confunda fronteira estatal e limites administrativos internos."
@@ -2718,10 +2722,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Nação e identidade": {
       "theory": [
-        "Nação é uma comunidade política ou cultural associada a vínculos históricos e identidades coletivas. Estados podem abrigar várias identidades nacionais, e nações podem não possuir Estado próprio."
+        "Nação é uma comunidade política ou cultural associada a vínculos históricos e identidades coletivas. Estados podem abrigar várias identidades nacionais, e nações podem não possuir Estado próprio.",
+        "A identidade nacional envolve sentimentos de pertencimento, narrativas históricas, referências culturais e formas de organização política. Esses elementos podem ser interpretados de maneiras diferentes pelas pessoas e transformados ao longo do tempo. Uma nação não precisa apresentar uniformidade linguística, religiosa ou étnica. Estados podem abranger múltiplas identidades nacionais, e comunidades nacionais podem distribuir-se por mais de um território estatal. Nacionalidade jurídica e identificação cultural são conceitos relacionados, mas distintos. A análise deve respeitar a autodefinição dos grupos envolvidos."
       ],
       "worked": [
-        "Uma população pode compartilhar identidade nacional sem viver inteiramente dentro de uma única fronteira."
+        "Uma população pode compartilhar identidade nacional sem viver inteiramente dentro de uma única fronteira.",
+        "Imagine uma comunidade fictícia cuja língua e práticas culturais são compartilhadas por pessoas residentes em dois países vizinhos. A fronteira estatal divide jurisdições, mas não elimina necessariamente vínculos familiares, culturais e históricos. Algumas pessoas podem identificar-se simultaneamente com a comunidade e com o país onde residem. Um documento de cidadania informa um vínculo jurídico, mas não revela sozinho todos os pertencimentos da pessoa. Para estudar uma reivindicação nacional, investigue sua formação histórica, os agentes participantes e as diferentes posições internas, evitando presumir que todos concordem com um único projeto político. O exemplo demonstra por que nação, Estado, cidadania e identidade não são equivalentes. Mapas culturais podem auxiliar a análise, mas seus limites dependem de critérios e não representam perfeitamente experiências individuais."
       ],
       "warnings": [
         "Identidade nacional não exige homogeneidade étnica ou linguística."
@@ -2732,10 +2738,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Fronteiras políticas": {
       "theory": [
-        "Fronteiras delimitam jurisdições e são estabelecidas por processos históricos, tratados, conflitos e negociações. Podem funcionar como zonas de circulação e interação, além de limites."
+        "Fronteiras delimitam jurisdições e são estabelecidas por processos históricos, tratados, conflitos e negociações. Podem funcionar como zonas de circulação e interação, além de limites.",
+        "Fronteiras estabelecem limites entre jurisdições e podem assumir formas terrestres, fluviais ou marítimas, conforme delimitações aplicáveis. Características físicas, como rios e montanhas, podem ser utilizadas como referências, mas a escolha e interpretação dos limites resultam de decisões históricas e jurídicas. Uma fronteira também pode constituir espaço de interação econômica e cultural. Controles de circulação, infraestrutura e acordos influenciam as relações entre comunidades vizinhas. Disputas territoriais exigem distinguir posições das partes e situações reconhecidas institucionalmente."
       ],
       "worked": [
-        "Cidades fronteiriças podem compartilhar redes comerciais e familiares apesar de regimes jurídicos diferentes."
+        "Cidades fronteiriças podem compartilhar redes comerciais e familiares apesar de regimes jurídicos diferentes.",
+        "Imagine duas cidades fictícias próximas a uma fronteira internacional. Trabalhadores e consumidores podem atravessar o limite para acessar empregos e comércio, observadas as regras aplicáveis. Se uma ponte é temporariamente fechada, a distância em linha reta entre as cidades permanece igual, mas a acessibilidade pode diminuir. Um mapa de limites políticos não mostra sozinho a intensidade dessas relações; é necessário acrescentar fluxos e pontos de conexão. Em outro caso, um rio utilizado como referência de delimitação muda seu curso. Não se pode concluir automaticamente que a fronteira também mudou: a resposta depende do instrumento jurídico pertinente. O exercício distingue linha de delimitação, zona de interação e infraestrutura de circulação, mostrando por que fronteiras são simultaneamente construções políticas e elementos da organização espacial."
       ],
       "warnings": [
         "Fronteiras não são necessariamente barreiras físicas impermeáveis."
@@ -2746,10 +2754,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Soberania": {
       "theory": [
-        "Soberania expressa autoridade política suprema dentro de uma ordem estatal e independência jurídica externa. Na prática, capacidades e compromissos internacionais condicionam decisões."
+        "Soberania expressa autoridade política suprema dentro de uma ordem estatal e independência jurídica externa. Na prática, capacidades e compromissos internacionais condicionam decisões.",
+        "A soberania está relacionada à autoridade política e jurídica do Estado e à sua independência nas relações externas. O conceito não significa capacidade ilimitada de agir sem consequências ou obrigações. Estados podem assumir compromissos internacionais, participar de instituições e distribuir competências internamente. A igualdade jurídica entre Estados não elimina diferenças de poder econômico, tecnológico, militar ou diplomático. Dependências comerciais e financeiras podem limitar opções práticas sem significar necessariamente transferência formal de soberania. É importante distinguir autoridade jurídica de capacidade material de implementar decisões."
       ],
       "worked": [
-        "A adesão voluntária a um tratado estabelece obrigações sem necessariamente eliminar a condição soberana do Estado."
+        "A adesão voluntária a um tratado estabelece obrigações sem necessariamente eliminar a condição soberana do Estado.",
+        "Considere um Estado fictício que adere a um acordo regional para coordenar regras comerciais. A participação implica compromissos definidos pelos instrumentos aceitos, mas não permite concluir que o Estado deixou de existir ou perdeu toda capacidade de formular políticas. Se esse país depende fortemente de um único fornecedor externo, uma interrupção comercial pode limitar suas escolhas econômicas. Essa vulnerabilidade constitui dimensão material da autonomia, distinta da definição jurídica de soberania. Para analisar uma situação, identifique competências, compromissos, alternativas disponíveis e mecanismos de decisão. Não confunda participação voluntária em cooperação com ausência de autoridade estatal. O exercício esclarece como independência jurídica, interdependência e capacidade efetiva de ação podem coexistir e produzir tensões em determinadas circunstâncias."
       ],
       "warnings": [
         "Soberania não significa ausência de obrigações internacionais."
@@ -2760,10 +2770,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Organização das Nações Unidas": {
       "theory": [
-        "A ONU foi criada em 1945 para promover cooperação internacional, paz, segurança e outros objetivos previstos em sua Carta. Atua por órgãos com competências distintas."
+        "A ONU foi criada em 1945 para promover cooperação internacional, paz, segurança e outros objetivos previstos em sua Carta. Atua por órgãos com competências distintas.",
+        "A Carta das Nações Unidas estabelece objetivos relacionados à paz e segurança internacionais, cooperação e promoção de direitos humanos. A organização possui órgãos principais com funções diferentes, entre eles Assembleia Geral, Conselho de Segurança, Secretariado e Corte Internacional de Justiça. Assembleia Geral permite participação dos Estados-membros e formula recomendações em diversas matérias; o Conselho de Segurança possui responsabilidades específicas relativas à paz e segurança. O sistema das Nações Unidas também inclui entidades com estruturas e mandatos próprios. Não existe uma autoridade única que execute todas essas atividades de maneira indistinta."
       ],
       "worked": [
-        "A Assembleia Geral constitui fórum deliberativo amplo, enquanto o Conselho de Segurança possui responsabilidades próprias em paz e segurança."
+        "A Assembleia Geral constitui fórum deliberativo amplo, enquanto o Conselho de Segurança possui responsabilidades próprias em paz e segurança.",
+        "Imagine uma situação hipotética em que diversos países buscam coordenar assistência humanitária após um desastre. Uma instância de debate pode aprovar uma recomendação, enquanto entidades operacionais organizam apoio conforme seus mandatos, recursos e condições de acesso. Uma resolução da Assembleia Geral não possui automaticamente o mesmo efeito jurídico de uma decisão vinculante do Conselho de Segurança adotada sob condições pertinentes da Carta. Para interpretar uma notícia ou documento, identifique o órgão responsável, o tipo de ato e sua competência. Verifique ainda se a medida foi apenas proposta, aprovada ou efetivamente implementada. O exercício demonstra que a ONU constitui uma estrutura institucional complexa e que cooperação internacional não equivale a um governo mundial com poderes gerais sobre todos os Estados."
       ],
       "warnings": [
         "A ONU não constitui governo mundial com competência ilimitada."
@@ -2774,10 +2786,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Conselho de Segurança": {
       "theory": [
-        "O Conselho de Segurança da ONU possui 15 membros, cinco permanentes e dez não permanentes eleitos por mandatos. Decisões substantivas exigem nove votos favoráveis e ausência de veto de membros permanentes."
+        "O Conselho de Segurança da ONU possui 15 membros, cinco permanentes e dez não permanentes eleitos por mandatos. Decisões substantivas exigem nove votos favoráveis e ausência de veto de membros permanentes.",
+        "O Conselho de Segurança possui cinco membros permanentes e dez não permanentes. A distinção influencia regras de votação e a representação institucional. Questões procedimentais exigem nove votos favoráveis; nas demais questões, a regra inclui nove votos favoráveis e ausência de voto contrário de membro permanente, conforme a prática de interpretação do veto. A abstenção de membro permanente não equivale automaticamente ao veto. As competências do Conselho decorrem da Carta da ONU, e o alcance de cada decisão depende de seu conteúdo e fundamento."
       ],
       "worked": [
-        "Uma proposta substantiva com dez votos favoráveis pode não ser aprovada se um membro permanente votar contra."
+        "Uma proposta substantiva com dez votos favoráveis pode não ser aprovada se um membro permanente votar contra.",
+        "Imagine uma proposta substantiva que recebe onze votos favoráveis, três abstenções e um voto contrário de membro permanente. Apesar da maioria favorável, a proposta não é aprovada em razão do veto. Em outro cenário, nove membros votam a favor e seis se abstêm, incluindo um permanente. Se nenhum membro permanente votar contra e os demais requisitos estiverem atendidos, a proposta pode ser aprovada. Os exemplos são hipotéticos e não representam votações reais. Para interpretar registros, diferencie questões procedimentais de substantivas, identifique a condição dos membros e examine o resultado oficial. Uma proposta discutida não equivale a uma decisão adotada, e adoção não significa implementação imediata. O exercício permite compreender as regras de votação e a diferença entre igualdade formal de participação e prerrogativas institucionais específicas."
       ],
       "warnings": [
         "Abstenção de membro permanente não equivale automaticamente a veto."
@@ -2788,10 +2802,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Globalização": {
       "theory": [
-        "Globalização intensifica relações econômicas, políticas, culturais e informacionais em redes que atravessam fronteiras. Estados e instituições continuam regulando fluxos de formas variadas."
+        "Globalização intensifica relações econômicas, políticas, culturais e informacionais em redes que atravessam fronteiras. Estados e instituições continuam regulando fluxos de formas variadas.",
+        "A globalização envolve intensificação de conexões entre territórios por comércio, investimentos, informação, migrações e redes de cooperação. A circulação não ocorre de maneira uniforme: infraestrutura, regras estatais, concentração econômica e capacidades tecnológicas influenciam quem participa e em quais condições. Fronteiras permanecem relevantes para circulação de pessoas, tributação, regulação e proteção de direitos. A relação entre integração econômica e autonomia política depende das características de cada rede e das alternativas disponíveis. Processos locais também influenciam como conexões externas são incorporadas."
       ],
       "worked": [
-        "Uma cadeia produtiva transnacional depende de regras comerciais, infraestrutura e decisões políticas de vários países."
+        "Uma cadeia produtiva transnacional depende de regras comerciais, infraestrutura e decisões políticas de vários países.",
+        "Considere um país fictício que importa componentes eletrônicos de diversas regiões e exporta produtos processados. Uma mudança nas condições de fornecimento externo pode afetar sua indústria mesmo sem alterações na demanda doméstica. O governo e as empresas podem avaliar diversificação de fornecedores e desenvolvimento de capacidades locais, considerando custos e viabilidade. Em paralelo, normas de proteção de dados podem influenciar a prestação de serviços digitais internacionais. Para analisar o cenário, represente fluxos materiais, financeiros e informacionais separadamente e identifique os agentes que estabelecem regras. Não conclua que a integração elimina a importância do Estado ou que todo vínculo externo produz dependência idêntica. O exercício relaciona globalização, regulação e distribuição desigual de poder, destacando a necessidade de estudar mecanismos específicos."
       ],
       "warnings": [
         "Integração mundial não elimina fronteiras nem assimetrias de poder."
@@ -2802,10 +2818,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Comércio internacional": {
       "theory": [
-        "Trocas internacionais são influenciadas por vantagens produtivas, infraestrutura, câmbio, tarifas e acordos. Dependências comerciais podem ter implicações geopolíticas."
+        "Trocas internacionais são influenciadas por vantagens produtivas, infraestrutura, câmbio, tarifas e acordos. Dependências comerciais podem ter implicações geopolíticas.",
+        "O comércio entre economias envolve decisões de produção, compras, preços e transporte, condicionadas também por instituições e políticas públicas. Tarifas, requisitos técnicos e outras medidas podem influenciar acesso a mercados. Dependência de fornecedores ou consumidores externos pode adquirir importância geopolítica quando existe baixa possibilidade de substituição ou quando o produto é essencial a determinada atividade. Entretanto, volume comercial elevado não indica automaticamente vulnerabilidade. A concentração dos fluxos e o tempo necessário para reorganizar cadeias precisam ser examinados."
       ],
       "worked": [
-        "Um país dependente de um único fornecedor de insumos pode buscar diversificação para reduzir vulnerabilidade."
+        "Um país dependente de um único fornecedor de insumos pode buscar diversificação para reduzir vulnerabilidade.",
+        "Imagine que um país fictício importe cem unidades de um insumo industrial, das quais setenta provêm de um único parceiro e trinta de outros fornecedores. Se o parceiro principal interrompe entregas, a exposição inicial corresponde a 70% do volume importado, mas o efeito final dependerá de estoques, fornecedores alternativos e capacidade de substituir o material. Um acordo comercial pode facilitar acesso a outros mercados, sem assegurar disponibilidade imediata. Para avaliar relações econômicas, examine também exportações, participação do insumo nos custos e valor adicionado local. O exercício não permite concluir que toda importação constitui ameaça ou que produzir internamente sempre é mais eficiente. Ele distingue comércio, concentração e risco estratégico, permitindo interpretar decisões geopolíticas sem reduzir relações internacionais a uma simples oposição entre abertura e fechamento."
       ],
       "warnings": [
         "Comércio internacional não se resume a exportações de mercadorias."
@@ -2816,10 +2834,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Blocos econômicos": {
       "theory": [
-        "Blocos econômicos estabelecem graus variados de integração comercial e institucional. Zonas de livre comércio, uniões aduaneiras e mercados comuns possuem características diferentes."
+        "Blocos econômicos estabelecem graus variados de integração comercial e institucional. Zonas de livre comércio, uniões aduaneiras e mercados comuns possuem características diferentes.",
+        "A integração econômica pode assumir diferentes graus, conforme os compromissos firmados pelos participantes. Uma zona de livre comércio reduz determinadas barreiras internas, enquanto uma união aduaneira agrega política tarifária externa comum no modelo ideal. Um mercado comum busca ampliar a circulação de fatores de produção conforme regras pactuadas. União econômica ou monetária envolve formas adicionais de coordenação e não decorre automaticamente das etapas anteriores. A implementação institucional pode apresentar exceções e diferenças entre compromissos previstos e práticas efetivas."
       ],
       "worked": [
-        "Uma zona de livre comércio reduz barreiras internas, enquanto uma união aduaneira prevê política tarifária externa comum."
+        "Uma zona de livre comércio reduz barreiras internas, enquanto uma união aduaneira prevê política tarifária externa comum.",
+        "Considere três países fictícios que eliminam tarifas sobre parte do comércio recíproco, mas mantêm políticas distintas para importações provenientes de terceiros. Esse arranjo aproxima-se de uma zona de livre comércio. Caso adotem uma tarifa externa comum para os produtos abrangidos, acrescentam uma característica de união aduaneira. Ainda seria necessário examinar outros compromissos para afirmar que trabalhadores e capitais circulam livremente ou que existe moeda compartilhada. Uma empresa que pretende vender a um integrante deve verificar regras de origem e condições do acordo, não apenas a existência do bloco. O exercício distingue integração comercial de coordenação institucional mais ampla e demonstra por que rótulos não substituem a leitura das normas aplicáveis. Os países e as medidas são inteiramente hipotéticos."
       ],
       "warnings": [
         "A participação em um bloco não implica necessariamente moeda única."
@@ -2830,10 +2850,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "União Europeia": {
       "theory": [
-        "A União Europeia é uma organização de integração regional com instituições próprias, mercado interno e competências atribuídas por tratados. Nem todos os integrantes utilizam o euro."
+        "A União Europeia é uma organização de integração regional com instituições próprias, mercado interno e competências atribuídas por tratados. Nem todos os integrantes utilizam o euro.",
+        "A União Europeia resulta de tratados que atribuem competências a instituições e organizam diferentes dimensões de integração. Seu mercado interno busca facilitar circulação de bens, serviços, capitais e pessoas sob regras aplicáveis. Parlamento Europeu, Conselho da União Europeia, Conselho Europeu e Comissão Europeia possuem funções institucionais distintas. A participação na União não se confunde com adesão à moeda comum ou ao espaço de circulação sem controles internos ordinários conhecido como Schengen. As delimitações desses arranjos devem ser verificadas conforme o período estudado."
       ],
       "worked": [
-        "A integração monetária da zona do euro abrange um subconjunto de países da União Europeia."
+        "A integração monetária da zona do euro abrange um subconjunto de países da União Europeia.",
+        "Imagine uma atividade em que três mapas apresentam, respectivamente, países pertencentes à União Europeia, participantes da área do euro e participantes do espaço Schengen. As áreas não precisam coincidir. Se um país utiliza uma moeda diferente do euro, esse fato isolado não permite afirmar que está fora da União. Da mesma forma, uma facilidade de circulação não comprova participação em todas as demais instituições. Para analisar uma política regional, identifique qual instituição possui competência, qual instrumento foi adotado e quais territórios estão abrangidos. Não confunda o Conselho Europeu com o Conselho da União Europeia ou com o Conselho da Europa, que são estruturas diferentes. O exercício demonstra que integração regional possui múltiplas dimensões e que pertencimento geográfico, econômico e institucional deve ser analisado separadamente."
       ],
       "warnings": [
         "União Europeia, zona do euro e espaço Schengen não são recortes idênticos."
@@ -2844,10 +2866,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Migração internacional": {
       "theory": [
-        "Migração internacional envolve mudança de residência entre países e pode decorrer de trabalho, família, estudos, conflitos ou outras razões. Políticas migratórias afetam rotas e condições de acesso."
+        "Migração internacional envolve mudança de residência entre países e pode decorrer de trabalho, família, estudos, conflitos ou outras razões. Políticas migratórias afetam rotas e condições de acesso.",
+        "A migração internacional pode envolver mudança de residência por trabalho, estudo, família, proteção ou combinação de circunstâncias. As definições estatísticas consideram critérios como residência habitual e duração. Nacionalidade e local de nascimento não são medidas idênticas de condição migratória. Regras de entrada, permanência e trabalho variam entre países e situações. Redes familiares e profissionais podem influenciar destinos, enquanto custos e barreiras institucionais afetam trajetórias. A análise deve distinguir decisões individuais, deslocamentos forçados e categorias jurídicas específicas."
       ],
       "worked": [
-        "Redes familiares podem facilitar a instalação de novos migrantes no destino."
+        "Redes familiares podem facilitar a instalação de novos migrantes no destino.",
+        "Imagine um país fictício que registra oitocentas entradas e quinhentas saídas de pessoas para mudança de residência durante um ano, segundo o mesmo critério de contabilização. O saldo migratório é positivo em trezentas pessoas, mas o total de movimentos corresponde a 1.300. O saldo não informa nacionalidades, motivações ou duração da permanência. Para avaliar efeitos no território, examine distribuição regional, inserção profissional, acesso à educação e condições de moradia. Não se deve atribuir automaticamente determinada situação documental a todas as pessoas provenientes de um país. Em outra análise, remessas financeiras podem relacionar origem e destino sem revelar todas as consequências sociais da migração. O exercício distingue estoque, fluxo e saldo e destaca a importância de critérios comparáveis e respeito às trajetórias individuais."
       ],
       "warnings": [
         "Não confunda fluxo anual de migrantes com população estrangeira residente."
@@ -2858,10 +2882,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Migrações": {
       "theory": [
-        "Migrações podem ser internas ou internacionais e variar em duração, motivação e grau de voluntariedade. Suas consequências incluem mudanças demográficas e econômicas nos locais de origem e destino."
+        "Migrações podem ser internas ou internacionais e variar em duração, motivação e grau de voluntariedade. Suas consequências incluem mudanças demográficas e econômicas nos locais de origem e destino.",
+        "Migração corresponde a mudança de residência conforme uma definição temporal e espacial. Pode ocorrer dentro de um país ou entre países, com diferentes graus de voluntariedade. Deslocamentos cotidianos entre casa e trabalho constituem mobilidade pendular, não necessariamente migração. Motivações econômicas, familiares, educacionais, ambientais e políticas podem combinar-se. As consequências dependem de idade, qualificações, condições de inserção e características dos locais de origem e destino. Mapas de fluxos precisam informar direção, volume e intervalo de referência."
       ],
       "worked": [
-        "A saída de adultos jovens pode alterar a composição etária da região de origem."
+        "A saída de adultos jovens pode alterar a composição etária da região de origem.",
+        "Imagine uma região fictícia em que duzentas pessoas passam a morar em uma cidade próxima e trezentas trabalham nessa cidade, mas retornam diariamente às suas residências anteriores. O primeiro conjunto representa mudanças residenciais no recorte descrito; o segundo apresenta deslocamentos pendulares. Somar ambos como quinhentos migrantes produziria uma interpretação inadequada. Se a cidade recebe novos moradores em idade escolar, o planejamento de serviços pode considerar a distribuição etária, mas não deve presumir que todos necessitarão dos mesmos atendimentos. Para compreender motivações, utilize dados e relatos apropriados, sem atribuir todos os movimentos ao mesmo fator. O exercício diferencia mobilidade, migração e efeitos demográficos e mostra como relações entre territórios podem assumir formas diversas sem mudança obrigatória de residência."
       ],
       "warnings": [
         "Mobilidade cotidiana não implica mudança de residência habitual."
@@ -2872,10 +2898,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Refugiados e proteção": {
       "theory": [
-        "A proteção internacional de refugiados se relaciona a critérios jurídicos de perseguição e, em determinados marcos regionais, a outras circunstâncias graves. Solicitantes de refúgio aguardam decisão sobre o pedido."
+        "A proteção internacional de refugiados se relaciona a critérios jurídicos de perseguição e, em determinados marcos regionais, a outras circunstâncias graves. Solicitantes de refúgio aguardam decisão sobre o pedido.",
+        "A categoria jurídica de refugiado possui critérios definidos por instrumentos internacionais e normas aplicáveis, que devem ser distinguidos do conceito amplo de migração. A Convenção de 1951 relaciona proteção a fundado temor de perseguição por motivos específicos, com outros requisitos previstos no instrumento. Marcos regionais ou nacionais podem adotar critérios adicionais. Solicitante de refúgio é quem pede reconhecimento e aguarda decisão conforme o procedimento pertinente. Pessoas deslocadas internamente não atravessam fronteira internacional e não se enquadram automaticamente nessa categoria por esse deslocamento."
       ],
       "worked": [
-        "Uma pessoa deslocada dentro de seu próprio país não se torna automaticamente refugiada segundo a definição internacional usual."
+        "Uma pessoa deslocada dentro de seu próprio país não se torna automaticamente refugiada segundo a definição internacional usual.",
+        "Imagine três situações fictícias. Uma pessoa muda de país para iniciar um curso; outra foge de perseguição e solicita proteção internacional; uma terceira abandona sua residência devido a um conflito, permanecendo no mesmo país. Os três casos envolvem mobilidade, mas não possuem necessariamente o mesmo enquadramento jurídico. O segundo inclui solicitação de proteção, sem que o exercício permita determinar o resultado do procedimento. O terceiro corresponde a deslocamento interno. Para interpretar dados, verifique se a fonte contabiliza pedidos, reconhecimentos ou pessoas deslocadas. Não classifique indivíduos apenas pela nacionalidade ou pelo meio de transporte utilizado. O exemplo esclarece diferenças conceituais e não substitui avaliação jurídica de casos reais. Uma análise geográfica responsável considera condições de proteção, acesso a serviços e dignidade das pessoas afetadas."
       ],
       "warnings": [
         "Nem todo migrante é refugiado; a distinção jurídica não elimina direitos humanos."
@@ -2886,10 +2914,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Organizações internacionais": {
       "theory": [
-        "Organizações internacionais coordenam cooperação entre participantes segundo regras e competências institucionais. Podem atuar em segurança, comércio, saúde ou integração regional."
+        "Organizações internacionais coordenam cooperação entre participantes segundo regras e competências institucionais. Podem atuar em segurança, comércio, saúde ou integração regional.",
+        "Organizações internacionais podem estabelecer fóruns de negociação, padrões técnicos, financiamento, assistência e mecanismos de coordenação, conforme seus instrumentos constitutivos. Algumas possuem composição ampla, enquanto outras são regionais ou especializadas. A participação e as competências variam, de modo que uma instituição não pode ser presumida responsável por toda questão transfronteiriça. Organizações intergovernamentais diferem de organizações não governamentais, embora possam cooperar. Decisões, recomendações e operações possuem efeitos distintos, e a capacidade de implementação depende de mandatos e recursos."
       ],
       "worked": [
-        "A ONU e a Organização Mundial do Comércio possuem finalidades e mecanismos institucionais distintos."
+        "A ONU e a Organização Mundial do Comércio possuem finalidades e mecanismos institucionais distintos.",
+        "Imagine um problema hipotético de poluição que afeta um rio compartilhado por vários países. Uma instituição regional pode facilitar negociação sobre monitoramento, enquanto entidades técnicas contribuem com métodos de medição. Uma organização financeira poderia apoiar projetos se suas regras e condições fossem atendidas. Nenhuma dessas possibilidades significa que uma instituição possui autoridade irrestrita para determinar todas as políticas nacionais. Para analisar uma notícia, identifique participantes, mandato, tipo de ato e grau de implementação. Distinga proposta de cooperação, acordo aprovado e ação efetivamente realizada. O exercício demonstra que instituições internacionais organizam relações de cooperação e podem reduzir dificuldades de coordenação, mas seu funcionamento depende das competências atribuídas e das condições políticas e materiais existentes."
       ],
       "warnings": [
         "Nem todas as organizações internacionais têm os mesmos membros ou poderes."
@@ -2900,10 +2930,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Recursos estratégicos": {
       "theory": [
-        "Recursos estratégicos são insumos cuja disponibilidade afeta funções econômicas, tecnológicas ou de segurança. A relevância depende de demanda, alternativas, concentração produtiva e capacidade de processamento."
+        "Recursos estratégicos são insumos cuja disponibilidade afeta funções econômicas, tecnológicas ou de segurança. A relevância depende de demanda, alternativas, concentração produtiva e capacidade de processamento.",
+        "Um recurso pode adquirir importância estratégica por sua utilização em atividades essenciais, concentração geográfica da oferta, dificuldade de substituição ou tempo necessário para ampliar produção. O caráter estratégico depende da tecnologia, demanda e contexto institucional. A presença de jazidas não garante capacidade de beneficiamento, fabricação ou controle da cadeia produtiva. Reservas, produção anual e capacidade de processamento são indicadores distintos. A diversificação de fornecedores, reciclagem e desenvolvimento tecnológico podem reduzir determinadas vulnerabilidades, embora possuam custos e limitações."
       ],
       "worked": [
-        "Minerais utilizados em baterias podem ganhar importância estratégica com expansão da eletrificação."
+        "Minerais utilizados em baterias podem ganhar importância estratégica com expansão da eletrificação.",
+        "Considere uma indústria fictícia que necessita de cem toneladas anuais de um mineral processado. Oitenta são fornecidas por um único centro de beneficiamento, embora a matéria-prima seja extraída em diferentes regiões. A concentração do processamento pode gerar dependência mesmo com diversidade de locais de extração. Se a indústria desenvolve uma tecnologia que reduz o consumo para setenta toneladas, sua necessidade diminui 30%, mantida a produção. Ainda é preciso avaliar qualidade, custo e disponibilidade de alternativas. Para mapear a cadeia, identifique jazidas, instalações de processamento, transportes e consumidores. Não conclua que um território controla toda a produção apenas por possuir recursos naturais. O exercício distingue disponibilidade geológica, capacidade industrial e importância estratégica, mostrando como diferentes etapas influenciam relações de poder."
       ],
       "warnings": [
         "Abundância geológica não equivale à capacidade de oferta comercial."
@@ -2914,10 +2946,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Segurança energética": {
       "theory": [
-        "Segurança energética envolve disponibilidade, confiabilidade, acessibilidade econômica e capacidade de lidar com interrupções de fornecimento. Diversificação, eficiência e infraestrutura influenciam resiliência."
+        "Segurança energética envolve disponibilidade, confiabilidade, acessibilidade econômica e capacidade de lidar com interrupções de fornecimento. Diversificação, eficiência e infraestrutura influenciam resiliência.",
+        "A segurança energética envolve acesso a energia suficiente, confiável e economicamente acessível, além de capacidade de responder a interrupções. Dependência de uma fonte ou fornecedor pode ampliar exposição a determinados riscos, mas sua relevância depende de estoques, redes e alternativas. Infraestrutura de geração, transformação e distribuição possui funções complementares. Diversificação pode reduzir concentração, embora também exija investimentos e coordenação. Eficiência energética e gestão da demanda podem diminuir a pressão sobre o fornecimento. A avaliação precisa incluir consequências sociais e ambientais."
       ],
       "worked": [
-        "Uma matriz dependente de um único combustível importado pode ser sensível a interrupções externas."
+        "Uma matriz dependente de um único combustível importado pode ser sensível a interrupções externas.",
+        "Imagine um sistema fictício com demanda de cem unidades diárias de energia. Uma fonte fornece sessenta e duas outras fornecem vinte unidades cada. Se a principal fonte fica temporariamente indisponível, o sistema possui quarenta unidades disponíveis pelas demais, antes de considerar estoques ou intercâmbios. Uma redução de demanda para oitenta unidades diminuiria o déficit, mas não o eliminaria nesse cenário. Avalie alternativas como fornecimento adicional, armazenamento e redução de consumo, observando custos, viabilidade e duração da interrupção. Não confunda capacidade nominal instalada com energia efetivamente disponível em determinado horário. O exercício demonstra que segurança energética não se resume à produção doméstica ou ao preço de uma fonte: depende do funcionamento integrado do sistema e da distribuição de riscos entre usuários."
       ],
       "warnings": [
         "Autossuficiência não é a única estratégia para segurança energética."
@@ -2928,10 +2962,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Multipolaridade": {
       "theory": [
-        "Multipolaridade descreve distribuição de capacidades e influência entre vários centros de poder internacional. A posição relativa varia conforme dimensões militares, econômicas, tecnológicas e diplomáticas."
+        "Multipolaridade descreve distribuição de capacidades e influência entre vários centros de poder internacional. A posição relativa varia conforme dimensões militares, econômicas, tecnológicas e diplomáticas.",
+        "A noção de polaridade analisa a distribuição de capacidades e influência entre centros de poder no sistema internacional. Modelos unipolares, bipolares e multipolares são simplificações analíticas, cuja aplicação depende dos critérios e do período considerados. Um ator pode possuir elevada capacidade econômica e menor influência em determinada dimensão militar ou diplomática. Organizações regionais, alianças e atores não estatais também participam das relações internacionais. A existência de vários centros relevantes não implica equilíbrio perfeito nem ausência de cooperação."
       ],
       "worked": [
-        "Um país pode exercer grande influência comercial sem possuir capacidade militar equivalente à de outras potências."
+        "Um país pode exercer grande influência comercial sem possuir capacidade militar equivalente à de outras potências.",
+        "Imagine quatro atores fictícios. Um concentra grande capacidade industrial, outro possui tecnologias essenciais, um terceiro dispõe de recursos energéticos importantes e o quarto exerce papel destacado em negociações regionais. A distribuição de influência depende do tema analisado, e não existe uma classificação única derivada de apenas um indicador. Se os atores formam uma coalizão para negociar determinado acordo, essa cooperação não elimina todas as divergências entre eles. Para construir uma análise, explicite dimensões, fontes de informação e intervalo temporal. Compare produção econômica, capacidades tecnológicas e vínculos diplomáticos sem confundir participação quantitativa com poder absoluto. O exercício demonstra que multipolaridade é uma interpretação de relações de poder e que o sistema internacional pode apresentar configurações diferentes conforme a dimensão observada."
       ],
       "warnings": [
         "Multipolaridade não significa igualdade de poder entre Estados."
@@ -2942,10 +2978,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Geopolítica ambiental": {
       "theory": [
-        "Geopolítica ambiental analisa disputas e cooperação relacionadas a recursos, riscos ambientais e responsabilidades transfronteiriças. Interesses nacionais, justiça climática e financiamento influenciam negociações."
+        "Geopolítica ambiental analisa disputas e cooperação relacionadas a recursos, riscos ambientais e responsabilidades transfronteiriças. Interesses nacionais, justiça climática e financiamento influenciam negociações.",
+        "Problemas ambientais atravessam fronteiras por circulação atmosférica, rios, oceanos e cadeias produtivas. Estados e outros agentes podem negociar responsabilidades, financiamento, padrões de produção e medidas de proteção. Interesses econômicos, exposição a riscos, capacidades institucionais e contribuições históricas influenciam posições. A análise distingue causas físicas, impactos territoriais e decisões políticas. Cooperação pode ser dificultada quando benefícios e custos são distribuídos de forma desigual, embora instituições e acordos possam facilitar coordenação."
       ],
       "worked": [
-        "Bacias internacionais exigem coordenação entre países para lidar com usos concorrentes da água."
+        "Bacias internacionais exigem coordenação entre países para lidar com usos concorrentes da água.",
+        "Imagine uma bacia transfronteiriça fictícia em que obras a montante alteram a distribuição sazonal de vazões. Comunidades a jusante dependem de água para abastecimento e atividades produtivas. Para investigar efeitos, compare séries de vazão, precipitação, operação das estruturas e usos locais, evitando atribuir toda mudança a um único agente sem evidência. Um acordo pode prever compartilhamento de dados e procedimentos de consulta, respeitando as competências envolvidas. Em questões climáticas globais, países podem apresentar diferentes capacidades de financiar ações de mitigação e adaptação. A avaliação deve distinguir emissões, vulnerabilidade e recursos disponíveis. O exercício mostra como problemas ambientais produzem simultaneamente necessidades de cooperação e divergências sobre distribuição de responsabilidades, sem pressupor que conflitos sejam inevitáveis."
       ],
       "warnings": [
         "Problemas ambientais não respeitam fronteiras, mas políticas e impactos são territorialmente desiguais."
