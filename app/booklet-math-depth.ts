@@ -1171,6 +1171,118 @@ export const mathDepthSupplement: Record<string, Record<string, Pick<DeepChapter
       "worked": [
         "Para 3x²−7x+2=0, procure coeficientes 3 e 1 e constantes cujo produto seja 2. Escolhendo −1 e −2, temos (3x−1)(x−2). Os produtos cruzados fornecem −6x−x=−7x. Igualando os fatores a zero, encontramos x=1/3 e x=2. Substituindo x=2 na equação original, obtemos 12−14+2=0. Outro exemplo é 2x²−7x+3=(2x−1)(x−3), com raízes 1/2 e 3. Não descarte o coeficiente do fator linear: em 3x−1=0, a solução é 1/3, não 1. Para verificar a fatoração antes de resolver, reconstrua a expressão original pela distributividade. Se a igualdade não estiver igualada a zero, primeiro transfira os termos para um mesmo membro."
       ]
+    },
+    "Conceitos e fundamentos": {
+      "theory": [
+        "O grau dois significa que a maior potência da variável com coeficiente não nulo é x². A função quadrática pode apresentar um termo linear e uma constante, mas estes não são obrigatórios. Sua taxa de variação entre entradas igualmente espaçadas não é constante: a diferença entre as saídas muda regularmente. O gráfico possui simetria em relação a uma reta vertical. Encontrar os zeros, o vértice e a interseção vertical permite descrever a forma geral da parábola sem calcular uma tabela extensa."
+      ],
+      "worked": [
+        "Para f(x)=x²−16, os zeros são 4 e −4, pois ambos possuem quadrado igual a 16. O vértice é (0,−16), e o gráfico tem concavidade para cima. A tabela para x=−5,−4,0,4,5 fornece 9,0,−16,0,9. A igualdade das saídas em posições opostas demonstra a simetria desse exemplo. Se a entrada representa uma medida física não negativa, apenas a raiz 4 pode ser admissível. O domínio de uma aplicação precisa ser analisado separadamente do domínio natural da expressão polinomial."
+      ]
+    },
+    "Concavidade e coeficiente a": {
+      "theory": [
+        "O sinal de a determina a orientação da abertura da parábola, pois podemos escrever a função na forma a(x−h)²+k. O quadrado é sempre não negativo; multiplicado por a positivo, acrescenta valores a k. Quando a é negativo, subtrai valores de k. Consequentemente, o vértice é um mínimo no primeiro caso e máximo no segundo. O módulo de a controla a rapidez com que as saídas se afastam do valor do vértice, considerando a mesma escala nos eixos. O termo constante não determina a concavidade."
+      ],
+      "worked": [
+        "Em f(x)=2x²−3x+1, a=2, portanto a abertura é para cima. Em g(x)=−2x²−3x+1, a abertura é para baixo. Compare ainda h(x)=x² e j(x)=3x²: ambas possuem vértice na origem, mas em x=2 as saídas são 4 e 12. Para o mesmo deslocamento horizontal, j afasta-se mais do vértice. Uma parábola com a positivo não precisa estar totalmente acima do eixo horizontal; por exemplo, x²−4 assume valores negativos entre −2 e 2."
+      ]
+    },
+    "Discriminante e raízes": {
+      "theory": [
+        "O discriminante Δ permite decidir quantas soluções reais existem antes de aplicar a fórmula resolutiva. Ele aparece dentro da raiz quadrada em x=(−b±√Δ)/(2a). Se for positivo, os dois sinais geram valores distintos; se for zero, ambos produzem o mesmo valor; se for negativo, a raiz não é real. Identifique os coeficientes com seus sinais e lembre que a não pode ser zero. O discriminante também permite verificar se uma fatoração em dois fatores lineares reais é possível."
+      ],
+      "worked": [
+        "Em x²−4x+4=0, temos a=1, b=−4 e c=4. Assim Δ=16−16=0 e a raiz dupla é 2. Em x²−5x+6=0, Δ=25−24=1, fornecendo as raízes 2 e 3. Em x²+4x+5=0, Δ=16−20=−4, portanto não há raízes reais. Para 2x²+3x−2=0, Δ=9+16=25: o termo −4ac é positivo porque c é negativo. As raízes são 1/2 e −2. A substituição de cada valor na igualdade original confirma o cálculo."
+      ]
+    },
+    "Vértice da parábola": {
+      "theory": [
+        "O vértice pode ser determinado por completamento de quadrados. A expressão ax²+bx+c equivale a a(x+b/(2a))²+c−b²/(4a). Assim a abscissa do vértice é −b/(2a), e sua ordenada é o valor calculado nessa entrada. A ordenada não deve ser confundida com o termo constante c, que corresponde à saída em zero. Quando a função possui duas raízes reais distintas, a abscissa do vértice é a média delas. Essa simetria fornece uma conferência independente do cálculo."
+      ],
+      "worked": [
+        "Para f(x)=x²−6x+5, encontramos xᵥ=3 e f(3)=9−18+5=−4. O vértice é (3,−4), e a função pode ser escrita (x−3)²−4. As raízes são 1 e 5, cuja média é 3. Os pontos em x=2 e x=4 possuem saída −3, pois estão igualmente distantes do eixo de simetria. Como a é positivo, −4 é o mínimo no domínio real. Se o domínio estiver restrito a x≥4, o vértice não pertence a ele e o menor valor admissível será f(4)=−3."
+      ]
+    },
+    "Raízes por fatoração": {
+      "theory": [
+        "Para uma função quadrática, os zeros são as entradas em que a expressão se anula. Se pudermos escrever a expressão como produto de dois fatores lineares, a propriedade do produto nulo transforma uma equação quadrática em duas equações mais simples. Para x²+bx+c, procure dois números cuja soma seja b e cujo produto seja c. Os sinais das raízes são opostos aos sinais das constantes dos fatores mônicos. Se não for possível reconhecer fatores facilmente, a fórmula quadrática continua sendo um método geral para raízes reais. Não se deve igualar fatores a zero quando o produto está igualado a outro valor sem antes reorganizar a equação."
+      ],
+      "worked": [
+        "Em x²−5x+6=0, os números −2 e −3 somam −5 e multiplicam 6. Logo (x−2)(x−3)=0, fornecendo x=2 ou x=3. A expansão do produto recupera os três termos da expressão original. Para x²+x−12=0, os números 4 e −3 satisfazem as condições e obtemos (x+4)(x−3)=0, com raízes −4 e 3. Em x²−6x+9=0, temos (x−3)²=0 e uma raiz real distinta, de multiplicidade dois. Substituir cada solução na equação inicial confirma que nenhum fator foi interpretado com sinal incorreto."
+      ]
+    },
+    "Valor máximo": {
+      "theory": [
+        "Quando a é negativo, a parábola abre para baixo e o vértice representa a maior saída possível no domínio real. A abscissa do vértice informa a entrada que produz esse máximo, enquanto a ordenada informa o valor máximo propriamente dito. Essas duas quantidades têm funções diferentes e podem possuir unidades diferentes em aplicações. Para obter o máximo, calcule primeiro xᵥ=−b/(2a) e depois substitua esse valor na função. Em um domínio fechado que não contém o vértice, compare os valores nas extremidades. Se a variável representa uma contagem, pode ser necessário avaliar os inteiros mais próximos do vértice."
+      ],
+      "worked": [
+        "Para f(x)=−x²+6x, temos a=−1 e b=6. Assim xᵥ=3 e f(3)=−9+18=9, o valor máximo. A expressão também pode ser escrita 9−(x−3)², que nunca supera 9 porque o quadrado é não negativo. As raízes são 0 e 6, igualmente distantes da posição 3. Se o domínio estiver limitado ao intervalo [0,2], o valor máximo admissível será f(2)=8. Em um problema de lucro, a abscissa pode representar quantidade produzida e a ordenada pode representar reais; informar apenas o número 3 não responderia a uma pergunta sobre o lucro máximo."
+      ]
+    },
+    "Coeficientes da função quadrática": {
+      "theory": [
+        "Identificar corretamente os coeficientes significa escrever a expressão em ordem de grau e observar o sinal de cada parcela. Em ax²+bx+c, a determina a concavidade e deve ser diferente de zero. O termo b influencia a posição horizontal do vértice por meio da razão −b/(2a). O termo c corresponde à saída na entrada zero e pode ser positivo, negativo ou nulo. Quando uma parcela não aparece, seu coeficiente é zero. Uma mudança em b pode modificar simultaneamente a posição do vértice e a quantidade de raízes reais; portanto cada coeficiente deve ser interpretado em conjunto com os demais."
+      ],
+      "worked": [
+        "Em f(x)=−3x²+7, identificamos a=−3, b=0 e c=7. A abertura é para baixo, o eixo de simetria é x=0 e o intercepto vertical é (0,7). Em g(x)=2x²−5x, a=2, b=−5 e c=0; a abertura é para cima e a origem é uma raiz. Para h(x)=4−x+3x², reorganize como 3x²−x+4: a=3, b=−1 e c=4. Essa reorganização evita tomar a primeira constante escrita como coeficiente quadrático. Se a valer zero, a expressão se reduz a uma função afim ou constante, e não se aplica a fórmula do vértice quadrático."
+      ]
+    },
+    "Valor numérico de uma função quadrática": {
+      "theory": [
+        "Calcular f(k) exige substituir a entrada k em todas as ocorrências da variável, preservando a estrutura da expressão. Quando a entrada é negativa, utilize parênteses antes de elevar ao quadrado. A potência de uma base negativa com expoente dois é positiva, mas o coeficiente que multiplica essa potência pode ser negativo. Depois de calcular as potências, efetue os produtos e somente então reúna as parcelas. Avaliar uma função não equivale a resolver uma equação: na avaliação, a entrada já é conhecida, enquanto na resolução buscamos entradas que produzem uma saída especificada."
+      ],
+      "worked": [
+        "Para f(x)=x²+2x, temos f(2)=4+4=8. Para f(−2), substitua com parênteses: (−2)²+2(−2)=4−4=0. Em g(x)=−2x²+3x−1, obtenha g(−3)=−2·9−9−1=−28. O sinal externo ao quadrado deve ser preservado. Para calcular f(a+1), substituímos x por a+1 em todos os termos: (a+1)²+2(a+1)=a²+4a+3. Esse resultado ainda depende de a e pode ser usado em transformações posteriores. Conferir valores simples como zero permite identificar o termo constante e detectar erros de cópia antes de prosseguir."
+      ]
+    },
+    "Fórmula resolutiva de Bhaskara": {
+      "theory": [
+        "A fórmula resolutiva de uma equação de segundo grau pode ser obtida por completamento de quadrados. Comece organizando todos os termos no mesmo membro, de modo que ax²+bx+c=0, com a diferente de zero. Calcule Δ=b²−4ac e avalie seu sinal. Se Δ for não negativo, substitua os coeficientes na expressão x=(−b±√Δ)/(2a), lembrando que o denominador divide todo o numerador. Os sinais positivo e negativo da raiz correspondem às duas possibilidades da fórmula, que coincidem quando Δ=0. Não omita coeficientes ausentes: se não houver termo linear, b=0."
+      ],
+      "worked": [
+        "Em x²−6x+8=0, a=1, b=−6 e c=8. O discriminante é 36−32=4. Assim x=(6±2)/2, fornecendo as raízes 4 e 2. Verifique 16−24+8=0 e 4−12+8=0. Para 2x²+x−3=0, Δ=1+24=25 e x=(−1±5)/4; as raízes são 1 e −3/2. É possível conferir pela soma das raízes, que vale −b/a, e pelo produto, que vale c/a. No segundo exemplo, a soma é −1/2 e o produto é −3/2. Essas verificações ajudam a localizar erros de sinais ou de divisão."
+      ]
+    },
+    "Discriminante e interseções com eixo x": {
+      "theory": [
+        "Uma interseção com o eixo horizontal ocorre quando a ordenada é zero. Por isso, os zeros de uma função quadrática correspondem aos pontos em que a parábola encontra esse eixo. Com discriminante positivo, existem dois pontos distintos. Com discriminante zero, existe um único ponto, situado no vértice, e a parábola é tangente ao eixo. Com discriminante negativo, não ocorre interseção real. A concavidade indica para qual lado a parábola abre e, em ausência de raízes, determina se todos os valores da função são positivos ou negativos. O eixo vertical possui outra interpretação: sua interseção ocorre em x=0."
+      ],
+      "worked": [
+        "A função f(x)=x²−4x+4=(x−2)² toca o eixo x no ponto (2,0), sem atravessá-lo. Já g(x)=x²−4 cruza o eixo nos pontos (−2,0) e (2,0). A função h(x)=x²+1 possui discriminante negativo e permanece acima do eixo horizontal. Em j(x)=−x²−1, também não há zeros, mas toda a parábola permanece abaixo do eixo. A quantidade de interseções não depende da escala usada para desenhar o gráfico. Se o domínio estiver restrito a apenas parte dos reais, uma raiz calculada fora desse intervalo não aparecerá no gráfico correspondente."
+      ]
+    },
+    "Máximo e mínimo": {
+      "theory": [
+        "A natureza do extremo de uma quadrática depende do sinal do coeficiente principal. Para a positivo, o vértice é mínimo global; para a negativo, é máximo global. No domínio real completo, uma função com concavidade para cima não possui máximo finito, e uma função com concavidade para baixo não possui mínimo finito. Em um intervalo fechado, entretanto, ambas possuem maior e menor valor, determinados pela comparação do vértice admissível com as extremidades. Em problemas de otimização, a variável de decisão precisa ser definida antes de aplicar a fórmula, e o resultado deve ser interpretado com a unidade da grandeza."
+      ],
+      "worked": [
+        "Para f(x)=−x²+6x, o vértice ocorre em x=3 e a saída máxima é 9. Já g(x)=x²−6x+10 possui vértice em x=3 e saída mínima 1. No intervalo [0,2], a primeira função é crescente e tem máximo 8 e mínimo 0. A segunda é decrescente nesse intervalo e apresenta mínimo g(2)=2 e máximo g(0)=10. Em uma aplicação de produção, se a quantidade permitida for inteira, avalie os valores inteiros admissíveis próximos do vértice quando ele não for inteiro. Isso impede recomendar uma quantidade fracionária impossível apenas porque a fórmula fornece um extremo contínuo."
+      ]
+    },
+    "Eixo de simetria": {
+      "theory": [
+        "A simetria da parábola significa que duas entradas igualmente distantes da abscissa do vértice produzem a mesma saída. Escrevendo a função como a(x−h)²+k, as entradas h−d e h+d resultam ambas em ad²+k. O eixo de simetria é a reta vertical x=h, com h=−b/(2a). Essa reta não é o próprio gráfico da função, mas uma referência geométrica que divide a parábola em duas partes espelhadas. Quando existem duas raízes reais distintas, sua média fornece h. A simetria também ajuda a construir gráficos a partir de poucos valores calculados."
+      ],
+      "worked": [
+        "Em f(x)=x²−8x+1, o eixo é x=4. Completando o quadrado, obtemos (x−4)²−15. Assim f(3)=f(5)=−14, e f(2)=f(6)=−11. O vértice é (4,−15). Para g(x)=−2x²+12x−10, o eixo é x=3, e as saídas em x=2 e x=4 coincidem. Se conhecemos um ponto (1,5) sobre uma parábola cujo eixo é x=4, seu ponto simétrico possui abscissa 7 e a mesma ordenada 5. O cálculo utiliza a igualdade das distâncias horizontais, e não a troca das duas coordenadas do ponto."
+      ]
+    },
+    "Sinal da função quadrática": {
+      "theory": [
+        "O estudo do sinal determina onde a saída da função é positiva, negativa ou nula. Quando existem duas raízes reais distintas, a reta numérica fica dividida em três regiões. Para a positivo, a função é positiva nas regiões exteriores e negativa entre as raízes. Para a negativo, a distribuição é invertida. Se há uma raiz dupla, o sinal não muda ao atravessá-la, pois a expressão contém um fator quadrado. Se não existem raízes reais, o sinal permanece constante e acompanha o sinal do coeficiente principal. Em inequações não estritas, as raízes podem pertencer à solução."
+      ],
+      "worked": [
+        "Considere f(x)=(x−2)(x−6). Para x=0, os dois fatores são negativos e o produto é 12, positivo. Para x=4, o produto é 2·(−2)=−4, negativo. Para x=7, é 5, positivo. Logo f(x)<0 exatamente em (2,6), enquanto f(x)≤0 em [2,6]. Em g(x)=−(x−2)², todos os valores são não positivos e o único zero é 2. Já h(x)=x²+1 é positiva para qualquer real. É útil combinar a localização dos zeros com a concavidade, em vez de presumir que toda função quadrática muda de sinal ao cruzar uma raiz."
+      ]
+    },
+    "Problemas de área com parábolas": {
+      "theory": [
+        "Uma área retangular pode ser modelada por uma quadrática quando a soma das dimensões é fixa. Se o perímetro é P, a soma da largura e do comprimento é P/2. Escolhendo x como largura, o comprimento será P/2−x, e a área será x(P/2−x). O coeficiente quadrático é negativo, portanto o máximo ocorre no vértice. O domínio deve garantir dimensões positivas; valores fora desse intervalo não representam retângulos físicos. As unidades de entrada são de comprimento, enquanto a saída é expressa em unidades quadradas. Essa construção explica a origem da função, em vez de apenas fornecer uma fórmula pronta."
+      ],
+      "worked": [
+        "Para perímetro 20, a soma das dimensões é 10. Logo A(x)=x(10−x)=−x²+10x, com 0<x<10. O vértice ocorre em x=5, produzindo área máxima 25 unidades quadradas. A outra dimensão também é 5, formando um quadrado. Para largura 3, o comprimento é 7 e a área vale 21; para largura 4, a área vale 24. A expressão 25−(x−5)² comprova que nenhuma dimensão admissível produz área superior a 25. Se uma restrição adicional exigir largura até 4, o máximo passará a 24, mostrando que a otimização depende de todas as condições do problema."
+      ]
     }
   },
   "Funções exponenciais e logarítmicas": {
