@@ -13736,6 +13736,278 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
         "Uma câmera convencional precisa de imagem real sobre o sensor."
       ]
     }
+  },
+  "Eletricidade": {
+    "Carga e corrente elétrica": {
+      "theory": [
+        "Carga elétrica é uma propriedade da matéria, medida em coulombs. Em sistemas isolados, a carga total se conserva. A carga elementar tem módulo e≈1,602×10⁻¹⁹ C.",
+        "Corrente elétrica média é a carga líquida que atravessa uma seção por unidade de tempo: I=ΔQ/Δt. O sentido convencional é o do movimento de cargas positivas."
+      ],
+      "worked": [
+        "Se 12 C atravessam uma seção em 4 s, I=12/4=3 A. Em 10 s, mantendo-se essa corrente, passam 30 C."
+      ],
+      "warnings": [
+        "Não confunda carga elétrica, medida em C, com corrente, medida em A."
+      ],
+      "check": [
+        "Uma corrente de 0,5 A durante 8 s transporta carga líquida de 4 C."
+      ]
+    },
+    "Tensão elétrica": {
+      "theory": [
+        "A diferença de potencial elétrico representa a variação de energia potencial elétrica por unidade de carga: ΔV=ΔEp/q. Um volt equivale a um joule por coulomb.",
+        "Em circuitos, uma fonte estabelece diferença de potencial entre terminais; a corrente depende também das propriedades do caminho condutor."
+      ],
+      "worked": [
+        "Uma carga positiva de 2 C atravessa uma queda de potencial de 6 V. Sua energia potencial diminui 12 J, que podem ser transferidos a outras formas."
+      ],
+      "warnings": [
+        "Tensão não é quantidade de corrente armazenada."
+      ],
+      "check": [
+        "Uma diferença de potencial de 12 V corresponde a 12 J por coulomb."
+      ]
+    },
+    "Resistência e lei de Ohm": {
+      "theory": [
+        "A resistência de um componente em determinado ponto de operação é R=U/I. Para resistor ôhmico sob condições físicas constantes, a relação U=RI é linear.",
+        "Em um fio homogêneo de seção uniforme, R=ρL/A; a resistividade ρ depende do material e da temperatura."
+      ],
+      "worked": [
+        "Um resistor ôhmico de 15 Ω ligado a 9 V conduz I=9/15=0,6 A e dissipa P=9×0,6=5,4 W."
+      ],
+      "warnings": [
+        "Nem todo componente apresenta resistência constante para diferentes tensões."
+      ],
+      "check": [
+        "Em resistor ôhmico, dobrar U mantendo R constante dobra I."
+      ]
+    },
+    "Potência elétrica": {
+      "theory": [
+        "A potência elétrica instantânea transferida a um componente é P=UI, adotando a convenção passiva de sinais. Em corrente contínua constante, E=PΔt.",
+        "Para resistores ôhmicos, P=I²R=U²/R. A expressão adequada depende das grandezas fornecidas e da condição de operação."
+      ],
+      "worked": [
+        "Um resistor de 24 Ω sob 12 V conduz 0,5 A e dissipa P=12×0,5=6 W. Em 60 s, converte 360 J em energia térmica."
+      ],
+      "warnings": [
+        "Não confunda watt, unidade de potência, com watt-hora, unidade de energia."
+      ],
+      "check": [
+        "Um aparelho de 100 W usado por 2 h consome 200 Wh."
+      ]
+    },
+    "Carga elétrica": {
+      "theory": [
+        "Prótons possuem carga positiva e elétrons, negativa, com módulos iguais à carga elementar. Um corpo neutro tem carga líquida zero, embora contenha partículas carregadas.",
+        "Em processos usuais de eletrização, o desequilíbrio entre prótons e elétrons determina a carga líquida. A carga é quantizada em múltiplos de e para corpos comuns."
+      ],
+      "worked": [
+        "Um corpo recebe 5×10¹² elétrons: Q=−5×10¹²×1,602×10⁻¹⁹≈−8,01×10⁻⁷ C."
+      ],
+      "warnings": [
+        "Receber elétrons torna a carga líquida mais negativa, não mais positiva."
+      ],
+      "check": [
+        "Perder elétrons pode tornar um corpo inicialmente neutro positivo."
+      ]
+    },
+    "Eletrização por atrito": {
+      "theory": [
+        "O contato e a separação entre materiais distintos podem transferir cargas, dependendo das propriedades das superfícies. O atrito favorece contatos repetidos.",
+        "Em um par inicialmente neutro e isolado, a carga líquida total permanece zero: os corpos adquirem cargas de sinais opostos quando ocorre transferência líquida entre eles."
+      ],
+      "worked": [
+        "Se um corpo isolado adquire −3 μC por transferência de elétrons a partir de outro inicialmente neutro, o segundo adquire +3 μC."
+      ],
+      "warnings": [
+        "O atrito não cria carga elétrica líquida em um sistema isolado."
+      ],
+      "check": [
+        "Dois corpos isolados inicialmente neutros, após eletrização mútua, têm soma de cargas igual a zero."
+      ]
+    },
+    "Condutores e isolantes": {
+      "theory": [
+        "Condutores possuem portadores de carga capazes de se mover com relativa facilidade; isolantes apresentam baixa condutividade nas condições consideradas.",
+        "Em equilíbrio eletrostático, o campo no interior do material de um condutor ideal é nulo. Isolantes podem sofrer polarização mesmo sem transporte macroscópico de carga."
+      ],
+      "worked": [
+        "Um objeto metálico neutro próximo de uma carga externa pode redistribuir elétrons e adquirir regiões com sinais opostos, sem alterar sua carga total."
+      ],
+      "warnings": [
+        "Um isolante não é necessariamente incapaz de acumular carga."
+      ],
+      "check": [
+        "Cobre é condutor; vidro seco é usualmente isolante."
+      ]
+    },
+    "Corrente elétrica": {
+      "theory": [
+        "A corrente corresponde ao fluxo líquido de carga através de uma seção: I=dQ/dt. Em metais, os portadores móveis predominantes são elétrons.",
+        "Corrente contínua mantém o sentido do fluxo convencional; corrente alternada pode inverter periodicamente esse sentido. A corrente não é consumida ao atravessar um resistor em regime estacionário."
+      ],
+      "worked": [
+        "Uma corrente constante de 2 A atravessa um condutor durante 30 s: Q=2×30=60 C."
+      ],
+      "warnings": [
+        "O sentido convencional em metais é oposto ao deslocamento médio dos elétrons."
+      ],
+      "check": [
+        "Em circuito série estacionário, a corrente é a mesma em todos os componentes."
+      ]
+    },
+    "Resistência elétrica": {
+      "theory": [
+        "A resistência caracteriza a oposição ao fluxo de corrente em um ponto de operação. Para condutor homogêneo de seção constante, R=ρL/A.",
+        "Maior comprimento aumenta R; maior seção transversal reduz R, mantendo material e temperatura. A temperatura pode alterar a resistividade."
+      ],
+      "worked": [
+        "Um fio de 10 Ω é substituído por outro do mesmo material e seção com o dobro do comprimento. A nova resistência é 20 Ω, nas mesmas condições."
+      ],
+      "warnings": [
+        "Não trate resistividade e resistência como sinônimos: suas unidades são Ω·m e Ω, respectivamente."
+      ],
+      "check": [
+        "Dobrar a área da seção de um fio homogêneo reduz a resistência à metade."
+      ]
+    },
+    "Lei de Ohm": {
+      "theory": [
+        "Em resistor ôhmico mantido a condições físicas constantes, U e I são proporcionais: U=RI. O gráfico U por I é uma reta cuja inclinação vale R.",
+        "Uma análise de circuito deve respeitar os limites de potência e condições de funcionamento do componente; dispositivos não ôhmicos podem apresentar curva não linear."
+      ],
+      "worked": [
+        "Com U=18 V e R=30 Ω, I=18/30=0,6 A. A potência dissipada é UI=10,8 W."
+      ],
+      "warnings": [
+        "Um diodo não deve ser tratado como resistor de resistência constante em toda a curva."
+      ],
+      "check": [
+        "Para R=12 Ω e I=0,25 A, U=3 V."
+      ]
+    },
+    "Associação em série": {
+      "theory": [
+        "Resistores em série são percorridos pela mesma corrente, desde que não existam ramificações entre eles. A resistência equivalente é Req=R₁+R₂+…",
+        "A tensão total é a soma das quedas individuais. Em resistores ôhmicos, as quedas são proporcionais às respectivas resistências."
+      ],
+      "worked": [
+        "Resistores de 4 Ω e 8 Ω em série sob 12 V têm Req=12 Ω e I=1 A. As quedas são 4 V e 8 V."
+      ],
+      "warnings": [
+        "Não divida igualmente a tensão entre resistores de valores diferentes."
+      ],
+      "check": [
+        "Três resistores de 10 Ω em série totalizam 30 Ω."
+      ]
+    },
+    "Associação em paralelo": {
+      "theory": [
+        "Componentes em paralelo compartilham os mesmos dois nós e, portanto, a mesma diferença de potencial. Para resistores positivos, 1/Req=Σ(1/Ri).",
+        "A corrente total é a soma das correntes dos ramos, segundo a conservação de carga. Para dois resistores, Req=R₁R₂/(R₁+R₂)."
+      ],
+      "worked": [
+        "Resistores de 6 Ω e 3 Ω em paralelo sob 12 V conduzem 2 A e 4 A. A corrente total é 6 A e Req=2 Ω."
+      ],
+      "warnings": [
+        "Não some diretamente resistências de ramos em paralelo."
+      ],
+      "check": [
+        "Dois resistores de 8 Ω em paralelo têm Req=4 Ω."
+      ]
+    },
+    "Energia elétrica consumida": {
+      "theory": [
+        "Energia elétrica transferida por aparelho de potência constante é E=PΔt. Em instalações, usa-se frequentemente kWh; 1 kWh=3,6×10⁶ J.",
+        "Para estimar custo variável de consumo, multiplique a energia em kWh pela tarifa efetiva considerada, distinguindo encargos e cobranças fixas quando pertinentes."
+      ],
+      "worked": [
+        "Um aparelho de 1500 W opera 20 min por dia durante 30 dias. E=1,5×(20/60)×30=15 kWh. A R$ 0,90/kWh, o custo variável ilustrativo é R$ 13,50."
+      ],
+      "warnings": [
+        "Não multiplique potência em watts por horas e interprete diretamente o resultado como kWh."
+      ],
+      "check": [
+        "Um equipamento de 500 W por 4 h consome 2 kWh."
+      ]
+    },
+    "Circuito aberto e fechado": {
+      "theory": [
+        "Um circuito fechado fornece caminho contínuo para a corrente em um modelo elétrico simples; um circuito aberto interrompe esse caminho.",
+        "Uma abertura pode apresentar diferença de potencial mesmo quando a corrente estacionária pelo ramo é nula. A presença de tensão não deve ser confundida com ausência de risco."
+      ],
+      "worked": [
+        "Em circuito ideal de 12 V com resistor de 6 Ω e interruptor em série, fechado o interruptor resulta em 2 A; aberto, a corrente estacionária é zero."
+      ],
+      "warnings": [
+        "Corrente nula em um ramo aberto não prova que seus terminais estão desenergizados."
+      ],
+      "check": [
+        "Um interruptor aberto em série interrompe a corrente do circuito ideal."
+      ]
+    },
+    "Curto-circuito": {
+      "theory": [
+        "Curto-circuito é uma conexão de impedância muito baixa entre pontos com diferença de potencial, frequentemente desviando o caminho normal da carga.",
+        "A corrente de falta depende da impedância da fonte e do circuito. Correntes elevadas podem produzir aquecimento, arcos e danos; dispositivos de proteção são dimensionados para interromper falhas."
+      ],
+      "worked": [
+        "Em um modelo hipotético de fonte de 12 V com resistência interna de 0,5 Ω, um curto ideal externo produziria corrente de 12/0,5=24 A. A fonte real pode limitar a corrente."
+      ],
+      "warnings": [
+        "Não provoque curtos para testar circuitos ou proteções. O cálculo é apenas um modelo didático."
+      ],
+      "check": [
+        "Reduzir a impedância total de um caminho alimentado por tensão constante tende a elevar a corrente."
+      ]
+    },
+    "Fusíveis e disjuntores": {
+      "theory": [
+        "Fusíveis interrompem o circuito por fusão de elemento calibrado quando submetidos a condições de sobrecorrente previstas. Disjuntores possuem mecanismos de disparo, frequentemente térmicos e magnéticos.",
+        "A proteção deve ser compatível com condutores, corrente de projeto, capacidade de interrupção e características da instalação. Dispositivos diferenciais têm funções adicionais distintas da proteção usual contra sobrecorrente."
+      ],
+      "worked": [
+        "Em um exemplo conceitual, uma sobrecarga sustentada pode provocar disparo térmico de um disjuntor adequado, enquanto uma corrente de curto elevada pode acionar seu mecanismo magnético."
+      ],
+      "warnings": [
+        "Nunca substitua uma proteção por ligação direta nem aumente sua corrente nominal sem dimensionamento profissional."
+      ],
+      "check": [
+        "Um fusível comum que atuou precisa ser substituído pelo tipo correto após identificação da causa."
+      ]
+    },
+    "Campo magnético": {
+      "theory": [
+        "O campo magnético B é uma grandeza vetorial medida em teslas. Correntes elétricas e materiais magnetizados podem produzir campos magnéticos.",
+        "Uma carga em movimento sofre força magnética F=q(v×B), com módulo |q|vB senθ. A força magnética sobre carga pontual é perpendicular à velocidade."
+      ],
+      "worked": [
+        "Uma carga de módulo 2 μC move-se a 1000 m/s perpendicularmente a B=0,5 T. O módulo da força é 2×10⁻⁶×1000×0,5=10⁻³ N."
+      ],
+      "warnings": [
+        "Uma carga em repouso não sofre força magnética pelo termo q(v×B)."
+      ],
+      "check": [
+        "Quando a velocidade é paralela ao campo magnético, a força magnética é nula."
+      ]
+    },
+    "Indução eletromagnética": {
+      "theory": [
+        "O fluxo magnético através de superfície plana em campo uniforme é Φ=BA cosθ, com θ entre B e a normal da superfície.",
+        "A lei de Faraday–Lenz estabelece ε=−N dΦ/dt para uma bobina de N espiras; o sinal indica oposição à variação do fluxo que produz a indução."
+      ],
+      "worked": [
+        "Uma bobina de 100 espiras sofre variação de fluxo por espira de 0,002 Wb em 0,1 s. O módulo médio da força eletromotriz induzida é 100×0,002/0,1=2 V."
+      ],
+      "warnings": [
+        "Campo magnético constante e fluxo constante não produzem força eletromotriz de indução nesse modelo."
+      ],
+      "check": [
+        "Duplicar a taxa de variação do fluxo duplica o módulo da força eletromotriz induzida."
+      ]
+    }
   }
 };
 function norm(s:string){return s.toLocaleLowerCase("pt-BR").normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim();}
