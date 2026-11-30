@@ -10403,6 +10403,178 @@ const portugueseEditorial:Record<string,Record<string,DeepChapter>>={
         "Analise 'Li Camões enquanto o vento cantava'. Resposta: metonímia em li Camões e personificação em o vento cantava."
       ]
     }
+  },
+  "Coesão e coerência": {
+    "Coesão e coerência: diferenças": {
+      "theory": [
+        "A coesão corresponde aos mecanismos linguísticos que estabelecem ligações entre segmentos do texto, como pronomes, conectivos e retomadas lexicais.",
+        "A coerência diz respeito à construção de sentido global, considerando a compatibilidade das informações, a situação comunicativa e os conhecimentos mobilizados pelo leitor.",
+        "Um texto pode apresentar conectivos adequados formalmente e ainda conter contradições. A revisão deve avaliar tanto as ligações locais quanto a unidade temática e lógica."
+      ],
+      "worked": [
+        "Ana comprou um livro. Ela começou a leitura: coesão referencial.",
+        "Chovia intensamente; por isso, o passeio foi cancelado: relação causal coerente."
+      ],
+      "warnings": [
+        "Não confunda presença de conectivos com garantia de coerência."
+      ],
+      "check": [
+        "Analise 'Estava sem dinheiro; portanto, comprou tudo à vista', sem contexto adicional. Resposta: há ligação formal, mas a conclusão não é sustentada pela premissa."
+      ]
+    },
+    "Referência anafórica": {
+      "theory": [
+        "A anáfora retoma uma informação anteriormente apresentada no texto. Pode ser realizada por pronomes, expressões nominais ou outros mecanismos referenciais.",
+        "A retomada permite manter o referente acessível sem repetir integralmente sua denominação. O leitor precisa identificar um antecedente compatível com a expressão utilizada.",
+        "A concordância e a continuidade temática auxiliam na identificação, mas não eliminam todas as ambiguidades. Quando existem vários antecedentes possíveis, explicitar o referente melhora a clareza."
+      ],
+      "worked": [
+        "Lia comprou um caderno. Ela começou a escrever: ela retoma Lia.",
+        "O relatório chegou. Esse documento será analisado: retomada nominal."
+      ],
+      "warnings": [
+        "Evite pronomes com antecedentes concorrentes quando a interpretação precisa ser inequívoca."
+      ],
+      "check": [
+        "Identifique a retomada em 'Os livros chegaram. Eles serão catalogados'. Resposta: eles retoma os livros."
+      ]
+    },
+    "Referência catafórica": {
+      "theory": [
+        "A catáfora antecipa uma informação que será apresentada posteriormente. O leitor interpreta a expressão inicial plenamente após encontrar o segmento anunciado.",
+        "Pronomes demonstrativos e expressões como o seguinte podem introduzir informações posteriores. A pontuação frequentemente auxilia na delimitação do conteúdo antecipado.",
+        "O mecanismo pode organizar explicações, enumerações e argumentos. A informação anunciada deve aparecer de modo suficientemente claro para completar a referência."
+      ],
+      "worked": [
+        "Só desejo isto: tranquilidade. Isto antecipa tranquilidade.",
+        "O problema era o seguinte: faltavam recursos. A expressão anuncia a explicação."
+      ],
+      "warnings": [
+        "Não confunda antecipação catafórica com retomada de informação anterior."
+      ],
+      "check": [
+        "Identifique a catáfora em 'Lembre-se disto: revise antes de entregar'. Resposta: disto antecipa a recomendação seguinte."
+      ]
+    },
+    "Substituição lexical": {
+      "theory": [
+        "A substituição lexical retoma referentes por palavras ou expressões relacionadas semanticamente, contribuindo para a continuidade textual.",
+        "Sinônimos contextuais, hiperônimos e descrições podem realizar essa função. Um hiperônimo apresenta uma categoria mais abrangente, como animal em relação a cachorro.",
+        "A escolha da expressão deve preservar a identidade do referente e o sentido pertinente. Variações lexicais podem acrescentar avaliações ou alterar o nível de especificidade."
+      ],
+      "worked": [
+        "O cachorro fugiu. O animal foi encontrado: retomada por hiperônimo.",
+        "A pesquisadora apresentou o estudo. A cientista explicou os resultados: retomada descritiva."
+      ],
+      "warnings": [
+        "Não substitua termos técnicos por palavras imprecisas apenas para evitar repetição."
+      ],
+      "check": [
+        "Retome 'bicicleta' por um hiperônimo. Resposta possível: veículo."
+      ]
+    },
+    "Elipse e repetição funcional": {
+      "theory": [
+        "A elipse consiste na omissão de um elemento recuperável pela estrutura ou pelo contexto. A omissão pode evitar redundância sem prejudicar a compreensão.",
+        "A repetição funcional mantém referentes ou conceitos em destaque, especialmente quando a precisão terminológica é importante. Nem toda repetição constitui defeito de estilo.",
+        "A revisão deve equilibrar economia e clareza. Quando a omissão cria dúvida sobre o sujeito, o objeto ou outra informação, a explicitação pode ser preferível."
+      ],
+      "worked": [
+        "Ana estudou física; Pedro, química: elipse de estudou.",
+        "A água é essencial. A água também participa da regulação térmica: repetição temática."
+      ],
+      "warnings": [
+        "Não elimine palavras cuja recuperação pelo leitor seja incerta."
+      ],
+      "check": [
+        "Identifique o termo omitido em 'Lia comprou pão; Rui, leite'. Resposta: comprou."
+      ]
+    },
+    "Conectivos de causa e consequência": {
+      "theory": [
+        "Conectivos causais introduzem motivos ou condições explicativas de acontecimentos. Entre eles estão porque, visto que e uma vez que, conforme o contexto.",
+        "Conectivos consecutivos e conclusivos apresentam efeitos ou conclusões, mas essas relações não são necessariamente equivalentes: um efeito é um acontecimento decorrente de outro; uma conclusão resulta de uma inferência.",
+        "A escolha deve refletir a direção da relação lógica. Verifique qual informação funciona como causa, qual constitui efeito e se há evidência suficiente para estabelecer essa conexão."
+      ],
+      "worked": [
+        "O jogo foi cancelado porque choveu: causa introduzida por porque.",
+        "Choveu tanto que a rua alagou: consequência introduzida por que na construção correlativa."
+      ],
+      "warnings": [
+        "Não apresente simples sucessão temporal como prova de causalidade."
+      ],
+      "check": [
+        "Complete 'O equipamento falhou; ___, o teste foi interrompido'. Resposta possível: por isso."
+      ]
+    },
+    "Conectivos de contraste e concessão": {
+      "theory": [
+        "Conectivos adversativos estabelecem oposição ou quebra de expectativa entre segmentos coordenados. Mas, porém e contudo são exemplos frequentes.",
+        "Conectivos concessivos introduzem uma circunstância que poderia impedir determinado resultado, mas não o impede. Embora e ainda que são exemplos de conjunções concessivas.",
+        "A reformulação entre contraste e concessão pode exigir mudança na estrutura e no modo verbal. Preserve a relação de sentido e a informação enfatizada."
+      ],
+      "worked": [
+        "Estudou muito, mas não passou: contraste.",
+        "Embora estivesse cansada, continuou estudando: concessão."
+      ],
+      "warnings": [
+        "Não substitua embora por mas sem ajustar a estrutura sintática."
+      ],
+      "check": [
+        "Reescreva 'Estava frio, mas saímos' com embora. Resposta: Embora estivesse frio, saímos."
+      ]
+    },
+    "Progressão temática": {
+      "theory": [
+        "A progressão temática organiza a introdução de novas informações em relação ao assunto já estabelecido. Cada segmento deve contribuir para o desenvolvimento do texto.",
+        "Uma estratégia consiste em retomar parte da informação anterior e acrescentar um dado novo. Outra mantém um tema constante enquanto desenvolve aspectos diferentes.",
+        "Parágrafos podem organizar definição, explicação, evidência e conclusão. A ordem deve atender ao objetivo comunicativo e evitar mudanças bruscas de assunto."
+      ],
+      "worked": [
+        "A fotossíntese produz açúcares. Esses açúcares armazenam energia química: retomada seguida de informação nova.",
+        "Um parágrafo sobre transporte público pode desenvolver custo, acessibilidade e impacto ambiental sob um tema comum."
+      ],
+      "warnings": [
+        "Não confunda repetição da mesma ideia com desenvolvimento temático."
+      ],
+      "check": [
+        "Continue 'A leitura amplia o vocabulário' acrescentando informação relacionada. Resposta possível: Esse repertório facilita a compreensão de textos complexos."
+      ]
+    },
+    "Contradições e inferências": {
+      "theory": [
+        "Uma contradição ocorre quando informações incompatíveis são afirmadas sob as mesmas condições relevantes. Diferenças de tempo, perspectiva ou contexto podem explicar aparentes incompatibilidades.",
+        "Inferências são conclusões construídas pelo leitor a partir de informações textuais e conhecimentos pertinentes. Algumas são fortemente sustentadas; outras permanecem apenas possíveis.",
+        "A revisão exige distinguir o que foi afirmado, o que pode ser inferido e o que não possui sustentação suficiente. Essa distinção evita conclusões indevidas."
+      ],
+      "worked": [
+        "A loja estava fechada às oito e aberta às dez: não há contradição, pois os horários diferem.",
+        "O chão estava molhado: pode sugerir chuva, mas não comprova sua ocorrência."
+      ],
+      "warnings": [
+        "Não transforme uma hipótese plausível em certeza textual."
+      ],
+      "check": [
+        "Analise 'Todos entregaram a prova, mas dois alunos não a entregaram', no mesmo grupo e ocasião. Resposta: há contradição."
+      ]
+    },
+    "Revisão de parágrafo": {
+      "theory": [
+        "A revisão de um parágrafo começa pela identificação de sua ideia central e da função de cada frase. Informações secundárias devem desenvolver ou sustentar o tema.",
+        "Examine retomadas referenciais, conectivos, progressão e compatibilidade lógica. Corrija ambiguidades e elimine informações redundantes que não cumpram função relevante.",
+        "Por fim, revise pontuação e concordância sem perder a unidade de sentido. Compare a versão inicial e a final para verificar se as alterações preservaram a intenção comunicativa."
+      ],
+      "worked": [
+        "A biblioteca ampliou o acervo. Os novos livros atendem a diferentes disciplinas: continuidade temática.",
+        "O transporte atrasou; por isso, a reunião começou mais tarde: relação explicitada."
+      ],
+      "warnings": [
+        "Não acrescente conectivos artificialmente quando a relação entre ideias não está estabelecida."
+      ],
+      "check": [
+        "Revise 'Ana entregou o trabalho. O trabalho estava completo. Ana recebeu a nota'. Resposta possível: Ana entregou o trabalho completo e recebeu a nota."
+      ]
+    }
   }
 };
 function norm(s:string){return s.toLocaleLowerCase("pt-BR").normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim();}
