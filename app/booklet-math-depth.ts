@@ -1262,5 +1262,111 @@ export const mathDepthSupplement: Record<string, Record<string, Pick<DeepChapter
         "Um produto de R$ 80 com desconto de 25% passa a custar R$ 60. O preço inicial pode ser recuperado por 60/0,75=80; acrescentar 25% aos R$ 60 resultaria em apenas R$ 75. Em descontos sucessivos de 20% e 10%, um produto de R$ 200 passa a 200·0,80·0,90=144 reais. A economia total é R$ 56, equivalente a 28%, não 30%. Antes de comparar ofertas, confirme se frete, taxas ou condições de pagamento alteram o preço final."
       ]
     }
+  },
+  "Potenciação e radiciação": {
+    "Conceitos e fundamentos": {
+      "theory": [
+        "Potenciação representa a multiplicação reiterada de fatores iguais. A radiciação, em contraste, recupera uma base que produz um radicando ao ser elevada a determinado índice. A inversão depende das restrições do domínio. Para índice par, duas bases reais opostas podem produzir a mesma potência; por isso a raiz principal escolhe o resultado não negativo. Para índice ímpar, a raiz real conserva o sinal do radicando. Expoentes fracionários permitem combinar raízes e potências, especialmente quando a base é positiva. A interpretação geométrica ajuda a diferenciar medidas lineares de áreas e volumes."
+      ],
+      "worked": [
+        "Um quadrado com área 81 cm² possui lado √81=9 cm, pois um comprimento não pode ser negativo. A equação abstrata x²=81, porém, tem soluções 9 e −9. Um cubo de volume 64 cm³ possui aresta ∛64=4 cm. Para calcular 64^(2/3), obtenha a raiz cúbica 4 e depois eleve ao quadrado, resultando em 16. Já ∛(−64)=−4, resultado válido nos reais. Em √(−64), não existe resultado real. Observe que o índice, o sinal e o domínio determinam quais transformações são admissíveis, não apenas a aparência do símbolo."
+      ]
+    },
+    "Produto de potências": {
+      "theory": [
+        "Ao multiplicar potências de mesma base, a propriedade de somar expoentes decorre da contagem dos fatores. Para expoentes naturais, a²·a³ possui cinco fatores iguais a a. Para expoentes inteiros negativos, a regra continua válida quando a base não é zero, pois fatores no denominador podem ser cancelados. Bases diferentes não autorizam somar expoentes diretamente. É possível reescrevê-las em uma base comum quando são potências compatíveis ou reunir o produto de duas bases quando seus expoentes são iguais. A distinção entre produto e adição é decisiva."
+      ],
+      "worked": [
+        "Em 3²·3³, temos 9·27=243=3⁵. Em 4²·2³, substitua 4 por 2² e obtenha 2⁴·2³=2⁷=128. Já 5²·7² pode ser escrito (5·7)²=1225, porque ambos os expoentes são dois. Compare com 3²+3³=36, que não equivale a 3⁵. Em x⁴·x⁻², com x≠0, a forma reduzida é x²; a condição original deve permanecer, mesmo que x² isoladamente aceite zero. Identificar a operação e as condições de existência evita manipulações incorretas."
+      ]
+    },
+    "Raiz e potência": {
+      "theory": [
+        "O quadrado de um número real não revela seu sinal, porque x²=(−x)². A raiz quadrada principal de x² é |x|, e somente coincide com x quando x é não negativo. Essa distinção é particularmente relevante em simplificações algébricas, nas quais uma variável pode assumir valores positivos ou negativos. Para índices ímpares, a função potência é estritamente crescente em todos os reais, de modo que a raiz recupera a base original. Em aplicações geométricas, a exigência de comprimentos não negativos também determina a interpretação do resultado."
+      ],
+      "worked": [
+        "Para x=−7, temos x²=49 e √49=7=|x|. Em √(25x²), extraímos 5|x|, portanto x=−2 produz 10, não −10. Já ∛((−7)³)=−7. Em √((x−3)²), a forma correta é |x−3|, equivalente a x−3 quando x≥3 e a 3−x quando x<3. Para x=1, obtemos 2; para x=5, também 2. A expressão mede a distância entre x e 3 na reta numérica. A escolha de um único sinal sem analisar a condição pode eliminar soluções de uma equação."
+      ]
+    },
+    "Expoente negativo": {
+      "theory": [
+        "O expoente negativo indica o inverso multiplicativo da potência de expoente positivo. A base precisa ser diferente de zero porque o cálculo envolve divisão por uma potência dessa base. Uma base negativa pode gerar resultado positivo ou negativo, dependendo da paridade do expoente inteiro. Em frações, inverter a base e trocar o sinal do expoente permite simplificar o cálculo. A posição dos parênteses é importante: o sinal negativo no expoente não tem a mesma função que um sinal colocado antes da base."
+      ],
+      "worked": [
+        "Para 5⁻², obtemos 1/5²=1/25. Em (−2)⁻³, calculamos 1/(−8)=−1/8, enquanto (−2)⁻²=1/4. Para (3/4)⁻², invertemos a fração e obtemos (4/3)²=16/9. Já 0⁻² não é definido porque exigiria dividir por zero. Em uma expressão como 2³·2⁻⁵, somar os expoentes fornece 2⁻²=1/4, resultado confirmado por 8/32. Esse exemplo mostra que a propriedade continua coerente quando há expoentes de sinais diferentes. Para conferir o resultado de 5⁻², multiplique 1/25 por 25 e observe que o produto é exatamente um. O teste identifica erros de reciprocidade antes de prosseguir."
+      ]
+    },
+    "Simplificação de radicais": {
+      "theory": [
+        "Simplificar um radical significa extrair fatores que sejam potências perfeitas do índice. Na raiz quadrada de um inteiro positivo, procure o maior quadrado perfeito que divide o radicando, ou utilize sua decomposição em fatores primos. Cada par de fatores iguais pode sair da raiz como um único fator. Os restantes permanecem dentro do radical. A expressão simplificada conserva o valor exato e facilita operações posteriores, ao contrário de um arredondamento decimal. Se houver uma variável elevada ao quadrado, seu módulo deve ser considerado."
+      ],
+      "worked": [
+        "Para √50, escreva 50=25·2 e obtenha 5√2. Para √180, utilize 180=36·5 e obtenha 6√5. Começando por 180=4·45, teremos 2√45, mas ainda será possível simplificar √45=3√5, chegando ao mesmo resultado. Para √(36x²), a resposta é 6|x| quando x é real. Não escreva √(25+4) como 5+2: √29 não é igual a 7. A extração de fatores depende de uma decomposição por produto, não por soma. Para verificar 6√5, eleve ao quadrado e confirme 36·5=180."
+      ]
+    },
+    "Potências com expoente zero": {
+      "theory": [
+        "A regra do expoente zero mantém a coerência das propriedades de potências para bases não nulas. Se dividirmos aᵏ por aᵏ, o resultado será um, pois numerador e denominador são iguais e diferentes de zero. Pela regra do quociente, a mesma expressão é a⁰. Assim o valor de a⁰ precisa ser um. O expoente zero não significa multiplicar a base por zero; representa a extensão consistente da operação de potência. O caso de base zero exige atenção separada."
+      ],
+      "worked": [
+        "Calculamos 12⁰=1, (−8)⁰=1 e (3/7)⁰=1. Na expressão 4³/4³, obtemos 64/64=1 e também 4⁰=1. Se a expressão for (x−2)⁰, a regra fornece um para x diferente de 2; em x=2 surge 0⁰, que não é tratado como valor universal neste material. Em −3⁰, a potência é aplicada a 3 antes do sinal externo, produzindo −1; já (−3)⁰=1. Os parênteses alteram qual expressão constitui a base. A justificativa pelo quociente não se aplica quando o denominador vale zero."
+      ]
+    },
+    "Produto de potências da mesma base": {
+      "theory": [
+        "Para utilizar o produto de potências, verifique primeiro se as bases são realmente idênticas. Bases escritas de maneiras diferentes podem ser convertidas para uma base comum quando possuem estrutura compatível. Por exemplo, quatro e oito podem ser escritos como potências de dois. Depois dessa conversão, reúna os fatores somando os expoentes. A operação é particularmente útil para simplificar expressões algébricas com uma mesma variável, mas bases não nulas são necessárias quando aparecem expoentes negativos. Não aplique a regra diretamente a potências que estão sendo somadas."
+      ],
+      "worked": [
+        "Em 3²·3³, conservamos a base 3 e obtemos 3⁵=243. Em 8²·4³, escrevemos (2³)²·(2²)³=2⁶·2⁶=2¹²=4096. Para x²·x⁵, a forma reduzida é x⁷. Em x⁴·x⁻², com x diferente de zero, a forma reduzida é x², mas a restrição x≠0 permanece na expressão original. Para 2³·5², não há uma transformação imediata por soma de expoentes: o produto vale 200. O reconhecimento da base comum é uma condição da propriedade. Verifique a equivalência por substituição numérica quando a expressão contiver variáveis."
+      ]
+    },
+    "Quociente de potências": {
+      "theory": [
+        "A divisão de potências de mesma base não nula é uma forma abreviada de cancelar fatores comuns. Se o numerador possui mais fatores do que o denominador, resta uma potência com expoente positivo; se possui menos, resta uma potência no denominador, equivalente a expoente negativo. Se as quantidades são iguais, o resultado é um. A regra não pode ser usada com denominador igual a zero. Ao simplificar uma expressão algébrica, preserve as restrições de existência da expressão original. A simplificação não deve ampliar indevidamente seu domínio."
+      ],
+      "worked": [
+        "Para 2⁷/2³, cancele três dos sete fatores, restando 2⁴=16. Em 3²/3⁵, o resultado é 3⁻³=1/27. Para x⁶/x², com x diferente de zero, a forma reduzida é x⁴. Mesmo que x⁴ esteja definido em x=0, a fração original não está. Em 4³/2², primeiro reescreva 4³ como 2⁶; depois calcule 2⁶/2²=2⁴=16. Dividir os expoentes não descreve a quantidade de fatores cancelados. Para conferir, multiplique o resultado pelo denominador original e recupere o numerador."
+      ]
+    },
+    "Potência de potência": {
+      "theory": [
+        "Elevar uma potência a outra potência significa repetir o produto inteiro representado pela potência interna. Para expoentes naturais m e n, cada um dos n grupos possui m fatores iguais, produzindo m·n fatores ao todo. A propriedade se estende aos expoentes inteiros nas condições apropriadas de existência. É diferente do produto de duas potências, em que os expoentes são somados. Parênteses identificam o alcance de cada expoente, especialmente quando a base é negativa ou contém uma operação entre termos."
+      ],
+      "worked": [
+        "Em (2³)², há dois grupos de três fatores dois, totalizando seis fatores. Portanto o valor é 2⁶=64. Compare 2³·2²=2⁵=32: nessa expressão há um grupo de três e outro de dois fatores. Para (x⁴)³, obtemos x¹². Já (x²+1)³ não pode ser reduzido para x⁶+1, pois a base é uma soma. Em ((−2)²)³, a potência interna é 4 e a externa produz 64, igual a (−2)⁶. Identificar a estrutura evita confundir as propriedades. Quando os expoentes são negativos, confira se a base original permite todas as divisões envolvidas."
+      ]
+    },
+    "Expoentes negativos": {
+      "theory": [
+        "Uma aplicação importante dos expoentes negativos é representar grandezas que se tornam menores por fatores sucessivos, como escalas decimais. A potência 10⁻ⁿ representa uma unidade dividida por 10ⁿ e facilita escrever números pequenos em notação científica. Para uma base fracionária diferente de zero, o expoente negativo inverte numerador e denominador. A negatividade do expoente indica reciprocidade, não necessariamente uma saída negativa. Quando há operações combinadas, simplifique potências de mesma base antes de converter todos os termos para frações, se isso facilitar o cálculo."
+      ],
+      "worked": [
+        "A potência 5⁻² vale 1/25=0,04. O número 0,0003 pode ser escrito 3·10⁻⁴, porque 10⁻⁴=1/10000. Em (1/2)⁻³, o resultado é 2³=8. Para 10⁻²·10⁵, somamos os expoentes e obtemos 10³=1000; calcular 0,01·100000 confirma o valor. A expressão 10⁰=1 marca a transição entre potências positivas e negativas. No caso de uma base zero, a conversão para recíproco é impossível, pois o denominador seria zero. Uma distância de 0,000002 metro equivale a 2·10⁻⁶ metro, representação útil para conservar a escala sem escrever vários zeros."
+      ]
+    },
+    "Raiz cúbica e índices": {
+      "theory": [
+        "O índice da raiz identifica a potência cuja inversão está sendo procurada. Para índice ímpar, a potência é estritamente crescente em todos os reais e admite uma única raiz real para qualquer radicando. Para índice par, a raiz real principal exige radicando não negativo e fornece um valor não negativo. Essa diferença decorre do comportamento das potências de bases negativas. A raiz cúbica é particularmente útil em problemas de volume, pois recupera uma dimensão linear a partir do volume de um cubo."
+      ],
+      "worked": [
+        "Um cubo com volume 125 cm³ possui aresta ∛125=5 cm, porque 5³=125. A raiz cúbica de −125 é −5, embora esse valor não represente uma aresta física. Para a raiz quarta de 81, encontramos 3, pois 3⁴=81; a raiz quarta principal não é −3. A equação x⁴=81 admite duas soluções reais, mas a operação de raiz principal retorna somente uma. Para ∛(64x³), a forma simplificada é 4x, inclusive quando x é negativo. A presença ou ausência do módulo depende do índice da raiz e do sinal possível da variável."
+      ]
+    },
+    "Operações com radicais semelhantes": {
+      "theory": [
+        "Dois radicais são semelhantes quando apresentam o mesmo índice e radicando após a simplificação. Nesse caso, a distributividade permite reunir seus coeficientes, assim como fazemos com termos algébricos semelhantes. Antes de decidir que dois radicais não podem ser combinados, extraia fatores perfeitos de cada radicando. Radicais com índices diferentes não são automaticamente semelhantes, mesmo quando apresentam o mesmo número dentro do símbolo. A soma de raízes não é, em geral, a raiz da soma, porque a radiciação não é uma operação linear."
+      ],
+      "worked": [
+        "Em 4√2−√2, o segundo termo possui coeficiente implícito um, portanto o resultado é 3√2. Para √32+√8, simplifique para 4√2+2√2=6√2. Em 2√12−√27, obtemos 4√3−3√3=√3. Já √2+√3 não pode ser convertido em √5: aproximadamente 1,414+1,732=3,146, enquanto √5≈2,236. Para raízes cúbicas semelhantes, o raciocínio é análogo: 2∛5+3∛5=5∛5. A parte radical permanece intacta quando reunimos os coeficientes. Se a expressão contém √18−3√2, a simplificação produz zero, pois os termos são exatamente opostos. A verificação conserva os valores exatos dos radicais."
+      ]
+    },
+    "Racionalização simples": {
+      "theory": [
+        "Racionalizar um denominador consiste em transformar a fração em outra equivalente cujo denominador não contém radical. Para uma raiz quadrada isolada de radicando positivo, multiplicar numerador e denominador pela mesma raiz produz um quadrado no denominador. Essa transformação multiplica a fração por um, preservando seu valor. Para denominadores que são somas ou diferenças envolvendo radicais, pode ser útil multiplicar pelo conjugado, aproveitando a diferença de quadrados. O fator utilizado não pode ser zero, e as restrições da expressão original devem permanecer válidas."
+      ],
+      "worked": [
+        "Para 1/√3, multiplique ambos os termos por √3 e obtenha √3/3. Em 2/√5, o resultado é 2√5/5. Para 1/(√5+2), utilize o conjugado √5−2: o denominador torna-se 5−4=1 e a fração equivale a √5−2. Uma verificação consiste em multiplicar (√5+2)(√5−2), que resulta em um. Se o denominador original contém uma variável, não esqueça as condições de existência. Racionalizar altera a forma de escrita, não o valor da expressão. Essa técnica não obriga a converter o resultado exato em aproximação decimal."
+      ]
+    }
   }
 };
