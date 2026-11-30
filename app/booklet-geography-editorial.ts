@@ -976,10 +976,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
   "Geografia do Brasil": {
     "Território brasileiro": {
       "theory": [
-        "O território brasileiro foi constituído historicamente por colonização, ocupação, disputas, tratados e organização estatal, envolvendo povos indígenas e diferentes agentes sociais. Sua extensão abrange ambientes e redes muito diversos."
+        "O território brasileiro foi constituído historicamente por colonização, ocupação, disputas, tratados e organização estatal, envolvendo povos indígenas e diferentes agentes sociais. Sua extensão abrange ambientes e redes muito diversos.",
+        "A formação territorial brasileira envolve processos históricos de ocupação, conflitos, deslocamentos populacionais, definição de fronteiras e construção de instituições. Antes da colonização europeia, diferentes povos indígenas já ocupavam e organizavam esses espaços. A expansão colonial e posterior consolidação estatal ocorreram por mecanismos diversos, incluindo atividades econômicas, expedições, negociações e imposições. Fronteiras políticas delimitam jurisdições, mas redes de circulação, bacias hidrográficas e territórios culturais podem atravessar esses limites. A extensão territorial não implica distribuição uniforme de população ou infraestrutura."
       ],
       "worked": [
-        "A expansão colonial para o interior ultrapassou limites inicialmente previstos em tratados ibéricos."
+        "A expansão colonial para o interior ultrapassou limites inicialmente previstos em tratados ibéricos.",
+        "Compare dois mapas hipotéticos, um com fronteiras administrativas e outro com distribuição de rodovias, rios navegáveis e centros urbanos. O primeiro informa delimitação política; o segundo evidencia conexões e diferenças de acessibilidade. Um município de grande área pode possuir população concentrada em poucos núcleos, enquanto outro de pequena extensão pode integrar uma rede metropolitana densa. Para investigar a formação de uma região específica, combine documentos históricos, mapas e perspectivas dos grupos envolvidos, sem interpretar ocupação colonial como início da presença humana. A integração contemporânea do território depende de redes técnicas e decisões econômicas e políticas. O exemplo distingue extensão, ocupação e integração e mostra por que compreender o território exige analisar simultaneamente relações de poder e condições ambientais."
       ],
       "warnings": [
         "Não interprete a formação territorial como ocupação de espaços vazios."
@@ -990,10 +992,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Regiões do IBGE": {
       "theory": [
-        "O IBGE organiza o território em cinco Grandes Regiões: Norte, Nordeste, Centro-Oeste, Sudeste e Sul. Essa divisão agrupa unidades da federação para fins estatísticos e de planejamento."
+        "O IBGE organiza o território em cinco Grandes Regiões: Norte, Nordeste, Centro-Oeste, Sudeste e Sul. Essa divisão agrupa unidades da federação para fins estatísticos e de planejamento.",
+        "As cinco Grandes Regiões do IBGE agrupam unidades da federação e permitem organizar informações estatísticas em uma escala intermediária entre estados e país. A regionalização político-administrativa respeita limites estaduais, mas não corresponde necessariamente a fronteiras climáticas, biológicas ou econômicas. Cada região apresenta diferenças internas, que podem ser examinadas em recortes mais detalhados. A escolha de uma divisão regional deve considerar o indicador analisado e a finalidade do estudo. Uma média regional não representa automaticamente todos os municípios."
       ],
       "worked": [
-        "O estado da Bahia pertence ao Nordeste; Goiás integra o Centro-Oeste."
+        "O estado da Bahia pertence ao Nordeste; Goiás integra o Centro-Oeste.",
+        "Imagine uma comparação fictícia de acesso à água entre duas regiões. A primeira possui cobertura média de 85% e a segunda de 70%, mas dentro da primeira existem municípios com valores inferiores aos de muitos municípios da segunda. A média permite identificar diferença agregada, sem estabelecer ordenação idêntica em todas as escalas. Para calcular a cobertura conjunta de dois estados com populações distintas, some o número de pessoas atendidas e divida pelo total de pessoas, em vez de calcular automaticamente a média simples dos percentuais. Se o estudo tratar de ecossistemas, a divisão por biomas pode ser mais apropriada. Se tratar de estatísticas administrativas, as Grandes Regiões oferecem uma referência útil. O exercício esclarece o caráter analítico da regionalização e evita confundir limites institucionais com homogeneidade natural ou social."
       ],
       "warnings": [
         "As Grandes Regiões não são idênticas aos complexos geoeconômicos."
@@ -1004,10 +1008,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Região Norte": {
       "theory": [
-        "A Região Norte abriga grande parte do bioma Amazônia, redes fluviais extensas e atividades urbanas, industriais, extrativas e agropecuárias. A acessibilidade e a ocupação são heterogêneas."
+        "A Região Norte abriga grande parte do bioma Amazônia, redes fluviais extensas e atividades urbanas, industriais, extrativas e agropecuárias. A acessibilidade e a ocupação são heterogêneas.",
+        "A Região Norte apresenta extensa rede de rios, diferentes formações vegetais, centros urbanos e atividades econômicas diversificadas. Distâncias e condições de transporte influenciam a organização territorial, e em certos locais os deslocamentos fluviais possuem papel relevante. A presença de grandes áreas florestais não significa ausência de cidades ou de complexidade econômica. Atividades extrativas, industriais, agropecuárias e de serviços relacionam-se de modos distintos com mercados e infraestrutura. Povos indígenas e comunidades tradicionais possuem trajetórias, conhecimentos e formas de relação com o território que não devem ser tratados como homogêneos."
       ],
       "worked": [
-        "Manaus concentra atividades industriais, enquanto muitos municípios dependem intensamente da navegação."
+        "Manaus concentra atividades industriais, enquanto muitos municípios dependem intensamente da navegação.",
+        "Imagine uma comunidade fictícia cuja conexão com um centro regional depende principalmente do transporte fluvial. Na estação de águas mais baixas, determinadas rotas podem exigir alterações, dependendo das condições do rio e das embarcações. A disponibilidade de serviços não é medida adequadamente apenas pela distância em linha reta: duração, frequência e custo do deslocamento também importam. Um mapa de rodovias pode subestimar relações importantes se não representar fluxos pelos rios. Para avaliar acessibilidade, combine rede de transportes, distribuição de localidades e características sazonais. Em um estudo ambiental, diferencie áreas de vegetação conservada, territórios ocupados e usos produtivos, reconhecendo os diferentes agentes envolvidos. A interpretação regional precisa superar a ideia de que toda a Região Norte constitui uma paisagem única ou um espaço sem urbanização."
       ],
       "warnings": [
         "Não identifique a Região Norte apenas com floresta ou população rural."
@@ -1018,10 +1024,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Região Nordeste": {
       "theory": [
-        "O Nordeste apresenta contrastes ambientais entre áreas litorâneas, agrestes, sertões e outras paisagens, além de centros urbanos e atividades industriais, agrícolas e de serviços."
+        "O Nordeste apresenta contrastes ambientais entre áreas litorâneas, agrestes, sertões e outras paisagens, além de centros urbanos e atividades industriais, agrícolas e de serviços.",
+        "O Nordeste reúne paisagens costeiras, áreas de clima semiárido, zonas de transição, vales fluviais e outros ambientes. A irregularidade de chuva em parte do interior interfere na disponibilidade hídrica, mas não caracteriza igualmente toda a região. Redes metropolitanas, turismo, agricultura, indústria e serviços apresentam diferentes distribuições territoriais. Processos históricos de ocupação, trabalho e investimento influenciam desigualdades e centralidades urbanas. A divisão regional não elimina a diversidade de condições ambientais e socioeconômicas."
       ],
       "worked": [
-        "A irrigação no vale do São Francisco sustenta produção agrícola comercial em áreas de clima semiárido."
+        "A irrigação no vale do São Francisco sustenta produção agrícola comercial em áreas de clima semiárido.",
+        "Considere duas localidades hipotéticas, uma litorânea com elevada concentração de serviços e outra interiorana com atividades agrícolas adaptadas à sazonalidade. A comparação deve incluir condições de água, infraestrutura, mercados e características da população, sem presumir que uma seja necessariamente mais desenvolvida em todos os indicadores. Durante um período de precipitação abaixo da média, a vulnerabilidade do abastecimento dependerá de armazenamento, distribuição e demanda. Uma localidade com menor precipitação pode apresentar melhor regularidade de fornecimento se possuir infraestrutura adequada, embora outros fatores também influenciem o resultado. Compare mapas de precipitação e acesso à água para distinguir condições naturais de acesso efetivo. O exemplo mostra que o semiárido não define todo o Nordeste e que a diversidade regional exige análise de múltiplas escalas e processos históricos."
       ],
       "warnings": [
         "Nem todo Nordeste é semiárido, nem toda área semiárida é economicamente idêntica."
@@ -1032,10 +1040,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Região Centro-Oeste": {
       "theory": [
-        "O Centro-Oeste reúne áreas de Cerrado, Pantanal e Amazônia, com importante produção agropecuária, centros urbanos e funções administrativas. A expansão produtiva transforma solos, águas e relações de trabalho."
+        "O Centro-Oeste reúne áreas de Cerrado, Pantanal e Amazônia, com importante produção agropecuária, centros urbanos e funções administrativas. A expansão produtiva transforma solos, águas e relações de trabalho.",
+        "O Centro-Oeste inclui grandes áreas de Cerrado, Pantanal e setores amazônicos, além de cidades e redes de transporte conectadas a outras partes do país. A expansão agropecuária transformou paisagens e relações produtivas, com diferentes formas de propriedade, trabalho e tecnologia. Brasília exerce funções político-administrativas nacionais, enquanto outros centros urbanos desempenham atividades comerciais, industriais e de serviços. A produção agrícola depende de clima, solos, infraestrutura, capital e manejo. Sua presença não elimina a importância das atividades urbanas e da conservação ambiental."
       ],
       "worked": [
-        "Brasília concentra funções político-administrativas, enquanto polos agrícolas articulam cadeias de grãos e logística."
+        "Brasília concentra funções político-administrativas, enquanto polos agrícolas articulam cadeias de grãos e logística.",
+        "Imagine uma cadeia produtiva fictícia na qual grãos são cultivados em municípios do interior, transportados até uma unidade de processamento e depois destinados a outros mercados. O valor gerado e os empregos distribuem-se por diferentes etapas e localidades. Uma melhoria na logística pode reduzir custos de transporte, mas também estimular mudanças de uso do solo, dependendo das decisões produtivas. Em uma bacia que drena áreas agrícolas para uma planície inundável, investigue como manejo do solo e intervenções nos rios podem afetar sedimentos e vazão. Não atribua automaticamente toda alteração hidrológica a uma única atividade. O planejamento deve considerar redes econômicas, características ecológicas e interesses dos grupos envolvidos. A análise demonstra que a região integra processos agrícolas, urbanos, administrativos e ambientais, sem se reduzir a um único setor econômico."
       ],
       "warnings": [
         "A região não se limita ao agronegócio."
@@ -1046,10 +1056,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Região Sudeste": {
       "theory": [
-        "O Sudeste apresenta redes metropolitanas, infraestrutura produtiva, serviços especializados e atividades industriais e agropecuárias diversificadas. Sua concentração econômica tem raízes históricas e não elimina desigualdades internas."
+        "O Sudeste apresenta redes metropolitanas, infraestrutura produtiva, serviços especializados e atividades industriais e agropecuárias diversificadas. Sua concentração econômica tem raízes históricas e não elimina desigualdades internas.",
+        "A concentração histórica de atividades econômicas no Sudeste relaciona-se a processos de urbanização, industrialização, redes de transporte, acumulação de capital e ampliação dos serviços. A região apresenta diferenças entre áreas metropolitanas, cidades médias, espaços rurais, zonas costeiras e áreas montanhosas. Concentração econômica regional não significa distribuição uniforme de renda ou acesso a serviços. A rede urbana conecta localidades com diferentes funções e intensidades de fluxo. Atividades industriais e agropecuárias podem relacionar-se a cadeias que ultrapassam os limites regionais."
       ],
       "worked": [
-        "A cafeicultura e investimentos em ferrovias contribuíram para a formação de redes econômicas paulistas."
+        "A cafeicultura e investimentos em ferrovias contribuíram para a formação de redes econômicas paulistas.",
+        "Imagine uma indústria localizada em uma cidade média que recebe componentes de outras regiões e envia produtos para uma metrópole e mercados externos. Sua localização pode depender de infraestrutura logística, mão de obra, fornecedores e decisões empresariais. Se a indústria se transferir para outra cidade, os efeitos sobre emprego e arrecadação precisarão ser avaliados nos dois territórios. Uma média de renda regional elevada pode coexistir com bairros de baixa renda e dificuldades habitacionais. Para estudar desigualdades, combine indicadores regionais com recortes municipais e intraurbanos. Compare também a distribuição de empregos, moradias e redes de transporte, pois proximidade geográfica não garante acesso. O exemplo explica como centralidade econômica e desigualdade podem coexistir e por que a organização territorial do Sudeste não deve ser interpretada como uniforme."
       ],
       "warnings": [
         "Não trate todos os municípios do Sudeste como igualmente industrializados ou ricos."
@@ -1060,10 +1072,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Região Sul": {
       "theory": [
-        "O Sul reúne paisagens como campos, florestas e planaltos, com redes urbanas, agroindústrias e agricultura diversificada. A ocupação envolve povos indígenas, populações afro-brasileiras e diferentes fluxos migratórios."
+        "O Sul reúne paisagens como campos, florestas e planaltos, com redes urbanas, agroindústrias e agricultura diversificada. A ocupação envolve povos indígenas, populações afro-brasileiras e diferentes fluxos migratórios.",
+        "A Região Sul reúne paisagens campestres, formações florestais, planaltos, áreas costeiras e centros urbanos. Condições climáticas apresentam variações relacionadas a latitude, altitude e circulação atmosférica. Agricultura, pecuária, agroindústria, indústria e serviços compõem redes produtivas diversificadas. A formação histórica envolve povos indígenas, populações afro-brasileiras, diferentes fluxos de imigração e migração interna, entre outros grupos. Identidades regionais são construídas historicamente e não podem ser atribuídas de maneira uniforme a todos os moradores."
       ],
       "worked": [
-        "Cooperativas podem integrar produção agrícola, processamento e comercialização regional."
+        "Cooperativas podem integrar produção agrícola, processamento e comercialização regional.",
+        "Considere duas áreas agrícolas fictícias, uma dedicada à produção integrada com agroindústrias e outra com estabelecimentos que vendem produtos diretamente em mercados locais. As relações com crédito, transporte, tecnologia e comercialização podem diferir, mesmo que ambas estejam na mesma região. Em uma análise ambiental, observe se determinada conversão de vegetação atinge campos naturais ou formações florestais, pois a conservação exige reconhecer ecossistemas distintos. Uma área sem árvores densas não é necessariamente degradada. Ao investigar cidades, compare centralidade dos serviços e redes de deslocamento, sem presumir que todos os municípios possuem as mesmas oportunidades econômicas. O exemplo relaciona diversificação produtiva, paisagens e processos históricos de ocupação. Uma análise cultural deve distinguir práticas de grupos específicos de generalizações sobre toda a população regional."
       ],
       "warnings": [
         "Não reduza sua formação social à imigração europeia."
@@ -1074,10 +1088,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Bacias brasileiras": {
       "theory": [
-        "As redes hidrográficas brasileiras incluem grandes sistemas como Amazônica, Tocantins-Araguaia, São Francisco, Paraná, Paraguai e Uruguai, além de bacias costeiras. Regimes e usos variam conforme clima, relevo e ocupação."
+        "As redes hidrográficas brasileiras incluem grandes sistemas como Amazônica, Tocantins-Araguaia, São Francisco, Paraná, Paraguai e Uruguai, além de bacias costeiras. Regimes e usos variam conforme clima, relevo e ocupação.",
+        "As grandes redes hidrográficas do Brasil apresentam diferentes extensões, regimes de vazão e condições de uso, relacionados a clima, relevo, solos e ocupação. A delimitação de regiões hidrográficas organiza a gestão em recortes que não coincidem necessariamente com estados ou Grandes Regiões. Sistemas fluviais podem fornecer água, sustentar ecossistemas, permitir navegação em determinados trechos e participar da geração de energia. Barragens, captações e alterações de cobertura do solo modificam aspectos de sua dinâmica. A importância de cada uso varia espacialmente."
       ],
       "worked": [
-        "A bacia do São Francisco integra áreas de diferentes estados e sustenta múltiplos usos, como abastecimento e irrigação."
+        "A bacia do São Francisco integra áreas de diferentes estados e sustenta múltiplos usos, como abastecimento e irrigação.",
+        "Imagine uma bacia que atravessa três estados e possui áreas de agricultura a montante, cidades em trechos intermediários e um reservatório a jusante. Uma alteração na vazão ou na carga de sedimentos pode repercutir em diferentes pontos da rede. O gerenciamento restrito a um estado seria insuficiente para compreender todas as relações hidrológicas. Compare um mapa de regiões hidrográficas com outro de limites estaduais e identifique onde os recortes divergem. Depois analise séries sazonais de vazão, evitando pressupor que todos os rios brasileiros possuem o mesmo regime de chuvas. Um curso de grande extensão não é necessariamente navegável em toda a sua trajetória, pois declividades, profundidades e obstáculos interferem. O exercício relaciona a diversidade das bacias brasileiras com a necessidade de planejamento integrado, proteção ambiental e coordenação dos usos da água."
       ],
       "warnings": [
         "Não confunda bacia hidrográfica com a extensão do canal principal."
@@ -1088,10 +1104,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Desigualdades regionais": {
       "theory": [
-        "Desigualdades territoriais resultam da distribuição histórica de investimentos, infraestrutura, renda, serviços e poder político. Indicadores regionais agregados podem ocultar diferenças municipais e intraurbanas."
+        "Desigualdades territoriais resultam da distribuição histórica de investimentos, infraestrutura, renda, serviços e poder político. Indicadores regionais agregados podem ocultar diferenças municipais e intraurbanas.",
+        "Desigualdades regionais envolvem diferenças de renda, infraestrutura, serviços, emprego, condições ambientais e capacidade de participação em decisões. Processos históricos de investimento e ocupação territorial ajudam a explicar sua persistência, mas as relações podem mudar ao longo do tempo. Indicadores como produto regional e renda domiciliar medem dimensões diferentes. Uma região com produção econômica elevada pode apresentar concentração de renda. Comparações devem utilizar períodos, definições e denominadores equivalentes e examinar diferenças internas."
       ],
       "worked": [
-        "Duas regiões com PIB per capita diferente podem apresentar distribuições internas de renda igualmente desiguais."
+        "Duas regiões com PIB per capita diferente podem apresentar distribuições internas de renda igualmente desiguais.",
+        "Considere duas regiões fictícias. A possui produção econômica total de 100 unidades para 10 unidades de população; B possui 60 unidades de produção para 4 de população. A apresenta maior produção absoluta, mas a razão por habitante é 10 em A e 15 em B. Essa razão não informa quanto cada pessoa efetivamente recebe nem como a renda está distribuída. Para analisar condições sociais, acrescente indicadores de renda, acesso à educação, saneamento e transporte, com atenção à distribuição entre municípios. Uma política de investimento pode elevar a produção sem melhorar igualmente os serviços acessíveis a todos os grupos. Investigue mecanismos de geração e distribuição dos benefícios antes de concluir que determinada diferença foi eliminada. O exemplo distingue tamanho econômico, indicador por habitante e desigualdade social, evitando reduzir a comparação territorial a um único ranking."
       ],
       "warnings": [
         "PIB per capita não equivale à renda efetiva de cada habitante."
@@ -1102,10 +1120,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Integração territorial": {
       "theory": [
-        "Integração territorial decorre de redes de transporte, comunicação, energia, comércio e instituições que conectam localidades. Pode ampliar oportunidades e simultaneamente reforçar concentração em determinados nós."
+        "Integração territorial decorre de redes de transporte, comunicação, energia, comércio e instituições que conectam localidades. Pode ampliar oportunidades e simultaneamente reforçar concentração em determinados nós.",
+        "A integração territorial envolve conexões físicas, informacionais, econômicas e institucionais. Rodovias, ferrovias, hidrovias, redes elétricas e telecomunicações permitem fluxos com diferentes características de custo e capacidade. A existência de uma conexão não garante que todos os lugares se beneficiem igualmente. Alguns centros podem concentrar funções logísticas e serviços, enquanto localidades próximas permanecem com baixa acessibilidade. A integração deve considerar manutenção, continuidade das redes, frequência dos serviços e condições de acesso, além de seus efeitos ambientais."
       ],
       "worked": [
-        "Uma ferrovia de carga conecta áreas produtoras a portos, mas seus benefícios locais dependem de acessos e encadeamentos econômicos."
+        "Uma ferrovia de carga conecta áreas produtoras a portos, mas seus benefícios locais dependem de acessos e encadeamentos econômicos.",
+        "Imagine três localidades conectadas por uma nova ferrovia destinada principalmente ao transporte de cargas. O investimento pode reduzir custos de escoamento para produtores que conseguem acessar terminais, mas não necessariamente melhorar os deslocamentos cotidianos de moradores, se não houver serviço de passageiros. Uma rede digital pode ampliar acesso a informações e oportunidades de trabalho, porém sua utilização depende de conexão disponível, custo e habilidades. Para avaliar integração, compare fluxos antes e depois das intervenções, identificando agentes atendidos e áreas que continuam pouco conectadas. Observe também possíveis mudanças de uso do solo e efeitos sobre comunidades atravessadas pela infraestrutura. O exercício mostra por que integração não equivale simplesmente à existência de vias em um mapa: sua efetividade depende das relações que essas redes permitem estabelecer e de como seus benefícios e impactos são distribuídos."
       ],
       "warnings": [
         "Conectar lugares fisicamente não garante integração social equilibrada."
