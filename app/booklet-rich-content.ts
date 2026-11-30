@@ -4613,6 +4613,210 @@ const highSchoolEditorial:Record<string,Record<string,DeepChapter>>={
       "check": [
         "Calcule a projeção horizontal de um segmento de 10 m inclinado a 60°: 5 m."
       ]
+    },
+    "Cosseno de 60 graus": {
+      "theory": [
+        "O cosseno relaciona cateto adjacente e hipotenusa em um triângulo retângulo.",
+        "Ao dividir um triângulo equilátero de lado 2 pela altura, obtém-se um triângulo retângulo com hipotenusa 2 e cateto adjacente ao ângulo de 60° igual a 1.",
+        "Portanto cos 60°=1/2, independentemente da escala do triângulo."
+      ],
+      "worked": [
+        "Hipotenusa 12 e ângulo 60°: adjacente 6.",
+        "Adjacente 4 e ângulo 60°: hipotenusa 8."
+      ],
+      "warnings": [
+        "Não confunda cosseno com seno de 60°."
+      ],
+      "check": [
+        "Hipotenusa 18: adjacente 9."
+      ]
+    },
+    "Seno de 45 graus": {
+      "theory": [
+        "O seno é a razão entre cateto oposto e hipotenusa.",
+        "Em um triângulo retângulo isósceles, os catetos iguais de comprimento a produzem hipotenusa a√2.",
+        "Assim sen 45°=1/√2=√2/2, igual ao cosseno desse ângulo."
+      ],
+      "worked": [
+        "Hipotenusa 10: oposto 5√2.",
+        "Catetos 3: hipotenusa 3√2."
+      ],
+      "warnings": [
+        "Não use 1/2 como seno de 45°."
+      ],
+      "check": [
+        "Hipotenusa 8: oposto 4√2."
+      ]
+    },
+    "Identificação dos catetos": {
+      "theory": [
+        "A hipotenusa é o lado oposto ao ângulo reto e é o maior lado.",
+        "Em relação a um ângulo agudo escolhido, o cateto oposto não toca esse ângulo; o adjacente toca o ângulo e não é a hipotenusa.",
+        "Ao trocar o ângulo agudo de referência, os papéis dos catetos se invertem."
+      ],
+      "worked": [
+        "Em triângulo 3,4,5, a hipotenusa é 5.",
+        "Se o ângulo escolhido é oposto ao lado 3, seu adjacente é 4."
+      ],
+      "warnings": [
+        "Não identifique catetos pela orientação do desenho."
+      ],
+      "check": [
+        "Se o ângulo é oposto ao lado 4, adjacente 3."
+      ]
+    },
+    "Seno no triângulo retângulo": {
+      "theory": [
+        "Para ângulo agudo θ, sen θ=cateto oposto/hipotenusa.",
+        "Triângulos semelhantes preservam essa razão, permitindo determinar lados desconhecidos.",
+        "Isole o comprimento procurado e mantenha as unidades coerentes; o seno de ângulo agudo está entre zero e um."
+      ],
+      "worked": [
+        "Hipotenusa 20 e θ=30°: oposto 10.",
+        "Oposto 6 e hipotenusa 10: sen θ=0,6."
+      ],
+      "warnings": [
+        "Não use o cateto adjacente no numerador."
+      ],
+      "check": [
+        "Hipotenusa 14 e θ=30°: oposto 7."
+      ]
+    },
+    "Cosseno no triângulo retângulo": {
+      "theory": [
+        "Para ângulo agudo θ, cos θ=cateto adjacente/hipotenusa.",
+        "A razão permite calcular projeções horizontais ou verticais conforme o ângulo de referência.",
+        "O cosseno depende do ângulo, não do tamanho do triângulo; use semelhança para justificar a relação."
+      ],
+      "worked": [
+        "Hipotenusa 16 e θ=60°: adjacente 8.",
+        "Adjacente 12 e hipotenusa 13: cos θ=12/13."
+      ],
+      "warnings": [
+        "Não inclua a hipotenusa entre os catetos."
+      ],
+      "check": [
+        "Hipotenusa 24 e θ=60°: adjacente 12."
+      ]
+    },
+    "Tangente no triângulo retângulo": {
+      "theory": [
+        "A tangente de um ângulo agudo é a razão entre cateto oposto e adjacente.",
+        "Também vale tg θ=sen θ/cos θ quando o cosseno não é zero.",
+        "Em problemas de altura e distância horizontal, a tangente permite determinar a altura sem conhecer a hipotenusa."
+      ],
+      "worked": [
+        "Distância 10 e ângulo 45°: altura 10.",
+        "Oposto 6 e adjacente 8: tg θ=3/4."
+      ],
+      "warnings": [
+        "Não divida pela hipotenusa ao calcular tangente."
+      ],
+      "check": [
+        "Distância 12 e ângulo 45°: altura 12."
+      ]
+    },
+    "Graus e radianos": {
+      "theory": [
+        "Uma volta completa corresponde a 360° ou 2π radianos.",
+        "Um radiano é o ângulo central que subtende arco de comprimento igual ao raio.",
+        "Converta graus em radianos multiplicando por π/180; converta radianos em graus multiplicando por 180/π."
+      ],
+      "worked": [
+        "60°=π/3 rad.",
+        "3π/4 rad=135°."
+      ],
+      "warnings": [
+        "Não misture unidades na fórmula do arco s=rθ, que exige radianos."
+      ],
+      "check": [
+        "150°=5π/6 rad."
+      ]
+    },
+    "Sinais por quadrante": {
+      "theory": [
+        "No círculo unitário, cosseno é a coordenada horizontal e seno é a vertical.",
+        "No primeiro quadrante ambos são positivos; no segundo apenas seno; no terceiro ambos negativos; no quarto apenas cosseno.",
+        "A tangente é o quociente seno/cosseno e é positiva quando ambos têm o mesmo sinal."
+      ],
+      "worked": [
+        "sen 120°>0 e cos 120°<0.",
+        "tg 225°>0."
+      ],
+      "warnings": [
+        "Nos eixos, analise zeros e indefinições separadamente."
+      ],
+      "check": [
+        "Em 300°, seno negativo e cosseno positivo."
+      ]
+    },
+    "Relação fundamental": {
+      "theory": [
+        "A identidade sen²θ+cos²θ=1 decorre da equação do círculo unitário.",
+        "Conhecendo uma razão, calcule o módulo da outra pela raiz quadrada e determine o sinal pelo quadrante.",
+        "A identidade vale para todo ângulo real e auxilia na simplificação de expressões trigonométricas."
+      ],
+      "worked": [
+        "sen θ=3/5 no primeiro quadrante: cos θ=4/5.",
+        "cos θ=−1/2 no segundo quadrante: sen θ=√3/2."
+      ],
+      "warnings": [
+        "Não escolha automaticamente a raiz positiva sem verificar o quadrante."
+      ],
+      "check": [
+        "cos θ=3/5 no quarto quadrante: sen θ=−4/5."
+      ]
+    },
+    "Lei dos senos": {
+      "theory": [
+        "Em um triângulo, a/sen A=b/sen B=c/sen C, com cada lado oposto ao ângulo correspondente.",
+        "A relação permite resolver triângulos não retângulos quando há pares de lados e ângulos opostos conhecidos.",
+        "No caso de dois lados e um ângulo não compreendido, pode haver zero, uma ou duas soluções; verifique a soma dos ângulos."
+      ],
+      "worked": [
+        "a=10,A=30°,B=90°: b=20.",
+        "a=6,A=30°,B=60°: b=6√3."
+      ],
+      "warnings": [
+        "Não associe um lado ao ângulo adjacente."
+      ],
+      "check": [
+        "a=8,A=30°,B=90°: b=16."
+      ]
+    },
+    "Lei dos cossenos": {
+      "theory": [
+        "A lei dos cossenos estabelece c²=a²+b²−2ab cos C, onde C é o ângulo entre a e b.",
+        "Ela generaliza Pitágoras, pois cos 90°=0.",
+        "Pode determinar um lado a partir de dois lados e do ângulo compreendido, ou um ângulo a partir dos três lados."
+      ],
+      "worked": [
+        "a=b=5,C=60°: c=5.",
+        "a=3,b=4,C=90°: c=5."
+      ],
+      "warnings": [
+        "Use o ângulo oposto ao lado calculado."
+      ],
+      "check": [
+        "a=b=4,C=120°: c=4√3."
+      ]
+    },
+    "Ângulos de 30, 45 e 60 graus": {
+      "theory": [
+        "Os valores de 30° e 60° podem ser deduzidos dividindo um triângulo equilátero ao meio, formando catetos de comprimentos 1 e √3 e hipotenusa 2.",
+        "Para 45°, um triângulo retângulo isósceles com catetos unitários possui hipotenusa √2. Assim, seno e cosseno valem √2/2 e tangente vale 1.",
+        "Para 30°, seno=1/2, cosseno=√3/2 e tangente=√3/3. Para 60°, seno=√3/2, cosseno=1/2 e tangente=√3."
+      ],
+      "worked": [
+        "Uma rampa de 12 m inclinada a 30° sobe 6 m.",
+        "Uma sombra de 8 m com elevação solar de 45° corresponde a altura de 8 m."
+      ],
+      "warnings": [
+        "Confira se a calculadora está configurada em graus quando o ângulo estiver em graus."
+      ],
+      "check": [
+        "Calcule a projeção horizontal de um segmento de 10 m inclinado a 60°: 5 m."
+      ]
     }
   },
   "Matrizes e determinantes": {
@@ -4668,6 +4872,159 @@ const highSchoolEditorial:Record<string,Record<string,DeepChapter>>={
       ]
     },
     "Determinante de ordem dois": {
+      "theory": [
+        "Para uma matriz quadrada [[a,b],[c,d]], o determinante é ad−bc. O resultado pode ser positivo, negativo ou zero.",
+        "Determinante não nulo indica que a matriz possui inversa e que o sistema linear associado tem solução única para qualquer vetor de termos independentes.",
+        "Geometricamente, o módulo do determinante representa o fator de escala de áreas da transformação linear. Determinante zero indica perda de dimensão."
+      ],
+      "worked": [
+        "det([[3,2],[1,4]])=12−2=10.",
+        "det([[2,4],[1,2]])=4−4=0; a matriz não é invertível."
+      ],
+      "warnings": [
+        "Subtraia o produto da diagonal secundária, não some."
+      ],
+      "check": [
+        "det([[5,2],[3,4]])=20−6=14."
+      ]
+    },
+    "Multiplicação por escalar": {
+      "theory": [
+        "Multiplicar uma matriz por um escalar significa multiplicar cada elemento pelo mesmo número.",
+        "A ordem da matriz permanece inalterada.",
+        "A operação é distributiva em relação à soma de matrizes e de escalares."
+      ],
+      "worked": [
+        "2[[1,−3],[0,4]]=[[2,−6],[0,8]].",
+        "−3[2,−1]=[−6,3]."
+      ],
+      "warnings": [
+        "Não multiplique apenas a diagonal."
+      ],
+      "check": [
+        "3[1,2,−4]=[3,6,−12]."
+      ]
+    },
+    "Determinante nulo": {
+      "theory": [
+        "Uma matriz quadrada com determinante zero é singular e não possui inversa.",
+        "Em ordem dois, linhas proporcionais produzem determinante zero.",
+        "Um sistema quadrado com determinante nulo pode não ter solução ou possuir infinitas soluções; examine a compatibilidade."
+      ],
+      "worked": [
+        "det[[1,2],[2,4]]=0.",
+        "det[[3,0],[0,0]]=0."
+      ],
+      "warnings": [
+        "Determinante zero não implica automaticamente ausência de solução."
+      ],
+      "check": [
+        "det[[2,6],[1,3]]=0."
+      ]
+    },
+    "Matriz identidade": {
+      "theory": [
+        "A matriz identidade Iₙ é quadrada, com uns na diagonal principal e zeros fora dela.",
+        "Ela atua como elemento neutro da multiplicação matricial quando as dimensões são compatíveis.",
+        "Seu determinante é um e sua inversa é ela própria."
+      ],
+      "worked": [
+        "I₂=[[1,0],[0,1]].",
+        "Para A=[[2,3],[4,5]], AI₂=A."
+      ],
+      "warnings": [
+        "Não confunda identidade com matriz de todos os elementos iguais a um."
+      ],
+      "check": [
+        "det I₃=1."
+      ]
+    },
+    "Produto de matrizes": {
+      "theory": [
+        "O produto AB existe quando o número de colunas de A é igual ao número de linhas de B.",
+        "Cada elemento do produto é a soma dos produtos entre elementos da linha de A e da coluna de B.",
+        "O produto de matrizes geralmente não é comutativo; a ordem do resultado depende das dimensões externas."
+      ],
+      "worked": [
+        "[2,3]·[[4],[5]]=23.",
+        "Uma matriz 2×3 multiplicada por 3×4 gera matriz 2×4."
+      ],
+      "warnings": [
+        "Não multiplique elementos de mesma posição como regra geral."
+      ],
+      "check": [
+        "[1,−2]·[[3],[4]]=−5."
+      ]
+    },
+    "Determinante de matriz 3 por 3": {
+      "theory": [
+        "O determinante de ordem três pode ser calculado por expansão de cofatores ou regra de Sarrus.",
+        "Na expansão pela primeira linha, os sinais são alternados +,−,+ e cada elemento multiplica seu menor de ordem dois.",
+        "Matrizes triangulares possuem determinante igual ao produto da diagonal principal."
+      ],
+      "worked": [
+        "det[[2,1,0],[0,3,4],[0,0,5]]=30.",
+        "det[[1,2,0],[0,1,0],[0,0,2]]=2."
+      ],
+      "warnings": [
+        "A regra de Sarrus não se estende diretamente à ordem quatro."
+      ],
+      "check": [
+        "det da diagonal (2,−3,4)=−24."
+      ]
+    },
+    "Matriz inversa 2 por 2": {
+      "theory": [
+        "Uma matriz A de ordem dois possui inversa se det A≠0.",
+        "Para A=[[a,b],[c,d]], A⁻¹=(1/det A)[[d,−b],[−c,a]].",
+        "Verifique o resultado multiplicando A pela inversa e obtendo a identidade."
+      ],
+      "worked": [
+        "A=[[2,0],[0,3]]: inversa [[1/2,0],[0,1/3]].",
+        "A=[[1,2],[0,1]]: inversa [[1,−2],[0,1]]."
+      ],
+      "warnings": [
+        "Não divida cada elemento da matriz original pelo determinante sem ajustar posições e sinais."
+      ],
+      "check": [
+        "Inversa de [[4,0],[0,2]]: [[1/4,0],[0,1/2]]."
+      ]
+    },
+    "Sistemas por matrizes": {
+      "theory": [
+        "Um sistema linear pode ser escrito como AX=B, com A matriz de coeficientes, X vetor de incógnitas e B vetor de constantes.",
+        "Se A é quadrada e invertível, X=A⁻¹B fornece a solução única.",
+        "Quando A é singular ou não quadrada, utilize escalonamento para analisar as soluções."
+      ],
+      "worked": [
+        "2x=6 e 3y=12: A diagonal (2,3), solução (3,4).",
+        "x+y=5 e x−y=1: solução (3,2), confirmada em ambas as linhas."
+      ],
+      "warnings": [
+        "Não aplique inversa a matriz singular."
+      ],
+      "check": [
+        "x+y=7 e x−y=3: x=5,y=2."
+      ]
+    },
+    "Ordem de uma matriz": {
+      "theory": [
+        "O elemento aᵢⱼ ocupa a linha i e a coluna j. Os índices permitem identificar posições independentemente dos valores armazenados.",
+        "Uma matriz linha tem uma linha; uma matriz coluna tem uma coluna. A transposição troca linhas por colunas e transforma uma matriz m×n em n×m.",
+        "Em matrizes quadradas, a diagonal principal reúne elementos com i=j. A diagonal secundária reúne aqueles com i+j=n+1."
+      ],
+      "worked": [
+        "Em [[2,7],[4,9]], a₂₁=4.",
+        "A transposta de [[1,2,3],[4,5,6]] é [[1,4],[2,5],[3,6]]."
+      ],
+      "warnings": [
+        "Não troque os índices de linha e coluna."
+      ],
+      "check": [
+        "Em [[3,8],[6,1]], a₁₂=8."
+      ]
+    },
+    "Determinante de matriz 2 por 2": {
       "theory": [
         "Para uma matriz quadrada [[a,b],[c,d]], o determinante é ad−bc. O resultado pode ser positivo, negativo ou zero.",
         "Determinante não nulo indica que a matriz possui inversa e que o sistema linear associado tem solução única para qualquer vetor de termos independentes.",
