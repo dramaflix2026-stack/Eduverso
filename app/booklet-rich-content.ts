@@ -11263,6 +11263,178 @@ const portugueseEditorial:Record<string,Record<string,DeepChapter>>={
         "Revise 'A internet ajuda. Logo, todos aprendem melhor'. Resposta possível: o acesso à internet pode ampliar recursos de aprendizagem, desde que acompanhado de condições adequadas de uso."
       ]
     }
+  },
+  "Escolas literárias": {
+    "Panorama e contexto histórico": {
+      "theory": [
+        "Escolas literárias são categorias historiográficas que agrupam tendências estéticas e culturais, sem pressupor uniformidade entre autores.",
+        "A periodização relaciona formas literárias a condições de produção, circulação e recepção. As datas convencionais são referências didáticas, não fronteiras absolutas.",
+        "A análise deve combinar contexto histórico e leitura formal, observando gênero, linguagem, voz enunciativa e procedimentos composicionais."
+      ],
+      "worked": [
+        "O soneto aparece em diferentes períodos e não identifica sozinho uma escola.",
+        "A industrialização ajuda a contextualizar temas sociais do século XIX, sem explicar mecanicamente toda obra."
+      ],
+      "warnings": [
+        "Não reduza uma obra a uma lista de características de época."
+      ],
+      "check": [
+        "Por que escolas podem coexistir? Resposta: mudanças estéticas são graduais e autores adotam tendências distintas."
+      ]
+    },
+    "Trovadorismo": {
+      "theory": [
+        "O Trovadorismo galego-português floresceu na Idade Média, com poesia associada à música e à circulação cortesã.",
+        "Cantigas de amor apresentam convencionalmente um eu lírico masculino que manifesta serviço amoroso; cantigas de amigo apresentam voz feminina construída poeticamente.",
+        "Cantigas de escárnio e maldizer desenvolvem sátira, com distinções convencionais relativas à indireção e à explicitação da crítica."
+      ],
+      "worked": [
+        "Uma voz feminina que lamenta a ausência do amado exemplifica a convenção da cantiga de amigo.",
+        "Uma sátira indireta baseada em duplo sentido aproxima-se do escárnio."
+      ],
+      "warnings": [
+        "Não confunda voz lírica feminina com autoria feminina."
+      ],
+      "check": [
+        "Qual gênero apresenta convencionalmente a coita amorosa do trovador? Resposta: cantiga de amor."
+      ]
+    },
+    "Humanismo e Classicismo": {
+      "theory": [
+        "O Humanismo português marca uma transição cultural entre práticas medievais e renascentistas, incluindo a historiografia de Fernão Lopes e o teatro de Gil Vicente.",
+        "O Classicismo valoriza modelos greco-romanos, elaboração formal e reflexão sobre a condição humana, em diálogo com a expansão marítima portuguesa.",
+        "Camões articula tradição clássica, experiência histórica e tensões humanas tanto na épica quanto na lírica. A valorização da razão não elimina conflitos e sentimentos."
+      ],
+      "worked": [
+        "O Auto da Barca do Inferno emprega alegoria e sátira social.",
+        "Os Lusíadas combina narrativa da viagem marítima com elementos mitológicos."
+      ],
+      "warnings": [
+        "Não trate Humanismo e Classicismo como movimentos idênticos."
+      ],
+      "check": [
+        "Identifique a função da mitologia em Os Lusíadas. Resposta: integra modelos épicos clássicos à representação da viagem portuguesa."
+      ]
+    },
+    "Barroco": {
+      "theory": [
+        "O Barroco desenvolve-se em contextos de conflitos religiosos e transformações políticas, explorando tensões entre matéria e espírito, transitoriedade e eternidade.",
+        "Antíteses, paradoxos, metáforas e construções sintáticas elaboradas são recursos frequentes. Cultismo e conceptismo designam tendências de elaboração verbal e argumentativa.",
+        "A leitura deve examinar como esses recursos produzem sentidos específicos, sem supor que toda obra barroca apresente as mesmas características."
+      ],
+      "worked": [
+        "A oposição entre prazer terreno e salvação espiritual exemplifica uma tensão recorrente.",
+        "Nos sermões de Antônio Vieira, a argumentação organiza interpretações e persuade ouvintes."
+      ],
+      "warnings": [
+        "Não classifique qualquer texto com metáforas como barroco."
+      ],
+      "check": [
+        "Qual efeito pode produzir uma antítese entre vida e morte? Resposta: intensificar a reflexão sobre a transitoriedade."
+      ]
+    },
+    "Arcadismo": {
+      "theory": [
+        "O Arcadismo dialoga com ideais iluministas e modelos clássicos, valorizando convencionalmente simplicidade, equilíbrio e paisagem pastoril.",
+        "Expressões como fugere urbem e locus amoenus sintetizam motivos de afastamento da cidade e representação de ambientes agradáveis.",
+        "A idealização pastoril é uma construção literária, não necessariamente descrição fiel da vida rural. No Brasil, o movimento relaciona-se ao contexto colonial setecentista."
+      ],
+      "worked": [
+        "Pastores fictícios podem representar sujeitos letrados em cenário idealizado.",
+        "Marília de Dirceu articula convenções pastoris e experiências afetivas."
+      ],
+      "warnings": [
+        "Não confunda simplicidade estética com ausência de elaboração formal."
+      ],
+      "check": [
+        "O que significa fugere urbem? Resposta: afastar-se da cidade, motivo associado à idealização da vida campestre."
+      ]
+    },
+    "Romantismo": {
+      "theory": [
+        "O Romantismo valoriza frequentemente subjetividade, imaginação, historicidade e liberdade criativa, com manifestações variadas entre países e gêneros.",
+        "No Brasil oitocentista, projetos de identidade nacional aparecem em narrativas indianistas e paisagens idealizadas; outras vertentes exploram interioridade e questões sociais.",
+        "A poesia ultrarromântica e a poesia social apresentam diferenças temáticas importantes. A leitura deve reconhecer também os limites históricos das representações nacionais."
+      ],
+      "worked": [
+        "O indianismo de José de Alencar participa da construção literária da nacionalidade.",
+        "Castro Alves desenvolve poesia de denúncia da escravidão."
+      ],
+      "warnings": [
+        "Não reduza o Romantismo a histórias de amor."
+      ],
+      "check": [
+        "Diferencie indianismo e poesia social romântica. Resposta: o primeiro participa da representação nacional; a segunda pode enfatizar denúncias e conflitos coletivos."
+      ]
+    },
+    "Realismo e Naturalismo": {
+      "theory": [
+        "O Realismo oitocentista problematiza idealizações e examina relações sociais, interesses e contradições humanas.",
+        "O Naturalismo incorpora perspectivas cientificistas da época, frequentemente representando condicionamentos ambientais, sociais e hereditários. Essas concepções históricas não devem ser tomadas como verdades científicas atuais.",
+        "No Brasil, Machado de Assis explora ironia e instabilidade narrativa, enquanto Aluísio Azevedo desenvolve representações naturalistas de ambientes coletivos."
+      ],
+      "worked": [
+        "Memórias Póstumas de Brás Cubas questiona convenções narrativas e valores sociais.",
+        "O Cortiço representa relações coletivas em um espaço urbano marcado por desigualdades."
+      ],
+      "warnings": [
+        "Não confunda narrador realista com observador necessariamente imparcial."
+      ],
+      "check": [
+        "Qual diferença recorrente distingue Naturalismo e Realismo? Resposta: o Naturalismo enfatiza modelos de condicionamento associados ao cientificismo da época."
+      ]
+    },
+    "Parnasianismo e Simbolismo": {
+      "theory": [
+        "O Parnasianismo privilegia frequentemente elaboração formal, precisão descritiva e trabalho com formas poéticas regulares.",
+        "O Simbolismo explora sugestão, musicalidade, imagens sensoriais e dimensões subjetivas ou espirituais, evitando frequentemente a exposição direta.",
+        "Ambas as tendências coexistiram no final do século XIX e desenvolveram formas distintas de elaboração poética. Métrica e sonoridade podem ocorrer em ambas."
+      ],
+      "worked": [
+        "Olavo Bilac exemplifica a elaboração formal parnasiana.",
+        "Cruz e Sousa explora musicalidade e imagens sugestivas na poesia simbolista."
+      ],
+      "warnings": [
+        "Não suponha que rigor métrico seja exclusivo do Parnasianismo."
+      ],
+      "check": [
+        "Qual tendência enfatiza sugestão e musicalidade? Resposta: Simbolismo."
+      ]
+    },
+    "Pré-Modernismo e Modernismo": {
+      "theory": [
+        "O Pré-Modernismo brasileiro é uma categoria de transição que reúne autores heterogêneos, frequentemente atentos a conflitos e desigualdades nacionais.",
+        "O Modernismo intensifica a experimentação formal e a revisão crítica das tradições culturais. A Semana de Arte Moderna de 1922 constitui um marco convencional, não o início absoluto de toda inovação.",
+        "As fases modernistas apresentam projetos diversos, incluindo ruptura estética, romance social e aprofundamento da pesquisa poética. A análise deve respeitar as particularidades de cada autor."
+      ],
+      "worked": [
+        "Os Sertões articula interpretação histórica e representação do conflito de Canudos.",
+        "Macunaíma experimenta linguagem e problematiza representações da identidade brasileira."
+      ],
+      "warnings": [
+        "Não trate todos os pré-modernistas como integrantes de uma escola homogênea."
+      ],
+      "check": [
+        "Qual a importância convencional de 1922? Resposta: a Semana tornou-se marco público da renovação modernista brasileira."
+      ]
+    },
+    "Revisão comparativa de escolas": {
+      "theory": [
+        "A comparação entre escolas deve considerar contexto, concepção de arte, temas, procedimentos formais e relações com tradições anteriores.",
+        "Características recorrentes não são critérios isolados suficientes: uma metáfora, um soneto ou uma paisagem podem ocorrer em diferentes movimentos.",
+        "Em questões de vestibular, relacione marcas concretas do fragmento ao contexto informado e justifique a classificação, reconhecendo possíveis continuidades e rupturas."
+      ],
+      "worked": [
+        "A idealização pastoril árcade distingue-se da exploração romântica da paisagem nacional em seus projetos predominantes.",
+        "A crítica social realista pode reaparecer no Modernismo sob procedimentos narrativos diferentes."
+      ],
+      "warnings": [
+        "Não classifique uma passagem exclusivamente pela data ou por uma palavra isolada."
+      ],
+      "check": [
+        "Compare Parnasianismo e Simbolismo. Resposta: o primeiro privilegia frequentemente precisão formal e descritiva; o segundo, sugestão e musicalidade."
+      ]
+    }
   }
 };
 function norm(s:string){return s.toLocaleLowerCase("pt-BR").normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim();}
