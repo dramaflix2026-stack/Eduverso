@@ -12095,6 +12095,148 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
         "Elevar 3 kg por 2 m com g=10 aumenta U em 60 J."
       ]
     }
+  },
+  "Hidrostática": {
+    "Densidade": {
+      "theory": [
+        "A densidade média ρ=m/V relaciona massa e volume; em materiais homogêneos é uma propriedade intensiva. 1 g/cm³ equivale a 1000 kg/m³."
+      ],
+      "worked": [
+        "Uma amostra de 540 g ocupa 200 cm³: ρ=2,7 g/cm³=2700 kg/m³."
+      ],
+      "warnings": [
+        "Não confunda densidade com peso específico, que vale ρg."
+      ],
+      "check": [
+        "800 kg/m³ equivalem a 0,8 g/cm³."
+      ]
+    },
+    "Pressão": {
+      "theory": [
+        "A pressão média de uma força normal distribuída é p=F/A. Em fluidos estáticos a pressão atua perpendicularmente às superfícies."
+      ],
+      "worked": [
+        "Uma força de 600 N sobre 0,03 m² produz 20 000 Pa; dobrar a área reduz a pressão à metade."
+      ],
+      "warnings": [
+        "Converta cm² para m² multiplicando por 10⁻⁴."
+      ],
+      "check": [
+        "100 N sobre 0,02 m² produzem 5000 Pa."
+      ]
+    },
+    "Pressão hidrostática": {
+      "theory": [
+        "Para fluido homogêneo em repouso e gravidade uniforme, a diferença de pressão entre níveis é Δp=ρgh. Pontos na mesma altura de um líquido conectado têm a mesma pressão."
+      ],
+      "worked": [
+        "Em água, a 5 m de profundidade, com g=10, Δp=1000×10×5=50 kPa."
+      ],
+      "warnings": [
+        "Use profundidade vertical, não o comprimento inclinado do recipiente."
+      ],
+      "check": [
+        "A 3 m em água, Δp=30 kPa."
+      ]
+    },
+    "Pressão absoluta": {
+      "theory": [
+        "A pressão absoluta é medida em relação ao vácuo; a manométrica é medida em relação à pressão ambiente. Em recipiente aberto, pabs=patm+ρgh."
+      ],
+      "worked": [
+        "Com patm=101 kPa e pressão manométrica de 40 kPa, pabs=141 kPa."
+      ],
+      "warnings": [
+        "Não some a pressão atmosférica duas vezes."
+      ],
+      "check": [
+        "Se pabs=150 kPa e patm=100 kPa, a pressão manométrica é 50 kPa."
+      ]
+    },
+    "Princípio de Pascal": {
+      "theory": [
+        "Uma variação de pressão imposta a um fluido confinado em equilíbrio transmite-se integralmente pelo fluido. Isso não elimina diferenças hidrostáticas entre alturas."
+      ],
+      "worked": [
+        "Um acréscimo de 20 kPa sobre um pistão gera acréscimo de força de 200 N em outro pistão de 0,01 m²."
+      ],
+      "warnings": [
+        "O princípio transmite variações de pressão, não forças iguais."
+      ],
+      "check": [
+        "Uma variação de 5 kPa em 0,02 m² produz 100 N adicionais."
+      ]
+    },
+    "Prensa hidráulica": {
+      "theory": [
+        "Em pistões ideais à mesma altura, F₁/A₁=F₂/A₂. A conservação de volume implica A₁d₁=A₂d₂, preservando o trabalho ideal."
+      ],
+      "worked": [
+        "Com áreas de 5 e 100 cm², uma força de 50 N gera 1000 N; deslocar o pistão menor 20 cm eleva o maior 1 cm."
+      ],
+      "warnings": [
+        "Multiplicar força não significa criar energia."
+      ],
+      "check": [
+        "Uma razão de áreas 8 multiplica a força por 8 e divide o deslocamento por 8."
+      ]
+    },
+    "Empuxo de Arquimedes": {
+      "theory": [
+        "O empuxo resulta da diferença de pressão entre as regiões inferiores e superiores do corpo. Sua intensidade é E=ρfluido g Vdeslocado."
+      ],
+      "worked": [
+        "Um corpo totalmente imerso de 0,003 m³ em água recebe 30 N de empuxo; se pesa 50 N, seu peso aparente é 20 N quando sustentado."
+      ],
+      "warnings": [
+        "Use a densidade do fluido e o volume efetivamente deslocado."
+      ],
+      "check": [
+        "Em água, deslocar 0,001 m³ produz 10 N de empuxo."
+      ]
+    },
+    "Flutuação": {
+      "theory": [
+        "Sem outras forças verticais relevantes, um corpo flutuante em equilíbrio tem E=P. Para corpo homogêneo, Vsub/Vtotal=ρcorpo/ρfluido."
+      ],
+      "worked": [
+        "Um bloco de densidade 600 kg/m³ flutua em água com 60% do volume submerso; em fluido de 800 kg/m³, a fração é 75%."
+      ],
+      "warnings": [
+        "A fração submersa é uma razão de volumes, não necessariamente de alturas."
+      ],
+      "check": [
+        "Um bloco de 900 kg/m³ em água fica 90% submerso."
+      ]
+    },
+    "Vasos comunicantes": {
+      "theory": [
+        "Em vasos conectados contendo o mesmo líquido em repouso, superfícies livres sob igual pressão externa atingem a mesma altura. Com líquidos imiscíveis, compare pressões em um nível comum."
+      ],
+      "worked": [
+        "Uma coluna de óleo de 10 cm e densidade 800 kg/m³ equilibra uma coluna de água de 8 cm acima do mesmo nível de referência."
+      ],
+      "warnings": [
+        "Despreze capilaridade apenas quando as dimensões permitirem."
+      ],
+      "check": [
+        "A largura dos vasos não altera o nível de equilíbrio no modelo ideal."
+      ]
+    },
+    "Tensão superficial": {
+      "theory": [
+        "A tensão superficial γ mede energia por área ou força por comprimento e decorre das interações moleculares. A força depende da geometria e da orientação da linha de contato."
+      ],
+      "worked": [
+        "Em uma película de duas interfaces, um fio móvel de 0,05 m sujeito a γ=0,03 N/m recebe força 2γL=0,003 N."
+      ],
+      "warnings": [
+        "Não confunda tensão superficial, em N/m, com pressão, em Pa."
+      ],
+      "check": [
+        "Uma única interface com γ=0,07 N/m e linha de 0,1 m exerce componente máxima de 0,007 N."
+      ]
+    }
   }
 };
 function norm(s:string){return s.toLocaleLowerCase("pt-BR").normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim();}
