@@ -29,7 +29,7 @@ function keys(file,subject){
  function walk(n){
   if(ts.isPropertyAssignment(n)&&(ts.isStringLiteral(n.name)||ts.isIdentifier(n.name))){
    const k=n.name.text;
-   if(subject&&ts.isArrayLiteralExpression(n.initializer))topics.get(subject).add(k);
+   if(subject&&ts.isArrayLiteralExpression(n.initializer)&&n.initializer.elements.some(e=>ts.isObjectLiteralExpression(e)&&e.properties.some(p=>ts.isPropertyAssignment(p)&&p.name&&p.name.text==="title")))topics.get(subject).add(k);
    else if(!subject&&k.includes("|")){
     const [s,t]=k.split("|");
     if(subjects.has(s)&&s!=="Matemática"&&t)topics.get(s).add(t);
@@ -87,14 +87,21 @@ for(const [subject,set] of topics){
   const theory=createOfflineBooklet({...args,format:"teoria"});
   const activities=createOfflineBooklet({...args,format:"com-atividades"});
   const normal=makeBooklet(subject,topic,limit,lessons,"teoria");
-  const specialRoute=Boolean(theory.document&&normal&&theory.document.title!==normal.title)||/^(geografia\|.*(bioma|vegetac|clima)|fisica\|.*mecanica)/.test(norm(subject+"|"+topic));
+  const specialRoute=Boolean(theory.document&&normal&&theory.document.title!==normal.title);
   const blocked=!theory.document||!activities.document;
   const activityCount=activities.document?.sections.filter(s=>s.kind==="question").length??0;
   const answerCount=activities.document?.sections.filter(s=>s.kind==="answer").length??0;
-  const activityMismatch=Boolean(activities.document&&(activityCount!==limit||answerCount!==limit));
+  const expectedTitles=titles.slice(0,limit);
+  const actualTitles=d=>d?.sections.filter(s=>s.kind==="chapter"&&/^\d{2}\s{2}/.test(s.heading)).map(s=>s.heading.replace(/^\d{2}\s{2}/,""))??[];
+  const titleMismatch=Boolean(theory.document&&JSON.stringify(actualTitles(theory.document))!==JSON.stringify(expectedTitles))||Boolean(activities.document&&JSON.stringify(actualTitles(activities.document))!==JSON.stringify(expectedTitles));
+  const answers=activities.document?.sections.filter(s=>s.kind==="answer")??[];
+  const questions=activities.document?.sections.filter(s=>s.kind==="question")??[];
+  const answerMismatch=Boolean(activities.document&&!specialRoute&&lessons.slice(0,limit).some((l,i)=>!answers[i]?.paragraphs.some(p=>p==="Resposta: "+String.fromCharCode(65+l.correct)+") "+l.options[l.correct])));
+  const questionMismatch=Boolean(activities.document&&!specialRoute&&lessons.slice(0,limit).some((l,i)=>questions[i]?.paragraphs[0]!==l.question));
+  const activityMismatch=Boolean(activities.document&&(activityCount!==limit||answerCount!==limit))||answerMismatch||questionMismatch;
   const below=depths.filter(d=>!d.passed);
   summary.topics++;summary.entries+=titles.length;summary.uniqueTitles+=unique.size;summary.covered+=titles.length-uncovered.length;summary.belowDepth+=below.length;summary.duplicateEntries+=duplicates.length;summary.invalidExercises+=invalid.length;summary.blockedTopics+=Number(blocked);summary.topicsWithSpecialRoute+=Number(specialRoute);
-  report.topics.push({subject,topic,entries:titles.length,requested:limit,uncovered,duplicates,invalidExercises:invalid,belowDepth:below,minimumWords:Math.min(...depths.map(d=>d.words)),maximumWords:Math.max(...depths.map(d=>d.words)),specialRoute,blocked,reviewed:theory.reviewed,reason:theory.reason,activityCount,answerCount,activityMismatch});
+  report.topics.push({subject,topic,entries:titles.length,requested:limit,uncovered,duplicates,invalidExercises:invalid,belowDepth:below,minimumWords:Math.min(...depths.map(d=>d.words)),maximumWords:Math.max(...depths.map(d=>d.words)),specialRoute,blocked,reviewed:theory.reviewed,reason:theory.reason,activityCount,answerCount,activityMismatch,titleMismatch,answerMismatch,questionMismatch});
  }
  report.subjects.push(summary);
 }
@@ -104,6 +111,6 @@ fs.mkdirSync(path.dirname(output),{recursive:true});
 fs.writeFileSync(output,JSON.stringify(report,null,2));
 console.table(report.subjects);
 console.log("Relatório detalhado:",output);
-const issues=report.topics.filter(t=>t.uncovered.length||t.belowDepth.length||t.duplicates.length||t.invalidExercises.length||t.blocked||t.activityMismatch);
+const issues=report.topics.filter(t=>t.uncovered.length||t.belowDepth.length||t.duplicates.length||t.invalidExercises.length||t.blocked||t.activityMismatch||t.titleMismatch);
 console.log("Assuntos com pendências:",issues.length,"de",report.topics.length);
 if(process.argv.includes("--strict")&&issues.length)process.exitCode=1;
