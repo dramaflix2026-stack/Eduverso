@@ -1299,5 +1299,387 @@ export const sceneOverrides:Record<number,Partial<ExpandedScene>&{blocked?:boole
         "description": "Prolongamento tubular do ceco."
       }
     ]
+  },
+  "85": {
+    "label": "Rins em corte bilateral",
+    "description": "Vista didática: Vista esquemática; trajetos vasculares simplificados, sem inferir relações vasculares exatas.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Córtex renal",
+        "x": 13,
+        "y": 32,
+        "description": "Região periférica onde se localizam os corpúsculos renais."
+      },
+      {
+        "name": "Pirâmide renal",
+        "x": 75,
+        "y": 28,
+        "description": "Região medular com túbulos e ductos coletores."
+      },
+      {
+        "name": "Ureter proximal",
+        "x": 40,
+        "y": 69,
+        "description": "Conduz urina da pelve renal até a bexiga."
+      }
+    ]
+  },
+  "86": {
+    "label": "Hilo renal em corte",
+    "description": "Vista didática: Vista isolada, com vasos e sistema coletor estilizados.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Artéria renal representada",
+        "x": 23,
+        "y": 44,
+        "description": "Leva sangue arterial ao rim."
+      },
+      {
+        "name": "Veia renal representada",
+        "x": 22,
+        "y": 51,
+        "description": "Drena o sangue renal em direção à veia cava inferior."
+      },
+      {
+        "name": "Pelve renal",
+        "x": 46,
+        "y": 49,
+        "description": "Recebe urina dos cálices maiores e continua no ureter."
+      }
+    ]
+  },
+  "87": {
+    "label": "Corte do parênquima renal",
+    "description": "Vista didática: Corte coronal esquemático.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Córtex renal",
+        "x": 70,
+        "y": 13,
+        "description": "Camada periférica do parênquima renal."
+      },
+      {
+        "name": "Pirâmide medular",
+        "x": 70,
+        "y": 39,
+        "description": "Contém segmentos tubulares e ductos coletores."
+      },
+      {
+        "name": "Pelve renal",
+        "x": 46,
+        "y": 50,
+        "description": "Reúne a urina dos cálices e a conduz ao ureter."
+      }
+    ]
+  },
+  "88": {
+    "label": "Pirâmides e papilas renais",
+    "description": "Vista didática: A arquitetura do sistema coletor está simplificada.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Pirâmide renal",
+        "x": 44,
+        "y": 23,
+        "description": "Estrutura medular cônica."
+      },
+      {
+        "name": "Papila renal representada",
+        "x": 48,
+        "y": 31,
+        "description": "Extremidade da pirâmide voltada para um cálice menor."
+      },
+      {
+        "name": "Córtex renal",
+        "x": 82,
+        "y": 56,
+        "description": "Parênquima periférico do rim."
+      }
+    ]
+  },
+  "89": {
+    "label": "Néfron completo",
+    "description": "Imagem retida: O desenho mistura o rim inteiro com estruturas tubulares sem corpúsculo renal identificável e sem continuidade confiável.",
+    "blocked": true,
+    "mapped": false
+  },
+  "90": {
+    "label": "Corpúsculo renal",
+    "description": "Imagem retida: Os vasos aparecem em polos opostos e um vaso ocupa o trajeto de saída do filtrado; revisar a separação entre polos vascular e urinário.",
+    "blocked": true,
+    "mapped": false
+  },
+  "91": {
+    "label": "Segmentos tubulares",
+    "description": "Imagem retida: As extremidades tubulares não demonstram continuidade de um néfron nem conexão segura ao ducto coletor.",
+    "blocked": true,
+    "mapped": false
+  },
+  "92": {
+    "label": "Ducto coletor",
+    "description": "Imagem retida: O tubo isolado não apresenta relações suficientes para distinguir o segmento tubular previsto.",
+    "blocked": true,
+    "mapped": false
+  },
+  "93": {
+    "label": "Trajeto dos ureteres",
+    "description": "Vista didática: Vista isolada do trato urinário; a posição dos óstios intramurais não é demonstrada.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Pelve renal representada",
+        "x": 33,
+        "y": 21,
+        "description": "Recebe a urina proveniente dos cálices."
+      },
+      {
+        "name": "Ureter",
+        "x": 35,
+        "y": 49,
+        "description": "Transporta urina por ondas peristálticas."
+      },
+      {
+        "name": "Bexiga urinária",
+        "x": 51,
+        "y": 75,
+        "description": "Reservatório muscular de urina."
+      }
+    ]
+  },
+  "94": {
+    "label": "Junção pieloureteral",
+    "description": "Imagem retida: A pelve se divide em dois ramos descendentes de maneira incompatível com a junção normal.",
+    "blocked": true,
+    "mapped": false
+  },
+  "95": {
+    "label": "Parede ureteral",
+    "description": "Imagem retida: O corte exibe cavidades e estruturas celulares exageradas, sem distinção confiável das camadas ureterais.",
+    "blocked": true,
+    "mapped": false
+  },
+  "96": {
+    "label": "Junção ureterovesical",
+    "description": "Imagem retida: A inserção tubular superior não demonstra a entrada posterolateral oblíqua típica do ureter na bexiga.",
+    "blocked": true,
+    "mapped": false
+  },
+  "97": {
+    "label": "Bexiga na pelve",
+    "description": "Imagem retida: Os ureteres aparecem inseridos superiormente na bexiga, incompatíveis com a topografia dos óstios do trígono.",
+    "blocked": true,
+    "mapped": false
+  },
+  "98": {
+    "label": "Trígono vesical",
+    "description": "Vista didática: Vista aberta esquemática; o colo encontra-se inferiormente.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Óstio ureteral à esquerda da imagem",
+        "x": 37,
+        "y": 54,
+        "description": "Abertura pela qual um ureter desemboca na bexiga."
+      },
+      {
+        "name": "Óstio ureteral à direita da imagem",
+        "x": 63,
+        "y": 54,
+        "description": "Abertura do ureter contralateral."
+      },
+      {
+        "name": "Trígono vesical",
+        "x": 50,
+        "y": 59,
+        "description": "Região delimitada pelos dois óstios ureterais e pelo óstio uretral interno."
+      }
+    ]
+  },
+  "99": {
+    "label": "Parede da bexiga em corte",
+    "description": "Vista didática: Representação macroscópica; as camadas histológicas não estão individualizadas.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Parede muscular",
+        "x": 43,
+        "y": 15,
+        "description": "O músculo detrusor contrai-se durante a micção."
+      },
+      {
+        "name": "Superfície mucosa",
+        "x": 54,
+        "y": 38,
+        "description": "Revestimento interno distensível, constituído por urotélio e tecido subjacente."
+      },
+      {
+        "name": "Colo vesical",
+        "x": 42,
+        "y": 75,
+        "description": "Região inferior que se continua com a uretra."
+      }
+    ]
+  },
+  "100": {
+    "label": "Bexiga aberta e vascularização",
+    "description": "Vista didática: Vasos esquemáticos; não permite identificar ramos arteriais específicos.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Parede vesical",
+        "x": 50,
+        "y": 12,
+        "description": "Estrutura muscular responsável pelo esvaziamento da bexiga."
+      },
+      {
+        "name": "Vasos representados",
+        "x": 58,
+        "y": 46,
+        "description": "Participam da irrigação e drenagem da parede vesical."
+      },
+      {
+        "name": "Colo vesical",
+        "x": 50,
+        "y": 67,
+        "description": "Região de transição para a uretra."
+      }
+    ]
+  },
+  "101": {
+    "label": "Uretra masculina em corte sagital",
+    "description": "Imagem retida: A estrutura volumosa posterior à bexiga e as relações prostáticas não correspondem de forma confiável à anatomia masculina normal.",
+    "blocked": true,
+    "mapped": false
+  },
+  "102": {
+    "label": "Trajeto uretral masculino",
+    "description": "Imagem retida: A topografia dos órgãos e o trajeto uretral aparecem deformados e não permitem delimitar os segmentos corretamente.",
+    "blocked": true,
+    "mapped": false
+  },
+  "103": {
+    "label": "Esfíncteres uretrais",
+    "description": "Imagem retida: O corte não diferencia com segurança o colo vesical e o esfíncter uretral externo.",
+    "blocked": true,
+    "mapped": false
+  },
+  "104": {
+    "label": "Uretra prostática",
+    "description": "Vista didática: Vista frontal esquemática da bexiga e próstata.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Colo vesical",
+        "x": 50,
+        "y": 56,
+        "description": "Transição da bexiga para a uretra."
+      },
+      {
+        "name": "Próstata representada",
+        "x": 42,
+        "y": 69,
+        "description": "Glândula que envolve a porção prostática da uretra."
+      },
+      {
+        "name": "Uretra prostática",
+        "x": 50,
+        "y": 71,
+        "description": "Segmento uretral que atravessa a próstata."
+      }
+    ]
+  },
+  "105": {
+    "label": "Vascularização glomerular",
+    "description": "Imagem retida: A rede vascular inclui saída venosa diretamente do corpúsculo e múltiplas conexões que não demonstram a circulação glomerular normal.",
+    "blocked": true,
+    "mapped": false
+  },
+  "106": {
+    "label": "Polos do corpúsculo renal",
+    "description": "Imagem retida: O desenho contém vaso atravessando a região oposta ao polo vascular, comprometendo a identificação do trajeto do filtrado.",
+    "blocked": true,
+    "mapped": false
+  },
+  "107": {
+    "label": "Barreira de filtração glomerular",
+    "description": "Imagem retida: As camadas e os prolongamentos celulares são ambíguos; não se distinguem com segurança endotélio fenestrado, membrana basal e fendas de filtração.",
+    "blocked": true,
+    "mapped": false
+  },
+  "108": {
+    "label": "Trajeto do filtrado",
+    "description": "Imagem retida: A estrutura representada se assemelha a um órgão macroscópico e não a um corpúsculo renal funcional.",
+    "blocked": true,
+    "mapped": false
+  },
+  "109": {
+    "label": "Reabsorção tubular",
+    "description": "Imagem retida: A estrutura tubular espessada e a rede vascular não permitem reconhecer o segmento do néfron com segurança.",
+    "blocked": true,
+    "mapped": false
+  },
+  "110": {
+    "label": "Epitélio tubular e capilares",
+    "description": "Vista didática: Ampliação esquemática da borda em escova; não representa proporções histológicas reais.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Microvilosidades representadas",
+        "x": 33,
+        "y": 23,
+        "description": "Aumentam a superfície de absorção do epitélio tubular proximal."
+      },
+      {
+        "name": "Célula epitelial",
+        "x": 39,
+        "y": 53,
+        "description": "Participa do transporte seletivo de água e solutos."
+      },
+      {
+        "name": "Capilar representado",
+        "x": 59,
+        "y": 80,
+        "description": "Recebe substâncias reabsorvidas após passagem pelo interstício."
+      }
+    ]
+  },
+  "111": {
+    "label": "Alça de Henle e vasos",
+    "description": "Imagem retida: A estrutura tubular forma um circuito fechado sem continuidade com outros segmentos, o que contraria a organização do néfron.",
+    "blocked": true,
+    "mapped": false
+  },
+  "112": {
+    "label": "Capilares peritubulares",
+    "description": "Imagem retida: Os tubos e vasos apresentam conexões e morfologia incompatíveis com uma representação inequívoca da rede peritubular.",
+    "blocked": true,
+    "mapped": false
+  },
+  "113": {
+    "label": "Rim e néfron integrados",
+    "description": "Imagem retida: O néfron aparece fora do rim e conectado de forma enganosa aos vasos renais macroscópicos, sem distinção dos trajetos sanguíneo e urinário.",
+    "blocked": true,
+    "mapped": false
+  },
+  "114": {
+    "label": "Controle hormonal renal",
+    "description": "Imagem retida: O agrupamento celular não identifica glândula, receptor ou segmento tubular de forma confiável.",
+    "blocked": true,
+    "mapped": false
+  },
+  "115": {
+    "label": "Ducto coletor e equilíbrio hídrico",
+    "description": "Imagem retida: A ilustração apresenta conexões tubulares anômalas e tecido não identificável; não demonstra o mecanismo de regulação hídrica.",
+    "blocked": true,
+    "mapped": false
+  },
+  "116": {
+    "label": "Regulação hormonal dos rins",
+    "description": "Imagem retida: A representação liga diretamente uma estrutura semelhante à hipófise aos vasos renais, sem correspondência anatômica; requer nova ilustração.",
+    "blocked": true,
+    "mapped": false
   }
 };
