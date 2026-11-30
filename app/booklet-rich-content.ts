@@ -2246,9 +2246,114 @@ const operationsEditorial:Record<string,DeepChapter>={
     ]
   }
 };
+const algebraEditorial:Record<string,DeepChapter>={
+  "Expressões algébricas": {
+    "theory": [
+      "Expressões algébricas combinam números, letras e operações para representar quantidades. Diferentemente de uma equação, uma expressão não afirma igualdade nem exige encontrar uma incógnita.",
+      "O valor numérico é obtido substituindo as letras pelos valores indicados e respeitando a ordem das operações. Use parênteses ao substituir números negativos.",
+      "Expressões equivalentes produzem o mesmo resultado em todo domínio comum. A distributividade e a reunião de termos semelhantes permitem simplificar sem alterar esse valor."
+    ],
+    "worked": [
+      "Para x=−2, 3x²−x=12+2=14.",
+      "O perímetro de um retângulo de lados x e x+3 é 2x+2(x+3)=4x+6."
+    ],
+    "warnings": [
+      "Não confunda 3x² com (3x)²."
+    ],
+    "check": [
+      "Para a=4, calcule 2a²−3a: 32−12=20."
+    ]
+  },
+  "Variáveis e constantes": {
+    "theory": [
+      "Uma variável representa um valor que pode mudar dentro de um conjunto permitido. Uma constante possui valor fixo no contexto considerado. A mesma letra pode desempenhar papéis diferentes em problemas distintos.",
+      "Parâmetros são valores mantidos fixos ao analisar uma expressão, mas que podem variar entre modelos. Em y=ax+b, x é entrada, y é saída e a e b são parâmetros.",
+      "Identificar o papel de cada símbolo ajuda a interpretar unidades e restrições. Uma variável que conta pessoas, por exemplo, não admite valores fracionários ou negativos."
+    ],
+    "worked": [
+      "Em C(q)=5q+20, q é quantidade variável, 5 é custo unitário e 20 é custo fixo.",
+      "Em A=πr², π é constante e r é variável não negativa."
+    ],
+    "warnings": [
+      "Não suponha que toda letra seja incógnita a resolver."
+    ],
+    "check": [
+      "Em P=4l, l é o lado variável e 4 é o coeficiente constante."
+    ]
+  },
+  "Termos e coeficientes": {
+    "theory": [
+      "Um termo algébrico é uma parcela de uma expressão aditiva. Em um monômio, o coeficiente numérico multiplica a parte literal, formada por variáveis e suas potências.",
+      "O sinal pertence ao coeficiente: em −7x², o coeficiente é −7 e a parte literal é x². Quando nenhum número aparece antes da letra, o coeficiente é 1 ou −1 conforme o sinal.",
+      "O grau de um monômio não nulo é a soma dos expoentes das variáveis. Uma constante não nula tem grau zero. Em polinômios, o grau é o maior grau dos termos após simplificação."
+    ],
+    "worked": [
+      "Em 5x²−3x+8, os coeficientes são 5, −3 e 8.",
+      "O monômio −4a²b³ tem coeficiente −4 e grau 5."
+    ],
+    "warnings": [
+      "Não omita o sinal do coeficiente nem some coeficientes ao calcular o grau."
+    ],
+    "check": [
+      "Em −xy², o coeficiente é −1 e o grau é 3."
+    ]
+  },
+  "Termos semelhantes": {
+    "theory": [
+      "Termos semelhantes têm exatamente a mesma parte literal, incluindo os expoentes de cada variável. A ordem dos fatores não altera essa parte, pois a multiplicação é comutativa.",
+      "Somar termos semelhantes equivale a colocar a parte literal em evidência: ax+bx=(a+b)x. Termos não semelhantes não podem ser reunidos por simples adição de coeficientes.",
+      "A simplificação deve considerar sinais e agrupamentos. Quando a soma dos coeficientes é zero, o termo desaparece. Isso pode reduzir o grau de um polinômio."
+    ],
+    "worked": [
+      "7x²−3x²+2x=4x²+2x.",
+      "3ab−5ba+2a=−2ab+2a."
+    ],
+    "warnings": [
+      "x e x² não são termos semelhantes; x+x=2x, não x²."
+    ],
+    "check": [
+      "Simplifique 8y−3y+2y²−y²: 5y+y²."
+    ]
+  },
+  "Propriedade distributiva": {
+    "theory": [
+      "A distributividade estabelece a(b+c)=ab+ac e a(b−c)=ab−ac. Cada parcela dentro do agrupamento deve ser multiplicada pelo fator externo.",
+      "Quando o fator externo é negativo, todos os sinais são tratados pelas regras de multiplicação. A propriedade também funciona no sentido inverso, permitindo fatorar uma soma com fator comum.",
+      "Para multiplicar dois binômios, distribua cada termo de um sobre todos os termos do outro e depois reúna termos semelhantes. Essa operação fundamenta produtos notáveis e resolução de equações."
+    ],
+    "worked": [
+      "−3(2x−5)=−6x+15.",
+      "(x+2)(x+4)=x²+4x+2x+8=x²+6x+8."
+    ],
+    "warnings": [
+      "Não multiplique somente o primeiro termo do parêntese."
+    ],
+    "check": [
+      "Simplifique 2(3x−1)−(x+4): 6x−2−x−4=5x−6."
+    ]
+  },
+  "Potências algébricas": {
+    "theory": [
+      "Potências de uma variável com expoente natural representam multiplicações repetidas. Para bases iguais, a multiplicação soma expoentes: xᵐxⁿ=xᵐ⁺ⁿ.",
+      "A potência de uma potência multiplica expoentes. A potência de um produto distribui-se sobre seus fatores: (ab)ⁿ=aⁿbⁿ. Na divisão de potências de mesma base, subtraem-se expoentes, exigindo base não nula.",
+      "Expoentes negativos indicam recíprocos, portanto introduzem restrições de domínio. A potência de uma soma não se distribui sobre as parcelas: é necessário expandir o produto ou utilizar identidades."
+    ],
+    "worked": [
+      "(2x³)²=4x⁶.",
+      "x⁷/x³=x⁴ para x diferente de zero; a expressão original não admite x=0."
+    ],
+    "warnings": [
+      "Não confunda (x²)³=x⁶ com x²+x³."
+    ],
+    "check": [
+      "Simplifique (3a²b)²: 9a⁴b²."
+    ]
+  }
+};
 function norm(s:string){return s.toLocaleLowerCase("pt-BR").normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim();}
 export function getDeepChapter(subject:string,topic:string,heading:string):DeepChapter|undefined{
  const key=norm(heading);
+ if(norm(subject)==="matematica"&&norm(topic)==="algebra"){const entry=Object.entries(algebraEditorial).find(([label])=>norm(label)===key);if(entry)return entry[1];}
  if(norm(subject)==="matematica"&&norm(topic)==="operacoes"){const entry=Object.entries(operationsEditorial).find(([label])=>norm(label)===key);if(entry)return entry[1];}
  if(norm(subject)==="matematica"&&norm(topic)==="funcoes"){const entry=Object.entries(functionsEditorial).find(([label])=>norm(label)===key);if(entry)return entry[1];}
  if(norm(subject)==="matematica"&&norm(topic)==="geometria"){const entry=Object.entries(geometryEditorial).find(([label])=>norm(label)===key);if(entry)return entry[1];}
