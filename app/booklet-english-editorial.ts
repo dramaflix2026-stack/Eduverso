@@ -2694,10 +2694,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
   "Gramática": {
     "Subject pronouns": {
       "theory": [
-        "I, you, he, she, it, we e they são pronomes sujeitos. Concordância verbal e referência dependem da pessoa, do número e do contexto; singular they também é usado no inglês contemporâneo."
+        "I, you, he, she, it, we e they são pronomes sujeitos. Concordância verbal e referência dependem da pessoa, do número e do contexto; singular they também é usado no inglês contemporâneo.",
+        "Os pronomes sujeitos ocupam a posição de sujeito na oração: I, you, he, she, it, we e they. I recebe sempre inicial maiúscula; you pode designar uma pessoa ou várias. He e she são utilizados para referentes pessoais conforme o contexto; it pode retomar objetos, animais ou situações, além de funcionar como sujeito gramatical em It is raining. They pode retomar referentes plurais ou uma pessoa no singular. Diferencie pronomes sujeitos de formas objetos, como me, him e them."
       ],
       "worked": [
-        "Anna is studying → She is studying. Anna and Leo are studying → They are studying."
+        "Anna is studying → She is studying. Anna and Leo are studying → They are studying.",
+        "Leia: Maya and I study together. We live near the school. Our teacher knows us, and she gives us extra exercises. We retoma Maya and I na função de sujeito; us retoma o mesmo grupo como objeto; she retoma a professora. Em Alex is my colleague. They work in the library, they pode retomar Alex no singular, com a forma verbal work. Compare She likes music e I like music: a concordância do presente simples muda com o sujeito. Substitua os grupos nominais em The books are expensive, John and Emma are here e My brother studies English por They, They e He, respectivamente, mantendo os verbos adequados. Em perguntas como Is she ready?, o pronome continua sujeito apesar de aparecer depois do verbo. Identifique a função gramatical antes de escolher uma forma pronominal."
       ],
       "warnings": [
         "Não use me como sujeito de uma oração declarativa padrão."
@@ -2708,10 +2710,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Verb to be": {
       "theory": [
-        "To be funciona como verbo de ligação ou auxiliar. No presente usa am/is/are; no passado, was/were. Negativas usam not e perguntas diretas normalmente invertem sujeito e verbo."
+        "To be funciona como verbo de ligação ou auxiliar. No presente usa am/is/are; no passado, was/were. Negativas usam not e perguntas diretas normalmente invertem sujeito e verbo.",
+        "Be apresenta flexões diferentes das de verbos lexicais comuns. No presente, as formas são am, is e are; no passado, was e were. Pode ligar o sujeito a um substantivo, adjetivo ou expressão de lugar, além de atuar como auxiliar em construções progressivas e passivas. A negação utiliza not e admite contrações como isn't, aren't, wasn't e weren't. Nas perguntas diretas, o verbo finito pode preceder o sujeito, sem necessidade de do quando be é o verbo principal."
       ],
       "worked": [
-        "I am ready. They were tired. Is she at home? — Yes, she is."
+        "I am ready. They were tired. Is she at home? — Yes, she is.",
+        "Compare She is a teacher (identidade profissional), She is tired (estado), She is at school (localização) e She is teaching (ação em andamento). Em She was at school yesterday, was situa a localização no passado. Transforme They are ready em Are they ready? e They aren't ready. Depois transforme They were ready em Were they ready? e They weren't ready. Uma resposta breve adequada a Are you ready? é Yes, I am, não Yes, I'm, pois a contração afirmativa não costuma encerrar esse tipo de resposta. Em There are two books on the table, a construção indica existência. Pratique classificar seis frases conforme identidade, estado, localização ou ação progressiva e identificar se be funciona como verbo de ligação ou auxiliar. Não utilize Does she be ready? para formar pergunta comum com be no presente."
       ],
       "warnings": [
         "Não use do para perguntas simples com be como verbo principal."
@@ -2722,10 +2726,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Articles": {
       "theory": [
-        "A/an introduzem referentes singulares contáveis não específicos; the indica referência identificável no contexto. Artigo zero ocorre em muitos usos genéricos de plurais e incontáveis."
+        "A/an introduzem referentes singulares contáveis não específicos; the indica referência identificável no contexto. Artigo zero ocorre em muitos usos genéricos de plurais e incontáveis.",
+        "A/an normalmente introduzem um referente singular contável não identificado de maneira específica. The identifica um referente recuperável pelo contexto, por menção anterior ou por conhecimento compartilhado. Plurais e substantivos incontáveis podem ocorrer sem artigo quando expressam classes ou substâncias em sentido geral, como Books are useful e Water is essential. Entretanto, the pode preceder esses substantivos quando o referente é delimitado. A escolha não depende exclusivamente da existência física de um único objeto no mundo."
       ],
       "worked": [
-        "I saw a dog. The dog was black. Dogs need water."
+        "I saw a dog. The dog was black. Dogs need water.",
+        "Leia: I bought a book and a notebook yesterday. The book is about history, and the notebook is for my English class. A primeira frase introduz dois referentes; a segunda utiliza the porque eles já foram mencionados. Compare I like music com I like the music in this film. A primeira expressa preferência geral; a segunda delimita a música do filme. Em She is an engineer, an introduz uma profissão contável singular e precede som vocálico. Complete I saw a dog in the park. The dog was playing with a ball, supondo que park seja identificável na conversa. Pratique narrar uma situação com dois objetos introduzidos por a/an e retomados por the. Explique cada escolha, observando se a informação é compartilhada, nova ou genérica. Não transfira automaticamente os artigos do português para o inglês."
       ],
       "warnings": [
         "Não use the em todo substantivo genérico; compare Music is important e The music is loud."
@@ -2736,10 +2742,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Simple present": {
       "theory": [
-        "Simple present indica hábitos, estados e fatos gerais. Verbos lexicais recebem -s na terceira pessoa singular; perguntas e negativas usam do/does, exceto construções com auxiliares apropriados."
+        "Simple present indica hábitos, estados e fatos gerais. Verbos lexicais recebem -s na terceira pessoa singular; perguntas e negativas usam do/does, exceto construções com auxiliares apropriados.",
+        "O presente simples descreve hábitos, estados e fatos gerais, além de horários programados em certos contextos. Expressões como every day e usually podem indicar recorrência. Afirmativas com he, she e it normalmente exigem s, es ou ies em verbos lexicais: reads, watches e studies. Negativas utilizam don't ou doesn't, e perguntas usam do ou does quando não existe outro auxiliar adequado. Depois de does, a forma lexical retorna à base. Be possui conjugação e estruturas próprias."
       ],
       "worked": [
-        "He works here. Does he work here? He doesn't work on Sundays."
+        "He works here. Does he work here? He doesn't work on Sundays.",
+        "Leia: Mia works at a library. She usually starts at nine and finishes at five. She doesn't work on Sundays. Does she work on Saturdays? A primeira frase informa ocupação ou local de trabalho; a segunda descreve horários habituais; a terceira estabelece ausência de trabalho aos domingos. A pergunta sobre sábado permanece sem resposta. Observe works, starts e finishes na afirmativa e work após doesn't ou does. Compare Mia is working from home today, que descreve situação temporária. Em What time does Mia start?, a palavra interrogativa precede o auxiliar. Em Who works at the library?, who funciona como sujeito e não exige do nessa estrutura. Pratique escrever uma rotina em primeira pessoa, convertê-la para terceira pessoa e elaborar uma negativa e uma pergunta. Confira concordância, posição de advérbios e referência temporal, em vez de apenas acrescentar s mecanicamente."
       ],
       "warnings": [
         "Não mantenha -s no verbo principal após does."
@@ -2750,10 +2758,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Present continuous": {
       "theory": [
-        "Am/is/are + -ing forma present continuous, usado para ações em andamento e situações temporárias, entre outros sentidos. Alguns verbos de estado tendem a usar simple present."
+        "Am/is/are + -ing forma present continuous, usado para ações em andamento e situações temporárias, entre outros sentidos. Alguns verbos de estado tendem a usar simple present.",
+        "A construção am/is/are + forma em ing apresenta uma situação em andamento em torno de um ponto de referência. Pode indicar ação momentânea, situação temporária, mudança gradual ou compromisso futuro combinado. A forma ing exige adaptações ortográficas em determinados verbos: make/making, sit/sitting e lie/lying. Verbos de estado, como know e understand, geralmente empregam a forma simples quando descrevem conhecimento, embora outros sentidos possam permitir usos progressivos. A negação e a pergunta são formadas pelo auxiliar be."
       ],
       "worked": [
-        "I am reading now. She is working from home this week."
+        "I am reading now. She is working from home this week.",
+        "Leia: I normally study at home, but I'm studying at the library this week. My friends are preparing a presentation, and our teacher is checking the material. A primeira oração descreve hábito, a segunda uma mudança temporária. Are preparing e is checking descrevem atividades em curso. Pergunte Are your friends preparing a presentation? e responda Yes, they are. Para negar a última ação, use Our teacher isn't checking the material. Em I'm meeting my advisor tomorrow, o marcador tomorrow indica futuro, não atividade ocorrendo agora. Pratique transformar three sentences: She reads every day, They play on Saturdays e I work at home em descrições de ações temporárias, alterando também o contexto temporal. Explique por que I know the answer é geralmente mais adequado que I'm knowing the answer para expressar conhecimento atual. O sentido orienta a escolha do tempo verbal."
       ],
       "warnings": [
         "Não omita o auxiliar nem use I am knowing como padrão para conhecimento."
@@ -2764,10 +2774,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Simple past": {
       "theory": [
-        "Simple past situa eventos ou estados em um período passado. Verbos regulares usam -ed; irregulares têm formas próprias. Did introduz perguntas e negativas com verbo lexical na base."
+        "Simple past situa eventos ou estados em um período passado. Verbos regulares usam -ed; irregulares têm formas próprias. Did introduz perguntas e negativas com verbo lexical na base.",
+        "O passado simples apresenta ações, acontecimentos e estados em uma referência passada. Verbos regulares geralmente recebem ed; verbos irregulares podem mudar de forma, como go/went, see/saw e take/took. Marcadores como yesterday, last month e in 2020 frequentemente delimitam o período. Perguntas e negativas de verbos lexicais utilizam did e verbo base. Be usa was/were e não requer did nesse tipo de pergunta. O passado simples não indica necessariamente que uma atividade foi breve."
       ],
       "worked": [
-        "I went home. Did you go home? I didn't go home early."
+        "I went home. Did you go home? I didn't go home early.",
+        "Leia: Last Friday, I visited the library, borrowed a book and met a friend. We were there for two hours. A sequência combina dois verbos regulares, visited e borrowed, e um irregular, met. Were expressa estado passado do sujeito plural. A pergunta Did you borrow a book? mantém borrow na base; a negativa I didn't meet a friend altera o conteúdo, não o período. Compare Where were you? com Where did you go? A primeira usa be, a segunda usa go com did. Pratique narrar quatro acontecimentos fictícios do dia anterior, incluindo dois verbos irregulares. Depois transforme duas frases em perguntas e uma em negativa. Identifique quais ações realmente aconteceram na narrativa original. Não confunda o passado simples com particípio: I saw the film é correto nessa estrutura, enquanto I have seen utiliza outro auxiliar e outra relação temporal."
       ],
       "warnings": [
         "Não use did + verbo no passado marcado."
@@ -2778,10 +2790,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Verb to be: present": {
       "theory": [
-        "Am concorda com I, is com he/she/it e are com you/we/they. Contrações são frequentes: I'm, he's e they're. To be expressa estados, identidade e localização."
+        "Am concorda com I, is com he/she/it e are com you/we/they. Contrações são frequentes: I'm, he's e they're. To be expressa estados, identidade e localização.",
+        "Am é utilizado com I; is, com he, she e it e grupos nominais singulares; are, com you, we, they e grupos plurais. O verbo pode expressar profissão, idade, localização, condição e outras relações. Contrações afirmativas como I'm, you're e she's são frequentes na conversação. Not forma negativas: I'm not, isn't e aren't. Para perguntar, inverta a posição de be e sujeito: Is the room available? O complemento permanece depois do sujeito na pergunta."
       ],
       "worked": [
-        "I'm Brazilian. She isn't busy. Are you tired?"
+        "I'm Brazilian. She isn't busy. Are you tired?",
+        "Leia: I'm a new student. My classroom is on the first floor, but my friends are in another room. A primeira frase informa identidade, a segunda localização singular e a terceira localização plural. Pergunte Are your friends in the same room? — No, they aren't. Is your classroom on the first floor? — Yes, it is. Observe que não se utiliza does nessas perguntas. Compare I am twenty years old com I have two books: idade usa be e posse usa have nesse contexto. Em It is cold today, it funciona como sujeito gramatical. Escreva seis frases distribuídas entre I, she e they, incluindo afirmativas e negativas. Em seguida, transforme três em perguntas e responda de forma breve. Confira se cada forma concorda com o sujeito, mesmo quando existe outro substantivo plural no complemento. Não escolha are apenas pela presença de uma palavra plural em qualquer posição."
       ],
       "warnings": [
         "Não use I is ou they am em inglês padrão."
@@ -2792,10 +2806,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Articles a and an": {
       "theory": [
-        "A precede som consonantal e an precede som vocálico. O artigo indefinido aplica-se a substantivos contáveis singulares e pode indicar profissão ou primeiro referente."
+        "A precede som consonantal e an precede som vocálico. O artigo indefinido aplica-se a substantivos contáveis singulares e pode indicar profissão ou primeiro referente.",
+        "A e an são variantes do artigo indefinido, cuja escolha depende do som imediatamente seguinte. A precede som consonantal, como a university, que começa com /j/. An precede som vocálico, como an hour, em que h não é pronunciado na forma usual. Quando um adjetivo aparece entre artigo e substantivo, seu som inicial determina a escolha: an old book, a new book. O artigo normalmente acompanha substantivo contável singular em classificações e introduções de referentes."
       ],
       "worked": [
-        "A university, an umbrella, an hour, a useful tool."
+        "A university, an umbrella, an hour, a useful tool.",
+        "Leia: She's an architect, and he is a university student. They bought an umbrella and a useful travel guide. Architect e umbrella começam com sons vocálicos; university e useful começam com /j/. Observe que useful é adjetivo, mas seu som determina o artigo em a useful travel guide. Compare an honest answer e a one-hour lesson: honest começa com vogal, enquanto one começa com /w/. Em siglas, a escolha depende de como são pronunciadas; an MRI exam começa pelo nome da letra M. Pratique completar frases com apple, European city, engineer, hotel e interesting story, considerando pronúncias usuais: an apple, a European city, an engineer, a hotel e an interesting story. Depois explique por que não se usa a directamente antes de information em sentido incontável. Uma unidade pode ser expressa por a piece of information. A grafia inicial sozinha não resolve a escolha."
       ],
       "warnings": [
         "A escolha depende do som inicial, não necessariamente da primeira letra."
@@ -2806,10 +2822,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Plural nouns": {
       "theory": [
-        "A maioria dos substantivos contáveis forma plural com -s; terminações específicas recebem -es e consonante + y geralmente muda para -ies. Há plurais irregulares e invariáveis."
+        "A maioria dos substantivos contáveis forma plural com -s; terminações específicas recebem -es e consonante + y geralmente muda para -ies. Há plurais irregulares e invariáveis.",
+        "Substantivos contáveis normalmente formam plural com s. Terminações como sh, ch, x e s frequentemente recebem es: dishes, watches, boxes e buses. Quando uma consoante precede y, city torna-se cities; após vogal, boy torna-se boys. Há formas irregulares, como child/children, person/people, foot/feet e mouse/mice, e formas invariáveis, como sheep em muitos usos. Substantivos incontáveis em determinado sentido não recebem plural apenas por representar quantidade. Algumas palavras apresentam diferentes sentidos contáveis e incontáveis."
       ],
       "worked": [
-        "Book/books; box/boxes; city/cities; child/children; sheep/sheep."
+        "Book/books; box/boxes; city/cities; child/children; sheep/sheep.",
+        "Leia: There are three children, two teachers and four boxes in the classroom. Each child has a notebook, and the teachers have some information for the group. Children é plural irregular; teachers é regular; boxes recebe es. Each child utiliza singular, e has concorda com esse núcleo. Information permanece incontável no sentido de conteúdo informativo. Compare one city, two cities, a toy, three toys: o som e a letra anterior ao y orientam o padrão ortográfico. Transforme The child has a book em The children have books, ajustando substantivo e verbo. Pratique escrever plurais de dish, baby, day, tooth e sheep, obtendo dishes, babies, days, teeth e sheep. Depois utilize there is ou there are em frases correspondentes. Não confunda a marca plural dos substantivos com o s de terceira pessoa em verbos; são processos gramaticais diferentes."
       ],
       "warnings": [
         "Não use apóstrofo para plural comum nem aplique -s indiscriminadamente."
@@ -2820,10 +2838,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Possessive adjectives": {
       "theory": [
-        "My, your, his, her, its, our e their determinam substantivos e indicam relações de posse ou associação. Diferem dos pronomes possessivos mine, yours, hers, ours e theirs."
+        "My, your, his, her, its, our e their determinam substantivos e indicam relações de posse ou associação. Diferem dos pronomes possessivos mine, yours, hers, ours e theirs.",
+        "My, your, his, her, its, our e their acompanham substantivos para indicar posse, relação ou associação. A escolha depende do referente possuidor, não do gênero ou número do objeto possuído. Em her book, her se refere à pessoa associada ao livro. Os pronomes possessivos mine, yours, his, hers, ours e theirs podem substituir um grupo nominal quando o referente é recuperável. Its sem apóstrofo é possessivo; it's pode ser contração de it is ou it has."
       ],
       "worked": [
-        "This is my book; this book is mine. Their house is nearby."
+        "This is my book; this book is mine. Their house is nearby.",
+        "Leia: Anna and Leo brought their notebooks. Anna left her pen on the table, and Leo forgot his. The teacher said, Is this your pen, Anna? — Yes, it's mine. Their retoma o grupo de duas pessoas; her refere-se a Anna; his substitui his pen. Your identifica a interlocutora, e mine substitui my pen. Compare The dog moved its tail com It's moving its tail. A primeira ocorrência de it's na segunda frase equivale a it is; its indica associação com o animal. Pratique completar This is my book, That book is yours e These are our bags; those bags are theirs. Em seguida, transforme This is her bag em This bag is hers, mantendo o sentido. Verifique se o possessivo acompanha substantivo ou substitui o grupo nominal. Evite utilizar mine book ou her's, construções inadequadas nesse contexto."
       ],
       "warnings": [
         "Its possessivo não leva apóstrofo; it's significa it is ou it has."
@@ -2834,10 +2854,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Present simple affirmative": {
       "theory": [
-        "A estrutura afirmativa usa sujeito + verbo base, com concordância de terceira pessoa singular em verbos lexicais. Formas como goes, watches e studies seguem padrões ortográficos."
+        "A estrutura afirmativa usa sujeito + verbo base, com concordância de terceira pessoa singular em verbos lexicais. Formas como goes, watches e studies seguem padrões ortográficos.",
+        "A estrutura básica da afirmativa com verbo lexical é sujeito + verbo + complemento quando necessário. I, you, we e they normalmente utilizam a base; he, she e it exigem a forma de terceira pessoa singular. Acrescente s em read/reads, es em watch/watches e ies em study/studies. Go torna-se goes, do torna-se does e have torna-se has. Advérbios de frequência como usually aparecem frequentemente antes do verbo lexical. A escolha do presente simples costuma expressar rotina, estado ou regularidade."
       ],
       "worked": [
-        "We study every day. She studies every day. He watches TV at night."
+        "We study every day. She studies every day. He watches TV at night.",
+        "Leia: My parents work from Monday to Friday. My mother teaches mathematics, and my father goes to the office at eight. They usually have dinner at home. A primeira frase tem sujeito plural e usa work; teaches e goes concordam com sujeitos singulares. Have acompanha they. Compare My sister has lunch at noon com My sisters have lunch at noon. O núcleo singular ou plural determina a concordância, não o substantivo lunch. Pratique transformar I watch documentaries, I study English e I have a bicycle em frases com He: He watches documentaries, He studies English e He has a bicycle. Depois substitua He por They e volte às bases. Em The teacher and the assistant prepare the materials, o sujeito composto exige forma plural no contexto. Não acrescente s ao adjetivo ou ao substantivo objeto para marcar a concordância verbal. Identifique primeiro o sujeito e seu núcleo."
       ],
       "warnings": [
         "Have torna-se has na terceira pessoa singular, não haves."
@@ -2848,10 +2870,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Present simple questions": {
       "theory": [
-        "Perguntas com verbos lexicais geralmente usam do/does + sujeito + base. Perguntas em que who ou what exerce função de sujeito não exigem necessariamente esse auxiliar."
+        "Perguntas com verbos lexicais geralmente usam do/does + sujeito + base. Perguntas em que who ou what exerce função de sujeito não exigem necessariamente esse auxiliar.",
+        "Perguntas polares com verbos lexicais normalmente seguem Do/Does + sujeito + verbo base. Do acompanha I, you, we e they; does acompanha he, she e it. Palavras interrogativas como where, when e why podem preceder essa estrutura. Quando who ou what funciona como sujeito, não se usa necessariamente do: Who lives here? Compare com Who do you visit?, em que who funciona como objeto. Be e modais podem formar perguntas por inversão própria."
       ],
       "worked": [
-        "Do you work here? Does she live nearby? Who lives here?"
+        "Do you work here? Does she live nearby? Who lives here?",
+        "Leia: Emma works at a school and teaches English on Tuesdays. A pergunta Does Emma work at a school? solicita confirmação; Where does Emma work? pergunta local; What does Emma teach? pergunta conteúdo; When does Emma teach English? pergunta dia. Who teaches English on Tuesdays? pergunta pelo sujeito e mantém teaches. Em respostas breves, Yes, she does e No, she doesn't repetem o auxiliar. Compare Where is Emma?, com be, e Can Emma teach French?, com modal. Nenhuma exige do. Pratique formular quatro perguntas a partir de Leo reads newspapers every morning. Responda Do you read newspapers? com Yes, I do ou No, I don't conforme um perfil fictício. Revise a posição do auxiliar e o uso de read em vez de reads após does. Identifique se a palavra interrogativa substitui sujeito, objeto ou circunstância."
       ],
       "warnings": [
         "Não use Does she lives? nem imponha do a toda pergunta com who."
@@ -2862,10 +2886,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Present simple negatives": {
       "theory": [
-        "Negação de verbos lexicais usa don't ou doesn't seguido de base. Be e modais possuem estruturas próprias, sem do nesse uso."
+        "Negação de verbos lexicais usa don't ou doesn't seguido de base. Be e modais possuem estruturas próprias, sem do nesse uso.",
+        "A negação com verbos lexicais utiliza do not ou does not seguido da forma base. As contrações don't e doesn't são comuns. A terceira pessoa singular recebe does, de modo que o verbo principal não recebe s nessa estrutura. Em inglês padrão, palavras como never já expressam negação e normalmente não são combinadas com don't para produzir o mesmo sentido. A posição de always e usually pode modificar o alcance da negação. Be e modais formam negativas sem do nesses usos."
       ],
       "worked": [
-        "I don't eat meat. He doesn't eat meat. She isn't hungry."
+        "I don't eat meat. He doesn't eat meat. She isn't hungry.",
+        "Leia: I don't work on Sundays. My sister doesn't work in the morning, but she works in the afternoon. She isn't at home now. A primeira frase nega trabalho aos domingos; a segunda delimita período; a terceira utiliza be para negar localização. Observe work depois de doesn't e works na afirmativa. Compare He doesn't always arrive early, que significa que nem sempre chega cedo, com He never arrives early, que nega todas as ocorrências de chegada cedo no contexto. Transforme She likes coffee, They have a car e He studies French em She doesn't like coffee, They don't have a car e He doesn't study French. Pratique explicar quais informações as negativas excluem e quais continuam possíveis. Em I don't have a car, não se conclui que a pessoa não usa nenhum veículo. A interpretação deve considerar o alcance exato da afirmação."
       ],
       "warnings": [
         "Doesn't eats é inadequado: a concordância já está no auxiliar."
@@ -2876,10 +2902,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Past simple regular verbs": {
       "theory": [
-        "Verbos regulares recebem -ed no passado, com ajustes ortográficos como love/loved, study/studied e stop/stopped. A terminação tem três padrões fonéticos principais."
+        "Verbos regulares recebem -ed no passado, com ajustes ortográficos como love/loved, study/studied e stop/stopped. A terminação tem três padrões fonéticos principais.",
+        "O passado de verbos regulares é geralmente formado por ed. Se a base termina em e, acrescenta-se d, como live/lived. Consoante seguida de y normalmente muda para ied, como study/studied; após vogal, play/played. Em determinados padrões de acento e vogal breve, a consoante final é duplicada, como stop/stopped. As terminações possuem realizações fonéticas diferentes: /t/, /d/ e uma sílaba adicional após /t/ ou /d/. Perguntas e negativas utilizam did com verbo base."
       ],
       "worked": [
-        "They walked home. She studied yesterday. Did you study?"
+        "They walked home. She studied yesterday. Did you study?",
+        "Leia: Yesterday, Maya studied for two hours, cleaned her room and stopped at the market. Studied muda y para ied, cleaned acrescenta ed e stopped duplica p. Did Maya study for two hours? utiliza study; She didn't stop at the market nega o último acontecimento. Classifique watched, played e wanted quanto à terminação: /t/, /d/ e uma sílaba adicional, respectivamente, em pronúncias usuais. Compare I visited the museum yesterday e I visit the museum every month, observando referência passada e hábito. Pratique escrever o passado de carry, arrive, plan e wash: carried, arrived, planned e washed. Depois forme duas perguntas e duas negativas relacionadas às ações. Não use did studied ou didn't stopped. A marca de passado aparece no auxiliar nas construções com did, enquanto o verbo lexical permanece na base."
       ],
       "warnings": [
         "Não duplique a consoante final de todo verbo nem pronuncie -ed sempre como sílaba separada."
@@ -2890,10 +2918,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Past simple irregular verbs": {
       "theory": [
-        "Verbos irregulares têm formas de passado particulares, que devem ser aprendidas em contexto. O particípio pode ser distinto do passado simples."
+        "Verbos irregulares têm formas de passado particulares, que devem ser aprendidas em contexto. O particípio pode ser distinto do passado simples.",
+        "Verbos irregulares possuem formas de passado não derivadas pela regra produtiva de ed. Alguns mudam a vogal, como sing/sang; outros apresentam alterações mais extensas, como buy/bought e go/went. Put e cut mantêm a forma escrita. Read também mantém a grafia, mas o passado costuma ser pronunciado /red/. Distinga passado simples de particípio: write/wrote/written, take/took/taken e see/saw/seen. Memorizar formas em frases ajuda a reconhecer função e contexto."
       ],
       "worked": [
-        "Go/went/gone; see/saw/seen; take/took/taken. She took the bus yesterday."
+        "Go/went/gone; see/saw/seen; take/took/taken. She took the bus yesterday.",
+        "Leia: Last Monday, I took a train, read a book and wrote a message to my friend. When I arrived, I bought a sandwich and went home. Took, read, wrote, bought e went são formas de passado; arrived é regular. Transforme I wrote a message em Did you write a message? e I didn't write a message. Observe que write retorna à base. Compare I saw the exhibition yesterday e I have seen the exhibition before: saw é passado simples; seen é particípio. Pratique completar uma narrativa com came, found, ate e made, identificando as bases come, find, eat e make. Depois formule perguntas com did sobre cada evento. Verifique se a forma escolhida é compatível com o auxiliar utilizado. Não aplique ed a went nem escolha o particípio apenas porque a frase apresenta referência passada. A construção inteira determina a forma necessária."
       ],
       "warnings": [
         "Não confunda past simple saw com particípio seen: I saw, I have seen."
@@ -2904,10 +2934,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Future with going to": {
       "theory": [
-        "Be going to + verbo base expressa frequentemente intenções e previsões baseadas em evidência atual. Be concorda com o sujeito e pode formar perguntas por inversão."
+        "Be going to + verbo base expressa frequentemente intenções e previsões baseadas em evidência atual. Be concorda com o sujeito e pode formar perguntas por inversão.",
+        "Be going to + verbo base é uma construção frequentemente usada para intenções já formadas e previsões relacionadas a evidências atuais. O auxiliar be concorda com o sujeito: I'm going to, she's going to e they're going to. A negação acrescenta not ao auxiliar e a pergunta inverte be e sujeito. Diferencie I'm going to the library, que pode descrever deslocamento, de I'm going to study, que apresenta uma intenção ou previsão. A diferença depende do complemento."
       ],
       "worked": [
-        "I'm going to travel. Are they going to study? Look at the clouds: it's going to rain."
+        "I'm going to travel. Are they going to study? Look at the clouds: it's going to rain.",
+        "Leia: We have bought the materials. We're going to build a model tomorrow. — Is Leo going to help? — Yes, he is, but he isn't going to arrive early. A equipe adquiriu materiais e pretende construir um modelo amanhã; Leo participará segundo a resposta, mas não pretende chegar cedo. Em Look at those dark clouds. It's going to rain, a previsão se relaciona à evidência observada. Compare I'll answer the phone, que pode apresentar decisão imediata, com I'm going to call the office after lunch, que pode expressar plano anterior. Essa diferença não é uma regra absoluta para todo contexto. Pratique escrever três intenções fictícias com sujeitos distintos, formular perguntas e acrescentar uma negativa. Confirme se o verbo depois de to permanece na base e se am, is ou are não foi omitido."
       ],
       "warnings": [
         "Não use She going to travel sem is."
@@ -2918,10 +2950,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Comparatives": {
       "theory": [
-        "Comparativos expressam diferença entre entidades. Adjetivos curtos frequentemente recebem -er; muitos adjetivos longos usam more. Formas irregulares incluem better e worse."
+        "Comparativos expressam diferença entre entidades. Adjetivos curtos frequentemente recebem -er; muitos adjetivos longos usam more. Formas irregulares incluem better e worse.",
+        "Adjetivos comparativos expressam diferença de grau entre entidades. Muitos adjetivos curtos recebem er, como small/smaller; alguns exigem ajustes ortográficos, como big/bigger e happy/happier. Muitos adjetivos mais longos utilizam more, como more interesting. Good e bad possuem formas irregulares better e worse. Than introduz o segundo termo quando explicitado. Less pode expressar grau inferior, e as ... as estabelece igualdade de grau. Evite combinar more com uma forma já marcada por er, como more smaller."
       ],
       "worked": [
-        "This room is larger than that one. This exercise is more difficult than the previous one."
+        "This room is larger than that one. This exercise is more difficult than the previous one.",
+        "Leia: Room A is larger than Room B, but Room B is quieter. Room C is more expensive than both of them. As frases comparam tamanho, ruído e preço, sem afirmar qual quarto é melhor em todos os critérios. Em This book is easier than that one, one retoma book. Compare The blue bag is as heavy as the black bag, igualdade de peso, com The blue bag is less expensive than the black bag, diferença de preço. Pratique formar comparativos de tall, easy, comfortable, good e bad: taller, easier, more comfortable, better e worse. Depois descreva três objetos fictícios utilizando medidas ou características fornecidas. Não conclua que um produto é superior apenas porque possui preço maior. O comparativo deve indicar claramente qual atributo está sendo analisado e quais entidades são comparadas."
       ],
       "warnings": [
         "Evite double comparative como more bigger; use than para introduzir o termo comparado."
@@ -2932,10 +2966,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Modal can": {
       "theory": [
-        "Can é auxiliar modal seguido de verbo base, usado para capacidade, possibilidade ou permissão conforme contexto. Perguntas invertem can e sujeito; negativas usam cannot/can't."
+        "Can é auxiliar modal seguido de verbo base, usado para capacidade, possibilidade ou permissão conforme contexto. Perguntas invertem can e sujeito; negativas usam cannot/can't.",
+        "Can é um auxiliar modal invariável seguido de verbo base. Pode expressar capacidade, possibilidade geral ou permissão, conforme contexto. A negativa é cannot ou can't, e a pergunta coloca can antes do sujeito. Não se acrescenta s na terceira pessoa nem se utiliza do para perguntar nesse padrão. Quando é necessário expressar capacidade em construções que exigem outros tempos ou infinitivo, be able to pode oferecer alternativa. Could frequentemente expressa capacidade passada ou pedidos corteses."
       ],
       "worked": [
-        "She can swim. Can I sit here? He can't come today."
+        "She can swim. Can I sit here? He can't come today.",
+        "Leia: Anna can swim, but she can't drive. Can her brother drive? — Yes, he can. A primeira frase distingue duas capacidades; a resposta confirma capacidade do irmão. Em Can you close the door?, a pergunta pode funcionar como pedido. Em Students can use the library after class, can pode indicar permissão. Compare Accidents can happen, possibilidade geral, com An accident will happen, uma previsão apresentada de maneira distinta. Transforme She can speak English em Can she speak English? e She can't speak English, observando que speak permanece na base. Pratique produzir uma frase sobre habilidade, uma sobre possibilidade e uma sobre permissão em cenários fictícios. Explique o sentido de can em cada uma. Não use She cans speak ou Does she can speak? A presença do modal determina a estrutura sintática, e a situação comunicativa orienta sua interpretação."
       ],
       "warnings": [
         "Não acrescente -s, to ou do na estrutura modal comum."
