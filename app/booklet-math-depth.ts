@@ -959,6 +959,78 @@ export const mathDepthSupplement: Record<string, Record<string, Pick<DeepChapter
       "worked": [
         "Em 12x³+18x², o máximo divisor comum de 12 e 18 é 6, e a menor potência de x é x². Portanto, 12x³+18x²=6x²(2x+3). A divisão de cada parcela por 6x² fornece respectivamente 2x e 3; a expansão confirma o resultado. Para 8x+12, o fator numérico comum é 4, e não há fator literal comum porque o segundo termo não contém x. Logo a expressão é 4(2x+3). Em −15a²b+10ab², podemos extrair 5ab, obtendo 5ab(−3a+2b). Se a expressão formar uma equação igual a zero, cada fator pode fornecer soluções. Dividir diretamente por ab poderia eliminar casos em que a ou b seja zero; a forma fatorada preserva esses casos."
       ]
+    },
+    "Conceitos e fundamentos": {
+      "theory": [
+        "Produtos notáveis são identidades obtidas pela propriedade distributiva. Sua validade não depende de valores particulares para as variáveis. Desenvolver uma expressão transforma um produto em soma de parcelas; fatorar percorre o caminho inverso e revela fatores multiplicativos. Essas duas representações podem ser úteis para objetivos diferentes: a forma desenvolvida facilita a identificação de coeficientes, enquanto a forma fatorada permite estudar zeros e simplificar quocientes. Não confunda uma identidade válida para todo valor admissível com uma equação que somente se verifica para determinados valores."
+      ],
+      "worked": [
+        "Ao desenvolver (x+2)², escreva (x+2)(x+2) e obtenha x²+2x+2x+4=x²+4x+4. Para x=3, ambas as formas valem 25. O processo inverso transforma x²+4x+4 em (x+2)². Se o trinômio for igualado a zero, a forma fatorada revela imediatamente a raiz dupla −2. Em uma interpretação geométrica, um quadrado de lado x+2, para x não negativo, possui área formada por um quadrado de lado x, dois retângulos de lados x e 2 e um quadrado de lado 2. Isso explica por que o termo central não pode ser omitido."
+      ]
+    },
+    "Quadrado da diferença": {
+      "theory": [
+        "A expansão do quadrado de uma diferença requer multiplicar a expressão por ela mesma, respeitando os sinais de todos os produtos. Ao desenvolver (a−b)(a−b), os termos mistos são −ab e −ab, enquanto o produto das duas parcelas negativas é positivo. O resultado é a²−2ab+b². Essa identidade não equivale à diferença dos quadrados, pois a²−b² surge de fatores conjugados. Quando a diferença representa um comprimento, devem ser consideradas as condições geométricas para que o comprimento seja não negativo."
+      ],
+      "worked": [
+        "Para (x−3)², a expansão é x²−6x+9. Substitua x=5: o quadrado original vale 4 e a expressão desenvolvida vale 25−30+9=4. Para calcular 98² mentalmente, utilize (100−2)²=10000−400+4=9604. Se o primeiro termo for 2x, então (2x−5)²=4x²−20x+25, pois o quadrado de 2x contém o coeficiente quatro. Uma forma de detectar erro de sinal é testar x=0: o resultado deve ser o quadrado positivo da constante. A distributividade, porém, é a justificativa que comprova a igualdade para todos os valores."
+      ]
+    },
+    "Diferença de quadrados": {
+      "theory": [
+        "Uma diferença de quadrados pode ser fatorada quando identificamos duas expressões cujos quadrados reproduzem as parcelas da subtração. O produto de fatores conjugados cancela os termos cruzados, fornecendo a identidade a²−b²=(a−b)(a+b). A soma de quadrados não segue a mesma identidade nos reais. Em expressões com fator comum, extraí-lo antes pode revelar uma diferença de quadrados que não estava evidente. A fatoração é uma transformação de expressão; a determinação de raízes requer ainda uma equação ou outra condição."
+      ],
+      "worked": [
+        "Para x²−16, reconheça 16=4² e escreva (x−4)(x+4). Se a expressão estiver igualada a zero, as soluções são 4 e −4. Em 8x²−72, retire 8 e obtenha 8(x²−9)=8(x−3)(x+3). A expansão recupera 8x²−72, confirmando que nenhum fator foi perdido. Também podemos calcular 102·98=(100+2)(100−2)=10000−4=9996. Se x²−16 aparece no numerador de uma fração com denominador x−4, o cancelamento fornece x+4 somente para x diferente de 4. A restrição original precisa acompanhar a simplificação."
+      ]
+    },
+    "Fator comum em evidência": {
+      "theory": [
+        "A fatoração por evidência utiliza a distributividade em sentido inverso: quando todos os termos compartilham um fator, podemos colocá-lo fora de parênteses. Para coeficientes inteiros, o máximo divisor comum dos valores absolutos ajuda a escolher o maior fator numérico. Para fatores literais, uma letra somente pode ser extraída se aparecer em todas as parcelas; escolhemos o menor expoente compartilhado. Depois de identificar o fator, dividimos cada termo por ele para construir a expressão interna. O procedimento deve preservar todos os termos e seus sinais. É possível extrair um fator negativo para organizar a expressão, desde que cada quociente seja ajustado corretamente."
+      ],
+      "worked": [
+        "Em 8x+20, o máximo divisor comum de 8 e 20 é 4. Logo 8x+20=4(2x+5). Não podemos extrair x porque a parcela 20 não contém essa letra. Em 15x³−10x², o fator comum é 5x², produzindo 5x²(3x−2). A expansão confirma os coeficientes e expoentes. Para resolver 15x³−10x²=0, igualamos cada fator a zero: x=0 ou x=2/3. Dividir diretamente por x² eliminaria a possibilidade x=0, por isso fatorar é mais seguro quando a variável pode ser nula. O produto nulo é utilizado apenas depois de estabelecer a igualdade com zero."
+      ]
+    },
+    "Quadrado da soma": {
+      "theory": [
+        "O quadrado de uma soma contém três parcelas porque o produto de dois binômios iguais gera quatro produtos, dos quais dois são iguais. Em (a+b)², temos a², ab, ba e b². Como a multiplicação de números reais é comutativa, os termos mistos se reúnem em 2ab. Essa relação pode ser demonstrada por uma decomposição de áreas quando as parcelas representam comprimentos não negativos. A identidade algébrica, contudo, vale também para parcelas negativas. É importante distinguir o quadrado de cada termo, que é uma operação sobre uma parcela individual, do quadrado de toda a soma."
+      ],
+      "worked": [
+        "Para (x+5)², os termos extremos são x² e 25, enquanto o termo central é 10x. Para x=2, a expressão vale 4+20+25=49, igual a 7². Em (3x+2)², o termo do meio é 12x e o resultado completo é 9x²+12x+4. Uma aplicação mental é 103²=(100+3)²=10000+600+9=10609. Se alguém escrever apenas x²+25, estará omitindo os dois produtos cruzados. A substituição de x=1 mostra imediatamente a diferença: 36 contra 26. Para fatorar a expressão desenvolvida, confirme se o termo central corresponde ao dobro do produto das raízes dos termos extremos."
+      ]
+    },
+    "Produto da soma pela diferença": {
+      "theory": [
+        "Os fatores conjugados possuem os mesmos dois termos, mas sinais opostos entre eles. Ao multiplicá-los, os termos mistos se anulam, restando o quadrado do primeiro termo menos o quadrado do segundo. Essa identidade simplifica produtos numéricos próximos de um valor central e fornece uma técnica de fatoração de polinômios. Também aparece na racionalização de denominadores que contêm uma soma de um número com uma raiz. É preciso identificar os termos completos: se o primeiro termo é 3x, seu quadrado será 9x². A ordem dos fatores não altera o produto, mas trocar a ordem das parcelas internas pode mudar seu sinal."
+      ],
+      "worked": [
+        "Em (y+5)(y−5), a expansão é y²−25. Para y=7, temos 12·2=24, igual a 49−25. Em (2x+3)(2x−3), o resultado é 4x²−9. Podemos usar o mesmo raciocínio para calcular 47·53=(50−3)(50+3)=2500−9=2491. Na fração 1/(√7+2), multiplique numerador e denominador pelo conjugado √7−2. O denominador torna-se 7−4=3, fornecendo (√7−2)/3. Não se pode aplicar a identidade a dois fatores que não são conjugados, como (x+2)(x−3); nesse caso os termos mistos não se cancelam completamente."
+      ]
+    },
+    "Fatoração por agrupamento": {
+      "theory": [
+        "A fatoração por agrupamento procura reorganizar uma soma para identificar um fator comum formado por mais de um termo. Em uma expressão de quatro parcelas, uma estratégia é dividir os termos em dois pares e fatorar cada par separadamente. Se o mesmo binômio aparecer nos dois produtos, extraia-o em evidência. A ordem original das parcelas pode ser alterada porque a adição é comutativa. Entretanto, cada parcela deve conservar seu sinal. Quando um grupo produz o oposto do binômio desejado, extrair um fator negativo pode permitir a coincidência. Nem toda expressão de quatro termos admite essa estratégia de maneira imediata."
+      ],
+      "worked": [
+        "Em x²+2x+3x+6, agrupe x²+2x e 3x+6. O primeiro grupo fornece x(x+2); o segundo, 3(x+2). Extraindo x+2, obtemos (x+2)(x+3). A expansão gera x²+5x+6, que corresponde à soma original após reunir os termos semelhantes. Em ax−ay+bx−by, extraia a de um par e b do outro, chegando a (a+b)(x−y). Se os grupos forem x²−4x−2x+8, obtenha x(x−4)−2(x−4)=(x−2)(x−4). O sinal negativo diante do segundo grupo é indispensável para reproduzir a parcela positiva oito."
+      ]
+    },
+    "Trinômio quadrado perfeito": {
+      "theory": [
+        "Um trinômio quadrado perfeito é a expansão do quadrado de um binômio. Para reconhecê-lo, identifique os quadrados dos termos extremos e calcule o dobro do produto de suas possíveis raízes. Esse valor precisa coincidir, em módulo, com o termo intermediário. Se o termo do meio é positivo, a forma usual é o quadrado da soma; se negativo, o quadrado da diferença. A presença de dois quadrados extremos não basta, pois um trinômio com termo central diferente não pode ser escrito dessa forma. O reconhecimento é útil na resolução de equações quadráticas pelo completamento de quadrados."
+      ],
+      "worked": [
+        "Para x²−8x+16, os extremos são x² e 4². O dobro do produto é 8x e o sinal central é negativo; logo x²−8x+16=(x−4)². Em 9x²+12x+4, as raízes dos extremos são 3x e 2, cujo dobro do produto é 12x. Portanto o trinômio é (3x+2)². Compare x²−6x+16: apesar dos extremos quadrados, o termo central não é −8x, de modo que essa expressão não é o quadrado de x−4. Se o primeiro trinômio for igualado a zero, a única raiz real distinta é 4, com multiplicidade dois. Essa interpretação relaciona fatoração e gráfico da parábola."
+      ]
+    },
+    "Trinômio de segundo grau": {
+      "theory": [
+        "Um trinômio quadrático mônico tem a forma x²+bx+c, com coeficiente do termo quadrático igual a um. Para fatorá-lo como (x+p)(x+q), procure números p e q que satisfaçam p+q=b e pq=c. As raízes da equação associada são −p e −q, não os próprios valores p e q. Quando os coeficientes são inteiros e os fatores também são inteiros, listar divisores da constante pode facilitar a busca. Se nenhum par simples satisfizer as condições, use o discriminante e a fórmula quadrática. Para um coeficiente principal diferente de um, a fatoração exige considerar esse coeficiente adicionalmente."
+      ],
+      "worked": [
+        "Em x²+5x+6, os números 2 e 3 somam 5 e multiplicam 6. Assim a fatoração é (x+2)(x+3), com raízes −2 e −3 se a expressão estiver igualada a zero. Em x²−x−12, procure um produto negativo e soma −1: −4 e 3 satisfazem as condições, produzindo (x−4)(x+3). Para x²+2x+2, o discriminante é −4, então não existem fatores lineares reais. Para confirmar uma fatoração, desenvolva o produto e compare todos os coeficientes com o trinômio original. Não basta verificar somente o termo constante, pois diferentes pares podem ter o mesmo produto e somas diferentes."
+      ]
     }
   },
   "Função afim": {
@@ -1366,6 +1438,112 @@ export const mathDepthSupplement: Record<string, Record<string, Pick<DeepChapter
       ],
       "worked": [
         "Para 1/√3, multiplique ambos os termos por √3 e obtenha √3/3. Em 2/√5, o resultado é 2√5/5. Para 1/(√5+2), utilize o conjugado √5−2: o denominador torna-se 5−4=1 e a fração equivale a √5−2. Uma verificação consiste em multiplicar (√5+2)(√5−2), que resulta em um. Se o denominador original contém uma variável, não esqueça as condições de existência. Racionalizar altera a forma de escrita, não o valor da expressão. Essa técnica não obriga a converter o resultado exato em aproximação decimal."
+      ]
+    }
+  },
+  "Equações e inequações": {
+    "Conceitos e fundamentos": {
+      "theory": [
+        "Resolver uma equação significa determinar os valores que tornam verdadeira uma igualdade entre duas expressões. Uma inequação, por sua vez, procura valores que satisfazem uma relação de ordem e geralmente possui um conjunto de soluções. Transformações equivalentes preservam todas as soluções da relação original. Somar ou subtrair o mesmo valor dos dois membros é uma operação válida tanto para igualdades quanto para desigualdades. Na multiplicação por uma constante negativa, a desigualdade muda de sentido, embora a igualdade permaneça válida. Restrições de domínio devem ser registradas desde o início."
+      ],
+      "worked": [
+        "Resolva 3x−6=9 somando 6 aos dois lados: 3x=15. Dividindo por 3, encontramos x=5 e verificamos 15−6=9. Se a relação fosse 3x−6≥9, o conjunto solução seria x≥5. A diferença está na pergunta: a igualdade exige exatamente nove, enquanto a desigualdade permite nove ou qualquer valor superior. Um problema de orçamento pode gerar uma inequação, pois gastar menos que o limite também é permitido. A substituição de x=6 confirma a inequação, mas não a equação original."
+      ]
+    },
+    "Equação do primeiro grau": {
+      "theory": [
+        "Uma equação linear em uma variável pode ser resolvida isolando a incógnita por meio de operações inversas. Em ax+b=c, o termo constante é removido pela subtração de b em ambos os membros. Depois divide-se pelo coeficiente a, desde que ele seja não nulo. A expressão obtida é uma solução única nos reais. Se o coeficiente for zero, o problema deixa de ser uma equação linear propriamente dita e pode apresentar uma identidade ou contradição. A interpretação do valor encontrado precisa respeitar a unidade e as restrições do enunciado."
+      ],
+      "worked": [
+        "Em 5x−7=18, some 7 aos dois membros, obtendo 5x=25. Divida por 5 e encontre x=5. A conferência produz 5·5−7=18. Uma aplicação é uma compra de cinco produtos iguais com desconto total de R$ 7 e pagamento de R$ 18: o preço unitário original é R$ 5. Já em −2x+4=10, subtraia 4 e divida por −2 para obter x=−3. Não existe inversão de sinal de igualdade ao dividir por negativo; essa regra pertence às desigualdades."
+      ]
+    },
+    "Inequação e sinal": {
+      "theory": [
+        "A ordem dos números reais é preservada ao adicionar a mesma quantidade a ambos os membros de uma desigualdade ou multiplicá-los por um número positivo. Multiplicar por um número negativo inverte a posição relativa na reta numérica, motivo pelo qual o símbolo de comparação precisa ser invertido. Essa propriedade vale também para a divisão por um número negativo. O conjunto solução deve indicar se o extremo pertence à resposta, de acordo com o símbolo original e as transformações realizadas. Não se deve multiplicar uma inequação por uma expressão de sinal desconhecido sem analisar os possíveis casos."
+      ],
+      "worked": [
+        "Para −2x≥8, divida os dois membros por −2 e inverta a comparação: x≤−4. Teste x=−5, obtendo 10≥8; o valor é admissível. Teste x=0: 0≥8 é falso. O extremo −4 pertence ao conjunto, pois produz igualdade. Em −3x<9, a divisão por −3 fornece x>−3, com extremo excluído. Na reta numérica, o primeiro resultado é representado por (−∞,−4], enquanto o segundo é (−3,+∞). A substituição de um valor interior e de um valor exterior ajuda a detectar a inversão esquecida."
+      ]
+    },
+    "Equação com parênteses": {
+      "theory": [
+        "Parênteses delimitam uma expressão que deve ser tratada como um único grupo. Em equações com um fator multiplicando um parêntese, existem duas estratégias: desenvolver por distributividade ou dividir os dois membros pelo fator, quando isso for possível e simplificar a resolução. A distributividade exige multiplicar todas as parcelas internas, inclusive as constantes negativas. Se houver incógnitas em ambos os membros, depois de eliminar os parênteses podemos reuni-las em um lado e as constantes no outro. Cada operação precisa ser aplicada à igualdade inteira. A substituição da solução na expressão original é especialmente útil para verificar sinais que podem ter sido alterados incorretamente."
+      ],
+      "worked": [
+        "Em 3(x−2)=15, podemos dividir por 3 e obter x−2=5; somando 2, encontramos x=7. Desenvolvendo primeiro, temos 3x−6=15, logo 3x=21 e x=7. Ambas as estratégias preservam a igualdade. Em −2(x+4)=6, dividir por −2 produz x+4=−3, então x=−7. Pela distributividade, −2x−8=6 e −2x=14. A conferência original é −2(−7+4)=−2·(−3)=6. Um erro comum seria expandir −2(x+4) como −2x+8; o produto do fator negativo pela constante positiva precisa ser negativo. Escolher o caminho mais curto não dispensa a verificação."
+      ]
+    },
+    "Inequação com número negativo": {
+      "theory": [
+        "Uma inequação pode exigir a divisão por um coeficiente negativo para isolar a variável. Essa operação inverte o sentido da comparação porque a função que multiplica um número por uma constante negativa é decrescente. Por exemplo, 2<5, mas −2>−5. A inversão do símbolo não altera se a desigualdade é estrita ou inclui igualdade. Um resultado com ≤ ou ≥ continua incluindo o extremo, enquanto < ou > continua excluindo. Quando o coeficiente é uma variável de sinal desconhecido, não podemos aplicar uma única regra de divisão sem separar casos positivos, negativos e eventualmente nulos."
+      ],
+      "worked": [
+        "Resolva −3x≥12 dividindo por −3: x≤−4. Para x=−6, a expressão original vale 18, que é maior que 12. O valor −4 também satisfaz porque produz igualdade. Para x=−3, o produto é 9 e a condição não vale. Em 7−2x<15, subtraia 7 para obter −2x<8. Ao dividir por −2, chegamos a x>−4. Observe que o extremo agora está excluído. Desenhe o resultado na reta e escolha um ponto de cada lado para testar a condição; isso permite conferir tanto a orientação quanto a inclusão do limite."
+      ]
+    },
+    "Equações de primeiro grau": {
+      "theory": [
+        "A forma ax+b=0 é uma maneira padronizada de escrever uma equação de primeiro grau, com a não nulo. Para obter essa forma, podemos transferir todas as parcelas para o mesmo membro mediante operações equivalentes. O coeficiente da incógnita pode ser positivo, negativo ou fracionário. A solução é o valor que cancela exatamente a expressão linear. Quando uma equação modela uma situação prática, a solução algébrica pode precisar ser descartada se não estiver no domínio admissível, como uma quantidade negativa de objetos. É importante separar a resolução matemática da interpretação contextual."
+      ],
+      "worked": [
+        "Para 4x+8=0, subtraia 8 dos dois membros: 4x=−8. Dividindo por 4, obtemos x=−2. Substitua: 4(−2)+8=0. Em 3x+5=2x+9, subtraia 2x e depois 5, obtendo x=4. A conferência fornece 17 nos dois lados. Uma equação como 2x+3=2x+3 é uma identidade, verdadeira para qualquer real, enquanto 2x+3=2x+4 é impossível. Embora as duas contenham termos de primeiro grau, o coeficiente líquido se anula ao reunir as parcelas."
+      ]
+    },
+    "Equações com parênteses": {
+      "theory": [
+        "O desenvolvimento de parênteses é útil quando uma equação apresenta vários grupos ou incógnitas dos dois lados. A distributividade permite substituir cada produto por uma soma de termos equivalentes. Depois, reunimos parcelas semelhantes dentro de cada membro e aplicamos operações inversas para isolar a incógnita. Se o grupo estiver precedido de um sinal de subtração, esse sinal funciona como multiplicação por −1 e deve ser distribuído a todos os termos. Quando uma mesma incógnita aparece várias vezes, cada ocorrência deve ser mantida até a redução correta dos coeficientes. O objetivo não é simplesmente eliminar símbolos, mas conservar uma igualdade equivalente."
+      ],
+      "worked": [
+        "Em 3(x−2)=9, divida por três e obtenha x−2=3; logo x=5. Se desenvolver, 3x−6=9 e 3x=15. Em 2(x+3)−(x−4)=15, distribua os fatores: 2x+6−x+4=15. Reunindo termos, x+10=15 e x=5. Verifique na expressão original: 2(5+3)−(5−4)=16−1=15. Já em 4(x−1)=2(x+5), temos 4x−4=2x+10, portanto 2x=14 e x=7. A substituição na igualdade original fornece 24 dos dois lados. Esses exemplos mostram como a organização das parcelas ajuda a controlar sinais."
+      ]
+    },
+    "Equações com frações": {
+      "theory": [
+        "Para resolver uma equação com denominadores numéricos, podemos multiplicar os dois membros por um múltiplo comum não nulo desses denominadores. O mínimo múltiplo comum costuma reduzir o tamanho dos coeficientes. A multiplicação precisa atingir todas as parcelas, inclusive termos que já são inteiros. Quando uma incógnita está no denominador, devemos registrar os valores proibidos antes de eliminar frações. Multiplicar por uma expressão que pode valer zero exige cuidado, pois a equação transformada pode admitir valores que não pertenciam ao domínio original. A conferência final deve sempre utilizar a relação inicial, não apenas a forma sem frações."
+      ],
+      "worked": [
+        "Para x/4=3, multiplique os dois membros por quatro e obtenha x=12. Em x/3+x/4=7, o mínimo múltiplo comum é 12. Assim 4x+3x=84, logo x=12; verifique 4+3=7. Para (x−1)/5=3/2, multiplique por dez: 2(x−1)=15, de onde x=17/2. Em 6/(x−2)=3, registre x diferente de 2. Multiplicando por x−2, obtemos 6=3(x−2) e x=4, valor permitido. Se algum cálculo produzisse x=2, seria necessário rejeitá-lo porque o denominador original não pode ser zero."
+      ]
+    },
+    "Equações do segundo grau": {
+      "theory": [
+        "Uma equação quadrática contém um termo de segundo grau com coeficiente não nulo. Dependendo da estrutura, podemos resolvê-la por fatoração, extração de raiz, completamento de quadrados ou fórmula quadrática. Quando não há termo linear, isolar x² costuma ser eficiente. Se o resultado for positivo, existem duas soluções reais opostas; se for zero, há uma única solução distinta; se for negativo, não há solução real. Para equações com termo linear, a escolha de um método depende dos coeficientes e da possibilidade de reconhecer fatores. Em problemas físicos ou geométricos, as raízes também devem ser avaliadas segundo as restrições do contexto."
+      ],
+      "worked": [
+        "Em x²−9=0, isolamos x²=9 e encontramos x=3 ou x=−3. A fatoração (x−3)(x+3)=0 fornece as mesmas soluções. Para x²−5x+6=0, escreva (x−2)(x−3)=0, logo as raízes são 2 e 3. Um retângulo com largura x, comprimento x+3 e área 40 satisfaz x²+3x−40=0. A fatoração (x+8)(x−5) fornece −8 e 5; como uma largura deve ser positiva, a resposta geométrica é 5 m se as dimensões estiverem em metros. Verifique 5·8=40 m². Não descarte uma raiz negativa sem uma restrição que justifique essa escolha."
+      ]
+    },
+    "Discriminante e número de raízes": {
+      "theory": [
+        "O discriminante de ax²+bx+c=0 é Δ=b²−4ac e determina a quantidade de raízes reais distintas. A fórmula quadrática contém a raiz quadrada desse valor; por isso seu sinal é decisivo para a existência de soluções reais. O coeficiente b deve ser elevado ao quadrado com seu sinal dentro dos parênteses. Um discriminante nulo produz duas expressões coincidentes na fórmula, correspondendo a uma raiz dupla. A interpretação gráfica associa os zeros aos pontos onde a parábola encontra o eixo horizontal. Mesmo que não existam zeros reais, a função quadrática ainda possui valores reais para entradas reais."
+      ],
+      "worked": [
+        "Para x²−5x+6=0, Δ=25−24=1 e existem duas raízes distintas, 2 e 3. Para x²−4x+4=0, Δ=16−16=0; a raiz dupla é 2. Para x²+2x+5=0, Δ=4−20=−16, então não existem raízes reais. Graficamente, a primeira parábola cruza o eixo x duas vezes, a segunda apenas toca o eixo no vértice e a terceira permanece acima dele. Em 2x²−3x−2=0, Δ=9+16=25, mostrando que o sinal de c modifica o cálculo. As raízes são (3±5)/4, isto é, 2 e −1/2."
+      ]
+    },
+    "Inequações de primeiro grau": {
+      "theory": [
+        "Resolver uma inequação linear consiste em isolar a variável preservando a relação de ordem. A solução geralmente corresponde a uma semirreta, cuja extremidade é determinada pela igualdade associada. O símbolo de comparação indica se a extremidade está incluída. Se o coeficiente líquido da variável for positivo, a divisão mantém a orientação; se negativo, inverte. Quando os coeficientes se anulam, a comparação restante pode ser verdadeira para todos os reais ou falsa para todos. É importante considerar também o domínio contextual: se a variável representa contagem, apenas os inteiros não negativos podem ser aceitos."
+      ],
+      "worked": [
+        "Em x+5≥9, subtraia cinco e obtenha x≥4. O intervalo é [4,+∞). Para 2x+3<11, obtenha 2x<8 e x<4. Uma loja oferece ingresso por R$ 12 e cobra R$ 8 de taxa fixa. Com orçamento de R$ 80, a condição é 12n+8≤80, de onde n≤6. Como n é inteiro não negativo, as possibilidades são de zero a seis ingressos. Em 5−3x≥−1, subtraia cinco e divida por −3, obtendo x≤2. Testar o limite confirma a igualdade e um ponto interior confirma a orientação."
+      ]
+    },
+    "Sistemas de inequações": {
+      "theory": [
+        "Um sistema de inequações representa várias restrições que devem ser satisfeitas simultaneamente. Cada inequação é resolvida separadamente, produzindo um conjunto de soluções. A resposta do sistema é a interseção desses conjuntos, pois o valor precisa obedecer a todas as condições. Para combinar limites inferiores, escolha o mais restritivo; para limites superiores, escolha o menor. Se os limites coincidem, o único ponto possível precisa estar incluído em todas as restrições. Caso as exigências sejam incompatíveis, a interseção é vazia. O conectivo e indica simultaneidade, enquanto uma condição alternativa com ou geralmente exige união."
+      ],
+      "worked": [
+        "Considere x>2 e x<5. A interseção é (2,5), que inclui 3 e 4, mas não os extremos. Para x≥−1 e x≤3, a resposta é [−1,3]. Se o sistema for 2x+1≥7 e x−2<4, a primeira condição fornece x≥3 e a segunda x<6, logo [3,6). Um sistema com x≥5 e x<5 não admite solução. Já x≥5 e x≤5 possui somente o valor 5. Uma aplicação é selecionar uma temperatura que satisfaça simultaneamente as exigências de duas etapas de um processo. Desenhar cada solução na reta antes de intersectar ajuda a visualizar os limites."
+      ]
+    },
+    "Inequação produto": {
+      "theory": [
+        "Uma inequação produto envolve fatores cujo sinal depende da variável. Para resolvê-la, determine os zeros de cada fator e divida a reta em intervalos delimitados por esses pontos. Dentro de cada intervalo, fatores lineares não nulos mantêm seu sinal. O produto é positivo quando os sinais são iguais e negativo quando são opostos. Os zeros pertencem ao conjunto solução apenas quando a comparação permite igualdade. Se um fator aparece elevado a potência par, seu sinal não muda ao atravessar a raiz; por isso é necessário analisar a multiplicidade em expressões mais complexas, em vez de aplicar mecanicamente a alternância de sinais."
+      ],
+      "worked": [
+        "Para (x−2)(x−5)>0, os zeros são 2 e 5. Quando x<2, ambos os fatores são negativos e o produto é positivo. Entre 2 e 5, os sinais são opostos e o produto é negativo. Acima de 5, ambos são positivos. Portanto a resposta é (−∞,2)∪(5,+∞). Testando x=0, obtemos 10; testando x=3, obtemos −2; e testando x=6, obtemos 4. Se a comparação fosse ≤0, a solução seria [2,5], incluindo os zeros. Em (x−2)²>0, todos os reais exceto 2 satisfazem a condição, pois a raiz de multiplicidade par não provoca mudança de sinal."
       ]
     }
   }
