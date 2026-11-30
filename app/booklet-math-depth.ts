@@ -829,6 +829,110 @@ export const mathDepthSupplement: Record<string, Record<string, Pick<DeepChapter
       "worked": [
         "Uma escola consultou 40 estudantes. Dezoito estudam inglês, doze estudam espanhol e cinco estudam ambos. Separe o diagrama em três regiões disjuntas: somente inglês, 18−5=13; somente espanhol, 12−5=7; ambos, 5. Somando as três regiões, obtemos 25 estudantes. Restam 15 que não estudam nenhum desses idiomas. A soma direta 18+12=30 não representa pessoas distintas. Em outra turma, 16 preferem futebol, 10 vôlei e quatro praticam ambos. A união contém 16+10−4=22 participantes. A operação não pressupõe independência estatística, apenas a correta identificação da sobreposição. Se a pergunta solicitasse exatamente uma preferência, deveríamos excluir os quatro integrantes da interseção e obter 18."
       ]
+    },
+    "Conceitos e fundamentos": {
+      "theory": [
+        "Os conjuntos numéricos ampliam as possibilidades de resolver problemas. A subtração de naturais pode produzir um inteiro negativo; a divisão de inteiros com divisor não nulo pode exigir um racional; a diagonal de um quadrado de lado unitário exige um real irracional. A classificação deve considerar o valor exato. Uma raiz quadrada que simplifica para um inteiro pertence também aos racionais e reais, enquanto uma aproximação decimal finita de um irracional não é o próprio número."
+      ],
+      "worked": [
+        "Considere uma pessoa que conta 12 objetos, registra dívida de R$ 8, divide três litros entre quatro recipientes e mede a diagonal de um quadrado de lado 1 m. Os valores são 12, −8, 3/4 e √2. O menor conjunto usual que contém cada valor é, respectivamente, N, Z, Q e R. Para √2, arredondar para 1,41 facilita uma medição aproximada, mas altera o valor exato. Como 1,41=141/100, a aproximação é racional."
+      ]
+    },
+    "Inclusão entre conjuntos": {
+      "theory": [
+        "Uma inclusão própria significa que todo elemento do conjunto menor pertence ao maior e existe pelo menos um elemento do maior que não está no menor. Demonstrar que uma inclusão é falsa exige somente um contraexemplo. Para comprovar que todos os inteiros são racionais, escrevemos um inteiro arbitrário k como k/1. Já afirmar que todos os racionais são inteiros é falso, pois 1/2 não é inteiro. A inclusão descreve uma relação universal, independentemente da quantidade de exemplos escolhidos."
+      ],
+      "worked": [
+        "Monte uma tabela de pertinência com 0, −3, 5/2 e √3. O zero pertence a N, Z, Q e R; −3 pertence a Z, Q e R; 5/2 pertence a Q e R; √3 pertence apenas aos reais entre esses quatro conjuntos. A tabela apresenta contraexemplos para as inclusões inversas. Os inteiros positivos estão contidos em N, mas não coincidem com N porque a convenção adotada inclui zero."
+      ]
+    },
+    "Dízimas e irracionais": {
+      "theory": [
+        "Para determinar se uma fração possui decimal finito, reduza primeiro a expressão à forma irredutível. O denominador precisa dividir alguma potência de dez, que contém somente fatores primos dois e cinco. Se houver outro fator primo após a simplificação, a divisão decimal produzirá restos que acabam se repetindo, originando um período. Um número irracional não apresenta essa regularidade global. Observar alguns algarismos iguais em uma aproximação não basta para concluir que toda a expansão seja periódica."
+      ],
+      "worked": [
+        "Compare 6/15, 3/14 e 9/32. A primeira fração simplifica para 2/5=0,4. A segunda já é irredutível e o fator sete impede uma expansão finita. A terceira tem denominador 2⁵ e pode ser escrita 0,28125. Para transformar 0,454545… em fração, escreva x igual à dízima e obtenha 100x−x=45. Assim x=45/99=5/11. Nenhum período finito representa exatamente √3."
+      ]
+    },
+    "Intervalos reais": {
+      "theory": [
+        "A notação de intervalos resume condições sobre números reais. Uma desigualdade com igualdade permitida inclui o limite correspondente; uma desigualdade estrita exclui esse limite. Para construir um intervalo a partir de duas condições simultâneas, identifique a maior restrição inferior e a menor restrição superior. Se os limites forem incompatíveis, a interseção será vazia. Em uma reta numérica, um ponto preenchido representa um extremo incluído e um ponto vazio indica exclusão. O símbolo de infinito descreve ausência de limite finito, não um número real."
+      ],
+      "worked": [
+        "Considere duas exigências para a temperatura de um processo: T≥18 e T<26, em graus Celsius. Os valores admissíveis formam [18,26). A leitura 18 é permitida, mas 26 não é. Se uma segunda etapa exige T>22, o intervalo simultâneo torna-se (22,26). Se o processo aceitar alternativamente T≤10 ou T≥30, o conjunto é a união (−∞,10]∪[30,+∞). Não use um único intervalo de 10 a 30, pois ele descreveria justamente parte dos valores não aceitos."
+      ]
+    },
+    "União e interseção": {
+      "theory": [
+        "Operações entre conjuntos são determinadas pela pertinência de seus elementos. Para a união, basta pertencer a pelo menos um conjunto; para a interseção, é necessário pertencer aos dois. O conectivo ou da união é inclusivo: um elemento que pertence simultaneamente aos conjuntos continua fazendo parte da união, sem ser repetido. Em problemas com conjuntos de números, identifique se os elementos estão listados ou definidos por uma condição. A mesma operação pode ser representada com diagramas, listas ou intervalos."
+      ],
+      "worked": [
+        "Para A={2,4,6} e B={4,6,8}, a união é {2,4,6,8} e a interseção é {4,6}. Se C={1,3,5}, a interseção A∩C é vazia. Considere agora A como os múltiplos positivos de dois até 12 e B como os múltiplos positivos de três até 12. Os elementos comuns são 6 e 12, múltiplos de seis. Uma seleção de números que satisfaz ambas as condições utiliza a interseção; se bastar satisfazer qualquer uma, utiliza a união."
+      ]
+    },
+    "Números naturais e sucessores": {
+      "theory": [
+        "A sequência dos naturais permite associar uma posição a cada contagem inteira não negativa. O sucessor é sempre uma unidade maior, enquanto o antecessor só permanece natural quando o número inicial é positivo. A representação decimal organiza valores por potências de dez: ao passar de 99 para 100, alteramos várias posições dos algarismos, mas o valor aumenta exatamente uma unidade. O princípio da contagem também distingue o primeiro e o último elemento de uma lista da quantidade total de elementos entre eles."
+      ],
+      "worked": [
+        "Uma biblioteca numera suas caixas de 98 a 103, incluindo as extremidades. A lista possui seis caixas, pois 103−98+1=6. O sucessor de 99 é 100, e o sucessor de 999 é 1000. Uma caixa com número zero pode integrar uma lista que começa em zero; nesse caso, as caixas de 0 a 9 totalizam dez. Se o sistema utiliza apenas números naturais, procurar o antecessor de zero não produz uma etiqueta válida. A resposta depende da convenção de numeração adotada."
+      ]
+    },
+    "Inteiros e reta numérica": {
+      "theory": [
+        "Os números inteiros representam estados em relação a uma referência, como saldo bancário, altitude em relação ao nível do mar ou temperatura em relação a zero. Na reta, a orientação crescente permite ordenar os valores independentemente de seus módulos. Um deslocamento positivo leva para a direita e um deslocamento negativo leva para a esquerda. A distância percorrida em um único deslocamento corresponde ao módulo da diferença entre as posições e nunca é negativa. Não confunda a coordenada final com o comprimento do deslocamento."
+      ],
+      "worked": [
+        "Um elevador começa no andar −4 e sobe sete níveis, chegando ao andar 3. A diferença de posições é 3−(−4)=7. Se depois desce cinco níveis, termina no andar −2; o segundo deslocamento é −5 e sua distância é cinco. Entre −9 e −3, o maior inteiro é −3, porque está mais à direita. A distância entre esses pontos é |−3−(−9)|=6. O módulo de −9 é maior que o de −3, mas essa comparação não determina a ordem dos números com sinal."
+      ]
+    },
+    "Módulo e oposto": {
+      "theory": [
+        "O oposto aditivo de um número é o valor que, somado a ele, produz zero. O módulo mede uma distância e pode ser interpretado por uma função definida em duas partes: para x não negativo, |x|=x; para x negativo, |x|=−x. Por isso, o módulo de um número e o de seu oposto são iguais. A distância entre dois números utiliza o módulo da diferença. Essa interpretação permite resolver igualdades de módulo representando pontos equidistantes de uma referência na reta numérica."
+      ],
+      "worked": [
+        "Uma temperatura de −12 °C possui módulo 12, e seu oposto é 12 °C. Para uma temperatura de 12 °C, o módulo ainda é 12, mas o oposto passa a −12 °C. A equação |x−3|=5 descreve pontos a cinco unidades de 3. Eles são x=8 e x=−2. Substituindo, encontramos |8−3|=5 e |−2−3|=5. Uma igualdade |x|=−4 não admite solução real, pois uma distância não pode ser negativa. Já |x|=0 admite apenas x=0."
+      ]
+    },
+    "Frações equivalentes": {
+      "theory": [
+        "A equivalência de frações expressa que numerador e denominador podem mudar sem alterar a razão representada. Ao multiplicar ambos por um mesmo inteiro não nulo, introduzimos um fator igual a um na expressão. Para simplificar, dividimos os dois termos por um divisor comum; usando o máximo divisor comum, chegamos diretamente a uma fração irredutível. Uma comparação por produtos cruzados evita converter para decimais e funciona inclusive quando a expansão decimal é infinita. O denominador deve permanecer diferente de zero em todas as etapas."
+      ],
+      "worked": [
+        "Para verificar se 3/4 e 18/24 são equivalentes, compare 3·24=72 e 4·18=72. Simplificando 18/24 pelo divisor comum seis, recuperamos 3/4. Em uma receita, três quartos de litro também correspondem a seis oitavos do mesmo litro, ou 750 mililitros. Já somar dois aos termos de 3/4 produz 5/6, que não representa a mesma quantidade. Em uma fração negativa, −6/8, simplificar por dois resulta em −3/4. O sinal pode ser colocado no numerador sem modificar o racional representado."
+      ]
+    },
+    "Dízimas periódicas": {
+      "theory": [
+        "A fração geratriz de uma dízima é obtida criando duas expressões com a mesma parte decimal infinita. Quando subtraímos essas igualdades, a parte periódica se cancela exatamente. Se o período possui k algarismos e começa logo após a vírgula, multiplicar por 10ᵏ alinha os blocos repetidos. Quando há algarismos não periódicos antes do período, são necessárias duas potências de dez que alinhem somente a repetição. A fração resultante deve ser simplificada quando seus termos apresentam um divisor comum."
+      ],
+      "worked": [
+        "Para x=0,111…, temos 10x=1,111…; subtraindo x, obtemos 9x=1 e x=1/9. Em y=0,2333…, as expressões 100y=23,333… e 10y=2,333… produzem 90y=21, logo y=7/30. Em z=0,123123…, multiplicamos por mil, obtendo 999z=123 e z=41/333. O cálculo não utiliza um decimal truncado: as partes infinitas são idênticas e se cancelam. Se substituirmos 0,111… por 0,111, teremos 111/1000, que é outro racional, embora próximo de 1/9."
+      ]
+    },
+    "Irracionais e raízes": {
+      "theory": [
+        "Raízes de quadrados perfeitos inteiros são inteiras, enquanto raízes quadradas de inteiros positivos que não são quadrados perfeitos são irracionais. A fatoração em primos ajuda a reconhecer essa diferença: um quadrado perfeito possui expoentes pares em todos os seus fatores primos. Ao extrair um fator quadrado de um radical, podemos simplificar a expressão sem necessariamente torná-la racional. Uma representação decimal arredondada é útil para cálculos aproximados, mas a expressão com radical conserva o valor exato. A classificação deve ocorrer após a simplificação."
+      ],
+      "worked": [
+        "Compare √36, √18 e √(9/16). A primeira raiz vale 6 e pertence aos naturais. A segunda pode ser escrita 3√2; continua irracional porque multiplicar √2 por um racional não nulo não a transforma em racional. A terceira vale 3/4 e pertence aos racionais. Uma diagonal de quadrado de lado 3 cm mede 3√2 cm, aproximadamente 4,24 cm. O resultado aproximado não deve ser usado como evidência de que a diagonal seja racional. O radical exato e a medida arredondada cumprem finalidades diferentes."
+      ]
+    },
+    "Inclusão de conjuntos": {
+      "theory": [
+        "Uma forma de aplicar a cadeia de inclusões consiste em traduzir condições de pertinência em possibilidades para uma incógnita. Se uma questão informa que x é inteiro, sabemos automaticamente que x pode ser escrito como fração de inteiros e pertence aos reais. Entretanto, uma condição de racionalidade não garante que x seja inteiro. Os irracionais formam o complemento de Q dentro de R, e não um conjunto que contém os racionais. A representação por conjuntos encaixados deve manter os irracionais fora da região racional."
+      ],
+      "worked": [
+        "Suponha que x=−7 e que se pergunte se x pertence simultaneamente a Q e R. A resposta é sim, porque −7=−7/1. Para y=2/3, a mesma conclusão vale, mas y não pertence a Z. Se um problema exige x natural e x<0, não existe solução nessa convenção. Se exige x inteiro e x entre −2 e 2, incluindo os limites, temos cinco valores possíveis. A inclusão permite descartar ou aceitar categorias sem precisar alterar o valor de cada elemento."
+      ]
+    },
+    "Intervalos abertos e fechados": {
+      "theory": [
+        "A diferença entre intervalos abertos e fechados está na inclusão dos pontos extremos, não na quantidade de pontos interiores. Entre dois reais distintos existem infinitos números reais, independentemente dos colchetes. Para intersectar intervalos, avalie as restrições em cada extremo: um ponto pertence à interseção somente se pertencer aos dois conjuntos. Para unir intervalos que se encontram, o ponto de contato precisa estar incluído em pelo menos um deles para evitar uma lacuna. Essas regras são importantes quando uma condição representa limites de operação ou tolerâncias."
+      ],
+      "worked": [
+        "O intervalo (−1,2) inclui zero e 1,5, mas exclui −1 e 2. A interseção de [0,3] com (2,5] é (2,3], porque 2 está excluído do segundo e 3 está incluído nos dois. A união [0,2]∪(2,4] equivale a [0,4], pois o primeiro intervalo inclui o ponto de contato. Já [0,2)∪(2,4] exclui exatamente o número 2 e não pode ser substituída por [0,4]. Desenhar os extremos na reta facilita a conferência."
+      ]
     }
   },
   "Produtos notáveis e fatoração": {
