@@ -364,6 +364,40 @@ async function main(){
   }
  }
 
+ // Real catalog regression: the reported Algebra/Operations failure must no longer require any AI.
+ for(const format of ["teoria","com-atividades"]){
+  for(const topic of ["Álgebra","Operações"]){
+   const lessons=getMathLessons(topic).map(l=>({...l,explain:l.body}));
+   const expected=topic==="Álgebra"?18:20;
+   assert.equal(lessons.length,expected);
+   for(const limit of [...new Set([5,10,15,expected])]){
+    const r=createOfflineBooklet({subject:"Matemática",topic,limit,lessons,format,sourceSubject:"Matemática",sourceTopic:topic});
+    assert.ok(r.document,topic+" "+limit+" "+format+": "+r.reason+" "+r.missing.join(", "));
+    assert.equal(r.reviewed,limit);assert.equal(r.missing.length,0);
+   }
+  }
+  const parts=["Porcentagem","Álgebra","Geometria","Operações"].map(topic=>{
+   const lessons=getMathLessons(topic).map(l=>({...l,explain:l.body}));
+   return {name:topic,result:createOfflineBooklet({subject:"Matemática",topic,limit:5,lessons,format,sourceSubject:"Matemática",sourceTopic:topic})};
+  });
+  const merged=combineOfflineBooklets("Matemática",parts);
+  assert.ok(merged.document,"Seleção do print: "+merged.missing.join(", "));
+  assert.equal(merged.reviewed,20);assert.equal(merged.requested,20);assert.equal(merged.missing.length,0);
+  console.log("Matemática print Álgebra: "+format+"; 20/20 capítulos editoriais SEM IA");
+ }
+ // Inventory across all mathematics topics: expose actual gaps without disguising them as complete.
+ const {mathTopics}=require("../app/math-curriculum.ts");
+ for(const topic of mathTopics){
+  const lessons=topic==="Frações"?fractionUnits.map(l=>({...l,feedback:l.explain})):getMathLessons(topic).map(l=>({...l,explain:l.body}));
+  let reviewed=0;const missing=[];
+  for(let offset=0;offset<lessons.length;offset+=20){
+   const batch=lessons.slice(offset,offset+20);
+   const r=createOfflineBooklet({subject:"Matemática",topic,limit:batch.length,lessons:batch,format:"teoria",sourceSubject:"Matemática",sourceTopic:topic});
+   reviewed+=r.reviewed;missing.push(...r.missing);
+  }
+  console.log("AUDITORIA MATEMÁTICA "+topic+": "+reviewed+"/"+lessons.length+(missing.length?" | "+missing.join("; "):""));
+ }
+
  // Reproduce the reported four-topic selection, 5 chapters per topic, in both formats.
  // Synthetic paragraphs verify only structure, ordering and preservation, not factual content or real AI.
  for(const format of ["teoria","com-atividades"]){
