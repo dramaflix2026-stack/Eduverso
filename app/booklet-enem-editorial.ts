@@ -718,10 +718,13 @@ export const enemEditorial: Record<string, Record<string, DeepChapter>> = {
   "Matemática ENEM": {
     "Leitura de enunciados": {
       "theory": [
-        "Identifique o objetivo da questão, as grandezas, unidades e restrições antes de selecionar uma operação. Transforme informações verbais em equações, diagramas ou tabelas. Dados acessórios não precisam ser utilizados."
+        "Identifique o objetivo da questão, as grandezas, unidades e restrições antes de selecionar uma operação. Transforme informações verbais em equações, diagramas ou tabelas. Dados acessórios não precisam ser utilizados.",
+        "Uma estratégia é ler inicialmente a pergunta final e identificar a incógnita. Na segunda leitura, organize os dados em uma representação adequada. Se o problema fornece uma tabela de consumo por mês, por exemplo, observe se cada coluna expressa valores acumulados ou mensais. A diferença entre essas interpretações pode alterar completamente o cálculo.",
+        "Quando o enunciado descreve uma decisão, examine também o critério de comparação. Menor preço por unidade, menor gasto total e maior economia percentual são objetivos distintos. Em questões envolvendo tempo, velocidade e distância, converta as unidades antes de substituir os dados na fórmula. Faça uma estimativa para verificar se o resultado é razoável."
       ],
       "worked": [
-        "Uma tarifa de R$ 90 mais R$ 2 por unidade resulta em C=90+2x. Para 35 unidades, C=90+70=R$ 160; a parcela variável isolada é R$ 70."
+        "Uma tarifa de R$ 90 mais R$ 2 por unidade resulta em C=90+2x. Para 35 unidades, C=90+70=R$ 160; a parcela variável isolada é R$ 70.",
+        "Considere dois planos de telefonia: A cobra R$ 30 fixos mais R$ 2 por unidade adicional e B cobra R$ 50 fixos mais R$ 1 por unidade. Igualando 30+2x=50+x, resulta x=20. Abaixo de 20 unidades, A é mais barato; acima de 20, B é mais barato. Se o enunciado pede o plano para 25 unidades, compare R$ 80 e R$ 75, escolhendo B. A igualdade sozinha não responde qual plano é melhor fora do ponto de equilíbrio."
       ],
       "warnings": [
         "Não escolha operações apenas por palavras como total ou diferença; confira o que a pergunta solicita."
@@ -732,10 +735,13 @@ export const enemEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Operações e prioridades": {
       "theory": [
-        "Resolva agrupamentos, potências e raízes, multiplicações e divisões, depois adições e subtrações. Operações de mesma prioridade são executadas da esquerda para a direita. Parênteses permitem modelar agrupamentos reais."
+        "Resolva agrupamentos, potências e raízes, multiplicações e divisões, depois adições e subtrações. Operações de mesma prioridade são executadas da esquerda para a direita. Parênteses permitem modelar agrupamentos reais.",
+        "Subtração e divisão não são associativas: modificar o agrupamento altera o resultado. Por exemplo, (18−6)−3=9, mas 18−(6−3)=15. Já a adição e a multiplicação de números reais são associativas, permitindo reorganizar agrupamentos sem modificar o valor. A propriedade distributiva permite desenvolver expressões como 4(7+3)=28+12.",
+        "Em uma questão financeira, o agrupamento deve representar corretamente os custos que se repetem. Uma taxa de entrega paga uma única vez deve ficar fora da multiplicação pela quantidade, enquanto um custo de embalagem por unidade deve ficar dentro dela. Potências representam multiplicações repetidas e não devem ser confundidas com multiplicação simples: 3²=9, enquanto 3×2=6."
       ],
       "worked": [
-        "Em 24−3×(2+4), primeiro 2+4=6, depois 3×6=18 e finalmente 24−18=6. Três kits de R$ 12+R$ 8 custam 3×(12+8)=R$ 60."
+        "Em 24−3×(2+4), primeiro 2+4=6, depois 3×6=18 e finalmente 24−18=6. Três kits de R$ 12+R$ 8 custam 3×(12+8)=R$ 60.",
+        "Uma escola compra oito conjuntos, cada um com três cadernos de R$ 7 e duas canetas de R$ 4, e paga uma entrega única de R$ 15. A expressão correta é 8×(3×7+2×4)+15. Primeiro, o custo de cada conjunto é 21+8=29; depois, os oito conjuntos custam R$ 232; finalmente, o total é R$ 247. Se a entrega fosse cobrada por conjunto, a expressão seria diferente. Essa distinção é mais importante que simplesmente memorizar a ordem das operações."
       ],
       "warnings": [
         "Não some antes de multiplicar sem agrupamento que determine isso."
@@ -746,10 +752,13 @@ export const enemEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Frações em contextos": {
       "theory": [
-        "Uma fração a/b, b diferente de zero, expressa razão, divisão ou operador sobre uma quantidade. Identifique o inteiro de referência. Para somar frações, encontre denominador comum; para calcular uma parte, multiplique pela fração."
+        "Uma fração a/b, b diferente de zero, expressa razão, divisão ou operador sobre uma quantidade. Identifique o inteiro de referência. Para somar frações, encontre denominador comum; para calcular uma parte, multiplique pela fração.",
+        "Frações equivalentes representam a mesma razão, mesmo quando seus numeradores e denominadores são diferentes. Multiplicar ou dividir ambos pelo mesmo número não nulo conserva o valor. Essa propriedade permite comparar frações de denominadores distintos sem recorrer a aproximações decimais. Quando as frações se referem a inteiros diferentes, porém, a comparação das parcelas absolutas exige conhecer as bases.",
+        "Na divisão por uma fração não nula, multiplica-se pelo seu inverso. Uma interpretação concreta consiste em descobrir quantas porções de determinado tamanho cabem em uma quantidade total. Na multiplicação de frações, numeradores e denominadores são multiplicados; simplificar fatores antes da operação pode reduzir o trabalho e evitar erros aritméticos."
       ],
       "worked": [
-        "Em um reservatório de 240 L, 3/8 correspondem a 90 L. Retirar 1/3 dessa água significa retirar 30 L, restando 60 L."
+        "Em um reservatório de 240 L, 3/8 correspondem a 90 L. Retirar 1/3 dessa água significa retirar 30 L, restando 60 L.",
+        "Uma associação dispõe de 360 refeições. Reserva 2/5 para uma comunidade e 1/3 para outra, ambas calculadas sobre o total. O denominador comum é 15: 2/5+1/3=6/15+5/15=11/15. Foram destinadas 264 refeições, restando 96. Se a segunda fração incidisse sobre o que restou após a primeira entrega, a conta mudaria: primeiro sairiam 144 refeições e, depois, 72 das 216 restantes. Nesse caso, o saldo seria 144. As expressões sobre o total e do restante precisam ser interpretadas com cuidado."
       ],
       "warnings": [
         "Não some denominadores e não confunda fração do total com fração de uma parte."
@@ -760,10 +769,13 @@ export const enemEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Porcentagem básica": {
       "theory": [
-        "Porcentagem é razão de base 100. A parcela é obtida por total×p/100; a taxa é calculada por parcela/total×100, quando o total é não nulo. Identificar a base evita erros em comparações."
+        "Porcentagem é razão de base 100. A parcela é obtida por total×p/100; a taxa é calculada por parcela/total×100, quando o total é não nulo. Identificar a base evita erros em comparações.",
+        "Uma taxa percentual não informa, isoladamente, o tamanho absoluto de um fenômeno. Dois grupos podem apresentar a mesma porcentagem e números de pessoas muito diferentes. Ao interpretar tabelas, verifique se a base corresponde à população completa, aos respondentes de uma pesquisa ou a um subconjunto. Percentuais de categorias mutuamente exclusivas e exaustivas totalizam 100%, admitindo pequenas diferenças por arredondamento.",
+        "Para recuperar o total, divida a parcela pela taxa decimal, desde que ela seja diferente de zero. Essa operação aparece em pesquisas, descontos, aproveitamento escolar e participação de mercado. Quando a porcentagem é maior que 100%, a parcela pode superar a base, como em metas excedidas ou variações relativas elevadas."
       ],
       "worked": [
-        "Em uma turma de 80 estudantes, 28 usam transporte coletivo: 28/80=0,35=35%. Uma ausência de 15% representa 12 estudantes."
+        "Em uma turma de 80 estudantes, 28 usam transporte coletivo: 28/80=0,35=35%. Uma ausência de 15% representa 12 estudantes.",
+        "Uma escola tem 240 alunos no período da manhã e 160 à tarde. Participam de um projeto 25% dos alunos da manhã e 40% dos alunos da tarde. Calcule separadamente: 0,25×240=60 e 0,40×160=64. São 124 participantes entre 400 estudantes, equivalentes a 31%. A média simples de 25% e 40%, igual a 32,5%, não é a taxa geral porque os grupos possuem tamanhos diferentes. A taxa combinada deve ser calculada pelos totais ou pela média ponderada pelas populações."
       ],
       "warnings": [
         "Uma passagem de 20% a 25% representa 5 pontos percentuais ou aumento relativo de 25%, não 5% de aumento relativo."
@@ -774,10 +786,13 @@ export const enemEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Desconto percentual": {
       "theory": [
-        "Desconto de p% aplica o fator 1−p/100 ao preço inicial. Em descontos sucessivos, cada fator atua sobre o valor atualizado; a taxa acumulada é um menos o produto dos fatores."
+        "Desconto de p% aplica o fator 1−p/100 ao preço inicial. Em descontos sucessivos, cada fator atua sobre o valor atualizado; a taxa acumulada é um menos o produto dos fatores.",
+        "Em comparação de ofertas, utilize o preço efetivamente pago e considere eventuais custos adicionais explicitados no problema. O maior desconto percentual não garante o menor preço final, pois produtos podem partir de preços diferentes. Também é importante distinguir desconto aplicado ao preço de tabela de abatimento fixo em reais.",
+        "Quando o desconto é informado junto ao valor final, recupere o preço original dividindo pelo fator de redução. Se um desconto é de 100%, o preço final é zero e essa informação sozinha não permite determinar o preço inicial. Para descontos inferiores a 100%, a recuperação por divisão é possível."
       ],
       "worked": [
-        "R$ 250 com desconto de 20% custa R$ 200. Outro desconto de 10% resulta em R$ 180. A redução acumulada é 1−0,8×0,9=28%."
+        "R$ 250 com desconto de 20% custa R$ 200. Outro desconto de 10% resulta em R$ 180. A redução acumulada é 1−0,8×0,9=28%.",
+        "Uma loja anuncia um produto por R$ 360 com 25% de desconto e entrega de R$ 20. O custo é 360×0,75+20=R$ 290. Outra loja vende o mesmo produto por R$ 320 com 15% de desconto e entrega de R$ 12. O custo é 320×0,85+12=R$ 284. Apesar da taxa menor, a segunda oferta é mais barata por R$ 6. Observe que a entrega foi somada depois do desconto porque a condição informada se aplica somente ao produto. Se o enunciado definisse desconto sobre o pedido inteiro, o cálculo deveria incluir a entrega na base."
       ],
       "warnings": [
         "Não some descontos sucessivos nem confunda preço final com economia."
@@ -788,10 +803,13 @@ export const enemEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Aumento percentual": {
       "theory": [
-        "Aumento de p% multiplica a base por 1+p/100. Para recuperar o preço inicial, divida o valor final pelo fator. Variações sucessivas usam fatores multiplicativos."
+        "Aumento de p% multiplica a base por 1+p/100. Para recuperar o preço inicial, divida o valor final pelo fator. Variações sucessivas usam fatores multiplicativos.",
+        "Quando uma quantidade cresce de A para B, com A positiva, a taxa relativa é (B−A)/A. Multiplique por 100 para expressá-la em porcentagem. Uma diferença absoluta igual pode corresponder a taxas muito distintas quando as bases mudam. Por exemplo, aumentar dez unidades sobre cinquenta representa 20%, enquanto aumentar dez sobre duzentas representa 5%.",
+        "Para analisar crescimento sucessivo, construa uma sequência de valores ou multiplique os fatores. Se um valor cresce 10% no primeiro período e 20% no segundo, o fator total é 1,10×1,20=1,32. A taxa acumulada é 32%, não 30%. Esse raciocínio é aplicável a preços, produção, população e rendimentos quando os dados descrevem variações percentuais."
       ],
       "worked": [
-        "R$ 400 com aumento de 12% passa a R$ 448. Redução posterior de 12% resulta em 448×0,88=R$ 394,24, isto é, queda acumulada de 1,44%."
+        "R$ 400 com aumento de 12% passa a R$ 448. Redução posterior de 12% resulta em 448×0,88=R$ 394,24, isto é, queda acumulada de 1,44%.",
+        "Uma fábrica produz 800 unidades mensais e aumenta a produção em 15%, alcançando 920 unidades. No mês seguinte, estabelece como objetivo produzir 1.012 unidades. A nova meta exige (1012−920)/920=0,10, ou 10% de crescimento sobre o mês anterior. Em relação ao início, o aumento é (1012−800)/800=26,5%. A diferença de 26,5% não é a soma aritmética das taxas de 15% e 10%; ela inclui o crescimento de 10% sobre a parcela acrescentada anteriormente."
       ],
       "warnings": [
         "Não retire a mesma porcentagem do preço final para desfazer um aumento."
@@ -802,10 +820,13 @@ export const enemEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Razão e proporção": {
       "theory": [
-        "Razão compara grandezas por divisão; proporção é igualdade de razões. Em a/b=c/d, com denominadores não nulos, vale ad=bc. Taxas unitárias facilitam comparar custos e produtividade."
+        "Razão compara grandezas por divisão; proporção é igualdade de razões. Em a/b=c/d, com denominadores não nulos, vale ad=bc. Taxas unitárias facilitam comparar custos e produtividade.",
+        "Razões podem relacionar grandezas de mesma natureza, produzindo um número sem unidade, ou grandezas diferentes, gerando uma taxa com unidade, como quilômetros por litro ou reais por quilograma. Para comparar taxas, mantenha as unidades e a orientação da razão consistentes. Uma taxa de consumo em litros por quilômetro possui interpretação inversa da eficiência em quilômetros por litro.",
+        "Na divisão proporcional de um total, some os pesos da razão e calcule o valor correspondente a cada parte. Se dois grupos devem dividir uma verba na razão 3:5, o total possui oito partes; o primeiro recebe três oitavos e o segundo, cinco oitavos. Essa divisão não pressupõe que os dois valores tenham a mesma diferença absoluta em qualquer total."
       ],
       "worked": [
-        "300 g de farinha para 4 porções correspondem a 75 g por porção; 10 porções exigem 750 g. Produtos de R$ 12 por 400 g e R$ 18 por 750 g custam R$ 30/kg e R$ 24/kg."
+        "300 g de farinha para 4 porções correspondem a 75 g por porção; 10 porções exigem 750 g. Produtos de R$ 12 por 400 g e R$ 18 por 750 g custam R$ 30/kg e R$ 24/kg.",
+        "Uma cooperativa divide R$ 1.440 entre três projetos na razão 2:3:7. A soma dos pesos é 12, logo cada parte corresponde a R$ 120. Os projetos recebem R$ 240, R$ 360 e R$ 840. Para conferir, some as parcelas e compare suas razões: 240/120=2, 360/120=3 e 840/120=7. Se um projeto tivesse direito a uma parcela fixa adicional, ela precisaria ser tratada separadamente antes de distribuir o restante. Ignorar essa condição produziria uma divisão incompatível com as regras informadas."
       ],
       "warnings": [
         "Nem toda relação entre grandezas é proporcional; verifique a constância da razão."
@@ -816,10 +837,13 @@ export const enemEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Regra de três direta": {
       "theory": [
-        "Grandezas diretamente proporcionais mantêm razão constante y/x=k, para x não nulo. Quando uma dobra, a outra dobra, sob as mesmas condições. Taxas fixas ou limites podem invalidar esse modelo."
+        "Grandezas diretamente proporcionais mantêm razão constante y/x=k, para x não nulo. Quando uma dobra, a outra dobra, sob as mesmas condições. Taxas fixas ou limites podem invalidar esse modelo.",
+        "Uma tabela de proporcionalidade direta deve conter pares cuja razão entre as grandezas seja constante. Uma representação gráfica dessa relação é uma reta que passa pela origem. Uma função afim com termo fixo, embora também tenha gráfico retilíneo, não representa proporcionalidade direta quando esse termo é diferente de zero.",
+        "Em problemas de consumo e produção, é possível resolver pela taxa unitária, pela multiplicação cruzada ou por fatores de escala. Escolha o método que simplifique as contas e mantenha as unidades explícitas. A multiplicação cruzada é uma consequência da igualdade entre razões e não um procedimento que pode ser aplicado a qualquer tabela sem avaliar o tipo de relação."
       ],
       "worked": [
-        "Uma máquina produz 180 peças em 3 h, a 60 peças/h. Em 7 h produz 420 peças. Pela proporção 180/3=x/7, resulta x=420."
+        "Uma máquina produz 180 peças em 3 h, a 60 peças/h. Em 7 h produz 420 peças. Pela proporção 180/3=x/7, resulta x=420.",
+        "Um serviço de impressão cobra R$ 18 por 60 páginas, sem taxa fixa e com preço uniforme. Dividindo, obtém-se R$ 0,30 por página. Uma impressão de 150 páginas custa R$ 45. Se outro serviço cobra R$ 5 fixos mais R$ 0,25 por página, seu custo para 150 páginas é R$ 42,50. No segundo serviço, dobrar o número de páginas não dobra necessariamente o custo total, pois a taxa fixa não se repete por página. Para comparar os serviços, use os modelos corretos, e não uma regra de três aplicada indistintamente."
       ],
       "warnings": [
         "Não aplique proporcionalidade direta sem justificar que a taxa permanece constante."
@@ -830,10 +854,13 @@ export const enemEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Regra de três inversa": {
       "theory": [
-        "Grandezas inversamente proporcionais mantêm produto constante xy=k. Se uma dobra, a outra cai à metade. Em problemas de trabalho, pressupõe-se produtividade constante e ausência de interferências quando o modelo é aplicável."
+        "Grandezas inversamente proporcionais mantêm produto constante xy=k. Se uma dobra, a outra cai à metade. Em problemas de trabalho, pressupõe-se produtividade constante e ausência de interferências quando o modelo é aplicável.",
+        "A proporcionalidade inversa aparece quando duas grandezas variam de forma que seu produto permaneça constante. A relação pode ser escrita como y=k/x, para x diferente de zero. Seu gráfico não é uma reta: a redução produzida por um acréscimo de uma unidade em x depende do valor inicial.",
+        "Antes de usar o modelo, identifique qual quantidade está sendo mantida fixa. Em um trajeto de comprimento constante, velocidade média e duração são inversamente proporcionais. Em uma tarefa de volume fixo, quantidade de máquinas e tempo podem seguir essa relação quando todas têm capacidade igual e o processo permite funcionamento simultâneo sem gargalos."
       ],
       "worked": [
-        "Quatro máquinas realizam um lote em 12 h, totalizando 48 máquina-horas. Seis máquinas idênticas, no mesmo ritmo, completam o lote em 48/6=8 h."
+        "Quatro máquinas realizam um lote em 12 h, totalizando 48 máquina-horas. Seis máquinas idênticas, no mesmo ritmo, completam o lote em 48/6=8 h.",
+        "Uma equipe com oito pessoas conclui determinada atividade em quinze dias, trabalhando no mesmo ritmo e jornada. O modelo pressupõe 8×15=120 pessoa-dias. Se doze pessoas executarem a atividade nas mesmas condições, a duração será 120/12=10 dias. Caso o trabalho só possa ser realizado por no máximo dez pessoas simultaneamente, a inclusão de mais trabalhadores não produz necessariamente esse resultado. Se a jornada diária também mudar, é preciso considerar pessoa-horas, não apenas pessoa-dias. O raciocínio depende das hipóteses do enunciado, e não de uma associação automática entre maior equipe e menor duração."
       ],
       "warnings": [
         "Não suponha que aumentar trabalhadores sempre reduza o tempo na mesma proporção; examine as condições."
@@ -844,10 +871,13 @@ export const enemEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Equação do primeiro grau": {
       "theory": [
-        "Uma equação linear ax+b=0, com a não nulo, é resolvida por operações equivalentes nos dois membros. Defina a incógnita, traduza as condições e teste a solução, respeitando restrições do contexto."
+        "Uma equação linear ax+b=0, com a não nulo, é resolvida por operações equivalentes nos dois membros. Defina a incógnita, traduza as condições e teste a solução, respeitando restrições do contexto.",
+        "Resolver uma equação significa encontrar os valores da incógnita que satisfazem uma igualdade. Somar ou subtrair a mesma quantidade dos dois membros preserva a igualdade; multiplicar ou dividir ambos por um número não nulo também. A propriedade distributiva permite eliminar agrupamentos antes de reunir termos semelhantes.",
+        "Quando o problema envolve duas ofertas ou dois processos, é comum igualar expressões para descobrir um ponto de equilíbrio. Entretanto, se a equação resulta em uma quantidade negativa ou fracionária que não faz sentido no contexto, a solução algébrica pode não ser admissível. Em problemas de quantidade inteira, uma condição de orçamento ou capacidade geralmente exige uma desigualdade, não apenas igualdade."
       ],
       "worked": [
-        "Uma conta de R$ 98 inclui taxa fixa de R$ 14 e R$ 7 por unidade. 14+7x=98; 7x=84; x=12 unidades. Substituição confirma o total."
+        "Uma conta de R$ 98 inclui taxa fixa de R$ 14 e R$ 7 por unidade. 14+7x=98; 7x=84; x=12 unidades. Substituição confirma o total.",
+        "Uma gráfica oferece o plano A por R$ 40 de taxa fixa mais R$ 0,50 por página e o plano B por R$ 10 fixos mais R$ 0,80 por página. O ponto de equilíbrio é 40+0,50x=10+0,80x. Subtraindo 10 e 0,50x dos dois lados, obtemos 30=0,30x, então x=100 páginas. Os dois planos custam R$ 90 nesse ponto. Para 120 páginas, A custa R$ 100 e B custa R$ 106; A é vantajoso. Assim, a solução da equação determina o limiar, enquanto a decisão depende da quantidade solicitada."
       ],
       "warnings": [
         "Não mova termos mecanicamente sem considerar a operação inversa e os sinais."
