@@ -14010,9 +14010,864 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     }
   }
 };
+const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
+  "Introdução à Química": {
+    "Matéria e energia": {
+      "theory": [
+        "Matéria possui massa e ocupa espaço; energia é uma grandeza associada ao estado e às transformações de sistemas. A energia total se conserva em sistemas isolados."
+      ],
+      "worked": [
+        "Ao aquecer 200 g de água em 10 °C, Q≈200×4,18×10=8360 J; a água recebe energia sem que calor seja uma substância."
+      ],
+      "warnings": [
+        "Não confunda calor com matéria."
+      ],
+      "check": [
+        "O ar tem massa e volume? Sim."
+      ]
+    },
+    "Propriedades gerais": {
+      "theory": [
+        "Massa e volume são extensivos: dependem da quantidade de matéria. Densidade é intensiva em condições fixas e vale ρ=m/V."
+      ],
+      "worked": [
+        "Um sólido de 54 g ocupa 20 cm³: ρ=2,7 g/cm³. Dividir a amostra ao meio mantém a densidade."
+      ],
+      "warnings": [
+        "Massa não é peso; volume não identifica sozinho a substância."
+      ],
+      "check": [
+        "Uma amostra de 80 g e 40 cm³ tem densidade 2 g/cm³."
+      ]
+    },
+    "Estados físicos": {
+      "theory": [
+        "Sólidos mantêm forma aproximadamente fixa; líquidos têm volume aproximadamente fixo e adaptam a forma; gases expandem-se para ocupar o recipiente. O modelo de partículas explica mobilidade e interações."
+      ],
+      "worked": [
+        "Ao comprimir um gás em recipiente fechado à temperatura constante, o volume diminui e a pressão aumenta, pois as partículas colidem mais frequentemente com as paredes."
+      ],
+      "warnings": [
+        "Partículas de sólidos não estão imóveis: vibram."
+      ],
+      "check": [
+        "Qual estado apresenta maior compressibilidade usual? Gasoso."
+      ]
+    },
+    "Mudanças de estado": {
+      "theory": [
+        "Fusão, vaporização e sublimação absorvem energia; solidificação, condensação e deposição liberam energia. Em substância pura, a temperatura de transição depende da pressão."
+      ],
+      "worked": [
+        "Para fundir 100 g de gelo a 0 °C, usando L=334 J/g, Q=33,4 kJ."
+      ],
+      "warnings": [
+        "Mudança física não implica transformação química."
+      ],
+      "check": [
+        "A condensação é exotérmica."
+      ]
+    },
+    "Substâncias puras": {
+      "theory": [
+        "Uma substância pura possui composição química definida. Substâncias simples contêm um elemento; compostas contêm dois ou mais elementos quimicamente combinados."
+      ],
+      "worked": [
+        "O₂ é substância simples; H₂O é composta. A água pura apresenta proporção fixa de H e O."
+      ],
+      "warnings": [
+        "Substância simples não significa necessariamente átomo isolado."
+      ],
+      "check": [
+        "CO₂ é substância composta."
+      ]
+    },
+    "Misturas homogêneas": {
+      "theory": [
+        "Misturas homogêneas apresentam uma fase macroscópica e composição variável dentro dos limites de miscibilidade ou solubilidade."
+      ],
+      "worked": [
+        "Dissolver 5 g de NaCl em 100 g de água produz solução com fração mássica de sal 5/105≈4,76%."
+      ],
+      "warnings": [
+        "Uma fase não significa uma única substância."
+      ],
+      "check": [
+        "Ar sem partículas em suspensão é mistura homogênea usual."
+      ]
+    },
+    "Misturas heterogêneas": {
+      "theory": [
+        "Misturas heterogêneas apresentam duas ou mais fases distinguíveis pelas propriedades e interfaces. O número de fases não precisa coincidir com o número de componentes."
+      ],
+      "worked": [
+        "Água líquida, gelo e óleo podem formar três fases; água e gelo representam o mesmo componente químico H₂O."
+      ],
+      "warnings": [
+        "Não conte componentes como se fossem fases."
+      ],
+      "check": [
+        "Água e areia insolúvel formam duas fases macroscópicas."
+      ]
+    },
+    "Filtração": {
+      "theory": [
+        "Filtração separa partículas suspensas usando meio poroso. O tamanho de poros, a pressão e as propriedades do material influenciam a separação."
+      ],
+      "worked": [
+        "Em água com areia, o filtro retém a areia e permite a passagem da água; sal dissolvido atravessa filtros comuns."
+      ],
+      "warnings": [
+        "Filtração comum não remove todos os contaminantes dissolvidos."
+      ],
+      "check": [
+        "Para separar sólido insolúvel de líquido, filtração é adequada."
+      ]
+    },
+    "Destilação simples": {
+      "theory": [
+        "Destilação explora diferenças de volatilidade por vaporização e condensação. É adequada para recuperar solvente de soluto pouco volátil ou separar líquidos com volatilidades suficientemente distintas."
+      ],
+      "worked": [
+        "Ao destilar solução aquosa de NaCl em condições controladas, o vapor rico em água é condensado, deixando sal concentrado no recipiente."
+      ],
+      "warnings": [
+        "Nem toda mistura de líquidos é separada completamente por destilação simples."
+      ],
+      "check": [
+        "O destilado de solução de sal não volátil é predominantemente água."
+      ]
+    },
+    "Separação por decantação": {
+      "theory": [
+        "Decantação usa diferença de densidade e separação gravitacional de fases. Sedimentação precede a retirada do sobrenadante em suspensões."
+      ],
+      "worked": [
+        "Em mistura de água e óleo menos denso, formam-se camadas; em funil apropriado, a fase aquosa inferior pode ser separada."
+      ],
+      "warnings": [
+        "Líquidos miscíveis não se separam por simples decantação."
+      ],
+      "check": [
+        "Qual fase tende a ficar abaixo entre líquidos imiscíveis? A mais densa."
+      ]
+    }
+  },
+  "Modelos Atômicos": {
+    "Dalton": {
+      "theory": [
+        "Dalton propôs átomos como unidades discretas dos elementos e explicou proporções definidas e múltiplas em compostos. Seu modelo histórico antecede a descoberta de partículas subatômicas."
+      ],
+      "worked": [
+        "CO e CO₂ apresentam, para a mesma quantidade de carbono, massas de oxigênio na razão 1:2."
+      ],
+      "warnings": [
+        "Átomos não são indivisíveis na física moderna; isótopos também contrariam a ideia de massas idênticas de todos os átomos do elemento."
+      ],
+      "check": [
+        "A teoria de Dalton explica proporções múltiplas? Sim."
+      ]
+    },
+    "Thomson": {
+      "theory": [
+        "Experimentos com raios catódicos indicaram partículas negativas comuns à matéria, os elétrons. Thomson propôs uma distribuição de carga positiva contendo elétrons."
+      ],
+      "worked": [
+        "O desvio de raios catódicos por campo elétrico em direção à placa positiva indica carga negativa."
+      ],
+      "warnings": [
+        "O modelo de Thomson não contém núcleo atômico concentrado."
+      ],
+      "check": [
+        "Qual partícula foi associada aos raios catódicos? Elétron."
+      ]
+    },
+    "Rutherford": {
+      "theory": [
+        "O espalhamento de partículas alfa em lâminas finas mostrou que a maior parte do volume atômico não concentra massa e que a carga positiva se concentra em núcleo pequeno."
+      ],
+      "worked": [
+        "A maioria das partículas atravessava a lâmina com pouco desvio; raros desvios grandes indicavam interação com região nuclear concentrada."
+      ],
+      "warnings": [
+        "O modelo não explicava a estabilidade e os espectros discretos do átomo."
+      ],
+      "check": [
+        "O núcleo concentra a maior parte da massa atômica."
+      ]
+    },
+    "Bohr": {
+      "theory": [
+        "Bohr introduziu níveis discretos de energia para hidrogênio. No modelo, Eₙ=−13,6/n² eV e transições envolvem fótons de energia |ΔE|."
+      ],
+      "worked": [
+        "De n=2 para n=1: ΔE do átomo=−10,2 eV, portanto emite fóton de 10,2 eV."
+      ],
+      "warnings": [
+        "Órbitas de Bohr não são orbitais quânticos; o modelo tem limitações."
+      ],
+      "check": [
+        "Para excitar hidrogênio de n=1 a n=2 são necessários 10,2 eV."
+      ]
+    },
+    "Prótons e nêutrons": {
+      "theory": [
+        "Prótons têm carga +e; nêutrons têm carga líquida zero. Ambos são núcleons. Z conta prótons e A conta prótons mais nêutrons."
+      ],
+      "worked": [
+        "Um núcleo de carbono-14 tem Z=6, A=14: seis prótons e oito nêutrons."
+      ],
+      "warnings": [
+        "Nêutrons não são elétrons sem carga."
+      ],
+      "check": [
+        "Um núcleo com Z=11 e A=23 possui 12 nêutrons."
+      ]
+    },
+    "Número atômico": {
+      "theory": [
+        "O número atômico Z é a quantidade de prótons no núcleo e define a identidade do elemento. Em átomo neutro, o número de elétrons é Z."
+      ],
+      "worked": [
+        "Na⁺ tem Z=11: possui 11 prótons e 10 elétrons."
+      ],
+      "warnings": [
+        "A ionização não altera o número atômico."
+      ],
+      "check": [
+        "Um átomo neutro com Z=17 tem 17 elétrons."
+      ]
+    },
+    "Número de massa": {
+      "theory": [
+        "A=Z+N é a soma de prótons e nêutrons de um nuclídeo. Trata-se de contagem inteira, não da massa atômica média."
+      ],
+      "worked": [
+        "Para ³⁷Cl, Z=17 e A=37, então N=20."
+      ],
+      "warnings": [
+        "Não arredonde a massa média da tabela para identificar qualquer isótopo sem informação adicional."
+      ],
+      "check": [
+        "Se A=40 e N=22, Z=18."
+      ]
+    },
+    "Íons": {
+      "theory": [
+        "Íons apresentam carga líquida por perda ou ganho de elétrons. Cátions são positivos e ânions negativos. A carga em unidades elementares é Z−nₑ."
+      ],
+      "worked": [
+        "Ca²⁺, Z=20, tem 18 elétrons; O²⁻, Z=8, tem 10 elétrons."
+      ],
+      "warnings": [
+        "Formar íon não altera a quantidade de prótons."
+      ],
+      "check": [
+        "Cl⁻ possui um elétron a mais que o átomo neutro."
+      ]
+    },
+    "Isótopos": {
+      "theory": [
+        "Isótopos de um elemento têm o mesmo Z e diferentes números de nêutrons. A massa atômica média depende das abundâncias isotópicas."
+      ],
+      "worked": [
+        "Se um elemento tem 75% de isótopo de massa 35 u e 25% de massa 37 u, a média aproximada é 35,5 u."
+      ],
+      "warnings": [
+        "Isótopos não são necessariamente radioativos."
+      ],
+      "check": [
+        "¹²C e ¹³C têm seis prótons cada."
+      ]
+    },
+    "Distribuição eletrônica": {
+      "theory": [
+        "Elétrons ocupam orbitais conforme energia, exclusão de Pauli e regra de Hund. Subníveis s, p, d e f comportam até 2, 6, 10 e 14 elétrons."
+      ],
+      "worked": [
+        "Oxigênio neutro, Z=8: 1s² 2s² 2p⁴; possui seis elétrons na camada n=2."
+      ],
+      "warnings": [
+        "A ordem de preenchimento tem exceções e a formação de cátions de transição exige cuidado."
+      ],
+      "check": [
+        "Magnésio neutro: 1s² 2s² 2p⁶ 3s²."
+      ]
+    }
+  },
+  "Funções Inorgânicas": {
+    "Ácidos de Arrhenius": {
+      "theory": [
+        "Ácidos de Arrhenius aumentam a concentração de H₃O⁺ em água. Força ácida está associada à extensão da ionização, não à concentração inicial."
+      ],
+      "worked": [
+        "HCl em água diluída transfere próton à água: HCl+H₂O→H₃O⁺+Cl⁻."
+      ],
+      "warnings": [
+        "H⁺ isolado é uma abreviação; em água está hidratado."
+      ],
+      "check": [
+        "HNO₃ é ácido de Arrhenius."
+      ]
+    },
+    "Bases de Arrhenius": {
+      "theory": [
+        "Bases de Arrhenius aumentam a concentração de OH⁻ em solução aquosa. Hidróxidos iônicos solúveis dissociam-se liberando esses íons."
+      ],
+      "worked": [
+        "NaOH→Na⁺+OH⁻; uma solução ideal diluída de 0,01 mol/L fornece aproximadamente 0,01 mol/L de OH⁻."
+      ],
+      "warnings": [
+        "Força e solubilidade são propriedades distintas."
+      ],
+      "check": [
+        "KOH é base de Arrhenius."
+      ]
+    },
+    "Indicadores ácido-base": {
+      "theory": [
+        "Indicadores apresentam formas protonadas e desprotonadas com cores distintas, em equilíbrio dependente do pH. A faixa de viragem é característica de cada indicador."
+      ],
+      "worked": [
+        "Fenolftaleína é incolor em meio ácido e geralmente rosa em meio moderadamente básico, com transição próxima de pH 8,2–10."
+      ],
+      "warnings": [
+        "Cor não fornece pH exato sem calibração; indicadores têm faixas."
+      ],
+      "check": [
+        "Para estimar pH com maior resolução, use escala calibrada ou pHmetro."
+      ]
+    },
+    "Escala de pH": {
+      "theory": [
+        "pH=−log₁₀ a(H₃O⁺); em solução ideal diluída usa-se concentração molar como aproximação. A 25 °C, pH+pOH≈14."
+      ],
+      "worked": [
+        "Para [H₃O⁺]=10⁻³ mol/L, pH≈3. Uma solução de pH 2 tem atividade de H₃O⁺ dez vezes maior que a de pH 3."
+      ],
+      "warnings": [
+        "pH não é escala linear nem necessariamente limitado entre 0 e 14."
+      ],
+      "check": [
+        "A 25 °C, solução ideal neutra tem pH 7."
+      ]
+    },
+    "Neutralização": {
+      "theory": [
+        "Na neutralização ácido-base, prótons são transferidos à base. Para ácido e base fortes monopróticos, H₃O⁺+OH⁻→2H₂O."
+      ],
+      "worked": [
+        "25 mL de HCl 0,10 M contêm 0,0025 mol de ácido; neutralizam 25 mL de NaOH 0,10 M."
+      ],
+      "warnings": [
+        "Ponto de equivalência não é necessariamente pH 7 para ácidos ou bases fracos."
+      ],
+      "check": [
+        "10 mL de HCl 0,2 M neutralizam 20 mL de NaOH 0,1 M."
+      ]
+    },
+    "Sais": {
+      "theory": [
+        "Sais são compostos iônicos com cátions e ânions; sua dissolução pode gerar soluções ácidas, básicas ou neutras conforme hidrólise."
+      ],
+      "worked": [
+        "Na₂SO₄ dissocia-se idealmente em 2 Na⁺ e SO₄²⁻; um mol fornece dois mols de Na⁺."
+      ],
+      "warnings": [
+        "Nem todo sal é neutro em água."
+      ],
+      "check": [
+        "NH₄Cl contém cátion amônio e ânion cloreto."
+      ]
+    },
+    "Óxidos": {
+      "theory": [
+        "Óxidos são compostos binários do oxigênio com outro elemento, considerando o uso escolar usual. Em óxidos comuns o oxigênio tem NOX −2."
+      ],
+      "worked": [
+        "Em Al₂O₃, 2x+3(−2)=0, logo Al tem NOX +3."
+      ],
+      "warnings": [
+        "Peróxidos apresentam NOX −1 do oxigênio e comportamento distinto."
+      ],
+      "check": [
+        "Em MgO, Mg tem NOX +2."
+      ]
+    },
+    "Óxidos ácidos": {
+      "theory": [
+        "Óxidos ácidos reagem com bases formando sais; vários óxidos de ametais originam ácidos ao reagir com água."
+      ],
+      "worked": [
+        "CO₂+2NaOH→Na₂CO₃+H₂O, considerando excesso suficiente de base."
+      ],
+      "warnings": [
+        "Nem todo óxido de ametal é ácido; CO é exemplo de óxido neutro."
+      ],
+      "check": [
+        "SO₃ pode reagir com água formando H₂SO₄."
+      ]
+    },
+    "Óxidos básicos": {
+      "theory": [
+        "Óxidos básicos reagem com ácidos formando sal e água. Muitos óxidos de metais alcalinos e alcalino-terrosos possuem esse caráter."
+      ],
+      "worked": [
+        "CaO+2HCl→CaCl₂+H₂O; um mol de CaO consome dois mols de HCl."
+      ],
+      "warnings": [
+        "Nem todo óxido metálico é básico; Al₂O₃ é anfótero."
+      ],
+      "check": [
+        "MgO reage com ácido formando sal e água."
+      ]
+    },
+    "Nomenclatura inorgânica": {
+      "theory": [
+        "A nomenclatura identifica íons, composição e estados de oxidação. Para metais com múltiplos NOX, a nomenclatura de Stock usa algarismos romanos."
+      ],
+      "worked": [
+        "FeCl₂: cloreto de ferro(II); FeCl₃: cloreto de ferro(III); Na₂SO₄: sulfato de sódio."
+      ],
+      "warnings": [
+        "O algarismo romano indica estado de oxidação, não número de átomos."
+      ],
+      "check": [
+        "CuO é óxido de cobre(II)."
+      ]
+    }
+  },
+  "Estequiometria": {
+    "Quantidade de matéria": {
+      "theory": [
+        "Quantidade de matéria n, em mol, mede o número de entidades especificadas. N=nNₐ, com Nₐ=6,02214076×10²³ mol⁻¹."
+      ],
+      "worked": [
+        "0,5 mol de moléculas de H₂O corresponde a aproximadamente 3,011×10²³ moléculas e o dobro de átomos de H."
+      ],
+      "warnings": [
+        "Especifique a entidade: átomos, moléculas ou íons."
+      ],
+      "check": [
+        "2 mol de átomos contêm aproximadamente 1,204×10²⁴ átomos."
+      ]
+    },
+    "Massa molar": {
+      "theory": [
+        "Massa molar M=m/n, usualmente em g/mol, é obtida somando contribuições das massas atômicas na fórmula."
+      ],
+      "worked": [
+        "Para CO₂, M≈12+2×16=44 g/mol; 0,25 mol tem massa 11 g."
+      ],
+      "warnings": [
+        "Não confunda massa molecular em u com massa da amostra em g."
+      ],
+      "check": [
+        "M(H₂O)≈18 g/mol."
+      ]
+    },
+    "Número de mols": {
+      "theory": [
+        "A quantidade de matéria é n=m/M para uma amostra de composição conhecida. Em solução, n=cV; em gás ideal, n=PV/RT."
+      ],
+      "worked": [
+        "36 g de H₂O correspondem a 36/18=2 mol; em 0,5 L de solução 0,2 M, n=0,1 mol."
+      ],
+      "warnings": [
+        "Converta volume para unidade compatível com a concentração."
+      ],
+      "check": [
+        "22 g de CO₂ correspondem a 0,5 mol."
+      ]
+    },
+    "Balanceamento": {
+      "theory": [
+        "Equações químicas conservam átomos de cada elemento e, quando iônicas, carga total. Ajuste coeficientes sem alterar fórmulas."
+      ],
+      "worked": [
+        "Para combustão do metano: CH₄+2O₂→CO₂+2H₂O. Há um C, quatro H e quatro O de cada lado."
+      ],
+      "warnings": [
+        "Alterar índices altera a identidade da espécie."
+      ],
+      "check": [
+        "2H₂+O₂→2H₂O está balanceada."
+      ]
+    },
+    "Proporções molares": {
+      "theory": [
+        "Coeficientes estequiométricos indicam relações entre quantidades de matéria consumidas e produzidas na reação balanceada."
+      ],
+      "worked": [
+        "N₂+3H₂→2NH₃: 2 mol de N₂ exigem 6 mol de H₂ e podem formar 4 mol de NH₃."
+      ],
+      "warnings": [
+        "Coeficientes não representam diretamente proporções em gramas."
+      ],
+      "check": [
+        "Para formar 6 mol de NH₃ são necessários 9 mol de H₂."
+      ]
+    },
+    "Reagente limitante": {
+      "theory": [
+        "O reagente limitante é identificado pelo menor valor nᵢ/νᵢ entre reagentes, para uma reação completa ideal. Ele determina a extensão máxima."
+      ],
+      "worked": [
+        "2H₂+O₂→2H₂O: com 3 mol de H₂ e 2 mol de O₂, 3/2=1,5 e 2/1=2; H₂ limita, formando 3 mol de água."
+      ],
+      "warnings": [
+        "Não identifique limitante somente pela menor massa."
+      ],
+      "check": [
+        "Nesse exemplo sobram 0,5 mol de O₂."
+      ]
+    },
+    "Rendimento teórico": {
+      "theory": [
+        "Rendimento teórico é a quantidade máxima de produto prevista pela estequiometria, considerando reagente limitante, composição e conversão ideal."
+      ],
+      "worked": [
+        "CaCO₃→CaO+CO₂: 100 g de CaCO₃ puro (≈1 mol) podem produzir 56 g de CaO."
+      ],
+      "warnings": [
+        "Rendimento teórico não garante produção experimental."
+      ],
+      "check": [
+        "50 g de CaCO₃ puro fornecem teoricamente 28 g de CaO."
+      ]
+    },
+    "Rendimento percentual": {
+      "theory": [
+        "Rendimento percentual=produto real/produto teórico×100, usando unidades e pureza comparáveis."
+      ],
+      "worked": [
+        "Uma reação prevê 40 g de produto, mas fornece 30 g secos e puros. O rendimento é 30/40×100=75%."
+      ],
+      "warnings": [
+        "Valor acima de 100% pode indicar impurezas, solvente residual ou erro de medição."
+      ],
+      "check": [
+        "Se o teórico é 80 g e rendimento 60%, obtêm-se 48 g."
+      ]
+    },
+    "Pureza de reagentes": {
+      "theory": [
+        "A fração de pureza representa a parcela mássica da espécie de interesse. Use m(puro)=m(amostra)×pureza/100 antes da estequiometria."
+      ],
+      "worked": [
+        "Uma amostra de 125 g de CaCO₃ a 80% contém 100 g de CaCO₃, aproximadamente 1 mol."
+      ],
+      "warnings": [
+        "Pureza do reagente não é rendimento da reação."
+      ],
+      "check": [
+        "200 g de amostra com 90% de pureza contêm 180 g de espécie pura."
+      ]
+    },
+    "Volume molar de gases": {
+      "theory": [
+        "Para gás ideal, Vₘ=RT/P. O valor depende de pressão e temperatura; a 0 °C e 1 atm vale aproximadamente 22,4 L/mol."
+      ],
+      "worked": [
+        "A 0 °C e 1 atm, 0,5 mol de gás ideal ocupa cerca de 11,2 L."
+      ],
+      "warnings": [
+        "Não aplique 22,4 L/mol a qualquer condição."
+      ],
+      "check": [
+        "A temperatura constante, dobrar a pressão reduz o volume molar ideal à metade."
+      ]
+    }
+  },
+  "Soluções Químicas": {
+    "Soluto e solvente": {
+      "theory": [
+        "Solução é mistura homogênea. Solvente é o componente que determina usualmente a fase da solução e frequentemente está em maior proporção; soluto é o componente dissolvido."
+      ],
+      "worked": [
+        "Em solução aquosa de 10 g de açúcar em 90 g de água, água é solvente e açúcar é soluto; fração em massa=10%."
+      ],
+      "warnings": [
+        "Soluto não precisa ser sólido: CO₂ pode dissolver-se em água."
+      ],
+      "check": [
+        "Em solução aquosa, água é solvente."
+      ]
+    },
+    "Concentração comum": {
+      "theory": [
+        "Concentração mássica é C=m(soluto)/V(solução), frequentemente em g/L. O volume usado é o volume final, não apenas o do solvente."
+      ],
+      "worked": [
+        "Dissolvem-se 15 g de sal e completa-se volume para 300 mL: C=15/0,300=50 g/L."
+      ],
+      "warnings": [
+        "Não confunda g/L com densidade da solução."
+      ],
+      "check": [
+        "8 g em 200 mL de solução resultam em 40 g/L."
+      ]
+    },
+    "Concentração molar": {
+      "theory": [
+        "Concentração em quantidade de matéria é c=n/V, em mol/L. Com massa conhecida, c=m/(MV)."
+      ],
+      "worked": [
+        "5,85 g de NaCl (M=58,5 g/mol) em 0,5 L: n=0,10 mol e c=0,20 mol/L."
+      ],
+      "warnings": [
+        "Molaridade usa volume final da solução, que pode variar com temperatura."
+      ],
+      "check": [
+        "0,3 mol em 1,5 L correspondem a 0,2 mol/L."
+      ]
+    },
+    "Diluição": {
+      "theory": [
+        "Diluir adiciona solvente sem alterar a quantidade de soluto, se não há reação ou perda. Portanto c₁V₁=c₂V₂."
+      ],
+      "worked": [
+        "Para preparar 250 mL de solução 0,10 M a partir de estoque 1,0 M, V₁=0,10×250/1,0=25 mL; completa-se ao volume final em procedimento laboratorial apropriado."
+      ],
+      "warnings": [
+        "Volume final não é necessariamente soma exata de volumes de líquidos."
+      ],
+      "check": [
+        "Diluir 100 mL de solução 0,5 M até 500 mL resulta em 0,1 M."
+      ]
+    },
+    "Mistura de soluções": {
+      "theory": [
+        "Ao misturar soluções do mesmo soluto sem reação, a quantidade final é a soma das quantidades iniciais: cf=(c₁V₁+c₂V₂)/Vf."
+      ],
+      "worked": [
+        "Misturam-se 100 mL de 0,2 M e 200 mL de 0,5 M; com Vf≈0,3 L, cf=(0,02+0,10)/0,3=0,40 M."
+      ],
+      "warnings": [
+        "Se houver reação, calcule a estequiometria antes da concentração final."
+      ],
+      "check": [
+        "Volumes iguais de 0,2 M e 0,4 M produzem aproximadamente 0,3 M."
+      ]
+    },
+    "Solubilidade": {
+      "theory": [
+        "Solubilidade é a quantidade máxima de soluto que pode estar dissolvida em equilíbrio sob condições especificadas. Depende de temperatura, solvente e, especialmente para gases, pressão."
+      ],
+      "worked": [
+        "Se a solubilidade é 40 g por 100 g de água, 250 g de água dissolvem até 100 g de soluto nas mesmas condições."
+      ],
+      "warnings": [
+        "Solubilidade não é velocidade de dissolução."
+      ],
+      "check": [
+        "Agitação pode acelerar dissolução sem alterar a solubilidade de equilíbrio."
+      ]
+    },
+    "Solução saturada": {
+      "theory": [
+        "Solução saturada contém a quantidade de soluto dissolvido correspondente ao equilíbrio de solubilidade. Pode coexistir com excesso de sólido não dissolvido."
+      ],
+      "worked": [
+        "Para solubilidade de 30 g/100 g de água, adicionar 50 g a 100 g de água resulta em 30 g dissolvidos e 20 g de sólido em equilíbrio ideal."
+      ],
+      "warnings": [
+        "Saturação não significa concentração máxima universal: depende das condições."
+      ],
+      "check": [
+        "Solução supersaturada é um estado metaestável."
+      ]
+    },
+    "Curva de solubilidade": {
+      "theory": [
+        "Curvas relacionam solubilidade à temperatura, geralmente em g de soluto por 100 g de solvente. Compare a composição com a curva nas condições indicadas."
+      ],
+      "worked": [
+        "Uma solução saturada contém 80 g/100 g de água a 60 °C e apenas 30 g/100 g a 20 °C. Ao resfriar sem perda de água e atingir equilíbrio, podem cristalizar 50 g."
+      ],
+      "warnings": [
+        "Nem toda solubilidade aumenta com temperatura."
+      ],
+      "check": [
+        "Se a solubilidade diminui 10 g/100 g de água, em 200 g de água podem precipitar 20 g."
+      ]
+    },
+    "Fração em massa": {
+      "theory": [
+        "Fração mássica w=m(soluto)/m(solução) é adimensional; porcentagem em massa vale 100w."
+      ],
+      "worked": [
+        "20 g de soluto e 180 g de solvente dão 200 g de solução; w=20/200=0,10, ou 10% m/m."
+      ],
+      "warnings": [
+        "Não divida pela massa do solvente quando a base é a solução."
+      ],
+      "check": [
+        "5% m/m em 400 g de solução equivalem a 20 g de soluto."
+      ]
+    },
+    "Partes por milhão": {
+      "theory": [
+        "Em base mássica, 1 ppm corresponde a fração de 10⁻⁶, ou 1 mg/kg. Em soluções aquosas diluídas de densidade próxima de 1 kg/L, mg/L≈ppm em massa."
+      ],
+      "worked": [
+        "2 mg de substância em 4 kg de solução correspondem a 0,5 mg/kg=0,5 ppm."
+      ],
+      "warnings": [
+        "Declare a base de ppm; não converta mg/L para mg/kg sem considerar densidade."
+      ],
+      "check": [
+        "10 mg em 2 kg correspondem a 5 ppm."
+      ]
+    }
+  },
+  "Termoquímica": {
+    "Sistema e vizinhança": {
+      "theory": [
+        "Sistema é a porção escolhida para análise; vizinhança é o restante relevante. Sistemas abertos trocam matéria e energia, fechados trocam energia mas não matéria e isolados idealmente não trocam nenhuma."
+      ],
+      "worked": [
+        "Um recipiente fechado aquecido por uma fonte externa recebe energia sem troca de matéria. Com convenção ΔU=q+w, q é positivo quando entra no sistema."
+      ],
+      "warnings": [
+        "Fechado não significa isolado termicamente."
+      ],
+      "check": [
+        "Uma garrafa térmica ideal perfeitamente vedada e isolada aproxima um sistema isolado."
+      ]
+    },
+    "Reação exotérmica": {
+      "theory": [
+        "Uma reação exotérmica libera calor para a vizinhança a pressão constante, com ΔH negativo. Produtos têm entalpia menor que reagentes nas condições especificadas."
+      ],
+      "worked": [
+        "Se ΔH=−120 kJ por mol de reação e a extensão é 0,5 mol, qp=−60 kJ para o sistema."
+      ],
+      "warnings": [
+        "Exotérmica não significa necessariamente rápida ou espontânea em qualquer condição."
+      ],
+      "check": [
+        "ΔH=−50 kJ indica processo exotérmico."
+      ]
+    },
+    "Reação endotérmica": {
+      "theory": [
+        "Processos endotérmicos absorvem calor a pressão constante, com ΔH positivo. A energia transferida aumenta a entalpia do sistema."
+      ],
+      "worked": [
+        "Se uma transformação tem ΔH=+40 kJ/mol e ocorre para 2 mol de reação, absorve 80 kJ a pressão constante."
+      ],
+      "warnings": [
+        "Endotermia não significa impossibilidade de espontaneidade; entropia também importa."
+      ],
+      "check": [
+        "Fusão do gelo é endotérmica."
+      ]
+    },
+    "Entalpia": {
+      "theory": [
+        "Entalpia é função de estado definida por H=U+pV. Para processo a pressão constante com apenas trabalho de expansão, qp=ΔH."
+      ],
+      "worked": [
+        "Se H(produtos)=300 kJ e H(reagentes)=450 kJ na base considerada, ΔH=−150 kJ."
+      ],
+      "warnings": [
+        "Não confunda entalpia com calor: calor é transferência de energia."
+      ],
+      "check": [
+        "Inverter reação troca o sinal de ΔH."
+      ]
+    },
+    "Equações termoquímicas": {
+      "theory": [
+        "Equações termoquímicas informam estequiometria, estados físicos e variação de entalpia nas condições estabelecidas. ΔH escala com a equação."
+      ],
+      "worked": [
+        "Se H₂(g)+½O₂(g)→H₂O(l) tem ΔH≈−286 kJ/mol de reação, duplicar os coeficientes implica ΔH≈−572 kJ para a equação duplicada."
+      ],
+      "warnings": [
+        "O estado físico da água altera a entalpia da reação."
+      ],
+      "check": [
+        "Inverter a equação original produz ΔH≈+286 kJ."
+      ]
+    },
+    "Lei de Hess": {
+      "theory": [
+        "Como a entalpia é função de estado, ΔH de uma reação é a soma das variações de etapas que resultam na mesma transformação global."
+      ],
+      "worked": [
+        "C+½O₂→CO: −110,5 kJ; CO+½O₂→CO₂: −283,0 kJ. Somando, C+O₂→CO₂: −393,5 kJ."
+      ],
+      "warnings": [
+        "Ao inverter ou multiplicar uma equação, ajuste seu ΔH da mesma forma."
+      ],
+      "check": [
+        "Etapas de +20 e −70 kJ somam −50 kJ."
+      ]
+    },
+    "Entalpia de formação": {
+      "theory": [
+        "Entalpia padrão de formação é a variação ao formar um mol de substância a partir dos elementos em seus estados de referência padrão. ΔH°rxn=ΣνΔH°f(produtos)−ΣνΔH°f(reagentes)."
+      ],
+      "worked": [
+        "Para CO+½O₂→CO₂, com ΔH°f(CO₂)=−393,5 e ΔH°f(CO)=−110,5 kJ/mol, obtém-se −283 kJ/mol."
+      ],
+      "warnings": [
+        "A entalpia padrão de formação de elemento em seu estado de referência é zero por convenção."
+      ],
+      "check": [
+        "ΔH°f(O₂ gasoso no estado de referência)=0."
+      ]
+    },
+    "Energia de ligação": {
+      "theory": [
+        "Romper ligações requer energia; formar ligações libera energia. Usando entalpias médias de ligação em fase gasosa, ΔH≈ΣD(ligações rompidas)−ΣD(ligações formadas)."
+      ],
+      "worked": [
+        "H₂+Cl₂→2HCl: usando 436, 243 e 431 kJ/mol, ΔH≈436+243−2×431=−183 kJ/mol de reação."
+      ],
+      "warnings": [
+        "Entalpias médias de ligação são aproximações dependentes do ambiente molecular."
+      ],
+      "check": [
+        "Romper uma ligação é endotérmico."
+      ]
+    },
+    "Calorimetria": {
+      "theory": [
+        "Calor sensível é q=mcΔT. Em calorímetro ideal isolado, a soma das trocas térmicas é zero; em medições reais, inclua capacidade térmica do equipamento."
+      ],
+      "worked": [
+        "100 g de água aquecem 5 °C, com c=4,18 J/(g·°C): q=2090 J. Se a única fonte é a reação, q da reação≈−2090 J."
+      ],
+      "warnings": [
+        "Use sinal de ΔT e considere perdas térmicas quando relevantes."
+      ],
+      "check": [
+        "200 g de água aquecidos 10 °C recebem 8360 J."
+      ]
+    },
+    "Combustíveis": {
+      "theory": [
+        "Combustíveis liberam energia em reações de oxidação. Compare poder calorífico por massa ou volume, eficiência de conversão e impactos do ciclo de vida."
+      ],
+      "worked": [
+        "Um combustível com poder calorífico de 40 MJ/kg fornece 80 MJ para 2 kg; com eficiência de conversão de 30%, a energia útil é 24 MJ."
+      ],
+      "warnings": [
+        "Combustão incompleta pode produzir CO tóxico; não trate combustíveis como equivalentes ambientalmente."
+      ],
+      "check": [
+        "Maior poder calorífico não implica automaticamente menor emissão por energia útil."
+      ]
+    }
+  }
+};
 function norm(s:string){return s.toLocaleLowerCase("pt-BR").normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim();}
 export function getDeepChapter(subject:string,topic:string,heading:string):DeepChapter|undefined{
  const key=norm(heading);
+ if(norm(subject)==="quimica"){const group=Object.entries(chemistryEditorial).find(([label])=>norm(label)===norm(topic))?.[1];const entry=group&&Object.entries(group).find(([label])=>norm(label)===key);if(entry)return entry[1];}
  if(norm(subject)==="fisica"){const group=Object.entries(physicsEditorial).find(([label])=>norm(label)===norm(topic))?.[1];const entry=group&&Object.entries(group).find(([label])=>norm(label)===key);if(entry)return entry[1];}
  if(norm(subject)==="portugues"){const group=Object.entries(portugueseEditorial).find(([label])=>norm(label)===norm(topic))?.[1];const entry=group&&Object.entries(group).find(([label])=>norm(label)===key);if(entry)return entry[1];}
  if(norm(subject)==="matematica"){const group=Object.entries(highSchoolEditorial).find(([label])=>norm(label)===norm(topic))?.[1];const entry=group&&Object.entries(group).find(([label])=>norm(label)===key);if(entry)return entry[1];}
