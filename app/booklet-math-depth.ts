@@ -894,5 +894,269 @@ export const mathDepthSupplement: Record<string, Record<string, Pick<DeepChapter
         "Uma população inicial de 200 indivíduos cresce dez por cento por período. Após o primeiro período, obtemos 200·1,10=220. Após o segundo, 220·1,10=242; após o terceiro, 242·1,10=266,2. O aumento acumulado após três períodos é 33,1%, não 30%. Em uma projeção populacional, o valor fracionário indica uma estimativa, não uma contagem física exata. Para comparar duas taxas diferentes, como 20% seguidos de 5%, multiplique os fatores: 1,20·1,05=1,26, o que corresponde a 26%. Se uma quantidade aumenta dez por cento e depois diminui dez por cento, o fator combinado é 1,10·0,90=0,99. A perda de um por cento ocorre porque o segundo percentual incide sobre uma base diferente."
       ]
     }
+  },
+  "Progressões PA e PG": {
+    "PG de razão dois e duplicação sucessiva": {
+      "theory": [
+        "Em uma PG, cada termo é o anterior multiplicado por q. Assim, aₙ=a₁q^(n−1). Para termos anteriores não nulos, q é o quociente entre consecutivos.",
+        "Razões positivas maiores que um ampliam o módulo dos termos; entre zero e um, reduzem-no. Razões negativas alternam sinais quando os termos são não nulos.",
+        "Para q diferente de 1, a soma finita é Sₙ=a₁(1−qⁿ)/(1−q). Se |q|<1, a soma infinita converge para a₁/(1−q).",
+        "O crescimento por duplicação é discreto quando ocorre em etapas. A posição inicial conta como primeiro termo, não como primeira multiplicação. Entre a primeira e a quinta posição existem quatro transições. Em um modelo temporal, a hora zero pode corresponder ao primeiro termo, de modo que o índice do termo é uma unidade maior que o tempo transcorrido. Antes de usar a fórmula, identifique se a pergunta solicita um termo isolado ou uma quantidade acumulada. Um crescimento idealizado não deve ser extrapolado indefinidamente quando existem limitações de espaço ou recursos."
+      ],
+      "worked": [
+        "Uma cultura começa com 30 células e dobra a cada hora. Após quatro horas, o modelo fornece 30·2⁴=480 células. Na sequência 1, 2, 4, 8, o quinto termo é 16, obtido após quatro duplicações. A soma dos cinco termos é 31, não 16. Se a décima posição for solicitada, calcule 2⁹=512. Compare com a sequência 30, 60, 90, na qual o acréscimo permanece constante: ela é aritmética e não representa duplicação."
+      ]
+    },
+    "Determinação de termos distantes em uma PA": {
+      "theory": [
+        "Em uma PA, cada termo é obtido adicionando a razão r ao anterior. Após n−1 incrementos, temos aₙ=a₁+(n−1)r.",
+        "A razão pode ser positiva, negativa ou nula. Para dois termos conhecidos, r=(aⱼ−aᵢ)/(j−i), quando os índices são distintos.",
+        "A soma dos n primeiros termos é Sₙ=n(a₁+aₙ)/2, pois os pares de termos equidistantes dos extremos têm a mesma soma.",
+        "A fórmula de uma progressão aritmética também pode ser escrita aₙ=aₖ+(n−k)r quando conhecemos um termo intermediário. Essa representação evita recuperar desnecessariamente o primeiro termo da sequência. A diferença de índices indica quantos deslocamentos de tamanho r precisam ser efetuados, inclusive quando avançamos para uma posição anterior. Se a razão for negativa, uma posição maior corresponde a um valor menor. A contagem dos deslocamentos precisa ser separada da contagem dos termos presentes em um intervalo."
+      ],
+      "worked": [
+        "Na PA 4, 7, 10, a razão é 3. O sexto termo é 4+5·3=19. Partindo do terceiro termo, obtemos igualmente 10+3·3=19. Em uma escada cujas marcas aumentam 3 cm por etapa, a diferença entre as posições quatro e nove é 5·3=15 cm. Se a₄=13 e a₉=28, encontramos r=(28−13)/(9−4)=3. Para recuperar a segunda posição, calcule 13+(2−4)·3=7. A fórmula permite caminhar nos dois sentidos da sequência."
+      ]
+    },
+    "Soma de inteiros consecutivos por emparelhamento": {
+      "theory": [
+        "A soma dos n primeiros termos de uma PA é Sₙ=n(a₁+aₙ)/2.",
+        "A fórmula decorre do pareamento dos termos extremos, cuja soma permanece constante.",
+        "Quando o último termo não é conhecido, calcule aₙ=a₁+(n−1)r antes de aplicar a soma.",
+        "Escreva uma progressão aritmética em ordem direta e depois em ordem inversa. Ao somar colunas correspondentes, cada resultado é igual à soma do primeiro e do último termo. Existem n colunas, por isso duas vezes a soma original equivale a n(a₁+aₙ). A divisão por dois fornece a soma desejada. O argumento funciona para quantidades pares ou ímpares de termos, pois a coluna central de uma sequência ímpar também contém a soma correta. Para inteiros de 1 até n, o resultado é n(n+1)/2, denominado número triangular."
+      ],
+      "worked": [
+        "Para somar de 1 a 10, organize cinco pares: 1+10, 2+9, 3+8, 4+7 e 5+6. Cada par soma 11, portanto o resultado é 55. Para somar de 21 a 30, conte 30−21+1=10 termos e calcule 10·51/2=255. Para cinco termos de 2 até 10 com razão dois, a soma é 5·12/2=30. Se os números não estiverem igualmente espaçados, a fórmula pode falhar; verifique a razão antes de aplicá-la."
+      ]
+    },
+    "PG de razão três e crescimento multiplicativo": {
+      "theory": [
+        "Em uma PG, cada termo é o anterior multiplicado por q. Assim, aₙ=a₁q^(n−1). Para termos anteriores não nulos, q é o quociente entre consecutivos.",
+        "Razões positivas maiores que um ampliam o módulo dos termos; entre zero e um, reduzem-no. Razões negativas alternam sinais quando os termos são não nulos.",
+        "Para q diferente de 1, a soma finita é Sₙ=a₁(1−qⁿ)/(1−q). Se |q|<1, a soma infinita converge para a₁/(1−q).",
+        "Uma progressão de razão três obedece à relação aₖ₊₁=3aₖ. Para um termo inicial positivo, cada etapa triplica a quantidade anterior. O aumento percentual equivalente ao fator três é 200%, pois o resultado contém a quantidade original mais duas vezes essa quantidade. O fator constante não deve ser confundido com um acréscimo absoluto constante. Em aplicações envolvendo produção, a razão representa uma hipótese sobre o mecanismo de crescimento e pode mudar quando existem restrições materiais. Identifique também se a pergunta solicita o valor em uma etapa ou a soma acumulada."
+      ],
+      "worked": [
+        "Na sequência 1, 3, 9, 27, o quinto termo é 3⁴=81. A soma dos cinco primeiros termos é 121. Se são distribuídos dois materiais na primeira etapa e o número triplica em cada etapa seguinte, na quarta etapa são distribuídos 2·3³=54 materiais; o total acumulado é 2+6+18+54=80. Uma resposta de 162 para a quarta etapa indicaria uma multiplicação a mais. A contagem das transições começa somente após o termo inicial."
+      ]
+    }
+  },
+  "Matrizes e determinantes": {
+    "Adição matricial com matriz identidade": {
+      "theory": [
+        "A soma de matrizes de mesma ordem é definida elemento a elemento: cᵢⱼ=aᵢⱼ+bᵢⱼ. A matriz resultante mantém a ordem dos operandos.",
+        "A adição é comutativa e associativa; a matriz nula é seu elemento neutro. A subtração equivale à soma da matriz oposta.",
+        "A multiplicação por escalar altera cada elemento pelo mesmo fator e distribui-se sobre a adição. Essas operações permitem combinar tabelas de dados compatíveis.",
+        "A matriz identidade Iₙ é quadrada, apresenta unidades na diagonal principal e zeros fora dela. Apesar de ser elemento neutro da multiplicação de matrizes quadradas de mesma ordem, não é neutra na adição. Somar a identidade a uma matriz aumenta em uma unidade cada elemento diagonal e mantém os demais elementos. Essa operação pode ser usada para modificar uniformemente uma característica representada pela diagonal. É necessário conferir a ordem: uma identidade de ordem três não pode ser diretamente somada a uma matriz de ordem dois."
+      ],
+      "worked": [
+        "Considere A=[[3,2],[1,4]] e I₂=[[1,0],[0,1]]. A soma A+I₂ é [[4,2],[1,5]]. O elemento superior esquerdo passa de 3 para 4, enquanto a primeira linha e segunda coluna permanece 2. Subtraindo I₂, recuperamos A. Para B=[[−1,5],[8,0]], B+I₂=[[0,5],[8,1]]. A operação não torna necessariamente todos os elementos positivos. Compare com A·I₂, cujo resultado é A sem nenhuma modificação. A diferença entre os papéis da identidade depende da operação."
+      ]
+    },
+    "Multiplicação escalar e leitura de índices": {
+      "theory": [
+        "Multiplicar uma matriz por um escalar significa multiplicar cada elemento pelo mesmo número.",
+        "A ordem da matriz permanece inalterada.",
+        "A operação é distributiva em relação à soma de matrizes e de escalares.",
+        "Se A possui m linhas e n colunas, o elemento na posição i,j de kA é k·aᵢⱼ. O primeiro índice indica a linha e o segundo a coluna. Multiplicar por um escalar negativo inverte os sinais dos elementos não nulos, enquanto um escalar zero produz a matriz nula da mesma ordem. Essa operação pode representar uma mudança uniforme de unidade em uma tabela numérica ou um aumento proporcional em todos os dados. Não deve ser confundida com a multiplicação matricial, que combina linhas e colunas e pode alterar a ordem do resultado. Em aplicações, confirme que o mesmo fator é apropriado para todos os valores."
+      ],
+      "worked": [
+        "Para A=[[1,2],[3,4]], o elemento da segunda linha e primeira coluna é 3. Multiplicando por dois, obtemos [[2,4],[6,8]], portanto o elemento solicitado vale 6. O elemento da primeira linha e segunda coluna vale 4, evidenciando o erro de inverter índices. Em uma tabela de vendas por loja e mês, dobrar cada quantidade equivale a multiplicar a matriz por dois, conservando as posições. Se um elemento representa um saldo negativo, um fator positivo mantém seu sinal. Compare 2(A+B) com 2A+2B usando matrizes de mesma ordem; a distributividade permite obter a mesma tabela final."
+      ]
+    }
+  },
+  "Sistemas lineares": {
+    "Eliminação direta de incógnita em sistemas": {
+      "theory": [
+        "A eliminação consiste em combinar equações para cancelar uma incógnita. Quando os coeficientes são opostos, basta somar as equações.",
+        "Se os coeficientes não forem opostos, multiplique uma ou ambas as equações por constantes adequadas. Todos os termos, inclusive o independente, devem receber o mesmo fator.",
+        "Resolva a equação reduzida e substitua o resultado em uma equação original. Verifique o par encontrado nas duas igualdades.",
+        "Quando os coeficientes de uma incógnita são opostos, a soma das equações elimina essa variável sem exigir uma transformação preliminar. A operação produz uma relação verdadeira a partir das relações originais, mas essa única relação não conserva sozinha todas as restrições do sistema. Por isso precisamos manter uma das equações iniciais para determinar a variável restante. Depois de encontrar um par ordenado, a verificação deve ser feita nas duas equações, pois satisfazer apenas uma delas não garante que o par seja uma solução simultânea."
+      ],
+      "worked": [
+        "Resolva x+y=10 e x−y=4. Somando os membros, encontramos 2x=14, portanto x=7. A primeira equação fornece y=3 e a segunda confirma 7−3=4. Em x+2y=14 e 3x−2y=10, somamos para obter 4x=24, logo x=6 e y=4. Não é necessário que os coeficientes da outra incógnita sejam iguais. Se a soma produzir 0=0, precisamos investigar a dependência entre as relações; se produzir 0=5, o sistema é incompatível."
+      ]
+    },
+    "Substituição com incógnita isolada por rearranjo": {
+      "theory": [
+        "Isole uma incógnita em uma das equações e substitua sua expressão na outra.",
+        "Resolva a equação resultante e recupere a incógnita eliminada. Prefira isolar uma variável cujo coeficiente seja um ou menos um para evitar frações desnecessárias.",
+        "Confirme o par encontrado nas duas equações originais; identidades e contradições indicam casos sem solução única.",
+        "Escolher qual incógnita isolar é uma decisão de eficiência. Quando uma variável possui coeficiente igual a um ou menos um, o rearranjo evita introduzir frações nas etapas intermediárias. A expressão isolada pode conter várias parcelas; ao inseri-la na outra equação, parênteses são fundamentais para conservar sinais e operações. Todas as ocorrências da incógnita escolhida devem ser substituídas. A estratégia também pode ser aplicada quando a variável isolada aparece em uma relação diferente da que seria utilizada pelo método de eliminação."
+      ],
+      "worked": [
+        "Em x+y=8 e x−y=2, isolamos x=8−y pela primeira relação. A segunda se torna (8−y)−y=2, resultando em y=3 e x=5. Confira 5+3=8 e 5−3=2. Em 2x+y=11 e x−y=1, isolamos y=x−1 e substituímos na primeira: 2x+(x−1)=11, portanto x=4 e y=3. Se optássemos por dividir inicialmente uma equação por dois, introduziríamos frações desnecessárias. Os métodos são equivalentes quando as transformações preservam as soluções."
+      ]
+    },
+    "Eliminação por multiplicação de equações": {
+      "theory": [
+        "A eliminação consiste em combinar equações para cancelar uma incógnita. Quando os coeficientes são opostos, basta somar as equações.",
+        "Se os coeficientes não forem opostos, multiplique uma ou ambas as equações por constantes adequadas. Todos os termos, inclusive o independente, devem receber o mesmo fator.",
+        "Resolva a equação reduzida e substitua o resultado em uma equação original. Verifique o par encontrado nas duas igualdades.",
+        "Se os coeficientes da variável escolhida não são opostos, podemos multiplicar as equações por constantes não nulas para obter termos que se cancelem. Use múltiplos comuns dos coeficientes quando isso reduzir as contas. A multiplicação deve atingir todas as parcelas dos dois membros, inclusive termos independentes. Multiplicar por zero não preserva as informações da equação, pois transforma qualquer relação na identidade 0=0. Depois de eliminar uma incógnita, recupere a segunda utilizando uma equação original e confirme ambas as igualdades."
+      ],
+      "worked": [
+        "Considere 2x+3y=13 e 3x−2y=0. Multiplique a primeira por dois e a segunda por três: obtemos 4x+6y=26 e 9x−6y=0. Somando, 13x=26 e x=2. Na primeira relação, 4+3y=13, portanto y=3. Confira 6−6=0. Em x+y=12 e x−y=4, não precisamos de multiplicação preliminar: somando diretamente, 2x=16 e x=8. Identificar antecipadamente os coeficientes evita etapas desnecessárias e reduz a possibilidade de erro."
+      ]
+    },
+    "Sistemas incompatíveis e retas paralelas": {
+      "theory": [
+        "Um sistema possível determinado tem solução única; um possível indeterminado possui infinitas soluções; um impossível não possui solução.",
+        "Para duas retas, a solução única ocorre quando elas se cruzam, infinitas soluções quando coincidem e nenhuma quando são paralelas distintas.",
+        "Na eliminação, uma igualdade como 0=0 indica redundância; uma contradição como 0=3 indica incompatibilidade. Para classificar sistemas maiores, considere todas as equações restantes.",
+        "Duas equações de retas podem ter coeficientes proporcionais nas incógnitas, mas termos independentes incompatíveis. Nesse caso, representam retas paralelas distintas e não existe par que satisfaça ambas. A proporcionalidade precisa incluir o termo independente para caracterizar retas coincidentes. Na eliminação, uma contradição como 0=3 demonstra incompatibilidade; uma identidade como 0=0 indica que a operação não gerou uma nova restrição. Em sistemas maiores, ainda é necessário analisar as demais equações antes de decidir quantas soluções existem."
+      ],
+      "worked": [
+        "No sistema x+y=2 e x+y=5, subtraia as relações: 0=3, portanto não há solução. As retas possuem inclinação −1 e diferentes interceptos. Em 2x+2y=4 e x+y=3, dividir a primeira por dois produz x+y=2, incompatível com a segunda. Compare com x+y=2 e 2x+2y=4, que são coincidentes. Já x+y=2 e x−y=0 apresentam solução única (1,1). Uma identidade resultante da eliminação não significa que as variáveis sejam iguais a zero; ela apenas indica redundância."
+      ]
+    }
+  },
+  "Análise combinatória": {
+    "Formação de comissões sem ordem": {
+      "theory": [
+        "Combinações simples selecionam p elementos distintos entre n sem considerar a ordem.",
+        "A fórmula C(n,p)=n!/[p!(n−p)!] elimina as p! ordenações de cada grupo.",
+        "A simetria C(n,p)=C(n,n−p) decorre da correspondência entre escolhidos e não escolhidos.",
+        "Para formar uma comissão com integrantes de funções equivalentes, a ordem de escolha não distingue resultados. Podemos contar primeiro seleções ordenadas e então dividir pelo número de permutações internas de cada grupo. Essa correção evita contar a mesma comissão várias vezes. Quando existem cargos diferentes, trocar os integrantes de posição produz uma configuração distinta, tornando a contagem por combinações inadequada. O problema também deve especificar se a escolha ocorre sem reposição e se determinados participantes precisam ser incluídos ou excluídos. Essas restrições modificam o conjunto de pessoas disponíveis e o número de vagas a preencher."
+      ],
+      "worked": [
+        "Para escolher duas pessoas entre seis, existem 6·5=30 seleções ordenadas. Cada dupla aparece duas vezes, portanto existem 15 comissões. Se forem escolhidos um presidente e um secretário, existem 30 resultados, pois as funções distinguem as posições. Para três integrantes entre seis, C(6,3)=6·5·4/(3·2·1)=20. Se uma pessoa específica deve integrar obrigatoriamente a comissão de três, escolha duas das cinco restantes: C(5,2)=10. Se essa pessoa estiver impedida de participar, escolha três das cinco restantes, obtendo C(5,3)=10. A igualdade numérica nesses dois casos não significa que as comissões sejam iguais; os grupos permitidos são diferentes."
+      ]
+    }
+  },
+  "Probabilidade": {
+    "Cálculo do risco pelo evento complementar": {
+      "theory": [
+        "O complemento Aᶜ reúne todos os resultados do espaço amostral que não pertencem a A. Os eventos A e Aᶜ são disjuntos e sua união é Ω.",
+        "Como as probabilidades de eventos disjuntos se somam, P(Aᶜ)=1−P(A). Essa regra é especialmente útil para calcular eventos como pelo menos um sucesso.",
+        "Em experimentos repetidos independentes, a chance de pelo menos um sucesso é um menos a chance de todos os ensaios falharem. A independência deve ser justificada antes de multiplicar.",
+        "Quando o evento desejado é a ocorrência de pelo menos um sucesso, seu complemento é a ausência de sucessos. Contar diretamente todas as possibilidades favoráveis pode ser trabalhoso, especialmente quando as ocorrências se sobrepõem. O complemento permite calcular primeiro a situação em que nenhuma ocorrência acontece e então subtrair essa probabilidade de um. Em várias tentativas, multiplicar probabilidades individuais somente é adequado se houver independência ou se utilizarmos as probabilidades condicionais correspondentes. A classificação dos resultados precisa ser exaustiva."
+      ],
+      "worked": [
+        "Em dois lançamentos independentes de um dado honesto, a chance de não sair seis em nenhum é (5/6)²=25/36. Logo a probabilidade de pelo menos um seis é 11/36. Somar 1/6+1/6 contaria duas vezes o caso de dois seis. Em uma inspeção, se 4% das peças falham, 96% não falham, desde que existam apenas essas duas categorias. Para calcular a chance de nenhuma falha em um lote, a independência das peças precisa ser avaliada."
+      ]
+    },
+    "Probabilidade em espaço amostral condicionado": {
+      "theory": [
+        "A probabilidade condicional P(A|B) mede a chance de A sabendo que B ocorreu.",
+        "Para P(B)>0, P(A|B)=P(A∩B)/P(B). O evento B restringe o espaço amostral.",
+        "A ordem importa: P(A|B) geralmente difere de P(B|A).",
+        "A informação de que B ocorreu redefine o conjunto de resultados considerados na análise. Em um espaço finito com resultados equiprováveis, contamos apenas os casos compatíveis com B e verificamos quantos deles também satisfazem A. Isso explica a divisão pela probabilidade de B na fórmula condicional. A condição não precisa modificar fisicamente um evento já realizado: pode apenas revelar informação que elimina certas possibilidades. Inverter a condição muda a pergunta e, em geral, exige conhecer outro denominador. Quando a probabilidade de B é zero, a fórmula usual não pode ser aplicada."
+      ],
+      "worked": [
+        "Se um dado honesto mostrou número par, as possibilidades restantes são 2, 4 e 6. A probabilidade de sair 2 é 1/3, enquanto sem essa informação seria 1/6. Em uma turma de 30 pessoas, 12 usam óculos e seis dessas estudam pela manhã. Entre as pessoas que usam óculos, a proporção do turno da manhã é 6/12=1/2. Para calcular a probabilidade inversa, precisamos conhecer a quantidade total de estudantes da manhã. O denominador deve representar exatamente o grupo definido pela condição."
+      ]
+    }
+  },
+  "Geometria espacial": {
+    "Volume de prismas com base de área conhecida": {
+      "theory": [
+        "Um prisma possui duas bases congruentes e paralelas. Seu volume é V=A_bh, em que h é a distância perpendicular entre os planos das bases.",
+        "A fórmula decorre da constância da área das seções paralelas à base. Ela vale também para prismas oblíquos, desde que se utilize a altura perpendicular.",
+        "Calcule a área da base conforme sua forma e converta todas as medidas para unidades compatíveis antes de multiplicar.",
+        "Conhecer a área da base de um prisma elimina a necessidade de reconstruir a forma de seu polígono para obter o volume. A altura utilizada na fórmula é perpendicular ao plano da base, inclusive quando o prisma apresenta arestas laterais inclinadas. As unidades precisam ser compatíveis antes da multiplicação: uma área em centímetros quadrados combinada com uma altura em metros exige conversão. O resultado expressa unidades cúbicas, não quadradas. Se apenas a altura mudar, a variação do volume é linear em relação a ela."
+      ],
+      "worked": [
+        "Um prisma de base com área 8 cm² e altura 4 cm possui volume 32 cm³. Se a base triangular tiver comprimento 4 cm e altura interna de 4 cm, sua área também será 8 cm². Para outro prisma com base de 12 cm² e altura de 5 cm, o volume é 60 cm³. Dobrar apenas a altura dobra o volume. Dobrar todas as dimensões lineares de um sólido semelhante quadruplica a área da base e multiplica seu volume por oito."
+      ]
+    }
+  },
+  "Geometria analítica": {
+    "Ponto médio por média das coordenadas": {
+      "theory": [
+        "O ponto médio divide um segmento em duas partes de mesmo comprimento. Suas coordenadas são as médias aritméticas das coordenadas dos extremos.",
+        "Para A(x₁,y₁) e B(x₂,y₂), M=((x₁+x₂)/2,(y₁+y₂)/2). A fórmula corresponde a percorrer metade do vetor de A até B.",
+        "Se um extremo e o ponto médio forem conhecidos, o outro extremo é B=2M−A, calculado coordenada a coordenada.",
+        "A interpretação vetorial do ponto médio é A+(B−A)/2: partimos de uma extremidade e percorremos metade do deslocamento até a outra. Isso explica por que as médias devem ser feitas entre coordenadas correspondentes, mesmo quando os pontos estão em quadrantes diferentes. A fórmula também pode ser invertida para recuperar uma extremidade desconhecida, pois B=2M−A. O ponto obtido pertence ao segmento retilíneo, mas não representa necessariamente o ponto intermediário de um caminho curvo que conecte as extremidades. A noção de ponto médio depende do objeto geométrico analisado."
+      ],
+      "worked": [
+        "Para A(2,4) e B(6,8), as médias das coordenadas são 4 e 6, portanto M=(4,6). Os deslocamentos de A até M e de M até B são ambos (2,2). Se A=(−3,5) e M=(1,2), encontramos B=(5,−1), calculando duas vezes cada coordenada de M menos a correspondente coordenada de A. Substituir as duas extremidades na fórmula devolve (1,2). Esse procedimento permite localizar um ponto faltante em uma planta cartesiana sem medir diretamente todo o segmento."
+      ]
+    },
+    "Inclinação de retas a partir de dois pontos": {
+      "theory": [
+        "A inclinação de uma reta não vertical é m=(y₂−y₁)/(x₂−x₁). Ela mede a variação vertical por unidade horizontal.",
+        "Inclinação positiva indica crescimento; negativa indica decrescimento; zero indica reta horizontal. Uma reta vertical não possui coeficiente angular finito.",
+        "Retas não verticais paralelas têm a mesma inclinação. Para retas perpendiculares com inclinações finitas, o produto das inclinações é −1.",
+        "O cálculo da inclinação exige manter a mesma ordem das extremidades nas duas diferenças. Inverter simultaneamente numerador e denominador conserva a razão; inverter apenas um altera seu sinal. Uma reta vertical não possui inclinação finita porque a variação horizontal é zero, enquanto uma reta horizontal possui inclinação zero porque a variação vertical é nula. As unidades de uma inclinação dependem das grandezas representadas nos eixos. Em um gráfico de custo por distância, por exemplo, a taxa expressa reais por quilômetro, e não simplesmente um número sem unidade."
+      ],
+      "worked": [
+        "Entre A(0,1) e B(2,5), a variação vertical vale 4 e a horizontal vale 2, portanto m=2. Como a reta passa por (0,1), sua equação é y=2x+1. Para C(−2,5) e D(1,−1), calculamos m=−6/3=−2. O sinal negativo indica decrescimento. Já E(3,0) e F(3,7) definem a reta vertical x=3. Não atribua inclinação zero a esse último caso: uma divisão por zero não está definida."
+      ]
+    }
+  },
+  "Números complexos": {
+    "Distância à origem e módulo no plano complexo": {
+      "theory": [
+        "O módulo de z=a+bi é |z|=√(a²+b²), a distância entre seu ponto e a origem.",
+        "O módulo é sempre não negativo e só é zero quando z=0. Complexos conjugados possuem o mesmo módulo.",
+        "A propriedade |zw|=|z||w| permite calcular módulos de produtos sem expandir. A desigualdade triangular estabelece |z+w|≤|z|+|w|.",
+        "A representação cartesiana de um complexo associa a parte real ao eixo horizontal e a parte imaginária ao eixo vertical. O módulo é uma distância euclidiana, calculada por Pitágoras, e por isso não pode ser negativo. Números distintos com o mesmo módulo pertencem a uma circunferência centrada na origem. A conjugação reflete um ponto no eixo real e conserva essa distância. Para calcular a distância entre dois complexos, use o módulo da diferença entre eles. Não some diretamente os valores absolutos das componentes, pois essa soma corresponde a outra noção de distância."
+      ],
+      "worked": [
+        "Para z=8−6i, o módulo é √(64+36)=10. O conjugado 8+6i também possui módulo 10. Os números 10, −10 e 10i pertencem à mesma circunferência de raio 10, embora ocupem pontos distintos. A distância entre z₁=1+2i e z₂=4+6i é |z₂−z₁|=|3+4i|=5. Em uma figura, o deslocamento horizontal é 3 e o vertical é 4; a hipotenusa mede 5. A soma 3+4=7 não representa a distância euclidiana entre esses pontos."
+      ]
+    }
+  },
+  "Polinômios": {
+    "Cálculo direto do resto sem divisão longa": {
+      "theory": [
+        "Ao dividir P(x) por x−a, o resto é uma constante, pois seu grau deve ser inferior a um.",
+        "Da identidade P(x)=(x−a)Q(x)+R, substituindo x=a obtemos P(a)=R. Assim, basta avaliar o polinômio para determinar o resto.",
+        "O teorema evita executar a divisão completa quando somente o resto é solicitado. Para divisor linear bx+c, com b não nulo, avalie em −c/b.",
+        "O teorema do resto transforma uma divisão por expressão linear em uma avaliação numérica. A identidade da divisão é P(x)=(x−a)Q(x)+r. Como o grau do resto é menor que um, r é uma constante. Substituindo x=a, o produto do divisor pelo quociente desaparece, restando P(a)=r. O método funciona porque escolhemos precisamente a raiz do divisor. Para x+3, essa raiz é −3; para 2x−4, é 2. Se o resto for zero, sabemos que o divisor é um fator, sem precisar determinar previamente o quociente."
+      ],
+      "worked": [
+        "Para P(x)=x²+3 dividido por x−1, calcule P(1)=4. A identidade x²+3=(x−1)(x+1)+4 confirma o resultado. Para P(x)=2x³−x+5 dividido por x+1, avalie em −1: −2+1+5=4. Se P(x)=x²−4 e o divisor é x−2, o resto vale zero, coerentemente com a fatoração (x−2)(x+2). Para um divisor de grau dois, o resto pode ser linear; uma única substituição não determina em geral seus dois coeficientes."
+      ]
+    }
+  },
+  "Estatística": {
+    "Média aritmética em séries de observações": {
+      "theory": [
+        "A média aritmética é a soma dos valores dividida pela quantidade de observações. Ela representa o ponto de equilíbrio numérico do conjunto.",
+        "A média utiliza todos os valores e é sensível a observações extremas. Adicionar uma constante a todos os dados desloca a média pela mesma constante.",
+        "Quando dados são agrupados por valores e frequências, a média é a soma dos produtos valor×frequência dividida pela frequência total.",
+        "A média simples equivale ao valor que cada observação teria se a soma fosse redistribuída igualmente. Valores repetidos continuam contando como observações distintas. Ao adicionar uma nova observação, tanto o numerador quanto o denominador precisam ser atualizados; somar o novo valor diretamente à média anterior não é correto. Valores extremos podem deslocar significativamente a média sem alterar a maioria das observações. A mediana, por sua vez, depende da posição central na série ordenada e pode ser mais resistente a valores muito altos ou baixos."
+      ],
+      "worked": [
+        "Para 4, 6, 8 e 10, a soma é 28 e a média é 7. Acrescentando 22, a soma passa a 50 e a quantidade de observações passa a cinco, resultando em média 10. A mediana da nova série é 8. Embora os quatro valores iniciais não tenham mudado, a média aumentou três unidades. Em medições de comprimento em centímetros, a média conserva essa unidade. Não misture medidas de grandezas diferentes em uma média sem uma transformação ou justificativa apropriada."
+      ]
+    },
+    "Média ponderada com pesos de avaliação": {
+      "theory": [
+        "A média ponderada atribui pesos a cada valor e calcula Σ(wᵢxᵢ)/Σwᵢ. Os pesos devem representar a importância ou frequência definida no problema.",
+        "Se todos os pesos são iguais e positivos, a média ponderada coincide com a aritmética. Multiplicar todos os pesos pelo mesmo fator positivo não altera o resultado.",
+        "Ao combinar médias de grupos, utilize seus tamanhos como pesos quando o objetivo for obter a média de todas as observações.",
+        "A média ponderada utiliza pesos que representam a relevância ou frequência de cada observação. Quando os pesos são não negativos e sua soma é positiva, o resultado fica entre o menor e o maior valor. Multiplicar todos os pesos por uma constante positiva não altera a média, pois numerador e denominador sofrem o mesmo fator. Pesos percentuais podem ser usados diretamente quando somam um; caso contrário, devem ser normalizados ou divididos pela soma. Os critérios de ponderação de uma avaliação precisam ser definidos previamente, evitando mudar as regras de acordo com os resultados obtidos."
+      ],
+      "worked": [
+        "Uma nota 5 tem peso 1 e uma nota 8 tem peso 3. A média é (5+24)/4=7,25, mais próxima de 8. Com pesos de 25% e 75%, obtemos o mesmo valor. Para uma nota 6 com peso 2 e uma nota 9 com peso 1, a média é (12+9)/3=7. Em turmas de 20 estudantes com média 6 e 30 estudantes com média 8, a média conjunta é (120+240)/50=7,2. A média simples das médias das turmas produziria 7, ignorando seus tamanhos diferentes."
+      ]
+    }
+  },
+  "Matemática financeira": {
+    "Capitalização composta em dois ou mais períodos": {
+      "theory": [
+        "Nos juros compostos, cada período remunera o saldo acumulado, incluindo juros anteriores. A evolução é multiplicativa e o montante é M=C(1+i)ⁿ.",
+        "O fator 1+i é aplicado repetidamente. Para taxa positiva constante, os acréscimos absolutos aumentam ao longo do tempo, embora a taxa relativa permaneça igual.",
+        "O capital inicial é M/(1+i)ⁿ. Para descobrir o prazo em um modelo com taxa positiva, pode-se utilizar n=log(M/C)/log(1+i).",
+        "O modelo de juros compostos pressupõe que os juros sejam incorporados ao saldo na frequência de capitalização indicada. A taxa periódica deve ter a mesma unidade temporal que o expoente: meses, anos ou outro intervalo. Com taxa constante e sem novos depósitos ou retiradas, o saldo é multiplicado repetidamente pelo fator 1+i. A diferença entre montante e capital inicial corresponde ao juro acumulado. Em aplicações financeiras reais, impostos, tarifas e regras de capitalização podem alterar o resultado líquido; a fórmula escolar não inclui automaticamente essas despesas."
+      ],
+      "worked": [
+        "R$ 100 aplicados a 10% por dois períodos tornam-se R$ 110 no primeiro e R$ 121 no segundo. O juro total é R$ 21, equivalente a 21% do valor inicial. Em juros simples, seriam R$ 20 de juros e R$ 120 de montante. Para R$ 1.000 nas mesmas condições, o montante composto é R$ 1.210. O crescimento do juro em reais decorre do aumento da base de cálculo; a taxa relativa permanece constante. Os valores são exemplos matemáticos, sem promessa de rendimento real."
+      ]
+    },
+    "Desconto comercial e recuperação do preço original": {
+      "theory": [
+        "Um desconto de taxa d sobre preço P produz preço final P(1−d). O valor economizado é Pd.",
+        "Descontos sucessivos incidem sobre preços já reduzidos, portanto seus fatores são multiplicados. Dois descontos de 10% produzem fator 0,9²=0,81.",
+        "Para recuperar o preço original a partir do preço descontado, divida pelo fator 1−d, quando positivo. Acrescentar a mesma porcentagem não desfaz o desconto.",
+        "O desconto percentual atua sobre um preço de referência. O valor do abatimento é o produto da taxa pelo preço inicial, enquanto o preço final é a parcela restante. Para recuperar o preço original, divida o preço final pelo fator que permaneceu após o desconto, desde que esse fator seja positivo. Aumentar o preço final pela mesma taxa não desfaz geralmente a redução, porque as duas porcentagens atuam sobre bases diferentes. Em promoções sucessivas, o segundo desconto é aplicado ao preço já reduzido, salvo se a regra comercial especificar outra base."
+      ],
+      "worked": [
+        "Um produto de R$ 80 com desconto de 25% passa a custar R$ 60. O preço inicial pode ser recuperado por 60/0,75=80; acrescentar 25% aos R$ 60 resultaria em apenas R$ 75. Em descontos sucessivos de 20% e 10%, um produto de R$ 200 passa a 200·0,80·0,90=144 reais. A economia total é R$ 56, equivalente a 28%, não 30%. Antes de comparar ofertas, confirme se frete, taxas ou condições de pagamento alteram o preço final."
+      ]
+    }
   }
 };
