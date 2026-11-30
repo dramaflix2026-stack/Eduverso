@@ -170,16 +170,18 @@ async function main(){
  const biomechanics=result("Física","Biomecânica",5);
  assert.equal(biomechanics.document,null,"Assunto diferente não pode receber apostila de Mecânica");
  const {getLessons}=require("../app/course-catalog.ts");
- const mathEnem=getLessons("ENEM e Vestibulares","Matemática ENEM").map(l=>({...l,body:l.explain}));
- for(const limit of [5,10,15,20])for(const format of ["teoria","com-atividades"]){
-  const tested=createOfflineBooklet({subject:"ENEM e Vestibulares",topic:"Matemática ENEM",limit,lessons:mathEnem,format});
-  assert.ok(tested.document,"Matemática ENEM: "+tested.reason+" "+tested.missing.join(", "));
-  assert.equal(tested.reviewed,limit);
-  const chapters=tested.document.sections.filter(s=>s.kind==="chapter"&&/^\d{2}\s{2}/.test(s.heading));
-  assert.equal(chapters.length,limit);
-  assert.deepEqual(chapters.map(s=>s.heading.replace(/^\d{2}\s{2}/,"")),mathEnem.slice(0,limit).map(l=>l.title));
-  assert.equal(tested.document.sections.filter(s=>s.kind==="question").length,format==="com-atividades"?limit:0);
-  assert.equal(tested.document.sections.filter(s=>s.kind==="answer").length,format==="com-atividades"?limit:0);
+ for(const topic of ["Matemática ENEM","Redação ENEM"]){
+  const lessons=getLessons("ENEM e Vestibulares",topic).map(l=>({...l,body:l.explain}));
+  for(const limit of [5,10,15,20])for(const format of ["teoria","com-atividades"]){
+   const tested=createOfflineBooklet({subject:"ENEM e Vestibulares",topic,limit,lessons,format});
+   assert.ok(tested.document,topic+": "+tested.reason+" "+tested.missing.join(", "));
+   assert.equal(tested.reviewed,limit);
+   const chapters=tested.document.sections.filter(s=>s.kind==="chapter"&&/^\d{2}\s{2}/.test(s.heading));
+   assert.equal(chapters.length,limit);
+   assert.deepEqual(chapters.map(s=>s.heading.replace(/^\d{2}\s{2}/,"")),lessons.slice(0,limit).map(l=>l.title));
+   assert.equal(tested.document.sections.filter(s=>s.kind==="question").length,format==="com-atividades"?limit:0);
+   assert.equal(tested.document.sections.filter(s=>s.kind==="answer").length,format==="com-atividades"?limit:0);
+  }
  }
  await validatePdf();
  await validateMechanicsPdf();
