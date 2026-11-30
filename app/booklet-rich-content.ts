@@ -1596,9 +1596,97 @@ const geometryEditorial:Record<string,DeepChapter>={
   ]
 }
 };
+const functionsEditorial:Record<string,DeepChapter>={
+  "Relações entre grandezas": {
+    "theory": [
+      "Uma relação entre conjuntos A e B é um conjunto de pares ordenados (x,y), com x em A e y em B. Uma função de A em B exige que cada elemento de A esteja associado a exatamente um elemento de B. Entradas diferentes podem compartilhar a mesma saída.",
+      "Grandezas diretamente proporcionais obedecem a y=kx, com razão constante para x diferente de zero. Grandezas inversamente proporcionais obedecem a y=k/x, com produto constante. Nem toda relação funcional apresenta proporcionalidade.",
+      "A escolha das variáveis depende do fenômeno: a variável independente representa a entrada e a dependente representa a resposta. Uma tabela, um gráfico ou uma expressão algébrica podem representar a mesma função, desde que respeitem seu domínio."
+    ],
+    "worked": [
+      "Se cada caderno custa R$ 7, o custo de n cadernos é C(n)=7n, com n inteiro não negativo. Cinco cadernos custam R$ 35.",
+      "Uma tarefa de 24 horas de trabalho, dividida idealmente entre n trabalhadores igualmente produtivos, exige t(n)=24/n horas. Para seis trabalhadores, t=4 horas."
+    ],
+    "warnings": [
+      "Uma relação que associa duas saídas distintas à mesma entrada não é função dessa entrada."
+    ],
+    "check": [
+      "Os pares (1,3), (2,3), (3,5) definem função no domínio {1,2,3}, pois cada entrada tem uma única saída."
+    ]
+  },
+  "Domínio e imagem": {
+    "theory": [
+      "O domínio contém as entradas permitidas de uma função; o contradomínio é o conjunto declarado de possíveis destinos e a imagem contém somente as saídas efetivamente atingidas. A imagem é subconjunto do contradomínio.",
+      "Em funções reais definidas por expressões, denominadores não podem ser nulos e radicandos de raízes de índice par devem ser não negativos. Argumentos de logaritmos reais devem ser estritamente positivos. Restrições simultâneas devem ser intersectadas.",
+      "O contexto pode restringir ainda mais o domínio matemático. Quantidades de objetos são inteiras não negativas, enquanto tempos e comprimentos podem assumir valores reais não negativos. A imagem depende tanto da expressão quanto do domínio escolhido."
+    ],
+    "worked": [
+      "Para f(x)=√(x−3), o domínio real é [3,+∞) e a imagem é [0,+∞), pois x−3 deve ser não negativo.",
+      "Para g(x)=1/(x−2), o domínio exclui 2 e a imagem exclui 0, já que nenhum numerador igual a 1 produz quociente nulo."
+    ],
+    "warnings": [
+      "Não confunda imagem com contradomínio. Não exclua zero de um radicando de raiz quadrada."
+    ],
+    "check": [
+      "Para f(x)=x² no domínio {−2,−1,0,1}, a imagem é {0,1,4}."
+    ]
+  },
+  "Notação f(x)": {
+    "theory": [
+      "A expressão f(x) designa a saída da função f para a entrada x, e não uma multiplicação entre f e x. A letra usada para representar a entrada é arbitrária: f(t) pode descrever a mesma regra quando t pertence ao domínio.",
+      "Para avaliar uma função, substitua todas as ocorrências da variável pelo valor indicado, utilizando parênteses quando a entrada for negativa ou uma expressão composta. A ordem das operações permanece válida após a substituição.",
+      "Uma equação como f(x)=k solicita as entradas que produzem a saída k. Pode ter nenhuma, uma ou várias soluções. Já a avaliação f(k) solicita uma única saída, desde que k pertença ao domínio."
+    ],
+    "worked": [
+      "Se f(x)=2x²−3x+1, então f(−2)=2(4)+6+1=15.",
+      "Para g(x)=3x−4, g(a+1)=3(a+1)−4=3a−1. Resolver g(x)=8 fornece 3x=12, logo x=4."
+    ],
+    "warnings": [
+      "Não interprete f(x+h) como f(x)+f(h) sem demonstrar essa propriedade."
+    ],
+    "check": [
+      "Se f(x)=x²+2, calcule f(−3): 9+2=11."
+    ]
+  },
+  "Tabelas de valores": {
+    "theory": [
+      "Uma tabela de função associa entradas às respectivas saídas e permite organizar cálculos, identificar padrões e construir pontos de um gráfico. Cada linha deve respeitar a mesma regra funcional e as unidades das grandezas.",
+      "Quando as entradas estão igualmente espaçadas, diferenças constantes entre saídas são compatíveis com uma função afim. Diferenças de segunda ordem constantes e não nulas são compatíveis com uma função quadrática. Esses padrões sugerem modelos, mas uma tabela finita não determina uma função única sem hipóteses adicionais.",
+      "Em aplicações, valores observados podem apresentar arredondamento ou erro experimental. A interpolação estima valores entre observações, enquanto a extrapolação estima fora do intervalo observado e exige maior cautela."
+    ],
+    "worked": [
+      "Para f(x)=2x+1 e entradas −1,0,1,2, as saídas são −1,1,3,5. A diferença constante é 2 por unidade de entrada.",
+      "Para g(x)=x² e entradas 0,1,2,3, as saídas são 0,1,4,9. As primeiras diferenças são 1,3,5 e as segundas são 2,2."
+    ],
+    "warnings": [
+      "Não conclua que um padrão observado em poucos pontos vale para todas as entradas sem justificar o modelo."
+    ],
+    "check": [
+      "Para f(x)=4x−2, as saídas em x=0,1,2 são −2,2,6."
+    ]
+  },
+  "Plano cartesiano": {
+    "theory": [
+      "O gráfico de uma função real é o conjunto dos pontos (x,f(x)) para x pertencente ao domínio. O eixo horizontal representa a entrada e o vertical representa a saída. A escala de cada eixo deve ser interpretada antes de comparar valores.",
+      "O teste da reta vertical verifica se uma curva representa uma função de x: nenhuma reta vertical pode interceptar o gráfico em mais de um ponto. Interseções com o eixo horizontal representam zeros da função; a interseção com o eixo vertical existe quando zero pertence ao domínio.",
+      "O gráfico pode ser discreto, contínuo ou apresentar descontinuidades. Não se deve ligar pontos de um domínio discreto como se todas as entradas intermediárias fossem permitidas. Em funções definidas por partes, pontos abertos e fechados distinguem extremos excluídos e incluídos."
+    ],
+    "worked": [
+      "Para f(x)=2x−4, os pontos (0,−4) e (2,0) determinam a reta; a raiz é 2.",
+      "A circunferência x²+y²=4 não representa uma única função de x, pois x=0 corresponde a y=2 e y=−2."
+    ],
+    "warnings": [
+      "Não confunda a escala gráfica com o valor numérico nem suponha continuidade sem verificar o domínio."
+    ],
+    "check": [
+      "O ponto (3,7) pertence a y=2x+1, pois 2×3+1=7."
+    ]
+  }
+};
 function norm(s:string){return s.toLocaleLowerCase("pt-BR").normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim();}
 export function getDeepChapter(subject:string,topic:string,heading:string):DeepChapter|undefined{
  const key=norm(heading);
+ if(norm(subject)==="matematica"&&norm(topic)==="funcoes"){const entry=Object.entries(functionsEditorial).find(([label])=>norm(label)===key);if(entry)return entry[1];}
  if(norm(subject)==="matematica"&&norm(topic)==="geometria"){const entry=Object.entries(geometryEditorial).find(([label])=>norm(label)===key);if(entry)return entry[1];}
  const school=schoolEditorial.find(x=>norm(x.subject)===norm(subject)&&norm(x.title)===key);
  if(school)return school.chapter;
