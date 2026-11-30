@@ -996,10 +996,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
   "Compreensão Oral": {
     "Reconhecimento de palavras-chave": {
       "theory": [
-        "Na escuta, palavras de conteúdo, como substantivos, verbos e adjetivos, frequentemente recebem destaque prosódico. Identificá-las permite construir uma hipótese sobre o assunto, mesmo sem compreender todos os elementos gramaticais."
+        "Na escuta, palavras de conteúdo, como substantivos, verbos e adjetivos, frequentemente recebem destaque prosódico. Identificá-las permite construir uma hipótese sobre o assunto, mesmo sem compreender todos os elementos gramaticais.",
+        "Palavras de conteúdo costumam concentrar informações sobre pessoas, ações, objetos, lugares e características. Antes de ouvir um trecho, identifique o gênero da gravação e o tipo de informação procurada. Durante a primeira escuta, registre termos recorrentes e palavras destacadas. Na segunda, observe relações entre eles, especialmente negações, conectivos e marcadores de tempo. A identificação de palavras isoladas fornece uma hipótese, mas não comprova a mensagem inteira."
       ],
       "worked": [
-        "Em The meeting starts at nine in room five, meeting, nine e room five permitem recuperar o evento, o horário e o local."
+        "Em The meeting starts at nine in room five, meeting, nine e room five permitem recuperar o evento, o horário e o local.",
+        "Use este roteiro original para leitura em voz alta: The library will close early on Friday because the staff have a training session. Visitors can return books on Saturday morning. As palavras library, close, Friday, training, return, books e Saturday permitem reconhecer um aviso sobre funcionamento. Na segunda escuta, identifique early, because e can, que esclarecem horário, justificativa e possibilidade de devolução. Não confunda o dia do fechamento antecipado com o dia indicado para devolução. A ideia central é uma alteração temporária no serviço. Peça a um colega que leia o roteiro sem mostrar o texto; anote cinco palavras-chave e formule uma frase em português resumindo a mensagem. Depois compare com o original. Se a hipótese inicial estiver errada, localize a informação gramatical que faltou. A atividade trabalha reconstrução de sentido, e não a simples contagem de palavras reconhecidas."
       ],
       "warnings": [
         "Não ignore palavras de negação ou restrição, que podem inverter o sentido da mensagem."
@@ -1010,10 +1012,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Números ouvidos": {
       "theory": [
-        "A compreensão de números exige distinguir dezenas, unidades e agrupamentos, especialmente pares como thirteen/thirty e fourteen/forty. A posição do acento pode ajudar, mas varia com o contexto."
+        "A compreensão de números exige distinguir dezenas, unidades e agrupamentos, especialmente pares como thirteen/thirty e fourteen/forty. A posição do acento pode ajudar, mas varia com o contexto.",
+        "Na escuta de números, identifique se o falante está transmitindo quantidade, preço, horário, código ou posição. Os números entre treze e dezenove podem apresentar acento mais forte na última sílaba em determinados contextos, enquanto as dezenas normalmente recebem acento na primeira. Entretanto, o ritmo da frase pode modificar o destaque. Em telefones, é comum pronunciar algarismos separadamente, e zero pode ser chamado zero ou oh em certos contextos. Não use a acentuação como única evidência."
       ],
       "worked": [
-        "The ticket costs fourteen dollars indica 14 dólares; forty dollars indica 40. Em caso de dúvida, pergunte Did you say fourteen or forty?"
+        "The ticket costs fourteen dollars indica 14 dólares; forty dollars indica 40. Em caso de dúvida, pergunte Did you say fourteen or forty?",
+        "Pratique com o diálogo original: How many tickets do we need? — Fourteen. — Did you say forty? — No, fourteen: one four. A confirmação com algarismos individuais resolve a ambiguidade. Em The total is thirty-six dollars and fifteen cents, o preço corresponde a 36,15 dólares, não 36,50. Selecione os números 13, 30, 14, 40, 15 e 50, peça a alguém para lê-los em ordem aleatória e escreva o que ouviu. Depois repita o exercício com frases: There are thirty students; The ticket costs thirteen dollars. Compare suas respostas com o roteiro e identifique quais contrastes provocaram erros. Em situações reais, use Sorry, could you repeat the number? ou Did you say fifteen or fifty? para confirmar informações importantes. A estratégia combina reconhecimento auditivo e verificação comunicativa."
       ],
       "warnings": [
         "Não dependa apenas do acento: confirme o número em interações importantes."
@@ -1024,10 +1028,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Datas e horários": {
       "theory": [
-        "Datas e horários são expressos por convenções variadas: at seven thirty, half past seven e a quarter to eight. Datas podem seguir ordens diferentes em variedades britânicas e estadunidenses."
+        "Datas e horários são expressos por convenções variadas: at seven thirty, half past seven e a quarter to eight. Datas podem seguir ordens diferentes em variedades britânicas e estadunidenses.",
+        "Horários podem ser apresentados por números diretos ou expressões relativas à hora. Seven forty-five e a quarter to eight indicam 7h45; half past seven indica 7h30. A abreviação a.m. refere-se ao período anterior ao meio-dia e p.m. ao posterior, com convenções específicas para noon e midnight. Nas datas escritas apenas com números, ordens diferentes podem gerar ambiguidade; por isso, confirmar o nome do mês é útil. Em horários de serviços, observe também o dia da semana e a duração."
       ],
       "worked": [
-        "Meet me on the fifth of May at a quarter past three indica 5 de maio às 15h15 ou 3h15, conforme contexto."
+        "Meet me on the fifth of May at a quarter past three indica 5 de maio às 15h15 ou 3h15, conforme contexto.",
+        "Leia em voz alta: The appointment is on Tuesday, the eighteenth of May, at a quarter past ten in the morning. Please arrive fifteen minutes early. A data é terça-feira, 18 de maio; o compromisso ocorre às 10h15 e a chegada solicitada é às 10h. Compare com a quarter to ten, que significa 9h45. Em The office closes at half past four in the afternoon, o encerramento acontece às 16h30. Faça uma tabela com evento, data, horário marcado e horário de chegada. Peça a um colega que leia os avisos e preencha a tabela sem consultar o texto. Em seguida, confirme com So the appointment starts at ten fifteen, right? A confirmação distingue a informação ouvida de uma inferência, como o cálculo do horário de chegada. Observe que on acompanha dias e datas, enquanto at introduz horários."
       ],
       "warnings": [
         "Não interprete datas numéricas ambíguas sem confirmar o formato e o período do dia."
@@ -1038,10 +1044,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Contrações na fala": {
       "theory": [
-        "Contrações unem elementos gramaticais e são comuns na fala natural, como I'm, she's, we've e won't. Algumas formas são ambíguas: she'd pode significar she had ou she would, conforme o verbo seguinte."
+        "Contrações unem elementos gramaticais e são comuns na fala natural, como I'm, she's, we've e won't. Algumas formas são ambíguas: she'd pode significar she had ou she would, conforme o verbo seguinte.",
+        "Contrações representam combinações frequentes de palavras gramaticais. A forma he's pode corresponder a he is ou he has, dependendo da construção seguinte; I'd pode representar I had ou I would. Em he's working, working exige o auxiliar is; em he's finished the report, a leitura usual é he has finished. O contexto também ajuda a distinguir formas negativas como won't, isn't e didn't. As contrações não são o mesmo fenômeno que todas as reduções fonéticas espontâneas da fala."
       ],
       "worked": [
-        "She's working = she is working; she's finished = she has finished, no contexto de conclusão de uma tarefa."
+        "She's working = she is working; she's finished = she has finished, no contexto de conclusão de uma tarefa.",
+        "Compare os roteiros: She's studying now. She's finished the exercise. She'd finished before the lesson started. She'd study more if she had time. As expansões são she is, she has, she had e she would, respectivamente. O verbo em ing, o particípio e a forma base ajudam a resolver a ambiguidade. Leia em voz alta: We've booked the tickets, but we haven't received the confirmation. We'll call the office tomorrow. Identifique have, have not e will nas formas we've, haven't e we'll. A mensagem informa que a reserva foi feita, mas a confirmação ainda não chegou. Peça a alguém que leia as frases sem mostrar a escrita e registre a forma expandida. Depois confira se a interpretação corresponde à sequência verbal. Evite ouvir we've como we sem auxiliar: essa diferença pode alterar a relação temporal da afirmação."
       ],
       "warnings": [
         "Não trate toda ocorrência de 's como possessivo nem toda ocorrência de 'd como would."
@@ -1052,10 +1060,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Acentos e variação": {
       "theory": [
-        "O inglês possui variedades regionais e sociais com diferenças de pronúncia, ritmo e vocabulário. Exposição a falantes diversos ajuda a reconhecer padrões sem pressupor um único sotaque correto."
+        "O inglês possui variedades regionais e sociais com diferenças de pronúncia, ritmo e vocabulário. Exposição a falantes diversos ajuda a reconhecer padrões sem pressupor um único sotaque correto.",
+        "O inglês é utilizado em diferentes regiões e comunidades, com variações de pronúncia, vocabulário e ritmo. A pronúncia de r após vogais, por exemplo, varia entre falantes e regiões, assim como determinados contrastes vocálicos. Palavras como lift e elevator podem designar o mesmo objeto em variedades diferentes. A existência de variação não significa ausência de padrões: os falantes desenvolvem convenções compartilhadas dentro de comunidades e adaptam sua fala conforme a situação."
       ],
       "worked": [
-        "A pronúncia do r após vogais varia entre variedades; water também apresenta diferentes realizações do t."
+        "A pronúncia do r após vogais varia entre variedades; water também apresenta diferentes realizações do t.",
+        "Considere dois avisos originais: Please take the lift to the second floor e Please take the elevator to the second floor. Ambos orientam o uso do elevador. Outro contraste é railway station e train station, expressões que podem designar uma estação ferroviária. Em uma atividade de escuta, selecione gravações de dicionários ou materiais de aprendizagem que ofereçam mais de uma variedade. Compare a mesma palavra e registre diferenças perceptíveis, sem classificar automaticamente uma pronúncia como incorreta. Depois ouça uma frase completa e verifique se a mensagem permanece compreensível. Caso encontre uma palavra desconhecida, procure pistas no contexto e consulte seu significado após a escuta. O objetivo é ampliar a capacidade de compreender falantes diversos, inclusive aqueles que usam inglês como língua adicional. Avalie a inteligibilidade e a informação transmitida, não a proximidade com um único modelo de sotaque."
       ],
       "warnings": [
         "Diferença de sotaque não é evidência de menor competência linguística."
@@ -1066,10 +1076,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Intenção do falante": {
       "theory": [
-        "Intenção comunicativa é inferida a partir de palavras, entonação, contexto e relação entre interlocutores. Uma pergunta aparentemente literal pode funcionar como pedido indireto."
+        "Intenção comunicativa é inferida a partir de palavras, entonação, contexto e relação entre interlocutores. Uma pergunta aparentemente literal pode funcionar como pedido indireto.",
+        "A intenção comunicativa pode diferir do significado literal de uma frase. Perguntas de capacidade frequentemente funcionam como pedidos; declarações podem atuar como sugestões, advertências ou recusas indiretas. Para interpretar, considere a relação entre os participantes, a situação, o que foi dito anteriormente e as pistas de entonação. Uma mesma expressão pode assumir funções diferentes sem alteração de sua estrutura gramatical. Não deduza emoções ou intenções complexas apenas de uma palavra isolada."
       ],
       "worked": [
-        "Can you close the window? normalmente solicita uma ação, não uma avaliação abstrata da habilidade física."
+        "Can you close the window? normalmente solicita uma ação, não uma avaliação abstrata da habilidade física.",
+        "Analise o diálogo: It's getting cold in here. Could you close the window? — Of course. A primeira frase apresenta uma condição, e a segunda funciona como pedido. A resposta indica disposição para realizá-lo. Em Can you swim? durante uma conversa sobre habilidades, a pergunta solicita informação; em Can you pass the salt?, à mesa, provavelmente solicita uma ação. Leia também Would you like to join us? — I'd love to, but I have an appointment. A resposta expressa interesse e apresenta uma impossibilidade, funcionando como recusa contextual. Não interprete I'd love to isoladamente como aceitação definitiva. Pratique ouvir ou ler os diálogos e identificar a finalidade de cada fala: perguntar, pedir, oferecer ou recusar. Explique quais elementos sustentam a interpretação. Quando a intenção permanece ambígua, uma pergunta de confirmação pode ser mais adequada do que presumir o sentido."
       ],
       "warnings": [
         "Não atribua ironia ou hostilidade apenas a uma entonação isolada."
@@ -1080,10 +1092,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Informação explícita": {
       "theory": [
-        "Informação explícita é declarada diretamente pelo falante. Na escuta seletiva, procure respostas a perguntas específicas e registre unidades, nomes, negações e referências temporais."
+        "Informação explícita é declarada diretamente pelo falante. Na escuta seletiva, procure respostas a perguntas específicas e registre unidades, nomes, negações e referências temporais.",
+        "Informações explícitas são aquelas diretamente apresentadas pelo falante, embora possam exigir reconhecimento de vocabulário e estrutura. Uma atividade de escuta pode pedir o nome de uma pessoa, a data de um evento, a condição de acesso ou a ação solicitada. Antes de ouvir, leia as perguntas para saber quais categorias de informação procurar. Durante a escuta, registre respostas breves e mantenha atenção a expressões como only, except, not e before, que modificam condições."
       ],
       "worked": [
-        "The shop opens at ten on Sundays fornece diretamente o dia e o horário de abertura."
+        "The shop opens at ten on Sundays fornece diretamente o dia e o horário de abertura.",
+        "Use este aviso original: The computer room is open from nine to five on weekdays. Students must bring their identification cards. On Wednesday, the room will close at three for maintenance. A informação explícita indica funcionamento das 9h às 17h nos dias úteis, exigência de identificação e fechamento às 15h na quarta-feira. O motivo informado é manutenção. Não se pode afirmar que o serviço ficará fechado na quinta-feira, pois isso não foi mencionado. Peça a um colega que leia o aviso e responda em inglês: What time does the room close on Wednesday? What must students bring? Why will the room close early? Confira as respostas: at three; their identification cards; for maintenance. Em uma questão objetiva, compare cada alternativa com a afirmação efetivamente ouvida. Palavras relacionadas ao assunto podem aparecer em alternativas falsas; a presença de vocabulário familiar não constitui evidência suficiente."
       ],
       "warnings": [
         "Não confunda informação declarada com conclusão inferida."
@@ -1094,10 +1108,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Inferência auditiva": {
       "theory": [
-        "Inferência auditiva integra pistas ouvidas, contexto e conhecimentos linguísticos para deduzir informação não enunciada diretamente. A interpretação deve permanecer sustentada pelas pistas."
+        "Inferência auditiva integra pistas ouvidas, contexto e conhecimentos linguísticos para deduzir informação não enunciada diretamente. A interpretação deve permanecer sustentada pelas pistas.",
+        "Inferir durante a escuta significa relacionar pistas para compreender uma informação que não foi formulada diretamente. A escolha de verbos, tempos, conectivos, resposta de outro participante e contexto pode sustentar essa conclusão. Distinga uma inferência fortemente apoiada de uma hipótese apenas possível. Quando o roteiro não informa o motivo exato de um acontecimento, não atribua uma causa específica por conveniência. A entonação pode contribuir, mas deve ser analisada juntamente com a linguagem."
       ],
       "worked": [
-        "I forgot my umbrella, and now my clothes are wet permite inferir exposição à água, possivelmente à chuva, mas não prova onde ocorreu."
+        "I forgot my umbrella, and now my clothes are wet permite inferir exposição à água, possivelmente à chuva, mas não prova onde ocorreu.",
+        "Leia: Did you get to the station on time? — Almost. When I arrived, the train had already left, so I bought another ticket. O segundo falante informa que o trem partiu antes de sua chegada e que comprou outro bilhete. Podemos inferir que não embarcou naquele trem. Entretanto, não sabemos se o atraso foi provocado por trânsito, despertador ou outro fator. Em outro diálogo: Are you going to the party? — I have an exam early tomorrow. I think I'll stay home. A resposta sugere que a pessoa não pretende comparecer, relacionando a decisão à prova. Não permite concluir que não gosta dos convidados. Pratique ouvir os dois diálogos e escrever uma informação explícita, uma inferência apoiada e uma informação que não pode ser determinada. Essa separação evita confundir compreensão auditiva com preenchimento imaginativo das lacunas."
       ],
       "warnings": [
         "Evite apresentar como certeza uma hipótese que possui alternativas plausíveis."
@@ -1108,10 +1124,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Sequência de eventos": {
       "theory": [
-        "Marcadores como first, then, after that e finally organizam a cronologia. Tempos verbais e expressões como before e by the time também indicam relações entre eventos."
+        "Marcadores como first, then, after that e finally organizam a cronologia. Tempos verbais e expressões como before e by the time também indicam relações entre eventos.",
+        "Marcadores temporais orientam o ouvinte na organização de acontecimentos. First, next, then e finally frequentemente indicam etapas de um procedimento; before, after e while estabelecem relações de anterioridade, posterioridade ou simultaneidade. O simple past pode apresentar eventos em sequência, enquanto o past perfect situa um acontecimento anterior a outro ponto passado. Nem sempre a ordem em que as frases são pronunciadas corresponde à ordem cronológica dos fatos."
       ],
       "worked": [
-        "First we checked in, then we went through security, and finally we boarded the plane."
+        "First we checked in, then we went through security, and finally we boarded the plane.",
+        "Ouça ou leia: First, the students collected the materials. Then, they prepared the posters. Before the presentation began, the teacher had checked the equipment. Finally, the groups presented their work. A coleta de materiais antecede a preparação dos cartazes; a verificação ocorreu antes da apresentação. O roteiro não determina se o equipamento foi verificado antes ou depois da preparação dos cartazes. Evite inventar essa relação. Em outro aviso, After you register, collect your badge and wait outside the room, a instrução determina a ordem registro, retirada da identificação e espera. Faça uma lista de eventos e desenhe setas apenas quando a relação estiver expressa ou fortemente sustentada. Depois compare com o texto e explique a função de before e after. Essa técnica é útil em instruções, narrativas e relatos de procedimentos, especialmente quando a referência temporal não aparece em ordem linear."
       ],
       "warnings": [
         "A ordem em que fatos são narrados nem sempre corresponde à ordem em que aconteceram."
@@ -1122,10 +1140,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Escuta ativa": {
       "theory": [
-        "Escuta ativa envolve antecipar o assunto, formular perguntas, monitorar compreensão e verificar informações. Reescutar em etapas permite passar de sentido geral a detalhes e análise de expressões."
+        "Escuta ativa envolve antecipar o assunto, formular perguntas, monitorar compreensão e verificar informações. Reescutar em etapas permite passar de sentido geral a detalhes e análise de expressões.",
+        "A escuta ativa envolve definir um objetivo, antecipar o contexto, selecionar informações e verificar a compreensão. Uma primeira escuta pode buscar a mensagem geral; uma segunda, confirmar detalhes; uma terceira, analisar expressões que causaram dificuldade. Em vez de interromper mentalmente toda a compreensão ao encontrar uma palavra desconhecida, mantenha atenção à sequência e retome o trecho depois. A transcrição é uma ferramenta de verificação, não precisa ser consultada antes de cada tentativa."
       ],
       "worked": [
-        "Ouça um anúncio uma vez para identificar o tema; na segunda escuta, registre horário e local; na terceira, confira as informações."
+        "Ouça um anúncio uma vez para identificar o tema; na segunda escuta, registre horário e local; na terceira, confira as informações.",
+        "Utilize o roteiro original: The evening workshop has been moved to Thursday. It will start at six instead of seven because the instructor has another meeting. Participants who cannot attend should contact the office by Wednesday. Na primeira escuta, identifique que houve mudança em uma oficina. Na segunda, registre dia, novo horário, horário anterior, justificativa e prazo de contato. Na terceira, confirme instead of, que marca substituição, e by Wednesday, que indica prazo até quarta-feira. A resposta não é que a oficina começará às sete na quinta-feira: esse era o horário anterior. Em uma conversa real, confirme com So it's on Thursday at six, correct? O exercício pode ser feito com um colega lendo o roteiro; compare as anotações após cada rodada. Avalie quais informações foram recuperadas e quais precisam de prática adicional, sem exigir compreensão imediata de todas as palavras."
       ],
       "warnings": [
         "Não tente traduzir cada palavra simultaneamente, pois isso pode prejudicar a compreensão global."
@@ -1138,10 +1158,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
   "Inglês no Dia a Dia": {
     "Rotina matinal": {
       "theory": [
-        "Rotinas normalmente são descritas com simple present e marcadores de frequência, como usually e every morning. Verbos como wake up, get up e get dressed descrevem ações distintas."
+        "Rotinas normalmente são descritas com simple present e marcadores de frequência, como usually e every morning. Verbos como wake up, get up e get dressed descrevem ações distintas.",
+        "Wake up significa acordar; get up, levantar-se; get dressed, vestir-se; brush one's teeth, escovar os dentes; have breakfast, tomar café da manhã. Essas expressões descrevem etapas diferentes e podem ser combinadas com first, then e after that. O presente simples apresenta rotinas e exige concordância na terceira pessoa singular. Marcadores como usually, sometimes e never normalmente aparecem antes de verbos lexicais, mas depois de be. Horários específicos são introduzidos frequentemente por at."
       ],
       "worked": [
-        "I usually wake up at six, get dressed and have breakfast before work."
+        "I usually wake up at six, get dressed and have breakfast before work.",
+        "Leia: I usually wake up at six, but I get up at six fifteen. After that, I take a shower, get dressed and have breakfast. My sister leaves home at seven. A pessoa acorda às seis e levanta quinze minutos depois; a irmã sai de casa às sete. Observe que leaves recebe s devido ao sujeito singular. Em What time does your sister leave home?, o auxiliar does exige leave na forma base. Compare I get up early every day e I'm getting up early this week: a primeira descreve hábito; a segunda, situação temporária. Produza uma descrição de quatro ações matinais usando dois marcadores de sequência e um horário. Depois formule duas perguntas sobre a rotina de outra pessoa. Confira se os verbos descrevem ações distintas e se as expressões temporais estão ligadas ao evento correto."
       ],
       "warnings": [
         "Não confunda wake up (acordar) com get up (levantar-se)."
@@ -1152,10 +1174,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Refeições": {
       "theory": [
-        "Breakfast, lunch e dinner designam refeições, embora hábitos e horários variem culturalmente. Have é frequente em combinações como have lunch e have breakfast."
+        "Breakfast, lunch e dinner designam refeições, embora hábitos e horários variem culturalmente. Have é frequente em combinações como have lunch e have breakfast.",
+        "Breakfast, lunch e dinner são nomes frequentes de refeições. Supper pode designar uma refeição noturna, mas seu uso varia regionalmente e conforme hábitos familiares. Com nomes de refeições em sentido habitual, o inglês frequentemente utiliza have breakfast, eat lunch e make dinner sem artigo indefinido. Quando se descreve uma refeição específica, expressões como a light breakfast são possíveis. Alimentos contáveis, como apples, distinguem singular e plural; bread e rice geralmente são incontáveis em sentido de alimento."
       ],
       "worked": [
-        "I have lunch at noon. For dinner, I usually eat rice and vegetables."
+        "I have lunch at noon. For dinner, I usually eat rice and vegetables.",
+        "Em um diálogo: What do you usually have for breakfast? — I have toast, fruit and a cup of coffee. — Do you have lunch at home? — No, I usually eat lunch at work. A primeira pergunta solicita alimentos; a segunda, local da refeição. A cup of coffee especifica uma unidade de bebida. Em We are having dinner at seven tonight, o present continuous pode indicar um plano combinado. Compare I have dinner at seven every day, que descreve hábito. Para pedir quantidade, use two slices of bread ou a bowl of rice, conforme o contexto. Pratique escrever um cardápio simples com breakfast, lunch e dinner, depois formule perguntas sobre preferência e horário. Não trate os nomes das refeições como se determinassem universalmente os mesmos horários ou alimentos. Diferentes sociedades e famílias organizam suas refeições de maneiras variadas."
       ],
       "warnings": [
         "Não traduza almoço como dinner automaticamente; o sentido pode variar conforme a comunidade."
@@ -1166,10 +1190,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Compras": {
       "theory": [
-        "Em compras, expressões de preço, quantidade, tamanho e pagamento permitem negociar informações. How much pergunta preço; how many pergunta quantidade de itens contáveis."
+        "Em compras, expressões de preço, quantidade, tamanho e pagamento permitem negociar informações. How much pergunta preço; how many pergunta quantidade de itens contáveis.",
+        "Em uma interação de compra, this e that referem-se normalmente a itens singulares, enquanto these e those referem-se a itens plurais. How much is this? pergunta o preço de um item; How much are these? pergunta o preço de vários. Para solicitar tamanho, use Do you have this in a medium?; para experimentar, Can I try it on? A expressão pay by card indica pagamento com cartão. Em certas situações, receipt identifica o comprovante da compra, enquanto bill pode indicar uma conta a pagar."
       ],
       "worked": [
-        "How much is this shirt? — It's twenty dollars. Do you have it in a larger size?"
+        "How much is this shirt? — It's twenty dollars. Do you have it in a larger size?",
+        "Imagine uma loja: Excuse me, how much are these shirts? — They're twenty dollars each. — Do you have this blue one in a larger size? — Yes, here you are. — Can I try it on? — Certainly. The fitting room is over there. O vendedor informa preço por unidade, não o total de todas as camisas. The blue one retoma a camisa azul; try it on significa experimentá-la. Se a cliente comprar duas camisas ao preço informado, o subtotal será quarenta dólares, antes de eventuais cobranças não especificadas. Pratique perguntar o preço de um item singular e de dois itens plurais, solicitar outro tamanho e confirmar a forma de pagamento. Ao interpretar um diálogo comercial, observe each, total, discount e change: essas palavras podem modificar o significado do valor anunciado."
       ],
       "warnings": [
         "Não use how many para perguntar o preço total de um produto."
@@ -1180,10 +1206,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Pedidos em restaurantes": {
       "theory": [
-        "Pedidos podem usar I'd like, Could I have...? e Can I get...?, conforme o registro. Expressões como for here e to go distinguem consumo no local e retirada, especialmente em inglês americano."
+        "Pedidos podem usar I'd like, Could I have...? e Can I get...?, conforme o registro. Expressões como for here e to go distinguem consumo no local e retirada, especialmente em inglês americano.",
+        "Pedidos podem ser formulados com I'd like + substantivo, Could I have + item e Can I get + item, conforme o registro. A expressão for here indica consumo no local em muitos contextos; to go, retirada. Para especificar preferências, use with ou without, como without onions. Em cardápios, appetizer pode designar entrada, main course o prato principal e dessert a sobremesa. Em inglês britânico, bill é uma forma comum de solicitar a conta; check é frequente nos Estados Unidos."
       ],
       "worked": [
-        "I'd like a sandwich and a glass of water, please. Could we have the bill?"
+        "I'd like a sandwich and a glass of water, please. Could we have the bill?",
+        "Leia o diálogo: Good evening. Are you ready to order? — Yes. I'd like the vegetable soup and a glass of water, please. Could I have the soup without onions? — Certainly. Would you like anything else? — No, thank you. A pessoa solicita sopa, água e retirada de um ingrediente. Anything else pergunta se deseja outro item. Em caso de alergia, é importante comunicar a necessidade de forma clara e confirmar com o estabelecimento, sem presumir que retirar um ingrediente elimina todos os riscos. Ao terminar, Could we have the bill, please? solicita a conta. Pratique um pedido com dois itens, uma preferência e uma pergunta sobre o preço. Depois represente o atendimento, confirmando os detalhes em inglês. O objetivo é produzir uma interação compreensível e cortês, não decorar um único diálogo para todos os restaurantes."
       ],
       "warnings": [
         "Não confunda bill (conta, em muitos contextos) com menu (cardápio)."
@@ -1194,10 +1222,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Direções": {
       "theory": [
-        "Direções usam imperativos, preposições e pontos de referência: turn left, go straight, next to, across from e between. A clareza depende da ordem dos passos."
+        "Direções usam imperativos, preposições e pontos de referência: turn left, go straight, next to, across from e between. A clareza depende da ordem dos passos.",
+        "Imperativos como go straight, turn left e cross the street orientam ações em sequência. Expressões next to, opposite, between e on the corner descrevem localização. Distinga turn right, que solicita uma mudança de direção, de on your right, que indica a posição de um elemento. Marcadores first, then e after that ajudam a organizar instruções. Pontos de referência identificáveis tornam o percurso mais claro do que uma lista de direções sem contexto."
       ],
       "worked": [
-        "Go straight for two blocks, then turn right. The bank is next to the pharmacy."
+        "Go straight for two blocks, then turn right. The bank is next to the pharmacy.",
+        "Considere um mapa fictício: a biblioteca fica à direita da praça, depois do banco. Uma pessoa pergunta Excuse me, how do I get to the library? A resposta é Go straight for two blocks, turn right at the bank and continue past the park. The library is on your left. A sequência indica seguir dois quarteirões, virar no banco, passar pelo parque e procurar o destino à esquerda. A frase pass the park não significa parar no parque. Para confirmar, pergunte Do I turn right before or after the bank? A resposta at the bank esclarece a referência. Desenhe um mapa simples correspondente às instruções e produza outro percurso com três passos. Peça a um colega que siga o desenho a partir do ponto inicial especificado. Se houver ambiguidade, acrescente uma referência em vez de apenas repetir left ou right. A precisão depende do ponto de partida e da ordem das ações."
       ],
       "warnings": [
         "Left e right dependem da orientação de quem se desloca."
@@ -1208,10 +1238,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Transporte": {
       "theory": [
-        "Vocabulário de transporte inclui fare, ticket, stop, station, platform e schedule. Usam-se frequentemente by bus, by train e on foot para indicar modo de deslocamento."
+        "Vocabulário de transporte inclui fare, ticket, stop, station, platform e schedule. Usam-se frequentemente by bus, by train e on foot para indicar modo de deslocamento.",
+        "Ticket representa bilhete ou passagem; fare, a tarifa cobrada; platform, a plataforma; stop, uma parada; station, uma estação. Para indicar o meio de transporte em sentido geral, use by bus, by train ou by car; on foot significa a pé. Get on e get off são frequentes para ônibus e trens, enquanto get in e get out of são comuns com automóveis. Departure indica saída e arrival, chegada. O contexto determina o sentido de expressões como change trains, que pode significar fazer uma baldeação."
       ],
       "worked": [
-        "Which platform does the train leave from? — Platform three. I usually go to work by bus."
+        "Which platform does the train leave from? — Platform three. I usually go to work by bus.",
+        "Em uma estação fictícia: Which platform does the train to Brighton leave from? — Platform three. It departs at ten twenty. — Do I have to change trains? — No, it's a direct service. A pessoa confirma a plataforma, o horário de partida e a ausência de baldeação. Direct service não informa que o trem não realizará nenhuma parada intermediária; indica que não é necessário trocar de trem para o destino. Outra pergunta, How much is a return ticket?, solicita o preço de uma passagem de ida e volta em variedades que utilizam return ticket. Pratique solicitar destino, horário, tarifa e local de embarque. Registre a resposta em uma tabela. Se uma informação não estiver clara, pergunte Could you repeat the platform number? A comunicação em transporte depende de confirmar dados específicos, especialmente quando números ou horários semelhantes podem ser confundidos."
       ],
       "warnings": [
         "Não use by foot como forma padrão: a expressão usual é on foot."
@@ -1222,10 +1254,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Saúde": {
       "theory": [
-        "Para comunicar sintomas e necessidades, use estruturas como I have a headache, I feel dizzy e I need medical help. A finalidade linguística é transmitir informações, não estabelecer diagnóstico."
+        "Para comunicar sintomas e necessidades, use estruturas como I have a headache, I feel dizzy e I need medical help. A finalidade linguística é transmitir informações, não estabelecer diagnóstico.",
+        "Em interações sobre saúde, estruturas como I have a sore throat, My back hurts e I feel unwell comunicam sintomas ou desconforto. Have acompanha muitos substantivos que nomeiam sintomas; hurts expressa dor em uma parte do corpo; feel pode introduzir adjetivos como dizzy ou tired. Expressões temporais ajudam a indicar início e duração: since yesterday, for two days ou this morning. A descrição linguística não substitui uma avaliação profissional nem permite determinar uma doença."
       ],
       "worked": [
-        "I have had a cough for three days comunica sintoma e duração. I'm allergic to penicillin informa uma alergia."
+        "I have had a cough for three days comunica sintoma e duração. I'm allergic to penicillin informa uma alergia.",
+        "Em uma situação fictícia de atendimento: How can I help you? — I have a headache and I feel dizzy. — When did the symptoms start? — This morning. — Do you take any medication? A primeira resposta descreve sintomas; a segunda indica o início; a terceira pergunta sobre medicamentos. Caso não compreenda, o interlocutor pode dizer Could you speak more slowly, please? ou Could you explain what that means? Em uma emergência, I need medical help comunica necessidade de auxílio, sem exigir domínio de vocabulário especializado. Pratique distinguir I have a fever (Estou com febre) de I feel cold (Estou sentindo frio). Nenhuma das frases permite concluir isoladamente qual é a causa. Em atividades de aprendizagem, formule três descrições com uma parte do corpo, um sintoma e uma referência temporal. Não invente diagnóstico ou tratamento a partir do diálogo."
       ],
       "warnings": [
         "Não confunda actually com currently ao informar sintomas atuais."
@@ -1236,10 +1270,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Telefone": {
       "theory": [
-        "Conversas telefônicas incluem identificação, solicitação de interlocutor, confirmação de informações e encerramento. Expressões como Could I speak to...? e Could you repeat that? ajudam na comunicação."
+        "Conversas telefônicas incluem identificação, solicitação de interlocutor, confirmação de informações e encerramento. Expressões como Could I speak to...? e Could you repeat that? ajudam na comunicação.",
+        "Conversas telefônicas podem começar com identificação e confirmação do interlocutor. This is Alex speaking significa Aqui é Alex falando. Could I speak to Ms. Lee, please? solicita falar com determinada pessoa. Hold on, please pede que aguarde; Would you like to leave a message? oferece registrar um recado. Como os participantes não compartilham necessariamente pistas visuais, soletrar nomes e repetir números ajuda a evitar erros. A cortesia pode ser mantida mesmo em mensagens breves."
       ],
       "worked": [
-        "Hello, this is Ana speaking. Could I speak to Mr. Brown, please?"
+        "Hello, this is Ana speaking. Could I speak to Mr. Brown, please?",
+        "Leia o diálogo: Good morning, Green Street Office. How can I help you? — Hello, this is Daniel. Could I speak to Ms. Lee, please? — I'm afraid she's unavailable at the moment. Would you like to leave a message? — Yes. Could you ask her to call me back this afternoon? O atendente informa indisponibilidade temporária, e Daniel solicita retorno. Call me back significa ligar de volta. Para confirmar o horário, o atendente pode dizer This afternoon, correct? Se houver dificuldade com a ligação, Sorry, the connection is poor. Could you repeat that? comunica o problema e solicita repetição. Pratique um recado fictício com nome, motivo e horário de retorno, depois troque de papel com um colega. Verifique se o destinatário consegue reproduzir as informações sem depender de detalhes presumidos. Evite compartilhar dados pessoais reais nessa atividade."
       ],
       "warnings": [
         "Em contexto telefônico, This is Ana é uma apresentação natural; evite traduções literais como Here is Ana."
@@ -1250,10 +1286,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Clima em inglês": {
       "theory": [
-        "Weather descreve condições atmosféricas, e climate descreve padrões de longo prazo. Adjetivos como sunny, cloudy, windy e rainy caracterizam o tempo; it atua como sujeito gramatical."
+        "Weather descreve condições atmosféricas, e climate descreve padrões de longo prazo. Adjetivos como sunny, cloudy, windy e rainy caracterizam o tempo; it atua como sujeito gramatical.",
+        "Weather refere-se às condições atmosféricas em determinado lugar e momento; climate descreve padrões observados ao longo de períodos extensos. Para condições atuais, são comuns It's sunny, It's cloudy e It's raining. O pronome it exerce função de sujeito gramatical. Para previsões, podem aparecer It may rain, It's going to rain e It will be windy, com diferenças de contexto e grau de certeza expresso. Temperature indica temperatura, e degrees Celsius especifica a unidade."
       ],
       "worked": [
-        "It's cloudy today. It might rain later. What's the weather like?"
+        "It's cloudy today. It might rain later. What's the weather like?",
+        "Considere uma previsão fictícia: It will be cloudy in the morning, with possible rain in the afternoon. Temperatures may reach twenty-six degrees Celsius. The evening is expected to be cooler. O aviso apresenta manhã nublada, possibilidade de chuva à tarde e temperatura que pode atingir 26 °C. Não afirma que necessariamente choverá. Em What's the weather like today?, a pergunta solicita as condições atuais. Uma resposta possível é It's windy, but it isn't raining. Em What's the climate like in this region?, o interesse é por padrões gerais, não pelo tempo de um dia específico. Pratique escrever uma descrição do tempo atual e uma previsão hipotética para amanhã, usando adjetivos e uma expressão de possibilidade. Diferencie hot e warm, cold e cool, considerando que sua interpretação pode depender do contexto. Não confunda a ocorrência isolada de chuva com uma afirmação sobre mudanças climáticas."
       ],
       "warnings": [
         "Weather é geralmente incontável: não use a weather para descrever um dia."
@@ -1264,10 +1302,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Compromissos": {
       "theory": [
-        "Agendar compromissos envolve datas, disponibilidade, confirmação e remarcação. Present continuous pode expressar planos combinados; at, on e in situam horários, dias e períodos."
+        "Agendar compromissos envolve datas, disponibilidade, confirmação e remarcação. Present continuous pode expressar planos combinados; at, on e in situam horários, dias e períodos.",
+        "Agendamentos exigem identificar atividade, data, horário, local e participantes. Are you available on Friday? pergunta disponibilidade; Does ten o'clock work for you? confirma conveniência. To reschedule significa remarcar; to cancel, cancelar; to confirm, confirmar. At é comum com horários, on com dias e datas, e in com meses ou períodos mais amplos. Present continuous pode indicar compromisso combinado, como I'm meeting the teacher tomorrow. A confirmação final reduz ambiguidades."
       ],
       "worked": [
-        "I'm meeting Julia on Friday at two. Could we reschedule for Monday?"
+        "I'm meeting Julia on Friday at two. Could we reschedule for Monday?",
+        "Leia: Are you available on Tuesday afternoon? — I'm meeting a client at two, but I'm free after four. — Does four thirty work for you? — Yes. Let's meet at the office. — Great, I'll send you a confirmation. O compromisso foi combinado para terça às 16h30 no escritório. O encontro com o cliente às duas é outro compromisso. Em um segundo diálogo, Could we reschedule our meeting for Wednesday morning? solicita remarcação, não cancelamento definitivo. Uma resposta útil seria Yes, how about nine o'clock? Pratique organizar dois compromissos fictícios em uma agenda e negociar um horário livre com um colega. Use expressões de aceitação, recusa e contraproposta. Ao final, confirme So we're meeting on Wednesday at nine, at the office, right? Essa frase reúne dia, horário e local. A atividade verifica tanto a gramática temporal quanto a capacidade de evitar conflitos de agenda."
       ],
       "warnings": [
         "Não confunda appointment (compromisso marcado) com compromisso no sentido de obligation em todos os contextos."
