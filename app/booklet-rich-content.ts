@@ -7307,6 +7307,178 @@ const portugueseEditorial:Record<string,Record<string,DeepChapter>>={
         "Corrija 'Não sei porque eles viagem tanto'. Resposta: Não sei por que eles viajam tanto."
       ]
     }
+  },
+  "Acentuação gráfica": {
+    "Sílaba tônica": {
+      "theory": [
+        "A tonicidade é a proeminência de uma sílaba na pronúncia. Em palavras com várias sílabas, a posição dessa proeminência permite classificá-las em oxítonas, paroxítonas e proparoxítonas.",
+        "O acento gráfico é uma convenção escrita, não uma representação obrigatória de toda sílaba tônica. Papel e casa têm tonicidade definida, embora não apresentem acento gráfico.",
+        "Para classificar uma palavra, pronuncie-a naturalmente, separe suas sílabas e conte a posição tônica a partir do final. Só depois aplique a regra ortográfica."
+      ],
+      "worked": [
+        "Ca-fé: última sílaba tônica, oxítona.",
+        "Ca-dei-ra: penúltima sílaba tônica, paroxítona."
+      ],
+      "warnings": [
+        "Não confunda ausência de acento gráfico com ausência de tonicidade."
+      ],
+      "check": [
+        "Classifique médico e jardim. Resposta: proparoxítona e oxítona, respectivamente."
+      ]
+    },
+    "Oxítonas": {
+      "theory": [
+        "Oxítonas apresentam tonicidade na última sílaba. Acentuam-se as terminadas em a, e, o, seguidas ou não de s, e em em ou ens.",
+        "Outras regras também podem justificar acentos em oxítonas, como os ditongos abertos e determinados hiatos. Por isso, a terminação não deve ser examinada isoladamente.",
+        "O acento agudo ou circunflexo pode distinguir timbres vocálicos, como em café e avô. A escolha depende da pronúncia lexical consagrada."
+      ],
+      "worked": [
+        "Sofá recebe acento por terminar em a tônico.",
+        "Também recebe acento por ser oxítona terminada em em; papel não recebe pela regra geral."
+      ],
+      "warnings": [
+        "Não acentue toda oxítona automaticamente."
+      ],
+      "check": [
+        "Corrija 'jaca, cafe, amor'. Resposta: jaca, café, amor."
+      ]
+    },
+    "Paroxítonas": {
+      "theory": [
+        "Paroxítonas apresentam a penúltima sílaba tônica e constituem um padrão frequente no português.",
+        "Acentuam-se, entre outras, as terminadas em l, n, r, x, ps, i(s), us, um, uns, ã(s), ão(s) e ditongos, observadas as regras específicas.",
+        "A classificação depende da pronúncia e da divisão silábica. Compare palavras semelhantes para perceber como a terminação modifica a necessidade do acento."
+      ],
+      "worked": [
+        "Fácil termina em l e recebe acento; casa termina em a e não recebe.",
+        "Tórax termina em x; júri termina em i."
+      ],
+      "warnings": [
+        "Não transfira mecanicamente a regra das oxítonas para as paroxítonas."
+      ],
+      "check": [
+        "Justifique o acento de açúcar. Resposta: paroxítona terminada em r."
+      ]
+    },
+    "Proparoxítonas": {
+      "theory": [
+        "Proparoxítonas têm a antepenúltima sílaba tônica. Todas recebem acento gráfico na norma ortográfica.",
+        "O acento pode ser agudo ou circunflexo conforme o timbre da vogal. Música e lâmpada exemplificam essas duas possibilidades.",
+        "A posição do acento pode alterar a classe ou o significado de uma palavra. A leitura contextual ajuda a distinguir formas como público e publico."
+      ],
+      "worked": [
+        "Mú-si-ca: tonicidade na antepenúltima sílaba.",
+        "Pú-bli-co é substantivo ou adjetivo; pu-bli-co pode ser verbo."
+      ],
+      "warnings": [
+        "Não classifique a palavra apenas pela quantidade de sílabas."
+      ],
+      "check": [
+        "Acentue 'matematica'. Resposta: matemática, proparoxítona."
+      ]
+    },
+    "Monossílabos tônicos": {
+      "theory": [
+        "Monossílabos tônicos possuem autonomia prosódica, ao contrário de muitos artigos, preposições e pronomes átonos.",
+        "Acentuam-se os monossílabos tônicos terminados em a, e, o, com ou sem s, além dos casos de ditongos abertos previstos na norma.",
+        "A função sintática ajuda a distinguir formas de grafia semelhante, como de, preposição, e dê, forma verbal."
+      ],
+      "worked": [
+        "Pá, pé e pó recebem acento.",
+        "'Espero que ele dê notícias': dê é forma do verbo dar; de em 'casa de pedra' é preposição."
+      ],
+      "warnings": [
+        "Não acentue todos os monossílabos tônicos: sol e mar não recebem acento."
+      ],
+      "check": [
+        "Complete 'Ele tem ___ no chão'. Resposta: pé."
+      ]
+    },
+    "Ditongos abertos": {
+      "theory": [
+        "Ditongos abertos éi, éu e ói recebem acento em oxítonas e monossílabos tônicos, como herói, chapéu e céu.",
+        "O Acordo Ortográfico eliminou o acento dos ditongos abertos ei e oi em paroxítonas, como ideia e jiboia.",
+        "A posição da sílaba tônica é decisiva: a mesma sequência de letras pode receber tratamento diferente em palavras distintas."
+      ],
+      "worked": [
+        "Herói é oxítona e conserva o acento; heroico é paroxítona e não o recebe.",
+        "Anéis recebe acento; assembleia não."
+      ],
+      "warnings": [
+        "Não elimine o acento de herói por analogia com heroico."
+      ],
+      "check": [
+        "Corrija 'idéia e chapéu'. Resposta: ideia e chapéu."
+      ]
+    },
+    "Hiatos com I e U": {
+      "theory": [
+        "Hiato ocorre quando vogais adjacentes pertencem a sílabas diferentes. I e U tônicos recebem acento em certas condições quando precedidos de vogal.",
+        "A regra geral exige que i ou u forme sílaba sozinho ou acompanhado de s. Há exceções, como antes de nh e em determinadas paroxítonas após ditongo.",
+        "A divisão silábica permite distinguir hiato de ditongo e evita aplicar a regra a vogais que não estão em posição tônica."
+      ],
+      "worked": [
+        "Sa-ú-de e pa-ís recebem acento.",
+        "Ra-i-nha não recebe acento antes de nh; feiura não recebe pela regra atual após ditongo."
+      ],
+      "warnings": [
+        "Não acentue todo encontro de vogais."
+      ],
+      "check": [
+        "Corrija 'saida'. Resposta: saída, i tônico em hiato."
+      ]
+    },
+    "Acentos diferenciais": {
+      "theory": [
+        "Acentos diferenciais distinguem determinadas formas que teriam a mesma grafia. Pôde indica passado e pode indica presente; pôr é verbo e por é preposição.",
+        "Também se mantém a distinção de número em tem/têm e vem/vêm, incluindo formas derivadas conforme suas regras próprias.",
+        "O Acordo Ortográfico suprimiu diversos acentos antigos, como o de pára. O contexto passa a distinguir essas formas."
+      ],
+      "worked": [
+        "Ontem ela pôde viajar; hoje ela pode viajar.",
+        "Ele tem livros; eles têm livros."
+      ],
+      "warnings": [
+        "Não restaure acentos diferenciais abolidos."
+      ],
+      "check": [
+        "Complete 'Eles ___ cedo todos os dias'. Resposta: vêm, plural de vem."
+      ]
+    },
+    "Revisão após o Acordo Ortográfico": {
+      "theory": [
+        "O Acordo Ortográfico modificou regras específicas de acentuação, sem eliminar a necessidade de distinguir tonicidade e estrutura silábica.",
+        "Entre as mudanças estão a retirada do acento em ditongos abertos de paroxítonas e em sequências como oo e ee de certas formas verbais.",
+        "Na revisão de materiais antigos, compare a grafia com a norma vigente e preserve os acentos que continuam obrigatórios, como em pôde e herói."
+      ],
+      "worked": [
+        "Vôo passou a voo; crêem passou a creem.",
+        "Idéia passou a ideia, mas céu permanece céu."
+      ],
+      "warnings": [
+        "Não retire indiscriminadamente todos os acentos de textos antigos."
+      ],
+      "check": [
+        "Atualize 'assembléia, enjôo, herói'. Resposta: assembleia, enjoo, herói."
+      ]
+    },
+    "Desafio integrado de acentuação": {
+      "theory": [
+        "Uma análise integrada começa pela identificação da sílaba tônica e da divisão silábica.",
+        "Em seguida, examine terminações, ditongos, hiatos e possíveis acentos diferenciais. Justifique cada grafia com a regra pertinente.",
+        "A comparação entre palavras próximas permite verificar se a regra foi compreendida em vez de apenas memorizada. Revise também a função gramatical quando houver formas homógrafas."
+      ],
+      "worked": [
+        "Médico é proparoxítona; país recebe acento por hiato; herói por ditongo aberto em oxítona.",
+        "Fácil é paroxítona terminada em l; café é oxítona terminada em e."
+      ],
+      "warnings": [
+        "Não atribua a mesma justificativa a todas as palavras acentuadas."
+      ],
+      "check": [
+        "Justifique lâmpada, saúde e avó. Resposta: proparoxítona, hiato com u tônico e oxítona terminada em o."
+      ]
+    }
   }
 };
 function norm(s:string){return s.toLocaleLowerCase("pt-BR").normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim();}
