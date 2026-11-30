@@ -3113,5 +3113,615 @@ export const sceneOverrides:Record<number,Partial<ExpandedScene>&{blocked?:boole
     "description": "Imagem retida: A estrutura esférica aparece livre em uma cavidade com vasos superficiais; não demonstra adesão ao epitélio nem invasão trofoblástica.",
     "blocked": true,
     "mapped": false
+  },
+  "213": {
+    "label": "Camadas da pele com pelo",
+    "description": "Vista didática: Corte esquemático sem escala; os anexos menores não são individualizados.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Epiderme",
+        "x": 43,
+        "y": 39,
+        "description": "Epitélio estratificado pavimentoso queratinizado que atua como barreira."
+      },
+      {
+        "name": "Derme",
+        "x": 45,
+        "y": 58,
+        "description": "Tecido conjuntivo que sustenta a epiderme e abriga vasos e anexos."
+      },
+      {
+        "name": "Hipoderme",
+        "x": 39,
+        "y": 82,
+        "description": "Tecido subcutâneo rico em gordura, com funções de proteção e isolamento."
+      }
+    ]
+  },
+  "214": {
+    "label": "Epiderme e junção dermoepidérmica",
+    "description": "Vista didática: Modelo de camadas; não distingue todos os estratos epidérmicos nem identifica o tipo de glândula.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Camada superficial queratinizada",
+        "x": 36,
+        "y": 22,
+        "description": "O estrato córneo reduz a perda de água e protege contra agentes externos."
+      },
+      {
+        "name": "Epiderme representada",
+        "x": 43,
+        "y": 32,
+        "description": "Contém principalmente queratinócitos em diferentes estágios de diferenciação."
+      },
+      {
+        "name": "Junção dermoepidérmica",
+        "x": 49,
+        "y": 38,
+        "description": "Interface ondulada que contribui para a adesão entre epiderme e derme."
+      }
+    ]
+  },
+  "215": {
+    "label": "Organização epidérmica e anexos",
+    "description": "Imagem retida: A figura associa uma camada córnea muito espessa a um pelo e não distingue derme de tecido adiposo; a disposição dos anexos é ambígua.",
+    "blocked": true,
+    "mapped": false
+  },
+  "216": {
+    "label": "Estratos epidérmicos",
+    "description": "Imagem retida: As grandes estruturas arredondadas abaixo da camada superficial e o ducto glandular interrompido não representam uma organização histológica confiável.",
+    "blocked": true,
+    "mapped": false
+  },
+  "217": {
+    "label": "Derme e anexos cutâneos",
+    "description": "Vista didática: Corte estilizado; não permite diferenciar todos os tipos de receptores e glândulas.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Papila dérmica representada",
+        "x": 41,
+        "y": 31,
+        "description": "Projeção do tecido conjuntivo em direção à epiderme."
+      },
+      {
+        "name": "Tecido conjuntivo dérmico",
+        "x": 31,
+        "y": 46,
+        "description": "Sustenta a pele e contém matriz extracelular, vasos e nervos."
+      },
+      {
+        "name": "Folículo piloso representado",
+        "x": 55,
+        "y": 59,
+        "description": "Invaginação epitelial que abriga a raiz do pelo."
+      }
+    ]
+  },
+  "218": {
+    "label": "Rede vascular dérmica",
+    "description": "Vista didática: A vascularização é esquemática e as cores não identificam vasos específicos.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Vaso arterial simbolizado",
+        "x": 36,
+        "y": 60,
+        "description": "Contribui para a perfusão da derme e nutrição indireta da epiderme avascular."
+      },
+      {
+        "name": "Vaso venoso simbolizado",
+        "x": 67,
+        "y": 64,
+        "description": "Participa do retorno sanguíneo e da regulação térmica."
+      },
+      {
+        "name": "Região papilar da derme",
+        "x": 24,
+        "y": 32,
+        "description": "A derme superficial contém pequenos vasos que nutrem tecidos adjacentes."
+      }
+    ]
+  },
+  "219": {
+    "label": "Fibras do tecido conjuntivo dérmico",
+    "description": "Vista didática: Feixes ampliados simbolicamente; não diferencia colágeno de elastina por aparência.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Feixe fibroso representado",
+        "x": 32,
+        "y": 48,
+        "description": "O colágeno dérmico contribui para resistência à tração."
+      },
+      {
+        "name": "Feixe fibroso oblíquo",
+        "x": 61,
+        "y": 53,
+        "description": "A disposição irregular dos feixes ajuda a resistir a forças em várias direções."
+      },
+      {
+        "name": "Matriz conjuntiva representada",
+        "x": 58,
+        "y": 42,
+        "description": "A matriz extracelular fornece suporte estrutural às células dérmicas."
+      }
+    ]
+  },
+  "220": {
+    "label": "Derme, folículo e glândulas",
+    "description": "Vista didática: Corte esquemático; os trajetos vasculares e glandulares são simplificados.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Derme",
+        "x": 48,
+        "y": 63,
+        "description": "Abriga anexos, vasos e terminações nervosas."
+      },
+      {
+        "name": "Glândula sebácea representada",
+        "x": 44,
+        "y": 54,
+        "description": "Produz sebo, geralmente liberado no folículo piloso."
+      },
+      {
+        "name": "Porção secretora sudorípara representada",
+        "x": 16,
+        "y": 62,
+        "description": "A porção enovelada de uma glândula sudorípara produz suor."
+      }
+    ]
+  },
+  "221": {
+    "label": "Hipoderme em corte da pele",
+    "description": "Vista didática: Modelo de camadas sem escala; não individualiza vasos pelo nome.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Tecido adiposo subcutâneo",
+        "x": 49,
+        "y": 72,
+        "description": "Armazena energia e contribui para isolamento térmico."
+      },
+      {
+        "name": "Região dérmica",
+        "x": 52,
+        "y": 49,
+        "description": "Camada conjuntiva situada acima da hipoderme."
+      },
+      {
+        "name": "Vaso subcutâneo representado",
+        "x": 24,
+        "y": 72,
+        "description": "A hipoderme contém vasos que participam da circulação cutânea."
+      }
+    ]
+  },
+  "222": {
+    "label": "Lóbulos adiposos subcutâneos",
+    "description": "Vista didática: Modelo ampliado; células individuais não são distinguíveis.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Lóbulo adiposo representado",
+        "x": 24,
+        "y": 42,
+        "description": "Agrupamento de adipócitos que armazena lipídios."
+      },
+      {
+        "name": "Septo conjuntivo representado",
+        "x": 44,
+        "y": 41,
+        "description": "Separa compartimentos adiposos e fornece sustentação."
+      },
+      {
+        "name": "Lóbulo adiposo adjacente",
+        "x": 70,
+        "y": 60,
+        "description": "O tecido adiposo também contribui para amortecimento mecânico."
+      }
+    ]
+  },
+  "223": {
+    "label": "Organização do tecido adiposo",
+    "description": "Vista didática: Representação conceitual de unidades adiposas; não identifica membranas ou núcleos celulares.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Unidade adiposa simbolizada",
+        "x": 42,
+        "y": 35,
+        "description": "O tecido adiposo branco armazena triglicerídeos."
+      },
+      {
+        "name": "Tecido conjuntivo entre unidades",
+        "x": 54,
+        "y": 44,
+        "description": "A rede de sustentação organiza o tecido e abriga vasos."
+      },
+      {
+        "name": "Vaso azul simbolizado",
+        "x": 77,
+        "y": 43,
+        "description": "Representa a circulação que irriga e drena o tecido adiposo."
+      }
+    ]
+  },
+  "224": {
+    "label": "Relação entre derme e hipoderme",
+    "description": "Vista didática: Corte estilizado; a camada profunda não permite identificar uma fáscia ou músculo específico.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Hipoderme",
+        "x": 48,
+        "y": 69,
+        "description": "Camada subcutânea rica em tecido adiposo."
+      },
+      {
+        "name": "Derme",
+        "x": 54,
+        "y": 51,
+        "description": "Tecido conjuntivo que sustenta a epiderme."
+      },
+      {
+        "name": "Rede vascular profunda representada",
+        "x": 33,
+        "y": 60,
+        "description": "Vasos na região de transição participam da perfusão cutânea."
+      }
+    ]
+  },
+  "225": {
+    "label": "Folículo e haste pilosa",
+    "description": "Vista didática: Modelo longitudinal; não distingue as bainhas microscópicas do folículo.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Haste do pelo",
+        "x": 55,
+        "y": 18,
+        "description": "Porção queratinizada que emerge acima da superfície cutânea."
+      },
+      {
+        "name": "Raiz do pelo",
+        "x": 40,
+        "y": 57,
+        "description": "Porção situada dentro do folículo."
+      },
+      {
+        "name": "Bulbo piloso representado",
+        "x": 36,
+        "y": 69,
+        "description": "Região dilatada inferior associada à formação do pelo."
+      }
+    ]
+  },
+  "226": {
+    "label": "Bulbo e raiz pilosa",
+    "description": "Vista didática: Modelo ampliado; a vascularização do bulbo é estilizada e não mostra a microanatomia da matriz.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Haste pilosa",
+        "x": 53,
+        "y": 23,
+        "description": "Estrutura queratinizada que se projeta acima da pele."
+      },
+      {
+        "name": "Bulbo piloso representado",
+        "x": 43,
+        "y": 66,
+        "description": "Contém a região de crescimento do pelo."
+      },
+      {
+        "name": "Parede folicular representada",
+        "x": 53,
+        "y": 63,
+        "description": "Envoltório epitelial e conjuntivo que circunda a raiz."
+      }
+    ]
+  },
+  "227": {
+    "label": "Folículo piloso em corte",
+    "description": "Vista didática: As camadas e os anexos são estilizados; não diferencia bainhas internas e externas.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Raiz pilosa",
+        "x": 42,
+        "y": 55,
+        "description": "Porção do pelo localizada no interior do folículo."
+      },
+      {
+        "name": "Bulbo piloso",
+        "x": 38,
+        "y": 67,
+        "description": "Extremidade inferior dilatada relacionada à formação da haste."
+      },
+      {
+        "name": "Papila dérmica representada",
+        "x": 37,
+        "y": 74,
+        "description": "Projeção conjuntiva na base do bulbo que participa da regulação do crescimento."
+      }
+    ]
+  },
+  "228": {
+    "label": "Músculo eretor do pelo",
+    "description": "Imagem retida: O feixe muscular aparece separado do folículo e prolongado até o tecido profundo, sem inserções anatômicas coerentes.",
+    "blocked": true,
+    "mapped": false
+  },
+  "229": {
+    "label": "Superfície da unha",
+    "description": "Vista didática: Apenas a superfície ungueal é interpretável; o recorte inferior não representa a anatomia profunda do dedo.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Lâmina ungueal",
+        "x": 48,
+        "y": 27,
+        "description": "Placa de queratina rígida que protege a extremidade do dedo."
+      },
+      {
+        "name": "Lúnula representada",
+        "x": 49,
+        "y": 43,
+        "description": "Região esbranquiçada proximal associada à porção visível da matriz."
+      },
+      {
+        "name": "Prega lateral da unha",
+        "x": 68,
+        "y": 29,
+        "description": "Pele que delimita lateralmente a lâmina ungueal."
+      }
+    ]
+  },
+  "230": {
+    "label": "Relação entre lâmina e leito ungueal",
+    "description": "Imagem retida: A orientação da borda livre e a organização das camadas profundas do dedo são ambíguas; matriz e falange não são demonstradas.",
+    "blocked": true,
+    "mapped": false
+  },
+  "231": {
+    "label": "Lâmina ungueal em vista oblíqua",
+    "description": "Vista didática: Modelo de superfície e borda; não individualiza matriz, leito profundo ou falange.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Lâmina ungueal",
+        "x": 48,
+        "y": 32,
+        "description": "Estrutura queratinizada que protege a extremidade digital."
+      },
+      {
+        "name": "Borda livre representada",
+        "x": 26,
+        "y": 43,
+        "description": "Extremidade distal da lâmina que ultrapassa o leito ungueal."
+      },
+      {
+        "name": "Prega lateral representada",
+        "x": 68,
+        "y": 42,
+        "description": "Pele adjacente que delimita e protege a margem da unha."
+      }
+    ]
+  },
+  "232": {
+    "label": "Unha em vista dorsal",
+    "description": "Vista didática: Modelo externo; matriz e leito não estão expostos.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Lâmina ungueal",
+        "x": 51,
+        "y": 37,
+        "description": "Placa rígida constituída principalmente por queratina."
+      },
+      {
+        "name": "Lúnula",
+        "x": 36,
+        "y": 49,
+        "description": "Área clara proximal da lâmina, de visibilidade variável."
+      },
+      {
+        "name": "Prega proximal",
+        "x": 40,
+        "y": 58,
+        "description": "Pele que recobre a região proximal da unha e protege a matriz."
+      }
+    ]
+  },
+  "233": {
+    "label": "Glândulas associadas ao folículo",
+    "description": "Vista didática: Modelo de unidades glandulares; a desembocadura e o tipo celular não estão detalhados.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Glândula sebácea simbolizada",
+        "x": 30,
+        "y": 50,
+        "description": "Produz sebo que lubrifica a pele e o pelo."
+      },
+      {
+        "name": "Glândula lobulada representada",
+        "x": 49,
+        "y": 54,
+        "description": "O aspecto lobulado é compatível com representação esquemática de glândula sebácea."
+      },
+      {
+        "name": "Folículo piloso",
+        "x": 38,
+        "y": 58,
+        "description": "Estrutura cutânea à qual se associam frequentemente glândulas sebáceas."
+      }
+    ]
+  },
+  "234": {
+    "label": "Glândula sudorípara écrina",
+    "description": "Imagem retida: O ducto se prolonga muito acima da superfície da pele como um tubo externo; não representa a abertura normal de um poro sudoríparo.",
+    "blocked": true,
+    "mapped": false
+  },
+  "235": {
+    "label": "Glândula associada ao folículo",
+    "description": "Imagem retida: O tecido lobulado funde-se ao bulbo piloso sem delimitar glândula, ducto e folículo de modo confiável.",
+    "blocked": true,
+    "mapped": false
+  },
+  "236": {
+    "label": "Unidade pilossebácea em modelo conceitual",
+    "description": "Vista didática: Glândula desproporcional e estilizada; não individualiza ácinos ou ducto histológico.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Glândula sebácea simbolizada",
+        "x": 31,
+        "y": 56,
+        "description": "Produz secreção lipídica que contribui para a lubrificação cutânea."
+      },
+      {
+        "name": "Raiz do pelo",
+        "x": 46,
+        "y": 61,
+        "description": "Parte do pelo que se encontra no interior da pele."
+      },
+      {
+        "name": "Parede do folículo",
+        "x": 48,
+        "y": 80,
+        "description": "Envolve a raiz e integra a unidade pilossebácea."
+      }
+    ]
+  },
+  "237": {
+    "label": "Receptores cutâneos em modelo conceitual",
+    "description": "Vista didática: Símbolos ampliados sem escala; profundidade e forma não permitem classificar com segurança os tipos específicos de corpúsculos.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Receptor encapsulado simbolizado",
+        "x": 33,
+        "y": 43,
+        "description": "Receptores mecanossensoriais podem possuir envoltórios especializados."
+      },
+      {
+        "name": "Segundo receptor encapsulado simbolizado",
+        "x": 53,
+        "y": 44,
+        "description": "Diferentes mecanorreceptores respondem a padrões distintos de deformação."
+      },
+      {
+        "name": "Ramificação nervosa simbolizada",
+        "x": 69,
+        "y": 49,
+        "description": "Terminações nervosas cutâneas participam da percepção sensorial."
+      }
+    ]
+  },
+  "238": {
+    "label": "Corpúsculo sensorial cutâneo",
+    "description": "Imagem retida: Uma estrutura tubular sai do receptor e forma alça acima da epiderme, configuração incompatível com a inervação normal.",
+    "blocked": true,
+    "mapped": false
+  },
+  "239": {
+    "label": "Corpúsculo lamelar de Pacini",
+    "description": "Imagem retida: O receptor ocupa a epiderme e ultrapassa a superfície, em vez de situar-se predominantemente na derme profunda ou hipoderme.",
+    "blocked": true,
+    "mapped": false
+  },
+  "240": {
+    "label": "Complexo sensorial cutâneo",
+    "description": "Imagem retida: A massa celular externa e o corpo nervoso ramificado não correspondem à organização de um complexo receptor cutâneo reconhecível.",
+    "blocked": true,
+    "mapped": false
+  },
+  "241": {
+    "label": "Hemostasia em ferida cutânea",
+    "description": "Imagem retida: A massa elevada não permite distinguir coágulo, crosta ou tecido de granulação; a arquitetura da ferida não é demonstrada.",
+    "blocked": true,
+    "mapped": false
+  },
+  "242": {
+    "label": "Inflamação em ferida cutânea",
+    "description": "Vista didática: Modelo conceitual; a identidade das células e a fase exata não podem ser determinadas pela aparência.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Área de lesão representada",
+        "x": 47,
+        "y": 35,
+        "description": "A interrupção da barreira cutânea desencadeia respostas de reparo."
+      },
+      {
+        "name": "Células inflamatórias simbolizadas",
+        "x": 30,
+        "y": 52,
+        "description": "Leucócitos participam da resposta inflamatória e remoção de detritos."
+      },
+      {
+        "name": "Vaso sanguíneo representado",
+        "x": 35,
+        "y": 67,
+        "description": "A circulação local contribui para o recrutamento celular e suprimento de nutrientes."
+      }
+    ]
+  },
+  "243": {
+    "label": "Reparo tecidual vascularizado",
+    "description": "Vista didática: Modelo conceitual; não demonstra em escala a angiogênese, os fibroblastos ou o estágio exato de reepitelização.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Tecido de reparo simbolizado",
+        "x": 50,
+        "y": 48,
+        "description": "O tecido de granulação envolve matriz extracelular, fibroblastos e novos vasos."
+      },
+      {
+        "name": "Rede vascular representada",
+        "x": 52,
+        "y": 66,
+        "description": "A angiogênese contribui para fornecer oxigênio e nutrientes ao tecido em reparação."
+      },
+      {
+        "name": "Cobertura epitelial representada",
+        "x": 50,
+        "y": 27,
+        "description": "A reepitelização restaura progressivamente a barreira cutânea."
+      }
+    ]
+  },
+  "244": {
+    "label": "Cicatriz cutânea em vista superficial",
+    "description": "Vista didática: Modelo de superfície; não permite determinar o tipo de cicatriz ou a organização microscópica do colágeno.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Região cicatricial",
+        "x": 51,
+        "y": 40,
+        "description": "O tecido cicatricial resulta da deposição e remodelamento da matriz durante o reparo."
+      },
+      {
+        "name": "Pele adjacente",
+        "x": 70,
+        "y": 48,
+        "description": "A pele ao redor fornece contexto para observar a alteração superficial."
+      },
+      {
+        "name": "Vasos profundos simbolizados",
+        "x": 64,
+        "y": 69,
+        "description": "A circulação cutânea fornece nutrientes aos tecidos; a vascularização da cicatriz não é individualizada."
+      }
+    ]
   }
 };
