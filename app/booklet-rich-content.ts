@@ -11091,6 +11091,178 @@ const portugueseEditorial:Record<string,Record<string,DeepChapter>>={
         "Adapte 'A gente terminou o teste e deu tudo certo' a um relatório. Resposta possível: A equipe concluiu o teste, que apresentou resultados satisfatórios."
       ]
     }
+  },
+  "Argumentação e repertório": {
+    "Tese e recorte temático": {
+      "theory": [
+        "O tema delimita o assunto discutido, enquanto a tese expressa a posição central defendida pelo autor. O recorte seleciona os aspectos pertinentes à proposta de escrita.",
+        "Uma tese produtiva apresenta uma afirmação discutível e suficientemente específica para orientar o desenvolvimento. A simples reprodução do tema não constitui posicionamento.",
+        "Antes de escrever, identifique os limites da proposta, formule a posição e selecione argumentos diretamente relacionados. Em uma redação do ENEM, preserve todos os elementos do tema para evitar tangenciamento."
+      ],
+      "worked": [
+        "Tema: inclusão digital. Tese: ampliar a conectividade escolar exige infraestrutura e formação docente.",
+        "Tema: desperdício alimentar. Recorte: perdas no comércio varejista; tese: planejamento de estoque pode reduzir essas perdas."
+      ],
+      "warnings": [
+        "Não substitua o recorte solicitado por uma discussão genérica."
+      ],
+      "check": [
+        "Formule uma tese sobre acesso à leitura. Resposta possível: ampliar bibliotecas públicas e horários de atendimento pode reduzir barreiras de acesso."
+      ]
+    },
+    "Argumentos e justificativas": {
+      "theory": [
+        "Argumentos são razões apresentadas para sustentar uma tese. Uma justificativa explicita por que determinada razão é pertinente à conclusão.",
+        "A construção argumentativa articula afirmação, evidência e explicação. Uma evidência isolada não demonstra necessariamente a posição defendida, pois é preciso explicitar a relação inferencial.",
+        "Organize argumentos complementares, evitando repetir a mesma ideia com palavras diferentes. Considere condições e limites para que a conclusão não ultrapasse o alcance das premissas."
+      ],
+      "worked": [
+        "Tese: ampliar bibliotecas. Razão: reduzir barreiras econômicas à leitura; justificativa: o empréstimo gratuito dispensa a compra individual.",
+        "Defender ciclovias exige explicar como sua integração à rede de transporte pode favorecer deslocamentos seguros."
+      ],
+      "warnings": [
+        "Não use a própria tese como sua única justificativa."
+      ],
+      "check": [
+        "Justifique a ampliação de horários de bibliotecas. Resposta: horários alternativos podem atender estudantes e trabalhadores indisponíveis durante o expediente."
+      ]
+    },
+    "Dados e evidências": {
+      "theory": [
+        "Dados quantitativos e qualitativos podem fundamentar argumentos quando possuem origem identificável e relação clara com a tese.",
+        "Avalie a fonte, o período, a população estudada e o método de coleta. Percentuais precisam de denominadores e comparações devem utilizar medidas compatíveis.",
+        "A interpretação deve respeitar os limites dos dados. Uma associação estatística não estabelece automaticamente causalidade, e uma amostra restrita não representa necessariamente toda a população."
+      ],
+      "worked": [
+        "Em uma turma hipotética de 40 alunos, 10 faltaram: a proporção de ausentes é 25%.",
+        "Uma pesquisa restrita a uma escola pode ilustrar um problema local, mas não demonstrar sua frequência nacional."
+      ],
+      "warnings": [
+        "Não invente estatísticas, pesquisas ou instituições."
+      ],
+      "check": [
+        "Em uma amostra de 200 pessoas, 50 responderam sim. Resposta: 25% da amostra, sem generalização automática."
+      ]
+    },
+    "Repertório sociocultural produtivo": {
+      "theory": [
+        "O repertório sociocultural reúne conhecimentos históricos, científicos, artísticos, filosóficos e sociais mobilizados na argumentação.",
+        "No ENEM, a produtividade do repertório depende de sua articulação com o tema e com a linha argumentativa. Mencionar uma obra ou conceito sem explicar sua relação com a tese pouco contribui para o raciocínio.",
+        "Selecione referências pertinentes e verificáveis, contextualize seu significado e explicite a conexão com o problema. Uma paráfrase correta pode ser mais útil do que uma citação literal decorada."
+      ],
+      "worked": [
+        "A Constituição brasileira reconhece a educação como direito social; essa referência pode fundamentar uma discussão sobre barreiras educacionais.",
+        "O conceito de exclusão digital pode explicar por que a falta de conectividade restringe determinadas oportunidades de estudo."
+      ],
+      "warnings": [
+        "Não atribua frases inventadas a autores nem utilize referências desconectadas do tema."
+      ],
+      "check": [
+        "Relacione o direito à educação à inclusão digital escolar. Resposta: a conectividade pode favorecer o acesso a recursos educacionais quando integrada a políticas de ensino."
+      ]
+    },
+    "Argumento de causa e consequência": {
+      "theory": [
+        "A argumentação causal procura explicar como determinadas condições contribuem para um fenômeno e quais efeitos podem decorrer dele.",
+        "Um mecanismo causal descreve as etapas que conectam causa e consequência. Fenômenos sociais geralmente possuem múltiplos fatores, de modo que explicações monocausais exigem cautela.",
+        "Diferencie condições necessárias, suficientes e fatores contribuintes. Utilize evidências pertinentes e linguagem proporcional ao grau de certeza disponível."
+      ],
+      "worked": [
+        "A falta de transporte pode dificultar a frequência escolar ao aumentar o tempo e o custo do deslocamento.",
+        "O descarte inadequado de resíduos pode obstruir sistemas de drenagem e agravar alagamentos, entre outros fatores."
+      ],
+      "warnings": [
+        "Não confunda coincidência temporal com demonstração causal."
+      ],
+      "check": [
+        "Explique como a falta de internet pode dificultar estudos remotos. Resposta: limita o acesso a materiais e interações disponíveis exclusivamente online."
+      ]
+    },
+    "Exemplificação e analogia": {
+      "theory": [
+        "A exemplificação apresenta casos concretos que esclarecem uma afirmação geral. Sua força depende da pertinência e da representatividade dos casos escolhidos.",
+        "A analogia estabelece uma comparação entre situações que compartilham propriedades relevantes. Pode facilitar a compreensão ou sustentar uma inferência limitada.",
+        "Exemplos isolados não demonstram automaticamente regras universais. Analogias precisam respeitar diferenças relevantes entre os elementos comparados."
+      ],
+      "worked": [
+        "Uma biblioteca itinerante exemplifica uma estratégia de ampliação do acesso à leitura.",
+        "Comparar a revisão espaçada à manutenção periódica ajuda a ilustrar a importância da regularidade, sem equiparar os mecanismos."
+      ],
+      "warnings": [
+        "Não transforme um caso particular em prova universal."
+      ],
+      "check": [
+        "Apresente um exemplo de inclusão digital. Resposta possível: oferta de computadores e conexão gratuita em bibliotecas comunitárias."
+      ]
+    },
+    "Contra-argumentação": {
+      "theory": [
+        "A contra-argumentação considera uma objeção à tese e apresenta uma resposta fundamentada. Ela demonstra que a posição defendida foi examinada diante de alternativas.",
+        "Uma resposta consistente representa a objeção de maneira fiel, reconhece aspectos válidos e explica por que eles não invalidam necessariamente a tese.",
+        "Concessões podem delimitar o alcance da proposta. Refutar não exige negar todos os argumentos contrários, mas demonstrar seus limites ou oferecer soluções compatíveis."
+      ],
+      "worked": [
+        "Objeção: ampliar bibliotecas aumenta custos. Resposta: implantação gradual pode distribuir despesas e permitir avaliação dos resultados.",
+        "Embora recursos digitais sejam úteis, a falta de conectividade justifica preservar alternativas impressas."
+      ],
+      "warnings": [
+        "Não distorça a posição contrária para facilitar sua refutação."
+      ],
+      "check": [
+        "Responda à objeção de que oficinas escolares exigem tempo adicional. Resposta possível: integrá-las ao planejamento curricular pode reduzir conflitos de horário."
+      ]
+    },
+    "Falácias argumentativas": {
+      "theory": [
+        "Falácias são padrões de raciocínio defeituosos que podem produzir conclusões aparentemente convincentes sem sustentação adequada.",
+        "O ataque pessoal desvia a discussão para características do interlocutor; a falsa dicotomia restringe artificialmente as alternativas; a generalização precipitada extrapola evidências insuficientes.",
+        "A avaliação deve examinar premissas, conclusão e conexão lógica. Identificar uma falácia em determinado argumento não demonstra automaticamente que sua conclusão seja falsa."
+      ],
+      "worked": [
+        "Um aluno faltou; portanto, todos os estudantes são irresponsáveis: generalização precipitada.",
+        "Ou aceitamos esta proposta integralmente ou abandonamos qualquer melhoria: falsa dicotomia."
+      ],
+      "warnings": [
+        "Não use nomes de falácias como substitutos da explicação do erro lógico."
+      ],
+      "check": [
+        "Classifique 'A proposta é falsa porque seu autor é antipático'. Resposta: ataque pessoal, pois a característica do autor não refuta a proposta."
+      ]
+    },
+    "Proposta de intervenção": {
+      "theory": [
+        "Na redação do ENEM, a proposta de intervenção deve relacionar-se ao problema discutido, respeitar os direitos humanos e apresentar uma ação coerente com a argumentação.",
+        "Uma proposta desenvolvida explicita ação, agente, meio ou modo, efeito ou finalidade e detalhamento. Esses elementos precisam formar uma medida compreensível e articulada.",
+        "A escolha do agente deve considerar suas atribuições e a viabilidade da medida. Evite soluções genéricas que não enfrentem os fatores analisados no desenvolvimento."
+      ],
+      "worked": [
+        "Secretarias municipais de educação podem promover oficinas de leitura em bibliotecas escolares, com mediadores capacitados, para ampliar o acesso a práticas leitoras.",
+        "Uma campanha de descarte correto pode indicar responsáveis, canais de divulgação e locais de coleta, tornando a ação mais concreta."
+      ],
+      "warnings": [
+        "Não apresente medidas que violem direitos humanos ou desconectadas da tese."
+      ],
+      "check": [
+        "Complete uma intervenção sobre exclusão digital. Resposta possível: secretarias de educação devem oferecer laboratórios conectados, com horários supervisionados, para ampliar o acesso estudantil a materiais digitais."
+      ]
+    },
+    "Revisão de parágrafo argumentativo": {
+      "theory": [
+        "A revisão começa pela identificação da ideia central do parágrafo e de sua contribuição para a tese. Cada frase deve desempenhar uma função reconhecível no desenvolvimento.",
+        "Verifique se as evidências são pertinentes e se a explicação conecta as premissas à conclusão. Revise conectivos, referências e possíveis generalizações indevidas.",
+        "Por fim, examine precisão vocabular, pontuação e concordância. A revisão deve melhorar simultaneamente a clareza e a consistência lógica, sem introduzir informações não verificadas."
+      ],
+      "worked": [
+        "A leitura é importante constitui afirmação genérica; explicar como o acesso a textos diversificados amplia oportunidades de aprendizagem desenvolve o argumento.",
+        "Substituir todo estudante por estudantes sem acesso regular delimita uma afirmação quando essa é a população discutida."
+      ],
+      "warnings": [
+        "Não confunda aumento do número de palavras com aprofundamento argumentativo."
+      ],
+      "check": [
+        "Revise 'A internet ajuda. Logo, todos aprendem melhor'. Resposta possível: o acesso à internet pode ampliar recursos de aprendizagem, desde que acompanhado de condições adequadas de uso."
+      ]
+    }
   }
 };
 function norm(s:string){return s.toLocaleLowerCase("pt-BR").normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim();}
