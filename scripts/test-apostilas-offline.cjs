@@ -273,6 +273,39 @@ async function main(){
  }else assert.ok(actualMechanics.missing.length>0,"Catálogo de Mecânica bloqueado sem diagnóstico");
  const fakeMechanics=createOfflineBooklet({subject:"Física",topic:"Mecânica",limit:5,lessons:[{title:"Tema sem cobertura",body:"Curto",question:"Qual é a resposta correta?",options:["A","B","C"],correct:0}],format:"teoria"});
  assert.equal(fakeMechanics.document,null,"Mecânica não pode substituir uma fonte incompleta por capítulos de outra origem.");
+
+ // Test the complete fraction and percentage catalogs, including entries after the 20-chapter request cap.
+ const {fractionUnits}=require("../app/fraction-curriculum.ts");
+ const {getMathLessons}=require("../app/math-curriculum.ts");
+ for(const [topic,lessons,expected] of [
+  ["Frações",fractionUnits.map(l=>({...l,feedback:l.explain})),24],
+  ["Porcentagem",getMathLessons("Porcentagem").map(l=>({...l,explain:l.body})),18]
+ ]){
+  assert.equal(lessons.length,expected);
+  assert.equal(new Set(lessons.map(l=>l.title)).size,expected);
+  for(const limit of [...new Set([5,10,15,Math.min(20,expected)])])for(const format of ["teoria","com-atividades"]){
+   const result=createOfflineBooklet({subject:"Matemática",topic,limit,lessons,format,sourceSubject:"Matemática",sourceTopic:topic});
+   assert.ok(result.document,topic+": "+result.reason+" "+result.missing.join(", "));
+   assert.equal(result.reviewed,limit);
+   const chapterSections=result.document.sections.filter(s=>s.kind==="chapter"&&/^\d{2}\s{2}/.test(s.heading));
+   assert.deepEqual(chapterSections.map(s=>s.heading.replace(/^\d{2}\s{2}/,"")),lessons.slice(0,limit).map(l=>l.title));
+   const questions=result.document.sections.filter(s=>s.kind==="question"),answers=result.document.sections.filter(s=>s.kind==="answer");
+   assert.equal(questions.length,format==="com-atividades"?limit:0);
+   assert.equal(answers.length,questions.length);
+   questions.forEach((q,i)=>{
+    assert.equal(q.paragraphs[0],lessons[i].question);
+    assert.ok(answers[i].paragraphs.includes("Resposta: "+String.fromCharCode(65+lessons[i].correct)+") "+lessons[i].options[lessons[i].correct]));
+   });
+  }
+  for(let offset=0;offset<lessons.length;offset+=20){
+   const batch=lessons.slice(offset,offset+20);
+   for(const format of ["teoria","com-atividades"]){
+    const result=createOfflineBooklet({subject:"Matemática",topic,limit:batch.length,lessons:batch,format});
+    assert.ok(result.document,topic+" (lote "+offset+"): "+result.missing.join(", "));
+    assert.equal(result.reviewed,batch.length);
+   }
+  }
+ }
  await validatePdf();
  await validateMechanicsPdf();
  console.log("TODOS OS TESTES DE APOSTILAS OFFLINE PASSARAM");
