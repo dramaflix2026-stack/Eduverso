@@ -17,6 +17,8 @@ export type OfflineBookletResult={
  requested:number;
  missing:string[];
  reason:string;
+ /** Internal draft, never offered for download until its missing chapters pass validation. */
+ completion?:{document:PdfDocumentRequest;titles:string[];subject:string;topic:string};
 };
 type ReviewedChapter={title:string;paragraphs:string[];diagram?:{title:string;labels:string[];caption:string}};
 const count=(s:string)=>s.trim().split(/\s+/u).filter(Boolean).length;
@@ -228,10 +230,44 @@ export function createOfflineBooklet(args:{
   reason:"Ainda não há conteúdo editorial suficiente."};
  const audit=validatedChapters(doc,lessons.map(l=>l.title));
  if(audit.missing.length)return {document:null,reviewed:audit.reviewed,requested:limit,missing:audit.missing,
+  completion:!args.professional&&new Set(lessons.map(l=>normalize(l.title.trim()))).size===lessons.length?{document:doc,titles:lessons.map(l=>l.title),subject:args.subject,topic:args.topic}:undefined,
   reason:"Faltam explicações aprofundadas e exemplos em um ou mais capítulos. A apostila completa não será gerada com resumos curtos."};
  return {document:{...doc,subtitle:doc.subtitle+" · Material editorial sem IA"},
   reviewed:audit.reviewed,requested:limit,missing:[],
   reason:"Cobertura estrutural mínima verificada. A precisão pedagógica exige revisão editorial."};
+}
+
+/** Complete only missing catalog chapters; preserve the original questions, answers and ordering. */
+export function completeOfflineBooklet(result:OfflineBookletResult,pages:ReadonlyArray<{heading:string;paragraphs:string[]}>):OfflineBookletResult{
+ const draft=result.completion;
+ if(result.document||!draft)return result;
+ const fail=(reason:string):OfflineBookletResult=>({...result,reason});
+ const missing=new Set(result.missing.map(t=>normalize(t.trim())));
+ const supplied=new Map<string,string[]>();
+ const seen=new Set<string>();
+ for(const page of pages){
+  if(typeof page.heading!=="string"||!Array.isArray(page.paragraphs))return fail("Complementação inválida.");
+  const key=normalize(page.heading.trim());
+  if(!missing.has(key)||supplied.has(key)||page.paragraphs.length<4||page.paragraphs.length>6)return fail("Os capítulos complementados não correspondem ao catálogo.");
+  const paragraphs=page.paragraphs.map(p=>typeof p==="string"?p.trim().replace(/\s+/g," "):"");
+  const words=count(paragraphs.join(" "));
+  if(words<255||words>390||paragraphs.some(p=>count(p)<45||count(p)>125||seen.has(p.toLocaleLowerCase("pt-BR"))))return fail("A complementação não atingiu a densidade exigida.");
+  for(const p of paragraphs)seen.add(p.toLocaleLowerCase("pt-BR"));
+  supplied.set(key,paragraphs);
+ }
+ if(supplied.size!==missing.size)return fail("Nem todos os capítulos pendentes foram complementados.");
+ const sections:PdfSection[]=[];
+ for(const section of draft.document.sections){
+  sections.push(section);
+  if(section.kind!=="chapter"||!/^\d{2,}\s{2}/.test(section.heading))continue;
+  const key=normalize(section.heading.replace(/^\d{2,}\s{2}/,"").trim());
+  const paragraphs=supplied.get(key);
+  if(paragraphs)sections.push({heading:"Aprofundamento assistido por IA — exemplo e aplicação",kind:"example",paragraphs});
+ }
+ const doc={...draft.document,sections,subtitle:draft.document.subtitle+" · Complementação assistida por IA",note:"Acervo editorial preservado, com aprofundamento assistido por IA nos capítulos indicados. Revise a precisão pedagógica antes de distribuir."};
+ const audit=validatedChapters(doc,draft.titles);
+ if(audit.missing.length)return {...result,reviewed:audit.reviewed,missing:audit.missing,reason:"A complementação ainda não passou na validação estrutural."};
+ return {document:doc,reviewed:result.requested,requested:result.requested,missing:[],reason:"Capítulos do catálogo preservados e complementação estrutural verificada."};
 }
 
 /** Combine verified subjects without restarting chapter or exercise numbering. */
