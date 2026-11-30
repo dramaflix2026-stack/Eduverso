@@ -1,3 +1,4 @@
+import { enemEditorial } from "./booklet-enem-editorial";
 import { englishEditorial } from "./booklet-english-editorial";
 import { geographyEditorial } from "./booklet-geography-editorial";
 import { historyEditorial } from "./booklet-history-editorial";
@@ -19804,6 +19805,7 @@ const mathCompletionEditorial:Record<string,Record<string,DeepChapter>> = {
 function norm(s:string){return s.toLocaleLowerCase("pt-BR").normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim();}
 export function getDeepChapter(subject:string,topic:string,heading:string):DeepChapter|undefined{
  const key=norm(heading);
+ if(norm(subject)==="enem e vestibulares"){const group=Object.entries(enemEditorial).find(([label])=>norm(label)===norm(topic))?.[1];const entry=group&&Object.entries(group).find(([label])=>norm(label)===key);if(entry)return entry[1];}
  if(norm(subject)==="ingles"){const group=Object.entries(englishEditorial).find(([label])=>norm(label)===norm(topic))?.[1];const entry=group&&Object.entries(group).find(([label])=>norm(label)===key);if(entry)return entry[1];}
  if(norm(subject)==="geografia"){const group=Object.entries(geographyEditorial).find(([label])=>norm(label)===norm(topic))?.[1];const entry=group&&Object.entries(group).find(([label])=>norm(label)===key);if(entry)return entry[1];}
  if(norm(subject)==="historia"){const group=Object.entries(historyEditorial).find(([label])=>norm(label)===norm(topic))?.[1];const entry=group&&Object.entries(group).find(([label])=>norm(label)===key);if(entry)return entry[1];}
