@@ -184,6 +184,19 @@ async function main(){
    assert.equal(tested.document.sections.filter(s=>s.kind==="answer").length,format==="com-atividades"?limit:0);
   }
  }
+ for(const topic of ["Fundamentos do Inglês","Pronúncia e Fonética"]){
+  const lessons=getLessons("Inglês",topic).map(l=>({...l,body:l.explain}));
+  assert.equal(lessons.length,10,topic+": quantidade inesperada de capítulos");
+  for(const limit of [5,10])for(const format of ["teoria","com-atividades"]){
+   const tested=createOfflineBooklet({subject:"Inglês",topic,limit,lessons,format});
+   assert.ok(tested.document,topic+": "+tested.reason+" "+tested.missing.join(", "));
+   assert.equal(tested.reviewed,limit);
+   const chapters=tested.document.sections.filter(s=>s.kind==="chapter"&&/^\d{2}\s{2}/.test(s.heading));
+   assert.deepEqual(chapters.map(s=>s.heading.replace(/^\d{2}\s{2}/,"")),lessons.slice(0,limit).map(l=>l.title));
+   assert.equal(tested.document.sections.filter(s=>s.kind==="question").length,format==="com-atividades"?limit:0);
+   assert.equal(tested.document.sections.filter(s=>s.kind==="answer").length,format==="com-atividades"?limit:0);
+  }
+ }
  await validatePdf();
  await validateMechanicsPdf();
  console.log("TODOS OS TESTES DE APOSTILAS OFFLINE PASSARAM");
