@@ -184,7 +184,7 @@ async function main(){
    assert.equal(tested.document.sections.filter(s=>s.kind==="answer").length,format==="com-atividades"?limit:0);
   }
  }
- for(const topic of ["Fundamentos do Inglês","Pronúncia e Fonética"]){
+ for(const topic of ["Fundamentos do Inglês","Pronúncia e Fonética","Tempos Verbais","Verbos Modais","Leitura e Interpretação","Escrita em Inglês","Compreensão Oral","Inglês no Dia a Dia"]){
   const lessons=getLessons("Inglês",topic).map(l=>({...l,body:l.explain}));
   assert.equal(lessons.length,10,topic+": quantidade inesperada de capítulos");
   for(const limit of [5,10])for(const format of ["teoria","com-atividades"]){
