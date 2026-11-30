@@ -200,7 +200,7 @@ async function main(){
  }
  // Verify all new Geography editorial sources, including Biomas, which has a separate curated PDF route.
  const {geographyEditorial}=require("../app/booklet-geography-editorial.ts");
- for(const topic of ["Introdução à Geografia","Geologia e Relevo","Hidrografia","Biomas e Vegetação","População e Demografia","Urbanização","Geografia do Brasil"]){
+ for(const topic of ["Introdução à Geografia","Geologia e Relevo","Hidrografia","Biomas e Vegetação","População e Demografia","Urbanização","Geografia do Brasil","Geografia Econômica","Globalização","Questões Ambientais","Energia e Recursos Naturais","Geografia Agrária","Regionalização Mundial"]){
   const lessons=getLessons("Geografia",topic).map(l=>({...l,body:l.explain}));
   assert.equal(lessons.length,10,topic+": quantidade inesperada de capítulos");
   for(const lesson of lessons){
