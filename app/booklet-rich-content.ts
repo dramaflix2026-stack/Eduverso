@@ -2959,6 +2959,182 @@ const highSchoolEditorial:Record<string,Record<string,DeepChapter>>={
         "Cinco trabalhadores levam 12 dias; oito levam 60/8=7,5 dias nas mesmas condições."
       ]
     }
+  },
+  "Funções exponenciais e logarítmicas": {
+    "Conceitos e fundamentos": {
+      "theory": [
+        "A função exponencial f(x)=aˣ possui base positiva diferente de 1 e expoente variável. Seu domínio é real e sua imagem é o conjunto dos reais positivos.",
+        "A função logarítmica é sua inversa: logₐb=c equivale a aᶜ=b, com argumento positivo. Os gráficos são simétricos em relação à reta y=x.",
+        "Esses modelos descrevem mudanças multiplicativas e permitem recuperar o tempo ou expoente necessário para atingir determinado valor."
+      ],
+      "worked": [
+        "2⁵=32 equivale a log₂32=5.",
+        "Se 3ˣ=1/9, então x=−2."
+      ],
+      "warnings": [
+        "Não confunda função exponencial com potência de variável na base."
+      ],
+      "check": [
+        "Resolva 5ˣ=125: x=3."
+      ]
+    },
+    "Crescimento exponencial": {
+      "theory": [
+        "Para a>1, a função aˣ cresce; para 0<a<1, decresce. Em intervalos iguais de entrada, os valores são multiplicados pelo mesmo fator.",
+        "Um modelo P(t)=P₀aᵗ representa quantidade inicial P₀ e fator por período a. Uma taxa de crescimento i corresponde a a=1+i; uma redução de taxa d corresponde a a=1−d.",
+        "O crescimento exponencial difere do linear: os acréscimos absolutos variam, embora a taxa relativa permaneça constante. Modelos reais podem perder validade quando surgem limites de recursos."
+      ],
+      "worked": [
+        "Uma população inicial de 500 cresce 20% por período: P(3)=500×1,2³=864.",
+        "Uma quantidade de 80 reduz à metade por período: após três períodos restam 10."
+      ],
+      "warnings": [
+        "Não some taxas sucessivas como se incidissem sempre sobre a base inicial."
+      ],
+      "check": [
+        "Calcule 200×1,1²: 242."
+      ]
+    },
+    "Logaritmo como expoente": {
+      "theory": [
+        "O logaritmo logₐb é o expoente que transforma a base a no argumento b. Exige a>0, a diferente de 1 e b>0.",
+        "As propriedades logₐ(uv)=logₐu+logₐv e logₐ(u/v)=logₐu−logₐv decorrem das propriedades exponenciais, para argumentos positivos.",
+        "A mudança de base permite calcular logₐb=ln(b)/ln(a). Em equações logarítmicas, determine o domínio antes de transformar as expressões."
+      ],
+      "worked": [
+        "log₃81=4, pois 3⁴=81.",
+        "log₂(x−1)=3 implica x−1=8 e x=9, admissível pois x>1."
+      ],
+      "warnings": [
+        "O logaritmo de uma soma não é a soma dos logaritmos."
+      ],
+      "check": [
+        "Calcule log₅(1/25): −2."
+      ]
+    }
+  },
+  "Progressões PA e PG": {
+    "Conceitos e fundamentos": {
+      "theory": [
+        "Uma sequência é uma lista ordenada de termos indexados. Na progressão aritmética, a diferença entre termos consecutivos é constante; na geométrica, cada termo é obtido multiplicando o anterior por uma razão fixa.",
+        "A PA representa mudanças aditivas e seu termo geral é a₁+(n−1)r. A PG representa mudanças multiplicativas e seu termo geral é a₁q^(n−1).",
+        "Identificar o padrão exige verificar mais de um par de termos. Uma sequência constante não nula pode ser simultaneamente PA de razão zero e PG de razão um."
+      ],
+      "worked": [
+        "4,7,10,13 é PA de razão 3.",
+        "3,6,12,24 é PG de razão 2."
+      ],
+      "warnings": [
+        "Não confunda diferença constante com quociente constante."
+      ],
+      "check": [
+        "Classifique 81,27,9,3: PG de razão 1/3."
+      ]
+    },
+    "Termo geral da PA": {
+      "theory": [
+        "Em uma PA, cada termo é obtido adicionando a razão r ao anterior. Após n−1 incrementos, temos aₙ=a₁+(n−1)r.",
+        "A razão pode ser positiva, negativa ou nula. Para dois termos conhecidos, r=(aⱼ−aᵢ)/(j−i), quando os índices são distintos.",
+        "A soma dos n primeiros termos é Sₙ=n(a₁+aₙ)/2, pois os pares de termos equidistantes dos extremos têm a mesma soma."
+      ],
+      "worked": [
+        "Na PA 2,5,8,..., a₆=2+5×3=17.",
+        "A soma dos dez primeiros termos de 1,3,5,... é 10(1+19)/2=100."
+      ],
+      "warnings": [
+        "Use n−1 incrementos, não n."
+      ],
+      "check": [
+        "Na PA de primeiro termo 12 e razão −2, a₇=0."
+      ]
+    },
+    "Termo geral da PG": {
+      "theory": [
+        "Em uma PG, cada termo é o anterior multiplicado por q. Assim, aₙ=a₁q^(n−1). Para termos anteriores não nulos, q é o quociente entre consecutivos.",
+        "Razões positivas maiores que um ampliam o módulo dos termos; entre zero e um, reduzem-no. Razões negativas alternam sinais quando os termos são não nulos.",
+        "Para q diferente de 1, a soma finita é Sₙ=a₁(1−qⁿ)/(1−q). Se |q|<1, a soma infinita converge para a₁/(1−q)."
+      ],
+      "worked": [
+        "Na PG 3,6,12,..., a₅=3×2⁴=48.",
+        "A soma 8+4+2+1 é 8(1−(1/2)⁴)/(1−1/2)=15."
+      ],
+      "warnings": [
+        "Não aplique a fórmula da soma infinita quando |q|≥1."
+      ],
+      "check": [
+        "Na PG de primeiro termo 5 e razão 3, a₄=135."
+      ]
+    }
+  },
+  "Trigonometria": {
+    "Conceitos e fundamentos": {
+      "theory": [
+        "A trigonometria relaciona ângulos e comprimentos. Em triângulos retângulos, as razões trigonométricas dependem do ângulo agudo escolhido, e não do tamanho absoluto do triângulo.",
+        "Seno é cateto oposto dividido pela hipotenusa; cosseno é cateto adjacente dividido pela hipotenusa; tangente é cateto oposto dividido pelo adjacente.",
+        "A semelhança de triângulos justifica a constância dessas razões. O teorema de Pitágoras fornece a identidade sen²θ+cos²θ=1."
+      ],
+      "worked": [
+        "Com catetos 3 e 4 e hipotenusa 5, para o ângulo oposto a 3, senθ=3/5.",
+        "Se cosθ=4/5 e θ é agudo, senθ=3/5."
+      ],
+      "warnings": [
+        "Identifique os catetos em relação ao ângulo indicado."
+      ],
+      "check": [
+        "Se senθ=5/13 e θ é agudo, cosθ=12/13."
+      ]
+    },
+    "Teorema de Pitágoras": {
+      "theory": [
+        "Em um triângulo retângulo, a hipotenusa c é o lado oposto ao ângulo de 90°. Os catetos a e b satisfazem a²+b²=c².",
+        "A relação permite determinar qualquer lado quando os outros dois são conhecidos. Para encontrar um cateto, subtraia seu quadrado correspondente do quadrado da hipotenusa.",
+        "A recíproca também vale: se os comprimentos positivos de um triângulo satisfazem essa igualdade com o maior lado como c, o triângulo é retângulo."
+      ],
+      "worked": [
+        "Catetos 5 e 12: c=√169=13.",
+        "Hipotenusa 10 e cateto 6: outro cateto=√(100−36)=8."
+      ],
+      "warnings": [
+        "Não aplique Pitágoras diretamente a triângulos não retângulos."
+      ],
+      "check": [
+        "Diagonal de retângulo 9 por 12: √225=15."
+      ]
+    },
+    "Razões seno, cosseno e tangente": {
+      "theory": [
+        "Para um ângulo agudo θ, seno e cosseno comparam catetos com a hipotenusa; tangente compara os dois catetos. As razões são adimensionais quando os lados usam a mesma unidade.",
+        "A relação tgθ=senθ/cosθ vale quando o cosseno não é zero. A escolha da razão depende dos lados conhecidos e daquele que se deseja calcular.",
+        "Em problemas de altura e distância, represente a situação por um triângulo retângulo e identifique a linha horizontal, a vertical e a linha de visão."
+      ],
+      "worked": [
+        "Catetos oposto 6 e adjacente 8: tgθ=3/4.",
+        "Uma escada de 10 m com ângulo de 30° com o chão alcança 10×sen30°=5 m de altura."
+      ],
+      "warnings": [
+        "Não use a hipotenusa no denominador da tangente."
+      ],
+      "check": [
+        "Se tgθ=2/3 e o cateto adjacente mede 12, o oposto mede 8."
+      ]
+    },
+    "Ângulos notáveis": {
+      "theory": [
+        "Os valores de 30° e 60° podem ser deduzidos dividindo um triângulo equilátero ao meio, formando catetos de comprimentos 1 e √3 e hipotenusa 2.",
+        "Para 45°, um triângulo retângulo isósceles com catetos unitários possui hipotenusa √2. Assim, seno e cosseno valem √2/2 e tangente vale 1.",
+        "Para 30°, seno=1/2, cosseno=√3/2 e tangente=√3/3. Para 60°, seno=√3/2, cosseno=1/2 e tangente=√3."
+      ],
+      "worked": [
+        "Uma rampa de 12 m inclinada a 30° sobe 6 m.",
+        "Uma sombra de 8 m com elevação solar de 45° corresponde a altura de 8 m."
+      ],
+      "warnings": [
+        "Confira se a calculadora está configurada em graus quando o ângulo estiver em graus."
+      ],
+      "check": [
+        "Calcule a projeção horizontal de um segmento de 10 m inclinado a 60°: 5 m."
+      ]
+    }
   }
 };
 function norm(s:string){return s.toLocaleLowerCase("pt-BR").normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim();}
