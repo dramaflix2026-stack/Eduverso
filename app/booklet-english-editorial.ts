@@ -1644,10 +1644,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
   "Inglês Profissional": {
     "Job titles": {
       "theory": [
-        "Job titles identificam funções profissionais, como engineer, analyst, teacher e project manager. Artigos a/an são usados normalmente ao declarar uma profissão singular."
+        "Job titles identificam funções profissionais, como engineer, analyst, teacher e project manager. Artigos a/an são usados normalmente ao declarar uma profissão singular.",
+        "Job titles descrevem funções e podem variar entre organizações, mesmo quando as responsabilidades são semelhantes. Engineer, accountant, designer e technician são substantivos contáveis: I am an engineer, She is a technician. A expressão work as introduz função, work for identifica empregador e work in pode indicar área ou ambiente. Manager costuma envolver responsabilidades de coordenação, mas o título sozinho não informa exatamente a autoridade da pessoa. Senior e junior podem indicar níveis de experiência dentro de uma estrutura profissional."
       ],
       "worked": [
-        "I'm an engineer. She works as a financial analyst. He's a project manager."
+        "I'm an engineer. She works as a financial analyst. He's a project manager.",
+        "Leia: I work as a quality analyst for a manufacturing company. My colleague is a laboratory technician, and our manager coordinates the testing schedule. A primeira frase informa função e empregador de modo genérico; a segunda apresenta outra ocupação e uma responsabilidade do gestor. Em What do you do?, o interlocutor costuma perguntar sobre profissão, enquanto What are you doing? pode perguntar sobre uma atividade em andamento. Responda com I'm a quality analyst ou I work in quality assurance, conforme o foco. Compare software engineer e engineering manager: o segundo título sugere uma função gerencial, mas não define todas as atribuições. Pratique descrever três profissões fictícias com a/an e um verbo de responsabilidade, como design, maintain ou coordinate. Não traduza títulos literalmente sem observar o contexto da empresa; identifique o tipo de trabalho e a informação realmente expressa."
       ],
       "warnings": [
         "Não use I am engineer sem artigo na construção padrão."
@@ -1658,10 +1660,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Professional introductions": {
       "theory": [
-        "Apresentações profissionais incluem nome, função, organização e responsabilidades relevantes. O registro pode ser direto e cortês, adaptado ao público."
+        "Apresentações profissionais incluem nome, função, organização e responsabilidades relevantes. O registro pode ser direto e cortês, adaptado ao público.",
+        "Uma apresentação profissional eficiente seleciona informações adequadas ao contexto: nome, cargo, área de atuação e responsabilidade relevante para a conversa. I work in introduz área, I'm responsible for acompanha substantivo ou forma em ing, e My role involves permite descrever atividades. Em uma reunião, o interlocutor pode querer conhecer a contribuição da pessoa para o projeto, não toda sua trajetória. Evite afirmações vagas e organize a descrição do geral para o específico."
       ],
       "worked": [
-        "Hello, I'm Alex. I work as a data analyst, and I focus on reporting and process improvement."
+        "Hello, I'm Alex. I work as a data analyst, and I focus on reporting and process improvement.",
+        "Exemplo: Good morning. I'm Daniel, a product analyst on the development team. I'm responsible for reviewing customer requirements and coordinating tests with the engineering group. I'll be working with you on the next release. A apresentação identifica nome, função, responsabilidades e colaboração futura. Reviewing e coordinating aparecem após for; não se usa responsible for review como verbo base nesse exemplo. Uma pergunta possível é Which part of the project are you responsible for? A resposta I coordinate the final validation tests delimita a atuação. Em um evento informal, uma versão breve pode ser Hi, I'm Daniel. I work in product development. Pratique adaptar uma apresentação de trinta segundos a uma reunião de equipe e a uma conversa de networking. Utilize informações fictícias, escolha duas responsabilidades específicas e inclua uma frase que permita iniciar diálogo. O objetivo é clareza sobre o papel profissional, sem exagerar competências ou prometer resultados não demonstrados."
       ],
       "warnings": [
         "Evite listar informações pessoais irrelevantes ou exagerar qualificações."
@@ -1672,10 +1676,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Job interviews": {
       "theory": [
-        "Entrevistas usam perguntas sobre experiência, competências e situações concretas. A estrutura STAR (situation, task, action, result) ajuda a organizar exemplos reais de forma compreensível."
+        "Entrevistas usam perguntas sobre experiência, competências e situações concretas. A estrutura STAR (situation, task, action, result) ajuda a organizar exemplos reais de forma compreensível.",
+        "Entrevistas podem incluir perguntas sobre experiência anterior, motivação, conhecimentos técnicos e comportamento em situações concretas. Tell me about a time when... costuma solicitar um exemplo vivido. A estrutura STAR organiza contexto da situação, tarefa, ação e resultado. O candidato deve distinguir sua contribuição individual da contribuição coletiva, mencionar limitações quando relevantes e não inventar resultados. Tempos passados descrevem ações concluídas, enquanto present perfect pode sintetizar experiência acumulada."
       ],
       "worked": [
-        "In my previous role, I identified a reporting error, reviewed the data and corrected the process. This reduced repeated mistakes."
+        "In my previous role, I identified a reporting error, reviewed the data and corrected the process. This reduced repeated mistakes.",
+        "Considere uma resposta fictícia a Tell me about a time when you solved a problem. Our team was preparing a report when we found inconsistent data. I was responsible for checking the source files. I compared the records, identified a duplicated entry and corrected the calculation with my colleague. We submitted a revised report on time. A primeira frase apresenta situação, a segunda tarefa, a terceira ações e a última resultado. Compare I have experience in data analysis, que declara experiência geral, com I analyzed three reports last week, que delimita um acontecimento passado. Pratique responder a How do you organize competing deadlines? utilizando um exemplo real ou claramente hipotético em contexto de aprendizagem. Evite memorizar uma resposta universal: escolha evidência pertinente à pergunta e explique o que aprendeu. Se não conhecer um termo técnico, solicite esclarecimento com Could you clarify what you mean by...? A qualidade da resposta depende de coerência, precisão e adequação, não apenas de vocabulário avançado."
       ],
       "warnings": [
         "Não confunda fluência linguística com necessidade de inventar resultados ou experiências."
@@ -1686,10 +1692,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Skills": {
       "theory": [
-        "Skills são competências desenvolvidas, como communication, problem-solving e data analysis. Can, be able to e have experience in permitem descrever capacidades com diferentes nuances."
+        "Skills são competências desenvolvidas, como communication, problem-solving e data analysis. Can, be able to e have experience in permitem descrever capacidades com diferentes nuances.",
+        "Skills podem abranger competências técnicas, como programming, data analysis e equipment maintenance, ou interpessoais, como communication, teamwork e problem-solving. A construção I can + verbo base descreve capacidade; I'm skilled at + forma em ing indica habilidade em atividade; I have experience with pode apresentar familiaridade com ferramentas ou métodos. Be proficient in sugere nível de domínio que deve ser sustentado por experiência. Diferencie conhecimento teórico, capacidade prática e resultado demonstrado."
       ],
       "worked": [
-        "I'm proficient in Excel. I have experience in managing projects. I can analyze technical data."
+        "I'm proficient in Excel. I have experience in managing projects. I can analyze technical data.",
+        "Leia: I can prepare technical reports and analyze test results. I have experience with spreadsheets, and I'm learning statistical programming. A pessoa afirma capacidade em relatórios e análise, experiência com planilhas e aprendizagem em andamento de programação estatística. Não declara domínio completo de programação. Em I'm good at explaining complex procedures, explaining segue at como forma nominal da atividade. Compare I know how to use this tool e I have used this tool in two projects; a segunda oferece evidência mais específica de utilização, embora não comprove excelência. Pratique escrever uma descrição de três competências com níveis diferentes: uma que domina, uma que utilizou em determinado contexto e outra que está desenvolvendo. Depois formule uma pergunta de entrevista, Could you give an example of how you used that skill? Responda com situação e ação observável. O vocabulário profissional deve permitir apresentar capacidades com precisão, evitando confundir interesse por uma área com experiência comprovada."
       ],
       "warnings": [
         "Após preposição in, use substantivo ou forma -ing, não infinitivo com to."
@@ -1700,10 +1708,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Meetings": {
       "theory": [
-        "Reuniões envolvem agenda, contribuições, decisões e encaminhamentos. Expressões como Let's move on, Could you clarify...? e To sum up... organizam a interação."
+        "Reuniões envolvem agenda, contribuições, decisões e encaminhamentos. Expressões como Let's move on, Could you clarify...? e To sum up... organizam a interação.",
+        "Uma reunião pode envolver apresentação da agenda, discussão de tópicos, decisões e definição de responsáveis. Let's start with the first item introduz o início; Could you clarify that point? solicita esclarecimento; Shall we move on? propõe avançar. To sum up introduz síntese, e action items designa tarefas decorrentes da conversa. É importante distinguir proposta, decisão e compromisso: We could test the new version indica possibilidade; We agreed to test it indica acordo."
       ],
       "worked": [
-        "Could you clarify the deadline? Let's move on to the next item. I'll send the summary after the meeting."
+        "Could you clarify the deadline? Let's move on to the next item. I'll send the summary after the meeting.",
+        "Leia o diálogo: Let's start with the test results. — We found a problem in the second procedure. — Could you explain the difference between the two results? — Certainly. The measurement conditions were not the same. — In that case, let's repeat the test on Thursday. Alex, could you prepare the equipment? — Yes, I'll prepare it. A equipe identifica um problema, solicita explicação, propõe repetir o teste e atribui uma tarefa. A fala de Alex confirma sua responsabilidade de preparar o equipamento, mas não afirma que o teste já ocorreu. Em uma ata, escreva Action: Alex will prepare the equipment for Thursday's test. Pratique formular uma discordância cortês, I see your point, but we need more information, e uma pergunta de confirmação, Have we agreed on Thursday? Ao resumir a reunião, registre as decisões efetivamente aceitas e os pontos ainda abertos. Não transforme uma sugestão em compromisso sem evidência de concordância."
       ],
       "warnings": [
         "Não confunda agenda (pauta) com schedule (cronograma) em qualquer contexto."
@@ -1714,10 +1724,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Deadlines": {
       "theory": [
-        "Deadline indica prazo limite; due date também expressa data de entrega. By marca o limite temporal, enquanto until normalmente indica continuidade até um momento."
+        "Deadline indica prazo limite; due date também expressa data de entrega. By marca o limite temporal, enquanto until normalmente indica continuidade até um momento.",
+        "Deadline é o limite para concluir ou entregar uma tarefa; due date identifica a data em que algo deve ser entregue ou pago. By Friday significa até sexta-feira, incluindo o limite indicado pelo contexto; until Friday descreve continuidade até sexta. Before Friday estabelece anterioridade ao dia. On Friday situa um evento naquele dia, sem necessariamente indicar limite. Expressões como meet a deadline, miss a deadline, extend a deadline e ahead of schedule descrevem relações com o planejamento."
       ],
       "worked": [
-        "Please submit the report by Friday. I'll be working on it until Thursday."
+        "Please submit the report by Friday. I'll be working on it until Thursday.",
+        "Leia: Please submit the draft by Wednesday. You can revise it until Friday, but the final version must be ready before the meeting on Monday. O rascunho deve ser entregue até quarta; as revisões podem continuar até sexta; a versão final deve estar pronta antes da reunião de segunda. Não confunda o prazo do rascunho com o prazo final. Em We need to extend the deadline by two days, by introduz a magnitude da alteração, e não uma data. Uma resposta profissional a dificuldades pode ser I may need additional time. Could we move the deadline to Thursday? A solicitação não equivale à aprovação da mudança. Pratique construir uma tabela com tarefa, prazo inicial e novo prazo confirmado. Escreva uma frase utilizando by para cada entrega e uma utilizando until para uma atividade contínua. Se horários ou fusos forem importantes, especifique-os e confirme o entendimento. A comunicação de prazos deve evitar que expressões vagas produzam compromissos diferentes para os participantes."
       ],
       "warnings": [
         "Não use until Friday para transmitir inequívoca data-limite de entrega."
@@ -1728,10 +1740,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "E-mail profissional": {
       "theory": [
-        "E-mails profissionais devem apresentar assunto claro, objetivo, contexto necessário, ação esperada e fechamento adequado. Tom e nível de formalidade dependem do destinatário."
+        "E-mails profissionais devem apresentar assunto claro, objetivo, contexto necessário, ação esperada e fechamento adequado. Tom e nível de formalidade dependem do destinatário.",
+        "O assunto deve facilitar identificação da demanda, por exemplo Request for test results ou Meeting confirmation. A abertura estabelece contexto; o corpo apresenta informação suficiente para o destinatário agir; o fechamento explicita prazo ou próximo passo quando necessário. Attached indica anexado, enquanto enclosed é usado em certos contextos. Please find attached é uma fórmula tradicional; I've attached também pode ser adequada. Revise destinatários e anexos antes do envio."
       ],
       "worked": [
-        "Subject: Report review. Hi Jordan, could you review the attached report by Thursday? Please let me know if you have any questions. Best regards, Alex."
+        "Subject: Report review. Hi Jordan, could you review the attached report by Thursday? Please let me know if you have any questions. Best regards, Alex.",
+        "Exemplo: Subject: Review of draft report. Dear Morgan, I've attached the draft report for your review. Could you please check the results section and send your comments by Thursday afternoon? We plan to finalize the document on Friday. Please let me know if you need any additional information. Best regards, Ana. A mensagem indica o anexo, a seção a revisar, o prazo e a finalidade. Plan to finalize apresenta planejamento, não conclusão. Compare Could you send your comments by Thursday? com Could you send them when you have time? A primeira estabelece limite; a segunda deixa o prazo aberto. Se não houver anexo, não use I've attached até incluí-lo. Pratique escrever um e-mail fictício solicitando confirmação de especificações e indicando o prazo de resposta. Inclua assunto, saudação e encerramento. Verifique se o pedido pode ser entendido sem o destinatário precisar inferir a tarefa. Não use excesso de fórmulas formais quando uma frase direta e cortês já comunica a necessidade."
       ],
       "warnings": [
         "Não deixe prazo ou responsabilidade implícitos quando forem essenciais."
@@ -1742,10 +1756,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Polite requests": {
       "theory": [
-        "Pedidos corteses usam could, would, please e expressões indiretas. A construção deve preservar clareza e especificar a ação necessária."
+        "Pedidos corteses usam could, would, please e expressões indiretas. A construção deve preservar clareza e especificar a ação necessária.",
+        "Could you e Would you são formas frequentes de solicitar colaboração com cortesia. Would you mind é seguido de verbo em ing; Could you é seguido de verbo base. I would appreciate it if... permite formular pedidos em registro mais formal. Please pode aparecer em diferentes posições, mas a cortesia também depende de contexto, tom, viabilidade e clareza. Um pedido deve indicar o que se deseja e, quando necessário, o prazo ou a razão."
       ],
       "worked": [
-        "Could you send me the file, please? Would you mind checking the figures?"
+        "Could you send me the file, please? Would you mind checking the figures?",
+        "Compare Send me the document com Could you please send me the document by noon? A segunda formula a mesma ação como pedido e acrescenta prazo. Would you mind checking the figures before the meeting? solicita verificar os valores, usando checking após mind. Uma resposta possível é Of course, I'll check them this morning. Se não puder atender, I'm afraid I won't be able to finish before noon. Would two o'clock work for you? apresenta limitação e alternativa. Não interprete automaticamente I'm afraid como medo literal: nessa construção, introduz uma notícia inconveniente de maneira cortês. Pratique transformar três instruções diretas em pedidos apropriados a colegas e formular uma resposta de aceitação ou negociação. Em situações urgentes, uma mensagem clara como Please stop the test now pode ser adequada; não é obrigatório suavizar toda instrução. Escolha o registro considerando a relação profissional e a necessidade de evitar ambiguidades."
       ],
       "warnings": [
         "Após Would you mind, use -ing para a ação: checking, não to check."
@@ -1756,10 +1772,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Feedback": {
       "theory": [
-        "Feedback eficaz descreve observações específicas, impactos e possibilidades de melhoria. Estruturas como I noticed, It would help if e One suggestion is reduzem ambiguidades."
+        "Feedback eficaz descreve observações específicas, impactos e possibilidades de melhoria. Estruturas como I noticed, It would help if e One suggestion is reduzem ambiguidades.",
+        "Feedback profissional descreve uma observação específica e sua relação com a tarefa, distinguindo comportamento de julgamento pessoal. I noticed pode introduzir um fato observado; This makes it difficult to... explica um impacto; Could we...? ou One suggestion is to... apresenta possibilidade de melhoria. Também é importante reconhecer contribuições concretas. Comentários sobre desempenho devem apoiar-se em evidências e não presumir motivações individuais."
       ],
       "worked": [
-        "I noticed that two figures were missing. It would help if we added the sources before publishing."
+        "I noticed that two figures were missing. It would help if we added the sources before publishing.",
+        "Compare Your report is bad com The report contains useful results, but the units are missing from two tables. Adding the units would make the comparisons easier to understand. A segunda formulação reconhece uma contribuição, identifica uma deficiência concreta e explica uma melhoria. Em I noticed that the file was uploaded after the deadline, há observação sobre um evento; não se afirma que a pessoa é irresponsável. Uma pergunta complementar, Was there a problem with the upload?, permite investigar contexto. Pratique responder a feedback com Thanks for pointing that out. I'll check the tables and send an updated version. A resposta reconhece a informação e indica uma ação planejada, não uma correção já realizada. Escreva uma observação positiva e uma sugestão de melhoria sobre um documento fictício. Evite avaliações absolutas como You always make mistakes. A precisão linguística ajuda a manter a conversa centrada em resultados e comportamentos verificáveis."
       ],
       "warnings": [
         "Não use avaliações pessoais vagas quando o problema pode ser descrito objetivamente."
@@ -1770,10 +1788,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Remote work": {
       "theory": [
-        "Trabalho remoto envolve comunicação síncrona e assíncrona, coordenação de tarefas e compartilhamento de arquivos. Expressões como join the call, share your screen e mute your microphone são frequentes."
+        "Trabalho remoto envolve comunicação síncrona e assíncrona, coordenação de tarefas e compartilhamento de arquivos. Expressões como join the call, share your screen e mute your microphone são frequentes.",
+        "No trabalho remoto, join a meeting significa ingressar em uma reunião; share your screen, compartilhar a tela; mute ou unmute your microphone, silenciar ou reativar o microfone. Comunicação assíncrona ocorre sem exigir resposta simultânea e pode utilizar mensagens, documentos e registros de tarefas. Follow up indica retomar um assunto ou acompanhar uma pendência. Time zone significa fuso horário, informação relevante ao combinar encontros com participantes em regiões diferentes."
       ],
       "worked": [
-        "Can you join the call at ten? I'll share my screen and explain the changes."
+        "Can you join the call at ten? I'll share my screen and explain the changes.",
+        "Leia: Can everyone see my screen? — Yes, but we can't hear you. Your microphone is muted. — Thanks. I'll unmute it. A dificuldade é de áudio, não de imagem. Em I'll upload the revised file after the call, a pessoa promete disponibilizar a versão após a reunião. A frase The file has been uploaded informa uma ação concluída com relevância presente. Compare Let's meet at three my time com Let's meet at 3 p.m. São Paulo time; a segunda explicita a referência temporal. Pratique escrever uma atualização assíncrona com três partes: Completed, In progress e Blocked. Por exemplo, I've completed the review, I'm checking the calculations, and I need the original data to finish. O texto distingue conclusão, trabalho em andamento e dependência. Em uma equipe remota, registre decisões e confirme acesso aos arquivos, evitando pressupor que todos receberam uma informação apenas porque ela foi mencionada em uma conversa."
       ],
       "warnings": [
         "Não confunda I'm on mute (microfone silenciado) com I'm offline (desconectado)."
@@ -1786,10 +1806,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
   "Cultura e Literatura": {
     "Países anglófonos": {
       "theory": [
-        "Países anglófonos são contextos em que o inglês possui uso social significativo, como língua oficial, principal ou de comunicação institucional, conforme o caso. As situações linguísticas são diversas e frequentemente multilíngues."
+        "Países anglófonos são contextos em que o inglês possui uso social significativo, como língua oficial, principal ou de comunicação institucional, conforme o caso. As situações linguísticas são diversas e frequentemente multilíngues.",
+        "O uso do inglês pode assumir funções distintas conforme a história e as instituições de cada sociedade. Em determinados lugares, é a língua predominante da população; em outros, funciona como uma língua oficial, educacional ou de comunicação entre comunidades multilíngues. O conceito de país anglófono não significa que todos os habitantes falem inglês como primeira língua. Migrações, colonização e políticas linguísticas ajudam a explicar padrões de uso, mas cada contexto exige análise própria."
       ],
       "worked": [
-        "Inglês é amplamente utilizado no Reino Unido, na Nigéria e na Índia, mas seus papéis sociais e variedades não são idênticos."
+        "Inglês é amplamente utilizado no Reino Unido, na Nigéria e na Índia, mas seus papéis sociais e variedades não são idênticos.",
+        "Leia o texto original: English is widely used in several parts of the world, but people also communicate in many other languages. In multilingual communities, speakers may choose different languages at home, at school and at work. A passagem informa que o inglês possui ampla circulação e que escolhas linguísticas variam conforme contexto. Não afirma que outras línguas desapareceram ou que todos os países utilizam inglês da mesma maneira. Compare English-speaking community e English-speaking country: a primeira pode designar um grupo dentro de um território onde existem várias línguas. Em uma atividade, identifique três contextos nos quais uma pessoa multilíngue poderia escolher idiomas diferentes e explique as possíveis funções de cada escolha. Evite atribuir hábitos, valores ou proficiência uniformes a uma população nacional. A leitura cultural deve reconhecer diversidade interna e distinguir estatuto institucional de uso efetivo no cotidiano."
       ],
       "warnings": [
         "Não trate países anglófonos como culturalmente homogêneos ou exclusivamente monolíngues."
@@ -1800,10 +1822,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Variedades do inglês": {
       "theory": [
-        "Variedades do inglês apresentam diferenças sistemáticas de vocabulário, pronúncia, gramática e convenções escritas. Adequação depende do contexto comunicativo, não de hierarquia intrínseca entre variedades."
+        "Variedades do inglês apresentam diferenças sistemáticas de vocabulário, pronúncia, gramática e convenções escritas. Adequação depende do contexto comunicativo, não de hierarquia intrínseca entre variedades.",
+        "Variedades linguísticas apresentam padrões compartilhados de pronúncia, vocabulário, sintaxe e escrita. British English e American English são rótulos amplos que abrangem grande diversidade interna. Além de diferenças regionais, fatores sociais, contextos profissionais e situações comunicativas influenciam o registro. Termos como flat e apartment, colour e color, podem ilustrar diferenças lexicais e ortográficas, sem estabelecer uma hierarquia de correção entre variedades. Em textos formais, a consistência com a convenção editorial escolhida costuma ser importante."
       ],
       "worked": [
-        "Lift e elevator são escolhas frequentes em variedades britânica e estadunidense, respectivamente; ambas podem ser compreendidas em muitos contextos."
+        "Lift e elevator são escolhas frequentes em variedades britânica e estadunidense, respectivamente; ambas podem ser compreendidas em muitos contextos.",
+        "Compare os avisos: The lift is near the entrance e The elevator is near the entrance. Ambos informam que o elevador está próximo à entrada. Em outro par, Please leave your luggage in the boot of the car e Please leave your luggage in the trunk of the car, boot e trunk designam o porta-malas em usos regionais frequentes. Em um texto acadêmico, colour e color seguem convenções ortográficas distintas. Reconhecer a diferença permite compreender materiais diversos, mas não exige misturar padrões arbitrariamente em um mesmo documento. Pratique construir um pequeno glossário com três pares de variantes, anotando significado e contexto. Depois explique por que uma diferença de pronúncia não prova falta de competência linguística. Em uma questão de leitura, considere a finalidade comunicativa e as evidências apresentadas, evitando identificar nacionalidade de um falante exclusivamente por uma palavra ou característica isolada."
       ],
       "warnings": [
         "Não classifique uma variedade linguística como inferior simplesmente por divergir de outra."
@@ -1814,10 +1838,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Literatura inglesa": {
       "theory": [
-        "Literatura inglesa abrange tradições literárias associadas à Inglaterra, com períodos, gêneros e movimentos variados. A leitura considera contexto, linguagem, narrador, temas e recepção."
+        "Literatura inglesa abrange tradições literárias associadas à Inglaterra, com períodos, gêneros e movimentos variados. A leitura considera contexto, linguagem, narrador, temas e recepção.",
+        "O estudo literário envolve analisar escolhas narrativas, imagens, temas, estruturas e condições de produção. A expressão English literature pode referir-se especificamente à tradição literária da Inglaterra ou, em usos mais amplos, a obras escritas em inglês; a definição depende do contexto do curso. Períodos e movimentos literários são categorias analíticas que ajudam a situar obras, mas não descrevem de modo idêntico todos os autores de uma época. O narrador de uma obra ficcional não deve ser confundido automaticamente com seu autor."
       ],
       "worked": [
-        "Ao analisar uma peça de Shakespeare, distinga fala de personagem, ação dramática e perspectiva do autor."
+        "Ao analisar uma peça de Shakespeare, distinga fala de personagem, ação dramática e perspectiva do autor.",
+        "Leia este fragmento original: The village slept beneath a grey sky. Clara watched the empty road and wondered whether the letter would ever arrive. A descrição cria um ambiente silencioso e uma expectativa ligada à carta. O verbo wondered permite acesso ao pensamento de Clara, embora o trecho esteja em terceira pessoa. Grey sky pode contribuir para uma atmosfera de incerteza, mas não demonstra sozinho que a personagem está triste. Em uma análise, identifique narrador, espaço e conflito sugerido. Depois observe a escolha de empty e ever, que reforçam espera e ausência. Compare uma interpretação apoiada no trecho com uma afirmação sem evidência, como dizer que a carta foi perdida. A literatura permite múltiplas leituras fundamentadas, não qualquer conclusão arbitrária. Pratique escrever duas frases interpretativas e citar palavras do fragmento que sustentem cada uma."
       ],
       "warnings": [
         "Não use literatura inglesa como sinônimo automático de toda literatura escrita em inglês."
@@ -1828,10 +1854,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Literatura estadunidense": {
       "theory": [
-        "Literatura estadunidense compreende diversas tradições, incluindo narrativas indígenas, afro-americanas, de imigração e múltiplos movimentos literários. Textos podem discutir identidade, desigualdade e transformações sociais."
+        "Literatura estadunidense compreende diversas tradições, incluindo narrativas indígenas, afro-americanas, de imigração e múltiplos movimentos literários. Textos podem discutir identidade, desigualdade e transformações sociais.",
+        "A produção literária dos Estados Unidos reúne tradições em diferentes línguas, comunidades e contextos históricos. Obras podem abordar deslocamentos, relações raciais, fronteiras, trabalho, conflitos familiares e transformações sociais, entre muitos outros temas. A análise não deve reduzir toda produção nacional a uma única identidade. Em um texto, examine de quem é a perspectiva apresentada, quais experiências são representadas e quais recursos formais participam da construção do sentido."
       ],
       "worked": [
-        "Ao ler um conto sobre migração, examine como narrador e cenário constroem pertencimento e conflito."
+        "Ao ler um conto sobre migração, examine como narrador e cenário constroem pertencimento e conflito.",
+        "Leia o fragmento original: When Elena returned to the neighborhood, the bakery was gone and the old houses had become offices. She still remembered the voices that once filled the street. A personagem retorna a um lugar transformado e compara a paisagem presente às lembranças. Had become estabelece uma transformação anterior ao retorno; once indica um período anterior. O trecho pode sustentar uma discussão sobre memória e mudanças urbanas, mas não fornece dados suficientes para identificar a cidade ou a causa econômica específica da transformação. Em outra leitura, o contraste entre lugares físicos e vozes recordadas pode representar vínculo afetivo com a comunidade. Pratique identificar duas evidências textuais e formular uma pergunta sobre contexto histórico que exigiria pesquisa adicional. Ao estudar uma obra real, distinga o que o texto apresenta diretamente das informações sobre sua publicação e recepção. Evite pressupor que uma personagem represente todas as experiências de determinado grupo social ou nacional."
       ],
       "warnings": [
         "Não suponha uma única experiência cultural representativa de todo o país."
@@ -1842,10 +1870,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Contos e narrativas": {
       "theory": [
-        "Narrativas organizam eventos por meio de personagens, tempo, espaço, conflito e perspectiva narrativa. Contos frequentemente concentram efeitos em extensão relativamente curta."
+        "Narrativas organizam eventos por meio de personagens, tempo, espaço, conflito e perspectiva narrativa. Contos frequentemente concentram efeitos em extensão relativamente curta.",
+        "Narrativas apresentam acontecimentos organizados por uma perspectiva. O enredo pode incluir situação inicial, conflito, desenvolvimento e desfecho, mas nem toda narrativa segue ordem cronológica ou apresenta solução definitiva. Narrador em primeira pessoa participa da história ou relata a partir de sua posição; narrador em terceira pessoa pode apresentar diferentes graus de acesso aos pensamentos das personagens. Setting designa tempo e espaço; plot, organização dos acontecimentos; character, personagem. Distinga autor, narrador e protagonista."
       ],
       "worked": [
-        "Em The door was open, but nobody was inside, o contraste pode estabelecer suspense; o contexto definirá seu papel na trama."
+        "Em The door was open, but nobody was inside, o contraste pode estabelecer suspense; o contexto definirá seu papel na trama.",
+        "Leia este microconto original: I found a key under the bench. It did not open my front door, but it reminded me of the room my grandfather had kept locked for years. The next morning, I decided to ask my mother about it. O narrador utiliza I, relata uma descoberta e associa a chave a uma memória. O conflito envolve curiosidade sobre um quarto anteriormente fechado. Had kept situa o fechamento em período anterior à descoberta. O trecho termina com uma decisão, não com a solução do mistério. Não é possível afirmar que a chave pertence ao quarto: essa relação foi apenas sugerida pela lembrança. Pratique recontar os acontecimentos em ordem temporal e identificar uma informação explícita e uma inferência plausível. Depois imagine um desfecho alternativo, deixando claro que se trata de criação própria. A interpretação literária deve separar evidência narrativa de continuação inventada."
       ],
       "warnings": [
         "Narrador não equivale automaticamente ao autor real."
@@ -1856,10 +1886,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Poemas": {
       "theory": [
-        "Poemas podem explorar ritmo, imagens, sonoridade, organização em versos e linguagem figurada. O sentido resulta da interação entre escolhas formais e conteúdo."
+        "Poemas podem explorar ritmo, imagens, sonoridade, organização em versos e linguagem figurada. O sentido resulta da interação entre escolhas formais e conteúdo.",
+        "Poemas podem explorar versos, estrofes, ritmo, repetições, imagens e relações sonoras. Rima é um recurso possível, não uma condição necessária para a poesia. O eu lírico é a voz construída no poema e não corresponde obrigatoriamente à pessoa do autor. Figuras de linguagem como metáfora e personificação podem criar associações que ultrapassam a descrição literal. A disposição das palavras e a quebra de versos podem contribuir para destacar imagens e produzir efeitos de leitura."
       ],
       "worked": [
-        "No verso original The street sleeps under silver rain, personificação e imagem visual sugerem silêncio noturno."
+        "No verso original The street sleeps under silver rain, personificação e imagem visual sugerem silêncio noturno.",
+        "Leia este poema original em quatro versos: A little seed waits in the ground / The rain arrives without a sound / The morning light begins to grow / And something green starts up below. Ground e sound, grow e below formam pares de rima em pronúncias comuns. A sequência apresenta uma semente, chuva, luz e crescimento. A expressão morning light begins to grow pode sugerir o aumento gradual da luminosidade; não exige interpretar a luz como organismo. O conjunto pode ser lido como imagem de desenvolvimento, paciência ou renovação, desde que a interpretação seja relacionada às palavras. Observe a repetição de movimentos graduais em waits, begins e starts. Pratique identificar uma imagem sensorial e uma relação sonora, depois explique como colaboram para o efeito global. Não conclua que o poema apresenta uma instrução científica sobre germinação: sua organização é literária, embora utilize elementos da natureza."
       ],
       "warnings": [
         "Nem todo poema possui rima regular, métrica fixa ou interpretação única."
@@ -1870,10 +1902,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Metáfora": {
       "theory": [
-        "Metáfora estabelece relação figurada entre domínios sem exigir comparação explícita com like ou as. A interpretação depende das características transferidas e do contexto."
+        "Metáfora estabelece relação figurada entre domínios sem exigir comparação explícita com like ou as. A interpretação depende das características transferidas e do contexto.",
+        "A metáfora aproxima conceitos ao apresentar uma entidade em termos de outra. Em Time is a river, o tempo é associado a um rio, permitindo explorar ideias de fluxo e irreversibilidade, conforme contexto. Uma comparação explícita costuma usar like ou as, como Time flows like a river. Nem toda expressão figurada constitui metáfora, e nem toda ocorrência de like indica comparação figurada. Para interpretar, identifique os domínios relacionados e as características relevantes que podem ser transferidas."
       ],
       "worked": [
-        "Time is a river associa tempo a fluxo contínuo; não afirma literalmente que tempo seja água."
+        "Time is a river associa tempo a fluxo contínuo; não afirma literalmente que tempo seja água.",
+        "Considere The classroom was a beehive before the presentation. Literalmente, beehive é colmeia; no contexto da sala, a expressão pode sugerir atividade intensa e movimento organizado. Não significa que estudantes se transformaram em abelhas. Compare The students moved like bees, que utiliza comparação explícita. Em outro exemplo, Her words were a bridge between the two groups, bridge pode sugerir aproximação e comunicação. A interpretação precisa ser compatível com a situação; não é necessário transferir todas as características físicas de uma ponte. Pratique identificar os dois conceitos em The city is a maze e formular uma explicação possível: a organização urbana pode parecer difícil de percorrer. Se o texto mencionar ruas simples e bem sinalizadas, essa interpretação talvez precise ser revista. Em questões objetivas, prefira a alternativa que explica a associação construída no texto, evitando traduções exclusivamente literais ou simbolismos sem apoio contextual."
       ],
       "warnings": [
         "Não confunda metáfora com afirmação factual ou tradução palavra por palavra."
@@ -1884,10 +1918,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Estereótipos culturais": {
       "theory": [
-        "Estereótipos são generalizações simplificadoras sobre grupos. A leitura crítica examina quem fala, quais evidências utiliza e quais experiências são omitidas, distinguindo tendência contextual de atributo universal."
+        "Estereótipos são generalizações simplificadoras sobre grupos. A leitura crítica examina quem fala, quais evidências utiliza e quais experiências são omitidas, distinguindo tendência contextual de atributo universal.",
+        "Estereótipos atribuem características simplificadas a grupos, frequentemente apagando diversidade interna e diferenças de contexto. Uma tendência observada em uma amostra não autoriza concluir que todos os integrantes de uma sociedade possuem o mesmo comportamento. Generalizações podem aparecer em anúncios, piadas, notícias e narrativas. O leitor crítico deve identificar quem formula a representação, qual finalidade ela desempenha e se o próprio texto a confirma ou questiona."
       ],
       "worked": [
-        "Um anúncio que apresenta todos os habitantes de um país com o mesmo comportamento pode reproduzir estereótipos."
+        "Um anúncio que apresenta todos os habitantes de um país com o mesmo comportamento pode reproduzir estereótipos.",
+        "Leia: Some visitors expected everyone in the city to speak the same language. Instead, they heard several languages in the market and met people with different family histories. O texto contrapõe uma expectativa uniforme à diversidade encontrada. Some visitors restringe a expectativa a determinados visitantes; everyone apresenta a generalização inicial; instead introduz contraste com a experiência. Não se deve interpretar a expectativa dos personagens como opinião confirmada pelo narrador. Compare People in this region have different traditions com All people from this region behave in the same way. A segunda formulação estabelece uma uniformidade não demonstrada. Pratique identificar uma generalização em um texto fictício e reescrevê-la com delimitação adequada, quando houver evidência. Em questões sobre cultura, avalie se uma alternativa reconhece diversidade de experiências e evita atribuir comportamento individual exclusivamente à origem nacional. A análise de representações deve diferenciar crítica a um estereótipo de sua reprodução como verdade."
       ],
       "warnings": [
         "Não transforme observações culturais limitadas em características fixas de indivíduos."
@@ -1898,10 +1934,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Música em inglês": {
       "theory": [
-        "Canções podem ajudar a perceber ritmo, vocabulário e figuras de linguagem, mas a pronúncia cantada e a sintaxe poética podem diferir da fala cotidiana. Analise contexto e gênero."
+        "Canções podem ajudar a perceber ritmo, vocabulário e figuras de linguagem, mas a pronúncia cantada e a sintaxe poética podem diferir da fala cotidiana. Analise contexto e gênero.",
+        "Canções combinam linguagem, melodia, ritmo, interpretação vocal e contexto cultural. Letras podem utilizar repetição, metáforas, rimas e elipses, além de formas informais que não correspondem sempre às convenções da escrita acadêmica. A duração de uma sílaba cantada pode ser determinada pela melodia, portanto não deve ser usada isoladamente como modelo de duração na fala cotidiana. Para estudar vocabulário, observe expressões no contexto e compare a realização cantada com a pronúncia falada."
       ],
       "worked": [
-        "Em um verso original, I carry the morning in my hands, a imagem figurada pode evocar esperança ou começo."
+        "Em um verso original, I carry the morning in my hands, a imagem figurada pode evocar esperança ou começo.",
+        "Use estes versos didáticos originais: We walk through the rain / We try once again / The road may be long / But we carry our song. A repetição de we estabelece uma voz coletiva. May indica possibilidade; but contrapõe a extensão do caminho à continuidade da ação. Rain e again podem apresentar rima em determinadas pronúncias; long e song formam outro par em pronúncias comuns. Uma interpretação possível relaciona a caminhada à persistência, mas o texto também admite uma leitura concreta de deslocamento. Leia os versos em voz alta como fala, depois experimente uma marcação rítmica própria. Observe quais sílabas recebem destaque e quais palavras contribuem para a ideia principal. Em uma canção real, consulte material autorizado quando necessário e não deduza a intenção biográfica do artista apenas pela voz lírica. O estudo deve articular sentido verbal, recursos sonoros e contexto, em vez de traduzir palavras sem considerar a organização do texto."
       ],
       "warnings": [
         "Não trate escolhas poéticas como regras gerais de gramática ou pronúncia."
@@ -1912,10 +1950,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Mídia global": {
       "theory": [
-        "Mídia global circula informações e representações por plataformas, organizações e redes transnacionais. Textos em inglês podem alcançar públicos diversos e combinar imagem, som e linguagem escrita."
+        "Mídia global circula informações e representações por plataformas, organizações e redes transnacionais. Textos em inglês podem alcançar públicos diversos e combinar imagem, som e linguagem escrita.",
+        "Textos midiáticos podem combinar reportagem, opinião, publicidade, entretenimento e comunicação institucional. Plataformas digitais permitem circulação rápida entre diferentes públicos, mas a mesma mensagem pode receber interpretações distintas conforme idioma, contexto e experiências dos leitores. Manchetes sintetizam informações e, por vezes, enfatizam um aspecto específico. É necessário distinguir o conteúdo efetivamente apresentado, a autoria, a data e as evidências utilizadas. Popularidade de uma publicação não demonstra sua veracidade."
       ],
       "worked": [
-        "Uma manchete sobre o mesmo evento pode enfatizar aspectos diferentes conforme veículo e público."
+        "Uma manchete sobre o mesmo evento pode enfatizar aspectos diferentes conforme veículo e público.",
+        "Leia duas manchetes fictícias sobre o mesmo projeto: City Opens New Community Library e New Library Faces Questions About Opening Hours. A primeira enfatiza inauguração; a segunda destaca questionamentos sobre horários. Ambas poderiam referir-se ao mesmo evento sem contradição, pois selecionam aspectos diferentes. Para avaliar o conteúdo, leia a reportagem completa e identifique quem apresenta as informações e quais dados sustentam cada enfoque. Em uma postagem com imagem de uma fila, a fotografia pode sugerir grande interesse ou dificuldade de atendimento, mas a interpretação depende de legenda e contexto. Pratique comparar duas descrições de um acontecimento fictício, destacando verbos, adjetivos e informações omitidas. Identifique se cada texto informa, persuade ou avalia. Não confunda uma imagem isolada, uma manchete ou número de compartilhamentos com comprovação independente. A compreensão de inglês em mídias globais envolve vocabulário, análise de fontes e leitura crítica das representações."
       ],
       "warnings": [
         "Popularidade e compartilhamento não garantem veracidade ou neutralidade."
