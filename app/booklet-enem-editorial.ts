@@ -714,5 +714,287 @@ export const enemEditorial: Record<string, Record<string, DeepChapter>> = {
         "Classifique aunque, además e porque: concessão, adição e causa."
       ]
     }
+  },
+  "Matemática ENEM": {
+    "Leitura de enunciados": {
+      "theory": [
+        "Identifique o objetivo da questão, as grandezas, unidades e restrições antes de selecionar uma operação. Transforme informações verbais em equações, diagramas ou tabelas. Dados acessórios não precisam ser utilizados."
+      ],
+      "worked": [
+        "Uma tarifa de R$ 90 mais R$ 2 por unidade resulta em C=90+2x. Para 35 unidades, C=90+70=R$ 160; a parcela variável isolada é R$ 70."
+      ],
+      "warnings": [
+        "Não escolha operações apenas por palavras como total ou diferença; confira o que a pergunta solicita."
+      ],
+      "check": [
+        "Uma corrida custa R$ 8 mais R$ 3 por km. Para 12 km, o total é R$ 44."
+      ]
+    },
+    "Operações e prioridades": {
+      "theory": [
+        "Resolva agrupamentos, potências e raízes, multiplicações e divisões, depois adições e subtrações. Operações de mesma prioridade são executadas da esquerda para a direita. Parênteses permitem modelar agrupamentos reais."
+      ],
+      "worked": [
+        "Em 24−3×(2+4), primeiro 2+4=6, depois 3×6=18 e finalmente 24−18=6. Três kits de R$ 12+R$ 8 custam 3×(12+8)=R$ 60."
+      ],
+      "warnings": [
+        "Não some antes de multiplicar sem agrupamento que determine isso."
+      ],
+      "check": [
+        "Calcule 40÷5×2+3: 19. A divisão e a multiplicação seguem da esquerda para a direita."
+      ]
+    },
+    "Frações em contextos": {
+      "theory": [
+        "Uma fração a/b, b diferente de zero, expressa razão, divisão ou operador sobre uma quantidade. Identifique o inteiro de referência. Para somar frações, encontre denominador comum; para calcular uma parte, multiplique pela fração."
+      ],
+      "worked": [
+        "Em um reservatório de 240 L, 3/8 correspondem a 90 L. Retirar 1/3 dessa água significa retirar 30 L, restando 60 L."
+      ],
+      "warnings": [
+        "Não some denominadores e não confunda fração do total com fração de uma parte."
+      ],
+      "check": [
+        "Calcule 2/5 de 150 e 1/3 do resultado: 60 e 20, respectivamente."
+      ]
+    },
+    "Porcentagem básica": {
+      "theory": [
+        "Porcentagem é razão de base 100. A parcela é obtida por total×p/100; a taxa é calculada por parcela/total×100, quando o total é não nulo. Identificar a base evita erros em comparações."
+      ],
+      "worked": [
+        "Em uma turma de 80 estudantes, 28 usam transporte coletivo: 28/80=0,35=35%. Uma ausência de 15% representa 12 estudantes."
+      ],
+      "warnings": [
+        "Uma passagem de 20% a 25% representa 5 pontos percentuais ou aumento relativo de 25%, não 5% de aumento relativo."
+      ],
+      "check": [
+        "Calcule 18% de 250: 45. Determine quanto 45 representa de 300: 15%."
+      ]
+    },
+    "Desconto percentual": {
+      "theory": [
+        "Desconto de p% aplica o fator 1−p/100 ao preço inicial. Em descontos sucessivos, cada fator atua sobre o valor atualizado; a taxa acumulada é um menos o produto dos fatores."
+      ],
+      "worked": [
+        "R$ 250 com desconto de 20% custa R$ 200. Outro desconto de 10% resulta em R$ 180. A redução acumulada é 1−0,8×0,9=28%."
+      ],
+      "warnings": [
+        "Não some descontos sucessivos nem confunda preço final com economia."
+      ],
+      "check": [
+        "Desconto de 15% sobre R$ 320 resulta em R$ 272."
+      ]
+    },
+    "Aumento percentual": {
+      "theory": [
+        "Aumento de p% multiplica a base por 1+p/100. Para recuperar o preço inicial, divida o valor final pelo fator. Variações sucessivas usam fatores multiplicativos."
+      ],
+      "worked": [
+        "R$ 400 com aumento de 12% passa a R$ 448. Redução posterior de 12% resulta em 448×0,88=R$ 394,24, isto é, queda acumulada de 1,44%."
+      ],
+      "warnings": [
+        "Não retire a mesma porcentagem do preço final para desfazer um aumento."
+      ],
+      "check": [
+        "Se R$ 550 correspondem ao preço após aumento de 10%, o inicial era R$ 500."
+      ]
+    },
+    "Razão e proporção": {
+      "theory": [
+        "Razão compara grandezas por divisão; proporção é igualdade de razões. Em a/b=c/d, com denominadores não nulos, vale ad=bc. Taxas unitárias facilitam comparar custos e produtividade."
+      ],
+      "worked": [
+        "300 g de farinha para 4 porções correspondem a 75 g por porção; 10 porções exigem 750 g. Produtos de R$ 12 por 400 g e R$ 18 por 750 g custam R$ 30/kg e R$ 24/kg."
+      ],
+      "warnings": [
+        "Nem toda relação entre grandezas é proporcional; verifique a constância da razão."
+      ],
+      "check": [
+        "Uma mistura de água e concentrado na razão 4:1, com 2,5 L, contém 2 L e 0,5 L."
+      ]
+    },
+    "Regra de três direta": {
+      "theory": [
+        "Grandezas diretamente proporcionais mantêm razão constante y/x=k, para x não nulo. Quando uma dobra, a outra dobra, sob as mesmas condições. Taxas fixas ou limites podem invalidar esse modelo."
+      ],
+      "worked": [
+        "Uma máquina produz 180 peças em 3 h, a 60 peças/h. Em 7 h produz 420 peças. Pela proporção 180/3=x/7, resulta x=420."
+      ],
+      "warnings": [
+        "Não aplique proporcionalidade direta sem justificar que a taxa permanece constante."
+      ],
+      "check": [
+        "Se 6 m custam R$ 84 ao mesmo preço por metro, 9 m custam R$ 126."
+      ]
+    },
+    "Regra de três inversa": {
+      "theory": [
+        "Grandezas inversamente proporcionais mantêm produto constante xy=k. Se uma dobra, a outra cai à metade. Em problemas de trabalho, pressupõe-se produtividade constante e ausência de interferências quando o modelo é aplicável."
+      ],
+      "worked": [
+        "Quatro máquinas realizam um lote em 12 h, totalizando 48 máquina-horas. Seis máquinas idênticas, no mesmo ritmo, completam o lote em 48/6=8 h."
+      ],
+      "warnings": [
+        "Não suponha que aumentar trabalhadores sempre reduza o tempo na mesma proporção; examine as condições."
+      ],
+      "check": [
+        "Para distância fixa, 3 h a 80 km/h equivalem a 4 h a 60 km/h."
+      ]
+    },
+    "Equação do primeiro grau": {
+      "theory": [
+        "Uma equação linear ax+b=0, com a não nulo, é resolvida por operações equivalentes nos dois membros. Defina a incógnita, traduza as condições e teste a solução, respeitando restrições do contexto."
+      ],
+      "worked": [
+        "Uma conta de R$ 98 inclui taxa fixa de R$ 14 e R$ 7 por unidade. 14+7x=98; 7x=84; x=12 unidades. Substituição confirma o total."
+      ],
+      "warnings": [
+        "Não mova termos mecanicamente sem considerar a operação inversa e os sinais."
+      ],
+      "check": [
+        "Resolva 5x+18=63: x=9; confira 5×9+18=63."
+      ]
+    },
+    "Função afim": {
+      "theory": [
+        "A função f(x)=ax+b tem taxa de variação constante a e intercepto b=f(0). É crescente se a>0 e decrescente se a<0. Seu domínio aplicado pode ser restrito a números não negativos ou inteiros."
+      ],
+      "worked": [
+        "C(x)=45+6x indica tarifa fixa de R$ 45 e R$ 6 por unidade. C(10)=R$ 105. Com orçamento de R$ 165, x=(165−45)/6=20 unidades."
+      ],
+      "warnings": [
+        "Não confunda inclinação e intercepto, nem extrapole sem verificar o domínio."
+      ],
+      "check": [
+        "Em f(x)=−2x+18, identifique taxa −2, intercepto 18 e raiz x=9."
+      ]
+    },
+    "Função quadrática": {
+      "theory": [
+        "A função f(x)=ax²+bx+c, a não nulo, tem gráfico parabólico. O vértice possui abscissa −b/(2a); sua ordenada é o valor da função nesse ponto. Concavidade determina máximo ou mínimo, quando o vértice pertence ao domínio."
+      ],
+      "worked": [
+        "R(x)=−2x²+40x, para 0≤x≤20, tem vértice x=10 e máximo R(10)=200. As raízes são 0 e 20, por fatoração −2x(x−20)."
+      ],
+      "warnings": [
+        "O vértice só representa máximo quando a<0; examine também as restrições do domínio."
+      ],
+      "check": [
+        "O mínimo de f(x)=x²−6x+13 ocorre em x=3 e vale 4."
+      ]
+    },
+    "Média aritmética": {
+      "theory": [
+        "A média simples é a soma dos valores dividida pela quantidade de observações. A ponderada divide a soma de valor×peso pela soma dos pesos. Valores extremos podem deslocar a média."
+      ],
+      "worked": [
+        "Notas 6, 8 e 10 têm média 8. Com pesos 1, 2 e 3, a média é (6+16+30)/6=52/6≈8,67. Médias de grupos de tamanhos diferentes exigem ponderação pelos tamanhos."
+      ],
+      "warnings": [
+        "Não divida soma ponderada pela quantidade de notas quando os pesos não somam esse número."
+      ],
+      "check": [
+        "A média de 12, 15, 18 e 19 é 64/4=16."
+      ]
+    },
+    "Mediana": {
+      "theory": [
+        "A mediana é o valor central de observações ordenadas. Para quantidade ímpar, selecione o termo central; para quantidade par, use a média dos dois centrais, conforme definição escolar. É menos sensível a extremos que a média."
+      ],
+      "worked": [
+        "Ordenando 4, 20, 6, 8, 7, obtemos 4, 6, 7, 8, 20: mediana 7 e média 9. Para 4, 6, 8, 20, a mediana é (6+8)/2=7."
+      ],
+      "warnings": [
+        "Não escolha o elemento central sem ordenar a lista nem confunda mediana com moda."
+      ],
+      "check": [
+        "Ordene 11, 3, 9, 5, 7, 20; a mediana é (7+9)/2=8."
+      ]
+    },
+    "Probabilidade simples": {
+      "theory": [
+        "Em espaço amostral finito equiprovável, P(A)=casos favoráveis/casos possíveis. A probabilidade varia de zero a um e P(não A)=1−P(A). Para resultados não equiprováveis, some suas probabilidades."
+      ],
+      "worked": [
+        "Uma urna com cinco bolas azuis e três vermelhas, sorteadas uniformemente, tem P(azul)=5/8=62,5%. Em dado justo, P(par)=3/6=1/2."
+      ],
+      "warnings": [
+        "Não use contagem simples quando os resultados possuem probabilidades diferentes."
+      ],
+      "check": [
+        "Em uma urna de 4 verdes e 6 amarelas, a chance de não retirar verde é 6/10=60%."
+      ]
+    },
+    "Área do retângulo": {
+      "theory": [
+        "A área de um retângulo é base×altura perpendicular, em unidades quadradas. Revestimentos podem exigir divisão pela área de cada peça e arredondamento, além de perdas quando informadas."
+      ],
+      "worked": [
+        "Piso de 5 m por 4 m possui 20 m². Placas de 50 cm de lado possuem 0,25 m². Sem perdas e com encaixe exato, são necessárias 80 placas. Perímetro do piso: 18 m."
+      ],
+      "warnings": [
+        "Não confunda área com perímetro e converta comprimentos antes de multiplicar."
+      ],
+      "check": [
+        "Um retângulo de 3,5 m por 2 m possui área de 7 m²."
+      ]
+    },
+    "Área do triângulo": {
+      "theory": [
+        "A área triangular é A=b×h/2, com altura perpendicular à reta que contém a base. A fórmula pode ser deduzida pela composição de dois triângulos congruentes em um paralelogramo."
+      ],
+      "worked": [
+        "Terreno de base 24 m e altura 15 m tem área de 180 m². A R$ 50/m², o custo é R$ 9.000."
+      ],
+      "warnings": [
+        "Não use um lado inclinado como altura sem verificar perpendicularidade."
+      ],
+      "check": [
+        "Triângulo de 48 cm² e base 12 cm tem altura de 8 cm."
+      ]
+    },
+    "Volume do paralelepípedo": {
+      "theory": [
+        "O volume do paralelepípedo retângulo é comprimento×largura×altura, com unidades compatíveis. Para capacidade, 1 dm³=1 L e 1 m³=1.000 L. Use medidas internas quando houver espessura das paredes."
+      ],
+      "worked": [
+        "Um reservatório de 2×1,5×0,8 m possui 2,4 m³=2.400 L. Com 75% da capacidade preenchida, contém 1.800 L."
+      ],
+      "warnings": [
+        "Não confunda volume com área e não converta unidades cúbicas por fator linear."
+      ],
+      "check": [
+        "Uma caixa de 40×30×25 cm tem volume de 30.000 cm³=30 L."
+      ]
+    },
+    "Escalas e mapas": {
+      "theory": [
+        "Escala 1:N significa que uma unidade no mapa equivale a N unidades reais. Ambas devem estar na mesma unidade. Em figuras semelhantes, áreas variam pelo quadrado do fator linear e volumes pelo cubo."
+      ],
+      "worked": [
+        "Em 1:100.000, 3,5 cm equivalem a 3,5 km. Em planta 1:200, um retângulo de 3×4 cm representa 6×8 m, área de 48 m²."
+      ],
+      "warnings": [
+        "Não misture unidades nem aplique diretamente o fator linear a áreas."
+      ],
+      "check": [
+        "Em escala 1:50.000, 6 cm correspondem a 3 km."
+      ]
+    },
+    "Juros simples": {
+      "theory": [
+        "Juros simples incidem sempre sobre o capital inicial: J=C×i×t, com taxa decimal e tempo na mesma unidade. O montante é M=C+J=C(1+it). O crescimento dos juros é linear."
+      ],
+      "worked": [
+        "R$ 1.200 a 2% ao mês por cinco meses rende 1200×0,02×5=R$ 120. Montante: R$ 1.320. Em dez meses, os juros seriam R$ 240."
+      ],
+      "warnings": [
+        "Não aplique juros compostos quando o enunciado especifica regime simples; converta a taxa percentual."
+      ],
+      "check": [
+        "R$ 800 a 1,5% ao mês durante quatro meses rendem R$ 48; montante de R$ 848."
+      ]
+    }
   }
 };
