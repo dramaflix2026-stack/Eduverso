@@ -9199,6 +9199,178 @@ const portugueseEditorial:Record<string,Record<string,DeepChapter>>={
         "Corrija 'Devem haver vagas e precisa-se de candidatos'. Resposta: Deve haver vagas e precisa-se de candidatos."
       ]
     }
+  },
+  "Concordância nominal": {
+    "Regra geral": {
+      "theory": [
+        "A concordância nominal estabelece a correspondência de gênero e número entre o substantivo e os elementos variáveis que o determinam ou caracterizam, como artigos e adjetivos.",
+        "O núcleo nominal orienta a flexão dos modificadores. Em grupos com mais de um núcleo, a posição e a função do adjetivo podem determinar possibilidades distintas de concordância.",
+        "Para revisar um grupo nominal, identifique seu núcleo e verifique separadamente cada modificador. Advérbios, por serem invariáveis, não seguem a mesma regra."
+      ],
+      "worked": [
+        "As novas propostas foram aprovadas: artigo e adjetivo concordam com propostas.",
+        "Os documentos necessários chegaram: necessário recebe masculino plural."
+      ],
+      "warnings": [
+        "Não flexione advérbios por influência de substantivos próximos."
+      ],
+      "check": [
+        "Corrija 'As questão difícil'. Resposta: As questões difíceis."
+      ]
+    },
+    "Adjetivo após dois substantivos": {
+      "theory": [
+        "Um adjetivo posposto que caracteriza dois substantivos pode concordar com ambos ou, em determinadas construções atributivas, com o mais próximo.",
+        "Quando os núcleos possuem gêneros diferentes, a concordância abrangente geralmente emprega o masculino plural. Se possuem o mesmo gênero, mantém-se esse gênero no plural.",
+        "A concordância por proximidade pode criar ambiguidade sobre o alcance da caracterização. Em textos técnicos, prefira uma construção que explicite quais elementos possuem a propriedade."
+      ],
+      "worked": [
+        "Comprou camisa e calça novas: ambas são novas.",
+        "Comprou livro e revista novos: masculino plural abrange ambos."
+      ],
+      "warnings": [
+        "Não aplique automaticamente a concordância por proximidade a predicativos de sujeito composto."
+      ],
+      "check": [
+        "Complete indicando que ambos são antigos: 'Visitamos museu e igreja ___'. Resposta: antigos."
+      ]
+    },
+    "Adjetivo anteposto": {
+      "theory": [
+        "Quando um adjetivo atributivo antecede dois substantivos coordenados, a concordância com o núcleo mais próximo constitui a regra geral.",
+        "Essa construção difere daquela em que o adjetivo funciona como predicativo. Nomes próprios e expressões de parentesco também podem apresentar particularidades de concordância.",
+        "A posição do adjetivo pode influenciar a interpretação e o alcance semântico. Quando houver risco de ambiguidade, repita o modificador ou reorganize o grupo nominal."
+      ],
+      "worked": [
+        "Demonstrou profunda dedicação e respeito: profunda concorda com dedicação.",
+        "Demonstrou profundo respeito e dedicação: profundo concorda com respeito."
+      ],
+      "warnings": [
+        "Não transfira a regra do adjetivo atributivo anteposto para todo predicativo."
+      ],
+      "check": [
+        "Complete 'Manifestou ___ admiração e carinho', usando sincero. Resposta: sincera."
+      ]
+    },
+    "Predicativo do sujeito": {
+      "theory": [
+        "O predicativo atribui estado, qualidade ou classificação ao sujeito e geralmente concorda com ele em gênero e número.",
+        "Com sujeito composto de gêneros diferentes, o predicativo normalmente assume masculino plural quando caracteriza todos os núcleos.",
+        "A distinção entre predicativo e advérbio depende da função. O predicativo caracteriza um participante; o advérbio modifica o processo ou outra propriedade."
+      ],
+      "worked": [
+        "As alunas chegaram cansadas: cansadas caracteriza as alunas.",
+        "O professor e a diretora estavam satisfeitos: predicativo masculino plural."
+      ],
+      "warnings": [
+        "Não trate todo modificador de um verbo significativo como advérbio."
+      ],
+      "check": [
+        "Corrija 'As portas ficaram aberto'. Resposta: As portas ficaram abertas."
+      ]
+    },
+    "É proibido, é necessário": {
+      "theory": [
+        "Expressões como é proibido, é necessário e é permitido podem permanecer no masculino singular quando o substantivo é empregado genericamente, sem determinante.",
+        "Quando o sujeito nominal apresenta artigo ou outro determinante, o adjetivo normalmente concorda com seu gênero e número.",
+        "A análise deve considerar a construção completa. Quando o sujeito é uma oração infinitiva, como em é necessário estudar, o predicativo permanece no masculino singular."
+      ],
+      "worked": [
+        "É proibido entrada: construção genérica tradicional.",
+        "É proibida a entrada: concordância com sujeito determinado."
+      ],
+      "warnings": [
+        "Não mantenha o masculino singular indiscriminadamente diante de sujeito feminino determinado."
+      ],
+      "check": [
+        "Corrija 'É necessário a autorização'. Resposta: É necessária a autorização."
+      ]
+    },
+    "Anexo, incluso e obrigado": {
+      "theory": [
+        "Anexo e incluso, quando empregados como adjetivos, concordam com o substantivo a que se referem.",
+        "Obrigado, na fórmula de agradecimento, tradicionalmente concorda com quem agradece. A expressão em anexo é invariável.",
+        "Identifique se a palavra integra uma expressão fixa ou funciona como adjetivo. Essa distinção evita flexões indevidas em comunicações administrativas."
+      ],
+      "worked": [
+        "Seguem anexas as planilhas: feminino plural.",
+        "Os comprovantes estão inclusos: masculino plural."
+      ],
+      "warnings": [
+        "Não flexione a expressão em anexo."
+      ],
+      "check": [
+        "Corrija 'Segue anexo as declarações'. Resposta: Seguem anexas as declarações."
+      ]
+    },
+    "Meio e meia": {
+      "theory": [
+        "Meio pode funcionar como numeral fracionário, indicando metade, ou como advérbio de intensidade, indicando parcialmente.",
+        "Quando numeral, concorda com o substantivo: meio copo, meia xícara. Quando advérbio, permanece invariável: meio cansadas.",
+        "A função sintática e o significado são critérios complementares. A substituição por metade ou um pouco ajuda a distinguir os empregos."
+      ],
+      "worked": [
+        "Tomou meia garrafa: metade da garrafa.",
+        "As crianças estavam meio sonolentas: um pouco sonolentas."
+      ],
+      "warnings": [
+        "Não flexione meio quando modifica um adjetivo."
+      ],
+      "check": [
+        "Complete 'Ela estava ___ preocupada e bebeu ___ xícara de chá'. Resposta: meio; meia."
+      ]
+    },
+    "Bastante e bastantes": {
+      "theory": [
+        "Bastante pode funcionar como quantificador variável de substantivos ou como advérbio invariável de intensidade.",
+        "Quando acompanha um substantivo com sentido de muitos ou suficientes, admite plural. Quando modifica verbo, adjetivo ou advérbio, permanece invariável.",
+        "A substituição por muito ou muitos ajuda a identificar a função. A concordância deve refletir a estrutura, não apenas a proximidade de uma palavra plural."
+      ],
+      "worked": [
+        "Havia bastantes motivos: quantificador plural.",
+        "As tarefas eram bastante difíceis: advérbio invariável."
+      ],
+      "warnings": [
+        "Não escreva bastantes difíceis para intensificar um adjetivo."
+      ],
+      "check": [
+        "Complete 'Temos ___ exercícios, todos ___ úteis'. Resposta: bastantes; bastante."
+      ]
+    },
+    "Menos, alerta e só": {
+      "theory": [
+        "Menos é invariável, inclusive diante de substantivos femininos. Alerta, na expressão estar alerta, é tradicionalmente empregado como advérbio invariável, embora usos adjetivais flexionados também sejam registrados.",
+        "Só pode funcionar como advérbio com sentido de somente, permanecendo invariável, ou como adjetivo com sentido de sozinho, flexionando-se em número.",
+        "A locução a sós é invariável. A identificação do significado e da função permite escolher a forma adequada sem generalizar uma regra a todos os usos."
+      ],
+      "worked": [
+        "Havia menos pessoas: menos não varia.",
+        "Elas ficaram sós: adjetivo plural; elas só estudaram: advérbio."
+      ],
+      "warnings": [
+        "Evite a forma menas na norma-padrão."
+      ],
+      "check": [
+        "Complete 'As estudantes ficaram ___ na sala', com sentido de sozinhas. Resposta: sós."
+      ]
+    },
+    "Revisão de concordância nominal": {
+      "theory": [
+        "A revisão nominal começa pela identificação do substantivo ou participante caracterizado e pela distinção entre modificadores variáveis e invariáveis.",
+        "Examine a posição do adjetivo, o número de núcleos e a função atributiva ou predicativa. Depois verifique expressões especiais como em anexo, meio e bastante.",
+        "A concordância deve preservar o alcance semântico pretendido. Quando houver mais de uma construção normativa, escolha a que comunique a informação com maior clareza."
+      ],
+      "worked": [
+        "Seguem anexos os documentos, bastante detalhados: anexos concorda; bastante intensifica.",
+        "As candidatas estavam meio cansadas, mas satisfeitas: meio é invariável; os adjetivos concordam."
+      ],
+      "warnings": [
+        "Não aplique flexão nominal a palavras que funcionam como advérbios."
+      ],
+      "check": [
+        "Corrija 'As alunas estavam meias cansadas e enviaram bastante respostas'. Resposta: As alunas estavam meio cansadas e enviaram bastantes respostas."
+      ]
+    }
   }
 };
 function norm(s:string){return s.toLocaleLowerCase("pt-BR").normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim();}
