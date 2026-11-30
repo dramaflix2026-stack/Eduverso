@@ -8683,6 +8683,178 @@ const portugueseEditorial:Record<string,Record<string,DeepChapter>>={
         "Complete 'O prazo terminou; ___, não serão aceitas inscrições'. Resposta possível: portanto, indicando conclusão."
       ]
     }
+  },
+  "Sintaxe da oração": {
+    "Frase, oração e período": {
+      "theory": [
+        "Frase é um enunciado com sentido comunicativo em determinado contexto, podendo apresentar ou não verbo. Uma oração organiza-se em torno de um verbo ou locução verbal.",
+        "O período é uma unidade sintática constituída por uma ou mais orações. É simples quando contém uma oração e composto quando contém mais de uma.",
+        "Para contar orações, identifique os núcleos verbais e examine se os verbos formam uma locução ou pertencem a estruturas independentes."
+      ],
+      "worked": [
+        "Socorro! é frase sem verbo.",
+        "Os alunos chegaram e começaram a prova contém duas orações."
+      ],
+      "warnings": [
+        "Não conte automaticamente cada verbo de uma locução como oração independente."
+      ],
+      "check": [
+        "Classifique 'A turma estava estudando'. Resposta: período simples com locução verbal."
+      ]
+    },
+    "Sujeito simples e composto": {
+      "theory": [
+        "O sujeito é o constituinte com o qual o verbo normalmente estabelece concordância. Seu núcleo pode ser um substantivo, pronome ou expressão substantivada.",
+        "O sujeito simples possui um núcleo, mesmo quando esse núcleo está no plural. O composto possui dois ou mais núcleos coordenados.",
+        "A posição do sujeito não é fixa: ele pode aparecer depois do verbo. Identifique a concordância e a estrutura antes de classificar."
+      ],
+      "worked": [
+        "Os estudantes chegaram: sujeito simples, núcleo estudantes.",
+        "Pedro e Ana chegaram: sujeito composto, núcleos Pedro e Ana."
+      ],
+      "warnings": [
+        "Não confunda plural do núcleo com sujeito composto."
+      ],
+      "check": [
+        "Classifique o sujeito de 'Chegaram os convidados'. Resposta: simples, núcleo convidados."
+      ]
+    },
+    "Sujeito oculto e indeterminado": {
+      "theory": [
+        "O sujeito oculto ou desinencial não aparece explicitamente, mas pode ser recuperado pela flexão verbal ou pelo contexto.",
+        "O sujeito indeterminado existe semanticamente, porém não é identificado. Na análise escolar, pode ocorrer com terceira pessoa do plural sem referente recuperável ou com se em determinadas construções.",
+        "Com verbo transitivo indireto, intransitivo ou de ligação acompanhado de índice de indeterminação se, a forma verbal permanece na terceira pessoa do singular."
+      ],
+      "worked": [
+        "Estudamos ontem: sujeito oculto nós.",
+        "Precisa-se de funcionários: sujeito indeterminado."
+      ],
+      "warnings": [
+        "Não confunda sujeito indeterminado com sujeito paciente da passiva sintética."
+      ],
+      "check": [
+        "Classifique 'Bateram à porta', sem contexto identificador. Resposta: sujeito indeterminado."
+      ]
+    },
+    "Oração sem sujeito": {
+      "theory": [
+        "Orações sem sujeito apresentam verbos impessoais. Entre os casos escolares estão haver com sentido de existir, fazer indicando tempo decorrido e verbos de fenômenos naturais em sentido literal.",
+        "Esses verbos permanecem na terceira pessoa do singular. Em locuções com auxiliar, a impessoalidade normalmente se estende ao auxiliar.",
+        "A interpretação lexical é decisiva: chover pode admitir sujeito em sentido figurado, como em choveram críticas. Existir, diferentemente de haver existencial, concorda com seu sujeito."
+      ],
+      "worked": [
+        "Havia muitos livros: haver impessoal.",
+        "Faz três anos que estudo: fazer temporal impessoal."
+      ],
+      "warnings": [
+        "Não escreva haviam problemas na norma formal."
+      ],
+      "check": [
+        "Corrija 'Devem haver soluções'. Resposta: Deve haver soluções."
+      ]
+    },
+    "Predicado verbal e nominal": {
+      "theory": [
+        "O predicado verbal tem como núcleo um verbo significativo, que expressa processo, ação ou acontecimento. Pode incluir complementos e adjuntos.",
+        "O predicado nominal tem como núcleo um predicativo do sujeito, associado a um verbo de ligação. O predicativo atribui estado, qualidade ou classificação ao sujeito.",
+        "A classificação do verbo depende do contexto. Andar pode expressar deslocamento ou funcionar como ligação em construções que indicam estado."
+      ],
+      "worked": [
+        "A criança correu no parque: predicado verbal.",
+        "A criança estava contente: predicado nominal, núcleo contente."
+      ],
+      "warnings": [
+        "Não classifique todo emprego de estar ou andar sem considerar o contexto."
+      ],
+      "check": [
+        "Classifique 'O aluno permaneceu tranquilo'. Resposta: predicado nominal."
+      ]
+    },
+    "Predicado verbo-nominal": {
+      "theory": [
+        "O predicado verbo-nominal apresenta dois núcleos: um verbo significativo e um predicativo que caracteriza o sujeito ou o objeto.",
+        "O predicativo expressa uma propriedade atribuída a um participante durante ou em decorrência do processo verbal. Sua concordância ajuda a distingui-lo de um advérbio.",
+        "A análise pode separar a ação e a caracterização em duas proposições relacionadas, preservando a interpretação original."
+      ],
+      "worked": [
+        "Os atletas chegaram cansados: chegaram e cansados são núcleos.",
+        "Consideramos a proposta adequada: adequada é predicativo do objeto."
+      ],
+      "warnings": [
+        "Não confunda predicativo com adjunto adverbial de modo."
+      ],
+      "check": [
+        "Classifique 'As meninas saíram felizes'. Resposta: predicado verbo-nominal; felizes caracteriza o sujeito."
+      ]
+    },
+    "Transitividade verbal": {
+      "theory": [
+        "A transitividade descreve a relação entre o verbo e seus complementos. Verbos transitivos diretos selecionam objeto direto; indiretos selecionam objeto indireto; alguns selecionam ambos.",
+        "Verbos intransitivos não exigem objeto na construção analisada, embora possam receber adjuntos. Verbos de ligação estabelecem relação entre sujeito e predicativo.",
+        "A classificação depende da acepção e do contexto, não apenas do verbo isolado. Uma mesma forma verbal pode apresentar estruturas diferentes."
+      ],
+      "worked": [
+        "Comprou um livro: transitivo direto.",
+        "Entregou o livro ao aluno: transitivo direto e indireto."
+      ],
+      "warnings": [
+        "Não considere toda expressão preposicionada objeto indireto."
+      ],
+      "check": [
+        "Classifique 'Ela gosta de música'. Resposta: verbo transitivo indireto."
+      ]
+    },
+    "Complementos verbais": {
+      "theory": [
+        "Objetos diretos e indiretos completam a estrutura argumental de verbos transitivos. O direto geralmente não exige preposição; o indireto é introduzido por preposição selecionada pelo verbo.",
+        "Há objetos diretos preposicionados em construções específicas, portanto a presença de preposição não é critério absoluto. A regência e o significado precisam ser examinados.",
+        "Pronomes oblíquos podem substituir complementos e auxiliar a análise. O, a, os e as representam tipicamente objetos diretos; lhe e lhes, objetos indiretos."
+      ],
+      "worked": [
+        "Li o artigo: o artigo é objeto direto.",
+        "Obedeci às regras: às regras é objeto indireto."
+      ],
+      "warnings": [
+        "Não confunda adjunto circunstancial com complemento exigido pelo verbo."
+      ],
+      "check": [
+        "Identifique os objetos em 'Enviei uma carta ao diretor'. Resposta: uma carta, direto; ao diretor, indireto."
+      ]
+    },
+    "Adjunto adnominal e adverbial": {
+      "theory": [
+        "O adjunto adnominal determina ou caracteriza um substantivo dentro de um grupo nominal. Artigos, adjetivos e determinadas expressões preposicionadas podem exercer essa função.",
+        "O adjunto adverbial expressa circunstâncias relacionadas ao verbo, ao adjetivo, ao advérbio ou à oração, como tempo, lugar, modo e intensidade.",
+        "A distinção depende do elemento modificado. Expressões preposicionadas podem desempenhar funções diferentes, inclusive complemento nominal, conforme sua relação semântica."
+      ],
+      "worked": [
+        "Os livros novos chegaram: os e novos são adjuntos adnominais.",
+        "Os livros chegaram ontem: ontem é adjunto adverbial de tempo."
+      ],
+      "warnings": [
+        "Não classifique todos os grupos preposicionados como adjuntos adverbiais."
+      ],
+      "check": [
+        "Analise 'A equipe dedicada trabalhou à noite'. Resposta: a e dedicada são adjuntos adnominais; à noite é adjunto adverbial."
+      ]
+    },
+    "Revisão sintática integrada": {
+      "theory": [
+        "A análise sintática começa pela identificação dos núcleos verbais e da estrutura de cada oração. Em seguida, localize sujeito e predicado, considerando concordância e sentido.",
+        "Examine a transitividade, os complementos, os predicativos e os adjuntos. Distinga a classe morfológica de cada palavra da função desempenhada na construção.",
+        "A revisão deve justificar as classificações pelas relações entre constituintes. Testes de substituição, concordância e deslocamento podem ajudar, mas nenhum deles resolve isoladamente todos os casos."
+      ],
+      "worked": [
+        "Os alunos atentos resolveram a prova ontem: sujeito simples, objeto direto e adjunto temporal.",
+        "A turma ficou satisfeita: sujeito simples e predicado nominal."
+      ],
+      "warnings": [
+        "Não atribua funções sintáticas apenas pela ordem das palavras."
+      ],
+      "check": [
+        "Analise 'Os professores entregaram os resultados aos alunos pela manhã'. Resposta: sujeito simples, predicado verbal, objeto direto os resultados, indireto aos alunos e adjunto temporal pela manhã."
+      ]
+    }
   }
 };
 function norm(s:string){return s.toLocaleLowerCase("pt-BR").normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim();}
