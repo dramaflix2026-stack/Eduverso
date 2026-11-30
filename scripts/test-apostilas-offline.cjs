@@ -14,7 +14,7 @@ require.extensions[".ts"]=(mod,filename)=>{
  mod._compile(js,filename);
 };
 
-const {createOfflineBooklet,combineOfflineBooklets}=require("../app/booklet-offline.ts");
+const {createOfflineBooklet,combineOfflineBooklets,completeOfflineBooklet}=require("../app/booklet-offline.ts");
 const {downloadStudyPdf}=require("../app/lib/lesson-pdf.ts");
 function result(subject,topic,limit,format="teoria",options={}){
  return createOfflineBooklet({subject,topic,limit,format,lessons:[],...options});
@@ -306,6 +306,31 @@ async function main(){
    }
   }
  }
+
+ // Deterministic fixture: supplement one short chapter without replacing its title or exercise.
+ // These synthetic paragraphs test structure only, never factual accuracy or a live AI provider.
+ const original=createOfflineBooklet({subject:"Teste editorial",topic:"Complementação",limit:1,format:"com-atividades",lessons:[{
+  title:"Capítulo de teste",body:"Uma explicação curta para verificar o fluxo.",example:"Um exemplo inicial.",question:"Qual alternativa está marcada no teste?",options:["Primeira","Segunda","Terceira"],correct:1,feedback:"A segunda alternativa foi escolhida para verificar a preservação do gabarito."
+ }]});
+ assert.equal(original.document,null);
+ assert.ok(original.completion);
+ const fixture=Array.from({length:4},(_,i)=>Array.from({length:70},(_,j)=>"teste"+i+"palavra"+j).join(" "));
+ const correct=[{heading:"Capítulo de teste",paragraphs:fixture}];
+ assert.equal(completeOfflineBooklet(original,[]).document,null);
+ assert.equal(completeOfflineBooklet(original,[{heading:"Título errado",paragraphs:fixture}]).document,null);
+ assert.equal(completeOfflineBooklet(original,[{heading:"Capítulo de teste",paragraphs:["curto"]}]).document,null);
+ const completed=completeOfflineBooklet(original,correct);
+ assert.ok(completed.document,completed.reason);
+ assert.equal(completed.reviewed,1);
+ assert.equal(completed.document.sections.filter(s=>s.kind==="question").length,1);
+ assert.deepEqual(completed.document.sections.filter(s=>s.kind==="question"||s.kind==="answer"),original.completion.document.sections.filter(s=>s.kind==="question"||s.kind==="answer"));
+ assert.ok(completed.document.sections.some(s=>s.kind==="example"&&s.heading.includes("assistido por IA")));
+ const merged=combineOfflineBooklets("Teste editorial",[{name:"A",result:completed},{name:"B",result:completed}]);
+ assert.ok(merged.document,merged.reason);
+ assert.equal(merged.document.sections.filter(s=>s.kind==="summary").length,1);
+ assert.equal(merged.document.sections.filter(s=>s.kind==="question").length,2);
+ assert.equal(merged.document.sections.filter(s=>s.kind==="answer").length,2);
+ assert.ok(merged.document.sections.findIndex(s=>s.kind==="answer")>merged.document.sections.map(s=>s.kind).lastIndexOf("question"));
  await validatePdf();
  await validateMechanicsPdf();
  console.log("TODOS OS TESTES DE APOSTILAS OFFLINE PASSARAM");
