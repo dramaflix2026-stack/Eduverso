@@ -1041,6 +1041,118 @@ export const mathDepthSupplement: Record<string, Record<string, Pick<DeepChapter
       "worked": [
         "Para f(x)=4x−1, as saídas em x=−1, 0, 1 são −5, −1 e 3. Embora os dois primeiros valores sejam negativos, a função é crescente porque aumenta quatro unidades a cada avanço unitário da entrada. Em g(x)=−3x+7, as saídas em 0, 1, 2 são 7, 4 e 1; a função decresce mesmo com todas as saídas observadas positivas. A função h(x)=−8 permanece constante. Uma tarifa que diminui R$ 2 por unidade de desconto pode ser representada por P(d)=50−2d para valores admissíveis de d. O coeficiente −2 significa reais por unidade de desconto, não uma porcentagem. A análise do sinal fornece o sentido da variação, enquanto o módulo do coeficiente informa sua intensidade."
       ]
+    },
+    "Conceitos e fundamentos": {
+      "theory": [
+        "A função afim relaciona uma entrada x e uma saída f(x) por uma expressão da forma ax+b. A letra a representa uma taxa constante de variação, enquanto b corresponde ao valor inicial quando zero pertence ao domínio. Se a é diferente de zero, o gráfico no domínio real é uma reta não horizontal. Quando a vale zero, a função torna-se constante. A definição escolar pode incluir esse caso, ainda que não se trate de uma função de primeiro grau. A interpretação das grandezas e unidades é essencial para distinguir uma expressão abstrata de um modelo aplicado."
+      ],
+      "worked": [
+        "Em f(x)=3x−2, substitua x por 4 e obtenha 12−2=10. As saídas para x=0,1,2 são −2,1,4, aumentando três unidades a cada avanço unitário. O valor inicial negativo não significa que a função seja decrescente. Para um serviço com custo inicial R$ 20 e cobrança de R$ 5 por unidade, a expressão C(n)=5n+20 é afim, mas o domínio de uma contagem de unidades é discreto. A expressão permite calcular C(6)=50 e comparar diferentes quantidades, sem autorizar a compra de uma quantidade negativa."
+      ]
+    },
+    "Coeficiente angular": {
+      "theory": [
+        "O coeficiente angular a determina a taxa constante de variação da saída em relação à entrada. Para uma função f(x)=ax+b, a diferença f(x₂)−f(x₁) é igual a a(x₂−x₁). Assim, a relação entre essas diferenças fornece o mesmo coeficiente para quaisquer entradas distintas. Um valor positivo indica crescimento, um negativo indica decrescimento e zero corresponde a uma função constante. O coeficiente linear não modifica essa classificação. A aparência da inclinação pode variar se as escalas dos eixos forem modificadas; o valor matemático da taxa continua o mesmo."
+      ],
+      "worked": [
+        "Na função f(x)=−3x+7, as saídas em x=0,1,2 são 7,4,1. A cada aumento unitário da entrada, a saída diminui três unidades, portanto a função é decrescente. Em g(x)=−3x−10, a inclinação é a mesma, embora o gráfico esteja deslocado verticalmente. Já h(x)=3x−10 cresce três unidades por avanço. Se duas funções apresentam coeficientes angulares iguais, suas retas são paralelas quando os interceptos diferem, ou coincidentes quando também possuem o mesmo intercepto. Comparar apenas a altura das retas em um ponto não revela o sentido de variação."
+      ]
+    },
+    "Zero da função afim": {
+      "theory": [
+        "O zero de uma função é a entrada para a qual a saída se anula. Na função afim não constante, resolver ax+b=0 equivale a encontrar a abscissa da interseção do gráfico com o eixo horizontal. Como o coeficiente angular não é zero, existe uma única solução real. O intercepto vertical, por outro lado, é o ponto (0,b). Em aplicações, a raiz pode estar fora do domínio considerado e, nesse caso, não representa um evento possível. A função constante não nula não tem zeros, enquanto a função identicamente nula tem todos os pontos do domínio como zeros."
+      ],
+      "worked": [
+        "Para f(x)=3x−12, resolva 3x−12=0, chegando a x=4. O ponto de interseção horizontal é (4,0), e a interseção vertical é (0,−12). Substituir 4 confirma f(4)=0. Em um modelo de estoque S(t)=80−5t, a raiz t=16 indica o instante em que o estoque se esgota, se a taxa de retirada for constante. Depois desse instante, valores negativos deixam de representar a quantidade física disponível. Para f(x)=2x+8, a raiz −4 é matematicamente válida, mas pode não ter significado se a entrada representar apenas quantidades não negativas."
+      ]
+    },
+    "Modelagem com função afim": {
+      "theory": [
+        "Uma tarifa com parcela fixa e cobrança variável por unidade é representada por uma função afim quando o preço unitário permanece constante. O coeficiente angular precisa ter unidade de custo por unidade da grandeza de entrada, enquanto o coeficiente linear possui unidade de custo. Esse modelo depende de condições como ausência de descontos progressivos, mudanças de faixa e cobranças adicionais. Se houver alterações na regra de preço, talvez seja necessário utilizar uma função definida por partes. A escolha do domínio deve respeitar o tipo de quantidade cobrada, que pode ser contínua ou discreta."
+      ],
+      "worked": [
+        "Uma corrida cobra R$ 4 fixos e R$ 3 por quilômetro. O modelo é C(d)=3d+4, com d não negativo. Para seis quilômetros, C(6)=18+4=22 reais. Para dez quilômetros, o valor é R$ 34, e a diferença entre as duas viagens é 4·3=12 reais. Se o passageiro dispõe de R$ 40, resolva 3d+4≤40 e encontre d≤12 km. O resultado é válido enquanto a tarifa por quilômetro permanecer constante e não houver taxas adicionais. Dobrar a distância não dobra o valor total, porque a parcela fixa é cobrada apenas uma vez."
+      ]
+    },
+    "Intercepto no eixo vertical": {
+      "theory": [
+        "O intercepto vertical de uma função afim é obtido avaliando a expressão na entrada zero. Como ax se anula nessa entrada, a saída é b. O ponto correspondente é (0,b), e não (b,0). Esse intercepto pode representar um valor inicial, uma tarifa fixa ou uma condição de referência. Em um gráfico cujo domínio não inclui zero, o intercepto pertence à reta que prolonga a expressão, mas não necessariamente ao gráfico da função restrita. O deslocamento vertical de uma reta altera b sem modificar sua inclinação. Uma função com b=0 passa pela origem."
+      ],
+      "worked": [
+        "Em f(x)=2x+5, substitua zero e obtenha f(0)=5, portanto o ponto de interseção é (0,5). Em g(x)=2x−3, o ponto correspondente é (0,−3); as duas retas têm a mesma inclinação e estão separadas verticalmente por oito unidades. Um tanque com 50 litros iniciais que recebe quatro litros por minuto pode ser descrito por V(t)=4t+50. O intercepto 50 representa o conteúdo antes do início do enchimento. Se o domínio do modelo começar em t=2, o valor inicial do intervalo será V(2)=58, embora o coeficiente linear continue sendo 50. Essa diferença evita confundir o primeiro ponto observado com o intercepto da expressão."
+      ]
+    },
+    "Taxa de variação": {
+      "theory": [
+        "A taxa média de variação mede a diferença entre as saídas dividida pela diferença entre as entradas. Em uma função afim, essa taxa é constante e coincide com o coeficiente angular a. Por isso, aumentar a entrada em uma quantidade h modifica a saída em ah, independentemente do ponto inicial. A unidade da taxa resulta da divisão entre a unidade da saída e a unidade da entrada. Quando a função não é afim, taxas calculadas em intervalos diferentes podem variar. Assim, a constância da taxa é uma característica fundamental da modelagem linear afim."
+      ],
+      "worked": [
+        "Para f(x)=5x−1, um aumento de três unidades em x produz aumento de 5·3=15 na saída. Escolhendo x=2 e x=5, temos f(2)=9 e f(5)=24; a diferença é 15. A partir de x=10 até x=13, o aumento também é 15. Em um deslocamento descrito por s(t)=20+8t, com posição em metros e tempo em segundos, a taxa é 8 m/s. A diferença entre posições após cinco segundos é 40 m, independentemente da posição inicial. Se a taxa for negativa, o deslocamento orientado também será negativo, embora a distância percorrida possa ser positiva."
+      ]
+    },
+    "Plano cartesiano e pares ordenados": {
+      "theory": [
+        "Um gráfico cartesiano associa a cada entrada autorizada a saída produzida pela função. Em um par ordenado (x,y), a primeira coordenada representa a posição horizontal e a segunda a vertical. Trocar as coordenadas geralmente produz outro ponto. Para verificar se um ponto pertence ao gráfico, substitua sua abscissa na lei da função e compare a saída calculada com sua ordenada. O gráfico de uma função afim com domínio real é uma reta; se o domínio for discreto, apenas os pontos correspondentes às entradas admissíveis devem ser considerados. A escala de cada eixo precisa ser lida antes de interpretar as posições."
+      ],
+      "worked": [
+        "Para f(x)=x+3, o ponto (2,5) pertence ao gráfico porque f(2)=5. Já (5,2) não pertence, pois f(5)=8. A tabela de valores para x igual a −1, 0 e 1 fornece os pares (−1,2), (0,3) e (1,4). Marcando esses pontos, observamos uma reta crescente que intercepta o eixo vertical em três. Se x representar a quantidade de produtos comprados, somente valores inteiros não negativos serão admissíveis, embora a fórmula exista para qualquer real. Desenhar a reta como referência visual não significa que todos os pontos intermediários representem compras possíveis."
+      ]
+    },
+    "Coeficiente linear": {
+      "theory": [
+        "O coeficiente linear b é a parcela da expressão ax+b que independe da entrada. Ele estabelece a posição vertical da reta quando a entrada é zero. Alterar b desloca o gráfico para cima ou para baixo, sem modificar a taxa de variação determinada por a. Em uma situação contextualizada, b pode representar um saldo inicial, uma taxa de adesão ou uma distância de referência. A unidade de b precisa coincidir com a unidade da saída. Se o modelo não admitir entrada zero, a interpretação de b como valor observado inicial deve ser feita com cuidado, pois ele pode ser apenas um parâmetro da extrapolação."
+      ],
+      "worked": [
+        "Para f(x)=2x+6, temos f(0)=6 e o ponto de interseção com o eixo vertical é (0,6). A função g(x)=2x+2 possui o mesmo coeficiente angular e intercepto quatro unidades abaixo. Em um serviço com cobrança de R$ 15 de adesão e R$ 4 por unidade, C(n)=4n+15. O coeficiente linear é 15 reais, enquanto o angular é quatro reais por unidade. Se o serviço exigir compra mínima de três unidades, o menor custo admissível é C(3)=27, não 15. O parâmetro fixo continua sendo 15, mas zero não pertence ao domínio comercial. Diferenciar parcela fixa e menor preço praticável evita conclusões equivocadas."
+      ]
+    },
+    "Raiz da função afim": {
+      "theory": [
+        "A raiz de uma função afim não constante pode ser encontrada pela operação inversa sobre a expressão ax+b. Ao igualar a saída a zero, obtemos ax=−b e, dividindo por a, chegamos a x=−b/a. No gráfico, esse valor identifica onde a reta cruza o eixo horizontal. A raiz também permite organizar o estudo do sinal da função: quando a é positivo, as saídas são negativas à esquerda da raiz e positivas à direita; quando a é negativo, ocorre o contrário. A interpretação depende de a entrada pertencer ao domínio efetivamente considerado."
+      ],
+      "worked": [
+        "Em f(x)=3x−12, a raiz é 4. Para x=3, temos f(3)=−3; para x=5, temos f(5)=3. Como a inclinação é positiva, as saídas mudam de negativas para positivas ao atravessar o zero. Em L(q)=10q−120, que representa lucro em reais para uma produção q com margem unitária de dez reais e custo fixo de 120, a raiz q=12 corresponde ao ponto de equilíbrio do modelo. Para q=10, há prejuízo de R$ 20; para q=15, lucro de R$ 30. As hipóteses de custo e receita constantes precisam ser satisfeitas para essa interpretação."
+      ]
+    },
+    "Construção do gráfico": {
+      "theory": [
+        "Dois pontos distintos de uma função afim com abscissas diferentes são suficientes para determinar sua reta. Uma estratégia conveniente é escolher x=0 para identificar o intercepto vertical e outra entrada simples para obter um segundo ponto. Quando a raiz é facilmente calculada, ela também pode ser utilizada como ponto de referência. É importante marcar as escalas corretamente e não confundir as coordenadas horizontais e verticais. Um terceiro ponto pode servir como verificação do alinhamento. Se o domínio for limitado a um intervalo, o gráfico deve mostrar somente o trecho permitido, indicando se as extremidades estão incluídas."
+      ],
+      "worked": [
+        "Para f(x)=2x−3, obtenha f(0)=−3 e f(2)=1. Marque (0,−3) e (2,1), depois trace a reta que passa pelos dois pontos. A raiz é x=3/2, de modo que o ponto (1,5;0) deve estar sobre a mesma reta. Para x=3, f(3)=3, fornecendo um terceiro ponto de conferência. Se o domínio for [0,2], desenhe apenas o segmento entre os dois pontos iniciais, incluindo as extremidades. Caso x represente unidades inteiras de produção, os únicos pontos desse intervalo seriam aqueles com entradas 0,1 e 2. O desenho deve comunicar tanto a lei quanto seu domínio."
+      ]
+    },
+    "Taxa de variação entre pontos": {
+      "theory": [
+        "Quando dois pontos de uma reta são conhecidos, o coeficiente angular é a razão entre a diferença vertical e a diferença horizontal. A ordem de subtração deve ser a mesma nas duas diferenças. Se as abscissas coincidirem, a divisão por zero impede calcular uma taxa finita; nesse caso, os pontos definem uma reta vertical e não uma função afim de x. Para pontos com ordenadas iguais, a diferença vertical é zero e a reta é horizontal. A taxa calculada informa quanto a saída varia por unidade da entrada, e pode ser interpretada em grandezas físicas ou financeiras."
+      ],
+      "worked": [
+        "Entre os pontos (0,1) e (2,7), a variação vertical é 6 e a horizontal é 2, portanto a inclinação é 3. Invertendo simultaneamente a ordem dos pontos, obtemos (1−7)/(0−2)=3. A expressão da reta é f(x)=3x+1, pois seu intercepto vertical já é conhecido. Entre (1,8) e (4,2), a inclinação é −6/3=−2. Esse resultado indica redução de duas unidades na saída para cada unidade adicional na entrada. Em uma tabela de custo, se o valor passa de R$ 40 para R$ 70 quando a quantidade passa de cinco para dez, a taxa é R$ 6 por unidade."
+      ]
+    },
+    "Determinação da lei da função": {
+      "theory": [
+        "Para determinar uma função afim a partir de dois valores conhecidos, precisamos encontrar simultaneamente os parâmetros a e b. Primeiro calcule a pela diferença entre as saídas dividida pela diferença entre as entradas, desde que as entradas sejam distintas. Depois substitua um dos pares na igualdade y=ax+b para isolar b. A expressão obtida deve reproduzir os dois pares usados. Essa conferência detecta erros de sinal ou de substituição. Se forem fornecidos três ou mais pontos, verifique se todos apresentam a mesma taxa de variação; caso contrário, uma única função afim não representa exatamente os dados. A modelagem aproximada seria outro problema."
+      ],
+      "worked": [
+        "Suponha f(0)=4 e f(2)=10. A taxa vale (10−4)/(2−0)=3 e b=4, portanto f(x)=3x+4. Substituindo 2, confirmamos f(2)=10. Para pontos (2,7) e (5,19), calcule a=(19−7)/(5−2)=4. Na primeira associação, 7=4·2+b, logo b=−1. Assim f(x)=4x−1 e f(5)=19. Se um terceiro dado for (6,30), ele não pertence à mesma reta, pois a expressão fornece 23. Não altere a taxa para acomodar somente o último ponto: é preciso reconhecer a incompatibilidade e decidir se os dados contêm erro ou se o fenômeno não segue uma lei afim."
+      ]
+    },
+    "Função afim no cotidiano": {
+      "theory": [
+        "Em problemas cotidianos, uma função afim pode representar situações em que a quantidade inicial é fixa e a variação por unidade permanece constante. Antes de calcular, identifique o significado da entrada, a parcela fixa, a taxa e as unidades. O modelo é diferente de uma proporcionalidade direta quando a parcela fixa não é zero, pois dobrar a entrada não dobra necessariamente a saída. Também é importante reconhecer situações em que a taxa muda após determinado limite, exigindo mais de uma expressão. Uma descrição verbal de tarifa deve ser traduzida integralmente, sem assumir condições comerciais ausentes do enunciado."
+      ],
+      "worked": [
+        "Considere como exemplo uma corrida com taxa fixa de R$ 4 e preço de R$ 3 por quilômetro. Para cinco quilômetros, C(5)=3·5+4=19 reais. Uma segunda corrida de dez quilômetros custa R$ 34, e não 38, porque a taxa fixa não dobra. Se houver uma cobrança adicional de R$ 5 após dez quilômetros, a lei anterior não descreve mais sozinha todas as viagens. Para comparar dois serviços, use a mesma distância e inclua todas as parcelas exigidas. O exemplo ilustra como identificar a parte fixa e a parte variável; os valores de uma questão específica devem sempre ser obtidos do enunciado correspondente."
+      ]
+    },
+    "Interseção entre duas retas": {
+      "theory": [
+        "O ponto de interseção de duas retas representadas por funções afins ocorre quando ambas fornecem a mesma saída para a mesma entrada. Para encontrá-lo, iguale as expressões e resolva a equação resultante. Depois substitua a entrada encontrada em uma das funções para obter a ordenada. Quando os coeficientes angulares são diferentes, existe uma interseção única no domínio real. Quando são iguais, as retas são coincidentes se os interceptos também forem iguais, ou paralelas distintas se os interceptos forem diferentes. Em problemas aplicados, a interseção só é relevante quando a entrada pertence aos domínios dos dois modelos."
+      ],
+      "worked": [
+        "Para f(x)=3x e g(x)=x+8, iguale 3x=x+8. Subtraindo x, obtenha 2x=8 e x=4. Ambas as funções fornecem 12, portanto o ponto é (4,12). Em dois planos de serviço, A(n)=20+2n e B(n)=8+4n, os preços são iguais quando 20+2n=8+4n, ou seja, n=6. Para n=3, A custa 26 e B custa 20; para n=10, A custa 40 e B custa 48. O ponto de equilíbrio permite determinar qual alternativa é mais econômica de cada lado do limite, considerando quantidades admissíveis e eventuais condições adicionais."
+      ]
     }
   },
   "Função quadrática": {
