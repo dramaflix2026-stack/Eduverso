@@ -198,6 +198,30 @@ async function main(){
    assert.equal(tested.document.sections.filter(s=>s.kind==="answer").length,format==="com-atividades"?limit:0);
   }
  }
+ // Verify all new Geography editorial sources, including Biomas, which has a separate curated PDF route.
+ const {geographyEditorial}=require("../app/booklet-geography-editorial.ts");
+ for(const topic of ["Introdução à Geografia","Geologia e Relevo","Hidrografia","Biomas e Vegetação","População e Demografia","Urbanização","Geografia do Brasil"]){
+  const lessons=getLessons("Geografia",topic).map(l=>({...l,body:l.explain}));
+  assert.equal(lessons.length,10,topic+": quantidade inesperada de capítulos");
+  for(const lesson of lessons){
+   const chapter=geographyEditorial[topic]?.[lesson.title];
+   assert.ok(chapter,topic+": capítulo editorial ausente: "+lesson.title);
+   const words=[...new Set([...chapter.theory,...chapter.worked,...chapter.warnings,...chapter.check].map(p=>p.trim().replace(/\s+/g," ")))].join(" ").split(/\s+/u).filter(Boolean).length;
+   assert.ok(words>=200,topic+": densidade insuficiente em "+lesson.title);
+   assert.ok(chapter.theory.length>=2&&chapter.worked.length>=2,topic+": aprofundamento incompleto em "+lesson.title);
+  }
+  // The legacy Biomas route has its own existing curated-PDF tests and does not yet use these titles.
+  if(topic==="Biomas e Vegetação")continue;
+  for(const limit of [5,10])for(const format of ["teoria","com-atividades"]){
+   const tested=createOfflineBooklet({subject:"Geografia",topic,limit,lessons,format});
+   assert.ok(tested.document,topic+": "+tested.reason+" "+tested.missing.join(", "));
+   assert.equal(tested.reviewed,limit);
+   const chapters=tested.document.sections.filter(s=>s.kind==="chapter"&&/^\d{2}\s{2}/.test(s.heading));
+   assert.deepEqual(chapters.map(s=>s.heading.replace(/^\d{2}\s{2}/,"")),lessons.slice(0,limit).map(l=>l.title));
+   assert.equal(tested.document.sections.filter(s=>s.kind==="question").length,format==="com-atividades"?limit:0);
+   assert.equal(tested.document.sections.filter(s=>s.kind==="answer").length,format==="com-atividades"?limit:0);
+  }
+ }
  await validatePdf();
  await validateMechanicsPdf();
  console.log("TODOS OS TESTES DE APOSTILAS OFFLINE PASSARAM");
