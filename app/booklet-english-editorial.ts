@@ -348,10 +348,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
   "Tempos Verbais": {
     "Simple present afirmativo": {
       "theory": [
-        "Simple present expressa hábitos, estados e fatos gerais, entre outros usos. Com he, she e it, verbos lexicais normalmente recebem -s ou variantes como -es e -ies."
+        "Simple present expressa hábitos, estados e fatos gerais, entre outros usos. Com he, she e it, verbos lexicais normalmente recebem -s ou variantes como -es e -ies.",
+        "O presente simples descreve situações consideradas habituais, estáveis ou gerais. Expressões como every day, on Mondays, usually e often ajudam a identificar rotinas, mas não são obrigatórias. A terceira pessoa singular recebe concordância: work torna-se works, watch torna-se watches e study torna-se studies. Quando o verbo termina em vogal seguida de y, acrescenta-se apenas s, como plays. Have apresenta a forma irregular has. O auxiliar be tem sua própria flexão."
       ],
       "worked": [
-        "I study English. She studies English. He goes to school."
+        "I study English. She studies English. He goes to school.",
+        "Compare I work at a library (Trabalho numa biblioteca) e My sister works at a hospital (Minha irmã trabalha num hospital). Em The shop opens at nine, o presente descreve um horário habitual; em Water freezes at zero degrees Celsius under ordinary atmospheric pressure, descreve uma relação geral sob condições especificadas. Observe que o presente simples não significa necessariamente que uma ação está acontecendo no instante da fala. Em textos sobre profissões, hábitos e funcionamento de instituições, procure as formas verbais e identifique o sujeito de cada oração. Pratique: Tom studies English on Tuesdays, but his friends study on Fridays. A diferença entre studies e study decorre da concordância, não da quantidade de dias. Reescreva a frase com Tom and Ana como sujeito: Tom and Ana study English on Tuesdays. Confira a alteração do verbo."
       ],
       "warnings": [
         "Não use -s com I, you, we ou they em verbos regulares do presente."
@@ -362,10 +364,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Simple present negativo": {
       "theory": [
-        "Negativas com verbos lexicais usam do not ou does not seguido da forma base. Na terceira pessoa singular, a marca de concordância fica no auxiliar does."
+        "Negativas com verbos lexicais usam do not ou does not seguido da forma base. Na terceira pessoa singular, a marca de concordância fica no auxiliar does.",
+        "Na negação de verbos lexicais, use sujeito + do not ou does not + verbo base. Don't acompanha I, you, we e they; doesn't acompanha he, she e it. A forma base não recebe a marca de terceira pessoa porque does já expressa a concordância. O escopo da negação merece atenção: I don't always study at night significa que nem sempre estudo à noite, não necessariamente que nunca estudo nesse horário. Never já expressa negação e normalmente não requer don't na construção padrão."
       ],
       "worked": [
-        "They don't play tennis. She doesn't play tennis."
+        "They don't play tennis. She doesn't play tennis.",
+        "Uma estudante descreve sua rotina: I study in the morning, but I don't study on Sundays. My brother studies at night, but he doesn't study on Fridays. A primeira negativa preserva study; na segunda, studies volta à base study depois de doesn't. Compare com My brother isn't tired, em que be forma a negativa diretamente, sem do. Para transformar She has a car em negativa, use She doesn't have a car. A forma has retorna a have. Em uma questão de interpretação, She doesn't work on weekends informa ausência de trabalho nos fins de semana, não ausência de emprego. Reconstrua as afirmativas de They don't live here e He doesn't like tea: They live here e He likes tea. O exercício distingue concordância, forma verbal e sentido da negação."
       ],
       "warnings": [
         "Não use doesn't plays: o verbo principal permanece na forma base."
@@ -376,10 +380,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Present continuous": {
       "theory": [
-        "Present continuous usa am/is/are + verbo em -ing para ações em andamento, situações temporárias e certos planos futuros. Verbos de estado frequentemente preferem formas simples, conforme sentido."
+        "Present continuous usa am/is/are + verbo em -ing para ações em andamento, situações temporárias e certos planos futuros. Verbos de estado frequentemente preferem formas simples, conforme sentido.",
+        "A estrutura sujeito + am/is/are + verbo em ing apresenta uma atividade em andamento em torno de um momento de referência. Pode indicar mudanças em curso, situações temporárias e compromissos futuros já combinados. A ortografia da forma ing exige atenção: make torna-se making, run torna-se running e lie torna-se lying. Verbos que descrevem estados, como know e believe, geralmente empregam a forma simples nesse sentido, embora alguns verbos alternem entre usos dinâmicos e estativos."
       ],
       "worked": [
-        "She is studying now. We are staying with friends this week."
+        "She is studying now. We are staying with friends this week.",
+        "Compare I work in São Paulo (Trabalho em São Paulo) e I'm working from home this week (Estou trabalhando de casa nesta semana). A primeira frase descreve uma situação habitual; a segunda, uma circunstância temporária. Em Are you studying now?, a inversão entre are e you forma a pergunta; a resposta breve Yes, I am repete o auxiliar. Em She's meeting her teacher tomorrow, o marcador tomorrow situa um compromisso no futuro. Para interpretar textos, não traduza toda forma ing isoladamente como gerúndio português: observe a presença do auxiliar e o contexto. Complete um diálogo: What are the students doing? They're preparing a presentation. Are they writing the introduction? No, they aren't; they're checking the results. As respostas identificam ações em curso e demonstram como manter a concordância do auxiliar com sujeitos plurais."
       ],
       "warnings": [
         "Não omita o auxiliar: She studying é inadequado na oração padrão."
@@ -390,10 +396,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Simple past regular": {
       "theory": [
-        "O passado de verbos regulares é formado geralmente por -ed, com adaptações ortográficas. Expressa eventos ou estados situados em um período passado."
+        "O passado de verbos regulares é formado geralmente por -ed, com adaptações ortográficas. Expressa eventos ou estados situados em um período passado.",
+        "O passado simples situa acontecimentos ou estados em um tempo anterior, frequentemente delimitado por yesterday, last week, in 2020 ou two days ago. Na afirmativa, os verbos regulares normalmente recebem ed. Verbos terminados em e recebem d, como lived; consonante seguida de y geralmente muda para ied, como carried. Em certas terminações com consoante final precedida por vogal breve tônica, ocorre duplicação, como stopped. A pronúncia de ed depende do fonema final da base."
       ],
       "worked": [
-        "Walk → walked; study → studied; stop → stopped. I studied yesterday."
+        "Walk → walked; study → studied; stop → stopped. I studied yesterday.",
+        "Leia Last Saturday, Paula visited a museum, walked through the park and watched a film. A sequência apresenta três acontecimentos concluídos no sábado passado. Para negar o último, use Paula didn't watch a film; para perguntar, Did Paula watch a film? A marca temporal passa para did, de modo que watched retorna a watch. Observe que perguntas com be seguem outra construção: Was the museum open? Compare também I studied for two hours yesterday, ação situada no passado, e I study for two hours every day, hábito. Pratique narrar três atividades anteriores com cleaned, prepared e arrived. Em seguida, formule uma pergunta sobre uma delas e uma negativa. O objetivo é distinguir a referência temporal da flexão e evitar aplicar ed duas vezes na mesma construção."
       ],
       "warnings": [
         "Em perguntas com did, use a forma base, não o passado marcado."
@@ -404,10 +412,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Simple past irregular": {
       "theory": [
-        "Verbos irregulares apresentam formas de passado que não seguem a regra geral de -ed. Afirmativas usam a forma irregular; negativas e perguntas com did usam a base."
+        "Verbos irregulares apresentam formas de passado que não seguem a regra geral de -ed. Afirmativas usam a forma irregular; negativas e perguntas com did usam a base.",
+        "Verbos irregulares possuem formas próprias de passado, aprendidas com uso e contexto. Go passa a went, eat a ate, buy a bought e take a took. Alguns mantêm a forma escrita, como put; read mantém a escrita, mas altera a pronúncia. O particípio passado não é necessariamente igual ao passado simples: go, went, gone e see, saw, seen ilustram essa diferença. Organizar verbos por padrões pode auxiliar a memorização, mas não substitui a prática."
       ],
       "worked": [
-        "Go → went; buy → bought; see → saw. Did you go? — Yes, I went."
+        "Go → went; buy → bought; see → saw. Did you go? — Yes, I went.",
+        "Em uma narrativa, Yesterday, I took the bus, bought a ticket and saw an old friend significa que ontem peguei o ônibus, comprei um bilhete e vi um antigo amigo. Transforme saw em negativa: I didn't see an old friend. A pergunta Did you take the bus? também utiliza a forma base take. Compare I saw the film yesterday e I have seen the film before: saw é passado simples, seen é particípio. Em uma atividade de leitura, sublinhe os verbos em She went to the market, found a book and brought it home. Identifique as bases go, find e bring. Escreva depois She didn't find a book e Did she bring it home? A compreensão das três formas evita construções como did went ou have saw e permite reconhecer acontecimentos mesmo quando a grafia do verbo muda bastante."
       ],
       "warnings": [
         "Não diga did you went ou goed no inglês padrão."
@@ -418,10 +428,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Past continuous": {
       "theory": [
-        "Past continuous usa was/were + -ing para ações em desenvolvimento em determinado momento passado. Pode fornecer contexto para um evento em simple past."
+        "Past continuous usa was/were + -ing para ações em desenvolvimento em determinado momento passado. Pode fornecer contexto para um evento em simple past.",
+        "A forma was ou were + verbo em ing descreve uma ação em desenvolvimento em um momento passado. Was acompanha I, he, she e it; were acompanha you, we e they. O tempo verbal pode criar um cenário para outro acontecimento, mostrar duas atividades simultâneas ou destacar que uma ação ainda estava em curso no ponto de referência. A escolha entre past continuous e simple past depende de como o falante apresenta o acontecimento, não apenas de sua duração objetiva."
       ],
       "worked": [
-        "I was cooking when the phone rang. They were studying at eight."
+        "I was cooking when the phone rang. They were studying at eight.",
+        "Em At eight yesterday, I was cooking dinner (Ontem às oito, eu estava preparando o jantar), não se informa necessariamente quando a atividade começou ou terminou. Em I was cooking when the phone rang, a ação em andamento fornece o contexto para o toque do telefone. Em While Ana was reading, Leo was studying, ambas as atividades são apresentadas como simultâneas. Transforme They were waiting outside em Were they waiting outside? e They weren't waiting outside. Em uma narrativa, The lights went out while we were watching a film, a expressão while introduz a situação de fundo. O apagão é apresentado como evento pontual por went out. Pratique escrever uma frase com when e outra com while; verifique se a forma verbal corresponde à relação temporal pretendida. Não associe cada conjunção a um único tempo verbal obrigatório."
       ],
       "warnings": [
         "Não suponha que toda ação longa exige past continuous; depende da perspectiva temporal."
@@ -432,10 +444,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Future with will": {
       "theory": [
-        "Will + forma base pode expressar decisões imediatas, promessas, previsões e outros sentidos futuros. A negativa é will not ou won't."
+        "Will + forma base pode expressar decisões imediatas, promessas, previsões e outros sentidos futuros. A negativa é will not ou won't.",
+        "Will funciona como auxiliar modal, seguido da forma base do verbo. A estrutura é invariável entre pessoas: I will go, she will go, they will go. A contração afirmativa 'll e a negativa won't são frequentes. Will pode expressar previsão, disposição, promessa e decisões tomadas durante uma interação. O contexto determina a interpretação; não existe uma separação absoluta entre will e todas as demais construções de futuro."
       ],
       "worked": [
-        "I'll help you. I think it will rain tomorrow. Will you call me?"
+        "I'll help you. I think it will rain tomorrow. Will you call me?",
+        "Imagine o diálogo The phone is ringing. — I'll answer it. A decisão de atender é apresentada no momento da fala. Em I think it will rain tomorrow, o falante faz uma previsão. Em Don't worry, I'll send the document today, a frase pode funcionar como compromisso. Transforme She will call you em Will she call you? e She won't call you. Não use does para formar essas perguntas. Compare If it rains, we'll stay home: a oração condicional com if usa rains, enquanto a principal contém will. A frase significa Se chover, ficaremos em casa. Em uma atividade, escreva uma oferta, uma previsão e uma promessa usando will e traduza cada uma. Identifique qual contexto sustenta a leitura pretendida. Evite interpretar toda ocorrência de will como indicação de certeza absoluta; uma previsão pode ser apresentada com I think, probably ou outros marcadores de incerteza."
       ],
       "warnings": [
         "Não acrescente to ou -s após will."
@@ -446,10 +460,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Going to": {
       "theory": [
-        "Be going to + forma base expressa frequentemente intenções anteriores e previsões apoiadas em evidência presente. O verbo be concorda com o sujeito."
+        "Be going to + forma base expressa frequentemente intenções anteriores e previsões apoiadas em evidência presente. O verbo be concorda com o sujeito.",
+        "A estrutura be going to seguida de verbo base apresenta uma intenção ou previsão futura em muitos contextos. O auxiliar be recebe concordância e forma perguntas por inversão: Are they going to travel? Diferencie essa construção de go com complemento de destino, como I'm going to school, que pode descrever deslocamento. Quando going to é seguido por verbo base, normalmente integra a construção prospectiva, como I'm going to study."
       ],
       "worked": [
-        "I'm going to study tonight. Look at those clouds: it's going to rain."
+        "I'm going to study tonight. Look at those clouds: it's going to rain.",
+        "Compare We bought the tickets yesterday. We're going to travel next month (Compramos as passagens ontem; vamos viajar no próximo mês). A intenção já está estabelecida. Em Look at those clouds. It's going to rain, o falante relaciona a previsão a evidências presentes. Will também pode ocorrer em previsões; não trate a distinção como regra rígida. Em um diálogo: What are you going to do after class? — I'm going to visit my grandmother. — Are you going to take the bus? — No, I'm not. I'm going to walk. A pergunta solicita um plano, e a resposta negativa corrige o meio de transporte. Transforme He is going to buy a book em He isn't going to buy a book e Is he going to buy a book? Ao escrever sobre planos, acrescente expressões de tempo para tornar a referência clara. Não omita is ou are antes de going."
       ],
       "warnings": [
         "Não omita am/is/are; e não confunda going to + verbo com deslocamento para um lugar."
@@ -460,10 +476,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Present perfect": {
       "theory": [
-        "Present perfect usa have/has + particípio passado para relacionar acontecimentos ou estados passados ao presente. Pode indicar experiência, resultado ou continuidade até agora."
+        "Present perfect usa have/has + particípio passado para relacionar acontecimentos ou estados passados ao presente. Pode indicar experiência, resultado ou continuidade até agora.",
+        "Have ou has seguido do particípio passado relaciona um acontecimento ou estado a um ponto de referência presente. A construção pode apresentar experiências sem indicar exatamente quando ocorreram, resultados atuais ou situações iniciadas antes e ainda relevantes. Ever, never, already, yet, just, for e since aparecem frequentemente, mas a escolha depende do sentido. For indica duração e since indica um ponto inicial quando usados com referência temporal."
       ],
       "worked": [
-        "I've lost my keys (resultado atual). She has lived here since 2020 (continuidade, conforme contexto)."
+        "I've lost my keys (resultado atual). She has lived here since 2020 (continuidade, conforme contexto).",
+        "Compare I visited London in 2019 e I have visited London twice. A primeira frase delimita um período passado; a segunda apresenta uma experiência acumulada até o presente, sem informar datas específicas. Em She has lived here for five years, o contexto usual indica que ela ainda mora aqui. Em She lived here for five years, o período é apresentado como passado. Em Have you finished the report yet?, a pergunta solicita informação sobre a conclusão até agora; Yes, I have ou No, I haven't são respostas breves. Pratique com They have known each other since 2020, identificando have, known e since. Known é o particípio de know. Evite I have went; utilize I have gone. Observe que variedades do inglês podem preferir simple past em certos contextos nos quais outras usam present perfect, especialmente com just e already."
       ],
       "warnings": [
         "Evite combinar present perfect com yesterday quando indica momento passado encerrado; use simple past."
@@ -474,10 +492,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Past perfect": {
       "theory": [
-        "Past perfect usa had + particípio para situar um evento antes de outro ponto de referência no passado. Não é obrigatório quando a sequência já está clara."
+        "Past perfect usa had + particípio para situar um evento antes de outro ponto de referência no passado. Não é obrigatório quando a sequência já está clara.",
+        "O past perfect estabelece anterioridade em relação a um momento passado. A construção had + particípio é invariável entre pessoas, com negativa hadn't e pergunta formada pela inversão de had e sujeito. O ponto de referência pode ser outro evento expresso no texto ou uma circunstância já conhecida. O tempo não indica simplesmente um passado muito distante; sua função principal é organizar relações temporais no passado."
       ],
       "worked": [
-        "When we arrived, the train had left. A partida ocorreu antes da chegada."
+        "When we arrived, the train had left. A partida ocorreu antes da chegada.",
+        "Em When I arrived, the train had left, a partida do trem ocorreu antes da chegada. A tradução natural é Quando cheguei, o trem já havia partido. Compare When I arrived, the train left, que pode indicar acontecimentos próximos ou uma sequência diferente. Em She had finished the report before the meeting started, a conclusão do relatório precede a reunião. Before já explicita a ordem, e em muitos contextos o simple past também seria aceitável. Para reconstruir uma narrativa, leia The shop was closed because the owner had gone home. Was descreve a condição observada; had gone explica um evento anterior. Transforme They had booked the room em Had they booked the room? e They hadn't booked the room. Desenhe uma linha temporal com três pontos: reserva, chegada e momento atual. Identifique qual acontecimento precede a referência passada. Esse procedimento facilita compreender narrativas sem escolher o past perfect apenas pela distância cronológica."
       ],
       "warnings": [
         "Não use past perfect apenas por o evento ser distante no tempo."
@@ -490,10 +510,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
   "Verbos Modais": {
     "Can habilidade": {
       "theory": [
-        "Can + forma base expressa habilidade, capacidade ou possibilidade, entre outros usos. Não recebe -s na terceira pessoa nem exige do em perguntas."
+        "Can + forma base expressa habilidade, capacidade ou possibilidade, entre outros usos. Não recebe -s na terceira pessoa nem exige do em perguntas.",
+        "Can é um auxiliar modal que não varia conforme o sujeito. A estrutura afirmativa é sujeito + can + verbo base; a negativa utiliza cannot ou can't; a pergunta começa com can antes do sujeito. O modal pode indicar capacidade, possibilidade geral ou permissão conforme contexto. Para expressar capacidade futura ou usar uma forma que dependa de infinitivo, estruturas como will be able to podem ser necessárias. Não existe uma forma regular caned para o passado."
       ],
       "worked": [
-        "She can swim. Can you drive? — Yes, I can."
+        "She can swim. Can you drive? — Yes, I can.",
+        "Em I can swim, a pessoa declara habilidade de nadar. Em Can you open the window?, o contexto pode indicar um pedido, e não uma investigação sobre capacidade física. Em This road can be dangerous at night, can apresenta possibilidade geral. Compare She can speak English e She speaks English: a primeira enfatiza capacidade, enquanto a segunda pode descrever uso habitual ou conhecimento. Pratique um diálogo: Can your brother drive? — Yes, he can, but he can't drive at night very well. — Can he take us to the station? A última pergunta pode funcionar como solicitação. Transforme He can repair the computer em negativa e interrogativa: He can't repair the computer; Can he repair the computer? Observe que repair permanece na base e não se usa does. A função comunicativa depende da situação, mesmo quando a estrutura permanece idêntica."
       ],
       "warnings": [
         "Não use can to swim ou she cans swim."
@@ -504,10 +526,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Could habilidade passada": {
       "theory": [
-        "Could expressa frequentemente habilidade geral no passado, além de possibilidade e polidez. Para uma realização específica bem-sucedida, was/were able to ou managed to costuma ser mais adequado."
+        "Could expressa frequentemente habilidade geral no passado, além de possibilidade e polidez. Para uma realização específica bem-sucedida, was/were able to ou managed to costuma ser mais adequado.",
+        "Could pode indicar capacidade geral em um período anterior, como uma habilidade desenvolvida na infância. A forma não varia com pessoa e é seguida do verbo base. Em relatos de uma realização específica bem-sucedida, managed to e was/were able to são frequentemente mais naturais do que could. Já couldn't pode descrever incapacidade geral ou impossibilidade em uma ocasião determinada. Essa distinção não é absoluta para todos os verbos e contextos."
       ],
       "worked": [
-        "At six, she could read. Yesterday, she managed to solve the problem."
+        "At six, she could read. Yesterday, she managed to solve the problem.",
+        "Compare When I was six, I could ride a bicycle (Quando tinha seis anos, sabia andar de bicicleta) e Yesterday, I managed to repair my bicycle (Ontem consegui consertar minha bicicleta). A primeira descreve uma habilidade geral; a segunda apresenta uma realização particular. Em I couldn't open the door yesterday, a negativa indica que a ação não foi possível naquela ocasião. Could também pode introduzir um pedido cortês no presente: Could you help me? Portanto, a palavra não indica necessariamente passado. Analise o diálogo Could you read when you were five? — Yes, I could, but I couldn't write very well. As expressões when you were five e very well esclarecem a referência e o grau de habilidade. Escreva uma frase sobre uma capacidade antiga e outra sobre uma tarefa concluída ontem. Utilize could na primeira e managed to ou was able to na segunda, justificando a escolha."
       ],
       "warnings": [
         "Could não indica exclusivamente passado; o contexto determina o sentido."
@@ -518,10 +542,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Should conselho": {
       "theory": [
-        "Should + forma base expressa conselho, expectativa ou obrigação moderada conforme contexto. A negativa shouldn't pode indicar recomendação contrária."
+        "Should + forma base expressa conselho, expectativa ou obrigação moderada conforme contexto. A negativa shouldn't pode indicar recomendação contrária.",
+        "Should introduz recomendações, expectativas e avaliações de conduta, dependendo do contexto. É seguido pela forma base e não recebe flexão de terceira pessoa. Shouldn't expressa recomendação contrária ou expectativa negativa. Em perguntas, a inversão forma Should I...? e Should we...?, frequentemente usadas para solicitar orientação. A força de uma recomendação depende também da situação e das relações entre interlocutores."
       ],
       "worked": [
-        "You should rest. You shouldn't skip meals. The bus should arrive soon expressa expectativa."
+        "You should rest. You shouldn't skip meals. The bus should arrive soon expressa expectativa.",
+        "Em You should review your notes before the test, a frase recomenda revisar as anotações antes da prova. Em The train should arrive at six, should expressa expectativa de chegada, não um conselho dirigido ao trem. Compare You must submit the form today e You should submit it early: a primeira pode expressar uma exigência; a segunda, uma recomendação. Em um diálogo: I'm having trouble organizing my study time. — You should make a weekly plan. — Should I study every subject every day? — You don't necessarily have to. As respostas distinguem conselho e obrigação. Transforme She should check the address em She shouldn't check the address e Should she check the address?, observando que a mudança de polaridade altera a recomendação. Escreva dois conselhos adequados para um colega que perdeu uma aula, usando should e shouldn't. Não utilize o modal como se todas as recomendações fossem ordens ou garantias de resultado."
       ],
       "warnings": [
         "Should não equivale sempre a uma obrigação legal ou absoluta."
@@ -532,10 +558,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Must obrigação": {
       "theory": [
-        "Must + forma base pode expressar obrigação forte, necessidade ou dedução lógica. Para obrigação passada, normalmente usa-se had to."
+        "Must + forma base pode expressar obrigação forte, necessidade ou dedução lógica. Para obrigação passada, normalmente usa-se had to.",
+        "Must é um modal seguido de verbo base e expressa frequentemente exigência forte ou necessidade. Pode indicar uma regra, uma obrigação considerada relevante pelo falante ou uma conclusão inferida a partir de evidências. Para indicar obrigação em um período passado, had to é normalmente utilizado; para certas referências futuras, will have to pode ser mais adequado. Mustn't não corresponde à simples ausência de obrigação."
       ],
       "worked": [
-        "You must wear a helmet. She must be tired pode indicar dedução, não ordem."
+        "You must wear a helmet. She must be tired pode indicar dedução, não ordem.",
+        "Em Students must show their ID at the entrance, a apresentação do documento é tratada como requisito. Em You must be tired after that long trip, o modal pode expressar dedução: o falante conclui que a pessoa provavelmente está cansada. Compare Yesterday we had to show our IDs, referência a uma exigência passada. Em um aviso fictício de biblioteca: Visitors must return books by the due date. They mustn't damage the materials. They don't have to bring their own reading devices. A primeira frase estabelece obrigação; a segunda, proibição; a terceira, ausência de necessidade. Para perguntar sobre a regra, Must visitors return the books today? é possível, embora Do visitors have to return them today? seja frequente na conversação. Ao interpretar avisos, identifique quem está sujeito à exigência, qual ação é requerida e em que circunstância. Não atribua automaticamente caráter legal a toda recomendação formulada com must."
       ],
       "warnings": [
         "Mustn't expressa proibição, não ausência de necessidade."
@@ -546,10 +574,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Have to obrigação": {
       "theory": [
-        "Have to + forma base expressa necessidade ou obrigação e flexiona em pessoa e tempo: has to, had to, will have to. Perguntas no presente usam do/does."
+        "Have to + forma base expressa necessidade ou obrigação e flexiona em pessoa e tempo: has to, had to, will have to. Perguntas no presente usam do/does.",
+        "Have to é uma construção de necessidade que pode variar conforme sujeito e tempo. No presente, I have to e she has to exemplificam concordância. Perguntas e negativas com verbos lexicais empregam do ou does: Does she have to work? No passado, had to indica obrigação anterior, e did aparece em perguntas e negativas. Para o futuro, will have to pode expressar uma exigência posterior. A relação entre have to e must depende do contexto e não se reduz sempre à origem externa ou interna da obrigação."
       ],
       "worked": [
-        "She has to work. Do we have to leave? We had to wait yesterday."
+        "She has to work. Do we have to leave? We had to wait yesterday.",
+        "Considere um estudante que explica I have to submit my assignment by Friday (Preciso entregar meu trabalho até sexta-feira). A colega pergunta Does your partner have to submit it too? A resposta é Yes, he does. Em Yesterday, we had to attend a meeting, a necessidade ocorreu no passado. Transforme em Did we have to attend a meeting? e We didn't have to attend a meeting. A negativa indica que não havia obrigação, não que a participação era proibida. Compare ainda We'll have to check the schedule tomorrow, que situa a necessidade no futuro. Faça uma tabela mental com I have to, he has to, we had to e they will have to. Em cada caso, acrescente a mesma ação check the document para observar como a estrutura se altera enquanto o verbo principal continua na forma base."
       ],
       "warnings": [
         "Don't have to significa que algo não é necessário, não que é proibido."
@@ -560,10 +590,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "May possibilidade": {
       "theory": [
-        "May + forma base expressa possibilidade e, em certos registros, permissão. Não indica certeza nem possui uma porcentagem fixa de probabilidade."
+        "May + forma base expressa possibilidade e, em certos registros, permissão. Não indica certeza nem possui uma porcentagem fixa de probabilidade.",
+        "May expressa possibilidade quando o falante apresenta uma situação como incerta. Também pode indicar permissão, especialmente em registros mais formais. A interpretação depende do sujeito, do verbo e da situação comunicativa. Em May I come in?, o interlocutor solicita permissão; em It may rain later, o falante apresenta uma possibilidade. Não se deve atribuir ao modal uma probabilidade numérica universal."
       ],
       "worked": [
-        "It may rain later. May I come in? é um pedido de permissão formal."
+        "It may rain later. May I come in? é um pedido de permissão formal.",
+        "A construção may not pode indicar possibilidade de que algo não aconteça ou, em certos contextos, ausência de permissão. Em She may not attend the meeting, é plausível interpretar que talvez ela não compareça. Em Visitors may not enter this room, um aviso pode indicar que visitantes não têm autorização. Compare The package may arrive tomorrow e The package will arrive tomorrow: a primeira deixa explícita a incerteza, enquanto a segunda apresenta uma previsão ou compromisso de maneira diferente. Em um diálogo fictício: May I use this computer? — Yes, you may, but the connection may be slow. O primeiro may refere-se a permissão; o segundo, a possibilidade. Traduza as duas ocorrências de modo adequado e explique a diferença. Formule agora uma previsão incerta sobre o clima e uma solicitação formal de permissão. O verbo que segue may permanece na base, sem to e sem marca de terceira pessoa."
       ],
       "warnings": [
         "May não é sempre mais provável que might em termos quantificáveis."
@@ -574,10 +606,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Might possibilidade": {
       "theory": [
-        "Might sinaliza possibilidade, hipótese ou cautela. Pode ocorrer em contextos presentes, futuros ou em discurso relatado, sem equivaler necessariamente a passado cronológico."
+        "Might sinaliza possibilidade, hipótese ou cautela. Pode ocorrer em contextos presentes, futuros ou em discurso relatado, sem equivaler necessariamente a passado cronológico.",
+        "Might é usado para apresentar hipóteses, possibilidades e situações condicionais. Em muitos contextos, pode sugerir cautela, mas sua força não é definida por um percentual fixo e nem sempre é menor que a de may. A construção é invariável: I might go, she might go, they might go. Might not indica possibilidade de que uma situação não ocorra. Em narrativas e discurso relatado, might também pode aparecer associado a uma referência anterior."
       ],
       "worked": [
-        "I might go to the party. He said it might rain."
+        "I might go to the party. He said it might rain.",
+        "Compare We might visit the museum tomorrow (Talvez visitemos o museu amanhã) e We are going to visit the museum tomorrow (Vamos visitar o museu amanhã). A primeira expressa uma possibilidade; a segunda apresenta um plano ou intenção. Em If the weather improves, we might go hiking, a realização depende de uma condição. No discurso relatado, She said she might arrive late apresenta uma possibilidade mencionada anteriormente, sem garantir que ela chegou atrasada. Em um texto informativo, The new service might reduce waiting times indica um efeito possível, não um resultado comprovado. Pratique transformar The team will win em The team might win e explique a mudança de compromisso com a previsão. Depois, escreva uma frase negativa com might not. Ao interpretar alternativas, desconfie de respostas que convertem uma hipótese em certeza ou afirmam que um evento ocorreu apenas porque o texto menciona sua possibilidade."
       ],
       "warnings": [
         "Might não representa probabilidade matemática fixa."
@@ -588,10 +622,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Would polidez": {
       "theory": [
-        "Would pode suavizar pedidos e ofertas, frequentemente em Would you...? e Would you like...?. Também expressa outros sentidos condicionais e habituais."
+        "Would pode suavizar pedidos e ofertas, frequentemente em Would you...? e Would you like...?. Também expressa outros sentidos condicionais e habituais.",
+        "Would pode suavizar pedidos e ofertas, apresentar preferências ou expressar resultados condicionais. Em Would you like...? a estrutura introduz uma oferta; Would you mind + verbo em ing? é uma forma de solicitar colaboração. Would like é seguido de substantivo ou infinitivo com to, como I'd like a coffee e I'd like to ask a question. O auxiliar would, quando seguido diretamente de outro verbo, utiliza sua forma base."
       ],
       "worked": [
-        "Would you open the window, please? Would you like some tea?"
+        "Would you open the window, please? Would you like some tea?",
+        "Em um café, Would you like some tea? significa Gostaria de chá? A resposta Yes, please aceita a oferta; No, thank you recusa de forma cordial. Em Would you mind closing the window?, a pergunta literalmente consulta se a pessoa se importaria em fechar a janela. Uma resposta como Not at all pode indicar concordância, enquanto Sure, I'll close it evita ambiguidade. Compare I want a coffee com I'd like a coffee: ambas comunicam desejo, mas a segunda costuma ser mais adequada a um pedido cortês. Em If I had more time, I would read more, would participa de uma construção condicional, não necessariamente de polidez. Escreva um pedido em contexto profissional com Would you be able to send the file today? e uma oferta com Would you like some help? Identifique o verbo após o modal e a finalidade de cada pergunta."
       ],
       "warnings": [
         "Não trate would como mero marcador de futuro em qualquer contexto."
@@ -602,10 +638,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Mustn't proibição": {
       "theory": [
-        "Must not ou mustn't expressa que uma ação não é permitida ou deve ser evitada. Contrasta com ausência de obrigação expressa por don't have to."
+        "Must not ou mustn't expressa que uma ação não é permitida ou deve ser evitada. Contrasta com ausência de obrigação expressa por don't have to.",
+        "Mustn't, contração de must not, estabelece uma proibição ou instrução para evitar uma ação. A estrutura é sujeito + mustn't + verbo base. Seu sentido não equivale a don't have to, que indica ausência de necessidade. A distinção é importante em avisos, regulamentos, instruções e textos sobre segurança. A força da norma depende do contexto e da autoridade que a estabelece."
       ],
       "worked": [
-        "You mustn't smoke here significa que fumar é proibido."
+        "You mustn't smoke here significa que fumar é proibido.",
+        "Imagine um aviso de uma exposição: Visitors mustn't touch the paintings. They don't have to buy a guidebook. A primeira frase proíbe tocar nas obras; a segunda informa que comprar um guia é opcional. Substituir mustn't por don't have to na primeira mudaria o significado: tocar deixaria de ser proibido e passaria a ser apenas não obrigatório. Em You mustn't share your password, a instrução orienta a não compartilhar a senha. Em perguntas de interpretação, procure o comportamento proibido e a pessoa a quem se aplica. Pratique traduzir Students mustn't use phones during the test como Os estudantes não podem usar celulares durante a prova, sem confundir com não precisam usar. Depois formule um aviso fictício com duas regras, uma obrigação e uma proibição: Visitors must sign in; they mustn't enter restricted rooms. Explique como a negativa altera a modalidade e não apenas o tempo verbal."
       ],
       "warnings": [
         "Não confunda mustn't com não precisar."
@@ -616,10 +654,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Don't have to": {
       "theory": [
-        "Don't have to e doesn't have to expressam ausência de obrigação; a ação continua possível se não houver outra restrição. No passado usa-se didn't have to."
+        "Don't have to e doesn't have to expressam ausência de obrigação; a ação continua possível se não houver outra restrição. No passado usa-se didn't have to.",
+        "A construção don't have to indica que uma ação não é exigida. Com terceira pessoa singular, use doesn't have to; no passado, didn't have to. A ação pode ser realizada voluntariamente se nenhuma outra condição a impedir. A estrutura é diferente de mustn't, que apresenta proibição, e de shouldn't, que geralmente expressa conselho contrário. O verbo após have to permanece na forma base."
       ],
       "worked": [
-        "You don't have to come early: chegar cedo é opcional."
+        "You don't have to come early: chegar cedo é opcional.",
+        "Em You don't have to print the ticket; you can show it on your phone, imprimir não é necessário, pois existe uma alternativa. Em You mustn't print confidential documents here, a impressão é proibida naquele local. Compare He doesn't have to work tomorrow, que não afirma necessariamente que ele não trabalhará, apenas que não existe essa obrigação. Em Yesterday, I didn't have to pay for the bus, a frase informa ausência de necessidade de pagamento naquele evento; não estabelece sozinha se houve pagamento voluntário. Pratique o diálogo Do we have to bring our own notebooks? — No, you don't have to. The school provides them. A resposta esclarece a regra sem proibir o uso de cadernos próprios. Transforme They have to attend the meeting em They don't have to attend the meeting e explique a diferença entre obrigação e opção. Em textos de instrução, observe se a alternativa descreve uma escolha permitida ou uma ação vedada."
       ],
       "warnings": [
         "Não interprete a frase como uma proibição de chegar cedo."
