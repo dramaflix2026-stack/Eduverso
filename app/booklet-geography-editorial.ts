@@ -652,10 +652,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
   "População e Demografia": {
     "População absoluta": {
       "theory": [
-        "População absoluta é o total de habitantes de uma área em uma data de referência. Censos, registros e estimativas possuem métodos e margens de incerteza diferentes."
+        "População absoluta é o total de habitantes de uma área em uma data de referência. Censos, registros e estimativas possuem métodos e margens de incerteza diferentes.",
+        "População absoluta mede o número total de habitantes residentes em determinado território, conforme critérios e data de referência. Um censo busca enumerar a população; estimativas intercensitárias utilizam informações disponíveis e modelos para atualizar valores; projeções descrevem trajetórias futuras sob hipóteses. Essas medidas não são intercambiáveis. Mudanças de limites territoriais, subenumeração e diferenças metodológicas podem afetar comparações. Um território muito populoso não é necessariamente densamente povoado, pois a área também importa."
       ],
       "worked": [
-        "Dois municípios com 200 mil habitantes têm igual população absoluta, mesmo com áreas territoriais distintas."
+        "Dois municípios com 200 mil habitantes têm igual população absoluta, mesmo com áreas territoriais distintas.",
+        "Considere dois municípios fictícios. A possui 150 mil habitantes em 300 km² e B possui 200 mil habitantes em 2.000 km². B tem maior população absoluta, mas A apresenta densidade de 500 habitantes por km², contra 100 de B. Para dimensionar determinado serviço, o número absoluto pode indicar demanda potencial, enquanto a distribuição espacial ajuda a avaliar distâncias e acessibilidade. Se o município A incorporar uma localidade vizinha, sua população poderá aumentar por alteração de limites, sem que tenha ocorrido aumento equivalente de nascimentos ou imigração. Compare sempre dados referentes à mesma delimitação e período. Um gráfico de população absoluta permite acompanhar variação do total, mas não identifica por si só quais componentes demográficos produziram a mudança."
       ],
       "warnings": [
         "Não confunda total de habitantes com densidade."
@@ -666,10 +668,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Densidade demográfica": {
       "theory": [
-        "Densidade demográfica média é a razão entre população e área, normalmente em habitantes por quilômetro quadrado. A média não revela distribuição interna."
+        "Densidade demográfica média é a razão entre população e área, normalmente em habitantes por quilômetro quadrado. A média não revela distribuição interna.",
+        "A densidade demográfica divide o número de habitantes pela área do território. A unidade mais frequente é habitantes por quilômetro quadrado. Essa média auxilia comparações, mas pode esconder concentrações em cidades, áreas protegidas pouco ocupadas ou diferenças entre bairros. A escala do cálculo modifica a interpretação: densidades municipais, estaduais e nacionais representam agregações distintas. A distribuição espacial pode ser examinada por mapas de setores censitários, localidades e manchas urbanizadas, conforme a finalidade."
       ],
       "worked": [
-        "Uma área de 250 km² com 100 mil habitantes possui densidade média de 400 hab./km²."
+        "Uma área de 250 km² com 100 mil habitantes possui densidade média de 400 hab./km².",
+        "Uma região hipotética possui 600 mil moradores em 3.000 km², resultando em densidade média de 200 habitantes por km². Metade dessa população vive em uma área de apenas 100 km², cuja densidade é 3.000 habitantes por km². Os outros 300 mil ocupam 2.900 km², com aproximadamente 103 habitantes por km². A média regional não descreve adequadamente nenhum dos dois setores. Se o objetivo for planejar redes de transporte ou atendimento, considere localização dos habitantes e dos serviços, não somente o valor agregado. Também não confunda densidade populacional com densidade de edificações: áreas com construções semelhantes podem possuir diferentes números de moradores. O exercício demonstra como o denominador territorial influencia comparações e por que população absoluta e concentração espacial precisam ser avaliadas separadamente."
       ],
       "warnings": [
         "Alta densidade não significa ocupação uniforme."
@@ -680,10 +684,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Natalidade e mortalidade": {
       "theory": [
-        "Taxas brutas de natalidade e mortalidade relacionam nascimentos e óbitos à população de referência, geralmente por mil habitantes ao ano. A estrutura etária influencia a mortalidade bruta."
+        "Taxas brutas de natalidade e mortalidade relacionam nascimentos e óbitos à população de referência, geralmente por mil habitantes ao ano. A estrutura etária influencia a mortalidade bruta.",
+        "A taxa bruta de natalidade relaciona os nascimentos ocorridos durante um período à população de referência, geralmente multiplicando a razão por mil. A taxa bruta de mortalidade utiliza os óbitos e denominador semelhante. Fecundidade não é sinônimo de natalidade: suas medidas relacionam nascimentos à população exposta à reprodução conforme definições específicas. A mortalidade bruta depende da composição etária; uma população envelhecida pode registrar taxa bruta maior mesmo com condições de sobrevivência melhores em várias idades."
       ],
       "worked": [
-        "Em 100 mil habitantes, 1.500 nascimentos correspondem aproximadamente a 15 por mil no período anual."
+        "Em 100 mil habitantes, 1.500 nascimentos correspondem aproximadamente a 15 por mil no período anual.",
+        "Uma população hipotética de 100 mil habitantes registra 1.500 nascimentos e 800 óbitos em um ano. Tomando 100 mil como população de referência, a natalidade é 15 por mil e a mortalidade, 8 por mil. A diferença é 7 por mil, equivalente a crescimento natural de 0,7% nesse modelo. Não se pode calcular mortalidade infantil dividindo simplesmente todos os óbitos pelo total de habitantes, pois esse indicador utiliza óbitos de crianças menores de um ano em relação aos nascidos vivos conforme a definição adotada. Para comparar regiões, verifique período, cobertura dos registros e estrutura etária. Uma taxa bruta maior não demonstra automaticamente pior assistência à saúde. O exercício distingue contagens absolutas, taxas e interpretações condicionadas pela composição populacional."
       ],
       "warnings": [
         "Taxa de natalidade não equivale à taxa de fecundidade por mulher."
@@ -694,10 +700,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Crescimento vegetativo": {
       "theory": [
-        "Crescimento vegetativo corresponde à diferença entre nascimentos e óbitos. Crescimento total incorpora também o saldo migratório."
+        "Crescimento vegetativo corresponde à diferença entre nascimentos e óbitos. Crescimento total incorpora também o saldo migratório.",
+        "O saldo natural de uma população corresponde ao número de nascimentos menos o número de óbitos durante um intervalo. Pode ser positivo, nulo ou negativo. A variação total também incorpora entradas e saídas migratórias, além de eventuais ajustes estatísticos ou mudanças territoriais. Quando natalidade e mortalidade usam o mesmo denominador e período, a diferença entre suas taxas expressa a taxa de crescimento natural. Percentual e taxa por mil são representações distintas da mesma razão."
       ],
       "worked": [
-        "Com 1.800 nascimentos, 900 óbitos e saldo migratório de −300, o crescimento natural é 900 e o total é 600 pessoas."
+        "Com 1.800 nascimentos, 900 óbitos e saldo migratório de −300, o crescimento natural é 900 e o total é 600 pessoas.",
+        "Uma cidade fictícia começa o ano com 50 mil moradores. Durante o período, registra 600 nascimentos, 450 óbitos, 800 entradas e 1.100 saídas por migração. O crescimento vegetativo é 600−450=150 pessoas. O saldo migratório é 800−1.100=−300. A variação total, desconsiderados outros ajustes, é −150, e a população final é 49.850. Assim, a população diminui apesar de apresentar crescimento natural positivo. Se o exercício fornecesse somente nascimentos e óbitos, seria possível calcular apenas o saldo vegetativo, não a população final completa. Para planejar escolas, saúde ou moradia, investigue também quais grupos etários participam das mudanças. O exemplo evidencia que crescimento natural e total podem apresentar sinais diferentes e que uma única taxa não descreve toda a dinâmica demográfica."
       ],
       "warnings": [
         "Saldo migratório não entra no crescimento vegetativo."
@@ -708,10 +716,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Migração": {
       "theory": [
-        "Migração envolve mudança de residência habitual, interna ou internacional, com motivações econômicas, familiares, ambientais ou políticas variadas. Fluxos e estoques migratórios são medidas diferentes."
+        "Migração envolve mudança de residência habitual, interna ou internacional, com motivações econômicas, familiares, ambientais ou políticas variadas. Fluxos e estoques migratórios são medidas diferentes.",
+        "Migração implica mudança de residência habitual conforme critérios definidos pela fonte. Deslocamento diário para trabalho ou estudo caracteriza mobilidade pendular e não necessariamente migração. Fluxo migratório contabiliza movimentos durante um período; estoque migratório descreve pessoas que atendem a uma definição de migrante em determinada data. Motivações podem combinar emprego, família, estudos, conflitos, condições ambientais e acesso a serviços. As consequências variam entre locais de origem, destino e trajetórias individuais."
       ],
       "worked": [
-        "Trabalhadores que mudam permanentemente para outra cidade constituem fluxo migratório; deslocamento pendular diário não é necessariamente migração."
+        "Trabalhadores que mudam permanentemente para outra cidade constituem fluxo migratório; deslocamento pendular diário não é necessariamente migração.",
+        "Imagine uma região rural onde jovens passam a residir em cidades para estudar, enquanto outros trabalhadores se deslocam diariamente sem mudar de residência. Os primeiros podem integrar fluxos migratórios segundo a definição adotada; os segundos representam mobilidade cotidiana. Se 400 pessoas chegam a uma cidade e 250 saem durante um ano, o saldo migratório é positivo em 150, mas o volume de movimentos é maior que o saldo. A chegada pode ampliar demanda habitacional e oferta de trabalho, dependendo das condições locais. Não é possível concluir que todo migrante se deslocou pelo mesmo motivo. Para interpretar mapas de migração, observe direção das setas, intervalo temporal e se representam fluxos absolutos, taxas ou estoques. O conceito permite analisar relações entre territórios sem reduzir trajetórias complexas a uma causa única."
       ],
       "warnings": [
         "Não reduza todas as migrações à procura de emprego."
@@ -722,10 +732,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Imigração e emigração": {
       "theory": [
-        "Imigração corresponde à entrada e emigração à saída de pessoas em relação ao território de referência. O mesmo movimento possui duas perspectivas."
+        "Imigração corresponde à entrada e emigração à saída de pessoas em relação ao território de referência. O mesmo movimento possui duas perspectivas.",
+        "Os termos dependem do território tomado como referência: quem sai é emigrante em relação à origem e imigrante em relação ao destino. Migração interna ocorre dentro do mesmo país, enquanto internacional envolve mudança entre países, conforme critérios estatísticos. Saldo migratório resulta da diferença entre entradas e saídas. Um saldo pequeno pode coexistir com fluxos elevados em ambas as direções. Nacionalidade, lugar de nascimento e residência anterior são variáveis distintas utilizadas em estudos populacionais."
       ],
       "worked": [
-        "Uma pessoa que muda do Brasil para Portugal é emigrante do Brasil e imigrante em Portugal."
+        "Uma pessoa que muda do Brasil para Portugal é emigrante do Brasil e imigrante em Portugal.",
+        "Considere dois municípios fictícios, A e B. Durante um período, 300 pessoas mudam de A para B e 180 mudam de B para A. Para A, os primeiros movimentos são emigrações e os segundos imigrações. Seu saldo referente a esses fluxos é 180−300=−120. Para B, o saldo é positivo em 120. Se houver movimentos envolvendo outros municípios, os saldos totais poderão ser diferentes. O mesmo indivíduo não deve ser contado como duas pessoas quando o objetivo é calcular o total de migrantes únicos, embora seu movimento possa aparecer nas estatísticas de origem e destino. Pratique interpretar uma matriz origem-destino, verificando se linhas indicam saídas e colunas indicam entradas. Não confunda saldo migratório com crescimento total da população, que também depende de nascimentos e óbitos."
       ],
       "warnings": [
         "Não use imigrante ou emigrante sem indicar a referência espacial."
@@ -736,10 +748,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Pirâmide etária": {
       "theory": [
-        "Pirâmides etárias representam distribuição populacional por faixas de idade e geralmente por sexo. A forma depende de fecundidade, mortalidade e migração."
+        "Pirâmides etárias representam distribuição populacional por faixas de idade e geralmente por sexo. A forma depende de fecundidade, mortalidade e migração.",
+        "Pirâmides etárias representam grupos de idade por barras horizontais, frequentemente separados por sexo conforme os dados utilizados. As barras podem expressar números absolutos ou percentuais; o denominador precisa ser verificado antes de comparar gráficos. Base ampla pode refletir maior participação de grupos jovens; topo relativamente amplo pode indicar maior participação de idades avançadas. A forma também é influenciada por migração, variações históricas de fecundidade e mortalidade. Uma irregularidade isolada exige investigação adicional."
       ],
       "worked": [
-        "Base estreita pode indicar redução recente de nascimentos; concentração adulta pode refletir coortes numerosas ou migração."
+        "Base estreita pode indicar redução recente de nascimentos; concentração adulta pode refletir coortes numerosas ou migração.",
+        "Imagine uma população fictícia de 1.000 pessoas: 250 têm menos de 15 anos, 600 têm entre 15 e 64 anos e 150 têm 65 anos ou mais. As participações são 25%, 60% e 15%. Uma pirâmide detalhada dividiria esses grupos em intervalos menores para mostrar diferenças internas. Se uma cidade universitária recebe muitos jovens adultos, determinadas barras podem se ampliar por migração, não necessariamente por aumento recente de nascimentos. Compare duas pirâmides construídas com a mesma escala e os mesmos intervalos. Identifique se a proporção de idosos mudou ou se apenas o total populacional cresceu. Para planejar serviços, a estrutura etária ajuda a estimar necessidades de educação, saúde e mobilidade, mas não determina automaticamente a situação individual dos habitantes. A leitura deve considerar a história demográfica representada."
       ],
       "warnings": [
         "A forma não permite identificar uma causa única sem dados complementares."
@@ -750,10 +764,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Transição demográfica": {
       "theory": [
-        "Transição demográfica descreve mudanças históricas de regimes de alta natalidade e mortalidade para níveis menores, com fases e ritmos diferentes entre sociedades."
+        "Transição demográfica descreve mudanças históricas de regimes de alta natalidade e mortalidade para níveis menores, com fases e ritmos diferentes entre sociedades.",
+        "O modelo da transição demográfica descreve transformações de longo prazo na natalidade e mortalidade. Em muitos contextos históricos, a mortalidade diminuiu antes da fecundidade, ampliando temporariamente o crescimento natural; posteriormente, a redução da natalidade desacelerou esse crescimento. Fases são instrumentos de interpretação, não trajetórias obrigatórias idênticas para todas as sociedades. Políticas, urbanização, educação, condições sanitárias e mudanças nas relações familiares podem influenciar os processos. Migrações modificam a população total e sua estrutura."
       ],
       "worked": [
-        "Quando mortalidade cai antes da natalidade, o crescimento natural pode aumentar temporariamente."
+        "Quando mortalidade cai antes da natalidade, o crescimento natural pode aumentar temporariamente.",
+        "Considere uma sequência hipotética de taxas anuais por mil habitantes. No período A, natalidade é 35 e mortalidade 30, produzindo saldo natural de 5 por mil. No B, natalidade permanece em 35 e mortalidade cai para 10, elevando o saldo a 25 por mil. No C, natalidade diminui para 12 e mortalidade permanece em 10, reduzindo o saldo a 2 por mil. Os valores ilustram como a diferença entre taxas modifica o crescimento. Não estabelecem datas universais nem descrevem necessariamente um país real. Uma taxa bruta de mortalidade pode voltar a aumentar com envelhecimento populacional, mesmo quando a sobrevivência em várias idades melhora. Ao interpretar gráficos, observe a sequência temporal e evite atribuir toda mudança a um único fator."
       ],
       "warnings": [
         "O modelo não é uma trajetória rígida e universal."
@@ -764,10 +780,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Bônus demográfico": {
       "theory": [
-        "Bônus demográfico é uma oportunidade associada a uma proporção relativamente elevada de pessoas em idade potencialmente ativa e menor razão de dependência. Benefícios dependem de emprego, saúde e educação."
+        "Bônus demográfico é uma oportunidade associada a uma proporção relativamente elevada de pessoas em idade potencialmente ativa e menor razão de dependência. Benefícios dependem de emprego, saúde e educação.",
+        "O bônus demográfico relaciona-se a uma estrutura etária na qual a proporção de pessoas em idade potencialmente ativa é relativamente elevada em comparação aos grupos considerados dependentes pelo indicador. A razão de dependência demográfica frequentemente utiliza grupos de 0 a 14 e 65 anos ou mais em relação à população de 15 a 64, embora existam outros recortes. Idade potencialmente ativa não significa emprego efetivo. Condições educacionais, oportunidades produtivas, participação laboral e políticas sociais influenciam o aproveitamento da oportunidade."
       ],
       "worked": [
-        "Investimento em qualificação pode aproveitar o período para elevar produtividade e renda."
+        "Investimento em qualificação pode aproveitar o período para elevar produtividade e renda.",
+        "Em uma população hipotética de 10 mil pessoas, 2 mil têm menos de 15 anos, 6.500 têm entre 15 e 64 e 1.500 têm 65 ou mais. A razão de dependência pelo recorte definido é 3.500/6.500×100, aproximadamente 53,8 pessoas dos grupos dependentes para cada cem em idade potencialmente ativa. Se a participação de adultos aumenta temporariamente, a razão pode diminuir. Entretanto, desemprego elevado ou trabalho precário podem limitar benefícios econômicos. Também existem pessoas idosas que trabalham e adultos que necessitam de apoio, por isso o indicador não mede dependência econômica individual. Compare a estrutura etária com informações de emprego, escolaridade e saúde. O bônus representa possibilidade condicionada por políticas e circunstâncias, e não garantia de crescimento econômico."
       ],
       "warnings": [
         "População em idade ativa não significa população efetivamente empregada."
@@ -778,10 +796,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Envelhecimento populacional": {
       "theory": [
-        "Envelhecimento é o aumento da participação de grupos idosos na população, associado a mudanças na fecundidade, sobrevivência e migração. Exige planejamento de saúde, previdência e acessibilidade."
+        "Envelhecimento é o aumento da participação de grupos idosos na população, associado a mudanças na fecundidade, sobrevivência e migração. Exige planejamento de saúde, previdência e acessibilidade.",
+        "O envelhecimento demográfico envolve aumento relativo da participação de grupos etários mais velhos, geralmente associado à redução da fecundidade e à ampliação da sobrevivência, com possíveis efeitos migratórios. Pode ocorrer mesmo quando o número de jovens permanece estável, se outros grupos crescem mais rapidamente. Expectativa de vida, idade mediana e proporção de idosos são indicadores diferentes. A população idosa apresenta diversidade de condições de saúde, renda, autonomia e participação social."
       ],
       "worked": [
-        "Uma cidade com maior proporção de idosos pode precisar adaptar transporte e atenção primária."
+        "Uma cidade com maior proporção de idosos pode precisar adaptar transporte e atenção primária.",
+        "Imagine uma região com 100 mil habitantes, dos quais 10 mil têm 65 anos ou mais. Anos depois, a população total chega a 120 mil e o mesmo grupo passa a 18 mil. Sua participação aumenta de 10% para 15%, enquanto o número absoluto cresce 8 mil pessoas. O planejamento pode considerar transporte acessível, atenção à saúde, oportunidades de trabalho e convivência, sem presumir que todas as pessoas idosas necessitem dos mesmos serviços. Se a região recebe muitos jovens migrantes, a estrutura etária pode mudar de outra maneira. Analise projeções como cenários condicionados por hipóteses de fecundidade, mortalidade e migração. O exemplo distingue crescimento absoluto e relativo e mostra que envelhecimento demográfico não equivale a declínio populacional obrigatório."
       ],
       "warnings": [
         "Envelhecimento populacional não significa que todos os indivíduos vivem mais na mesma proporção."
@@ -794,10 +814,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
   "Urbanização": {
     "Urbanização": {
       "theory": [
-        "Urbanização é o aumento da proporção da população residente em áreas urbanas, associado a mudanças nas atividades econômicas e na organização territorial. O crescimento absoluto das cidades pode ocorrer sem aumento dessa proporção."
+        "Urbanização é o aumento da proporção da população residente em áreas urbanas, associado a mudanças nas atividades econômicas e na organização territorial. O crescimento absoluto das cidades pode ocorrer sem aumento dessa proporção.",
+        "A urbanização pode ser medida pela proporção da população residente em áreas classificadas como urbanas. Os critérios de classificação variam entre países e períodos, envolvendo definições administrativas ou características de ocupação. Crescimento urbano absoluto é aumento do número de moradores urbanos; urbanização implica aumento da participação relativa. Transformações nas atividades produtivas, migrações e expansão das redes de serviços podem contribuir para o processo. A expansão física da mancha urbana também deve ser distinguida da mudança demográfica."
       ],
       "worked": [
-        "Se uma população urbana passa de 60 para 75 milhões em um país que passa de 100 para 110 milhões, a taxa de urbanização sobe de 60% para cerca de 68,2%."
+        "Se uma população urbana passa de 60 para 75 milhões em um país que passa de 100 para 110 milhões, a taxa de urbanização sobe de 60% para cerca de 68,2%.",
+        "Uma região fictícia possui inicialmente 100 mil habitantes, dos quais 60 mil vivem em áreas urbanas. Posteriormente, o total chega a 150 mil e a população urbana a 105 mil. A taxa de urbanização passa de 60% para 70%, enquanto a população urbana cresce 45 mil pessoas. A população rural também aumenta, de 40 mil para 45 mil, apesar da redução de sua participação percentual. Portanto, urbanização não exige necessariamente diminuição absoluta da população rural. Para compreender as causas, examine migração, crescimento natural e alterações de classificação territorial. Uma mudança administrativa pode modificar a proporção urbana sem deslocamento correspondente de pessoas. O exemplo demonstra por que dados absolutos, relativos e critérios espaciais precisam ser considerados juntos."
       ],
       "warnings": [
         "Não confunda urbanização com mero crescimento populacional urbano."
@@ -808,10 +830,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Êxodo rural": {
       "theory": [
-        "O êxodo rural corresponde à saída de moradores do campo em direção às cidades, influenciada por concentração fundiária, mecanização, oportunidades e acesso a serviços. Seus efeitos dependem das condições de inserção urbana."
+        "O êxodo rural corresponde à saída de moradores do campo em direção às cidades, influenciada por concentração fundiária, mecanização, oportunidades e acesso a serviços. Seus efeitos dependem das condições de inserção urbana.",
+        "O êxodo rural descreve deslocamento residencial de áreas rurais para urbanas. Mudanças na organização agrária, mecanização, concentração de terras, oportunidades profissionais e acesso a educação ou serviços podem influenciar decisões migratórias. Esses fatores não atuam de maneira uniforme. A mecanização pode reduzir demanda de trabalho em certas atividades e gerar outras ocupações em contextos específicos. Migração rural-urbana deve ser distinguida da mobilidade pendular e da reclassificação administrativa de localidades rurais."
       ],
       "worked": [
-        "A mecanização de uma lavoura pode reduzir certas ocupações, enquanto cidades próximas atraem famílias em busca de trabalho e escola."
+        "A mecanização de uma lavoura pode reduzir certas ocupações, enquanto cidades próximas atraem famílias em busca de trabalho e escola.",
+        "Considere uma região agrícola fictícia onde novos equipamentos reduzem a necessidade de trabalho manual em determinado cultivo. Alguns trabalhadores procuram empregos em uma cidade próxima e passam a morar nela; outros permanecem no campo e se deslocam diariamente. Somente a mudança de residência caracteriza o movimento migratório no recorte adotado. A cidade pode receber novos moradores sem oferecer moradia e transporte suficientes, produzindo dificuldades de inserção. Entretanto, o resultado depende da oferta de empregos, das políticas habitacionais e das redes de apoio. Para estudar o fenômeno, compare dados de residência anterior, condições de trabalho e motivos declarados pelos migrantes. A coincidência entre mecanização e saída populacional não prova que todos migraram por essa razão. A análise deve considerar também transformações familiares, educacionais e territoriais."
       ],
       "warnings": [
         "Nem toda migração rural é definitiva ou motivada exclusivamente por mecanização."
@@ -822,10 +846,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Metrópole": {
       "theory": [
-        "Metrópoles exercem influência sobre redes urbanas mediante concentração de serviços especializados, decisões econômicas, infraestrutura e fluxos. Sua influência ultrapassa limites municipais."
+        "Metrópoles exercem influência sobre redes urbanas mediante concentração de serviços especializados, decisões econômicas, infraestrutura e fluxos. Sua influência ultrapassa limites municipais.",
+        "Uma metrópole exerce centralidade sobre outras localidades por meio de serviços especializados, empregos, decisões econômicas e fluxos de transporte, informação e pessoas. A função metropolitana não depende exclusivamente da população absoluta de um município. Regiões metropolitanas formalmente instituídas correspondem a recortes administrativos que podem não coincidir perfeitamente com a área de influência funcional. Redes urbanas apresentam hierarquias e conexões, e uma cidade pode exercer centralidade distinta conforme o tipo de serviço analisado."
       ],
       "worked": [
-        "Um hospital de alta complexidade de uma metrópole atende moradores de várias cidades da região."
+        "Um hospital de alta complexidade de uma metrópole atende moradores de várias cidades da região.",
+        "Imagine três municípios próximos. A concentra hospitais especializados, universidades e centros de emprego; B e C possuem relações frequentes de deslocamento com A. Mesmo que B tenha população elevada, a centralidade funcional de A pode ser maior em determinados serviços. Uma pesquisa pode registrar viagens diárias, destinos de atendimento e fluxos comerciais. Se moradores de C utilizam serviços de A, mas trabalham principalmente em B, a rede possui conexões que não se reduzem a uma relação única de dependência. Compare fluxos e capacidades de atendimento antes de classificar a hierarquia urbana. A existência de uma região metropolitana legalmente definida não significa que todos seus municípios sejam fisicamente conurbados. O exemplo distingue centralidade funcional, tamanho populacional e delimitação institucional."
       ],
       "warnings": [
         "Uma cidade muito populosa não é necessariamente um centro de influência equivalente."
@@ -836,10 +862,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Conurbação": {
       "theory": [
-        "Conurbação ocorre quando manchas urbanizadas de cidades vizinhas se unem fisicamente. Integração funcional pode existir antes dessa continuidade e não elimina limites administrativos."
+        "Conurbação ocorre quando manchas urbanizadas de cidades vizinhas se unem fisicamente. Integração funcional pode existir antes dessa continuidade e não elimina limites administrativos.",
+        "A conurbação caracteriza a continuidade física entre áreas urbanizadas de localidades anteriormente separadas. Pode desenvolver-se pela expansão de manchas construídas ao longo de vias, implantação de bairros e integração territorial. Não exige fusão administrativa: municípios podem manter governos, limites e competências próprios. Integração funcional refere-se a fluxos de pessoas, empregos e serviços, podendo ocorrer entre cidades sem continuidade física. A escala da imagem e o critério utilizado para definir área urbanizada influenciam a identificação."
       ],
       "worked": [
-        "Bairros de dois municípios contíguos podem formar uma área edificada contínua, exigindo coordenação de transportes."
+        "Bairros de dois municípios contíguos podem formar uma área edificada contínua, exigindo coordenação de transportes.",
+        "Considere imagens aéreas fictícias de dois municípios. Na primeira data, suas áreas construídas estão separadas por cinco quilômetros de terrenos não urbanizados. Na segunda, bairros e estabelecimentos formam uma faixa contínua ao longo da divisa. Essa mudança sugere conurbação física. Para verificar integração funcional, seria necessário examinar deslocamentos, comércio e compartilhamento de serviços. Um problema de drenagem em área próxima à fronteira pode exigir coordenação entre administrações, mesmo que a população não perceba claramente a divisão municipal. Compare mapas históricos da ocupação e limites políticos para distinguir expansão urbana e alteração administrativa. Uma rodovia conectando duas cidades, sem continuidade de construções, não caracteriza necessariamente conurbação. O conceito explica como a expansão física produz desafios de planejamento além de fronteiras administrativas."
       ],
       "warnings": [
         "Conurbação não implica fusão legal de municípios."
@@ -850,10 +878,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Segregação socioespacial": {
       "theory": [
-        "Segregação socioespacial é a distribuição desigual de grupos e oportunidades no espaço urbano, associada a renda, mercado imobiliário, discriminação e políticas públicas. Afeta acesso a serviços, emprego e mobilidade."
+        "Segregação socioespacial é a distribuição desigual de grupos e oportunidades no espaço urbano, associada a renda, mercado imobiliário, discriminação e políticas públicas. Afeta acesso a serviços, emprego e mobilidade.",
+        "A segregação socioespacial envolve distribuição desigual de grupos e condições de acesso no território. Preços de imóveis, localização de empregos, políticas habitacionais, discriminação e investimentos públicos podem influenciar essa organização. A distância física entre grupos é apenas uma dimensão; desigualdade de infraestrutura e acesso a serviços também importa. Indicadores de renda e localização ajudam a identificar padrões, mas a avaliação precisa considerar heterogeneidade interna e processos históricos, sem atribuir características individuais automaticamente ao bairro de residência."
       ],
       "worked": [
-        "Moradias de menor custo distantes de centros de trabalho podem impor longos deslocamentos aos residentes."
+        "Moradias de menor custo distantes de centros de trabalho podem impor longos deslocamentos aos residentes.",
+        "Imagine uma cidade em que bairros de maior renda estão próximos a equipamentos culturais e redes de transporte frequentes, enquanto bairros mais afastados dispõem de menos alternativas. Uma comparação pode calcular o tempo de viagem até hospitais e escolas, considerando transporte disponível e custos. Se os tempos são maiores em determinados setores, existe evidência de desigualdade de acessibilidade. Para explicar sua origem, investigue história de ocupação, políticas de localização e mercado imobiliário. Não se conclui que todos os moradores de uma área possuem a mesma renda ou experiência. A implantação de serviços descentralizados pode reduzir algumas barreiras, mas seus efeitos dependem de qualidade e conexão com as necessidades locais. O exemplo demonstra como oportunidades sociais são mediadas pelo espaço e por decisões de planejamento."
       ],
       "warnings": [
         "Não atribua a segregação exclusivamente a escolhas individuais."
@@ -864,10 +894,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Mobilidade urbana": {
       "theory": [
-        "Mobilidade urbana compreende deslocamentos de pessoas e bens e as condições de acesso a destinos. Acessibilidade depende de tempo, custo, segurança, integração modal e localização de atividades."
+        "Mobilidade urbana compreende deslocamentos de pessoas e bens e as condições de acesso a destinos. Acessibilidade depende de tempo, custo, segurança, integração modal e localização de atividades.",
+        "Mobilidade refere-se aos deslocamentos e condições em que ocorrem, enquanto acessibilidade enfatiza a possibilidade de alcançar destinos e oportunidades. Aumentar velocidade de circulação não garante melhorar acesso se empregos e serviços permanecem distantes ou tarifas são elevadas. Transporte coletivo, caminhada, bicicleta e veículos individuais possuem diferentes exigências de infraestrutura e impactos. A integração entre modos e a acessibilidade para pessoas com diferentes necessidades são dimensões importantes do planejamento. Tempos de espera e conexões também integram o custo de viagem."
       ],
       "worked": [
-        "Corredores de ônibus integrados a rotas de caminhada podem ampliar acesso ao trabalho sem aumentar o uso do automóvel."
+        "Corredores de ônibus integrados a rotas de caminhada podem ampliar acesso ao trabalho sem aumentar o uso do automóvel.",
+        "Considere dois trajetos fictícios. O primeiro exige 15 minutos de caminhada, 20 de espera e 30 no ônibus, totalizando 65 minutos. O segundo exige 5 minutos de caminhada, 5 de espera e 40 de viagem, totalizando 50 minutos. Embora o tempo dentro do segundo veículo seja maior, o deslocamento completo é menor. Uma política que melhora apenas a velocidade do ônibus pode produzir benefício limitado quando a espera domina o tempo total. Compare também tarifas, segurança, confiabilidade e acessibilidade física. Se uma linha atende grande quantidade de passageiros, isso não demonstra automaticamente atendimento adequado em todos os bairros. O exercício mostra por que avaliar mobilidade exige considerar a viagem completa e a distribuição territorial das oportunidades, e não apenas velocidade média em uma via."
       ],
       "warnings": [
         "Velocidade dos carros não representa sozinha a qualidade da mobilidade."
@@ -878,10 +910,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Moradia e déficit habitacional": {
       "theory": [
-        "Déficit habitacional estima necessidades de novas moradias conforme critérios como precariedade, coabitação e ônus excessivo com aluguel; inadequação habitacional diz respeito a problemas de domicílios existentes."
+        "Déficit habitacional estima necessidades de novas moradias conforme critérios como precariedade, coabitação e ônus excessivo com aluguel; inadequação habitacional diz respeito a problemas de domicílios existentes.",
+        "Déficit habitacional representa uma estimativa de necessidades de moradia segundo metodologia específica. Pode incorporar condições precárias, coabitação ou peso excessivo do aluguel, conforme critérios utilizados. Inadequação habitacional trata de deficiências de domicílios existentes, como infraestrutura insuficiente, sem significar necessariamente necessidade de substituição de todas as unidades. Indicadores dependem de definições e podem variar entre estudos. O acesso à moradia também envolve localização, segurança da posse, custo e proximidade de serviços."
       ],
       "worked": [
-        "Uma família que compromete parcela excessiva da renda com aluguel pode integrar o déficit conforme a metodologia adotada."
+        "Uma família que compromete parcela excessiva da renda com aluguel pode integrar o déficit conforme a metodologia adotada.",
+        "Imagine um levantamento fictício com 1.000 domicílios. Identifica 80 unidades em condições que atendem a um critério de déficit e outras 120 que necessitam de melhorias de infraestrutura, sem enquadramento nesse critério. Não é correto somar automaticamente as categorias se houver sobreposição ou metodologias distintas. Uma política pode prever construção ou oferta de novas moradias para determinados casos e melhorias de saneamento para outros. Se novas unidades forem construídas longe de empregos e transporte, a redução de um indicador habitacional pode coexistir com dificuldades de acesso a oportunidades. Compare localização, custo e condições das unidades antes de avaliar a intervenção. O exercício evidencia que o número de moradias é importante, mas não esgota a qualidade da inserção urbana. Dados reais devem seguir a definição da fonte utilizada."
       ],
       "warnings": [
         "Déficit não equivale apenas ao número de pessoas sem teto."
@@ -892,10 +926,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Saneamento": {
       "theory": [
-        "Saneamento básico envolve abastecimento de água, esgotamento sanitário, limpeza urbana e manejo de resíduos, além de drenagem pluvial. Sua ausência amplia riscos sanitários e ambientais."
+        "Saneamento básico envolve abastecimento de água, esgotamento sanitário, limpeza urbana e manejo de resíduos, além de drenagem pluvial. Sua ausência amplia riscos sanitários e ambientais.",
+        "Saneamento envolve sistemas de abastecimento de água, coleta e tratamento de esgoto, manejo de resíduos e drenagem de águas pluviais. Disponibilidade de rede não é equivalente a ligação efetiva de todos os domicílios nem a prestação contínua com qualidade adequada. Coleta de esgoto também difere de tratamento. Drenagem urbana busca administrar escoamento e reduzir efeitos de chuvas, considerando impermeabilização e características das bacias. A cobertura pode variar entre bairros e populações."
       ],
       "worked": [
-        "Esgoto sem tratamento lançado em rios pode contaminar mananciais e elevar custos de abastecimento."
+        "Esgoto sem tratamento lançado em rios pode contaminar mananciais e elevar custos de abastecimento.",
+        "Em uma cidade fictícia com 10 mil domicílios, 8 mil estão ligados à rede de esgoto. Se apenas 75% do volume coletado recebe tratamento, não é correto afirmar que 80% de todo esgoto gerado é tratado. Admitindo geração igual por domicílio e ausência de outras perdas, o tratamento corresponderia a 0,8×0,75=60% do volume total. Essa é uma hipótese simplificada, não uma medição real. Para avaliar o serviço, compare ligações, volume coletado, volume tratado e qualidade do efluente. Em áreas sem drenagem adequada, resíduos e esgoto podem agravar problemas durante chuvas, mas as causas de alagamento também envolvem relevo e capacidade hidráulica. O exemplo distingue infraestrutura instalada, cobertura efetiva e qualidade ambiental, permitindo analisar políticas de saneamento de forma integrada."
       ],
       "warnings": [
         "Coletar esgoto não garante que ele seja tratado."
@@ -906,10 +942,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Ilhas de calor": {
       "theory": [
-        "Ilhas de calor urbanas são diferenças térmicas entre áreas urbanizadas e seus arredores, influenciadas por materiais, vegetação, geometria urbana e calor antropogênico."
+        "Ilhas de calor urbanas são diferenças térmicas entre áreas urbanizadas e seus arredores, influenciadas por materiais, vegetação, geometria urbana e calor antropogênico.",
+        "A ilha de calor urbana corresponde a diferenças de temperatura entre setores urbanos e áreas de referência, influenciadas por absorção e armazenamento de energia, menor evapotranspiração, geometria das construções e calor liberado por atividades humanas. A intensidade varia conforme horário, estação, vento, nebulosidade e características locais. Temperatura da superfície obtida por sensores não equivale diretamente à temperatura do ar medida próximo ao solo. A distribuição térmica interna de uma cidade pode ser heterogênea."
       ],
       "worked": [
-        "Uma rua arborizada pode apresentar menor aquecimento diurno que uma rua asfaltada sem sombra."
+        "Uma rua arborizada pode apresentar menor aquecimento diurno que uma rua asfaltada sem sombra.",
+        "Imagine medições simultâneas em um bairro densamente construído e em uma área de referência menos urbanizada. Se as temperaturas do ar são 30 °C e 26 °C, a diferença observada é de 4 °C naquele momento. Isso não demonstra que a diferença permaneça igual durante todo o dia ou ano. Para examinar o efeito de arborização, compare locais com condições semelhantes de horário, vento e exposição, considerando também materiais e sombra. Uma superfície sombreada pode apresentar menor temperatura sem que toda a área urbana resfrie na mesma proporção. Estratégias como vegetação adequada, materiais com propriedades térmicas apropriadas e planejamento de espaços podem reduzir determinados impactos, dependendo do contexto. A avaliação deve incluir quem está exposto ao calor e quais grupos possuem acesso a recursos de adaptação, sem confundir ilha de calor local com aquecimento climático global."
       ],
       "warnings": [
         "Ilha de calor não é sinônimo de aquecimento global."
@@ -920,10 +958,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Cidades sustentáveis": {
       "theory": [
-        "Sustentabilidade urbana integra uso eficiente de recursos, redução de emissões, justiça social, resiliência climática e acesso a serviços. Soluções exigem planejamento territorial e participação."
+        "Sustentabilidade urbana integra uso eficiente de recursos, redução de emissões, justiça social, resiliência climática e acesso a serviços. Soluções exigem planejamento territorial e participação.",
+        "A sustentabilidade urbana envolve gestão de recursos, proteção ambiental, acessibilidade, inclusão social e capacidade de enfrentar riscos. Medidas isoladas podem produzir benefícios e custos distintos, dependendo da localização e implementação. Transporte coletivo integrado, saneamento, eficiência energética e proteção de áreas naturais podem contribuir para objetivos complementares. Indicadores devem avaliar resultados, distribuição de benefícios e possíveis impactos indiretos. Uma cidade não se torna sustentável apenas por instalar equipamentos tecnológicos ou ampliar determinada infraestrutura."
       ],
       "worked": [
-        "Adensamento próximo ao transporte coletivo pode reduzir distâncias, desde que acompanhado de moradia acessível e infraestrutura."
+        "Adensamento próximo ao transporte coletivo pode reduzir distâncias, desde que acompanhado de moradia acessível e infraestrutura.",
+        "Imagine um programa municipal fictício que substitui veículos de uma linha de transporte por modelos de menor emissão direta e amplia a frequência do serviço. A avaliação deve considerar energia utilizada, número de usuários, confiabilidade, custos e acesso por bairros. Se a frequência melhora somente em áreas já bem atendidas, benefícios sociais podem permanecer desigualmente distribuídos. Outra medida, como implantar áreas permeáveis para administrar chuva, deve ser dimensionada conforme a drenagem e a manutenção necessária. Compare indicadores antes e depois, considerando fatores externos que também afetam resultados. Não presuma que uma tecnologia elimina todos os impactos durante seu ciclo de vida. Uma estratégia integrada combina redução de emissões, melhoria de serviços e participação pública. O exercício demonstra que sustentabilidade exige examinar múltiplos critérios e não apenas a aparência ambiental de um projeto."
       ],
       "warnings": [
         "Tecnologia isolada não torna uma cidade sustentável."
