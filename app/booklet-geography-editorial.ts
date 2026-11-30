@@ -1846,5 +1846,781 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
         "Explique por que comparar vários indicadores produz uma avaliação mais informativa."
       ]
     }
+  },
+  "Cartografia": {
+    "Elementos do mapa": {
+      "theory": [
+        "Mapas combinam título, legenda, escala, orientação, fonte e, quando pertinente, data e sistema de coordenadas. Cada elemento permite interpretar a representação e avaliar sua adequação."
+      ],
+      "worked": [
+        "Em mapa de densidade, título indica o fenômeno, legenda define classes e fonte informa a origem dos dados."
+      ],
+      "warnings": [
+        "Mapa sem indicação temporal pode induzir comparação entre períodos diferentes."
+      ],
+      "check": [
+        "Identifique quais elementos permitem determinar distâncias e interpretar símbolos."
+      ]
+    },
+    "Escala cartográfica": {
+      "theory": [
+        "Escala é a razão entre distância representada e distância real, expressas na mesma unidade. Pode ser numérica ou gráfica; a escolha depende da extensão e do detalhamento desejado."
+      ],
+      "worked": [
+        "Em 1:50.000, 4 cm equivalem a 200.000 cm, ou 2 km no terreno."
+      ],
+      "warnings": [
+        "Não converta centímetros em quilômetros dividindo por apenas mil: 1 km equivale a 100.000 cm."
+      ],
+      "check": [
+        "Calcule 3 cm em 1:200.000: 6 km."
+      ]
+    },
+    "Latitude e longitude": {
+      "theory": [
+        "Latitude indica distância angular ao Equador, de 0° a 90° norte ou sul; longitude indica distância angular ao meridiano de referência, de 0° a 180° leste ou oeste."
+      ],
+      "worked": [
+        "Um ponto em 23° S e 46° O situa-se nos hemisférios sul e ocidental."
+      ],
+      "warnings": [
+        "Latitude não indica distância angular a Greenwich."
+      ],
+      "check": [
+        "Identifique os hemisférios de um ponto em 12° N e 80° L."
+      ]
+    },
+    "Orientação geográfica": {
+      "theory": [
+        "Orientação estabelece direções de referência em relação à superfície terrestre. Norte geográfico e norte magnético não coincidem necessariamente; a declinação magnética varia no espaço e no tempo."
+      ],
+      "worked": [
+        "Se uma pessoa caminha para leste e vira à esquerda, passa a seguir aproximadamente para norte."
+      ],
+      "warnings": [
+        "O Sol não nasce exatamente a leste em todos os dias e latitudes."
+      ],
+      "check": [
+        "Explique a diferença entre orientação por bússola e norte geográfico."
+      ]
+    },
+    "Rosa dos ventos": {
+      "theory": [
+        "A rosa dos ventos representa direções cardeais e intermediárias. Em azimutes usuais, norte é 0°, leste 90°, sul 180° e oeste 270°, medidos no sentido horário."
+      ],
+      "worked": [
+        "Nordeste corresponde a aproximadamente 45°; sudoeste, a 225°."
+      ],
+      "warnings": [
+        "Direção relativa à página depende da orientação indicada no mapa."
+      ],
+      "check": [
+        "Identifique a direção oposta ao sudeste: noroeste."
+      ]
+    },
+    "Latitude": {
+      "theory": [
+        "Latitude mede a posição angular ao norte ou ao sul do Equador. Paralelos unem pontos de mesma latitude e possuem circunferências menores à medida que se aproximam dos polos."
+      ],
+      "worked": [
+        "Uma cidade em 30° S está no hemisfério sul; outra em 30° N possui a mesma latitude em módulo, mas hemisfério diferente."
+      ],
+      "warnings": [
+        "Latitude é coordenada angular, não altitude."
+      ],
+      "check": [
+        "Explique por que os paralelos se tornam menores em altas latitudes."
+      ]
+    },
+    "Longitude": {
+      "theory": [
+        "Longitude mede posição angular a leste ou oeste do meridiano de referência. Meridianos convergem nos polos; diferenças de longitude relacionam-se ao tempo solar."
+      ],
+      "worked": [
+        "Pontos de 15° L e 45° L diferem 30° de longitude, equivalentes a cerca de duas horas de tempo solar médio."
+      ],
+      "warnings": [
+        "Fusos legais não seguem necessariamente meridianos exatos."
+      ],
+      "check": [
+        "Determine a diferença angular entre 20° O e 10° L: 30°."
+      ]
+    },
+    "Coordenadas geográficas": {
+      "theory": [
+        "Coordenadas geográficas combinam latitude e longitude para localizar pontos em um modelo da Terra. Graus decimais ou graus, minutos e segundos devem ser interpretados segundo a convenção e o referencial utilizados."
+      ],
+      "worked": [
+        "23°30' S equivale a −23,5° na convenção de latitudes negativas ao sul."
+      ],
+      "warnings": [
+        "Não leia 23°30' como 23,30° decimais."
+      ],
+      "check": [
+        "Converta 45°15' em graus decimais: 45,25°."
+      ]
+    },
+    "Hemisférios": {
+      "theory": [
+        "O Equador separa hemisférios norte e sul; Greenwich e o antimeridiano delimitam convencionalmente leste e oeste. A classificação depende da coordenada e dos limites adotados."
+      ],
+      "worked": [
+        "Um local em 10° S e 60° O pertence aos hemisférios sul e ocidental."
+      ],
+      "warnings": [
+        "O Brasil não está integralmente no hemisfério sul, pois o Equador atravessa seu território."
+      ],
+      "check": [
+        "Identifique os hemisférios de 5° N e 40° O."
+      ]
+    },
+    "Escala numérica": {
+      "theory": [
+        "Na escala numérica 1:N, uma unidade no mapa representa N unidades no terreno. A distância real é obtida multiplicando a distância cartográfica pelo denominador."
+      ],
+      "worked": [
+        "Em 1:25.000, 8 cm correspondem a 200.000 cm, ou 2 km."
+      ],
+      "warnings": [
+        "A escala vale para a representação original, podendo mudar quando redimensionada."
+      ],
+      "check": [
+        "Determine a escala se 2 cm representam 1 km: 1:50.000."
+      ]
+    },
+    "Escala gráfica": {
+      "theory": [
+        "Escala gráfica representa distâncias por uma barra graduada. Quando mapa e barra são redimensionados conjuntamente, a relação visual é mantida."
+      ],
+      "worked": [
+        "Se uma barra de 2 cm representa 1 km, um segmento de 6 cm representa 3 km."
+      ],
+      "warnings": [
+        "Meça a barra na mesma reprodução usada para medir o mapa."
+      ],
+      "check": [
+        "Explique por que a barra gráfica é útil em cópias ampliadas."
+      ]
+    },
+    "Escala grande e pequena": {
+      "theory": [
+        "Escalas grandes possuem denominadores menores e representam áreas menores com maior potencial de detalhe. Escalas pequenas mostram extensões maiores com maior generalização."
+      ],
+      "worked": [
+        "Uma planta de 1:5.000 pode exibir quarteirões; um mapa de 1:5.000.000 mostra grandes regiões."
+      ],
+      "warnings": [
+        "Denominador maior significa escala menor, não maior."
+      ],
+      "check": [
+        "Escolha a escala mais adequada ao estudo de ruas: 1:5.000 ou 1:5.000.000."
+      ]
+    },
+    "Projeções cartográficas": {
+      "theory": [
+        "Projeções transformam coordenadas de uma superfície curva em um plano, introduzindo distorções. Podem preservar propriedades como ângulos locais ou áreas, mas não todas simultaneamente."
+      ],
+      "worked": [
+        "Uma projeção equivalente favorece comparação de áreas; uma conforme preserva ângulos locais."
+      ],
+      "warnings": [
+        "Não existe projeção plana global sem deformações."
+      ],
+      "check": [
+        "Justifique a escolha de uma projeção equivalente para comparar extensão de países."
+      ]
+    },
+    "Projeção de Mercator": {
+      "theory": [
+        "Mercator é uma projeção conforme, útil historicamente à navegação porque linhas de rumo constante são retas. A ampliação de áreas aumenta em direção aos polos, que não aparecem em latitude finita."
+      ],
+      "worked": [
+        "A Groenlândia parece desproporcionalmente grande quando comparada a territórios equatoriais."
+      ],
+      "warnings": [
+        "Preservar ângulos locais não significa preservar áreas ou todas as distâncias."
+      ],
+      "check": [
+        "Explique por que Mercator não é adequada para comparar áreas continentais."
+      ]
+    },
+    "Projeção equivalente": {
+      "theory": [
+        "Projeções equivalentes conservam relações de área, embora possam deformar formas, ângulos ou distâncias. São adequadas a comparações territoriais e determinados mapas temáticos."
+      ],
+      "worked": [
+        "Dois territórios com áreas reais iguais são representados com áreas proporcionais iguais em uma projeção equivalente."
+      ],
+      "warnings": [
+        "Equivalência não significa ausência de distorção de forma."
+      ],
+      "check": [
+        "Compare a propriedade preservada por uma projeção equivalente e uma conforme."
+      ]
+    },
+    "Mapas temáticos": {
+      "theory": [
+        "Mapas temáticos representam a distribuição espacial de um fenômeno mediante símbolos, cores ou outras variáveis visuais. A escolha deve considerar natureza dos dados e unidades de referência."
+      ],
+      "worked": [
+        "Um mapa coroplético de densidade populacional usa valores normalizados pela área, enquanto símbolos proporcionais podem representar totais."
+      ],
+      "warnings": [
+        "Colorir áreas por totais absolutos pode confundir tamanho territorial e intensidade."
+      ],
+      "check": [
+        "Escolha uma representação adequada para comparar taxas municipais."
+      ]
+    },
+    "Legenda cartográfica": {
+      "theory": [
+        "A legenda explicita significado de símbolos, cores, linhas e classes. Variáveis qualitativas requerem distinção entre categorias; quantitativas ordenadas podem utilizar gradações."
+      ],
+      "worked": [
+        "Uma sequência de tons claros a escuros pode expressar classes crescentes de densidade."
+      ],
+      "warnings": [
+        "Cores não têm significado universal independente da legenda."
+      ],
+      "check": [
+        "Explique a diferença entre legenda de uso do solo e legenda de precipitação."
+      ]
+    },
+    "Curvas de nível": {
+      "theory": [
+        "Curvas de nível unem pontos de igual altitude. A equidistância vertical entre curvas é constante em um mapa usual; menor espaçamento horizontal indica maior declividade."
+      ],
+      "worked": [
+        "Curvas de 100, 120 e 140 m indicam equidistância de 20 m; se próximas, representam encosta íngreme."
+      ],
+      "warnings": [
+        "Curvas próximas não significam necessariamente altitude absoluta elevada."
+      ],
+      "check": [
+        "Compare declividade entre dois trechos com a mesma equidistância."
+      ]
+    },
+    "Fusos horários": {
+      "theory": [
+        "A rotação terrestre corresponde aproximadamente a 360° em 24 horas, ou 15° por hora solar média. Fusos civis usam limites e deslocamentos legais que podem divergir dessa geometria."
+      ],
+      "worked": [
+        "Uma diferença de 30° para leste equivale teoricamente a duas horas adiantadas no tempo solar médio."
+      ],
+      "warnings": [
+        "Não presuma que todos os fusos legais tenham largura de 15° ou diferenças inteiras de hora."
+      ],
+      "check": [
+        "Se são 10h em um fuso UTC−3, em UTC+1 são 14h, na mesma data."
+      ]
+    }
+  },
+  "Clima": {
+    "Tempo e clima": {
+      "theory": [
+        "Tempo atmosférico descreve condições momentâneas; clima corresponde à distribuição estatística dessas condições durante períodos prolongados, incluindo médias, variabilidade e extremos."
+      ],
+      "worked": [
+        "Uma chuva hoje descreve tempo; a frequência de chuvas no verão ao longo de décadas caracteriza o clima."
+      ],
+      "warnings": [
+        "Um episódio isolado não demonstra uma tendência climática."
+      ],
+      "check": [
+        "Classifique uma previsão de amanhã e uma série histórica de temperaturas."
+      ]
+    },
+    "Elementos climáticos": {
+      "theory": [
+        "Elementos climáticos são variáveis observáveis como temperatura, precipitação, umidade, pressão e vento. Sua distribuição permite caracterizar condições atmosféricas e padrões climáticos."
+      ],
+      "worked": [
+        "Um climograma combina normalmente precipitação mensal e temperatura média para descrever sazonalidade."
+      ],
+      "warnings": [
+        "Latitude e altitude são fatores, não elementos meteorológicos medidos no mesmo sentido."
+      ],
+      "check": [
+        "Identifique dois elementos representáveis em um climograma."
+      ]
+    },
+    "Fatores do clima": {
+      "theory": [
+        "Fatores climáticos modulam a distribuição dos elementos atmosféricos: latitude, altitude, relevo, distância do mar, correntes oceânicas, circulação e cobertura do solo."
+      ],
+      "worked": [
+        "Duas cidades na mesma latitude podem ter temperaturas diferentes em função da altitude e da influência oceânica."
+      ],
+      "warnings": [
+        "Nenhum fator isolado explica todos os climas."
+      ],
+      "check": [
+        "Compare duas cidades de mesma latitude em altitudes distintas."
+      ]
+    },
+    "Latitude e insolação": {
+      "theory": [
+        "A latitude influencia o ângulo de incidência solar e a duração do dia ao longo do ano. Em geral, radiação mais oblíqua distribui energia por área maior."
+      ],
+      "worked": [
+        "Nas altas latitudes, a variação sazonal da duração do dia é maior que nas proximidades do Equador."
+      ],
+      "warnings": [
+        "Latitude não determina sozinha temperatura, pois outros fatores interferem."
+      ],
+      "check": [
+        "Relacione inclinação do eixo terrestre e sazonalidade da insolação."
+      ]
+    },
+    "Altitude e temperatura": {
+      "theory": [
+        "Na troposfera, a temperatura do ar geralmente diminui com altitude, mas a taxa varia e inversões podem ocorrer. A expansão de parcelas ascendentes contribui para seu resfriamento."
+      ],
+      "worked": [
+        "Usando uma taxa ilustrativa de 6,5 °C por km, uma diferença de altitude de 1 km corresponde a cerca de 6,5 °C."
+      ],
+      "warnings": [
+        "A taxa média ambiental não é universal nem idêntica à taxa adiabática seca."
+      ],
+      "check": [
+        "Estime a diferença térmica para 500 m usando a taxa ilustrativa: 3,25 °C."
+      ]
+    },
+    "Maritimidade": {
+      "theory": [
+        "Maritimidade é a influência oceânica no clima, associada à elevada capacidade térmica da água, umidade e circulação atmosférica. Pode moderar amplitudes térmicas."
+      ],
+      "worked": [
+        "Uma cidade costeira pode apresentar menor amplitude anual que uma cidade interiorana de latitude semelhante."
+      ],
+      "warnings": [
+        "Proximidade do mar não garante chuva abundante em qualquer contexto."
+      ],
+      "check": [
+        "Explique como a inércia térmica da água modera temperaturas."
+      ]
+    },
+    "Continentalidade": {
+      "theory": [
+        "Continentalidade expressa influência reduzida do oceano sobre regiões interiores, que frequentemente apresentam amplitudes térmicas maiores. Relevo e circulação podem modificar esse padrão."
+      ],
+      "worked": [
+        "Em condições comparáveis, superfícies continentais aquecem e resfriam mais rapidamente que grandes massas de água."
+      ],
+      "warnings": [
+        "Continentalidade não significa obrigatoriamente aridez."
+      ],
+      "check": [
+        "Compare amplitude térmica de dois lugares com diferentes distâncias do mar."
+      ]
+    },
+    "Massas de ar": {
+      "theory": [
+        "Massas de ar são grandes volumes atmosféricos com características relativamente uniformes de temperatura e umidade adquiridas em regiões de origem. Modificam-se durante o deslocamento."
+      ],
+      "worked": [
+        "Uma massa de origem oceânica pode transportar umidade; ao atravessar superfícies diferentes, altera suas propriedades."
+      ],
+      "warnings": [
+        "Massas de ar não permanecem invariáveis durante o percurso."
+      ],
+      "check": [
+        "Relacione região de origem e características iniciais de uma massa."
+      ]
+    },
+    "Frentes atmosféricas": {
+      "theory": [
+        "Frentes são zonas de transição entre massas de ar com propriedades diferentes. Frentes frias e quentes apresentam estruturas e padrões de ascensão distintos."
+      ],
+      "worked": [
+        "Em uma frente fria, ar mais frio pode avançar sob ar mais quente e favorecer sua ascensão."
+      ],
+      "warnings": [
+        "Nem toda passagem frontal produz chuva intensa."
+      ],
+      "check": [
+        "Explique por que ascensão e resfriamento do ar podem favorecer nuvens."
+      ]
+    },
+    "Pressão atmosférica": {
+      "theory": [
+        "Pressão atmosférica representa força por unidade de área exercida pelo ar. Diminui geralmente com altitude e apresenta diferenças horizontais que participam da circulação."
+      ],
+      "worked": [
+        "Mapas de isóbaras conectam pontos de mesma pressão reduzida a uma referência comum."
+      ],
+      "warnings": [
+        "Pressão baixa não garante chuva em qualquer condição."
+      ],
+      "check": [
+        "Identifique como gradientes de pressão se relacionam à circulação do ar."
+      ]
+    },
+    "Ventos": {
+      "theory": [
+        "Ventos resultam do movimento do ar, influenciado por gradientes de pressão, rotação terrestre e atrito. Escalas locais e globais apresentam mecanismos distintos."
+      ],
+      "worked": [
+        "Durante o dia, a brisa marítima pode transportar ar mais fresco do mar para a terra aquecida."
+      ],
+      "warnings": [
+        "O vento não se desloca sempre em linha reta de alta para baixa pressão."
+      ],
+      "check": [
+        "Explique a influência do aquecimento desigual na formação de brisas."
+      ]
+    },
+    "Umidade relativa": {
+      "theory": [
+        "Umidade relativa é a razão entre a pressão parcial de vapor presente e a pressão de saturação à mesma temperatura, expressa em porcentagem. Pode mudar sem alteração da quantidade de vapor."
+      ],
+      "worked": [
+        "Ao resfriar ar sem retirar vapor, a umidade relativa tende a aumentar até a saturação."
+      ],
+      "warnings": [
+        "Umidade relativa de 50% não significa que metade do ar seja água."
+      ],
+      "check": [
+        "Explique por que o resfriamento noturno pode favorecer orvalho."
+      ]
+    },
+    "Formação das chuvas": {
+      "theory": [
+        "Precipitação depende de formação e crescimento de partículas de água ou gelo em nuvens até que possam cair. Ascensão e resfriamento favorecem saturação e condensação."
+      ],
+      "worked": [
+        "Ar úmido que sobe pode atingir saturação, formar nuvens e, se as partículas crescerem suficientemente, precipitar."
+      ],
+      "warnings": [
+        "Nem toda nuvem produz chuva que alcança o solo."
+      ],
+      "check": [
+        "Diferencie condensação, formação de nuvens e precipitação."
+      ]
+    },
+    "Chuva orográfica": {
+      "theory": [
+        "Chuva orográfica está associada à ascensão de ar sobre barreiras de relevo, com expansão, resfriamento e possível condensação. A distribuição depende de umidade e direção dos ventos."
+      ],
+      "worked": [
+        "Uma encosta de barlavento pode receber mais chuva, enquanto sotavento apresenta sombra de chuva."
+      ],
+      "warnings": [
+        "Montanhas não garantem precipitação se faltar umidade ou ascensão adequada."
+      ],
+      "check": [
+        "Identifique barlavento e sotavento em relação ao vento predominante."
+      ]
+    },
+    "Chuva convectiva": {
+      "theory": [
+        "Chuva convectiva decorre de movimentos ascendentes de ar favorecidos por instabilidade atmosférica. Pode produzir nuvens de grande desenvolvimento vertical e precipitação intensa localizada."
+      ],
+      "worked": [
+        "Aquecimento diurno de superfície úmida pode favorecer pancadas de chuva à tarde."
+      ],
+      "warnings": [
+        "Calor isolado não basta para garantir chuva: umidade e instabilidade também importam."
+      ],
+      "check": [
+        "Relacione aquecimento superficial, ascensão e condensação."
+      ]
+    },
+    "El Niño e La Niña": {
+      "theory": [
+        "El Niño e La Niña são fases do fenômeno ENOS, que envolve interações entre oceano e atmosfera no Pacífico equatorial. Alterações de temperatura superficial e circulação influenciam padrões climáticos distantes."
+      ],
+      "worked": [
+        "No Brasil, impactos sobre precipitação variam por região, estação e intensidade do evento."
+      ],
+      "warnings": [
+        "Não atribua a esses fenômenos efeitos idênticos em todas as localidades."
+      ],
+      "check": [
+        "Explique por que ENOS é um fenômeno acoplado oceano-atmosfera."
+      ]
+    },
+    "Mudanças climáticas": {
+      "theory": [
+        "Mudanças climáticas são alterações persistentes nas propriedades estatísticas do clima. O aquecimento recente decorre principalmente das emissões humanas de gases de efeito estufa; impactos incluem alterações de extremos e nível do mar."
+      ],
+      "worked": [
+        "Séries longas de temperatura e observações independentes permitem avaliar tendências, diferentemente de um dia excepcionalmente frio."
+      ],
+      "warnings": [
+        "Variabilidade natural não exclui influência antropogênica."
+      ],
+      "check": [
+        "Diferencie redução de emissões, adaptação e evidência observacional."
+      ]
+    }
+  },
+  "Geopolítica": {
+    "Estados e territórios": {
+      "theory": [
+        "Estados organizam instituições de governo, população e território, exercendo autoridade segundo uma ordem jurídica. Relações internacionais envolvem reconhecimento, fronteiras e capacidades desiguais."
+      ],
+      "worked": [
+        "A existência de fronteiras formalizadas não impede disputas sobre áreas ou jurisdições."
+      ],
+      "warnings": [
+        "Estado não equivale a governo temporário nem a nação."
+      ],
+      "check": [
+        "Diferencie Estado, governo e território."
+      ]
+    },
+    "Estado e território": {
+      "theory": [
+        "Território é a base espacial sobre a qual um Estado exerce jurisdição, abrangendo áreas terrestres e, conforme regras aplicáveis, espaços marítimos e aéreos. A soberania convive com compromissos internacionais."
+      ],
+      "worked": [
+        "Um Estado pode estabelecer regras administrativas distintas em regiões internas sem deixar de constituir uma unidade política."
+      ],
+      "warnings": [
+        "Não confunda fronteira estatal e limites administrativos internos."
+      ],
+      "check": [
+        "Identifique a relação entre jurisdição e controle territorial."
+      ]
+    },
+    "Nação e identidade": {
+      "theory": [
+        "Nação é uma comunidade política ou cultural associada a vínculos históricos e identidades coletivas. Estados podem abrigar várias identidades nacionais, e nações podem não possuir Estado próprio."
+      ],
+      "worked": [
+        "Uma população pode compartilhar identidade nacional sem viver inteiramente dentro de uma única fronteira."
+      ],
+      "warnings": [
+        "Identidade nacional não exige homogeneidade étnica ou linguística."
+      ],
+      "check": [
+        "Explique por que Estado e nação não são conceitos equivalentes."
+      ]
+    },
+    "Fronteiras políticas": {
+      "theory": [
+        "Fronteiras delimitam jurisdições e são estabelecidas por processos históricos, tratados, conflitos e negociações. Podem funcionar como zonas de circulação e interação, além de limites."
+      ],
+      "worked": [
+        "Cidades fronteiriças podem compartilhar redes comerciais e familiares apesar de regimes jurídicos diferentes."
+      ],
+      "warnings": [
+        "Fronteiras não são necessariamente barreiras físicas impermeáveis."
+      ],
+      "check": [
+        "Diferencie linha limítrofe e região fronteiriça."
+      ]
+    },
+    "Soberania": {
+      "theory": [
+        "Soberania expressa autoridade política suprema dentro de uma ordem estatal e independência jurídica externa. Na prática, capacidades e compromissos internacionais condicionam decisões."
+      ],
+      "worked": [
+        "A adesão voluntária a um tratado estabelece obrigações sem necessariamente eliminar a condição soberana do Estado."
+      ],
+      "warnings": [
+        "Soberania não significa ausência de obrigações internacionais."
+      ],
+      "check": [
+        "Explique como cooperação internacional e soberania podem coexistir."
+      ]
+    },
+    "Organização das Nações Unidas": {
+      "theory": [
+        "A ONU foi criada em 1945 para promover cooperação internacional, paz, segurança e outros objetivos previstos em sua Carta. Atua por órgãos com competências distintas."
+      ],
+      "worked": [
+        "A Assembleia Geral constitui fórum deliberativo amplo, enquanto o Conselho de Segurança possui responsabilidades próprias em paz e segurança."
+      ],
+      "warnings": [
+        "A ONU não constitui governo mundial com competência ilimitada."
+      ],
+      "check": [
+        "Diferencie funções gerais da Assembleia e do Conselho de Segurança."
+      ]
+    },
+    "Conselho de Segurança": {
+      "theory": [
+        "O Conselho de Segurança da ONU possui 15 membros, cinco permanentes e dez não permanentes eleitos por mandatos. Decisões substantivas exigem nove votos favoráveis e ausência de veto de membros permanentes."
+      ],
+      "worked": [
+        "Uma proposta substantiva com dez votos favoráveis pode não ser aprovada se um membro permanente votar contra."
+      ],
+      "warnings": [
+        "Abstenção de membro permanente não equivale automaticamente a veto."
+      ],
+      "check": [
+        "Explique a diferença entre representação permanente e poder de veto."
+      ]
+    },
+    "Globalização": {
+      "theory": [
+        "Globalização intensifica relações econômicas, políticas, culturais e informacionais em redes que atravessam fronteiras. Estados e instituições continuam regulando fluxos de formas variadas."
+      ],
+      "worked": [
+        "Uma cadeia produtiva transnacional depende de regras comerciais, infraestrutura e decisões políticas de vários países."
+      ],
+      "warnings": [
+        "Integração mundial não elimina fronteiras nem assimetrias de poder."
+      ],
+      "check": [
+        "Relacione redes globais e capacidade regulatória dos Estados."
+      ]
+    },
+    "Comércio internacional": {
+      "theory": [
+        "Trocas internacionais são influenciadas por vantagens produtivas, infraestrutura, câmbio, tarifas e acordos. Dependências comerciais podem ter implicações geopolíticas."
+      ],
+      "worked": [
+        "Um país dependente de um único fornecedor de insumos pode buscar diversificação para reduzir vulnerabilidade."
+      ],
+      "warnings": [
+        "Comércio internacional não se resume a exportações de mercadorias."
+      ],
+      "check": [
+        "Compare eficiência econômica e segurança de abastecimento."
+      ]
+    },
+    "Blocos econômicos": {
+      "theory": [
+        "Blocos econômicos estabelecem graus variados de integração comercial e institucional. Zonas de livre comércio, uniões aduaneiras e mercados comuns possuem características diferentes."
+      ],
+      "worked": [
+        "Uma zona de livre comércio reduz barreiras internas, enquanto uma união aduaneira prevê política tarifária externa comum."
+      ],
+      "warnings": [
+        "A participação em um bloco não implica necessariamente moeda única."
+      ],
+      "check": [
+        "Distinga liberalização comercial interna e tarifa externa comum."
+      ]
+    },
+    "União Europeia": {
+      "theory": [
+        "A União Europeia é uma organização de integração regional com instituições próprias, mercado interno e competências atribuídas por tratados. Nem todos os integrantes utilizam o euro."
+      ],
+      "worked": [
+        "A integração monetária da zona do euro abrange um subconjunto de países da União Europeia."
+      ],
+      "warnings": [
+        "União Europeia, zona do euro e espaço Schengen não são recortes idênticos."
+      ],
+      "check": [
+        "Diferencie integração econômica, monetária e de circulação."
+      ]
+    },
+    "Migração internacional": {
+      "theory": [
+        "Migração internacional envolve mudança de residência entre países e pode decorrer de trabalho, família, estudos, conflitos ou outras razões. Políticas migratórias afetam rotas e condições de acesso."
+      ],
+      "worked": [
+        "Redes familiares podem facilitar a instalação de novos migrantes no destino."
+      ],
+      "warnings": [
+        "Não confunda fluxo anual de migrantes com população estrangeira residente."
+      ],
+      "check": [
+        "Explique como políticas de fronteira influenciam trajetórias migratórias."
+      ]
+    },
+    "Migrações": {
+      "theory": [
+        "Migrações podem ser internas ou internacionais e variar em duração, motivação e grau de voluntariedade. Suas consequências incluem mudanças demográficas e econômicas nos locais de origem e destino."
+      ],
+      "worked": [
+        "A saída de adultos jovens pode alterar a composição etária da região de origem."
+      ],
+      "warnings": [
+        "Mobilidade cotidiana não implica mudança de residência habitual."
+      ],
+      "check": [
+        "Compare migração interna, internacional e deslocamento pendular."
+      ]
+    },
+    "Refugiados e proteção": {
+      "theory": [
+        "A proteção internacional de refugiados se relaciona a critérios jurídicos de perseguição e, em determinados marcos regionais, a outras circunstâncias graves. Solicitantes de refúgio aguardam decisão sobre o pedido."
+      ],
+      "worked": [
+        "Uma pessoa deslocada dentro de seu próprio país não se torna automaticamente refugiada segundo a definição internacional usual."
+      ],
+      "warnings": [
+        "Nem todo migrante é refugiado; a distinção jurídica não elimina direitos humanos."
+      ],
+      "check": [
+        "Diferencie refugiado, solicitante de refúgio e deslocado interno."
+      ]
+    },
+    "Organizações internacionais": {
+      "theory": [
+        "Organizações internacionais coordenam cooperação entre participantes segundo regras e competências institucionais. Podem atuar em segurança, comércio, saúde ou integração regional."
+      ],
+      "worked": [
+        "A ONU e a Organização Mundial do Comércio possuem finalidades e mecanismos institucionais distintos."
+      ],
+      "warnings": [
+        "Nem todas as organizações internacionais têm os mesmos membros ou poderes."
+      ],
+      "check": [
+        "Compare duas organizações considerando finalidade e instrumentos."
+      ]
+    },
+    "Recursos estratégicos": {
+      "theory": [
+        "Recursos estratégicos são insumos cuja disponibilidade afeta funções econômicas, tecnológicas ou de segurança. A relevância depende de demanda, alternativas, concentração produtiva e capacidade de processamento."
+      ],
+      "worked": [
+        "Minerais utilizados em baterias podem ganhar importância estratégica com expansão da eletrificação."
+      ],
+      "warnings": [
+        "Abundância geológica não equivale à capacidade de oferta comercial."
+      ],
+      "check": [
+        "Explique como concentração de fornecedores afeta vulnerabilidade."
+      ]
+    },
+    "Segurança energética": {
+      "theory": [
+        "Segurança energética envolve disponibilidade, confiabilidade, acessibilidade econômica e capacidade de lidar com interrupções de fornecimento. Diversificação, eficiência e infraestrutura influenciam resiliência."
+      ],
+      "worked": [
+        "Uma matriz dependente de um único combustível importado pode ser sensível a interrupções externas."
+      ],
+      "warnings": [
+        "Autossuficiência não é a única estratégia para segurança energética."
+      ],
+      "check": [
+        "Compare diversificação de fontes, fornecedores e redução de demanda."
+      ]
+    },
+    "Multipolaridade": {
+      "theory": [
+        "Multipolaridade descreve distribuição de capacidades e influência entre vários centros de poder internacional. A posição relativa varia conforme dimensões militares, econômicas, tecnológicas e diplomáticas."
+      ],
+      "worked": [
+        "Um país pode exercer grande influência comercial sem possuir capacidade militar equivalente à de outras potências."
+      ],
+      "warnings": [
+        "Multipolaridade não significa igualdade de poder entre Estados."
+      ],
+      "check": [
+        "Diferencie distribuição de poder unipolar, bipolar e multipolar."
+      ]
+    },
+    "Geopolítica ambiental": {
+      "theory": [
+        "Geopolítica ambiental analisa disputas e cooperação relacionadas a recursos, riscos ambientais e responsabilidades transfronteiriças. Interesses nacionais, justiça climática e financiamento influenciam negociações."
+      ],
+      "worked": [
+        "Bacias internacionais exigem coordenação entre países para lidar com usos concorrentes da água."
+      ],
+      "warnings": [
+        "Problemas ambientais não respeitam fronteiras, mas políticas e impactos são territorialmente desiguais."
+      ],
+      "check": [
+        "Explique por que cooperação é necessária na gestão de recursos compartilhados."
+      ]
+    }
   }
 };
