@@ -672,10 +672,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
   "Leitura e Interpretação": {
     "Skimming": {
       "theory": [
-        "Skimming é leitura rápida para identificar assunto, estrutura e ideia geral antes de examinar detalhes. Títulos, subtítulos, introduções e palavras recorrentes ajudam a formular hipóteses."
+        "Skimming é leitura rápida para identificar assunto, estrutura e ideia geral antes de examinar detalhes. Títulos, subtítulos, introduções e palavras recorrentes ajudam a formular hipóteses.",
+        "Antes de ler em detalhes, observe o título, as divisões do texto, a frase inicial de cada parágrafo e palavras recorrentes. Procure identificar o assunto geral e a organização das informações. Essa estratégia é especialmente útil quando o tempo disponível é limitado. Ela não substitui a leitura cuidadosa da passagem que fundamenta uma resposta. Diferencie tema, que indica sobre o que o texto trata, e ideia principal, que informa o que o texto afirma sobre esse tema."
       ],
       "worked": [
-        "Em artigo com título Renewable Energy e parágrafos sobre solar e wind power, a leitura inicial indica discussão sobre fontes renováveis."
+        "Em artigo com título Renewable Energy e parágrafos sobre solar e wind power, a leitura inicial indica discussão sobre fontes renováveis.",
+        "Leia rapidamente este texto original: Many students use digital libraries because they can access books from home. However, some readers still prefer printed materials. Schools can support both groups by offering different reading formats. O tema é o acesso a materiais de leitura; a ideia central é que diferentes formatos podem atender a necessidades distintas. O texto não afirma que todos os alunos preferem livros digitais. Agora leia novamente, destacando digital libraries, printed materials e different reading formats. O conectivo however anuncia contraste entre preferências. Se a questão solicitar o assunto, responda com uma síntese geral, não com um detalhe isolado como acesso em casa. Em uma segunda leitura, localize as evidências específicas. O skimming fornece um mapa provisório do texto que precisa ser confirmado quando a pergunta exige precisão."
       ],
       "warnings": [
         "Skimming não substitui a leitura cuidadosa para confirmar uma resposta específica."
@@ -686,10 +688,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Scanning": {
       "theory": [
-        "Scanning consiste em buscar informação específica, como data, preço, nome ou número, sem ler linearmente todo o texto. A busca depende de pistas visuais e palavras associadas."
+        "Scanning consiste em buscar informação específica, como data, preço, nome ou número, sem ler linearmente todo o texto. A busca depende de pistas visuais e palavras associadas.",
+        "A leitura seletiva começa pela definição da informação procurada. Nomes próprios, algarismos, unidades, datas e palavras equivalentes ao termo da pergunta podem funcionar como pistas. Em horários de transporte, tabelas de preços e instruções, é possível saltar entre linhas e colunas até localizar um dado. Depois de encontrá-lo, leia o contexto próximo para confirmar se corresponde à condição solicitada. Uma informação visualmente semelhante pode pertencer a outra categoria."
       ],
       "worked": [
-        "Em horário de trem, procure diretamente o destino e a coluna departure para localizar a saída."
+        "Em horário de trem, procure diretamente o destino e a coluna departure para localizar a saída.",
+        "Examine este aviso fictício: Library opening hours: Monday to Friday, 8 a.m.–6 p.m.; Saturday, 9 a.m.–1 p.m.; Sunday, closed. Book returns are accepted until 15 minutes before closing. A pergunta What time can visitors return books on Saturday? exige localizar Saturday, identificar o encerramento às 13h e considerar a restrição de quinze minutos. O limite é 12h45. A resposta 1 p.m. confunde fechamento e devolução. Para a pergunta Is the library open on Sunday?, localize Sunday e confirme closed. Não é necessário traduzir todas as palavras para resolver esses itens. Entretanto, quando uma expressão como except, until ou only modifica o dado encontrado, ignorá-la pode produzir erro. Pratique identificar dois horários e explicar a condição associada a cada um."
       ],
       "warnings": [
         "Não selecione o primeiro número encontrado sem conferir unidade e contexto."
@@ -700,10 +704,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Cognatos": {
       "theory": [
-        "Cognatos são palavras historicamente relacionadas entre línguas; semelhanças de forma e significado podem apoiar leitura, mas não garantem equivalência em todo contexto."
+        "Cognatos são palavras historicamente relacionadas entre línguas; semelhanças de forma e significado podem apoiar leitura, mas não garantem equivalência em todo contexto.",
+        "Palavras de origem relacionada podem apresentar semelhanças que facilitam a identificação de conceitos. Termos como biology, hospital, culture e important são úteis em textos acadêmicos e informativos. A semelhança pode ocorrer mesmo quando a grafia e a pronúncia diferem. Entretanto, relações históricas entre palavras não garantem que todos os sentidos atuais sejam equivalentes. Observe a classe gramatical, a combinação com outras palavras e a situação descrita."
       ],
       "worked": [
-        "Information, culture e music podem ser associados a informação, cultura e música."
+        "Information, culture e music podem ser associados a informação, cultura e música.",
+        "Considere o trecho original: The local community organized an educational campaign to promote environmental conservation. Volunteers distributed information about recycling and the responsible use of natural resources. Palavras como community, organized, educational, campaign, conservation, information e natural ajudam a reconstruir a mensagem: uma comunidade organizou campanha educativa sobre conservação ambiental. Mesmo sem conhecer distributed, é possível inferir, pelo objeto information e pelo agente volunteers, que houve divulgação ou distribuição. Entretanto, local não designa automaticamente um lugar como substantivo nessa construção: the local community significa a comunidade da região. Em uma prova, use cognatos para formular uma hipótese sobre o texto e confirme-a com verbos, negações e conectivos. Identifique cinco palavras semelhantes ao português e explique por que o sentido proposto se ajusta à frase. Evite concluir que o texto trata de uma campanha governamental, pois essa autoria não foi indicada."
       ],
       "warnings": [
         "Nem toda palavra parecida é cognato com significado equivalente."
@@ -714,10 +720,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Falsos cognatos": {
       "theory": [
-        "Falsos amigos são palavras de aparência semelhante com sentidos diferentes ou apenas parcialmente coincidentes. A tradução exige atenção ao contexto e à acepção específica."
+        "Falsos amigos são palavras de aparência semelhante com sentidos diferentes ou apenas parcialmente coincidentes. A tradução exige atenção ao contexto e à acepção específica.",
+        "Falsos amigos podem produzir interpretações plausíveis na aparência, mas incompatíveis com o texto. Actually frequentemente significa na verdade; pretend significa fingir; sensible significa sensato; library significa biblioteca. Algumas palavras compartilham apenas parte de seus sentidos, como argument, que pode designar argumento ou discussão. A tradução depende da acepção em uso, e não de uma equivalência fixa para toda ocorrência."
       ],
       "worked": [
-        "Actually geralmente significa na verdade; currently significa atualmente. Pretend significa fingir, não pretender."
+        "Actually geralmente significa na verdade; currently significa atualmente. Pretend significa fingir, não pretender.",
+        "Leia: At first, the manager thought the project was complete. Actually, several important documents were missing. The team eventually found them in the library. A expressão actually corrige a expectativa inicial e significa na verdade. Eventually indica por fim, não ocasionalmente; library é biblioteca. A tradução contextual é: inicialmente, o gerente pensou que o projeto estava completo; na verdade, faltavam documentos importantes; por fim, a equipe os encontrou na biblioteca. Compare com She pretended to be asleep, que significa Ela fingiu estar dormindo, e She intended to sleep, que expressa intenção. O contexto sintático ajuda a separar pretend e intend. Pratique substituindo cada falso amigo por sua interpretação correta e releia a frase inteira para verificar coerência. Não conclua que as palavras semelhantes devem ser sempre evitadas: elas podem ter sentidos compartilhados em determinados contextos. O objetivo é escolher a acepção adequada."
       ],
       "warnings": [
         "Não conclua significado apenas pela semelhança ortográfica."
@@ -728,10 +736,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Inferência contextual": {
       "theory": [
-        "Inferência contextual usa pistas sintáticas, semânticas e discursivas para formular hipóteses sobre palavras ou ideias desconhecidas. A hipótese deve permanecer compatível com o texto."
+        "Inferência contextual usa pistas sintáticas, semânticas e discursivas para formular hipóteses sobre palavras ou ideias desconhecidas. A hipótese deve permanecer compatível com o texto.",
+        "A inferência utiliza informações disponíveis para construir uma hipótese sobre um significado não explícito. Pistas podem incluir palavras vizinhas, definições, exemplos, contraste, consequências e classe gramatical. Primeiro determine se a palavra desconhecida nomeia uma entidade, descreve uma característica ou indica uma ação. Depois teste uma interpretação aproximada na frase. Não é necessário identificar uma tradução exata quando a questão solicita apenas a ideia central."
       ],
       "worked": [
-        "The road was slippery after the rain, so drivers slowed down. A consequência sugere que slippery significa escorregadia."
+        "The road was slippery after the rain, so drivers slowed down. A consequência sugere que slippery significa escorregadia.",
+        "Leia: The path was slippery after the rain, so the hikers walked slowly to avoid falling. Mesmo sem conhecer slippery, as expressões after the rain, walked slowly e avoid falling sugerem uma superfície escorregadia. A conjunção so conecta a condição do caminho à mudança de comportamento. O texto não informa que alguém caiu. Em outro exemplo, The room was crowded; there were no empty seats, a segunda oração explica crowded como cheio ou lotado. Pratique distinguir informação explícita de inferência: a chuva ocorreu e os caminhantes reduziram a velocidade são dados expressos; a necessidade de cuidado por causa da superfície pode ser deduzida. Se uma alternativa disser que os caminhantes abandonaram a viagem, ela introduz um evento não sustentado. Verifique sempre se a hipótese é necessária ou apenas uma possibilidade compatível."
       ],
       "warnings": [
         "Não invente informações que o texto não permite deduzir."
@@ -742,10 +752,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Referência pronominal": {
       "theory": [
-        "Pronomes e demonstrativos podem retomar entidades, ideias ou situações já mencionadas. Número, coerência semântica e estrutura ajudam a identificar o referente."
+        "Pronomes e demonstrativos podem retomar entidades, ideias ou situações já mencionadas. Número, coerência semântica e estrutura ajudam a identificar o referente.",
+        "Pronomes pessoais, possessivos e demonstrativos evitam repetições, conectando informações ao longo do texto. Para localizar o referente, examine os possíveis antecedentes, a concordância de número e a compatibilidade semântica. O antecedente nem sempre é o substantivo mais próximo. Um demonstrativo como this pode retomar uma oração inteira, enquanto it pode desempenhar função gramatical sem referente nominal, como em It is raining."
       ],
       "worked": [
-        "The students finished their projects. They presented them on Monday. They retoma students; them retoma projects."
+        "The students finished their projects. They presented them on Monday. They retoma students; them retoma projects.",
+        "Leia: The students borrowed several books from the library. They returned them on Friday, but one was damaged. This worried the librarian. They retoma the students; them retoma several books; one designa um dos livros; this retoma a situação de um livro danificado. O bibliotecário não está necessariamente preocupado com todos os livros. Compare The school opened a new reading room. It is available every afternoon. It refere-se naturalmente à sala, porque essa é a entidade disponibilizada no período. Em textos com muitos personagens, construa uma pequena lista de referentes antes de responder. Reescreva They returned them como The students returned the books, observando a preservação da informação. Se dois substantivos forem semanticamente possíveis, procure pistas nas frases seguintes. A coesão referencial exige que a interpretação seja compatível com o conjunto da passagem, não apenas com a proximidade das palavras."
       ],
       "warnings": [
         "O referente nem sempre é o substantivo mais próximo."
@@ -756,10 +768,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Conectivos de contraste": {
       "theory": [
-        "But, however, although e whereas sinalizam contraste ou concessão. Diferem na sintaxe: although introduz oração subordinada, enquanto however frequentemente conecta enunciados independentes."
+        "But, however, although e whereas sinalizam contraste ou concessão. Diferem na sintaxe: although introduz oração subordinada, enquanto however frequentemente conecta enunciados independentes.",
+        "Conectivos de contraste podem coordenar enunciados, introduzir concessão ou organizar comparação entre situações. But liga elementos de função semelhante; although e even though introduzem uma oração concessiva; however frequentemente atua como advérbio conectivo; whereas destaca diferenças entre elementos comparados. Essas formas não são intercambiáveis sem ajustes de estrutura e pontuação. O leitor deve localizar as proposições relacionadas antes de identificar o efeito argumentativo."
       ],
       "worked": [
-        "Although it was raining, we went out. It was raining; however, we went out."
+        "Although it was raining, we went out. It was raining; however, we went out.",
+        "Compare The course is free, but some students cannot attend e Although the course is free, some students cannot attend. As duas frases reconhecem gratuidade e apresentam uma limitação à participação. Em The course is free. However, some students cannot attend, a oposição aparece entre períodos independentes. Já Some students prefer online classes, whereas others prefer face-to-face classes compara grupos. Em uma questão, não deduza que a gratuidade é a causa direta da ausência: o contraste indica que a condição favorável não garante participação. Um possível contexto acrescentaria horários incompatíveis ou falta de transporte, mas essas causas não estão expressas nas frases. Pratique reescrever a primeira construção usando although e verificar a pontuação. Identifique também se o conectivo introduz uma objeção, uma concessão ou uma comparação. Essa análise melhora a interpretação de textos argumentativos e informativos."
       ],
       "warnings": [
         "Não combine although e but como marcadores redundantes na mesma construção padrão."
@@ -770,10 +784,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Conectivos de causa": {
       "theory": [
-        "Because, since e as podem introduzir causas; so e therefore frequentemente apresentam consequências. Because of é seguido por expressão nominal."
+        "Because, since e as podem introduzir causas; so e therefore frequentemente apresentam consequências. Because of é seguido por expressão nominal.",
+        "Because introduz uma oração que explica a razão de um acontecimento. Because of normalmente é seguido por substantivo ou grupo nominal: because it rained e because of the rain. Since e as também podem introduzir causas, mas possuem outros usos; since pode indicar um ponto inicial no tempo. So, therefore e as a result geralmente apresentam consequência ou inferência. A direção da relação é importante: a causa explica o efeito, enquanto a consequência decorre da condição anterior."
       ],
       "worked": [
-        "She stayed home because she was sick. She was sick, so she stayed home."
+        "She stayed home because she was sick. She was sick, so she stayed home.",
+        "Leia: The outdoor event was cancelled because heavy rain made the area unsafe. As a result, the organizers offered an indoor activity. A chuva intensa tornou a área insegura, o que motivou o cancelamento; a oferta de atividade interna aparece como consequência da situação. Reescreva The event was cancelled because of heavy rain, preservando a razão, embora a explicação sobre segurança fique menos explícita. Compare Since the library opened, more students have used its services, em que since indica tempo, e Since the library is closed today, we will study at home, em que introduz justificativa. Em uma prova, identifique o segmento que explica por quê e aquele que apresenta o resultado. Evite trocar a direção causal ou interpretar automaticamente toda ocorrência de since como porque. Contexto e estrutura determinam sua função."
       ],
       "warnings": [
         "Because of não introduz diretamente uma oração finita: because of the rain, não because of it rained."
@@ -784,10 +800,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Identificação de opinião": {
       "theory": [
-        "Opiniões expressam avaliações, preferências ou interpretações, enquanto afirmações factuais podem ser verificadas por evidências. Marcadores como I believe e adjetivos avaliativos ajudam a distinguir."
+        "Opiniões expressam avaliações, preferências ou interpretações, enquanto afirmações factuais podem ser verificadas por evidências. Marcadores como I believe e adjetivos avaliativos ajudam a distinguir.",
+        "Uma afirmação factual descreve algo que pode ser confrontado com evidências; uma opinião expressa avaliação, preferência, interpretação ou posicionamento. Marcadores como in my view, I think, should e adjetivos avaliativos ajudam a reconhecer opiniões, mas uma avaliação pode aparecer sem esses elementos. Um dado numérico não garante que a afirmação seja verdadeira: sua fonte e metodologia precisam ser consideradas. Diferencie também a opinião do autor daquela atribuída a outra pessoa."
       ],
       "worked": [
-        "The museum opened in 1990 é verificável; it is the best museum é avaliação."
+        "The museum opened in 1990 é verificável; it is the best museum é avaliação.",
+        "Leia: The museum opened in 2015 and offers three exhibitions. According to its director, the new exhibition is the most inspiring project in the city's history. Some visitors disagree and say that the previous exhibition was more accessible. A abertura em 2015 e o número de exposições são afirmações verificáveis. Most inspiring expressa uma avaliação atribuída ao diretor, enquanto more accessible pode representar a avaliação dos visitantes nesse contexto. O texto não declara que o próprio narrador concorda com essas opiniões. Se a pergunta solicitar a posição do diretor, localize According to its director. Se solicitar um fato, escolha uma informação passível de verificação, não uma preferência. Pratique separar as frases em dados, opiniões atribuídas e interpretação do narrador. Observe que opiniões podem ser fundamentadas por fatos, mas não se tornam automaticamente fatos por apresentarem uma justificativa."
       ],
       "warnings": [
         "Uma opinião pode conter dados e uma afirmação factual pode estar incorreta."
@@ -798,10 +816,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Propósito do texto": {
       "theory": [
-        "Propósito comunicativo é a função predominante de um texto, como informar, persuadir, instruir, entreter ou solicitar. Gênero, público e recursos linguísticos fornecem evidências."
+        "Propósito comunicativo é a função predominante de um texto, como informar, persuadir, instruir, entreter ou solicitar. Gênero, público e recursos linguísticos fornecem evidências.",
+        "O propósito comunicativo pode ser inferido pelo gênero, destinatário, assunto, recursos linguísticos e ação esperada. Notícias frequentemente informam; anúncios procuram persuadir; manuais orientam procedimentos; convites solicitam participação. Um mesmo texto pode apresentar funções secundárias. O leitor deve identificar a finalidade predominante no trecho analisado, em vez de classificar o texto apenas pela presença de uma imagem ou de uma palavra."
       ],
       "worked": [
-        "Uma receita com imperativos e etapas visa instruir; um anúncio com chamada de ação busca persuadir."
+        "Uma receita com imperativos e etapas visa instruir; um anúncio com chamada de ação busca persuadir.",
+        "Compare dois textos originais. A: The community center will open a new computer room on Monday. It will offer twelve computers and free internet access. B: Want to improve your digital skills? Join our free workshops! Register at the community center by Friday. O primeiro fornece informações sobre a abertura e os recursos disponíveis. O segundo utiliza pergunta direta, imperativo e prazo para incentivar inscrições. Ambos tratam de serviços comunitários, mas possuem objetivos diferentes. Em B, Register é uma instrução que contribui para a finalidade persuasiva. Se uma questão perguntar why the text was written, a resposta adequada é incentivar a participação, e não simplesmente descrever computadores. Pratique identificar o público provável e a ação esperada em cada passagem. Não confunda tema com finalidade: conhecer o assunto não basta para determinar o que o autor pretende realizar por meio do texto."
       ],
       "warnings": [
         "Tema e propósito não são a mesma coisa: textos sobre saúde podem informar ou vender."
@@ -814,10 +834,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
   "Escrita em Inglês": {
     "Frase com sujeito e verbo": {
       "theory": [
-        "Orações declarativas inglesas normalmente exigem sujeito expresso e verbo finito; imperativos admitem sujeito you implícito. Complementos dependem da valência verbal."
+        "Orações declarativas inglesas normalmente exigem sujeito expresso e verbo finito; imperativos admitem sujeito you implícito. Complementos dependem da valência verbal.",
+        "Uma oração independente costuma apresentar sujeito e verbo finito, formando uma unidade capaz de expressar uma afirmação. Em inglês, sujeitos gramaticais como it e there aparecem em construções nas quais o português pode não exigir um sujeito expresso. It is cold descreve uma condição climática; There are two books on the table indica existência. Imperativos, como Open the door, normalmente deixam you implícito. A necessidade de objeto ou complemento depende do verbo."
       ],
       "worked": [
-        "She works. They bought a car. Close the door é imperativo."
+        "She works. They bought a car. Close the door é imperativo.",
+        "Compare três produções de estudantes: My sister studies English; Is raining today; The students in the classroom. A primeira contém sujeito, verbo finito e objeto. A segunda precisa do sujeito gramatical it: It is raining today. A terceira é apenas um grupo nominal e pode ser completada como The students in the classroom are studying. Em contraste, Please sit down é uma instrução completa, mesmo sem sujeito escrito. Ao revisar, destaque o sujeito e o verbo principal de cada oração. Se houver um auxiliar, confira se a construção verbal está completa: She is reading, e não She reading. Em uma frase sobre existência, There are several options concorda com o plural em uso escrito padrão. Produza uma afirmação sobre rotina, uma sobre clima e uma instrução; explique como o sujeito funciona em cada caso."
       ],
       "warnings": [
         "Não traduza sujeito oculto português automaticamente: Is raining deve ser It is raining."
@@ -828,10 +850,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Pontuação": {
       "theory": [
-        "Pontuação delimita unidades sintáticas e organiza relações de sentido. Ponto encerra declarativas, interrogação marca perguntas diretas e vírgulas podem separar itens ou orações conforme regras."
+        "Pontuação delimita unidades sintáticas e organiza relações de sentido. Ponto encerra declarativas, interrogação marca perguntas diretas e vírgulas podem separar itens ou orações conforme regras.",
+        "A pontuação auxilia a organização de ideias e a identificação de relações sintáticas. O ponto final encerra uma afirmação; o ponto de interrogação sinaliza uma pergunta direta; a vírgula separa determinados elementos de listas e estruturas subordinadas. Em inglês formal, não se deve unir duas orações independentes apenas com vírgula, fenômeno chamado comma splice. É possível usar ponto, ponto e vírgula ou uma conjunção adequada, conforme a relação pretendida."
       ],
       "worked": [
-        "I bought apples, oranges, and bananas. Are you ready?"
+        "I bought apples, oranges, and bananas. Are you ready?",
+        "Examine: The class ended, the students went home. As duas partes são orações independentes. Uma correção é The class ended, and the students went home; outra é The class ended. The students went home. Em Because the class ended early, the students went home, a vírgula separa a oração causal inicial da principal. Compare a pergunta direta Where is the library? com a indireta Could you tell me where the library is? Ambas recebem interrogação porque funcionam como perguntas completas, mas a oração indireta possui ordem declarativa. Em He asked where the library was, o período é declarativo e termina com ponto. Revise ainda a lista books, notebooks and pens; a vírgula antes do último and pode depender do estilo editorial. Priorize clareza e consistência, não uma tradução automática dos padrões portugueses."
       ],
       "warnings": [
         "Não una duas orações independentes apenas por vírgula em escrita formal: use ponto, ponto e vírgula ou conjunção adequada."
@@ -842,10 +866,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Maiúsculas": {
       "theory": [
-        "Em inglês, iniciais maiúsculas marcam início de frase, nomes próprios, dias, meses, nacionalidades, idiomas e o pronome I. Títulos seguem convenções que variam."
+        "Em inglês, iniciais maiúsculas marcam início de frase, nomes próprios, dias, meses, nacionalidades, idiomas e o pronome I. Títulos seguem convenções que variam.",
+        "A capitalização em inglês identifica início de períodos, nomes próprios e determinadas categorias lexicais. Dias e meses são escritos Monday e January; nacionalidades e idiomas, Brazilian e English. O pronome I mantém maiúscula mesmo no meio de uma frase. Termos genéricos como school, summer e mathematics normalmente permanecem em minúscula quando não integram nomes próprios ou títulos. Convenções de títulos variam entre estilos editoriais."
       ],
       "worked": [
-        "I study English on Monday in Brazil."
+        "I study English on Monday in Brazil.",
+        "Revise a frase on monday, i met a brazilian student who speaks english. A forma corrigida é On Monday, I met a Brazilian student who speaks English. On inicia o período, Monday é dia da semana, I é pronome pessoal, Brazilian indica nacionalidade e English nomeia o idioma. Em My sister studies mathematics at Green Valley School, mathematics é uma disciplina genérica, mas Green Valley School é um nome institucional fictício. Compare I visited the city in summer e I visited the city in July: summer permanece normalmente em minúscula, July recebe maiúscula. Em mensagens digitais informais, pessoas podem abandonar algumas convenções, mas o estudante deve dominá-las para textos acadêmicos e profissionais. Pratique escrevendo três frases sobre uma data, um país e um idioma. Revise também se o uso de maiúsculas em títulos segue o padrão escolhido de maneira consistente."
       ],
       "warnings": [
         "Não use maiúscula indiscriminadamente para todos os substantivos comuns."
@@ -856,10 +882,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Conectivo and": {
       "theory": [
-        "And coordena elementos de função semelhante e pode acrescentar informações ou indicar sequência contextual. Em listas, a vírgula antes do último and depende da convenção editorial."
+        "And coordena elementos de função semelhante e pode acrescentar informações ou indicar sequência contextual. Em listas, a vírgula antes do último and depende da convenção editorial.",
+        "And coordena palavras, grupos ou orações, acrescentando informações que compartilham uma função sintática. Pode combinar substantivos, adjetivos e verbos: books and pens, clear and concise, read and write. Entre orações independentes, frequentemente recebe vírgula antes da conjunção na escrita formal. Quando os verbos compartilham o mesmo sujeito, nem sempre é necessário repeti-lo. A interpretação de sequência temporal pode decorrer do contexto, não da conjunção isoladamente."
       ],
       "worked": [
-        "She bought bread and milk. He opened the door and walked in."
+        "She bought bread and milk. He opened the door and walked in.",
+        "Leia: Maya bought a notebook and a pen. She opened the notebook and wrote her name. Her friend arrived, and they started the activity. A primeira ocorrência une objetos; a segunda une ações com sujeito compartilhado; a terceira coordena duas orações independentes. A tradução acompanha essas relações: comprou um caderno e uma caneta; abriu o caderno e escreveu o nome; a amiga chegou e elas começaram a atividade. Em The instructions were short and clear, and liga dois adjetivos. Compare com The instructions were short but confusing, em que but estabelece contraste. Para melhorar um texto, evite encadear muitas orações com and quando as ideias exigem relações de causa, consequência ou oposição. Reescreva uma lista de atividades com and e depois divida um período excessivamente longo em duas frases. Verifique se os elementos coordenados apresentam estrutura paralela."
       ],
       "warnings": [
         "Não use and para unir ideias cuja relação causal precise ser explicitada."
@@ -870,10 +898,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Conectivo but": {
       "theory": [
-        "But coordena elementos contrastantes e frequentemente indica expectativa contrariada. Entre duas orações independentes, a vírgula é comum na escrita formal."
+        "But coordena elementos contrastantes e frequentemente indica expectativa contrariada. Entre duas orações independentes, a vírgula é comum na escrita formal.",
+        "But introduz oposição, contraste ou expectativa contrariada. Pode conectar adjetivos, grupos nominais em certas construções e orações independentes. Em uma frase como The task is simple but time-consuming, os adjetivos apresentam características que podem coexistir apesar da expectativa de que uma tarefa simples seja rápida. Quando conecta orações independentes, a vírgula é frequentemente adequada. Although permite expressar contraste por subordinação, com ajustes de estrutura."
       ],
       "worked": [
-        "I studied hard, but the test was difficult. Small but useful coordena adjetivos."
+        "I studied hard, but the test was difficult. Small but useful coordena adjetivos.",
+        "Considere I wanted to attend the workshop, but I had to work. A primeira oração apresenta uma intenção, a segunda informa um impedimento. A tradução é Eu queria participar da oficina, mas precisava trabalhar. Reescreva Although I wanted to attend the workshop, I had to work. Observe que although introduz a condição concessiva e normalmente não precisa ser combinado com but na mesma construção. Em The course is affordable but demanding, but conecta dois adjetivos, sem necessidade de vírgula nesse exemplo. Compare com The course is affordable and demanding, que apresenta características sem enfatizar oposição. Em uma atividade de escrita, produza duas frases contrastando vantagens e dificuldades de estudar online. Depois verifique se a segunda ideia contraria uma expectativa realmente criada pela primeira. Não use but apenas como substituto decorativo de and quando não houver contraste."
       ],
       "warnings": [
         "But não introduz necessariamente a causa do primeiro enunciado."
@@ -884,10 +914,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Conectivo because": {
       "theory": [
-        "Because introduz uma oração causal e permite justificar uma afirmação. Se a oração subordinada aparece primeiro, normalmente é seguida de vírgula."
+        "Because introduz uma oração causal e permite justificar uma afirmação. Se a oração subordinada aparece primeiro, normalmente é seguida de vírgula.",
+        "Because introduz uma oração subordinada causal, com sujeito e verbo próprios. A estrutura permite explicar o motivo de uma afirmação, como I stayed home because I was tired. Quando a oração causal aparece primeiro, costuma ser seguida por vírgula. Because of, por sua vez, é uma expressão prepositiva seguida de um grupo nominal, como because of the delay. So introduz frequentemente o resultado, invertendo a organização discursiva da causa e do efeito."
       ],
       "worked": [
-        "Because it was late, we left. We left because it was late."
+        "Because it was late, we left. We left because it was late.",
+        "Compare We cancelled the picnic because it was raining e Because it was raining, we cancelled the picnic. Ambas apresentam a chuva como causa do cancelamento. Uma versão com because of é We cancelled the picnic because of the rain. Já It was raining, so we cancelled the picnic inicia pelo motivo e apresenta depois a consequência. Em uma resposta curta a Why did you leave early?, Because I had an appointment é aceitável como fragmento contextual, embora em um texto formal independente normalmente precise de uma oração principal. Pratique corrigir She stayed home because of she was ill para She stayed home because she was ill, ou because of her illness. O exemplo mostra que a escolha depende da estrutura que segue o conectivo. Ao escrever uma justificativa, assegure que a causa realmente explica a afirmação, em vez de apenas repetir a mesma ideia."
       ],
       "warnings": [
         "Não confunda because com because of, que introduz grupo nominal."
@@ -898,10 +930,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Parágrafos": {
       "theory": [
-        "Um parágrafo organiza uma ideia central, apoiada por explicações, exemplos e conexões. A frase temática é frequente em textos expositivos, embora nem todo gênero a exija explicitamente."
+        "Um parágrafo organiza uma ideia central, apoiada por explicações, exemplos e conexões. A frase temática é frequente em textos expositivos, embora nem todo gênero a exija explicitamente.",
+        "Um parágrafo expositivo desenvolve uma unidade de sentido. Uma frase temática pode apresentar o ponto central, seguida por explicações, exemplos e relações entre informações. As frases não precisam ter um comprimento uniforme, mas devem contribuir para a progressão da ideia. Expressões como for example, however e therefore podem orientar o leitor, desde que correspondam à relação pretendida. Pronomes e repetições seletivas ajudam a manter referências claras."
       ],
       "worked": [
-        "Public transport reduces traffic. Buses can carry many passengers, and reliable services can encourage drivers to leave their cars at home."
+        "Public transport reduces traffic. Buses can carry many passengers, and reliable services can encourage drivers to leave their cars at home.",
+        "Leia este parágrafo original: Public libraries provide valuable learning opportunities. Students can use books, computers and quiet study areas without buying every resource themselves. For example, a student preparing for an examination may access reference materials at a local library. These services can reduce some barriers to independent study. A primeira frase apresenta a ideia central; a segunda explica recursos; a terceira fornece exemplo; a última relaciona os serviços ao acesso à aprendizagem. A expressão These services retoma os recursos mencionados. Uma frase sobre o clima de outra cidade, sem relação com o argumento, interromperia a unidade. Escreva agora um parágrafo sobre a organização do tempo de estudo, com uma afirmação, uma explicação e um exemplo. Revise se cada frase acrescenta informação e se a conclusão não generaliza além do que foi apresentado. O objetivo é coerência, não atingir uma contagem fixa de frases."
       ],
       "warnings": [
         "Não reúna temas desconexos sem relação ou transição."
@@ -912,10 +946,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "E-mail informal": {
       "theory": [
-        "E-mails informais usam saudação, contexto, mensagem e despedida apropriadas à relação. Contrações e vocabulário cotidiano podem tornar o texto natural."
+        "E-mails informais usam saudação, contexto, mensagem e despedida apropriadas à relação. Contrações e vocabulário cotidiano podem tornar o texto natural.",
+        "Mensagens informais geralmente apresentam uma saudação, uma abertura breve, o assunto principal e uma despedida. Hi e Hey podem ser adequados entre pessoas próximas; Thanks, See you soon e Take care são fechamentos possíveis. Contrações como I'm, I'll e can't são frequentes. A informalidade não elimina a necessidade de clareza: datas, locais e pedidos devem permanecer compreensíveis. O registro depende da relação com o destinatário e do objetivo."
       ],
       "worked": [
-        "Hi Alex, I'm free on Saturday. Do you want to meet for coffee? See you, Ana."
+        "Hi Alex, I'm free on Saturday. Do you want to meet for coffee? See you, Ana.",
+        "Exemplo original: Hi, Emma! I hope you're doing well. I'm planning to visit the museum on Saturday. Would you like to join me? We could meet at the entrance at 10 a.m. Let me know if that works for you. See you soon, Alex. A mensagem cumprimenta, apresenta um plano, convida, sugere horário e solicita confirmação. A expressão if that works for you significa se isso for conveniente para você. Se Emma não puder comparecer, uma resposta possível é Thanks for inviting me! I can't make it on Saturday, but I'm free on Sunday. A expressão make it indica conseguir comparecer. Pratique escrever um convite com local e horário e depois responder sugerindo uma alternativa. Revise se o destinatário consegue identificar claramente o que deve fazer, sem depender de informações que não aparecem na mensagem."
       ],
       "warnings": [
         "Informalidade não exige abreviações excessivas nem falta de clareza."
@@ -926,10 +962,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "E-mail formal": {
       "theory": [
-        "E-mails formais devem explicitar assunto, destinatário, motivo e ação esperada, com tom cortês e fechamento adequado. Frases diretas podem ser profissionais sem serem ríspidas."
+        "E-mails formais devem explicitar assunto, destinatário, motivo e ação esperada, com tom cortês e fechamento adequado. Frases diretas podem ser profissionais sem serem ríspidas.",
+        "Um e-mail formal deve estabelecer a finalidade logo no início, apresentar informações relevantes e explicitar a ação solicitada. Dear seguido de nome ou tratamento apropriado pode iniciar a mensagem. Expressões como I am writing to inquire about e Could you please...? permitem formular perguntas corteses. Kind regards e Best regards são encerramentos frequentes. O nível de formalidade varia conforme a instituição e o relacionamento profissional."
       ],
       "worked": [
-        "Dear Ms. Taylor, I am writing to request further information about the course. Thank you for your assistance. Kind regards, Ana."
+        "Dear Ms. Taylor, I am writing to request further information about the course. Thank you for your assistance. Kind regards, Ana.",
+        "Exemplo original: Subject: Request for course information. Dear Ms. Taylor, I am writing to inquire about the English course scheduled for next month. Could you please confirm the registration deadline and the class schedule? I would also appreciate information about the required materials. Thank you for your assistance. Kind regards, Daniel Lima. O assunto identifica o objetivo; a abertura contextualiza; as perguntas especificam prazo, horários e materiais. A mensagem não exige uma resposta imediata nem presume que a inscrição está disponível. Compare Send me the details now com Could you please send me the details by Friday? A segunda apresenta um pedido mais cortês e prazo concreto. Pratique adaptar a mensagem para solicitar confirmação de uma reunião. Revise nome do destinatário, datas, objetivo e eventuais anexos antes de enviar. Formalidade eficaz depende de precisão e respeito, não de vocabulário excessivamente rebuscado."
       ],
       "warnings": [
         "Evite saudações íntimas ou pedidos vagos quando não conhece o destinatário."
@@ -940,10 +978,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Revisão de textos": {
       "theory": [
-        "Revisão verifica primeiro propósito, organização e coerência, depois aspectos linguísticos como tempos verbais, concordância, artigos, ortografia e pontuação."
+        "Revisão verifica primeiro propósito, organização e coerência, depois aspectos linguísticos como tempos verbais, concordância, artigos, ortografia e pontuação.",
+        "Revisar inclui avaliar conteúdo, organização e correção linguística. Comece pelo objetivo: o texto responde à tarefa e fornece as informações esperadas? Em seguida, observe a sequência das ideias, referências pronominais e conectivos. Por fim, confira concordância entre sujeito e verbo, tempos verbais, artigos, preposições, capitalização e pontuação. Separar essas etapas reduz a tendência de concentrar toda a atenção em erros ortográficos e ignorar problemas de sentido."
       ],
       "worked": [
-        "Em She go to school every day, o sujeito exige goes: She goes to school every day."
+        "Em She go to school every day, o sujeito exige goes: She goes to school every day.",
+        "Examine: yesterday, my sister go to a library. She borrow two book because she need them for school. Uma versão revisada é Yesterday, my sister went to the library. She borrowed two books because she needed them for school. Yesterday estabelece referência passada; go muda para went, borrow e need recebem as formas regulares borrowed e needed. Two exige books no plural. A inicial do período recebe maiúscula. The library pressupõe uma biblioteca identificável pelo contexto; a library também seria possível se fosse introduzida sem identificação específica. Observe que uma revisão não deve alterar fatos ou acrescentar informações não fornecidas pelo autor. Pratique revisar um texto próprio em duas passagens: primeiro verifique mensagem e sequência, depois marque os verbos e substantivos. Leia a versão final para confirmar que as alterações preservaram a intenção comunicativa."
       ],
       "warnings": [
         "Correção gramatical não garante que o texto responda ao objetivo solicitado."
