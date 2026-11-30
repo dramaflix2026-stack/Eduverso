@@ -1563,6 +1563,110 @@ export const mathDepthSupplement: Record<string, Record<string, Pick<DeepChapter
       "worked": [
         "Para A=[[1,2],[3,4]], o elemento da segunda linha e primeira coluna é 3. Multiplicando por dois, obtemos [[2,4],[6,8]], portanto o elemento solicitado vale 6. O elemento da primeira linha e segunda coluna vale 4, evidenciando o erro de inverter índices. Em uma tabela de vendas por loja e mês, dobrar cada quantidade equivale a multiplicar a matriz por dois, conservando as posições. Se um elemento representa um saldo negativo, um fator positivo mantém seu sinal. Compare 2(A+B) com 2A+2B usando matrizes de mesma ordem; a distributividade permite obter a mesma tabela final."
       ]
+    },
+    "Conceitos e fundamentos": {
+      "theory": [
+        "Uma matriz retangular reúne elementos em posições indexadas por linha e coluna. Sua ordem informa a quantidade de linhas e colunas, e não o número total de entradas. Uma matriz quadrada possui a mesma quantidade de linhas e colunas, permitindo definir um determinante. Para matrizes de ordem dois, o determinante é a diferença entre os produtos da diagonal principal e da secundária. Esse número não é uma matriz e pode ser positivo, negativo ou nulo. Em transformações lineares do plano, seu módulo representa o fator de alteração de área e seu sinal indica se a orientação foi preservada ou invertida."
+      ],
+      "worked": [
+        "Considere A=[[3,1],[2,2]]. A ordem é 2×2, e a entrada da segunda linha e primeira coluna vale dois. O determinante é 3·2−1·2=4. Como o resultado é diferente de zero, A admite inversa. Para B=[[1,2,3],[4,5,6]], a ordem é 2×3 e existem seis entradas, mas não se define um determinante ordinário para essa matriz retangular. Em uma tabela que registra vendas de dois produtos em três meses, essa ordem pode representar produtos nas linhas e meses nas colunas. A interpretação dos índices deve respeitar o significado estabelecido para cada dimensão."
+      ]
+    },
+    "Ordem e elementos de uma matriz": {
+      "theory": [
+        "A notação aᵢⱼ identifica uma entrada individual de uma matriz A. O índice i corresponde à linha e j corresponde à coluna. Para uma matriz m×n, os índices válidos variam de 1 a m nas linhas e de 1 a n nas colunas. A quantidade total de entradas é mn. Uma matriz linha possui uma linha, enquanto uma matriz coluna possui uma coluna. A transposição troca linhas por colunas: o elemento da posição i,j passa à posição j,i, e a ordem m×n torna-se n×m. Essa operação não deve ser confundida com a inversão de uma matriz quadrada."
+      ],
+      "worked": [
+        "Em A=[[1,3],[5,8]], a₂₁=5, enquanto a₁₂=3. Os dois índices não podem ser trocados livremente. A transposta de A é [[1,5],[3,8]]. Em uma matriz 3×2 que registra [[10,20],[30,40],[50,60]], a₃₂=60 e a₂₃ não existe, porque há apenas duas colunas. Se as linhas representam três lojas e as colunas dois produtos, a entrada a₃₂ pode indicar a venda do segundo produto na terceira loja. A transposta reorganiza a tabela para colocar os produtos nas linhas e as lojas nas colunas. Identificar corretamente os índices é essencial para interpretar operações matriciais."
+      ]
+    },
+    "Adição de matrizes": {
+      "theory": [
+        "A adição matricial é definida entre matrizes de mesma ordem. Cada entrada da matriz resultante é a soma das entradas correspondentes das matrizes originais. A operação é comutativa e associativa, pois essas propriedades valem para os números somados em cada posição. A matriz nula de mesma ordem atua como elemento neutro, e a matriz obtida pela troca de sinais de todas as entradas atua como inverso aditivo. Não é suficiente que duas matrizes tenham a mesma quantidade total de entradas: as dimensões e as posições precisam coincidir. Em aplicações, também é necessário verificar se as grandezas representadas nas posições correspondentes são comparáveis."
+      ],
+      "worked": [
+        "Para A=[[2,1],[0,3]] e B=[[4,0],[2,1]], calcule A+B=[[6,1],[2,4]]. Em particular, a entrada da primeira linha e primeira coluna do resultado é 2+4=6. A subtração A−B produz [[−2,1],[−2,2]]. Se C tiver ordem 1×4, ela também contém quatro números, mas não pode ser somada a A, de ordem 2×2. Considere ainda duas tabelas de estoque com produtos nas linhas e depósitos nas colunas. Somá-las posição por posição fornece os totais, desde que produtos e depósitos estejam na mesma ordem. Uma reorganização incorreta das categorias pode gerar números aritmeticamente válidos, porém sem significado correto para a aplicação."
+      ]
+    },
+    "Determinante de ordem dois": {
+      "theory": [
+        "O determinante de uma matriz quadrada de ordem dois é obtido subtraindo o produto das entradas da diagonal secundária do produto das entradas da diagonal principal. A ordem dessa subtração é importante. O determinante pode indicar se as linhas ou colunas são linearmente dependentes e se uma transformação linear é reversível. Se o determinante é diferente de zero, a matriz possui inversa. Se duas linhas são trocadas, o determinante muda de sinal. Multiplicar uma única linha por um escalar multiplica o determinante pelo mesmo escalar. Essas propriedades permitem conferir resultados sem repetir toda a operação."
+      ],
+      "worked": [
+        "Em A=[[2,3],[1,5]], o determinante vale 2·5−3·1=7. Trocando as linhas, obtemos B=[[1,5],[2,3]], cujo determinante vale 1·3−5·2=−7. Se multiplicarmos a primeira linha de A por dois, a matriz torna-se [[4,6],[1,5]], com determinante 20−6=14. Geometricamente, os vetores coluna de A determinam um paralelogramo de área sete unidades quadradas. A troca de colunas inverte a orientação, mas mantém a área. Um resultado negativo para o determinante não significa área negativa: o módulo fornece a área, enquanto o sinal possui significado de orientação. Em problemas de inversão, tanto determinantes positivos quanto negativos são admissíveis, desde que não sejam nulos."
+      ]
+    },
+    "Multiplicação por escalar": {
+      "theory": [
+        "Multiplicar uma matriz por um escalar significa multiplicar todas as suas entradas pelo mesmo número, preservando as dimensões. Se B=kA, então bᵢⱼ=k·aᵢⱼ para cada posição válida. Um escalar negativo troca o sinal de todas as entradas não nulas; o escalar zero produz uma matriz nula da mesma ordem. A operação é distributiva em relação à soma de matrizes compatíveis e à soma de escalares. Não confunda multiplicação escalar com produto de matrizes: o primeiro utiliza um único número e não combina linhas com colunas. Em uma matriz quadrada de ordem dois, multiplicar toda a matriz por k multiplica o determinante por k², porque ambas as linhas recebem esse fator."
+      ],
+      "worked": [
+        "Para A=[[2,4],[1,5]], o produto 3A é [[6,12],[3,15]]. Assim a entrada na primeira linha e segunda coluna é 12. Multiplicando A por −2, obtemos [[−4,−8],[−2,−10]]. O determinante de A vale 10−4=6; o de 3A vale 6·15−12·3=54, igual a 3²·6. Em uma tabela de quantidades de matéria-prima, multiplicar toda a matriz por três pode representar a triplicação de uma produção, caso todas as proporções permaneçam constantes. Se apenas uma linha representar um produto cuja produção mudou, não multiplique toda a tabela: altere somente os valores pertinentes. A operação escolhida deve corresponder à transformação solicitada, e não apenas à disponibilidade de um fator numérico."
+      ]
+    },
+    "Determinante nulo": {
+      "theory": [
+        "Um determinante nulo indica que a matriz quadrada não possui inversa. Para uma matriz de ordem dois, a condição ad=bc revela que os vetores linha ou coluna são linearmente dependentes. Quando uma linha é múltipla da outra, o determinante é zero; o mesmo ocorre quando uma linha inteira é nula. Em uma interpretação geométrica, a área do paralelogramo determinado pelas colunas é zero, pois os vetores não geram uma região bidimensional. Em sistemas lineares, o determinante nulo impede concluir que existe uma solução única. O sistema ainda pode apresentar infinitas soluções ou nenhuma, dependendo dos termos independentes. Essa classificação precisa considerar as equações completas."
+      ],
+      "worked": [
+        "Para A=[[2,4],[3,6]], calcule det(A)=2·6−4·3=12−12=0. A segunda linha é uma vez e meia a primeira, portanto não acrescenta uma direção independente. O sistema 2x+4y=8 e 3x+6y=12 possui infinitas soluções, pois a segunda equação é proporcional à primeira. Se alterarmos o segundo termo independente para 13, mantendo os coeficientes, o sistema torna-se impossível. O determinante continua zero em ambos os casos. Para B=[[2,4],[3,7]], obtemos det(B)=14−12=2, diferente de zero. Uma pequena alteração em uma entrada pode, portanto, mudar a possibilidade de inversão. Não tente aplicar a fórmula da inversa quando o determinante é zero, pois ela exigiria divisão por zero."
+      ]
+    },
+    "Ordem de uma matriz": {
+      "theory": [
+        "A ordem m×n de uma matriz indica m linhas e n colunas, nessa sequência. Uma matriz de quatro linhas e duas colunas contém oito entradas. A ordem é um requisito para determinar quais operações são permitidas: adição e subtração exigem dimensões iguais, enquanto o produto AB exige que o número de colunas de A coincida com o número de linhas de B. Matrizes quadradas possuem o mesmo número de linhas e colunas e admitem operações como cálculo de determinante. A transposição inverte as dimensões sem alterar a quantidade de entradas. Em uma tabela aplicada, conhecer a ordem permite distinguir as categorias associadas a cada direção."
+      ],
+      "worked": [
+        "Uma matriz com quatro linhas e duas colunas possui ordem 4×2. Sua transposta possui ordem 2×4. Se A tem ordem 4×2 e B tem ordem 2×3, o produto AB possui ordem 4×3. Já BA não está definido, pois as três colunas de B não correspondem às quatro linhas de A. Uma matriz C de ordem 4×2 pode ser somada a A, mas uma matriz D de ordem 2×4 não pode, embora ambas contenham oito elementos. Se as quatro linhas representam lojas e as duas colunas representam produtos, multiplicar A por um vetor coluna 2×1 de preços fornece um vetor 4×1 de valores por loja. Essa análise dimensional ajuda a prever a estrutura do resultado antes de realizar qualquer cálculo."
+      ]
+    },
+    "Matriz identidade": {
+      "theory": [
+        "A matriz identidade Iₙ é uma matriz quadrada de ordem n que contém unidades na diagonal principal e zeros fora dela. Ela desempenha na multiplicação matricial um papel análogo ao número um na multiplicação usual. Para uma matriz A de ordem m×n, temos IₘA=A e AIₙ=A, desde que as ordens sejam compatíveis. A identidade não é elemento neutro da adição; esse papel pertence à matriz nula. O determinante de qualquer matriz identidade é um. Uma matriz inversa é definida justamente por produzir a identidade ao ser multiplicada pela matriz original. O tamanho da identidade precisa ser escolhido de acordo com a posição em que aparece no produto."
+      ],
+      "worked": [
+        "A identidade de ordem três é I₃=[[1,0,0],[0,1,0],[0,0,1]], portanto qualquer elemento de sua diagonal principal vale um. Para A=[[2,3],[4,5]], o produto AI₂ fornece A, assim como I₂A. No entanto, A+I₂=[[3,3],[4,6]], diferente de A. Considere B=[[1,2,3],[4,5,6]], de ordem 2×3. O produto I₂B é definido e preserva B, enquanto o produto BI₃ também preserva B. Usar I₃ à esquerda de B seria dimensionalmente incompatível, pois as três colunas da identidade não correspondem às duas linhas de B. Conferir a ordem evita aplicar corretamente o conceito à matriz de tamanho errado."
+      ]
+    },
+    "Produto de matrizes": {
+      "theory": [
+        "O produto AB combina as linhas de A com as colunas de B por meio de produtos escalares. Se A tem ordem m×n e B tem ordem n×p, o resultado C possui ordem m×p. Para calcular cᵢⱼ, multiplique cada elemento da linha i de A pelo elemento correspondente da coluna j de B e some os produtos. A dimensão compartilhada n determina a quantidade de parcelas em cada soma. A multiplicação matricial é associativa, mas geralmente não é comutativa: AB pode diferir de BA ou um dos produtos pode nem existir. Não confunda essa operação com a multiplicação elemento a elemento, que não corresponde ao produto matricial ordinário."
+      ],
+      "worked": [
+        "Para A=[[2,1]] e B=[[3],[5]], temos uma linha com duas entradas e uma coluna com duas entradas. O resultado é [[2·3+1·5]]=[[11]]. Em outro exemplo, A=[[1,2],[3,4]] e B=[[2,0],[1,3]]. O produto AB vale [[4,6],[10,12]], enquanto BA vale [[2,4],[10,14]], mostrando que a ordem importa. Em uma tabela de quantidades vendidas por loja, multiplicar a matriz de quantidades por um vetor coluna de preços permite obter a receita de cada loja. Cada parcela combina a quantidade de um produto com seu preço correspondente. Uma ordem incorreta das categorias pode comprometer o resultado, mesmo quando o produto está definido do ponto de vista dimensional."
+      ]
+    },
+    "Determinante de matriz 2 por 2": {
+      "theory": [
+        "Para uma matriz de ordem dois, a expressão ad−bc pode ser interpretada como a área orientada do paralelogramo formado pelos vetores coluna. O determinante é um número real associado à matriz quadrada, não uma soma dos quatro elementos. Se os vetores coluna são proporcionais, o resultado é zero. Essa propriedade é útil para verificar dependência linear, reversibilidade de transformações e existência de uma solução única em sistemas quadrados. Em cálculos com entradas negativas, preserve os sinais de cada fator antes de efetuar a subtração final. O produto da diagonal secundária pode ser negativo, e subtrair um número negativo aumenta o valor do resultado."
+      ],
+      "worked": [
+        "Para A=[[3,2],[1,5]], det(A)=3·5−2·1=13. Em B=[[−2,3],[4,−1]], a diagonal principal produz dois e a secundária produz doze, portanto det(B)=−10. Já C=[[2,−3],[4,5]] possui determinante 10−(−12)=22. Essas diferenças exemplificam a importância dos parênteses. Para A transposta, [[3,1],[2,5]], o determinante continua 13, porque os produtos relevantes permanecem os mesmos. Se trocarmos as colunas de A, obtemos [[2,3],[5,1]], com determinante 2−15=−13. A possibilidade de inversão permanece, pois o valor não se torna zero. O sinal e a condição de não nulidade são propriedades distintas."
+      ]
+    },
+    "Determinante de matriz 3 por 3": {
+      "theory": [
+        "Uma matriz quadrada de ordem três admite cálculo do determinante por expansão de cofatores. Escolha uma linha ou coluna e some os produtos de cada entrada pelo seu cofator correspondente. Cada cofator é o determinante da submatriz obtida ao remover a linha e a coluna daquela entrada, multiplicado pelo sinal (−1) elevado à soma dos índices. Escolher uma linha com muitos zeros reduz os cálculos. A regra de Sarrus também funciona para matrizes 3×3, mas não deve ser estendida mecanicamente para ordens maiores. Em matrizes triangulares, o determinante é o produto dos elementos da diagonal principal, propriedade que simplifica muitos exemplos."
+      ],
+      "worked": [
+        "Para uma matriz diagonal com entradas 2,4,3, o determinante é 2·4·3=24. Os elementos fora da diagonal são nulos. Considere agora A=[[1,2,0],[0,3,1],[2,0,4]]. Expandindo pela primeira linha, obtemos 1·(3·4−1·0)−2·(0·4−1·2)+0=12+4=16. O segundo termo possui sinal negativo pelo padrão dos cofatores, mas o menor correspondente vale −2, produzindo contribuição positiva quatro. Em uma matriz triangular superior [[2,5,1],[0,4,7],[0,0,3]], o determinante continua 24, mesmo com entradas não nulas acima da diagonal. Confirme antes se a estrutura é realmente triangular: a presença de elementos nos dois lados da diagonal impede usar diretamente a regra simplificada."
+      ]
+    },
+    "Matriz inversa 2 por 2": {
+      "theory": [
+        "Uma matriz inversa desfaz a transformação representada pela matriz original. Para A quadrada, A⁻¹ satisfaz AA⁻¹=A⁻¹A=I, quando existe. Em ordem dois, a fórmula utiliza o determinante não nulo: troca-se a posição das entradas da diagonal principal, invertem-se os sinais das entradas fora dela e divide-se cada elemento pelo determinante. O resultado é uma matriz, ao contrário do determinante, que é um número. A inversão não consiste em calcular o recíproco de cada entrada isoladamente. Matrizes com algumas entradas nulas podem possuir inversa, desde que o determinante não seja zero. A multiplicação pelo original constitui uma verificação completa do resultado."
+      ],
+      "worked": [
+        "Considere A=[[2,1],[1,1]]. Seu determinante é 2−1=1. A inversa é [[1,−1],[−1,2]]. Multiplicando A por essa matriz, obtemos [[1,0],[0,1]], o que confirma a identidade. Em B=[[4,0],[0,2]], o determinante vale oito e a inversa é [[1/4,0],[0,1/2]], pois a estrutura diagonal permite inverter os fatores não nulos. Já C=[[1,2],[2,4]] possui determinante zero e não admite inversa. Uma questão que solicite a condição de existência da inversa deve ser respondida com determinante diferente de zero, e não com a exigência de todas as entradas serem positivas ou não nulas. O critério é algébrico e depende da matriz inteira."
+      ]
+    },
+    "Sistemas por matrizes": {
+      "theory": [
+        "Um sistema linear pode ser escrito como AX=B, em que A reúne os coeficientes, X contém as incógnitas e B reúne os termos independentes. A ordem das linhas deve corresponder à ordem das equações, e a ordem das colunas deve corresponder à ordem escolhida para as variáveis. Quando A é quadrada e inversível, podemos multiplicar a igualdade à esquerda por A⁻¹ e obter X=A⁻¹B. A posição da multiplicação é importante, porque matrizes geralmente não comutam. Se A não é inversível, é necessário classificar o sistema por outros métodos, como eliminação. A representação matricial organiza o problema sem alterar suas equações originais."
+      ],
+      "worked": [
+        "Considere 2x+y=5 e x+y=3. Escrevemos A=[[2,1],[1,1]], X=[[x],[y]] e B=[[5],[3]]. Como det(A)=1, a inversa vale [[1,−1],[−1,2]]. O produto A⁻¹B fornece [[5−3],[−5+6]]=[[2],[1]]. Logo x=2 e y=1. Substituindo nas equações, temos 2·2+1=5 e 2+1=3. Se as colunas de A fossem organizadas na ordem y,x, o vetor X também precisaria seguir essa ordem. Em sistemas maiores, a eliminação costuma ser computacionalmente mais eficiente que formar explicitamente a inversa. A notação matricial continua útil para expressar as relações entre os coeficientes, as incógnitas e as constantes."
+      ]
     }
   },
   "Sistemas lineares": {
