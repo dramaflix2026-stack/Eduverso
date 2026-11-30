@@ -7823,6 +7823,178 @@ const portugueseEditorial:Record<string,Record<string,DeepChapter>>={
         "Classifique refazer, felizmente e entardecer. Resposta: prefixal, sufixal e parassintética."
       ]
     }
+  },
+  "Substantivos e artigos": {
+    "O substantivo na oração": {
+      "theory": [
+        "Substantivos nomeiam entidades, processos, estados e conceitos. Na oração, podem constituir o núcleo de grupos nominais acompanhados de determinantes e modificadores.",
+        "A classe substantivo não determina uma única função sintática. Um substantivo pode integrar o sujeito, o objeto, o predicativo ou outros constituintes, conforme a relação estabelecida com os demais termos.",
+        "Para identificar o núcleo nominal, observe a concordância e retire os modificadores sem perder a referência central do grupo. A análise deve distinguir classe morfológica de função sintática."
+      ],
+      "worked": [
+        "Em 'Os alunos atentos chegaram', alunos é núcleo do sujeito.",
+        "Em 'Compramos livros novos', livros é núcleo do objeto direto."
+      ],
+      "warnings": [
+        "Não classifique todo substantivo como sujeito."
+      ],
+      "check": [
+        "Identifique a função de flores em 'Recebi flores'. Resposta: núcleo do objeto direto."
+      ]
+    },
+    "Comuns e próprios": {
+      "theory": [
+        "Substantivos comuns designam integrantes de uma classe, enquanto próprios individualizam referentes por meio de nomes particulares.",
+        "Na escrita, nomes próprios geralmente começam com maiúscula. A inicial maiúscula por início de frase, contudo, não transforma um substantivo comum em próprio.",
+        "A classificação depende do contexto referencial. Uma mesma forma pode funcionar como nome próprio ou comum conforme seu emprego, como Rosa e rosa."
+      ],
+      "worked": [
+        "Brasil individualiza um país; país designa uma classe de entidades.",
+        "Em 'Rosa comprou uma rosa', a primeira ocorrência é nome próprio e a segunda é comum."
+      ],
+      "warnings": [
+        "Não use apenas a maiúscula como critério de classificação."
+      ],
+      "check": [
+        "Classifique cidade e Campinas. Resposta: comum e próprio."
+      ]
+    },
+    "Concretos e abstratos": {
+      "theory": [
+        "Substantivos concretos designam seres ou entidades concebidos como independentes, inclusive personagens imaginários. Não precisam corresponder a objetos fisicamente existentes.",
+        "Substantivos abstratos designam qualidades, ações, estados ou sentimentos considerados em relação aos seres que os manifestam.",
+        "O contexto pode modificar a interpretação de uma palavra. A classificação escolar deve considerar o significado assumido no enunciado, não apenas a possibilidade de tocar o referente."
+      ],
+      "worked": [
+        "Fada é concreto, embora seja um ser imaginário.",
+        "Coragem é abstrato, pois nomeia uma qualidade."
+      ],
+      "warnings": [
+        "Não confunda concreto com real ou material."
+      ],
+      "check": [
+        "Classifique tristeza e dragão. Resposta: abstrato e concreto."
+      ]
+    },
+    "Simples, compostos, primitivos e derivados": {
+      "theory": [
+        "Substantivos simples apresentam uma base lexical; compostos resultam da combinação de duas ou mais bases. A presença de hífen não é critério suficiente.",
+        "Primitivos são considerados bases de formação de outras palavras na análise sincrônica; derivados resultam de processos como prefixação e sufixação.",
+        "Essas classificações representam dimensões diferentes. Uma palavra pode ser simples e derivada simultaneamente, como pedreiro, que deriva de pedra e possui uma base lexical."
+      ],
+      "worked": [
+        "Guarda-chuva é composto; chuva é simples.",
+        "Pedra é primitivo em relação a pedreiro, que é derivado."
+      ],
+      "warnings": [
+        "Não confunda número de bases com número de afixos."
+      ],
+      "check": [
+        "Classifique livraria quanto à composição e derivação. Resposta: simples e derivado."
+      ]
+    },
+    "Coletivos": {
+      "theory": [
+        "Substantivos coletivos designam conjuntos de seres ou elementos considerados como unidade. A forma singular pode representar uma pluralidade de integrantes.",
+        "O coletivo pode ser específico, como cardume para peixes, ou mais abrangente, como grupo. A seleção depende da natureza dos referentes e do contexto.",
+        "A concordância verbal com um coletivo singular isolado normalmente segue o singular. A presença de complementos plurais pode admitir variação em construções específicas."
+      ],
+      "worked": [
+        "O cardume atravessou o rio: cardume designa um conjunto de peixes.",
+        "A biblioteca possui um acervo: acervo designa uma coleção de bens ou obras."
+      ],
+      "warnings": [
+        "Não confunda coletivo singular com substantivo flexionado no plural."
+      ],
+      "check": [
+        "Qual coletivo designa um conjunto de abelhas? Resposta: enxame."
+      ]
+    },
+    "Gênero dos substantivos": {
+      "theory": [
+        "O gênero gramatical organiza substantivos em masculino e feminino e orienta a concordância de artigos e adjetivos. Não corresponde necessariamente ao sexo biológico.",
+        "Substantivos biformes apresentam formas distintas, como menino e menina. Comuns de dois gêneros mantêm a forma e variam o determinante, como o estudante e a estudante.",
+        "Sobrecomuns possuem gênero fixo para pessoas de qualquer sexo, como a vítima. Epicenos possuem gênero fixo para animais, podendo receber macho ou fêmea para especificação."
+      ],
+      "worked": [
+        "O artista e a artista exemplificam comum de dois gêneros.",
+        "A criança exemplifica sobrecomum; a cobra macho exemplifica epiceno."
+      ],
+      "warnings": [
+        "Não altere o gênero gramatical de sobrecomuns para indicar sexo."
+      ],
+      "check": [
+        "Classifique a palavra testemunha quanto ao gênero. Resposta: sobrecomum."
+      ]
+    },
+    "Número e plural": {
+      "theory": [
+        "A flexão de número distingue singular e plural. O padrão mais frequente acrescenta -s, mas outras terminações exigem alterações específicas.",
+        "Substantivos terminados em r e z geralmente recebem -es; os terminados em al, el, ol e ul costumam trocar l por is. Palavras terminadas em ão apresentam padrões distintos, como ões, ães e ãos.",
+        "O plural dos compostos depende da estrutura de seus elementos. A consulta lexical é importante em casos irregulares ou com variantes aceitas."
+      ],
+      "worked": [
+        "Flor torna-se flores; animal torna-se animais.",
+        "Pão torna-se pães; cidadão torna-se cidadãos."
+      ],
+      "warnings": [
+        "Não aplique uma única regra a todos os substantivos terminados em ão."
+      ],
+      "check": [
+        "Passe ao plural: papel, rapaz e irmão. Resposta: papéis, rapazes e irmãos."
+      ]
+    },
+    "Grau e efeitos de sentido": {
+      "theory": [
+        "Aumentativos e diminutivos podem ser formados por sufixos ou por construções analíticas. Eles expressam dimensão, avaliação ou atitude do falante.",
+        "O diminutivo pode indicar afeto, ironia, desprezo ou atenuação, conforme o contexto. O aumentativo também pode sugerir intensidade ou admiração.",
+        "Nem toda palavra terminada em -inho ou -ão representa grau produtivo. Algumas formas possuem significado lexical próprio, como portão em relação a porta."
+      ],
+      "worked": [
+        "Casinha pode indicar tamanho reduzido ou carinho.",
+        "Em 'Que problemão!', o aumentativo intensifica a avaliação negativa."
+      ],
+      "warnings": [
+        "Não interprete diminutivos exclusivamente como indicação de tamanho."
+      ],
+      "check": [
+        "Explique 'Só um minutinho'. Resposta: diminutivo com efeito de atenuação ou cortesia."
+      ]
+    },
+    "Artigos definidos e indefinidos": {
+      "theory": [
+        "Artigos definidos o, a, os e as apresentam referentes como identificáveis no contexto. Indefinidos um, uma, uns e umas frequentemente introduzem referentes ainda não identificados.",
+        "Os artigos concordam em gênero e número com o núcleo nominal e podem substantivar palavras de outras classes. Sua presença também pode alterar a interpretação referencial.",
+        "O contraste entre artigo definido e indefinido depende da situação comunicativa. Um referente introduzido por artigo indefinido pode ser retomado por definido em frases seguintes."
+      ],
+      "worked": [
+        "'Vi um cachorro. O cachorro latiu': introdução e retomada do referente.",
+        "Em 'O estudar exige disciplina', o artigo substantiva o infinitivo."
+      ],
+      "warnings": [
+        "Não confunda automaticamente o artigo um com o numeral um; observe o contexto."
+      ],
+      "check": [
+        "Explique a troca de 'uma professora' por 'a professora'. Resposta: o referente passa a ser apresentado como identificável."
+      ]
+    },
+    "Revisão contextualizada": {
+      "theory": [
+        "A análise nominal integra identificação do substantivo, classificação lexical, flexões e relações com determinantes. Cada dimensão deve ser examinada separadamente.",
+        "Em um texto, observe como artigos introduzem e retomam referentes e como substantivos próprios, comuns, concretos e abstratos organizam a informação.",
+        "A revisão deve verificar concordância e efeitos de sentido, justificando escolhas pela função no contexto. Classificações não substituem a interpretação do enunciado."
+      ],
+      "worked": [
+        "'Uma equipe apresentou o projeto': equipe é coletivo singular e projeto é substantivo comum.",
+        "'A alegria das crianças contagiou a escola': alegria é abstrato e núcleo do sujeito."
+      ],
+      "warnings": [
+        "Não confunda classe gramatical com função sintática."
+      ],
+      "check": [
+        "Analise 'Os estudantes visitaram uma biblioteca'. Resposta: estudantes é núcleo do sujeito; biblioteca é núcleo do objeto direto; os é artigo definido e uma é indefinido."
+      ]
+    }
   }
 };
 function norm(s:string){return s.toLocaleLowerCase("pt-BR").normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim();}
