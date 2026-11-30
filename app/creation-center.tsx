@@ -9,7 +9,7 @@ import {medicalTracks,getMedicalChoices,getMedicalTopics,getMedicalContent,choos
 import {buildExercises,type LessonSource,type ExerciseItem} from "./exercise-bank";
 import {downloadStudyPdf,type PdfDocumentRequest,type PdfSection} from "./lib/lesson-pdf";
 import {makeBooklet,type BookletFormat} from "./booklet-content";
-import {createOfflineBooklet,combineOfflineBooklets} from "./booklet-offline";
+import {createOfflineBooklet,combineOfflineBooklets,completeOfflineBooklet,type OfflineBookletResult} from "./booklet-offline";
 import {professionalTracks,getProfessionalTrack} from "./learning-professions";
 import {makeProfessionalBooklet} from "./professional-course-pdf";
 
@@ -221,6 +221,9 @@ export default function CreationCenter({tool,onNavigate,subjects,initialProfessi
   if(tool!=="apostilas"||!selectedBookletExtras.length)return singleBooklet;
   return combineOfflineBooklets(activeSubject,bookletParts);
  },[tool,singleBooklet,selectedBookletExtras,bookletParts,activeSubject]);
+ const canComplement=aiAvailable&&bookletParts.every(p=>Boolean(p.result.document||p.result.completion));
+ const completionBatches=bookletParts.reduce((n,p)=>n+(p.result.completion?Math.ceil(p.result.missing.length/10):0),0);
+ const quantityShortfall=bookletParts.filter(p=>p.result.requested<lessonLimit);
  function switchSubject(next:string){setBookletTopics([]);setVersionDrafts({});setEdits({});setExtraTopics([]);setExcluded([]);setSubject(next);setTopic(choices.find(s=>s.name===next)?.topics[0]?.name||"");setCustomSubject("");setCustomTopic("");setSeed(0);setNotice("");}
  function switchArea(next:"escolar"|"profissional"|MedicalTrack){setBookletTopics([]);setVersionDrafts({});setEdits({});setExtraTopics([]);setExcluded([]);setLevel("all");setSourceArea(next);setCustomSubject("");setCustomTopic("");setMedChoice(next==="vestibular"?"biologia":next==="atlas"?"esqueleto":"geral");setMedTopic("");setSeed(0);setNotice("");}
  function switchMedicineChoice(next:string){setBookletTopics([]);setVersionDrafts({});setExcluded([]);setEdits({});setMedChoice(next);setCustomSubject("");setCustomTopic("");setMedTopic("");setSeed(0);setNotice("");}
@@ -277,25 +280,34 @@ export default function CreationCenter({tool,onNavigate,subjects,initialProfessi
    subject:override.subject,topic:override.topic,limit:lessonLimit,
    lessons:override.chapters,professional:override.professional,format:bookletFormat
   }):offlineMaterial;
-  if(!result.document&&!override&&aiAvailable){
+  if(!result.document&&!override&&canComplement){
+   if(completionBatches>4){setNotice("Esta seleção exige mais de quatro lotes de complementação. Divida os assuntos em apostilas menores para respeitar o limite de geração.");return;}
    setBusy(true);
    try{
-    const sections:PdfSection[]=[];let chapter=0;
+    const completed:Array<{name:string;result:OfflineBookletResult}>=[];
     for(const part of bookletParts){
-     let doc=part.result.document;
-     if(!doc){
-      setNotice("Complementando "+part.name+"…");
-      const count=part.result.requested;
-      if(count>10)throw new Error("Para complementação por IA, selecione até 10 capítulos por assunto.");
-      const response=await fetch("/api/apostilas/gerar",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({subject:activeSubject,topic:part.name,pageCount:count,format:bookletFormat,chapters:part.result.missing})});
-      const data=await response.json();
-      if(!response.ok||!data.document)throw new Error(data.error||"Não foi possível complementar "+part.name);
-      doc=data.document as PdfDocumentRequest;
+     let current=part.result;
+     if(!current.document){
+      const draft=current.completion;
+      if(!draft)throw new Error(current.reason);
+      const pages:Array<{heading:string;paragraphs:string[]}>=[];
+      for(let offset=0;offset<current.missing.length;offset+=10){
+       const chapters=current.missing.slice(offset,offset+10);
+       setNotice("Complementando "+part.name+" · "+(offset+1)+"–"+(offset+chapters.length)+" de "+current.missing.length+" capítulos pendentes…");
+       const response=await fetch("/api/apostilas/gerar",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({mode:"supplement",subject:draft.subject,topic:draft.topic,pageCount:chapters.length,format:"teoria",chapters})});
+       const data=await response.json();
+       if(!response.ok||!Array.isArray(data.pages))throw new Error(data.error||"Não foi possível complementar "+part.name);
+       pages.push(...data.pages);
+      }
+      current=completeOfflineBooklet(current,pages);
+      if(!current.document)throw new Error(current.reason);
      }
-     sections.push({heading:part.name,kind:"chapter",pageBreakBefore:true,paragraphs:["Bloco de estudo: "+part.name]});
-     sections.push(...doc.sections.map(sec=>({...sec,heading:sec.kind==="chapter"&&/^\d+\s{2}/.test(sec.heading)?String(++chapter).padStart(2,"0")+"  "+sec.heading.replace(/^\d+\s{2}/,""):sec.heading})));
+     completed.push({name:part.name,result:current});
     }
-    await create(personalizeBooklet({title:"Apostila de estudos — "+activeSubject,subtitle:bookletParts.map(p=>p.name).join(" · ")+" · Conteúdo assistido por IA",fileName:"eduverso-apostila-"+fileSafe(activeSubject)+".pdf",coverPage:true,sections,note:"Conteúdo assistido por IA. Revise a precisão pedagógica antes de distribuir."}),"Apostila híbrida");
+    const merged=completed.length===1?completed[0].result:combineOfflineBooklets(activeSubject,completed);
+    if(!merged.document)throw new Error(merged.reason);
+    const doc={...merged.document,subtitle:merged.document.subtitle+(merged.document.subtitle.includes("assistida por IA")?"":" · Complementação assistida por IA"),note:"Acervo editorial preservado, com complementação assistida por IA. Revise a precisão pedagógica antes de distribuir."};
+    await create(personalizeBooklet(doc),"Apostila híbrida");
    }catch(e){setNotice(e instanceof Error?e.message:"Não foi possível gerar a apostila.");}finally{setBusy(false);}
    return;
   }
@@ -391,7 +403,7 @@ export default function CreationCenter({tool,onNavigate,subjects,initialProfessi
        {medTopics.map(t=><option key={t.id} value={t.id}>{t.name}</option>)}
      </select></label>}
     {tool==="provas"?<label>Quantidade de questões<select value={quantity} onChange={e=>{setQuantity(Number(e.target.value));setNotice("");}}>{[5,10,15,20,25,30,40,50,60,70,80,90,100].map(n=><option key={n} value={n}>{n} questões</option>)}</select></label>:
-      <><label>Quantidade de capítulos {selectedBookletExtras.length?"por assunto":"solicitados"}<select value={lessonLimit} onChange={e=>{setLessonLimit(Number(e.target.value));setNotice("");}}>{Array.from(new Set([lessonLimit,...Array.from({length:Math.min(20,lessons.length)},(_,i)=>i+1)])).sort((a,b)=>a-b).map(n=><option key={n} value={n}>{n} {n===1?"capítulo":"capítulos"}{n>lessons.length?" (acima do disponível)":""}</option>)}</select></label>
+      <><label>Quantidade máxima de capítulos {selectedBookletExtras.length?"por assunto":"solicitados"}<select value={lessonLimit} onChange={e=>{setLessonLimit(Number(e.target.value));setNotice("");}}>{Array.from(new Set([lessonLimit,...Array.from({length:Math.min(20,lessons.length)},(_,i)=>i+1)])).sort((a,b)=>a-b).map(n=><option key={n} value={n}>{n} {n===1?"capítulo":"capítulos"}{n>lessons.length?" (acima do disponível)":""}</option>)}</select></label>
       <div className={styles.hint}>{lessons.length} capítulos no assunto selecionado. A quantidade de páginas depende do conteúdo disponível.</div></>}
    </div>
    {tool==="apostilas"&&professionalMode&&extraBookletChoices.length>0&&<details className={styles.examDetails}><summary>Adicionar outros {professionalMode?"cursos":"assuntos"} ({bookletTopicCount} no total)</summary><p className={styles.hint}>A quantidade selecionada é o máximo por assunto. Temas com menos capítulos usam apenas o acervo disponível, sujeito à validação. Ao marcar temas específicos de Medicina, a opção Todos os assuntos deixa de ser incluída.</p>{extraBookletChoices.map(t=><label key={t.id} style={{display:"flex",alignItems:"center",gap:10,padding:"10px 0"}}><input type="checkbox" style={{width:20,height:20,minHeight:20,flexShrink:0,accentColor:"#a78bfa"}} checked={bookletTopics.includes(t.id)} onChange={e=>{setBookletTopics(v=>e.target.checked?Array.from(new Set([...v,t.id])):v.filter(id=>id!==t.id));setNotice("");setBookletPreviewOpen(false);}}/>{t.name}</label>)}</details>}
@@ -402,6 +414,8 @@ export default function CreationCenter({tool,onNavigate,subjects,initialProfessi
    {tool==="apostilas"&&<div className={styles.bookletMode}>
      <details className={styles.examDetails}><summary>Rascunho da apostila</summary><div className={styles.formGrid}><button type="button" className={styles.secondary} onClick={()=>{try{localStorage.setItem("eduverso-booklet-draft-v1",JSON.stringify({sourceArea,subject,topic,professionalId,medChoice,medTopic,bookletTopics,lessonLimit,bookletFormat,bookletInstitution,bookletAuthor}));setNotice("Rascunho da apostila salvo neste navegador.");}catch{setNotice("Não foi possível salvar.");}}}>Salvar rascunho</button><button type="button" className={styles.secondary} onClick={()=>{try{const raw=localStorage.getItem("eduverso-booklet-draft-v1");if(!raw){setNotice("Nenhum rascunho salvo.");return;}const d=JSON.parse(raw);if(typeof d.subject!=="string"||typeof d.topic!=="string"||(!Number.isInteger(d.lessonLimit)||d.lessonLimit<1||d.lessonLimit>20)||!["teoria","com-atividades"].includes(d.bookletFormat))throw Error("invalid");setSourceArea(d.sourceArea);setSubject(d.subject);setTopic(d.topic);setProfessionalId(d.professionalId);setMedChoice(d.medChoice);setMedTopic(d.medTopic);setBookletTopics(Array.isArray(d.bookletTopics)?d.bookletTopics.filter((v:unknown)=>typeof v==="string"):[]);setLessonLimit(d.lessonLimit);setBookletFormat(d.bookletFormat);setBookletInstitution(d.bookletInstitution||"");setBookletAuthor(d.bookletAuthor||"");setNotice("Rascunho recuperado.");}catch{setNotice("Não foi possível recuperar o rascunho.");}}}>Recuperar rascunho</button><button type="button" className={styles.secondary} onClick={()=>{try{localStorage.removeItem("eduverso-booklet-draft-v1");setNotice("Rascunho excluído.");}catch{setNotice("Não foi possível excluir.");}}}>Excluir rascunho</button></div></details><div className={styles.formGrid}><label>Formato da apostila<select value={bookletFormat} onChange={e=>setBookletFormat(e.target.value as BookletFormat)}><option value="teoria">Apostila teórica</option><option value="com-atividades">Teoria + atividades e gabarito</option></select></label></div><details className={styles.examDetails}><summary>Personalizar identificação da apostila</summary><div className={styles.formGrid}><label>Instituição<input value={bookletInstitution} onChange={e=>setBookletInstitution(e.target.value)} maxLength={100}/></label><label>Professor(a) ou responsável<input value={bookletAuthor} onChange={e=>setBookletAuthor(e.target.value)} maxLength={100}/></label></div></details>
      <div className={styles.bookletPreview}><span>ESTRUTURA DA APOSTILA</span><strong>{selectedBookletExtras.length?bookletTopicCount+" assuntos selecionados":customTopic.trim()||activeTopic}</strong>{selectedBookletExtras.length>0&&<div aria-label="Assuntos incluídos">{[...(explicitMedicalTopics?[]:[activeTopic]),...selectedBookletExtras.map(t=>t.name)].map((name,i)=><small key={i}>{name}</small>)}</div>}<p className={styles.hint}>{activeSubject} · {bookletFormat==="teoria"?"Teoria":"Teoria, atividades e gabarito"} · {offlineMaterial.reviewed} de {offlineMaterial.requested} capítulos validados</p>
+       {quantityShortfall.length>0&&<p className={styles.hint}>Quantidade efetiva: {offlineMaterial.requested} capítulos. {quantityShortfall.map(p=>p.name+": "+p.result.requested+" disponíveis de "+lessonLimit+" solicitados").join(" · ")}. Não serão criados títulos artificiais.</p>}
+       {!offlineMaterial.document&&<p className={styles.hint}>{canComplement?completionBatches>4?"Divida a seleção em até quatro lotes de complementação.":"A complementação preserva os títulos, questões e gabaritos originais.":offlineMaterial.reason}</p>}
        <details><summary>Ver capítulos e cobertura por assunto</summary>{bookletParts.map((p,i)=><div key={i}><strong>{p.name} — {p.result.reviewed}/{p.result.requested}</strong>{p.result.document?<small>Disponível para exportação</small>:<small>Precisa de complementação editorial</small>}</div>)}</details>
      </div>
     </div>}
@@ -420,7 +434,7 @@ export default function CreationCenter({tool,onNavigate,subjects,initialProfessi
       <button type="button" disabled={busy||!exam.length} className={styles.secondary} onClick={()=>downloadExamWord(makeExam(activeSubject,activeTopic+" — Versão "+version,exam,true,false,school,teacher,className,totalPoints,examFormat))}>↓ Baixar gabarito editável (Word)</button>
       </div></details>
      </>:<>
-      <button disabled={busy||(!offlineMaterial.document&&!aiAvailable)} className={styles.primary} onClick={()=>{void createEditorialBooklet();}}>{busy?"Preparando apostila…":!offlineMaterial.document&&aiAvailable?"Gerar apostila completa com IA":"↓ Baixar apostila completa (PDF)"}</button>
+      <button disabled={busy||(!offlineMaterial.document&&(!canComplement||completionBatches>4))} className={styles.primary} onClick={()=>{void createEditorialBooklet();}}>{busy?"Preparando apostila…":!offlineMaterial.document&&canComplement?"Complementar e baixar apostila":"↓ Baixar apostila completa (PDF)"}</button>
       {offlineMaterial.document&&<><button type="button" className={styles.secondary} aria-expanded={bookletPreviewOpen} onClick={()=>setBookletPreviewOpen(v=>!v)}>{bookletPreviewOpen?"Ocultar prévia":"Visualizar conteúdo"}</button>{bookletPreviewOpen&&<div className={styles.bookletPreview} aria-label="Prévia do documento"><strong>{offlineMaterial.document.title}</strong><p className={styles.hint}>{offlineMaterial.document.subtitle}</p>{offlineMaterial.document.sections.map((sec,i)=><details key={i}><summary>{sec.heading}</summary>{sec.paragraphs.map((p,j)=><p key={j}>{p}</p>)}</details>)}</div>}<button type="button" className={styles.secondary} disabled={busy} onClick={()=>{if(offlineMaterial.document)downloadExamWord(personalizeBooklet(offlineMaterial.document));}}>↓ Baixar apostila editável (Word)</button></>}
       <details className={styles.examDetails}><summary>Outros formatos</summary><button disabled={busy||!lessons.length||(selectedBookletExtras.length>0&&!offlineMaterial.document)} className={styles.secondary} onClick={()=>create(summaryLabel(selectedBookletExtras.length?offlineMaterial.document:professionalMode?makeProfessionalBooklet(professional,lessonLimit,bookletFormat):makeBooklet(activeSubject,activeTopic,lessonLimit,lessons,bookletFormat)) ,"Resumo rápido")}>↓ Baixar resumo rápido (PDF)</button></details>
      </>}
