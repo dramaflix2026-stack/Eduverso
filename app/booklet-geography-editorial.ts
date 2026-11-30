@@ -2110,10 +2110,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
   "Cartografia": {
     "Elementos do mapa": {
       "theory": [
-        "Mapas combinam título, legenda, escala, orientação, fonte e, quando pertinente, data e sistema de coordenadas. Cada elemento permite interpretar a representação e avaliar sua adequação."
+        "Mapas combinam título, legenda, escala, orientação, fonte e, quando pertinente, data e sistema de coordenadas. Cada elemento permite interpretar a representação e avaliar sua adequação.",
+        "O título delimita assunto e recorte espacial; a data informa o período representado, que pode diferir da publicação. A fonte permite verificar origem e metodologia dos dados. Legenda e símbolos estabelecem relações entre os sinais gráficos e as categorias representadas. A escala indica a proporção das distâncias e a orientação fornece direções de referência. Em mapas digitais, o nível de ampliação pode modificar os detalhes apresentados. O sistema de coordenadas e a projeção são particularmente importantes quando se pretende medir posições ou comparar áreas."
       ],
       "worked": [
-        "Em mapa de densidade, título indica o fenômeno, legenda define classes e fonte informa a origem dos dados."
+        "Em mapa de densidade, título indica o fenômeno, legenda define classes e fonte informa a origem dos dados.",
+        "Imagine um mapa municipal intitulado Cobertura de água por bairro, com tonalidades de azul e valores percentuais. Antes de afirmar que o bairro mais escuro possui mais pessoas atendidas, consulte a legenda: a cor pode representar proporção de domicílios, e não quantidade absoluta. Verifique o ano dos dados e se bairros sem informação receberam um símbolo próprio. Para medir uma distância, consulte a escala e observe se o mapa foi redimensionado. Se o norte não estiver na parte superior, utilize a seta de orientação. Em uma comparação com outro município, confirme se ambos empregam o mesmo indicador. O exemplo demonstra que a leitura adequada depende de interpretar simultaneamente os elementos técnicos e a finalidade da representação."
       ],
       "warnings": [
         "Mapa sem indicação temporal pode induzir comparação entre períodos diferentes."
@@ -2124,10 +2126,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Escala cartográfica": {
       "theory": [
-        "Escala é a razão entre distância representada e distância real, expressas na mesma unidade. Pode ser numérica ou gráfica; a escolha depende da extensão e do detalhamento desejado."
+        "Escala é a razão entre distância representada e distância real, expressas na mesma unidade. Pode ser numérica ou gráfica; a escolha depende da extensão e do detalhamento desejado.",
+        "Em uma escala 1:N, o denominador indica quantas unidades reais correspondem a uma unidade no mapa. Para converter centímetros representados em quilômetros reais, multiplique pelo denominador e divida por cem mil. Uma escala com denominador menor permite representar uma extensão menor em uma folha de mesmo tamanho, geralmente com mais detalhes. Contudo, precisão depende também da resolução e qualidade dos dados originais. Uma distância medida em linha reta não corresponde necessariamente à extensão de um percurso por ruas ou estradas."
       ],
       "worked": [
-        "Em 1:50.000, 4 cm equivalem a 200.000 cm, ou 2 km no terreno."
+        "Em 1:50.000, 4 cm equivalem a 200.000 cm, ou 2 km no terreno.",
+        "Em um mapa de escala 1:250.000, dois pontos estão separados por 4,8 cm. A distância real correspondente é 4,8 × 250.000 = 1.200.000 cm, ou 12 km. Se a estrada que liga os pontos possui várias curvas, sua extensão poderá ser maior. Para representar um percurso real de 20 km na mesma escala, converta para 2.000.000 cm e divida por 250.000, obtendo 8 cm. Se o mapa for ampliado para o dobro do tamanho, a escala numérica original deixa de descrever a imagem impressa, mas uma barra gráfica ampliada juntamente com ela continua útil. Registre as unidades em cada etapa e diferencie proporcionalidade cartográfica de precisão do levantamento."
       ],
       "warnings": [
         "Não converta centímetros em quilômetros dividindo por apenas mil: 1 km equivale a 100.000 cm."
@@ -2138,10 +2142,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Latitude e longitude": {
       "theory": [
-        "Latitude indica distância angular ao Equador, de 0° a 90° norte ou sul; longitude indica distância angular ao meridiano de referência, de 0° a 180° leste ou oeste."
+        "Latitude indica distância angular ao Equador, de 0° a 90° norte ou sul; longitude indica distância angular ao meridiano de referência, de 0° a 180° leste ou oeste.",
+        "A latitude utiliza o Equador como origem, enquanto a longitude utiliza o meridiano de Greenwich como referência convencional. Ambas são medidas angulares e não distâncias lineares. Um grau contém sessenta minutos de arco, e cada minuto contém sessenta segundos. Na notação decimal comum, latitudes ao sul e longitudes a oeste são negativas. Os paralelos mantêm latitude constante, e os meridianos ligam os polos. A distância linear correspondente a uma diferença de longitude diminui à medida que aumenta a latitude absoluta."
       ],
       "worked": [
-        "Um ponto em 23° S e 46° O situa-se nos hemisférios sul e ocidental."
+        "Um ponto em 23° S e 46° O situa-se nos hemisférios sul e ocidental.",
+        "Considere o ponto fictício 23°30′ S, 46°15′ O. A latitude decimal é −23,5°, e a longitude é −46,25°, pois trinta minutos correspondem a meio grau e quinze a um quarto de grau. O ponto encontra-se nos hemisférios sul e ocidental. Compare com 23°30′ N, 46°15′ O: a longitude permanece igual, mas a posição está do outro lado do Equador. Para localizar corretamente o primeiro ponto, encontre o paralelo e o meridiano indicados e identifique sua interseção. Não interprete 23°30′ como 23,30° decimais. Ao inserir coordenadas em um sistema digital, confira a ordem esperada dos campos e o referencial utilizado. O exercício distingue sinais, unidades e posições angulares."
       ],
       "warnings": [
         "Latitude não indica distância angular a Greenwich."
@@ -2152,10 +2158,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Orientação geográfica": {
       "theory": [
-        "Orientação estabelece direções de referência em relação à superfície terrestre. Norte geográfico e norte magnético não coincidem necessariamente; a declinação magnética varia no espaço e no tempo."
+        "Orientação estabelece direções de referência em relação à superfície terrestre. Norte geográfico e norte magnético não coincidem necessariamente; a declinação magnética varia no espaço e no tempo.",
+        "A orientação permite relacionar posições a direções de referência. Além do norte geográfico, determinado pelo eixo de rotação terrestre, mapas projetados podem utilizar norte da quadrícula, e bússolas respondem ao campo magnético local. A diferença angular entre norte magnético e geográfico recebe o nome de declinação magnética. Sua utilização em levantamentos exige informação adequada ao lugar e à época. A direção de um deslocamento deve ser interpretada a partir do ponto de origem e do sistema de referência, não apenas da posição do observador."
       ],
       "worked": [
-        "Se uma pessoa caminha para leste e vira à esquerda, passa a seguir aproximadamente para norte."
+        "Se uma pessoa caminha para leste e vira à esquerda, passa a seguir aproximadamente para norte.",
+        "Imagine um mapa escolar com o norte indicado à direita da folha. Nesse caso, leste fica para baixo, sul à esquerda e oeste para cima. Uma biblioteca desenhada acima de uma praça está a oeste dela, e não ao norte. Em outro exercício, uma pessoa desloca-se dois quilômetros para o norte e dois para o leste; seu ponto final está a nordeste do inicial, embora o percurso tenha sido composto por dois segmentos. A distância em linha reta é aproximadamente 2,83 km, supondo terreno plano. Distinga direção resultante de extensão percorrida. Para navegar em uma situação real, utilize informações confiáveis de posicionamento e condições locais; o exercício apenas ilustra a leitura de referências."
       ],
       "warnings": [
         "O Sol não nasce exatamente a leste em todos os dias e latitudes."
@@ -2166,10 +2174,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Rosa dos ventos": {
       "theory": [
-        "A rosa dos ventos representa direções cardeais e intermediárias. Em azimutes usuais, norte é 0°, leste 90°, sul 180° e oeste 270°, medidos no sentido horário."
+        "A rosa dos ventos representa direções cardeais e intermediárias. Em azimutes usuais, norte é 0°, leste 90°, sul 180° e oeste 270°, medidos no sentido horário.",
+        "As quatro direções cardeais são norte, leste, sul e oeste. As colaterais situam-se entre elas: nordeste, sudeste, sudoeste e noroeste. Uma rosa com oito direções divide o círculo em intervalos de 45°. Azimutes expressam direções numericamente, normalmente no sentido horário a partir do norte adotado. Direções opostas diferem em 180°, considerando a equivalência entre 0° e 360°. A rosa deve acompanhar a orientação efetiva do mapa, que não precisa posicionar norte na parte superior."
       ],
       "worked": [
-        "Nordeste corresponde a aproximadamente 45°; sudoeste, a 225°."
+        "Nordeste corresponde a aproximadamente 45°; sudoeste, a 225°.",
+        "Em um mapa fictício, uma escola está a 45° da praça e o posto de saúde a 225°. A escola encontra-se a nordeste da praça, enquanto o posto fica a sudoeste. Se uma pessoa percorre um caminho retilíneo da praça até a escola seguindo a direção de 45°, o rumo oposto para retornar corresponde a 225°, no modelo plano. Em meteorologia, o vento costuma ser nomeado pela direção de onde vem: vento de leste sopra predominantemente em direção ao oeste. Isso difere de informar a direção para onde uma pessoa caminha. Pratique identificar 135° como sudeste e 315° como noroeste. O exercício distingue direções cardeais, ângulos e convenções de interpretação."
       ],
       "warnings": [
         "Direção relativa à página depende da orientação indicada no mapa."
@@ -2180,10 +2190,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Latitude": {
       "theory": [
-        "Latitude mede a posição angular ao norte ou ao sul do Equador. Paralelos unem pontos de mesma latitude e possuem circunferências menores à medida que se aproximam dos polos."
+        "Latitude mede a posição angular ao norte ou ao sul do Equador. Paralelos unem pontos de mesma latitude e possuem circunferências menores à medida que se aproximam dos polos.",
+        "Paralelos são círculos de referência que mantêm latitude constante, com exceção dos polos, representados por pontos. O Equador possui latitude zero e separa os hemisférios norte e sul. Os trópicos e círculos polares correspondem a referências relacionadas à inclinação do eixo terrestre e à geometria da iluminação solar. A latitude influencia a distribuição sazonal de energia, mas não determina sozinha temperatura, chuva ou vegetação. Altitude, circulação atmosférica e influência oceânica podem produzir contrastes entre localidades de latitude semelhante."
       ],
       "worked": [
-        "Uma cidade em 30° S está no hemisfério sul; outra em 30° N possui a mesma latitude em módulo, mas hemisfério diferente."
+        "Uma cidade em 30° S está no hemisfério sul; outra em 30° N possui a mesma latitude em módulo, mas hemisfério diferente.",
+        "Considere as localidades fictícias A, em 10° N, B, em 25° N, e C, em 10° S. A e C estão à mesma distância angular do Equador, em hemisférios opostos. A e B diferem em quinze graus de latitude; ao longo de um mesmo meridiano, essa diferença corresponde aproximadamente a 1.665 km, usando 111 km por grau como estimativa. Se as longitudes forem distintas, a distância total não pode ser calculada apenas dessa maneira. Quando é verão astronômico no hemisfério norte, é inverno astronômico no sul, mas as manifestações locais das estações podem variar. O exercício demonstra a diferença entre posição angular, distância aproximada e condicionamento climático."
       ],
       "warnings": [
         "Latitude é coordenada angular, não altitude."
@@ -2194,10 +2206,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Longitude": {
       "theory": [
-        "Longitude mede posição angular a leste ou oeste do meridiano de referência. Meridianos convergem nos polos; diferenças de longitude relacionam-se ao tempo solar."
+        "Longitude mede posição angular a leste ou oeste do meridiano de referência. Meridianos convergem nos polos; diferenças de longitude relacionam-se ao tempo solar.",
+        "Meridianos são linhas de referência que ligam os polos, permitindo identificar posições angulares leste e oeste em relação a Greenwich. As longitudes de 180° leste e oeste representam o mesmo antimeridiano. A diferença angular entre dois pontos precisa considerar a continuidade do círculo terrestre. A longitude está relacionada ao tempo solar local, pois a rotação faz diferentes meridianos passarem sucessivamente pela posição de culminação solar. Horários civis, contudo, seguem convenções políticas e administrativas que não coincidem necessariamente com o tempo solar."
       ],
       "worked": [
-        "Pontos de 15° L e 45° L diferem 30° de longitude, equivalentes a cerca de duas horas de tempo solar médio."
+        "Pontos de 15° L e 45° L diferem 30° de longitude, equivalentes a cerca de duas horas de tempo solar médio.",
+        "Considere dois pontos sobre o Equador, um em 170° L e outro em 170° O. A diferença obtida por subtração direta dos sinais é 340°, mas o menor arco entre eles atravessa o antimeridiano e mede 20°. Compare agora dois meridianos separados por 30°: no modelo de rotação uniforme, a diferença de tempo solar médio corresponde a aproximadamente duas horas. O meridiano situado a leste apresenta tempo solar mais adiantado, desconsideradas convenções civis. Ao medir distâncias, lembre-se de que um grau de longitude não tem comprimento constante em todas as latitudes. O exemplo mostra que longitude é coordenada angular e que a geometria circular precisa ser respeitada."
       ],
       "warnings": [
         "Fusos legais não seguem necessariamente meridianos exatos."
@@ -2208,10 +2222,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Coordenadas geográficas": {
       "theory": [
-        "Coordenadas geográficas combinam latitude e longitude para localizar pontos em um modelo da Terra. Graus decimais ou graus, minutos e segundos devem ser interpretados segundo a convenção e o referencial utilizados."
+        "Coordenadas geográficas combinam latitude e longitude para localizar pontos em um modelo da Terra. Graus decimais ou graus, minutos e segundos devem ser interpretados segundo a convenção e o referencial utilizados.",
+        "A representação de coordenadas exige conhecer a notação e o referencial utilizado. Coordenadas em graus decimais podem ser convertidas em graus, minutos e segundos multiplicando a parte fracionária por sessenta em etapas sucessivas. Em muitos sistemas, latitudes ao norte e longitudes a leste são positivas, e as correspondentes ao sul e oeste são negativas. Alguns formatos digitais apresentam longitude antes de latitude, enquanto interfaces de localização frequentemente exibem latitude primeiro. O datum define a referência geodésica e pode influenciar a posição numérica obtida."
       ],
       "worked": [
-        "23°30' S equivale a −23,5° na convenção de latitudes negativas ao sul."
+        "23°30' S equivale a −23,5° na convenção de latitudes negativas ao sul.",
+        "Imagine um registro didático com latitude −15,25° e longitude −47,5°. A latitude corresponde a 15°15′ S e a longitude a 47°30′ O. Para converter −15,375°, multiplique 0,375 por sessenta, obtendo 22,5 minutos, e converta a fração restante em trinta segundos: 15°22′30″ S. Antes de plotar os valores, verifique se o software espera latitude e longitude ou a ordem inversa. A latitude deve estar entre −90° e 90°, e a longitude normalmente entre −180° e 180°. A quantidade de casas decimais indica resolução numérica, mas não comprova precisão real da medição. O exercício esclarece conversão, ordem dos campos e limites de validade."
       ],
       "warnings": [
         "Não leia 23°30' como 23,30° decimais."
@@ -2222,10 +2238,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Hemisférios": {
       "theory": [
-        "O Equador separa hemisférios norte e sul; Greenwich e o antimeridiano delimitam convencionalmente leste e oeste. A classificação depende da coordenada e dos limites adotados."
+        "O Equador separa hemisférios norte e sul; Greenwich e o antimeridiano delimitam convencionalmente leste e oeste. A classificação depende da coordenada e dos limites adotados.",
+        "O Equador divide convencionalmente a Terra em hemisférios norte e sul. Para a divisão leste e oeste, utilizam-se o meridiano de Greenwich e seu antimeridiano. Pontos situados sobre essas linhas pertencem aos limites das divisões, não sendo adequado atribuir-lhes automaticamente um dos lados. Países e continentes podem estender-se por mais de um hemisfério. A representação em diferentes projeções pode alterar a aparência das áreas, sem alterar sua posição angular. Hemisférios também podem ser definidos por outros planos em contextos específicos."
       ],
       "worked": [
-        "Um local em 10° S e 60° O pertence aos hemisférios sul e ocidental."
+        "Um local em 10° S e 60° O pertence aos hemisférios sul e ocidental.",
+        "Considere quatro pontos fictícios: A em 20° N, 30° L; B em 20° S, 30° L; C em 20° S, 30° O; D em 20° N, 30° O. A está nos hemisférios norte e oriental; B, sul e oriental; C, sul e ocidental; D, norte e ocidental. Um território que abrange latitudes de 5° N a 10° S atravessa o Equador. Para saber se também ocupa os dois hemisférios longitudinais, é necessário conhecer suas longitudes. O Brasil possui território em ambos os hemisférios definidos pelo Equador e está no hemisfério ocidental. O exercício demonstra por que localização hemisférica depende de coordenadas, e não da posição visual de um país na folha."
       ],
       "warnings": [
         "O Brasil não está integralmente no hemisfério sul, pois o Equador atravessa seu território."
@@ -2236,10 +2254,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Escala numérica": {
       "theory": [
-        "Na escala numérica 1:N, uma unidade no mapa representa N unidades no terreno. A distância real é obtida multiplicando a distância cartográfica pelo denominador."
+        "Na escala numérica 1:N, uma unidade no mapa representa N unidades no terreno. A distância real é obtida multiplicando a distância cartográfica pelo denominador.",
+        "A escala numérica é uma razão adimensional porque numerador e denominador utilizam a mesma unidade. Em 1:50.000, um centímetro representa cinquenta mil centímetros, equivalentes a quinhentos metros. A relação pode ser utilizada inversamente para calcular o comprimento representado de uma distância conhecida. Caso se analisem áreas em um modelo plano, o fator linear deve ser elevado ao quadrado. Medições de mapas projetados também podem sofrer distorções espaciais; o cálculo básico pressupõe que a escala considerada seja apropriada ao trecho."
       ],
       "worked": [
-        "Em 1:25.000, 8 cm correspondem a 200.000 cm, ou 2 km."
+        "Em 1:25.000, 8 cm correspondem a 200.000 cm, ou 2 km.",
+        "Um terreno fictício mede dois centímetros por três centímetros em um mapa 1:50.000. As dimensões correspondentes são um quilômetro por um quilômetro e meio, e a área retangular estimada é 1,5 km². Não basta multiplicar os seis centímetros quadrados pelo denominador uma única vez, pois área utiliza o quadrado da relação linear. Em outro exercício, uma estrada retilínea de 7 km deve ser desenhada com 14 cm nessa escala: sete quilômetros equivalem a setecentos mil centímetros, divididos por cinquenta mil. Confira se o valor obtido é compatível com o tamanho do mapa. Se a escala mudar para 1:100.000, o mesmo trecho ocupará 7 cm. O exemplo integra conversão de comprimento, área e efeito da mudança de escala."
       ],
       "warnings": [
         "A escala vale para a representação original, podendo mudar quando redimensionada."
@@ -2250,10 +2270,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Escala gráfica": {
       "theory": [
-        "Escala gráfica representa distâncias por uma barra graduada. Quando mapa e barra são redimensionados conjuntamente, a relação visual é mantida."
+        "Escala gráfica representa distâncias por uma barra graduada. Quando mapa e barra são redimensionados conjuntamente, a relação visual é mantida.",
+        "A barra de escala apresenta segmentos associados a distâncias reais, permitindo realizar medições sem depender exclusivamente de uma razão escrita. Sua utilidade permanece quando toda a imagem, incluindo a barra, é ampliada ou reduzida uniformemente. Entretanto, recortes que removem a barra, redimensionamentos desproporcionais e projeções com variação significativa de escala podem comprometer a medição. As subdivisões indicam a resolução prática da leitura, mas não determinam a precisão dos dados de origem."
       ],
       "worked": [
-        "Se uma barra de 2 cm representa 1 km, um segmento de 6 cm representa 3 km."
+        "Se uma barra de 2 cm representa 1 km, um segmento de 6 cm representa 3 km.",
+        "Imagine uma barra gráfica em que um segmento de dois centímetros representa cinco quilômetros. Uma distância retilínea de seis centímetros no mesmo mapa equivale a quinze quilômetros, pois contém três segmentos. Se a impressão reduzir o mapa e a barra à metade, o segmento passará a medir um centímetro e a distância entre os pontos, três centímetros; o resultado continua quinze quilômetros. Se somente a imagem for reduzida e a barra permanecer com tamanho original, a relação estará incorreta. Para estimar uma estrada curva, divida seu traçado em pequenos segmentos e some os comprimentos, reconhecendo o erro de aproximação. Compare o resultado com a distância em linha reta. O exercício mostra a vantagem da barra gráfica e seus limites quando as condições de reprodução não são respeitadas."
       ],
       "warnings": [
         "Meça a barra na mesma reprodução usada para medir o mapa."
@@ -2264,10 +2286,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Escala grande e pequena": {
       "theory": [
-        "Escalas grandes possuem denominadores menores e representam áreas menores com maior potencial de detalhe. Escalas pequenas mostram extensões maiores com maior generalização."
+        "Escalas grandes possuem denominadores menores e representam áreas menores com maior potencial de detalhe. Escalas pequenas mostram extensões maiores com maior generalização.",
+        "Uma escala grande representa cada unidade real com maior comprimento na folha, portanto possui denominador relativamente pequeno. Uma escala pequena abrange extensão maior com menor espaço destinado a cada feição. A generalização cartográfica envolve selecionar, simplificar ou agregar informações para manter legibilidade. Uma estrada estreita pode aparecer com largura simbólica superior à sua largura proporcional. Ampliar digitalmente dados originalmente pouco detalhados não cria automaticamente informações novas. A escala deve ser escolhida conforme o objetivo e a qualidade da fonte."
       ],
       "worked": [
-        "Uma planta de 1:5.000 pode exibir quarteirões; um mapa de 1:5.000.000 mostra grandes regiões."
+        "Uma planta de 1:5.000 pode exibir quarteirões; um mapa de 1:5.000.000 mostra grandes regiões.",
+        "Compare mapas 1:10.000 e 1:1.000.000 em folhas de dimensões iguais. Um centímetro representa cem metros no primeiro e dez quilômetros no segundo. Uma rua de quinhentos metros aparece com cinco centímetros no primeiro, mas com apenas meio milímetro no segundo. Para estudar quadras e acessos locais, o primeiro tende a ser mais adequado; para observar ligações entre cidades distantes, o segundo pode ser mais conveniente. Se uma feição não aparece no mapa de menor escala, isso pode resultar de generalização e não de sua inexistência. Em uma atividade, escolha escala para representar escola, município e país e justifique o nível de detalhe necessário. O exercício distingue tamanho da escala, extensão representada e resolução informacional."
       ],
       "warnings": [
         "Denominador maior significa escala menor, não maior."
@@ -2278,10 +2302,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Projeções cartográficas": {
       "theory": [
-        "Projeções transformam coordenadas de uma superfície curva em um plano, introduzindo distorções. Podem preservar propriedades como ângulos locais ou áreas, mas não todas simultaneamente."
+        "Projeções transformam coordenadas de uma superfície curva em um plano, introduzindo distorções. Podem preservar propriedades como ângulos locais ou áreas, mas não todas simultaneamente.",
+        "A transformação de uma superfície curva em plano exige estabelecer relações matemáticas entre coordenadas geográficas e posições cartesianas. Projeções podem priorizar conservação de áreas, ângulos locais, determinadas distâncias ou direções específicas. Nenhuma representação plana global preserva simultaneamente todas as propriedades da superfície terrestre. A distorção também pode variar conforme a região e os parâmetros escolhidos. Mapas temáticos, navegação e levantamentos locais demandam critérios diferentes. O nome da projeção não substitui a avaliação de sua adequação ao objetivo."
       ],
       "worked": [
-        "Uma projeção equivalente favorece comparação de áreas; uma conforme preserva ângulos locais."
+        "Uma projeção equivalente favorece comparação de áreas; uma conforme preserva ângulos locais.",
+        "Imagine dois mapas mundiais nos quais um país de alta latitude parece muito maior em um deles. Antes de concluir que seus dados territoriais estão incorretos, compare as projeções. Uma representação conforme pode aumentar fortemente áreas em determinadas latitudes, enquanto uma equivalente preserva proporções de superfície. Se o objetivo é comparar cobertura florestal por área absoluta, preservar áreas é relevante. Se o objetivo é representar ângulos locais, uma projeção conforme pode ser mais apropriada, dependendo da extensão. Para calcular distância, verifique como a projeção trata os pontos considerados ou utilize métodos geodésicos adequados. O exercício mostra que distorção não é necessariamente erro de elaboração, mas consequência da representação, que precisa ser conhecida para evitar interpretações indevidas."
       ],
       "warnings": [
         "Não existe projeção plana global sem deformações."
@@ -2292,10 +2318,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Projeção de Mercator": {
       "theory": [
-        "Mercator é uma projeção conforme, útil historicamente à navegação porque linhas de rumo constante são retas. A ampliação de áreas aumenta em direção aos polos, que não aparecem em latitude finita."
+        "Mercator é uma projeção conforme, útil historicamente à navegação porque linhas de rumo constante são retas. A ampliação de áreas aumenta em direção aos polos, que não aparecem em latitude finita.",
+        "A projeção de Mercator conserva ângulos localmente e representa linhas de rumo constante como retas. Na formulação esférica usual, o fator de escala aumenta aproximadamente como o inverso do cosseno da latitude. Por isso, áreas aparentes aumentam rapidamente em altas latitudes, e os polos não podem ser representados a uma distância finita do Equador. Conformidade não significa conservação de áreas ou de distâncias globais. Uma linha reta no mapa também não corresponde necessariamente ao caminho de menor distância sobre a esfera."
       ],
       "worked": [
-        "A Groenlândia parece desproporcionalmente grande quando comparada a territórios equatoriais."
+        "A Groenlândia parece desproporcionalmente grande quando comparada a territórios equatoriais.",
+        "Considere dois pequenos quadrados geográficos de mesma área real, um próximo ao Equador e outro próximo de 60° de latitude. No modelo esférico simplificado, o fator linear em 60° é aproximadamente dois, porque o cosseno de 60° vale 0,5. A ampliação local de área é então aproximadamente quatro vezes a do Equador. Esse cálculo ilustra por que comparar países apenas pela aparência em Mercator pode induzir a erro. Para uma comparação territorial, utilize valores medidos em área ou uma projeção equivalente adequada. Para interpretar navegação histórica, reconheça a vantagem das linhas de rumo constante, sem confundi-las com os menores arcos geodésicos. O exemplo relaciona propriedade preservada, distorção e finalidade cartográfica."
       ],
       "warnings": [
         "Preservar ângulos locais não significa preservar áreas ou todas as distâncias."
@@ -2306,10 +2334,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Projeção equivalente": {
       "theory": [
-        "Projeções equivalentes conservam relações de área, embora possam deformar formas, ângulos ou distâncias. São adequadas a comparações territoriais e determinados mapas temáticos."
+        "Projeções equivalentes conservam relações de área, embora possam deformar formas, ângulos ou distâncias. São adequadas a comparações territoriais e determinados mapas temáticos.",
+        "Uma projeção equivalente mantém a proporção entre áreas correspondentes da superfície terrestre e do mapa, considerando sua escala global. Para isso, pode introduzir deformações na forma dos continentes, em ângulos e distâncias. Existem várias projeções equivalentes com distribuições distintas das deformações, de modo que a escolha depende da região e da finalidade. Preservar área cartográfica não corrige automaticamente erros dos dados temáticos. A representação de uma taxa exige ainda considerar a unidade espacial e o denominador utilizados."
       ],
       "worked": [
-        "Dois territórios com áreas reais iguais são representados com áreas proporcionais iguais em uma projeção equivalente."
+        "Dois territórios com áreas reais iguais são representados com áreas proporcionais iguais em uma projeção equivalente.",
+        "Considere duas regiões fictícias com superfícies reais de 500 mil e um milhão de quilômetros quadrados. Em um mapa equivalente, a área representada da segunda deve corresponder ao dobro da primeira, respeitadas as condições de reprodução. Seus contornos, entretanto, podem parecer alongados ou comprimidos. Se a primeira região possui 100 mil quilômetros quadrados de floresta e a segunda 150 mil, as proporções de cobertura são 20% e 15%, respectivamente. A segunda apresenta maior área absoluta de floresta, mas menor participação relativa. A projeção ajuda na comparação visual das superfícies, enquanto os dados permitem distinguir quantidade e proporção. O exercício evidencia que escolher uma representação equivalente não elimina a necessidade de interpretar corretamente o indicador temático."
       ],
       "warnings": [
         "Equivalência não significa ausência de distorção de forma."
@@ -2320,10 +2350,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Mapas temáticos": {
       "theory": [
-        "Mapas temáticos representam a distribuição espacial de um fenômeno mediante símbolos, cores ou outras variáveis visuais. A escolha deve considerar natureza dos dados e unidades de referência."
+        "Mapas temáticos representam a distribuição espacial de um fenômeno mediante símbolos, cores ou outras variáveis visuais. A escolha deve considerar natureza dos dados e unidades de referência.",
+        "A cartografia temática organiza dados qualitativos ou quantitativos sobre unidades espaciais. Mapas coropléticos utilizam preenchimento de áreas e são geralmente adequados para taxas, densidades e proporções. Símbolos proporcionais podem representar totais absolutos, desde que o tamanho gráfico seja interpretado corretamente. Mapas de pontos, fluxos e isolinhas atendem a outras finalidades. A escolha das classes e cores influencia a leitura, sem alterar os valores originais. Dados ausentes devem ser distinguidos de valores iguais a zero."
       ],
       "worked": [
-        "Um mapa coroplético de densidade populacional usa valores normalizados pela área, enquanto símbolos proporcionais podem representar totais."
+        "Um mapa coroplético de densidade populacional usa valores normalizados pela área, enquanto símbolos proporcionais podem representar totais.",
+        "Imagine três municípios com 100 mil, 50 mil e 10 mil habitantes e respectivamente 20 mil, 15 mil e 4 mil pessoas atendidas por determinado serviço. Os percentuais são 20%, 30% e 40%. Um mapa coroplético de cobertura destacará o terceiro município, embora ele apresente o menor número absoluto de atendidos. Um mapa de símbolos proporcionais aos atendimentos destacará o primeiro. Ambos podem estar corretos, pois representam indicadores diferentes. Para comparar mapas de dois anos, procure utilizar classes compatíveis e verificar alterações dos limites territoriais. Não conclua que áreas grandes possuem mais ocorrências apenas por ocuparem mais espaço visual. O exercício demonstra a importância da normalização e da seleção da técnica cartográfica."
       ],
       "warnings": [
         "Colorir áreas por totais absolutos pode confundir tamanho territorial e intensidade."
@@ -2334,10 +2366,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Legenda cartográfica": {
       "theory": [
-        "A legenda explicita significado de símbolos, cores, linhas e classes. Variáveis qualitativas requerem distinção entre categorias; quantitativas ordenadas podem utilizar gradações."
+        "A legenda explicita significado de símbolos, cores, linhas e classes. Variáveis qualitativas requerem distinção entre categorias; quantitativas ordenadas podem utilizar gradações.",
+        "A legenda estabelece a correspondência entre sinais gráficos e significado. Cores distintas podem representar classes qualitativas, como tipos de uso do solo; gradações ordenadas podem indicar intensidade de uma variável quantitativa. Linhas podem diferenciar categorias de vias e setas podem indicar direção de fluxos. Símbolos proporcionais exigem esclarecer a relação entre dimensão gráfica e valor. As classes numéricas devem apresentar limites interpretáveis, e dados não disponíveis precisam de identificação própria. O contraste visual deve permitir leitura sem depender de distinções excessivamente sutis."
       ],
       "worked": [
-        "Uma sequência de tons claros a escuros pode expressar classes crescentes de densidade."
+        "Uma sequência de tons claros a escuros pode expressar classes crescentes de densidade.",
+        "Considere um mapa fictício de densidade demográfica com classes de 0 a menos de 50, 50 a menos de 100 e 100 ou mais habitantes por quilômetro quadrado. Um município com valor exatamente igual a 50 pertence à segunda classe; um com 100 pertence à terceira. Se uma área está em cinza e a legenda informa sem dados, não podemos classificá-la como despovoada. Compare esse mapa com outro em que cinza indica densidade zero: o símbolo pode ser igual, mas o significado difere. Ao produzir uma legenda, inclua unidade, categorias e convenções de limites, evitando intervalos sobrepostos. O exercício mostra que a interpretação depende da codificação explicitada no mapa e não de associações pessoais com cores."
       ],
       "warnings": [
         "Cores não têm significado universal independente da legenda."
@@ -2348,10 +2382,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Curvas de nível": {
       "theory": [
-        "Curvas de nível unem pontos de igual altitude. A equidistância vertical entre curvas é constante em um mapa usual; menor espaçamento horizontal indica maior declividade."
+        "Curvas de nível unem pontos de igual altitude. A equidistância vertical entre curvas é constante em um mapa usual; menor espaçamento horizontal indica maior declividade.",
+        "Curvas de nível representam interseções da superfície do terreno com planos de altitude constante. A equidistância vertical indicada no mapa permite calcular diferenças altimétricas entre curvas. Quando curvas estão próximas, o terreno geralmente apresenta maior inclinação horizontal; curvas espaçadas indicam declive mais suave. Em vales fluviais, as curvas frequentemente formam desenhos em V voltados para montante, considerando o padrão topográfico usual. Curvas fechadas podem representar elevações ou depressões, dependendo das cotas e dos símbolos utilizados."
       ],
       "worked": [
-        "Curvas de 100, 120 e 140 m indicam equidistância de 20 m; se próximas, representam encosta íngreme."
+        "Curvas de 100, 120 e 140 m indicam equidistância de 20 m; se próximas, representam encosta íngreme.",
+        "Imagine duas curvas de nível de 200 e 220 metros separadas por 100 metros horizontais. A declividade média entre elas é a diferença de vinte metros dividida por cem, multiplicada por cem, resultando em 20%. Se a mesma diferença de altitude ocorre em duzentos metros horizontais, a declividade é 10%. Esses percentuais não são graus angulares. Para desenhar um perfil, marque onde uma linha de corte cruza cada curva e transfira as altitudes para um gráfico de distância versus elevação. Verifique se o perfil utiliza exagero vertical, pois ele altera a aparência das inclinações. O exercício diferencia altitude, desnível, distância horizontal e declividade e mostra como informações topográficas podem apoiar análises territoriais."
       ],
       "warnings": [
         "Curvas próximas não significam necessariamente altitude absoluta elevada."
@@ -2362,10 +2398,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Fusos horários": {
       "theory": [
-        "A rotação terrestre corresponde aproximadamente a 360° em 24 horas, ou 15° por hora solar média. Fusos civis usam limites e deslocamentos legais que podem divergir dessa geometria."
+        "A rotação terrestre corresponde aproximadamente a 360° em 24 horas, ou 15° por hora solar média. Fusos civis usam limites e deslocamentos legais que podem divergir dessa geometria.",
+        "O modelo teórico de fusos relaciona a rotação de 360° em aproximadamente 24 horas à diferença de quinze graus por hora de tempo solar médio. Longitudes a leste apresentam tempo solar mais adiantado em relação a oeste. Horários civis são expressos por deslocamentos em relação ao UTC, que podem incluir frações de hora e regras específicas. Fronteiras de fusos nem sempre seguem meridianos exatos. A travessia de determinados limites também pode alterar a data registrada, e regras civis podem mudar."
       ],
       "worked": [
-        "Uma diferença de 30° para leste equivale teoricamente a duas horas adiantadas no tempo solar médio."
+        "Uma diferença de 30° para leste equivale teoricamente a duas horas adiantadas no tempo solar médio.",
+        "Considere uma situação hipotética em que o local A utiliza UTC−3 e B utiliza UTC+2. Se em A são 21h de segunda-feira, some cinco horas para obter 2h de terça-feira em B. A diferença de cinco horas decorre dos deslocamentos informados, independentemente da distância física entre as cidades. Em um modelo exclusivamente solar, meridianos separados por 45° correspondem aproximadamente a três horas, mas esse cálculo não determina o horário civil sem conhecer os fusos adotados. Para resolver questões, anote o sinal de cada deslocamento e ajuste a data ao ultrapassar meia-noite. Em viagens reais, verifique as regras vigentes para o local e o período. O exercício distingue longitude, tempo solar e convenção horária."
       ],
       "warnings": [
         "Não presuma que todos os fusos legais tenham largura de 15° ou diferenças inteiras de hora."
