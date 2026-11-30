@@ -9715,6 +9715,178 @@ const portugueseEditorial:Record<string,Record<string,DeepChapter>>={
         "Corrija 'Fui a escola à pé e entreguei o trabalho à ela'. Resposta: Fui à escola a pé e entreguei o trabalho a ela."
       ]
     }
+  },
+  "Pontuação": {
+    "Ponto-final e organização": {
+      "theory": [
+        "O ponto-final delimita períodos declarativos e organiza a progressão das informações. Sua função não se reduz à representação de uma pausa na fala.",
+        "A divisão em períodos permite distribuir ideias principais e secundárias, evitando construções excessivamente longas. Cada período deve apresentar uma estrutura sintática completa no contexto.",
+        "A mudança de período pode exigir a retomada explícita de referentes ou a inclusão de conectivos para preservar a coesão."
+      ],
+      "worked": [
+        "A aula terminou. Os estudantes saíram: dois acontecimentos em períodos distintos.",
+        "O resultado foi positivo. Entretanto, novos testes serão necessários: contraste preservado pelo conectivo."
+      ],
+      "warnings": [
+        "Evite separar uma oração subordinada necessária de sua principal sem intenção estilística."
+      ],
+      "check": [
+        "Pontue 'A prova terminou os alunos entregaram as folhas'. Resposta possível: A prova terminou. Os alunos entregaram as folhas."
+      ]
+    },
+    "Vírgula em enumerações": {
+      "theory": [
+        "A vírgula separa elementos coordenados de uma enumeração quando não estão unidos por conjunção. Os elementos podem ser palavras, grupos nominais ou orações.",
+        "Em enumerações simples, normalmente não se emprega vírgula antes do e que introduz o último elemento. Construções com repetição de conjunções ou intercalações podem seguir outras convenções.",
+        "O paralelismo facilita a leitura: os itens devem apresentar funções equivalentes. Em enumerações complexas que já contêm vírgulas internas, o ponto e vírgula pode delimitar os grupos."
+      ],
+      "worked": [
+        "Comprou livros, cadernos e lápis: enumeração nominal.",
+        "Leu o texto, destacou as ideias e respondeu às questões: enumeração de ações."
+      ],
+      "warnings": [
+        "Não separe por vírgula elementos que formam uma única unidade sintática."
+      ],
+      "check": [
+        "Pontue 'Trouxe mapas revistas jornais e livros'. Resposta: Trouxe mapas, revistas, jornais e livros."
+      ]
+    },
+    "Vírgula e vocativo": {
+      "theory": [
+        "O vocativo é um termo de chamamento dirigido ao interlocutor. Não integra o sujeito nem os complementos do verbo.",
+        "Na escrita, deve ser isolado por vírgula ou vírgulas conforme sua posição inicial, medial ou final. Essa marcação pode distinguir o chamamento de outras funções sintáticas.",
+        "Em diálogos e mensagens, a ausência da vírgula pode modificar a interpretação. Identifique quem fala, a quem se dirige e qual é a estrutura da oração."
+      ],
+      "worked": [
+        "Ana, entregue o relatório: Ana é vocativo.",
+        "Entregue, Ana, o relatório: vocativo intercalado."
+      ],
+      "warnings": [
+        "Não confunda vocativo com sujeito expresso."
+      ],
+      "check": [
+        "Pontue 'Professor posso entrar?'. Resposta: Professor, posso entrar?"
+      ]
+    },
+    "Vírgula e aposto explicativo": {
+      "theory": [
+        "O aposto explicativo acrescenta informação sobre um termo nominal já identificado. Normalmente é isolado por vírgulas, travessões ou parênteses.",
+        "O aposto especificativo, por sua vez, delimita ou identifica o referente e geralmente não recebe vírgulas, como em rio Amazonas.",
+        "A distinção depende da relação entre os termos. Quando o aposto explicativo aparece no interior da oração, os dois limites da intercalação precisam ser marcados."
+      ],
+      "worked": [
+        "Machado de Assis, escritor brasileiro, nasceu no Rio de Janeiro: aposto explicativo.",
+        "O rio Amazonas atravessa uma extensa região: aposto especificativo."
+      ],
+      "warnings": [
+        "Não use somente uma vírgula para abrir um aposto intercalado sem fechá-lo."
+      ],
+      "check": [
+        "Pontue 'Brasília capital do Brasil foi inaugurada em 1960'. Resposta: Brasília, capital do Brasil, foi inaugurada em 1960."
+      ]
+    },
+    "Vírgula e adjunto adverbial": {
+      "theory": [
+        "Adjuntos adverbiais expressam circunstâncias como tempo, lugar, modo e causa. Sua posição e extensão influenciam o emprego da vírgula.",
+        "Adjuntos longos deslocados para o início da oração são normalmente separados por vírgula. Com adjuntos curtos antepostos, a vírgula pode ser facultativa, conforme a clareza e a ênfase.",
+        "Adjuntos intercalados podem ser isolados por duas vírgulas. Na posição final habitual, a vírgula geralmente é dispensada, salvo razões específicas de sentido ou destaque."
+      ],
+      "worked": [
+        "Durante a última semana de aulas, os alunos revisaram o conteúdo.",
+        "Ontem estudamos ou Ontem, estudamos: duas possibilidades para adjunto curto."
+      ],
+      "warnings": [
+        "Não estabeleça uma quantidade fixa de palavras como critério universal."
+      ],
+      "check": [
+        "Pontue 'Após a conclusão de todas as atividades os estudantes saíram'. Resposta: Após a conclusão de todas as atividades, os estudantes saíram."
+      ]
+    },
+    "Vírgula entre sujeito e verbo": {
+      "theory": [
+        "Na ordem sintática regular, não se emprega vírgula para separar diretamente o sujeito de seu verbo. A extensão do sujeito não altera essa regra.",
+        "Também não se separa normalmente o verbo de seus complementos por vírgula. A pontuação deve respeitar as relações sintáticas fundamentais.",
+        "Uma intercalação entre sujeito e verbo pode exigir duas vírgulas, sem que isso represente separação indevida dos constituintes. Identifique o segmento intercalado."
+      ],
+      "worked": [
+        "Os resultados dos testes foram divulgados: sem vírgula.",
+        "Os resultados, segundo a equipe, foram divulgados: intercalação isolada."
+      ],
+      "warnings": [
+        "Não insira vírgula apenas porque o sujeito é longo."
+      ],
+      "check": [
+        "Corrija 'A maioria dos participantes da pesquisa, respondeu ao formulário'. Resposta: A maioria dos participantes da pesquisa respondeu ao formulário."
+      ]
+    },
+    "Vírgula e orações adjetivas": {
+      "theory": [
+        "Orações adjetivas restritivas delimitam o conjunto referido pelo antecedente e não são isoladas por vírgulas. Orações explicativas acrescentam informação sobre referente já identificado e são isoladas.",
+        "A pontuação altera o alcance da afirmação. Uma oração restritiva seleciona um subconjunto; uma explicativa apresenta a propriedade como informação adicional sobre o conjunto referido.",
+        "Para decidir, identifique o antecedente e interprete se a propriedade é necessária à delimitação do referente. Não escolha a pontuação apenas pela presença do pronome relativo."
+      ],
+      "worked": [
+        "Os candidatos que estudaram passaram: referência restrita aos que estudaram.",
+        "Os candidatos, que estudaram, passaram: informação adicional sobre todos os candidatos referidos."
+      ],
+      "warnings": [
+        "Não trate as duas construções como semanticamente equivalentes."
+      ],
+      "check": [
+        "Explique 'Os livros que estavam danificados foram retirados'. Resposta: somente os livros identificados como danificados são abrangidos pela afirmação."
+      ]
+    },
+    "Ponto e vírgula": {
+      "theory": [
+        "O ponto e vírgula delimita segmentos relacionados dentro de um período, especialmente quando há enumerações complexas ou orações extensas.",
+        "Pode separar grupos que já contêm vírgulas internas, tornando visível a hierarquia da enumeração. Também pode separar orações coordenadas cuja relação se deseja manter explícita.",
+        "Sua escolha depende da organização sintática e discursiva. Não substitui automaticamente qualquer vírgula ou ponto-final."
+      ],
+      "worked": [
+        "Participaram Ana, da direção; Paulo, da secretaria; e Clara, da biblioteca.",
+        "A primeira etapa terminou; a segunda ainda depende de aprovação."
+      ],
+      "warnings": [
+        "Não empregue ponto e vírgula entre verbo e objeto apenas para produzir uma pausa."
+      ],
+      "check": [
+        "Pontue 'Vieram Ana de Recife Paulo de Salvador e Clara de Natal'. Resposta possível: Vieram Ana, de Recife; Paulo, de Salvador; e Clara, de Natal."
+      ]
+    },
+    "Dois-pontos, travessão e aspas": {
+      "theory": [
+        "Os dois-pontos introduzem frequentemente explicações, enumerações e citações anunciadas. A relação entre o segmento introdutório e o conteúdo seguinte deve ser clara.",
+        "O travessão pode marcar fala direta ou delimitar uma intercalação. As aspas delimitam citações, palavras mencionadas como objetos de análise e determinados usos especiais.",
+        "A escolha dos sinais depende do gênero textual e da intenção comunicativa. Em citações, preserve a distinção entre a voz do autor e a voz citada."
+      ],
+      "worked": [
+        "Precisamos de três itens: papel, lápis e régua.",
+        "A professora afirmou: “A revisão será amanhã.”"
+      ],
+      "warnings": [
+        "Não utilize aspas para atribuir a alguém uma fala não comprovada."
+      ],
+      "check": [
+        "Pontue 'O aviso dizia entrada proibida'. Resposta possível: O aviso dizia: “Entrada proibida.”"
+      ]
+    },
+    "Revisão de pontuação": {
+      "theory": [
+        "A revisão começa pela delimitação dos períodos e pela identificação de sujeitos, verbos, complementos e orações. Depois são examinados os elementos deslocados ou intercalados.",
+        "Verifique enumerações, vocativos, apostos e relações entre orações. A pontuação deve preservar tanto a estrutura sintática quanto o sentido pretendido.",
+        "Leia novamente o texto para avaliar clareza, progressão e possíveis ambiguidades. A leitura em voz alta auxilia na revisão, mas não substitui os critérios gramaticais."
+      ],
+      "worked": [
+        "Alunos, entreguem os trabalhos: vocativo isolado.",
+        "Os trabalhos, que estavam completos, foram avaliados: oração explicativa intercalada."
+      ],
+      "warnings": [
+        "Não fundamente todas as decisões exclusivamente em pausas da fala."
+      ],
+      "check": [
+        "Pontue 'Durante a reunião Ana apresentou os resultados mas o diretor solicitou revisão'. Resposta: Durante a reunião, Ana apresentou os resultados, mas o diretor solicitou revisão."
+      ]
+    }
   }
 };
 function norm(s:string){return s.toLocaleLowerCase("pt-BR").normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim();}
