@@ -12399,6 +12399,168 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
         "Dois corpos à mesma temperatura em equilíbrio radiativo têm troca líquida nula."
       ]
     }
+  },
+  "Termodinâmica": {
+    "Sistema e vizinhança": {
+      "theory": [
+        "A fronteira delimita o sistema e pode ser fixa ou móvel. Um sistema aberto troca matéria e energia; um fechado troca energia, mas não matéria; um isolado não troca nenhuma delas.",
+        "A classificação depende da fronteira escolhida, não apenas do equipamento."
+      ],
+      "worked": [
+        "Um gás em cilindro vedado com pistão móvel é fechado: pode realizar trabalho sem perder massa.",
+        "Uma turbina com fluxo contínuo de vapor é um sistema aberto."
+      ],
+      "warnings": [
+        "Recipiente fechado não significa necessariamente isolamento térmico."
+      ],
+      "check": [
+        "Uma garrafa perfeitamente isolada e vedada idealiza um sistema isolado."
+      ]
+    },
+    "Pressão e volume de gases": {
+      "theory": [
+        "A pressão macroscópica decorre da transferência de momento nas colisões das moléculas com as paredes. O volume corresponde ao espaço disponível ao gás.",
+        "Em equilíbrio, pressão, volume e temperatura caracterizam o estado de uma quantidade fixa de gás simples."
+      ],
+      "worked": [
+        "Uma pressão de 200 kPa sobre pistão de 0,01 m² produz força de 2000 N.",
+        "Um volume de 3 L corresponde a 0,003 m³."
+      ],
+      "warnings": [
+        "Use pressão absoluta nas equações de estado."
+      ],
+      "check": [
+        "Se a pressão manométrica é 50 kPa e a atmosférica 100 kPa, a absoluta é 150 kPa."
+      ]
+    },
+    "Lei de Boyle": {
+      "theory": [
+        "Para quantidade fixa de gás ideal em processo isotérmico, p₁V₁=p₂V₂.",
+        "O gráfico p×V é uma hipérbole: pressão e volume são inversamente proporcionais."
+      ],
+      "worked": [
+        "Um gás a 100 kPa ocupa 6 L. Comprimido isotermicamente até 2 L, atinge 300 kPa.",
+        "Uma expansão de 4 para 8 L reduz a pressão de 200 para 100 kPa."
+      ],
+      "warnings": [
+        "A relação exige temperatura e quantidade de matéria constantes."
+      ],
+      "check": [
+        "Triplicar o volume reduz a pressão a um terço."
+      ]
+    },
+    "Lei de Charles": {
+      "theory": [
+        "Para quantidade fixa de gás ideal sob pressão constante, V₁/T₁=V₂/T₂.",
+        "A proporcionalidade vale para temperatura absoluta em kelvin, não para valores em Celsius."
+      ],
+      "worked": [
+        "Um gás de 2 L a 300 K aquecido até 450 K ocupa 3 L.",
+        "Um gás de 4 L a 27 °C aquecido até 127 °C ocupa aproximadamente 5,33 L."
+      ],
+      "warnings": [
+        "Não divida diretamente temperaturas em Celsius."
+      ],
+      "check": [
+        "Resfriar de 400 K para 200 K reduz o volume à metade."
+      ]
+    },
+    "Equação dos gases ideais": {
+      "theory": [
+        "A equação pV=nRT descreve o modelo de gás ideal, com R≈8,314 J/(mol·K) no SI.",
+        "O modelo aproxima melhor gases pouco densos e longe da condensação; n=m/M relaciona massa e quantidade de matéria."
+      ],
+      "worked": [
+        "Um mol a 300 K em 0,025 m³ exerce aproximadamente 99,8 kPa.",
+        "Dois mols a 300 K e 100 kPa ocupam aproximadamente 0,0499 m³."
+      ],
+      "warnings": [
+        "Não misture litros com pascals ao usar R em unidades SI."
+      ],
+      "check": [
+        "A volume e temperatura fixos, dobrar n dobra p."
+      ]
+    },
+    "Trabalho de um gás": {
+      "theory": [
+        "Em expansão quase estática, W=∫p dV representa o trabalho de fronteira realizado pelo gás; a área sob a curva p×V fornece seu valor.",
+        "Na convenção adotada, expansão tem W positivo, compressão tem W negativo e processo isocórico tem W nulo."
+      ],
+      "worked": [
+        "A 150 kPa, expandir de 2 para 5 L produz W=450 J.",
+        "Comprimir 0,004 m³ sob pressão constante de 100 kPa resulta em W=−400 J."
+      ],
+      "warnings": [
+        "Não use pΔV com pressão variável sem justificar a pressão média adequada."
+      ],
+      "check": [
+        "Em volume constante, o trabalho de fronteira é zero."
+      ]
+    },
+    "Primeira lei": {
+      "theory": [
+        "Para sistema fechado sem variações macroscópicas relevantes de energia cinética e potencial, ΔU=Q−W, com Q recebido e W realizado pelo sistema.",
+        "Energia interna é função de estado; calor e trabalho dependem do caminho. Para gás ideal, U depende da temperatura."
+      ],
+      "worked": [
+        "Receber 800 J e realizar 300 J aumenta U em 500 J.",
+        "Ceder 100 J enquanto recebe 250 J de trabalho produz ΔU=−100−(−250)=150 J."
+      ],
+      "warnings": [
+        "Declare a convenção de sinais antes de substituir valores."
+      ],
+      "check": [
+        "Se Q=200 J e ΔU=80 J, W=120 J."
+      ]
+    },
+    "Transformação adiabática": {
+      "theory": [
+        "Em processo adiabático Q=0, portanto ΔU=−W na convenção adotada. Expansão com trabalho tende a resfriar um gás ideal.",
+        "Para gás ideal em processo adiabático reversível com capacidades térmicas constantes, pV^γ é constante, com γ=Cp/Cv."
+      ],
+      "worked": [
+        "Um gás isolado recebe 350 J de trabalho durante compressão: ΔU=350 J.",
+        "Uma expansão adiabática que realiza 120 J reduz U em 120 J."
+      ],
+      "warnings": [
+        "Adiabático não significa isotérmico; processo rápido apenas aproxima isolamento quando a troca térmica é desprezível."
+      ],
+      "check": [
+        "Se W=−80 J e Q=0, ΔU=80 J."
+      ]
+    },
+    "Segunda lei e entropia": {
+      "theory": [
+        "A entropia é função de estado; para transferência reversível infinitesimal, dS=δQrev/T.",
+        "Em sistema isolado, ΔStotal≥0: igualdade no limite reversível e aumento em processos irreversíveis."
+      ],
+      "worked": [
+        "Transferir 600 J de reservatório a 400 K para outro a 300 K gera ΔStotal=−600/400+600/300=0,5 J/K.",
+        "Uma expansão livre de gás ideal em recipiente isolado aumenta a entropia mesmo com Q=0."
+      ],
+      "warnings": [
+        "A entropia de um subsistema pode diminuir; a restrição vale para o conjunto isolado."
+      ],
+      "check": [
+        "Uma transferência espontânea de calor entre temperaturas diferentes gera entropia positiva."
+      ]
+    },
+    "Máquinas térmicas": {
+      "theory": [
+        "Em um ciclo, ΔU=0 e Wlíquido=Qquente−Qfria, usando magnitudes positivas dos calores recebido e rejeitado.",
+        "O rendimento η=Wlíquido/Qquente é limitado pelo rendimento de Carnot, ηmáx=1−Tfria/Tquente, com temperaturas em kelvin."
+      ],
+      "worked": [
+        "Uma máquina recebe 2000 J e rejeita 1400 J: realiza 600 J e tem rendimento de 30%.",
+        "Entre 600 K e 300 K, o rendimento máximo teórico é 50%."
+      ],
+      "warnings": [
+        "Não confunda rendimento de máquina térmica com coeficiente de desempenho de refrigerador."
+      ],
+      "check": [
+        "Receber 800 J e realizar 200 J implica rendimento de 25% e rejeição de 600 J."
+      ]
+    }
   }
 };
 function norm(s:string){return s.toLocaleLowerCase("pt-BR").normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim();}
