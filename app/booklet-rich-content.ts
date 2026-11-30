@@ -2713,6 +2713,252 @@ const highSchoolEditorial:Record<string,Record<string,DeepChapter>>={
         "Fatore x⁴−16: (x²+4)(x−2)(x+2)."
       ]
     }
+  },
+  "Equações e inequações": {
+    "Conceitos e fundamentos": {
+      "theory": [
+        "Equações estabelecem igualdades entre expressões; inequações estabelecem relações de ordem. Resolver significa determinar todos os valores admissíveis que satisfazem a relação.",
+        "Operações equivalentes preservam soluções. Na igualdade, somar a mesma expressão ou multiplicar por constante não nula preserva a equivalência; na desigualdade, multiplicar por constante negativa inverte a ordem.",
+        "O domínio deve ser definido antes da resolução. Equações podem ter solução única, várias soluções ou nenhuma; inequações frequentemente descrevem intervalos."
+      ],
+      "worked": [
+        "2x+3=11 implica x=4.",
+        "2x+3≤11 implica x≤4."
+      ],
+      "warnings": [
+        "Não confunda uma solução pontual com um intervalo."
+      ],
+      "check": [
+        "Resolva 3x−6>9: x>5."
+      ]
+    },
+    "Equação do primeiro grau": {
+      "theory": [
+        "A forma ax+b=c, com a não nulo, admite solução única x=(c−b)/a. A fórmula resulta de operações equivalentes nos dois membros.",
+        "Quando existem incógnitas nos dois membros, reúna seus coeficientes antes de dividir. Se o coeficiente resultante for zero, examine se a igualdade restante é identidade ou contradição.",
+        "A substituição da solução na equação original verifica o resultado e permite detectar erros de sinal ou distribuição."
+      ],
+      "worked": [
+        "5x−7=18: 5x=25, x=5.",
+        "3(x−2)=x+8: 2x=14, x=7."
+      ],
+      "warnings": [
+        "Não divida por coeficiente nulo."
+      ],
+      "check": [
+        "Resolva 4x+9=2x−3: x=−6."
+      ]
+    },
+    "Inequação e sinal": {
+      "theory": [
+        "A ordem dos números reais é preservada ao adicionar a mesma quantidade a ambos os membros. Multiplicar por um número negativo troca a ordem, pois transforma cada valor em seu oposto escalado.",
+        "Para resolver uma inequação linear, reúna os termos da incógnita, isole-a e inverta o sinal somente se dividir por coeficiente negativo.",
+        "Desigualdades estritas excluem a fronteira; desigualdades não estritas incluem-na quando pertence ao domínio. Testar um valor de cada lado ajuda a verificar a solução."
+      ],
+      "worked": [
+        "−2x≥8 implica x≤−4.",
+        "7−3x<1 implica −3x<−6, logo x>2."
+      ],
+      "warnings": [
+        "Não inverta a desigualdade ao simplesmente subtrair um termo."
+      ],
+      "check": [
+        "Resolva −5x+10≤0: x≥2."
+      ]
+    }
+  },
+  "Função afim": {
+    "Conceitos e fundamentos": {
+      "theory": [
+        "Uma função afim tem expressão f(x)=ax+b. O coeficiente a representa a variação por unidade de x e b representa o valor da função em x=0.",
+        "Seu gráfico é uma reta no plano cartesiano. Dois pontos com abscissas distintas determinam a reta; quando a=0, a função é constante.",
+        "O domínio depende do contexto. Uma tarifa pode admitir apenas distâncias não negativas, mesmo quando a expressão algébrica está definida para todos os reais."
+      ],
+      "worked": [
+        "f(x)=3x−2 fornece f(4)=10.",
+        "A reta f(x)=2x+1 passa por (0,1) e (2,5)."
+      ],
+      "warnings": [
+        "Não confunda o intercepto b com a raiz da função."
+      ],
+      "check": [
+        "Para f(x)=−4x+9, calcule f(2): 1."
+      ]
+    },
+    "Coeficiente angular": {
+      "theory": [
+        "O coeficiente angular a mede a razão entre a variação vertical e a horizontal: a=(y₂−y₁)/(x₂−x₁), para abscissas distintas.",
+        "Se a>0, a função é crescente; se a<0, decrescente; se a=0, constante. O módulo de a indica a intensidade da variação nas unidades escolhidas.",
+        "Em modelos físicos ou econômicos, a possui unidades de saída por unidade de entrada. Interpretar essa taxa permite comparar modelos e estimar mudanças."
+      ],
+      "worked": [
+        "Entre (1,3) e (4,9), a=(9−3)/(4−1)=2.",
+        "f(x)=−2x+5 diminui seis unidades quando x aumenta três."
+      ],
+      "warnings": [
+        "Use a mesma ordem dos pontos no numerador e denominador."
+      ],
+      "check": [
+        "Determine a inclinação entre (2,8) e (6,0): −2."
+      ]
+    },
+    "Zero da função afim": {
+      "theory": [
+        "O zero é uma entrada para a qual f(x)=0. Para a não nulo, ax+b=0 fornece x=−b/a.",
+        "Graficamente, o zero é a abscissa da interseção com o eixo horizontal. O intercepto vertical é (0,b), um conceito diferente.",
+        "Se a=0 e b não nulo, não há zero; se a=b=0, todo valor do domínio é zero. Em aplicações, uma raiz fora do domínio não representa solução válida."
+      ],
+      "worked": [
+        "f(x)=3x−12 tem zero x=4.",
+        "Um saldo S(t)=120−15t zera em t=8 períodos."
+      ],
+      "warnings": [
+        "Não use b/a sem o sinal negativo."
+      ],
+      "check": [
+        "Encontre o zero de f(x)=−5x+20: 4."
+      ]
+    },
+    "Modelagem com função afim": {
+      "theory": [
+        "Modelos afins representam uma quantidade inicial acrescida de uma taxa constante por unidade. Identifique a entrada, a saída, suas unidades e a parcela fixa.",
+        "A taxa pode ser determinada a partir de duas observações e o intercepto encontrado substituindo um ponto na expressão. A validade depende de a taxa permanecer constante no intervalo analisado.",
+        "Compare modelos por igualdade de custos e interprete o ponto de equilíbrio. Não extrapole automaticamente para regiões onde tarifas, capacidades ou condições mudam."
+      ],
+      "worked": [
+        "Uma corrida de R$ 4 fixos e R$ 3/km custa C(6)=4+18=R$ 22.",
+        "Planos A=20+2x e B=8+5x empatam quando 12=3x, isto é, x=4."
+      ],
+      "warnings": [
+        "Não trate uma tarifa com parcela fixa como proporcionalidade direta."
+      ],
+      "check": [
+        "C(x)=15+4x; para orçamento de R$ 55, o máximo é x=10 unidades."
+      ]
+    }
+  },
+  "Função quadrática": {
+    "Conceitos e fundamentos": {
+      "theory": [
+        "A função quadrática f(x)=ax²+bx+c exige a diferente de zero. Seu gráfico é uma parábola e c é a ordenada da interseção com o eixo vertical.",
+        "As raízes são os valores de x que anulam a função. Podem ser obtidas por fatoração ou pela fórmula quadrática, dependendo dos coeficientes.",
+        "O vértice representa um extremo global no domínio real e o eixo de simetria passa por sua abscissa. Esses elementos ajudam a interpretar gráficos e problemas de otimização."
+      ],
+      "worked": [
+        "f(x)=x²−9 tem raízes −3 e 3.",
+        "f(x)=(x−2)²+1 tem mínimo 1 em x=2."
+      ],
+      "warnings": [
+        "Uma expressão com a=0 não é quadrática."
+      ],
+      "check": [
+        "Determine as raízes de x²−25: −5 e 5."
+      ]
+    },
+    "Concavidade e coeficiente a": {
+      "theory": [
+        "O sinal do coeficiente a determina a abertura da parábola: positivo para cima, negativo para baixo. O módulo de a controla sua escala vertical em relação à forma básica.",
+        "Escrever f(x)=a(x−h)²+k evidencia o vértice (h,k). Como o quadrado é não negativo, o sinal de a determina se k é mínimo ou máximo.",
+        "A concavidade não determina sozinha a existência de raízes. A posição do vértice em relação ao eixo horizontal também é necessária."
+      ],
+      "worked": [
+        "f(x)=−2(x−3)²+8 tem máximo 8 em x=3.",
+        "f(x)=3x²+2 tem concavidade para cima e nenhuma raiz real."
+      ],
+      "warnings": [
+        "Não deduza a concavidade pelo sinal de b ou c."
+      ],
+      "check": [
+        "Classifique f(x)=−x²+6x−2: concavidade para baixo."
+      ]
+    },
+    "Discriminante e raízes": {
+      "theory": [
+        "O discriminante Δ=b²−4ac surge ao completar o quadrado na equação ax²+bx+c=0. Para Δ≥0, as raízes são (−b±√Δ)/(2a).",
+        "Δ positivo indica duas raízes reais distintas; zero indica uma raiz dupla; negativo indica ausência de raízes reais. Graficamente, isso corresponde a cruzar, tocar ou não interceptar o eixo horizontal.",
+        "A fatoração a(x−r₁)(x−r₂) é possível sobre os reais quando existem raízes reais. A soma das raízes é −b/a e o produto é c/a, contando multiplicidades."
+      ],
+      "worked": [
+        "x²−5x+6: Δ=1, raízes 2 e 3.",
+        "2x²+4x+5: Δ=16−40=−24, sem raízes reais."
+      ],
+      "warnings": [
+        "Inclua o sinal de b ao calcular b² e use 2a como denominador completo."
+      ],
+      "check": [
+        "Para x²−6x+9, Δ=0 e a raiz dupla é 3."
+      ]
+    },
+    "Vértice da parábola": {
+      "theory": [
+        "A abscissa do vértice é h=−b/(2a), obtida completando o quadrado ou pela simetria das raízes quando reais. A ordenada é k=f(h)=−Δ/(4a).",
+        "O vértice fornece mínimo se a>0 e máximo se a<0. Em domínio restrito, também é necessário comparar os extremos admissíveis do intervalo.",
+        "Em otimização, interprete as unidades de h e k. Quando a entrada deve ser inteira, compare os inteiros admissíveis próximos do vértice."
+      ],
+      "worked": [
+        "f(x)=x²−6x+5 tem vértice (3,−4).",
+        "L(x)=−2x²+40x−50 tem máximo em x=10, com L(10)=150."
+      ],
+      "warnings": [
+        "Não confunda a abscissa do vértice com o valor máximo ou mínimo."
+      ],
+      "check": [
+        "Encontre o vértice de x²+4x+7: (−2,3)."
+      ]
+    }
+  },
+  "Razões e proporções": {
+    "Conceitos e fundamentos": {
+      "theory": [
+        "Razão compara quantidades por divisão, com denominador não nulo. Grandezas de mesma dimensão devem ser expressas em unidades compatíveis.",
+        "Proporção é igualdade entre razões. Em a/b=c/d, com denominadores não nulos, a multiplicação cruzada fornece ad=bc.",
+        "Proporcionalidade direta mantém constante o quociente entre grandezas; inversa mantém constante o produto. A escolha depende da relação real entre as variáveis."
+      ],
+      "worked": [
+        "3 cadernos por R$ 15 equivalem a R$ 5 por unidade; sete custam R$ 35.",
+        "2/5=x/20 implica x=8."
+      ],
+      "warnings": [
+        "Não confunda razão entre partes com razão entre parte e total."
+      ],
+      "check": [
+        "Divida 180 na razão 2:7: 40 e 140."
+      ]
+    },
+    "Proporcionalidade direta": {
+      "theory": [
+        "Duas grandezas são diretamente proporcionais quando y=kx, com constante k. Para entradas não nulas, y/x permanece constante.",
+        "O gráfico é uma reta que passa pela origem. Dobrar a entrada dobra a saída; uma parcela fixa não nula impede proporcionalidade direta.",
+        "A taxa unitária permite resolver problemas sem memorizar a regra de três. Verifique se preço, rendimento ou velocidade permanecem constantes."
+      ],
+      "worked": [
+        "4 unidades custam R$ 20; sete custam 7×5=R$ 35.",
+        "A 60 km/h constantes, 2,5 horas correspondem a 150 km."
+      ],
+      "warnings": [
+        "Uma relação crescente não é necessariamente diretamente proporcional."
+      ],
+      "check": [
+        "Se 8 kg custam R$ 56, 11 kg custam R$ 77."
+      ]
+    },
+    "Proporcionalidade inversa": {
+      "theory": [
+        "Na proporcionalidade inversa, y=k/x, com x não nulo. O produto xy é constante e multiplicar x por um fator divide y pelo mesmo fator.",
+        "Em problemas de trabalho, a relação pressupõe produtividade individual constante, tarefa divisível e ausência de interferência entre trabalhadores.",
+        "O gráfico não é uma reta: para grandezas positivas, é um ramo de hipérbole. Uma relação decrescente só é inversamente proporcional quando o produto permanece constante."
+      ],
+      "worked": [
+        "3 máquinas levam 12 horas; seis máquinas levam 36/6=6 horas.",
+        "Para percorrer 240 km, a 80 km/h são necessárias três horas; a 60 km/h, quatro horas."
+      ],
+      "warnings": [
+        "Não aplique proporcionalidade inversa sem verificar as hipóteses."
+      ],
+      "check": [
+        "Cinco trabalhadores levam 12 dias; oito levam 60/8=7,5 dias nas mesmas condições."
+      ]
+    }
   }
 };
 function norm(s:string){return s.toLocaleLowerCase("pt-BR").normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim();}
