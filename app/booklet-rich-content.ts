@@ -5522,6 +5522,159 @@ const highSchoolEditorial:Record<string,Record<string,DeepChapter>>={
       "check": [
         "Dois dados independentes: P(dois seis)=1/36."
       ]
+    },
+    "Probabilidade de união": {
+      "theory": [
+        "A união de eventos representa a ocorrência de pelo menos um deles.",
+        "P(A∪B)=P(A)+P(B)−P(A∩B), pois a interseção seria contada duas vezes.",
+        "Para eventos mutuamente exclusivos, a interseção é vazia e basta somar as probabilidades."
+      ],
+      "worked": [
+        "Se P(A)=0,4, P(B)=0,5 e P(A∩B)=0,2, a união vale 0,7.",
+        "Em um dado, obter número par ou maior que 4 corresponde a {2,4,5,6}: 4/6."
+      ],
+      "warnings": [
+        "Não some probabilidades sem verificar sobreposição."
+      ],
+      "check": [
+        "P(A)=0,3, P(B)=0,6, interseção 0,1: união 0,8."
+      ]
+    },
+    "Probabilidade condicional": {
+      "theory": [
+        "A probabilidade condicional P(A|B) mede a chance de A sabendo que B ocorreu.",
+        "Para P(B)>0, P(A|B)=P(A∩B)/P(B). O evento B restringe o espaço amostral.",
+        "A ordem importa: P(A|B) geralmente difere de P(B|A)."
+      ],
+      "worked": [
+        "Em um dado, sabendo que saiu par, a chance de sair 6 é 1/3.",
+        "Se a interseção vale 0,2 e P(B)=0,5, P(A|B)=0,4."
+      ],
+      "warnings": [
+        "Não divida pela probabilidade do evento errado."
+      ],
+      "check": [
+        "Interseção 0,12 e P(B)=0,4: P(A|B)=0,3."
+      ]
+    },
+    "Probabilidade clássica": {
+      "theory": [
+        "Em um espaço amostral finito equiprovável, a probabilidade é a razão entre casos favoráveis e possíveis.",
+        "A equiprobabilidade deve ser justificada pelo modelo; resultados diferentes nem sempre têm a mesma chance.",
+        "Conte resultados elementares sem duplicações e expresse a resposta como fração, decimal ou percentual."
+      ],
+      "worked": [
+        "Dado justo: obter múltiplo de 3 tem probabilidade 2/6=1/3.",
+        "Baralho comum de 52 cartas: obter ás tem probabilidade 4/52=1/13."
+      ],
+      "warnings": [
+        "Não suponha que as somas de dois dados sejam equiprováveis."
+      ],
+      "check": [
+        "Moeda justa: cara tem probabilidade 1/2."
+      ]
+    },
+    "Interseção de eventos independentes": {
+      "theory": [
+        "A interseção representa a ocorrência simultânea de dois eventos.",
+        "Se A e B são independentes, P(A∩B)=P(A)P(B).",
+        "Sem independência, utilize P(A∩B)=P(A)P(B|A) quando P(A)>0."
+      ],
+      "worked": [
+        "Duas moedas justas independentes: duas caras têm chance 1/4.",
+        "Eventos independentes de probabilidades 0,3 e 0,5 têm interseção 0,15."
+      ],
+      "warnings": [
+        "Não multiplique probabilidades marginais sem justificar independência."
+      ],
+      "check": [
+        "Eventos independentes com chances 0,2 e 0,4: interseção 0,08."
+      ]
+    },
+    "Eventos independentes e dependentes": {
+      "theory": [
+        "Eventos são independentes quando a ocorrência de um não altera a probabilidade do outro.",
+        "Em retiradas sem reposição, as probabilidades geralmente mudam após cada retirada; com reposição e sorteios independentes, permanecem constantes.",
+        "Independência não significa exclusão mútua: eventos exclusivos com probabilidades positivas são dependentes."
+      ],
+      "worked": [
+        "Urna com 3 bolas vermelhas e 2 azuis: duas vermelhas sem reposição têm chance 3/5×2/4=3/10.",
+        "Com reposição, duas vermelhas têm chance 9/25."
+      ],
+      "warnings": [
+        "Não confunda independência com impossibilidade de ocorrerem juntos."
+      ],
+      "check": [
+        "Duas azuis sem reposição na mesma urna: 2/5×1/4=1/10."
+      ]
+    },
+    "Distribuição binomial básica": {
+      "theory": [
+        "A distribuição binomial conta sucessos em n tentativas independentes com probabilidade constante p.",
+        "A probabilidade de exatamente k sucessos é C(n,k)pᵏ(1−p)ⁿ⁻ᵏ.",
+        "O fator combinatório conta as posições possíveis dos sucessos; a média da distribuição é np."
+      ],
+      "worked": [
+        "Três moedas justas: exatamente duas caras têm chance 3/8.",
+        "Duas tentativas com p=0,2: nenhum sucesso tem chance 0,8²=0,64."
+      ],
+      "warnings": [
+        "Não aplique o modelo quando a probabilidade muda entre tentativas."
+      ],
+      "check": [
+        "Quatro moedas justas: exatamente uma cara tem chance 4/16=1/4."
+      ]
+    },
+    "Probabilidade e porcentagem": {
+      "theory": [
+        "Probabilidades variam de zero a um e podem ser expressas em porcentagem multiplicando por 100.",
+        "A probabilidade complementar é 1−p, ou 100% menos a porcentagem original.",
+        "Diferencie variação percentual relativa de diferença em pontos percentuais."
+      ],
+      "worked": [
+        "3/20=0,15=15%.",
+        "Uma chance que passa de 20% a 30% aumenta 10 pontos percentuais, ou 50% relativamente."
+      ],
+      "warnings": [
+        "Não interprete 0,05 como 0,05%."
+      ],
+      "check": [
+        "Chance de sucesso 72%: chance de insucesso 28%."
+      ]
+    },
+    "Espaço amostral e evento": {
+      "theory": [
+        "O espaço amostral Ω contém todos os resultados possíveis de um experimento. Um evento é um subconjunto de Ω, definido por uma condição.",
+        "O evento impossível é vazio e o evento certo é o espaço inteiro. A interseção representa ocorrência conjunta; a união representa ocorrência de pelo menos um evento.",
+        "Ao construir espaços amostrais compostos, considere se os resultados são ordenados e se são equiprováveis. Resultados agregados podem possuir probabilidades diferentes."
+      ],
+      "worked": [
+        "Dois lançamentos de moeda: Ω={CC,CK,KC,KK}; exatamente uma cara ocorre em dois dos quatro resultados.",
+        "Em dado honesto, A={2,4,6} e B={4,5,6}; A∩B={4,6}."
+      ],
+      "warnings": [
+        "As somas de dois dados não são equiprováveis."
+      ],
+      "check": [
+        "Em dado honesto, P(A∩B) para os eventos anteriores é 1/3."
+      ]
+    },
+    "União de eventos": {
+      "theory": [
+        "A união de eventos representa a ocorrência de pelo menos um deles.",
+        "P(A∪B)=P(A)+P(B)−P(A∩B), pois a interseção seria contada duas vezes.",
+        "Para eventos mutuamente exclusivos, a interseção é vazia e basta somar as probabilidades."
+      ],
+      "worked": [
+        "Se P(A)=0,4, P(B)=0,5 e P(A∩B)=0,2, a união vale 0,7.",
+        "Em um dado, obter número par ou maior que 4 corresponde a {2,4,5,6}: 4/6."
+      ],
+      "warnings": [
+        "Não some probabilidades sem verificar sobreposição."
+      ],
+      "check": [
+        "P(A)=0,3, P(B)=0,6, interseção 0,1: união 0,8."
+      ]
     }
   },
   "Geometria espacial": {
@@ -5591,6 +5744,193 @@ const highSchoolEditorial:Record<string,Record<string,DeepChapter>>={
       ],
       "check": [
         "Base de 30 cm² e altura 12 cm: V=120 cm³."
+      ]
+    },
+    "Área total do cubo": {
+      "theory": [
+        "Um cubo possui seis faces quadradas congruentes de aresta a.",
+        "A área de cada face é a²; a área total é 6a².",
+        "A área mede superfície em unidades quadradas e varia com o quadrado da escala linear."
+      ],
+      "worked": [
+        "Aresta 4 cm: área total 96 cm².",
+        "Área total 150 cm²: aresta 5 cm."
+      ],
+      "warnings": [
+        "Não confunda área total com volume a³."
+      ],
+      "check": [
+        "Aresta 7 cm: área total 294 cm²."
+      ]
+    },
+    "Volume do cone": {
+      "theory": [
+        "O volume de um cone é V=πr²h/3, com h perpendicular ao plano da base.",
+        "Um cone possui um terço do volume de um cilindro de mesma base e altura.",
+        "Se o problema fornecer diâmetro, divida por dois para obter o raio."
+      ],
+      "worked": [
+        "r=3,h=4: V=12π.",
+        "r=2,h=9: V=12π."
+      ],
+      "warnings": [
+        "Não substitua altura pela geratriz."
+      ],
+      "check": [
+        "r=5,h=6: V=50π."
+      ]
+    },
+    "Prismas e elementos": {
+      "theory": [
+        "Prismas possuem duas bases poligonais congruentes e paralelas, ligadas por faces laterais.",
+        "Um prisma de base com n lados tem 2n vértices, 3n arestas e n+2 faces.",
+        "Seu volume é a área da base multiplicada pela distância perpendicular entre as bases."
+      ],
+      "worked": [
+        "Prisma triangular: 6 vértices, 9 arestas, 5 faces.",
+        "Base de área 12 e altura 5: volume 60."
+      ],
+      "warnings": [
+        "Não use a aresta lateral como altura em prisma oblíquo."
+      ],
+      "check": [
+        "Prisma pentagonal: 10 vértices, 15 arestas e 7 faces."
+      ]
+    },
+    "Pirâmides e volume": {
+      "theory": [
+        "Uma pirâmide possui base poligonal e faces triangulares que convergem em um vértice.",
+        "Seu volume é V=Ab·h/3, com altura perpendicular à base.",
+        "O fator um terço diferencia a pirâmide do prisma de mesma base e altura."
+      ],
+      "worked": [
+        "Base quadrada de lado 6 e altura 9: volume 108.",
+        "Base de área 24 e altura 5: volume 40."
+      ],
+      "warnings": [
+        "Não confunda apótema lateral com altura."
+      ],
+      "check": [
+        "Base de área 30 e altura 12: volume 120."
+      ]
+    },
+    "Cilindros e volume": {
+      "theory": [
+        "O cilindro circular possui bases circulares congruentes e paralelas.",
+        "Seu volume é V=πr²h, onde h é a distância perpendicular entre as bases.",
+        "A capacidade pode ser obtida convertendo unidades cúbicas em litros."
+      ],
+      "worked": [
+        "r=3,h=10: V=90π.",
+        "Diâmetro 8 e altura 5: V=80π."
+      ],
+      "warnings": [
+        "Não utilize o diâmetro diretamente como raio."
+      ],
+      "check": [
+        "r=2,h=7: V=28π."
+      ]
+    },
+    "Esferas e volume": {
+      "theory": [
+        "Uma esfera é o sólido formado pelos pontos cuja distância ao centro não supera o raio.",
+        "Seu volume é V=4πr³/3; sua área superficial é 4πr².",
+        "Ao dobrar o raio, o volume aumenta oito vezes e a área aumenta quatro vezes."
+      ],
+      "worked": [
+        "r=3: V=36π.",
+        "r=6: V=288π."
+      ],
+      "warnings": [
+        "Não confunda as fórmulas de área e volume."
+      ],
+      "check": [
+        "r=2: V=32π/3."
+      ]
+    },
+    "Área lateral do cilindro": {
+      "theory": [
+        "Ao planificar a superfície lateral de um cilindro circular reto, obtém-se um retângulo.",
+        "A largura desse retângulo é a circunferência da base, 2πr, e sua altura é h.",
+        "A área lateral é 2πrh; a área total inclui também as duas bases, resultando em 2πrh+2πr²."
+      ],
+      "worked": [
+        "r=3,h=5: área lateral 30π.",
+        "r=2,h=4: área total 24π."
+      ],
+      "warnings": [
+        "Não inclua as bases quando se pede apenas área lateral."
+      ],
+      "check": [
+        "r=4,h=6: área lateral 48π."
+      ]
+    },
+    "Relação de Euler": {
+      "theory": [
+        "Para poliedros convexos, V−A+F=2, com V vértices, A arestas e F faces.",
+        "A identidade permite encontrar um elemento desconhecido quando os outros dois são conhecidos.",
+        "A relação também vale para poliedros com superfície topologicamente equivalente à esfera; não é universal para sólidos com furos."
+      ],
+      "worked": [
+        "Cubo: 8−12+6=2.",
+        "Tetraedro: 4−6+4=2."
+      ],
+      "warnings": [
+        "Não aplique diretamente a cilindros ou esferas, que não são poliedros."
+      ],
+      "check": [
+        "Poliedro convexo com 10 vértices e 7 faces: 15 arestas."
+      ]
+    },
+    "Conversão de volume e capacidade": {
+      "theory": [
+        "Unidades cúbicas convertem-se pelo cubo do fator de conversão linear.",
+        "Um decímetro cúbico equivale a um litro; um centímetro cúbico equivale a um mililitro.",
+        "Um metro cúbico contém 1000 litros. Diferencie capacidade interna e volume externo de recipientes."
+      ],
+      "worked": [
+        "2500 cm³=2,5 L.",
+        "0,8 m³=800 L."
+      ],
+      "warnings": [
+        "Não converta unidades cúbicas usando apenas o fator linear."
+      ],
+      "check": [
+        "3,2 dm³=3,2 L."
+      ]
+    },
+    "Cones e volume": {
+      "theory": [
+        "O volume de um cone é V=πr²h/3, com h perpendicular ao plano da base.",
+        "Um cone possui um terço do volume de um cilindro de mesma base e altura.",
+        "Se o problema fornecer diâmetro, divida por dois para obter o raio."
+      ],
+      "worked": [
+        "r=3,h=4: V=12π.",
+        "r=2,h=9: V=12π."
+      ],
+      "warnings": [
+        "Não substitua altura pela geratriz."
+      ],
+      "check": [
+        "r=5,h=6: V=50π."
+      ]
+    },
+    "Área total de um cubo": {
+      "theory": [
+        "Um cubo possui seis faces quadradas congruentes de aresta a.",
+        "A área de cada face é a²; a área total é 6a².",
+        "A área mede superfície em unidades quadradas e varia com o quadrado da escala linear."
+      ],
+      "worked": [
+        "Aresta 4 cm: área total 96 cm².",
+        "Área total 150 cm²: aresta 5 cm."
+      ],
+      "warnings": [
+        "Não confunda área total com volume a³."
+      ],
+      "check": [
+        "Aresta 7 cm: área total 294 cm²."
       ]
     }
   },
