@@ -1786,10 +1786,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
   "Geografia Agrária": {
     "Espaço rural": {
       "theory": [
-        "Espaço rural inclui atividades agropecuárias, extrativistas, turísticas, industriais e residenciais, articuladas a cidades e redes de circulação. Seu estudo considera produção, ambiente e relações sociais."
+        "Espaço rural inclui atividades agropecuárias, extrativistas, turísticas, industriais e residenciais, articuladas a cidades e redes de circulação. Seu estudo considera produção, ambiente e relações sociais.",
+        "A organização do espaço rural ultrapassa a produção de alimentos. Inclui moradia, serviços, turismo, conservação ambiental, atividades extrativas e instalações industriais vinculadas ou não à agropecuária. Redes de transporte, comunicação e abastecimento conectam propriedades e comunidades a centros urbanos. A classificação rural depende dos critérios utilizados, que podem considerar características administrativas, densidade ou uso do solo. Relações entre campo e cidade são complementares e envolvem circulação de pessoas, produtos e conhecimentos."
       ],
       "worked": [
-        "Uma propriedade pode combinar agricultura, hospedagem e venda direta a consumidores urbanos."
+        "Uma propriedade pode combinar agricultura, hospedagem e venda direta a consumidores urbanos.",
+        "Imagine uma localidade rural fictícia onde parte dos moradores cultiva hortaliças, outra trabalha em uma agroindústria próxima e alguns se deslocam diariamente para estudar em uma cidade. Essas atividades compartilham o território, mas possuem diferentes necessidades de infraestrutura. Uma estrada que melhora o transporte da produção também pode facilitar acesso à escola, sem garantir que todos consigam utilizar os serviços. Para caracterizar o espaço, mapeie usos da terra, distribuição das moradias, fontes de trabalho e fluxos cotidianos. Compare informações ao longo do ano, considerando períodos de plantio e colheita. O exemplo demonstra que ruralidade não equivale exclusivamente à agricultura e que transformações técnicas podem intensificar conexões com cidades sem eliminar características próprias das comunidades."
       ],
       "warnings": [
         "Rural não equivale a isolamento ou ausência de tecnologia."
@@ -1800,10 +1802,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Agricultura familiar": {
       "theory": [
-        "Agricultura familiar caracteriza unidades em que família participa centralmente da gestão e do trabalho, segundo critérios que variam por contexto e legislação. Pode integrar mercados e empregar técnicas modernas."
+        "Agricultura familiar caracteriza unidades em que família participa centralmente da gestão e do trabalho, segundo critérios que variam por contexto e legislação. Pode integrar mercados e empregar técnicas modernas.",
+        "A agricultura familiar envolve participação central da família na gestão e no trabalho da unidade produtiva, segundo critérios específicos do contexto analisado. Tamanho da área, origem da renda e utilização de mão de obra podem integrar definições institucionais. Não se deve confundir agricultura familiar com produção exclusivamente para subsistência ou ausência de tecnologia. Unidades familiares podem vender em mercados locais, participar de cooperativas, utilizar irrigação e equipamentos e integrar cadeias de processamento. Existem diferenças importantes de recursos, organização e acesso a serviços."
       ],
       "worked": [
-        "Uma família produtora de hortaliças pode vender diretamente ou por meio de cooperativas."
+        "Uma família produtora de hortaliças pode vender diretamente ou por meio de cooperativas.",
+        "Considere duas propriedades hipotéticas administradas por famílias. Uma produz hortaliças para feiras locais; a outra fornece leite a uma cooperativa e utiliza equipamentos de refrigeração. Ambas podem apresentar organização familiar, embora suas cadeias de comercialização sejam diferentes. A primeira depende de planejamento da colheita e transporte frequente; a segunda necessita de condições de armazenamento e padrões de qualidade. Para avaliar viabilidade, compare custos, renda, disponibilidade de trabalho e acesso a assistência técnica. A formação de uma cooperativa pode melhorar negociação e compartilhar infraestrutura, dependendo de sua gestão. Não classifique uma unidade apenas pelo produto cultivado ou pela modernidade dos equipamentos. O exercício distingue forma de organização do trabalho, escala produtiva e destino comercial."
       ],
       "warnings": [
         "Agricultura familiar não é necessariamente produção de subsistência."
@@ -1814,10 +1818,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Agronegócio": {
       "theory": [
-        "Agronegócio abrange atividades econômicas ligadas a insumos, produção agropecuária, processamento, distribuição e serviços associados. Envolve agentes de portes variados e cadeias nacionais ou globais."
+        "Agronegócio abrange atividades econômicas ligadas a insumos, produção agropecuária, processamento, distribuição e serviços associados. Envolve agentes de portes variados e cadeias nacionais ou globais.",
+        "O agronegócio compreende uma rede de atividades anteriores, internas e posteriores à produção agropecuária. Inclui fornecimento de máquinas e insumos, produção no campo, processamento industrial, armazenagem, transporte, comercialização e serviços especializados. Sua abrangência depende da metodologia econômica empregada. Agricultura familiar e agronegócio não são categorias necessariamente excludentes, pois unidades familiares podem integrar cadeias agroindustriais. A organização territorial dessas cadeias envolve agentes com diferentes capacidades de investimento, negociação e acesso a mercados."
       ],
       "worked": [
-        "A cadeia da soja inclui sementes, cultivo, armazenamento, transporte e processamento."
+        "A cadeia da soja inclui sementes, cultivo, armazenamento, transporte e processamento.",
+        "Imagine uma cadeia fictícia de produção de leite. Empresas fornecem equipamentos, propriedades realizam a produção, uma cooperativa organiza a coleta e uma indústria fabrica derivados destinados ao varejo. As atividades distribuem-se por localidades distintas e possuem custos e requisitos próprios. Uma falha na refrigeração pode prejudicar a qualidade antes do processamento, mostrando a importância da coordenação entre etapas. Se a demanda final aumenta, os benefícios aos produtores dependem também dos preços recebidos, contratos e custos. Para analisar a cadeia, identifique os agentes, os fluxos de materiais e informações e os impactos sobre água, solo e trabalho. Não some receitas de todas as etapas como se fossem valor adicionado independente. O exemplo permite compreender agronegócio como sistema econômico articulado, não apenas como uma grande propriedade rural."
       ],
       "warnings": [
         "Agronegócio não é sinônimo exclusivo de grandes propriedades."
@@ -1828,10 +1834,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Estrutura fundiária": {
       "theory": [
-        "Estrutura fundiária descreve distribuição de propriedade, posse e acesso à terra, considerando tamanho, concentração e formas de uso. Resulta de processos históricos, mercados e políticas."
+        "Estrutura fundiária descreve distribuição de propriedade, posse e acesso à terra, considerando tamanho, concentração e formas de uso. Resulta de processos históricos, mercados e políticas.",
+        "A análise fundiária investiga como a terra é distribuída, controlada e utilizada. Propriedade, posse e estabelecimento agropecuário são conceitos distintos, e suas definições dependem da fonte. A concentração pode ser examinada pela participação de diferentes classes de tamanho na área total e no número de estabelecimentos. Uma grande quantidade de pequenas unidades não demonstra distribuição equilibrada da superfície. Características ambientais, acesso à água, localização e direitos territoriais também influenciam as possibilidades de uso."
       ],
       "worked": [
-        "Um território pode ter muitos estabelecimentos pequenos e poucos grandes estabelecimentos concentrando grande parte da área."
+        "Um território pode ter muitos estabelecimentos pequenos e poucos grandes estabelecimentos concentrando grande parte da área.",
+        "Imagine uma região fictícia com cem estabelecimentos e dez mil hectares. Noventa estabelecimentos ocupam conjuntamente dois mil hectares, enquanto dez ocupam oito mil. O primeiro grupo representa 90% dos estabelecimentos, mas controla 20% da área; o segundo representa 10% e ocupa 80%. A média geral de cem hectares por estabelecimento esconde essa distribuição. Para aprofundar a análise, investigue qualidade das terras, atividades realizadas e situação de posse, sem presumir que todos os integrantes de cada grupo possuam áreas idênticas. Compare séries construídas com critérios equivalentes e considere alterações de limites e cadastramento. O exercício demonstra que número de unidades e participação na área medem dimensões diferentes da estrutura fundiária."
       ],
       "warnings": [
         "Número de estabelecimentos não mede sozinho concentração de terras."
@@ -1842,10 +1850,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Reforma agrária": {
       "theory": [
-        "Reforma agrária envolve políticas de democratização do acesso à terra e condições de produção e permanência, conforme marcos institucionais. Infraestrutura, crédito e assistência técnica influenciam resultados."
+        "Reforma agrária envolve políticas de democratização do acesso à terra e condições de produção e permanência, conforme marcos institucionais. Infraestrutura, crédito e assistência técnica influenciam resultados.",
+        "Políticas de reforma agrária procuram modificar condições de acesso à terra e podem incluir instrumentos de distribuição, regularização e apoio produtivo, conforme o marco institucional. O acesso à área é uma dimensão do processo, mas condições de permanência dependem também de água, moradia, transporte, crédito, assistência técnica e comercialização. A avaliação deve respeitar direitos dos envolvidos e distinguir objetivos declarados, instrumentos utilizados e resultados observados. A organização das iniciativas varia conforme contextos históricos e territoriais."
       ],
       "worked": [
-        "Um assentamento necessita de acesso a água, estradas e canais de comercialização para sustentar produção."
+        "Um assentamento necessita de acesso a água, estradas e canais de comercialização para sustentar produção.",
+        "Considere um projeto hipotético que oferece áreas a cinquenta famílias. A existência de lotes não garante que todas consigam produzir ou obter renda suficiente. Se a região possui estradas precárias e dificuldade de acesso à água, essas condições podem limitar atividades. Um plano complementar pode prever infraestrutura, apoio técnico e organização de canais de comercialização, conforme necessidades identificadas. Para avaliar resultados, acompanhe permanência das famílias, produção, renda e condições ambientais durante um período adequado. Não atribua todos os resultados exclusivamente à distribuição de terras, pois preços agrícolas e condições climáticas também interferem. O exercício diferencia acesso formal a um recurso e capacidade efetiva de utilizá-lo. A análise de políticas reais exige consultar normas e dados específicos, sem generalizar a experiência de um projeto para todos os territórios."
       ],
       "warnings": [
         "Redistribuir terras não resolve automaticamente todos os problemas rurais."
@@ -1856,10 +1866,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Mecanização agrícola": {
       "theory": [
-        "Mecanização introduz máquinas em operações agrícolas, alterando produtividade, custos, qualificação e demanda de trabalho. Seus efeitos dependem de cultura, escala e condições locais."
+        "Mecanização introduz máquinas em operações agrícolas, alterando produtividade, custos, qualificação e demanda de trabalho. Seus efeitos dependem de cultura, escala e condições locais.",
+        "A mecanização altera a execução de operações como preparo do solo, plantio, colheita e transporte. Pode aumentar a capacidade de trabalho em determinado intervalo e reduzir certas tarefas manuais, mas exige investimento, manutenção, combustível ou energia e qualificação. Seus efeitos dependem de características da cultura, relevo, tamanho da unidade e organização produtiva. O uso de máquinas pesadas pode contribuir para compactação do solo em condições desfavoráveis. Mecanização e automação não são idênticas, embora possam ocorrer conjuntamente."
       ],
       "worked": [
-        "Colheitadeiras reduzem certas tarefas manuais, mas demandam operação e manutenção especializadas."
+        "Colheitadeiras reduzem certas tarefas manuais, mas demandam operação e manutenção especializadas.",
+        "Imagine uma operação de colheita que utiliza cem horas de trabalho para cobrir cinquenta hectares. Após uma mudança técnica, a mesma área é colhida em quarenta horas. A produtividade operacional passa de 0,5 para 1,25 hectare por hora, considerando a medida escolhida. Isso não demonstra que o custo total caiu na mesma proporção, pois aquisição, manutenção e energia precisam ser contabilizadas. Também não informa quantas pessoas permanecerão empregadas em outras tarefas. Para avaliar consequências territoriais, considere demanda de qualificação, calendário agrícola e adequação das máquinas ao solo. Em uma propriedade pequena, compartilhar equipamentos pode ser uma alternativa, dependendo da coordenação entre usuários. O exercício separa velocidade operacional, produtividade agrícola, custos e relações de trabalho, evitando supor que todos os estabelecimentos obtenham resultados iguais."
       ],
       "warnings": [
         "Mecanização não elimina toda ocupação rural."
@@ -1870,10 +1882,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Agricultura intensiva e extensiva": {
       "theory": [
-        "Intensidade agrícola refere-se ao uso de insumos, trabalho ou capital por unidade de área; produtividade e intensidade não são conceitos idênticos. Sistemas extensivos tendem a utilizar mais área por unidade de certos insumos."
+        "Intensidade agrícola refere-se ao uso de insumos, trabalho ou capital por unidade de área; produtividade e intensidade não são conceitos idênticos. Sistemas extensivos tendem a utilizar mais área por unidade de certos insumos.",
+        "A intensidade produtiva descreve a quantidade de determinados fatores empregados por unidade de área, como trabalho, capital, fertilizantes ou água. Sistemas podem ser intensivos em um fator e relativamente extensivos em outro. Produtividade da terra é a produção por área; produtividade do trabalho relaciona produção ao trabalho empregado. Esses indicadores não devem ser confundidos. A classificação depende do contexto e não estabelece automaticamente superioridade econômica ou ambiental. A sustentabilidade requer considerar disponibilidade de recursos, práticas de manejo e impactos acumulados."
       ],
       "worked": [
-        "Cultivo protegido pode concentrar investimentos em área pequena; pastoreio de baixa lotação utiliza área maior por animal."
+        "Cultivo protegido pode concentrar investimentos em área pequena; pastoreio de baixa lotação utiliza área maior por animal.",
+        "Compare duas propriedades fictícias. A produz 200 toneladas em vinte hectares; B produz 300 toneladas em sessenta hectares. A produtividade da terra é dez toneladas por hectare em A e cinco em B. Entretanto, esses dados não informam consumo de água, trabalho ou capital por hectare. Para classificar intensidade de uso de insumos, obtenha medidas adicionais. Se A utiliza menor área por tonelada produzida, isso não garante menor impacto ambiental total, pois os métodos produtivos podem diferir. B pode possuir outros usos da terra ou condições de solo distintas. Compare propriedades com culturas e períodos equivalentes antes de concluir sobre desempenho. O exemplo demonstra que produção total, produtividade por área e intensidade de fatores são grandezas diferentes e que o rótulo intensivo não equivale necessariamente a sustentável ou insustentável."
       ],
       "warnings": [
         "Não classifique sistemas apenas pelo tamanho da propriedade."
@@ -1884,10 +1898,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Irrigação": {
       "theory": [
-        "Irrigação fornece água às culturas para complementar precipitação. Métodos variam em eficiência, custos, adaptação ao solo e demanda energética; manejo inadequado pode causar salinização ou desperdício."
+        "Irrigação fornece água às culturas para complementar precipitação. Métodos variam em eficiência, custos, adaptação ao solo e demanda energética; manejo inadequado pode causar salinização ou desperdício.",
+        "A irrigação complementa a disponibilidade hídrica quando a precipitação não atende às necessidades das culturas. Métodos superficiais, aspersão e aplicação localizada possuem características distintas de distribuição, energia e manutenção. A escolha considera solo, relevo, clima, cultura, qualidade da água e recursos disponíveis. Eficiência de aplicação não equivale necessariamente à economia líquida de água em toda a bacia, pois parte das perdas pode retornar a cursos de água ou aquíferos. Irrigação inadequada pode favorecer encharcamento e acúmulo de sais."
       ],
       "worked": [
-        "Gotejamento direciona água próximo às raízes e pode reduzir perdas, quando bem operado."
+        "Gotejamento direciona água próximo às raízes e pode reduzir perdas, quando bem operado.",
+        "Imagine uma área que precisa receber 600 metros cúbicos de água útil na zona radicular em determinado período. Se a eficiência de aplicação estimada é 60%, a retirada simplificada será 1.000 metros cúbicos. Com eficiência de 80%, seriam necessários 750 metros cúbicos, mantendo a necessidade da cultura. A redução da retirada seria de 250 metros cúbicos no modelo. Para avaliar economia em escala de bacia, investigue também fluxos de retorno e expansão da área irrigada. A adoção de tecnologia mais eficiente não garante redução total se a produção passar a utilizar muito mais água. Monitorar umidade do solo e disponibilidade hídrica ajuda a ajustar o manejo, com orientação técnica apropriada. O cálculo didático distingue água aplicada, água útil e efeitos do uso agregado."
       ],
       "warnings": [
         "Eficiência do equipamento não garante economia total de água na bacia."
@@ -1898,10 +1914,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Agroecologia": {
       "theory": [
-        "Agroecologia aplica princípios ecológicos e sociais ao estudo e transformação dos sistemas alimentares, valorizando diversidade, ciclagem de nutrientes e conhecimento local."
+        "Agroecologia aplica princípios ecológicos e sociais ao estudo e transformação dos sistemas alimentares, valorizando diversidade, ciclagem de nutrientes e conhecimento local.",
+        "A agroecologia reúne conhecimentos e práticas voltados à compreensão e transformação dos agroecossistemas, articulando processos ecológicos e dimensões sociais. Diversificação de culturas, conservação do solo, ciclagem de nutrientes e valorização do conhecimento local podem integrar suas estratégias. A presença de uma prática isolada não caracteriza automaticamente todo o sistema. Transições produtivas exigem considerar condições ambientais, trabalho, aprendizagem e canais de comercialização. Agroecologia e certificação orgânica possuem relações, mas não são conceitos perfeitamente equivalentes."
       ],
       "worked": [
-        "Rotação de culturas e cobertura do solo podem reduzir erosão e interromper ciclos de algumas pragas."
+        "Rotação de culturas e cobertura do solo podem reduzir erosão e interromper ciclos de algumas pragas.",
+        "Considere uma unidade fictícia que substitui parte de uma monocultura por rotação de espécies e mantém cobertura vegetal entre períodos produtivos. A mudança pode diversificar fontes de renda, proteger o solo e modificar a dinâmica de organismos, conforme o manejo. Para avaliar resultados, compare produção por área, custos, qualidade do solo e estabilidade da renda durante várias safras. Se uma cultura apresenta rendimento menor em determinado ano, o desempenho global ainda depende das demais atividades e dos recursos utilizados. A simples presença de biodiversidade cultivada não prova eliminação de todos os impactos. O planejamento precisa ser adaptado às condições locais e pode combinar conhecimentos científicos e experiências dos agricultores. O exemplo demonstra que a avaliação agroecológica observa o funcionamento do sistema e suas relações sociais, em vez de julgar apenas um produto ou insumo."
       ],
       "warnings": [
         "Agroecologia não se reduz à troca de um insumo químico por outro."
@@ -1912,10 +1930,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Conflitos no campo": {
       "theory": [
-        "Conflitos rurais envolvem disputas por terra, água, trabalho, territórios e recursos, relacionadas à desigualdade de acesso e interesses divergentes. Devem ser analisados com contexto histórico e direitos dos envolvidos."
+        "Conflitos rurais envolvem disputas por terra, água, trabalho, territórios e recursos, relacionadas à desigualdade de acesso e interesses divergentes. Devem ser analisados com contexto histórico e direitos dos envolvidos.",
+        "Conflitos rurais podem envolver acesso à terra, água, condições de trabalho, recursos naturais e reconhecimento de territórios. A análise geográfica identifica agentes, interesses, regras institucionais e história da ocupação. Diferencie reivindicações, situações documentadas e interpretações dos envolvidos. Comunidades, empresas e instituições possuem capacidades distintas de influenciar decisões, e conflitos não se explicam somente pela proximidade física. A proteção de direitos e o respeito às pessoas constituem dimensões essenciais da análise."
       ],
       "worked": [
-        "Expansão de uma atividade produtiva pode gerar disputas com comunidades que dependem de recursos compartilhados."
+        "Expansão de uma atividade produtiva pode gerar disputas com comunidades que dependem de recursos compartilhados.",
+        "Imagine uma bacia fictícia onde propriedades agrícolas, comunidades locais e uma atividade industrial utilizam a mesma fonte hídrica. Durante uma estiagem, a disponibilidade diminui e surgem divergências sobre captações e prioridades. Para compreender o conflito, identifique volumes utilizados, necessidades de abastecimento, condições ambientais e regras aplicáveis. Um mapa de captações ajuda a visualizar posições, mas não informa sozinho quais usos possuem autorização ou quais direitos estão envolvidos. A avaliação precisa incluir documentos, dados de monitoramento e perspectivas dos grupos afetados. Medidas de coordenação podem considerar redução de perdas, ajustes de demanda e proteção da fonte, conforme critérios técnicos e institucionais. O exercício mostra que conflitos territoriais articulam recursos, relações de poder e decisões coletivas, não sendo adequadamente explicados por estereótipos ou acusações sem evidências."
       ],
       "warnings": [
         "Não generalize todos os conflitos como tendo a mesma origem."
@@ -1928,10 +1948,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
   "Regionalização Mundial": {
     "Regionalização do mundo": {
       "theory": [
-        "Regionalização mundial estabelece recortes segundo critérios físicos, econômicos, culturais, políticos ou históricos. Diferentes classificações podem coexistir e seus limites refletem objetivos analíticos."
+        "Regionalização mundial estabelece recortes segundo critérios físicos, econômicos, culturais, políticos ou históricos. Diferentes classificações podem coexistir e seus limites refletem objetivos analíticos.",
+        "Regionalizações são construídas conforme perguntas e critérios de análise. Divisões continentais enfatizam grandes conjuntos territoriais; classificações econômicas utilizam indicadores de produção ou renda; recortes culturais e históricos observam processos de formação e relações sociais. Um mesmo país pode integrar classificações diferentes sem contradição. Limites regionais podem refletir convenções institucionais, e categorias muito amplas escondem diferenças internas. A análise deve explicitar a finalidade e evitar atribuir características uniformes a todos os integrantes de uma região."
       ],
       "worked": [
-        "O recorte Norte Global e Sul Global enfatiza assimetrias de desenvolvimento e poder, não latitude literal."
+        "O recorte Norte Global e Sul Global enfatiza assimetrias de desenvolvimento e poder, não latitude literal.",
+        "Imagine uma comparação hipotética entre quatro países. Dois possuem renda por habitante semelhante, três integram uma mesma rede comercial e outros dois compartilham características climáticas. Uma regionalização econômica baseada na renda produz um recorte; outra baseada em comércio produz um conjunto distinto; uma classificação climática pode atravessar ambos. Se o objetivo for estudar disponibilidade de água, condições climáticas e bacias serão relevantes. Se a questão for integração produtiva, fluxos comerciais podem oferecer informação mais adequada. Compare a legenda, o período e o critério de cada mapa. Não interprete uma fronteira econômica como limite natural absoluto. O exercício evidencia que regionalizar é selecionar características pertinentes à investigação, e que nenhuma classificação esgota a diversidade mundial."
       ],
       "warnings": [
         "Não trate classificações regionais como naturais, fixas ou internamente homogêneas."
@@ -1942,10 +1964,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Continentes": {
       "theory": [
-        "Continentes são grandes divisões das terras emersas, definidas por critérios geográficos e convenções históricas. O número pode variar segundo o modelo adotado."
+        "Continentes são grandes divisões das terras emersas, definidas por critérios geográficos e convenções históricas. O número pode variar segundo o modelo adotado.",
+        "A divisão das terras emersas em continentes combina características físicas e convenções históricas. A continuidade territorial entre Europa e Ásia, por exemplo, permite tratar o conjunto como Eurásia em determinados contextos, enquanto outras classificações distinguem os dois continentes. A América também pode ser considerada um continente subdividido ou dois continentes, conforme o modelo adotado. Continente, região cultural, país e território político são categorias diferentes. Ilhas podem integrar recortes continentais por convenções geográficas."
       ],
       "worked": [
-        "Algumas convenções tratam América como um continente; outras distinguem América do Norte e América do Sul."
+        "Algumas convenções tratam América como um continente; outras distinguem América do Norte e América do Sul.",
+        "Considere dois atlas didáticos que apresentam números diferentes de continentes. Antes de classificar um deles como incorreto, verifique como representam América e Eurásia e quais critérios utilizam. Se uma atividade pedir a localização de um país, identifique o modelo empregado pelo mapa. Uma fronteira continental convencionada não significa necessariamente separação completa por oceano, nem coincide automaticamente com divisões políticas. Em outra comparação, um território insular pode pertencer a um país cuja extensão inclui áreas em recortes diferentes. Para analisar distribuição populacional por continente, observe como os dados atribuem territórios e quais unidades foram agregadas. O exercício diferencia continuidade física, convenção cartográfica e jurisdição política, permitindo interpretar mapas mundiais com atenção à classificação apresentada."
       ],
       "warnings": [
         "Não confunda continente com unidade política soberana."
@@ -1956,10 +1980,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "América do Norte": {
       "theory": [
-        "A América do Norte inclui territórios de grande diversidade ambiental e econômica; em um recorte continental usual, Canadá, Estados Unidos e México estão entre seus países. Redes comerciais e migrações integram a região."
+        "A América do Norte inclui territórios de grande diversidade ambiental e econômica; em um recorte continental usual, Canadá, Estados Unidos e México estão entre seus países. Redes comerciais e migrações integram a região.",
+        "A América do Norte apresenta grandes diferenças de clima, relevo, população e atividades econômicas. Canadá, Estados Unidos e México integram esse recorte em classificações continentais usuais. Existem também outros territórios e convenções regionais. Redes de transporte, produção e comércio conectam áreas industriais, agrícolas e urbanas, enquanto fronteiras políticas estabelecem condições específicas para circulação. O México pode simultaneamente integrar a América do Norte em sentido geográfico e a América Latina em recortes histórico-culturais."
       ],
       "worked": [
-        "Cadeias industriais podem distribuir etapas entre México, Estados Unidos e Canadá."
+        "Cadeias industriais podem distribuir etapas entre México, Estados Unidos e Canadá.",
+        "Imagine uma cadeia produtiva fictícia em que componentes fabricados no México são utilizados em uma indústria nos Estados Unidos, que compra também materiais do Canadá. O produto final pode circular entre mercados da região. O mapa dos fluxos mostra integração econômica, mas não implica que todas as regras nacionais sejam idênticas. Uma interrupção logística pode atingir várias etapas, dependendo da disponibilidade de alternativas. Compare também diferenças internas de densidade e condições ambientais: áreas metropolitanas e extensos territórios pouco povoados podem coexistir em um mesmo país. Para estudar a região, utilize indicadores comparáveis e considere fluxos históricos de migração, relações comerciais e diversidade cultural. O exemplo mostra por que a classificação continental não exclui outros recortes e por que integração não significa homogeneidade territorial."
       ],
       "warnings": [
         "O México é norte-americano geograficamente e latino-americano em um recorte histórico-cultural."
@@ -1970,10 +1996,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "América Latina": {
       "theory": [
-        "América Latina é um recorte histórico-cultural associado sobretudo à colonização ibérica e francesa e às línguas de origem latina, com diversidade indígena, africana e outras matrizes."
+        "América Latina é um recorte histórico-cultural associado sobretudo à colonização ibérica e francesa e às línguas de origem latina, com diversidade indígena, africana e outras matrizes.",
+        "A América Latina corresponde a um recorte histórico-cultural cuja delimitação varia conforme o critério utilizado. Línguas derivadas do latim e processos de colonização constituem referências importantes, sem esgotar sua diversidade. Povos indígenas, populações de origem africana, migrações e diferentes trajetórias nacionais participam da formação regional. A organização econômica inclui setores agrícolas, industriais e de serviços com graus variados de integração internacional. A região possui múltiplos ambientes, redes urbanas e condições sociais, não podendo ser reduzida a um padrão único."
       ],
       "worked": [
-        "Brasil e países hispano-americanos compartilham certos legados coloniais, mas apresentam instituições e trajetórias distintas."
+        "Brasil e países hispano-americanos compartilham certos legados coloniais, mas apresentam instituições e trajetórias distintas.",
+        "Imagine duas cidades latino-americanas fictícias. Uma concentra serviços especializados e atividades industriais; outra possui função portuária associada à exportação de produtos agrícolas. Ambas integram redes econômicas internacionais, mas apresentam vulnerabilidades e oportunidades distintas. Para comparar suas condições sociais, examine renda, acesso a serviços, moradia e mobilidade, evitando utilizar apenas uma média nacional. Em um mapa, identifique os países abrangidos pelo critério cultural adotado e compare com divisões continentais. A inclusão do México na América Latina não contradiz sua localização na América do Norte. O exercício demonstra que recortes histórico-culturais e físicos respondem a perguntas diferentes e que processos históricos compartilhados não autorizam generalizações sobre todas as sociedades da região."
       ],
       "warnings": [
         "Não confunda América Latina com América do Sul."
@@ -1984,10 +2012,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Europa": {
       "theory": [
-        "A Europa reúne Estados e territórios com diferentes paisagens, histórias e estruturas econômicas. Redes urbanas e integração institucional são importantes, mas não abrangem todos os países da mesma maneira."
+        "A Europa reúne Estados e territórios com diferentes paisagens, histórias e estruturas econômicas. Redes urbanas e integração institucional são importantes, mas não abrangem todos os países da mesma maneira.",
+        "A Europa reúne territórios com diferentes condições ambientais, histórias políticas e estruturas econômicas. Redes de transporte e cidades articulam fluxos comerciais, turísticos e de trabalho. A União Europeia constitui um arranjo institucional que não coincide com todo o continente; outras formas de cooperação possuem abrangências distintas. A presença de economias industrializadas e serviços especializados não elimina desigualdades regionais ou diferenças nacionais. A análise deve distinguir localização geográfica, integração econômica e participação em instituições."
       ],
       "worked": [
-        "A União Europeia constitui um arranjo de integração que não coincide com todos os limites continentais."
+        "A União Europeia constitui um arranjo de integração que não coincide com todos os limites continentais.",
+        "Imagine uma empresa fictícia que fornece produtos a três países europeus. Mesmo com infraestrutura de transporte interligada, condições de comercialização dependem dos acordos e regras aplicáveis a cada destino. A proximidade territorial não demonstra que os países utilizem a mesma moeda ou integrem todas as mesmas instituições. Para construir um mapa analítico, represente separadamente fronteiras nacionais, redes de transporte e pertencimento ao arranjo estudado, utilizando informações verificadas para o período correspondente. Compare também indicadores econômicos de regiões metropolitanas e áreas periféricas, pois médias nacionais podem ocultar contrastes. Uma cidade de grande centralidade financeira não representa automaticamente o conjunto da economia do país. O exercício distingue continente e bloco institucional e mostra como diferentes escalas são necessárias para compreender a organização europeia."
       ],
       "warnings": [
         "Europa e União Europeia não são sinônimos."
@@ -1998,10 +2028,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "África": {
       "theory": [
-        "A África reúne ampla diversidade linguística, política, econômica e ambiental. Fronteiras coloniais, redes comerciais, urbanização e trajetórias locais influenciam sua organização contemporânea."
+        "A África reúne ampla diversidade linguística, política, econômica e ambiental. Fronteiras coloniais, redes comerciais, urbanização e trajetórias locais influenciam sua organização contemporânea.",
+        "A África apresenta ampla diversidade de povos, línguas, ecossistemas e sistemas produtivos. Regiões desérticas, savânicas, florestais, montanhosas e costeiras possuem características distintas. Processos de colonização e formação de Estados influenciaram fronteiras e redes econômicas, mas não substituem a história anterior nem explicam isoladamente todas as condições atuais. Atividades urbanas, industriais, agrícolas e de serviços desenvolvem-se em diferentes contextos. O continente não deve ser tratado como uma unidade social ou econômica homogênea."
       ],
       "worked": [
-        "O Sahel é uma faixa de transição ambiental que atravessa fronteiras políticas e não representa o continente inteiro."
+        "O Sahel é uma faixa de transição ambiental que atravessa fronteiras políticas e não representa o continente inteiro.",
+        "Imagine uma comparação entre duas regiões africanas fictícias, uma com economia urbana diversificada e outra com produção agrícola dependente de chuvas sazonais. Seus desafios de infraestrutura e disponibilidade de água podem ser diferentes, e a análise precisa utilizar indicadores locais. Uma cidade conectada a mercados internacionais pode exercer centralidade regional, enquanto comunidades próximas enfrentam dificuldades de acesso a serviços. Para interpretar um mapa de fronteiras, examine processos históricos específicos e evite presumir que os limites políticos representem integralmente as distribuições culturais. Se um indicador continental apresenta determinada média, investigue diferenças entre países e dentro deles. O exercício demonstra por que diversidade histórica, ambiental e econômica deve orientar o estudo da África, evitando estereótipos que reduzem um continente inteiro a um único problema."
       ],
       "warnings": [
         "Não trate África como país ou espaço socialmente homogêneo."
@@ -2012,10 +2044,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Ásia": {
       "theory": [
-        "A Ásia apresenta grande diversidade climática, demográfica e econômica, com centros industriais, áreas agrícolas, regiões áridas e redes comerciais históricas."
+        "A Ásia apresenta grande diversidade climática, demográfica e econômica, com centros industriais, áreas agrícolas, regiões áridas e redes comerciais históricas.",
+        "A Ásia inclui grandes conjuntos territoriais com diferentes condições climáticas, formações sociais, densidades populacionais e sistemas econômicos. Áreas influenciadas por monções, regiões áridas, grandes cadeias montanhosas e ambientes de altas latitudes exemplificam parte dessa diversidade. Redes industriais e comerciais conectam centros produtivos a mercados internacionais, enquanto atividades agrícolas e de serviços ocupam papéis importantes em vários territórios. A classificação em sub-regiões depende de critérios geográficos e institucionais, e não implica homogeneidade interna."
       ],
       "worked": [
-        "Monções influenciam agricultura de partes do sul e sudeste asiáticos, enquanto outras áreas têm regimes climáticos distintos."
+        "Monções influenciam agricultura de partes do sul e sudeste asiáticos, enquanto outras áreas têm regimes climáticos distintos.",
+        "Imagine uma cadeia de produção fictícia em que um centro industrial asiático importa matérias-primas, recebe componentes de países vizinhos e exporta produtos acabados. A integração depende de logística, energia, mão de obra e decisões empresariais. Uma alteração de demanda externa pode afetar a produção, mas seus efeitos variam conforme a diversidade de mercados. Em outra análise, compare duas áreas agrícolas com diferentes regimes de chuva e disponibilidade de irrigação. Não atribua o mesmo calendário produtivo a toda a Ásia, pois latitude, relevo e circulação atmosférica variam. Para estudar densidade populacional, utilize recortes locais em vez de supor ocupação uniforme em grandes territórios. O exercício relaciona diversidade ambiental, redes econômicas e escalas demográficas, evitando caracterizar o continente exclusivamente por uma atividade ou indicador."
       ],
       "warnings": [
         "Não generalize a dinâmica econômica de um país para toda a Ásia."
@@ -2026,10 +2060,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Oceania": {
       "theory": [
-        "Oceania é um recorte que reúne Austrália, Nova Zelândia e numerosos territórios insulares do Pacífico, com convenções de subdivisão como Melanésia, Micronésia e Polinésia."
+        "Oceania é um recorte que reúne Austrália, Nova Zelândia e numerosos territórios insulares do Pacífico, com convenções de subdivisão como Melanésia, Micronésia e Polinésia.",
+        "A Oceania reúne grandes massas terrestres, como a Austrália, e numerosas ilhas e arquipélagos do Pacífico, conforme convenções de classificação. Melanésia, Micronésia e Polinésia são recortes regionais usuais, cujos critérios devem ser explicitados. As distâncias marítimas influenciam circulação, abastecimento e comunicação, mas os efeitos variam conforme localização e infraestrutura. Territórios insulares apresentam diferentes altitudes, recursos, histórias e instituições. Comunidades locais não devem ser definidas exclusivamente por sua condição insular."
       ],
       "worked": [
-        "Estados insulares podem enfrentar custos logísticos elevados e exposição a impactos costeiros."
+        "Estados insulares podem enfrentar custos logísticos elevados e exposição a impactos costeiros.",
+        "Considere duas ilhas fictícias, uma de relevo elevado e outra com pequenas altitudes próximas ao nível do mar. A exposição a mudanças costeiras pode diferir, embora ambas estejam no mesmo oceano. Para avaliar vulnerabilidade, investigue topografia, erosão, disponibilidade de água, ocupação e capacidade de adaptação. A distância até um centro de abastecimento também não determina sozinha o custo de transporte: frequência dos serviços e capacidade logística interferem. Compare mapas de localização, rotas e características ambientais antes de formular conclusões. Em um território com turismo relevante, analise dependência econômica e distribuição dos rendimentos, sem presumir que toda a população trabalha no setor. O exemplo evidencia que a Oceania exige uma abordagem territorial capaz de integrar conexões marítimas, diversidade cultural e condições ambientais distintas."
       ],
       "warnings": [
         "Não confunda Oceania com a Austrália isoladamente."
@@ -2040,10 +2076,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Antártida": {
       "theory": [
-        "A Antártida é um continente predominantemente coberto de gelo, com clima extremo e atividades científicas internacionais. O Sistema do Tratado da Antártida organiza cooperação e uso pacífico em seu âmbito."
+        "A Antártida é um continente predominantemente coberto de gelo, com clima extremo e atividades científicas internacionais. O Sistema do Tratado da Antártida organiza cooperação e uso pacífico em seu âmbito.",
+        "A Antártida possui extensa cobertura de gelo continental e ambientes influenciados por condições térmicas extremas. Gelo formado sobre o continente difere do gelo marinho, que se forma pelo congelamento da água oceânica. Essas formas apresentam diferentes dinâmicas e efeitos sobre o nível do mar. A região é importante para investigações sobre clima, oceanos e história ambiental. Atividades humanas concentram-se em instalações e operações específicas, sujeitas a condições logísticas e arranjos internacionais de cooperação e proteção ambiental."
       ],
       "worked": [
-        "Estudos de testemunhos de gelo ajudam a reconstruir condições atmosféricas passadas."
+        "Estudos de testemunhos de gelo ajudam a reconstruir condições atmosféricas passadas.",
+        "Imagine um estudo didático que compara duas observações: redução de extensão de gelo marinho e perda de massa de geleiras apoiadas em terra. Os indicadores não são equivalentes. O derretimento de gelo flutuante já desloca água, enquanto a transferência de gelo continental para o oceano contribui para elevar seu nível, consideradas as condições físicas pertinentes. Para avaliar tendências, examine séries de vários anos, sazonalidade e métodos de medição, não apenas uma imagem de verão. Pesquisadores também podem utilizar registros de gelo para reconstruir características ambientais anteriores, com técnicas específicas de interpretação. O estudo da Antártida não exige supor ausência completa de atividade humana, mas reconhecer a natureza particular de sua ocupação. O exemplo distingue tipos de gelo, processos ambientais e importância da cooperação científica."
       ],
       "warnings": [
         "Antártida não é o Ártico, que é uma região em torno do oceano polar norte."
@@ -2054,10 +2092,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Desenvolvimento e desigualdades": {
       "theory": [
-        "Desenvolvimento envolve capacidades humanas, condições materiais, instituições e sustentabilidade. Indicadores de renda, saúde e educação captam dimensões diferentes e não eliminam desigualdades internas."
+        "Desenvolvimento envolve capacidades humanas, condições materiais, instituições e sustentabilidade. Indicadores de renda, saúde e educação captam dimensões diferentes e não eliminam desigualdades internas.",
+        "Desenvolvimento envolve ampliação de capacidades e condições de vida, incluindo saúde, educação, renda, infraestrutura e sustentabilidade. Crescimento econômico mede expansão de determinada produção ou renda agregada, mas não garante distribuição equilibrada de benefícios. Indicadores compostos combinam dimensões segundo metodologias específicas e podem ocultar diferenças internas. Comparações entre países precisam observar unidades, períodos, poder de compra e critérios estatísticos. Não se deve transformar classificações econômicas em avaliações de valor cultural de sociedades."
       ],
       "worked": [
-        "Dois países com renda média semelhante podem apresentar diferenças importantes em expectativa de vida e escolaridade."
+        "Dois países com renda média semelhante podem apresentar diferenças importantes em expectativa de vida e escolaridade.",
+        "Imagine dois países hipotéticos com renda média semelhante. O primeiro apresenta ampla cobertura de serviços básicos e o segundo possui fortes disparidades territoriais de acesso. A renda por habitante, isoladamente, não permite concluir que as condições de vida sejam iguais. Para ampliar a análise, compare expectativa de vida, escolaridade, distribuição de renda e cobertura de serviços, utilizando definições equivalentes. Mesmo um indicador composto elevado não comprova que todos os grupos tenham oportunidades semelhantes. Se um investimento aumenta a produção, examine se também melhora condições de trabalho, reduz vulnerabilidades e respeita limites ambientais. O exercício diferencia crescimento, desenvolvimento e desigualdade, mostrando a necessidade de combinar indicadores quantitativos e análise territorial. As comparações devem apoiar decisões informadas, sem impor hierarquias simplificadoras entre culturas e populações."
       ],
       "warnings": [
         "Não use PIB total como medida suficiente de desenvolvimento."
