@@ -1138,10 +1138,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
   "Geografia Econômica": {
     "Setor primário": {
       "theory": [
-        "O setor primário reúne atividades de obtenção direta de recursos, como agropecuária, pesca e extrativismo. Sua organização envolve técnicas, propriedade, trabalho e mercados."
+        "O setor primário reúne atividades de obtenção direta de recursos, como agropecuária, pesca e extrativismo. Sua organização envolve técnicas, propriedade, trabalho e mercados.",
+        "A classificação setorial considera a natureza da atividade realizada, não o nível tecnológico utilizado. A agricultura mecanizada continua pertencendo ao setor primário, assim como a extração mineral realizada com equipamentos sofisticados. A produção depende de condições ambientais, infraestrutura, acesso a capital, direitos de uso dos recursos e organização do trabalho. Seu desempenho pode ser medido por volume produzido, valor adicionado ou emprego, indicadores que não necessariamente variam na mesma direção. Recursos renováveis também podem ser degradados quando a exploração supera sua capacidade de regeneração."
       ],
       "worked": [
-        "A produção de leite na fazenda pertence ao setor primário; seu processamento industrial integra outro setor."
+        "A produção de leite na fazenda pertence ao setor primário; seu processamento industrial integra outro setor.",
+        "Considere uma região fictícia com produção de frutas. Os agricultores colhem e vendem os frutos a uma fábrica, que os transforma em suco; uma transportadora distribui o produto aos supermercados. A atividade agrícola pertence ao setor primário, a transformação industrial ao secundário e o transporte e comércio ao terciário. Se novas técnicas aumentam a produção de frutas sem ampliar a área cultivada, a produtividade física por hectare cresce, mas o impacto ambiental ainda depende do uso de água, insumos e manejo. Para avaliar os efeitos econômicos, compare emprego, produção e renda dos agentes em cada etapa. O crescimento do volume produzido não prova distribuição equilibrada dos rendimentos nem sustentabilidade da exploração."
       ],
       "warnings": [
         "Primário não significa tecnologicamente atrasado."
@@ -1152,10 +1154,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Setor secundário": {
       "theory": [
-        "O setor secundário transforma matérias-primas em bens e inclui atividades industriais e construção. Localização depende de energia, trabalho, logística, mercado e políticas."
+        "O setor secundário transforma matérias-primas em bens e inclui atividades industriais e construção. Localização depende de energia, trabalho, logística, mercado e políticas.",
+        "A indústria transforma materiais e componentes em produtos intermediários ou finais. A construção também integra habitualmente esse setor nas classificações econômicas escolares. A localização industrial considera custos de transporte, fornecimento de energia, mão de obra, fornecedores, mercado consumidor e políticas territoriais. Algumas atividades dependem fortemente da proximidade de matérias-primas volumosas; outras priorizam redes de conhecimento e acesso a trabalhadores especializados. A automação modifica tarefas e produtividade, sem produzir efeitos idênticos em todos os estabelecimentos."
       ],
       "worked": [
-        "Uma fábrica transforma algodão em tecido, agregando etapas técnicas e valor."
+        "Uma fábrica transforma algodão em tecido, agregando etapas técnicas e valor.",
+        "Imagine uma fábrica que precisa receber dez toneladas de matéria-prima para produzir seis toneladas de mercadoria. Se os demais fatores forem semelhantes, a proximidade da fonte pode reduzir parte do transporte de materiais. Entretanto, uma fábrica próxima ao consumidor pode reduzir custos de distribuição ou melhorar prazos de entrega. A escolha exige comparar a cadeia completa, não apenas a distância de uma etapa. Se a produção aumentar de mil para mil e duzentas unidades com a mesma quantidade de horas de trabalho, a produtividade por hora cresce 20%, mas não sabemos se o custo total caiu, pois energia e insumos também importam. O exercício separa produtividade física, localização e rentabilidade, evitando explicar toda decisão industrial por um único fator."
       ],
       "warnings": [
         "Indústria não se limita à produção de bens de consumo final."
@@ -1166,10 +1170,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Setor terciário": {
       "theory": [
-        "O setor terciário inclui comércio e prestação de serviços, como educação, saúde, transporte e finanças. Seus postos apresentam grande diversidade de qualificação e produtividade."
+        "O setor terciário inclui comércio e prestação de serviços, como educação, saúde, transporte e finanças. Seus postos apresentam grande diversidade de qualificação e produtividade.",
+        "Os serviços abrangem atividades com funções muito variadas, desde comércio local e reparos até pesquisa, educação, saúde, transporte e intermediação financeira. Alguns dependem de proximidade física com usuários; outros podem ser prestados a distância. A expansão do setor terciário pode acompanhar urbanização, aumento de renda e reorganização produtiva. Serviços também sustentam atividades agrícolas e industriais. Ter maior participação no emprego não significa necessariamente possuir maior produtividade ou melhores condições de trabalho."
       ],
       "worked": [
-        "Uma empresa de logística distribui mercadorias produzidas por uma indústria."
+        "Uma empresa de logística distribui mercadorias produzidas por uma indústria.",
+        "Uma cidade hipotética concentra hospitais especializados e universidades, enquanto municípios vizinhos oferecem serviços cotidianos. Moradores podem deslocar-se para o centro regional em busca de atendimentos específicos, criando uma rede funcional. Uma consulta digital pode evitar parte dos deslocamentos, desde que seja adequada ao serviço e exista conexão acessível. Imagine ainda uma fábrica que transfere a manutenção de equipamentos para uma empresa contratada: parte dos empregos pode passar a ser classificada como serviço, embora a atividade continue vinculada à indústria. Para interpretar estatísticas, examine o critério de classificação e diferencie quantidade de trabalhadores de valor produzido. O exemplo demonstra que serviços e indústria não constituem sistemas independentes e que o terciário reúne situações econômicas muito distintas."
       ],
       "warnings": [
         "Serviços não são necessariamente informais ou improdutivos."
@@ -1180,10 +1186,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Industrialização": {
       "theory": [
-        "Industrialização é a expansão e transformação da produção industrial, associada a mecanização, organização do trabalho, infraestrutura e mercados. Seus efeitos variam com políticas e relações sociais."
+        "Industrialização é a expansão e transformação da produção industrial, associada a mecanização, organização do trabalho, infraestrutura e mercados. Seus efeitos variam com políticas e relações sociais.",
+        "Industrialização envolve mudanças na organização produtiva, com expansão de fábricas, mecanização, redes de energia, transporte e novas relações de trabalho. O processo pode ocorrer em diferentes ritmos e setores e não segue uma trajetória universal. Economias de aglomeração favorecem a concentração de fornecedores e trabalhadores especializados, mas congestionamentos, preços de terrenos e mudanças tecnológicas podem estimular redistribuição espacial. A expansão industrial pode transformar cidades, demanda habitacional e condições ambientais."
       ],
       "worked": [
-        "Um polo industrial pode atrair fornecedores e trabalhadores, ampliando redes urbanas."
+        "Um polo industrial pode atrair fornecedores e trabalhadores, ampliando redes urbanas.",
+        "Imagine uma região inicialmente baseada na agricultura que recebe uma unidade industrial. A fábrica compra insumos, contrata trabalhadores e demanda transporte, manutenção e serviços. Alguns moradores passam a trabalhar em atividades urbanas; outros permanecem no setor agrícola. Se o estabelecimento automatizar determinadas operações, a produção poderá crescer sem aumento proporcional do emprego direto. Para avaliar industrialização, compare participação da indústria no valor adicionado, emprego, diversidade produtiva e integração tecnológica. Não basta contar fábricas: uma unidade pequena e um complexo industrial possuem capacidades diferentes. Também é necessário investigar condições de trabalho e impactos sobre água, energia e resíduos. O caso mostra como a industrialização reorganiza o espaço e cria interdependências entre produção, infraestrutura e vida social."
       ],
       "warnings": [
         "Industrialização não implica distribuição uniforme de renda."
@@ -1194,10 +1202,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Divisão territorial do trabalho": {
       "theory": [
-        "A divisão territorial do trabalho expressa especializações e interdependências entre lugares na produção, circulação e consumo. Infraestruturas e relações de poder distribuem funções e rendimentos."
+        "A divisão territorial do trabalho expressa especializações e interdependências entre lugares na produção, circulação e consumo. Infraestruturas e relações de poder distribuem funções e rendimentos.",
+        "A especialização espacial ocorre quando lugares concentram determinadas funções produtivas ou serviços e dependem de outros territórios para obter insumos, mercados e conhecimentos. Essa organização resulta de fatores históricos, investimentos, disponibilidade de recursos e decisões políticas e empresariais. Uma região pode exercer funções de extração, outra de transformação e outra de comando financeiro. As funções podem mudar e coexistir dentro de um mesmo território. Especialização não significa isolamento nem distribuição equilibrada do valor econômico."
       ],
       "worked": [
-        "Uma região fornece minério, outra processa o metal e uma terceira concentra pesquisa e decisões corporativas."
+        "Uma região fornece minério, outra processa o metal e uma terceira concentra pesquisa e decisões corporativas.",
+        "Considere uma cadeia hipotética de equipamentos eletrônicos. A região A fornece minerais, B fabrica componentes, C monta os produtos e D concentra pesquisa, gestão e comercialização. Cada etapa exige recursos e competências diferentes. Se o transporte entre B e C for interrompido, a produção final pode diminuir mesmo que C possua instalações eficientes. Uma região exportadora de matérias-primas pode ter produção elevada, mas captar parcela distinta do valor final em comparação com a região que controla tecnologia e marcas. Para analisar a divisão territorial do trabalho, construa um mapa de fluxos e identifique funções, agentes e vínculos de dependência. Não conclua que cada região possui apenas uma atividade ou que a distribuição observada seja permanente."
       ],
       "warnings": [
         "Especialização territorial não é determinada exclusivamente pela natureza."
@@ -1208,10 +1218,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Cadeias produtivas": {
       "theory": [
-        "Cadeia produtiva reúne etapas articuladas de obtenção de insumos, produção, processamento, distribuição e consumo. Custos, riscos e valor adicionado variam entre etapas."
+        "Cadeia produtiva reúne etapas articuladas de obtenção de insumos, produção, processamento, distribuição e consumo. Custos, riscos e valor adicionado variam entre etapas.",
+        "Uma cadeia produtiva descreve as conexões entre fornecedores, produção, processamento, armazenamento, distribuição e consumo. Pode envolver atividades de apoio, como crédito, manutenção e pesquisa. Valor adicionado corresponde, de maneira simplificada, ao valor gerado por uma unidade após descontar insumos intermediários consumidos. Somar todas as vendas intermediárias ao preço final pode provocar dupla contagem. A organização da cadeia também determina responsabilidades, riscos e capacidade de negociar preços entre agentes."
       ],
       "worked": [
-        "A cadeia do café inclui cultivo, beneficiamento, torra, transporte e comercialização."
+        "A cadeia do café inclui cultivo, beneficiamento, torra, transporte e comercialização.",
+        "Imagine uma cadeia didática em que um agricultor vende matéria-prima por 30 unidades monetárias, uma indústria vende o produto processado por 70 e um varejista o vende ao consumidor por 100. Se considerarmos apenas essas compras intermediárias, os acréscimos de valor nas etapas são 30, 40 e 30, totalizando 100. Na economia real, outros insumos e despesas precisam ser considerados; esses acréscimos não equivalem automaticamente a lucro. Uma interrupção de transporte pode prejudicar a entrega de matéria-prima e elevar custos em etapas posteriores. Para estudar uma cadeia, identifique fluxos físicos, relações contratuais, informação e distribuição espacial do valor. O exercício demonstra por que a produção final depende de várias atividades articuladas e por que o preço de venda isolado não revela a remuneração de cada participante."
       ],
       "warnings": [
         "Não confunda cadeia produtiva com uma única empresa."
@@ -1222,10 +1234,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Comércio internacional": {
       "theory": [
-        "Comércio internacional envolve trocas de bens e serviços entre economias, condicionado por custos, câmbio, demanda, especialização e políticas comerciais."
+        "Comércio internacional envolve trocas de bens e serviços entre economias, condicionado por custos, câmbio, demanda, especialização e políticas comerciais.",
+        "Exportações correspondem a vendas de bens ou serviços ao exterior, e importações a compras provenientes de outras economias, conforme a classificação adotada. Especialização, disponibilidade de recursos, produtividade, preferências dos consumidores e regras comerciais influenciam os fluxos. Tarifas, padrões técnicos, custos logísticos e variações cambiais podem modificar condições de acesso aos mercados. Uma desvalorização monetária pode alterar preços relativos, mas seus efeitos dependem da resposta da demanda, dos contratos e do uso de insumos importados."
       ],
       "worked": [
-        "A desvalorização cambial pode tornar produtos exportados mais competitivos, mas encarecer insumos importados."
+        "A desvalorização cambial pode tornar produtos exportados mais competitivos, mas encarecer insumos importados.",
+        "Considere uma empresa fictícia que exporta equipamentos por 100 unidades de moeda estrangeira e importa componentes que custam 40 dessas unidades. Se a taxa de câmbio passa de cinco para seis unidades da moeda local por unidade estrangeira, a receita convertida sobe de 500 para 600, enquanto o custo importado sobe de 200 para 240, mantendo preços externos constantes. O resultado líquido depende também de salários, energia, contratos e volume vendido. Portanto, não se pode concluir que todo exportador se beneficia da mesma maneira. Em um mapa comercial, identifique origem, destino, produto e período. Compare valores monetários e quantidades físicas, pois aumentos de preço podem elevar o valor negociado sem crescimento equivalente do volume."
       ],
       "warnings": [
         "Exportar mais não garante automaticamente melhora do bem-estar."
@@ -1236,10 +1250,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Balança comercial": {
       "theory": [
-        "A balança comercial de bens corresponde ao valor exportado menos o valor importado em determinado período. Superávit indica saldo positivo; déficit, negativo."
+        "A balança comercial de bens corresponde ao valor exportado menos o valor importado em determinado período. Superávit indica saldo positivo; déficit, negativo.",
+        "O saldo comercial de bens é calculado pela diferença entre exportações e importações de mercadorias em um intervalo definido. A corrente de comércio, por contraste, corresponde à soma desses fluxos. Um saldo positivo não demonstra isoladamente prosperidade econômica, e um negativo não implica necessariamente crise. Importações podem incluir máquinas e insumos utilizados para produzir outros bens. A balança comercial de bens não deve ser confundida com contas externas mais amplas, que incluem serviços, rendas e transferências segundo metodologias próprias."
       ],
       "worked": [
-        "Exportações de 120 bilhões e importações de 100 bilhões resultam em superávit de 20 bilhões na mesma moeda."
+        "Exportações de 120 bilhões e importações de 100 bilhões resultam em superávit de 20 bilhões na mesma moeda.",
+        "Uma economia hipotética exporta 120 bilhões e importa 100 bilhões de unidades monetárias em um ano. O saldo é superavitário em 20 bilhões e a corrente de comércio totaliza 220 bilhões. No ano seguinte, exporta 110 e importa 80, obtendo superávit de 30 bilhões, embora a corrente diminua para 190 bilhões. Assim, o aumento do saldo pode ocorrer mesmo com redução das exportações, caso as importações caiam mais intensamente. Para interpretar o resultado, analise preços, volumes, composição dos produtos e condições de demanda. Os números são didáticos e não correspondem a um país real. O exercício distingue saldo, fluxo total e avaliação econômica, evitando classificar o desempenho de um território apenas pelo sinal de sua balança comercial."
       ],
       "warnings": [
         "Balança comercial não é o balanço de pagamentos completo."
@@ -1250,10 +1266,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Desigualdade econômica": {
       "theory": [
-        "Desigualdade econômica envolve diferenças na distribuição de renda, patrimônio e oportunidades. Médias e totais precisam ser complementados por indicadores distributivos."
+        "Desigualdade econômica envolve diferenças na distribuição de renda, patrimônio e oportunidades. Médias e totais precisam ser complementados por indicadores distributivos.",
+        "A desigualdade pode ser investigada por renda, patrimônio, acesso a serviços e oportunidades. A média informa uma razão entre o total e a população, mas pode ser influenciada por valores elevados de um pequeno grupo. A mediana separa observações ordenadas em duas metades. Indicadores distributivos, como participações por grupos de renda, revelam informações que médias não apresentam. A desigualdade também possui dimensão territorial, ligada à distribuição de infraestrutura, empregos e preços de moradia."
       ],
       "worked": [
-        "O crescimento do PIB pode coexistir com concentração de ganhos em uma pequena parcela da população."
+        "O crescimento do PIB pode coexistir com concentração de ganhos em uma pequena parcela da população.",
+        "Compare duas comunidades fictícias de cinco pessoas. Na primeira, as rendas são 2, 2, 2, 2 e 12 unidades; na segunda, 4, 4, 4, 4 e 4. Ambas possuem média de quatro unidades, mas a primeira apresenta mediana de duas e concentração muito maior no último indivíduo. A comparação demonstra que médias iguais não equivalem a distribuições iguais. Para investigar condições de vida, considere também tamanho dos domicílios, custo local e acesso a serviços públicos. Uma região pode possuir elevado produto por habitante sem que esse valor corresponda à renda recebida por cada morador. Políticas devem ser avaliadas pela distribuição de benefícios e não apenas pelo crescimento total. Os dados são hipotéticos e servem para distinguir produção agregada e distribuição econômica."
       ],
       "warnings": [
         "Pobreza e desigualdade são conceitos relacionados, mas distintos."
@@ -1264,10 +1282,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Economia digital": {
       "theory": [
-        "Economia digital envolve plataformas, dados, telecomunicações, automação e serviços mediados por tecnologias. A infraestrutura e as competências digitais influenciam sua distribuição espacial."
+        "Economia digital envolve plataformas, dados, telecomunicações, automação e serviços mediados por tecnologias. A infraestrutura e as competências digitais influenciam sua distribuição espacial.",
+        "Atividades digitais dependem de infraestrutura material: redes de comunicação, equipamentos, energia, centros de processamento e trabalhadores. Plataformas podem conectar consumidores e prestadores, organizar pagamentos e influenciar visibilidade de ofertas. Dados, software e propriedade intelectual podem representar ativos importantes. A digitalização altera custos de circulação de informações, mas a entrega de bens físicos continua exigindo logística. A exclusão digital envolve disponibilidade de conexão, preço, qualidade, equipamentos e competências, não somente presença de sinal."
       ],
       "worked": [
-        "Uma plataforma de vendas conecta pequenos produtores a consumidores distantes, mas requer conectividade e logística."
+        "Uma plataforma de vendas conecta pequenos produtores a consumidores distantes, mas requer conectividade e logística.",
+        "Imagine dois pequenos negócios que desejam comercializar produtos por uma plataforma. Ambos possuem acesso à internet, mas um dispõe de conexão estável, meios de pagamento e transporte regular, enquanto o outro enfrenta custos elevados de entrega. A oportunidade de anunciar não produz resultados necessariamente iguais. Compare alcance de clientes, conversões, despesas com plataforma e logística antes de avaliar a rentabilidade. Um serviço de ensino remoto pode alcançar estudantes em outras cidades, mas dificuldades de conexão e acessibilidade podem limitar participação. O exemplo mostra que a economia digital reorganiza relações espaciais sem eliminar distância, infraestrutura ou desigualdade. Para mapear sua distribuição, analise tanto localização dos usuários quanto redes técnicas, trabalhadores e centros de decisão."
       ],
       "warnings": [
         "Digitalização não elimina custos físicos nem desigualdade de acesso."
@@ -1280,10 +1300,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
   "Globalização": {
     "Fluxos globais": {
       "theory": [
-        "Globalização intensifica conexões transfronteiriças de mercadorias, capitais, informações e pessoas. Os fluxos são seletivos, organizados por redes e sujeitos a barreiras."
+        "Globalização intensifica conexões transfronteiriças de mercadorias, capitais, informações e pessoas. Os fluxos são seletivos, organizados por redes e sujeitos a barreiras.",
+        "Fluxos internacionais incluem mercadorias, serviços, capitais, dados e deslocamentos humanos. Cada categoria possui condições de circulação distintas: um arquivo pode ser transmitido rapidamente, enquanto uma carga física depende de capacidade logística e tempo de transporte. Fronteiras, normas, infraestrutura e recursos influenciam a intensidade e direção dos fluxos. Redes globais são seletivas, pois determinados centros concentram conexões e decisões, enquanto outros possuem participação limitada. Integração não significa desaparecimento de territórios ou de diferenças locais."
       ],
       "worked": [
-        "Um componente eletrônico pode cruzar fronteiras várias vezes antes de integrar um produto final."
+        "Um componente eletrônico pode cruzar fronteiras várias vezes antes de integrar um produto final.",
+        "Imagine um produto fabricado com componentes provenientes de três países e vendido em um quarto. Ordens de compra e pagamentos circulam digitalmente, mas peças precisam chegar a instalações industriais por meios físicos. Um atraso no fornecimento de um componente pode interromper a produção, mesmo que as informações continuem circulando normalmente. Para representar a rede, desenhe setas diferenciadas para bens, recursos financeiros e dados, indicando origem e destino. A intensidade de um fluxo não mede automaticamente sua importância estratégica: um componente de pequeno valor pode ser indispensável à montagem. Examine também quem controla decisões e quais alternativas existem. O exemplo distingue conexão global, dependência produtiva e distribuição territorial de infraestrutura."
       ],
       "warnings": [
         "O aumento dos fluxos não significa livre circulação universal."
@@ -1294,10 +1316,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Multinacionais": {
       "theory": [
-        "Empresas multinacionais mantêm atividades em mais de um país, coordenando decisões, investimentos e produção. Localizam funções segundo mercados, custos, competências e regulação."
+        "Empresas multinacionais mantêm atividades em mais de um país, coordenando decisões, investimentos e produção. Localizam funções segundo mercados, custos, competências e regulação.",
+        "Empresas multinacionais coordenam operações em diferentes países por meio de filiais, investimentos ou estruturas empresariais relacionadas. A localização de cada função pode considerar acesso a mercados, competências técnicas, infraestrutura, custos e ambiente institucional. Uma unidade produtiva e uma sede de pesquisa desempenham papéis diferentes dentro da rede. A presença de uma multinacional pode gerar emprego, demanda por fornecedores e circulação de conhecimentos, mas efeitos locais dependem de contratos, capacidade produtiva e regulação."
       ],
       "worked": [
-        "Uma empresa pode desenvolver projetos em um país, fabricar componentes em outro e distribuir produtos em vários mercados."
+        "Uma empresa pode desenvolver projetos em um país, fabricar componentes em outro e distribuir produtos em vários mercados.",
+        "Considere uma empresa fictícia que mantém pesquisa em A, fábrica em B e distribuição em C. Se uma mudança de demanda ocorre em C, decisões tomadas em A podem alterar produção e empregos em B. A construção de uma fábrica não garante transferência completa de tecnologia, pois certas atividades podem permanecer concentradas na sede. Para avaliar os efeitos de um investimento, compare empregos diretos, compras de fornecedores locais, arrecadação, condições de trabalho e impactos ambientais. Uma região pode obter benefícios produtivos e simultaneamente tornar-se dependente de decisões externas. Não confunda multinacional com qualquer empresa que vende produtos ao exterior: exportar por si só não implica possuir operações empresariais em diversos países. O exemplo destaca como organização corporativa e divisão territorial do trabalho se relacionam."
       ],
       "warnings": [
         "Nem toda empresa exportadora possui operações multinacionais."
@@ -1308,10 +1332,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Cadeias globais de valor": {
       "theory": [
-        "Cadeias globais de valor fragmentam etapas produtivas entre países; o valor adicionado e o poder de decisão distribuem-se de forma desigual."
+        "Cadeias globais de valor fragmentam etapas produtivas entre países; o valor adicionado e o poder de decisão distribuem-se de forma desigual.",
+        "Uma cadeia global de valor distribui atividades necessárias à produção entre diferentes países, incluindo pesquisa, projeto, fabricação de insumos, montagem e comercialização. O valor adicionado em cada etapa depende de sua contribuição e dos insumos utilizados; não corresponde necessariamente ao preço total exportado. Capacidades tecnológicas, propriedade intelectual, acesso a mercados e poder contratual influenciam a distribuição dos ganhos. A especialização pode facilitar integração, mas também criar exposição a interrupções externas."
       ],
       "worked": [
-        "Um telefone pode reunir projeto, componentes, montagem, software e marketing realizados em países diferentes."
+        "Um telefone pode reunir projeto, componentes, montagem, software e marketing realizados em países diferentes.",
+        "Imagine um equipamento exportado por 100 unidades monetárias a partir do país B. Para produzi-lo, a empresa importa componentes de A no valor de 60. Se ignorarmos outros insumos importados e considerarmos a cadeia simplificada, o conteúdo doméstico associado à exportação é 40 unidades. O valor bruto exportado por B, portanto, não representa integralmente valor gerado em seu território. Parte da pesquisa e comercialização também pode ocorrer em outros países. Se um fornecedor atrasar uma peça indispensável, a montagem pode parar mesmo quando a maioria dos componentes está disponível. O estudo deve identificar origem dos insumos, etapas de transformação e locais de comando. O exercício distingue comércio bruto e participação na geração de valor, sem confundir valor adicionado com lucro."
       ],
       "warnings": [
         "Volume exportado bruto não revela integralmente valor produzido localmente."
@@ -1322,10 +1348,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Redes digitais": {
       "theory": [
-        "Redes digitais transportam dados por infraestrutura física, como cabos, antenas e centros de processamento. Plataformas e regras de acesso organizam a circulação de informações."
+        "Redes digitais transportam dados por infraestrutura física, como cabos, antenas e centros de processamento. Plataformas e regras de acesso organizam a circulação de informações.",
+        "A circulação de dados depende de cabos terrestres e submarinos, sistemas de transmissão, equipamentos de roteamento e centros de processamento. A internet permite comunicação entre redes, mas sua disponibilidade e qualidade variam espacialmente. Largura de banda, latência e confiabilidade representam dimensões distintas. Plataformas organizam parte do acesso a informações por interfaces, mecanismos de busca e critérios de seleção. Questões de privacidade, regulação e segurança influenciam a utilização dessas infraestruturas."
       ],
       "worked": [
-        "Cabos submarinos conectam redes continentais e sustentam parte importante do tráfego internacional."
+        "Cabos submarinos conectam redes continentais e sustentam parte importante do tráfego internacional.",
+        "Imagine duas localidades conectadas à internet. Uma possui conexão suficiente para aulas por vídeo e outra apresenta interrupções frequentes. Embora ambas apareçam como conectadas em uma estatística binária, suas possibilidades de participação podem diferir. Se um centro de processamento fica distante, o percurso dos dados e a infraestrutura utilizada podem influenciar a latência, mas distância geográfica não é o único fator. Um mapa de cabos mostra conexões potenciais e não revela automaticamente velocidade disponível para cada domicílio. Para avaliar inclusão digital, combine cobertura, preço, desempenho e disponibilidade de equipamentos. Examine também como plataformas distribuem visibilidade e acesso a serviços. A análise demonstra que fluxos digitais são territorialmente sustentados por estruturas materiais e regras de organização."
       ],
       "warnings": [
         "A internet não é uma rede sem base territorial."
@@ -1336,10 +1364,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Blocos econômicos": {
       "theory": [
-        "Blocos econômicos são arranjos de integração com diferentes graus de redução de barreiras e coordenação. Zona de livre comércio, união aduaneira e mercado comum não são equivalentes."
+        "Blocos econômicos são arranjos de integração com diferentes graus de redução de barreiras e coordenação. Zona de livre comércio, união aduaneira e mercado comum não são equivalentes.",
+        "Arranjos de integração econômica diferem quanto ao alcance de seus compromissos. Uma zona de livre comércio busca reduzir barreiras entre participantes, enquanto cada economia pode manter políticas comerciais próprias em relação a terceiros. Uma união aduaneira acrescenta, em seu modelo, uma política tarifária externa comum. Um mercado comum busca integração mais ampla, incluindo circulação de fatores de produção conforme regras pactuadas. A implementação pode apresentar exceções, transições e diferenças institucionais. Não se deve supor que todo bloco adota moeda única."
       ],
       "worked": [
-        "Uma união aduaneira combina liberalização interna com uma tarifa externa comum, ainda que existam exceções na prática."
+        "Uma união aduaneira combina liberalização interna com uma tarifa externa comum, ainda que existam exceções na prática.",
+        "Considere três países fictícios, A, B e C. A e B eliminam determinadas tarifas entre si, mas mantêm tarifas diferentes para produtos de C. Esse exemplo se aproxima de uma zona de livre comércio, não necessariamente de união aduaneira. Se A e B adotarem também uma tarifa externa comum para as mercadorias abrangidas, a integração se aproxima do segundo modelo. Mesmo assim, não se pode concluir que trabalhadores possam circular livremente ou que exista política monetária conjunta. Para comparar blocos reais, examine os acordos e compromissos efetivamente vigentes, evitando deduzir regras apenas pelo nome. O exemplo demonstra que redução de barreiras comerciais e integração política ou monetária constituem dimensões relacionadas, porém distintas."
       ],
       "warnings": [
         "Moeda única não é requisito de qualquer bloco."
@@ -1350,10 +1380,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Desigualdade na globalização": {
       "theory": [
-        "A integração mundial amplia oportunidades e dependências de modo desigual, conforme infraestrutura, capacidade tecnológica, instituições e posição nas cadeias produtivas."
+        "A integração mundial amplia oportunidades e dependências de modo desigual, conforme infraestrutura, capacidade tecnológica, instituições e posição nas cadeias produtivas.",
+        "A integração internacional distribui oportunidades conforme posição nas redes produtivas, infraestrutura, tecnologia, qualificação e capacidade de negociação. A abertura de novos mercados pode beneficiar determinados setores e ampliar concorrência para outros. Ganhos agregados não informam como rendimentos, emprego e riscos são distribuídos entre grupos ou regiões. Dependência de poucos produtos ou compradores pode aumentar exposição a variações de demanda e preços. A análise deve considerar também políticas públicas, proteção social e capacidade de diversificação econômica."
       ],
       "worked": [
-        "Uma região exportadora de matérias-primas pode permanecer dependente de tecnologias importadas."
+        "Uma região exportadora de matérias-primas pode permanecer dependente de tecnologias importadas.",
+        "Considere duas regiões fictícias inseridas em uma cadeia internacional. A exporta matéria-prima pouco processada para um único mercado, enquanto B produz componentes especializados e vende a vários compradores. Uma redução da demanda do principal cliente pode atingir A de forma mais concentrada. Entretanto, B também pode depender de insumos importados ou de tecnologias controladas por outros agentes. Para comparar suas condições, examine valor adicionado local, diversidade de mercados, emprego e acesso a infraestrutura. Uma expansão de exportações pode elevar a produção sem garantir aumento equivalente da renda de todos os trabalhadores. O exercício demonstra que integração e desigualdade podem coexistir. Não classifique territórios como beneficiados ou prejudicados de forma absoluta sem examinar quais atividades, grupos e períodos estão sendo avaliados."
       ],
       "warnings": [
         "Globalização não significa homogeneização das condições econômicas."
@@ -1364,10 +1396,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Migrações internacionais": {
       "theory": [
-        "Migrações internacionais envolvem mudança de residência entre países, condicionada por redes familiares, trabalho, conflitos, políticas migratórias e outros fatores."
+        "Migrações internacionais envolvem mudança de residência entre países, condicionada por redes familiares, trabalho, conflitos, políticas migratórias e outros fatores.",
+        "Movimentos migratórios internacionais podem envolver trabalho, estudos, reunião familiar, conflitos e outras circunstâncias. As categorias estatísticas variam conforme duração, residência habitual e situação documental. Solicitantes de refúgio e refugiados possuem conceitos específicos, distintos da categoria ampla de migrantes. Redes familiares e comunitárias podem fornecer informações e apoio, enquanto políticas migratórias e custos influenciam trajetórias. Remessas financeiras são um dos fluxos associados à migração, mas não resumem seus efeitos sociais ou econômicos."
       ],
       "worked": [
-        "Remessas enviadas por migrantes podem sustentar famílias nos lugares de origem."
+        "Remessas enviadas por migrantes podem sustentar famílias nos lugares de origem.",
+        "Imagine uma cidade que recebe estudantes internacionais, trabalhadores e pessoas deslocadas por conflitos. Esses grupos podem apresentar necessidades e condições jurídicas diferentes; não se deve inferir a situação de uma pessoa somente por sua nacionalidade. Se 600 pessoas entram para residir em determinado país e 400 saem durante um período, o saldo migratório relativo aos movimentos contabilizados é 200. O dado não informa motivações, duração da permanência ou distribuição dos migrantes pelo território. Para avaliar integração, examine acesso a serviços, reconhecimento de qualificações, condições de trabalho e redes de apoio. Na origem, remessas podem contribuir para rendimentos familiares, mas efeitos dependem de contexto. O exemplo diferencia fluxos demográficos e experiências individuais, evitando tratar toda migração internacional como fenômeno uniforme."
       ],
       "warnings": [
         "Migrante, refugiado e solicitante de refúgio não são categorias necessariamente equivalentes."
@@ -1378,10 +1412,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Trocas culturais": {
       "theory": [
-        "Trocas culturais envolvem circulação e reinterpretação de práticas, símbolos e produtos. Relações desiguais de poder podem coexistir com apropriações criativas e identidades locais."
+        "Trocas culturais envolvem circulação e reinterpretação de práticas, símbolos e produtos. Relações desiguais de poder podem coexistir com apropriações criativas e identidades locais.",
+        "A circulação de práticas culturais envolve migrações, comércio, turismo, mídias e contatos históricos. Elementos recebidos podem ser selecionados, adaptados ou reinterpretados, produzindo novas formas de expressão. Relações de poder influenciam quais manifestações recebem maior visibilidade e recursos. Homogeneização cultural é uma possibilidade em determinados contextos, mas coexistem processos de afirmação, hibridação e preservação de práticas locais. Cultura não constitui uma coleção fixa de características atribuíveis a todos os integrantes de uma sociedade."
       ],
       "worked": [
-        "Um gênero musical pode incorporar referências internacionais e ganhar novas expressões regionais."
+        "Um gênero musical pode incorporar referências internacionais e ganhar novas expressões regionais.",
+        "Considere um festival fictício em que músicos combinam ritmos aprendidos em diferentes contextos com instrumentos e tradições locais. A combinação pode expressar criação cultural, e não necessariamente abandono de identidade. Para analisar a circulação da produção, investigue quem organiza o evento, quais canais de divulgação existem e como os participantes interpretam suas práticas. Se uma plataforma promove principalmente determinados estilos, isso pode influenciar sua visibilidade, mas não prova que outras manifestações deixaram de existir. Compare distribuição de audiência e acesso a recursos sem transformar popularidade em medida de valor cultural. O exercício distingue circulação, apropriação criativa e relações de poder. Em questões interpretativas, procure evidências sobre as práticas efetivamente descritas, evitando generalizações sobre nacionalidades ou grupos."
       ],
       "warnings": [
         "Circulação cultural não implica desaparecimento inevitável de culturas locais."
@@ -1392,10 +1428,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Logística global": {
       "theory": [
-        "Logística global coordena transporte, armazenamento, informação e distribuição através de redes internacionais. Portos, ferrovias, rodovias e centros logísticos articulam diferentes modos."
+        "Logística global coordena transporte, armazenamento, informação e distribuição através de redes internacionais. Portos, ferrovias, rodovias e centros logísticos articulam diferentes modos.",
+        "A logística articula transporte, armazenagem, gestão de estoques, informação e coordenação entre agentes. O transporte intermodal utiliza diferentes modos de deslocamento ao longo de uma cadeia, exigindo conexões e terminais adequados. Portos e centros de distribuição podem concentrar fluxos, mas sua eficiência depende também das ligações terrestres e da gestão operacional. Prazo, custo, capacidade e confiabilidade são critérios distintos. Estoques reduzidos podem diminuir custos de armazenagem e aumentar exposição a determinados atrasos."
       ],
       "worked": [
-        "A interrupção de um corredor marítimo pode ampliar prazos e custos de cadeias dependentes dessa rota."
+        "A interrupção de um corredor marítimo pode ampliar prazos e custos de cadeias dependentes dessa rota.",
+        "Imagine uma mercadoria cujo percurso inclui transporte rodoviário até um porto, viagem marítima e distribuição ferroviária após o desembarque. Se cada trecho demora respectivamente dois, doze e três dias, o tempo mínimo simplificado é dezessete dias, sem considerar espera, transferência e fiscalização. Um atraso de quatro dias no porto elevaria esse prazo para vinte e um, mantendo as demais condições. Uma escolha logística não deve considerar apenas o trecho mais rápido, mas o percurso completo e a previsibilidade de entrega. Se uma rota alternativa possui maior custo e menor risco de interrupção, sua conveniência depende das características da carga e dos contratos. O exercício evidencia a importância das conexões entre modos e da gestão de dependências, sem supor que toda cadeia global utiliza a mesma estrutura."
       ],
       "warnings": [
         "Menor distância geográfica nem sempre significa menor custo logístico."
@@ -1406,10 +1444,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Interdependência global": {
       "theory": [
-        "Interdependência ocorre quando decisões e eventos de um território afetam outros por redes econômicas, políticas, ambientais ou tecnológicas. Dependências podem ser assimétricas."
+        "Interdependência ocorre quando decisões e eventos de um território afetam outros por redes econômicas, políticas, ambientais ou tecnológicas. Dependências podem ser assimétricas.",
+        "Interdependência descreve relações em que decisões e acontecimentos em diferentes territórios produzem efeitos recíprocos. As dependências podem ser assimétricas: um país pode possuir poucas alternativas de fornecimento, enquanto seu parceiro dispõe de vários compradores. A intensidade de uma relação depende de concentração de fornecedores, possibilidade de substituição, estoques e tempo necessário para adaptação. Além da economia, sistemas ambientais e tecnológicos conectam territórios por fluxos que não respeitam integralmente fronteiras políticas."
       ],
       "worked": [
-        "Uma quebra de safra em grande região exportadora pode afetar preços internacionais, conforme estoques e alternativas."
+        "Uma quebra de safra em grande região exportadora pode afetar preços internacionais, conforme estoques e alternativas.",
+        "Considere dois países fictícios. A importa 80% de determinado insumo de B, enquanto B vende apenas 10% de sua produção desse insumo para A. Uma interrupção bilateral pode produzir efeitos distintos, dependendo da capacidade de A encontrar fornecedores alternativos e de B redirecionar vendas. Esses percentuais sugerem assimetria, mas não determinam sozinhos o impacto econômico. Investigue contratos, preços, substitutos e tempo de ajuste. Em outro exemplo, a poluição de um rio que atravessa fronteiras pode afetar usos a jusante, exigindo coordenação entre governos e usuários. O conceito mostra que conexões não implicam igualdade de poder nem vulnerabilidade idêntica. A análise deve identificar o mecanismo concreto pelo qual um evento se propaga e distinguir dependência observada de consequências apenas possíveis."
       ],
       "warnings": [
         "Interdependência não implica igualdade de poder entre participantes."
