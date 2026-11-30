@@ -459,6 +459,22 @@ async function main(){
  assert.equal(mathSlotCount,413,"Quantidade de aulas de Matemática alterada");
  console.log("MATEMÁTICA: 22 novos capítulos testados nos dois formatos; 413 aulas preservadas, zero títulos duplicados");
 
+ // Fully deepened foundational math topics must remain exportable without AI.
+ for(const [topic,expected] of [["Conjuntos numéricos",14],["Potenciação e radiciação",13]]){
+  const lessons=getMathLessons(topic).map(l=>({...l,explain:l.body}));
+  assert.equal(lessons.length,expected);
+  for(const format of ["teoria","com-atividades"]){
+   const result=createOfflineBooklet({subject:"Matemática",topic,limit:expected,lessons,format,sourceSubject:"Matemática",sourceTopic:topic});
+   assert.ok(result.document,topic+" / "+format+": "+result.reason+" "+result.missing.join(", "));
+   assert.equal(result.reviewed,expected);assert.equal(result.missing.length,0);
+   if(format==="com-atividades"){
+    assert.equal(result.document.sections.filter(s=>s.kind==="question").length,expected);
+    assert.equal(result.document.sections.filter(s=>s.kind==="answer").length,expected);
+   }
+  }
+  console.log("MATEMÁTICA FUNDAMENTOS: "+topic+" "+expected+"/"+expected+" nos dois formatos SEM IA");
+ }
+
  // Audit the exact school catalog rendered by the platform, including Frações.
  // Keep diagnostic output separate from pass/fail claims; unfinished topics remain visible.
  const shell=ts.createSourceFile("platform-shell.tsx",fs.readFileSync(path.join(__dirname,"../app/plataforma/platform-shell.tsx"),"utf8"),ts.ScriptTarget.Latest,true,ts.ScriptKind.TSX);
