@@ -1320,10 +1320,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
   "Phrasal Verbs e Expressões": {
     "Wake up": {
       "theory": [
-        "Wake up significa acordar ou despertar alguém. Pode ser intransitivo ou transitivo separável; quando o objeto é pronome, ele aparece entre verbo e partícula."
+        "Wake up significa acordar ou despertar alguém. Pode ser intransitivo ou transitivo separável; quando o objeto é pronome, ele aparece entre verbo e partícula.",
+        "Wake up descreve a transição do sono para o estado desperto; get up descreve sair da cama. A distinção permite explicar horários diferentes em uma rotina. A forma passada é woke up, e o particípio é woken up. Em uso transitivo, wake someone up significa despertar alguém. Com pronome objeto, use wake me up, e não wake up me. A expressão também pode aparecer em sentidos figurados, como wake up to a problem, indicando percepção de uma situação antes ignorada."
       ],
       "worked": [
-        "I wake up early. Please wake me up at seven."
+        "I wake up early. Please wake me up at seven.",
+        "Leia o diálogo: What time did you wake up today? — I woke up at six, but I didn't get up until half past six. — Did your alarm wake you up? — Yes, it did. A pessoa acordou às seis, levantou às seis e meia e foi despertada pelo alarme. Observe que did exige a forma base wake, enquanto woke aparece na afirmativa passada. Na frase Please wake me up at seven, me fica entre o verbo e a partícula. Compare My children wake up early, sem objeto, com I wake my children up early, com objeto. Em uma questão de interpretação, não confunda o horário de despertar com o horário de levantar. Escreva uma descrição breve de sua rotina fictícia empregando presente, passado e uma instrução com pronome. Traduza cada frase e indique se wake up é transitivo ou intransitivo."
       ],
       "warnings": [
         "Não confunda wake up com get up, que normalmente significa sair da cama."
@@ -1334,10 +1336,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Turn on": {
       "theory": [
-        "Turn on pode significar ligar um aparelho ou ativar algo. Nesse sentido, é geralmente transitivo separável: turn on the light ou turn the light on."
+        "Turn on pode significar ligar um aparelho ou ativar algo. Nesse sentido, é geralmente transitivo separável: turn on the light ou turn the light on.",
+        "No sentido de ativar um equipamento, turn on combina com light, television, computer e air conditioner. O objeto nominal pode aparecer entre o verbo e a partícula ou depois da partícula. Quando o objeto é pronome pessoal, deve aparecer entre os dois elementos. A expressão switch on pode funcionar como alternativa em vários contextos. Turn on também possui outros sentidos, como voltar-se contra alguém, portanto o complemento orienta a interpretação. A flexão ocorre no verbo turn, não na partícula."
       ],
       "worked": [
-        "It's dark. Could you turn the light on? Turn it on, please."
+        "It's dark. Could you turn the light on? Turn it on, please.",
+        "Imagine uma sala escura. Uma pessoa pergunta Could you turn on the lights, please? A outra responde Sure, I'll turn them on. O pedido é para ligar as luzes; them retoma lights e aparece antes de on. A frase I'll turn on them não é equivalente nessa construção. Em When I arrived, she had already turned on the computer, a ativação ocorreu antes da chegada. Em uma instrução escrita, Turn on the device and wait for the welcome screen, as duas ações seguem uma ordem. Uma variante é Turn the device on and wait for the welcome screen. Pratique transformar Turn on the television em Turn it on, depois formule uma negativa no passado: I didn't turn it on. A escolha da forma verbal depende de did, enquanto a posição do pronome permanece constante. A atividade verifica interpretação, flexão e separabilidade."
       ],
       "warnings": [
         "Com pronome objeto, use turn it on, não turn on it."
@@ -1348,10 +1352,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Turn off": {
       "theory": [
-        "Turn off significa desligar um equipamento ou interromper seu funcionamento, entre outros sentidos. É separável no uso com aparelhos."
+        "Turn off significa desligar um equipamento ou interromper seu funcionamento, entre outros sentidos. É separável no uso com aparelhos.",
+        "Turn off, no sentido de desativar, é uma expressão transitiva separável. Pode indicar desligar luzes, aparelhos ou recursos digitais. A forma turn it off é necessária quando it representa o objeto. Em outros contextos, turn off pode indicar sair de uma estrada ou causar desinteresse, dependendo da estrutura. Para instruções sobre equipamentos, identifique exatamente o recurso mencionado: desligar uma tela não implica necessariamente encerrar o computador inteiro. A forma passada é turned off."
       ],
       "worked": [
-        "Turn off the TV before leaving. Turn it off."
+        "Turn off the TV before leaving. Turn it off.",
+        "Leia: Before leaving the office, please turn off the lights and turn the computer off. Don't turn off the server; it needs to remain online. O aviso distingue dois equipamentos que devem ser desligados de outro que deve continuar funcionando. A negação Don't turn off the server expressa proibição na instrução, não uma descrição de hábito. Em Did you turn the lights off? — Yes, I turned them off, a pergunta utiliza did seguido da base e a resposta usa o passado. Them retoma lights e ocupa a posição entre verbo e partícula. Compare The television is off, que descreve um estado, com She turned the television off, que apresenta a ação de desligar. Produza três instruções hipotéticas, utilizando substantivo, pronome e negação. Verifique se cada frase informa claramente qual objeto deve ser desativado e se não confunde o estado off com a ação turn off."
       ],
       "warnings": [
         "Não confunda turn off (desligar) com turn down (reduzir intensidade ou recusar)."
@@ -1362,10 +1368,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Look for": {
       "theory": [
-        "Look for significa procurar algo ou alguém. O complemento vem após for; não se separa a expressão colocando o objeto entre look e for."
+        "Look for significa procurar algo ou alguém. O complemento vem após for; não se separa a expressão colocando o objeto entre look e for.",
+        "Look for expressa a busca de algo ou alguém que se deseja localizar. A preposição for permanece antes do complemento, mesmo quando ele é um pronome: I'm looking for it. Diferencie look at, que indica direcionar o olhar, e look after, que significa cuidar. Find descreve encontrar, isto é, um possível resultado da busca. O presente contínuo é frequente quando a procura está acontecendo, enquanto o presente simples pode indicar comportamento recorrente."
       ],
       "worked": [
-        "I'm looking for my keys. Have you seen them?"
+        "I'm looking for my keys. Have you seen them?",
+        "Leia: I'm looking for my keys. I looked for them in the kitchen, but I didn't find them. Could you look under the sofa? O falante está procurando as chaves, procurou na cozinha e não as encontrou. Them retoma keys, e sua posição após for é obrigatória nessa construção. Look under descreve direcionar a busca visual para baixo do sofá, não é sinônimo de look for em todos os contextos. Compare She looks for information online every morning e She is looking for information now: a primeira descreve hábito; a segunda, ação atual. Em uma questão de leitura, They looked for a solution não garante que encontraram uma solução. Se o texto disser They finally found one, haverá evidência de resultado. Escreva um pequeno diálogo em que alguém perdeu um objeto e outra pessoa sugere dois lugares para procurar. Use look for, find e um pronome. Confira a distinção entre processo de busca e resultado."
       ],
       "warnings": [
         "Look for é procurar, enquanto find é encontrar."
@@ -1376,10 +1384,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Look after": {
       "theory": [
-        "Look after significa cuidar de alguém ou algo. Nesse sentido, mantém a partícula após look e antes do objeto."
+        "Look after significa cuidar de alguém ou algo. Nesse sentido, mantém a partícula após look e antes do objeto.",
+        "Look after indica cuidar de uma pessoa, animal, objeto ou responsabilidade. É uma expressão inseparável no sentido apresentado: look after the children e look after them. Take care of pode funcionar como equivalente em muitos contextos, mas care about significa importar-se com algo e não necessariamente prestar cuidados. O contexto deve indicar quais responsabilidades estão incluídas; a expressão por si só não define todas as tarefas. A forma passada é looked after."
       ],
       "worked": [
-        "She looks after her younger brother. Could you look after my dog?"
+        "She looks after her younger brother. Could you look after my dog?",
+        "Considere: Could you look after my dog while I'm away? — Of course. I'll look after him until Sunday. O pedido é cuidar do cachorro durante a ausência do dono. Him retoma o animal e fica depois de after. O marcador until Sunday indica continuidade até domingo. Em She looked after her younger brother yesterday, a ação é situada no passado; em Does she look after him every day?, does exige look na forma base. Compare The children are looking for their teacher e The teacher is looking after the children. Na primeira, os estudantes procuram o professor; na segunda, o professor cuida dos estudantes. Os dois complementos não podem ser movidos entre o verbo e a preposição. Escreva duas situações fictícias: uma de cuidado temporário de um animal e outra de responsabilidade por materiais de uma escola. Explique quem cuida, de quê e por quanto tempo. Não suponha obrigações específicas que não estejam mencionadas na frase."
       ],
       "warnings": [
         "Não confunda look after (cuidar) com look for (procurar)."
@@ -1390,10 +1400,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Give up": {
       "theory": [
-        "Give up pode significar desistir, abandonar um hábito ou deixar de tentar. Quando seguido por outro verbo no sentido de abandonar uma atividade, usa-se frequentemente a forma -ing."
+        "Give up pode significar desistir, abandonar um hábito ou deixar de tentar. Quando seguido por outro verbo no sentido de abandonar uma atividade, usa-se frequentemente a forma -ing.",
+        "Give up pode indicar abandonar uma tentativa, deixar um hábito ou desistir de um objetivo. A expressão pode ocorrer sem complemento, como Don't give up, ou receber substantivo, pronome ou verbo em ing. Give it up é uma construção separável com pronome, enquanto give up trying apresenta a atividade abandonada. O passado de give é gave e o particípio é given. O sentido não é necessariamente negativo: abandonar um hábito prejudicial pode ser uma escolha desejada."
       ],
       "worked": [
-        "He gave up smoking. Don't give up! She gave it up last year."
+        "He gave up smoking. Don't give up! She gave it up last year.",
+        "Leia: At first, Maria wanted to give up learning English because she found pronunciation difficult. Instead, she changed her study routine and continued practising. A pessoa considerou abandonar os estudos, mas decidiu modificar a rotina. O texto não afirma que ela desistiu. Compare She gave up smoking, que descreve abandono de um hábito, e She didn't give up trying, que informa persistência. Em Have you given up your old routine?, o particípio given aparece após have. Uma resposta possível é Yes, I've given it up. Observe a posição de it. Em uma questão, identifique o complemento para determinar exatamente o que foi abandonado. Escreva três frases: uma recomendação com Don't give up, uma narrativa com gave up e uma experiência com have given up. Traduza-as e verifique se a ação seguinte usa ing quando funciona como atividade abandonada. A expressão give up to não deve ser utilizada automaticamente por influência da tradução portuguesa."
       ],
       "warnings": [
         "Não use gave up to smoke para expressar abandono do hábito de fumar."
@@ -1404,10 +1416,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Find out": {
       "theory": [
-        "Find out significa descobrir ou obter uma informação. Pode introduzir uma oração com what, why, how ou that, além de objetos nominais."
+        "Find out significa descobrir ou obter uma informação. Pode introduzir uma oração com what, why, how ou that, além de objetos nominais.",
+        "Find out descreve descobrir uma informação, identificar um fato ou obter resposta a uma pergunta. É diferente de find quando esse verbo significa localizar um objeto físico. Pode ser seguido por that ou por uma oração interrogativa indireta: find out where the office is. Nessa oração, a ordem normalmente é declarativa, sem inversão entre sujeito e auxiliar. O passado é found out; o particípio também é found out. Descobrir pode resultar de pesquisa, comunicação ou observação."
       ],
       "worked": [
-        "We found out that the train was canceled. Can you find out why?"
+        "We found out that the train was canceled. Can you find out why?",
+        "Leia: I called the school to find out when the course starts. The secretary told me that it starts on Monday. I also found out that registration closes on Friday. A pessoa ligou para descobrir o início do curso e obteve duas informações: início na segunda e encerramento das inscrições na sexta. Observe a ordem when the course starts, não when does the course start dentro da oração indireta. Compare a pergunta direta When does the course start? com I need to find out when the course starts. Em The police found the missing bicycle, find indica localizar o objeto; em They found out who owned it, find out indica descobrir a identidade do proprietário. Pratique reescrever três perguntas diretas como complementos de I want to find out. Confira a posição do sujeito e do verbo e identifique quais respostas ainda são desconhecidas. Uma intenção de descobrir não demonstra que a descoberta já ocorreu."
       ],
       "warnings": [
         "Find out não é normalmente usado para localizar um objeto perdido; nesse caso, find é mais adequado."
@@ -1418,10 +1432,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Put off": {
       "theory": [
-        "Put off significa adiar, entre outros sentidos. No sentido de adiamento, pode receber objeto nominal ou verbo em -ing e é separável com objeto nominal."
+        "Put off significa adiar, entre outros sentidos. No sentido de adiamento, pode receber objeto nominal ou verbo em -ing e é separável com objeto nominal.",
+        "Put off expressa adiamento de uma atividade para momento posterior, entre outros significados. Com objeto nominal, permite put off the meeting ou put the meeting off; com pronome, put it off. Quando o complemento é uma atividade verbal, a construção habitual utiliza ing, como put off writing the report. O verbo put mantém a mesma forma no presente base, passado e particípio. Postpone é uma alternativa mais formal em muitos contextos, mas cancelar definitivamente é diferente de adiar."
       ],
       "worked": [
-        "They put off the meeting until Friday. Stop putting it off."
+        "They put off the meeting until Friday. Stop putting it off.",
+        "Leia: The team put off the meeting until Thursday because two members were unavailable. They didn't cancel it; they only changed the date. A reunião foi adiada até quinta-feira, não cancelada. O passado é identificado pelo contexto, pois put não muda de forma. Em We shouldn't put off reviewing the report, a recomendação é não adiar a revisão. Compare The meeting has been put off, que apresenta resultado atual de uma decisão, com We will put it off until next week, que expressa uma decisão futura. Em ambas, o pronome it retoma meeting quando aparece. Pratique um diálogo de remarcação: Could we put off the meeting until Friday? — Yes, Friday works for me. Escreva depois uma frase sobre uma tarefa que não deve ser adiada. Em textos, observe se uma nova data foi informada; o verbo put off sozinho não especifica quando a atividade acontecerá. Não confunda a expressão com put on, que possui outros sentidos."
       ],
       "warnings": [
         "Não confunda put off (adiar) com call off (cancelar)."
@@ -1432,10 +1448,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Run out of": {
       "theory": [
-        "Run out of significa ficar sem algo porque o estoque se esgotou. A expressão mantém of antes do recurso; run out sem complemento também pode expressar esgotamento."
+        "Run out of significa ficar sem algo porque o estoque se esgotou. A expressão mantém of antes do recurso; run out sem complemento também pode expressar esgotamento.",
+        "Run out of indica esgotamento de um recurso disponível, como time, money, fuel ou paper. É uma construção com complemento após of: We ran out of paper. Sem complemento, o recurso pode ocupar a posição de sujeito: The paper ran out, quando o sentido é adequado. A forma passada de run é ran, e o particípio é run. Be running out of descreve um processo de aproximação do esgotamento e não necessariamente ausência completa do recurso."
       ],
       "worked": [
-        "We've run out of milk. Time is running out."
+        "We've run out of milk. Time is running out.",
+        "Considere: We are running out of time, so let's finish the last activity. A equipe ainda tem algum tempo, mas está perto de esgotá-lo. Em We ran out of paper during the meeting, o estoque acabou durante a reunião. A frase We've run out of paper apresenta o resultado como relevante agora. Compare There is little paper left, que informa pouca quantidade restante, com There is no paper left, que informa ausência. Em um diálogo: Do we have enough ink? — No, we're running out of it. — Shall we order more? It retoma ink e permanece depois de of. Escreva uma situação com run out of money e outra com run out of time, indicando a consequência possível. Não conclua que uma atividade foi interrompida se o texto apenas informa que um recurso está acabando. A distinção entre processo, estado e consequência é fundamental para compreender avisos e narrativas."
       ],
       "warnings": [
         "Não coloque o objeto entre run e out nesse uso."
@@ -1446,10 +1464,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Break down": {
       "theory": [
-        "Break down pode indicar falha de máquina ou veículo, colapso de comunicação ou divisão em partes, conforme construção. O sentido de falhar mecanicamente costuma ser intransitivo."
+        "Break down pode indicar falha de máquina ou veículo, colapso de comunicação ou divisão em partes, conforme construção. O sentido de falhar mecanicamente costuma ser intransitivo.",
+        "Break down apresenta sentidos dependentes da construção. Quando um veículo ou equipamento breaks down, ele deixa de funcionar adequadamente. Nesse uso, o verbo costuma ser intransitivo. Em break a task down into smaller steps, a expressão significa dividir algo em partes e aceita objeto entre verbo e partícula. Também pode descrever falha de comunicação ou negociação. O passado de break é broke e o particípio é broken. Não confunda essa expressão com break up, que possui outros usos."
       ],
       "worked": [
-        "Our car broke down yesterday. Let's break the problem down into three steps."
+        "Our car broke down yesterday. Let's break the problem down into three steps.",
+        "Leia: Our bus broke down on the way to the station, so we waited for another vehicle. O ônibus apresentou falha e o grupo esperou outro veículo. Não se informa qual componente falhou. Em outro contexto, The teacher broke the project down into three stages significa que a professora dividiu o projeto em três etapas. Substituindo project por it, obtenha The teacher broke it down into three stages. Compare The machine has broken down, que apresenta falha com relevância atual, e We need to break the problem down, que solicita decomposição analítica. Em uma questão de leitura, examine se o sujeito é um equipamento que para de funcionar ou se existe um objeto que será dividido. Pratique produzir duas frases usando sentidos diferentes e explicar a estrutura de cada uma. A partícula down não fornece uma tradução única quando combina com break; a interpretação depende da relação entre verbo, sujeito e complemento."
       ],
       "warnings": [
         "Não interprete todo break down como dano físico; o contexto determina o sentido."
@@ -1462,10 +1482,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
   "Inglês para Viagens": {
     "Check-in": {
       "theory": [
-        "Check in é registrar chegada ou confirmar presença em voo, hotel ou outro serviço; check-in com hífen funciona usualmente como substantivo ou modificador. O atendimento pode incluir identificação e confirmação de reserva."
+        "Check in é registrar chegada ou confirmar presença em voo, hotel ou outro serviço; check-in com hífen funciona usualmente como substantivo ou modificador. O atendimento pode incluir identificação e confirmação de reserva.",
+        "Check in funciona como verbo: We need to check in at the hotel. Check-in funciona frequentemente como substantivo, como online check-in, ou modificador, como check-in desk. At pode indicar local e for pode indicar serviço ou voo. A confirmação de dados costuma envolver reservation, identification e booking reference. Check out, em contexto de hotel, indica realizar os procedimentos de saída, mas possui outros significados. Horários e exigências dependem do prestador de serviço."
       ],
       "worked": [
-        "I'd like to check in. Here is my passport. What time is check-in?"
+        "I'd like to check in. Here is my passport. What time is check-in?",
+        "Leia: Good afternoon. I'd like to check in. — Do you have a reservation? — Yes, under the name Taylor. — Could I see your identification, please? — Certainly. O atendente solicita reserva e identificação; under the name indica em nome de. Em Could you confirm the check-out time?, o hóspede pergunta o horário de saída. Compare Check-in opens at three e You can check in at three: a primeira utiliza substantivo; a segunda, verbo. Em contexto de aeroporto, I checked in online but I still need to drop off my bag significa que a confirmação foi feita pela internet, mas a bagagem ainda precisa ser entregue. Não conclua que todas as etapas foram concluídas. Pratique um diálogo fictício com nome, data e número de reserva inventados. Confirme a diferença entre check-in e check-out e pergunte quais etapas ainda são necessárias. Evite utilizar dados pessoais reais no exercício."
       ],
       "warnings": [
         "Não confunda check in com check out, que em hotéis normalmente indica encerramento da estadia."
@@ -1476,10 +1498,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Boarding pass": {
       "theory": [
-        "Boarding pass é o cartão de embarque, que identifica dados como voo, assento e informações de embarque. O gate pode mudar, portanto confirme avisos e painéis."
+        "Boarding pass é o cartão de embarque, que identifica dados como voo, assento e informações de embarque. O gate pode mudar, portanto confirme avisos e painéis.",
+        "O cartão de embarque pode apresentar flight number, seat, gate e boarding time. Boarding time indica o momento de início ou referência de embarque conforme a informação apresentada; departure time indica partida. Não são necessariamente iguais. Gate identifica a área de embarque, enquanto terminal identifica uma divisão maior do aeroporto. Seat indica assento, frequentemente por número e letra. Informações operacionais podem mudar, então a comunicação deve permitir confirmação."
       ],
       "worked": [
-        "May I see your boarding pass? — Here it is. Where is my boarding gate?"
+        "May I see your boarding pass? — Here it is. Where is my boarding gate?",
+        "Exemplo fictício: Flight AB123; boarding: 14:10; departure: 14:50; gate: B12; seat: 18A. A partida está prevista para 14h50, e o embarque é indicado às 14h10. O portão é B12 e o assento, 18A. Um passageiro pergunta Excuse me, is gate B12 still correct for flight AB123? O funcionário responde The gate has changed to B16. O present perfect indica alteração relevante agora. A frase não informa mudança no horário de partida. Pratique registrar em uma tabela os dados do cartão e as atualizações ouvidas. Compare Where is gate B16? com When does boarding start? A primeira pergunta localização; a segunda, horário. Caso a mensagem seja ambígua, confirme Did you say B sixteen? Em questões de interpretação, distinga o documento inicial de avisos posteriores. Não presuma que a posse de um cartão garante embarque em qualquer horário."
       ],
       "warnings": [
         "Boarding time não é necessariamente departure time."
@@ -1490,10 +1514,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Passport": {
       "theory": [
-        "Passport significa passaporte, documento de identificação para viagens internacionais. Expressões como passport number, expiry date e nationality aparecem em formulários e interações."
+        "Passport significa passaporte, documento de identificação para viagens internacionais. Expressões como passport number, expiry date e nationality aparecem em formulários e interações.",
+        "Passport é um documento de viagem; passport number significa número do passaporte e expiry date ou expiration date indica validade. Date of birth corresponde à data de nascimento; nationality, à nacionalidade. Surname ou last name identifica sobrenome; given names ou first name identifica nomes conforme o formulário. Essas categorias podem variar entre documentos, então é importante reproduzir os dados exatamente como solicitados. Passport não é sinônimo de visa, que designa autorização ou documento de natureza distinta em muitos contextos."
       ],
       "worked": [
-        "Could I see your passport, please? What is your nationality?"
+        "Could I see your passport, please? What is your nationality?",
+        "Considere um formulário fictício: Family name: Silva; Given name: Ana; Nationality: Brazilian; Date of birth: 12 March 2000; Expiry date: 8 July 2030. O sobrenome é Silva, o nome é Ana, a nacionalidade é brasileira e a validade termina na data indicada. Um atendente pergunta Could you confirm your nationality and the expiry date of your passport? A resposta deve reproduzir essas duas informações, sem confundir nascimento e validade. Se a data for apresentada numericamente de maneira ambígua, pergunte Do you mean the eighth of July? Em uma atividade, utilize apenas informações inventadas e pratique soletrar o nome. Diferencie My passport expires in July de My passport expired in July: a primeira indica validade que termina nesse mês, conforme o contexto; a segunda, vencimento passado. O exercício ensina vocabulário e confirmação documental, não determina requisitos legais de viagem."
       ],
       "warnings": [
         "Passport e visa não são documentos equivalentes."
@@ -1504,10 +1530,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Departure e arrival": {
       "theory": [
-        "Departure indica partida e arrival indica chegada. Departures e arrivals identificam setores ou painéis de transporte. Horários podem estar em fusos locais diferentes."
+        "Departure indica partida e arrival indica chegada. Departures e arrivals identificam setores ou painéis de transporte. Horários podem estar em fusos locais diferentes.",
+        "Departure é substantivo associado à partida; depart é verbo. Arrival é substantivo associado à chegada; arrive é verbo. Para indicar destino, arrive at é comum com locais específicos e arrive in com cidades ou países. Leave for indica partir em direção a um destino. Painéis podem apresentar scheduled, estimated, delayed e cancelled, que distinguem horário previsto, estimado, atraso e cancelamento. A referência temporal deve considerar o local informado."
       ],
       "worked": [
-        "Departure: 09:00. Arrival: 11:30. The flight departs at nine."
+        "Departure: 09:00. Arrival: 11:30. The flight departs at nine.",
+        "Considere um quadro fictício: Departure from City A: 09:20; estimated arrival in City B: 11:40; status: delayed. O horário indicado de chegada é estimado, não garantido. Se um aviso informa The departure has been delayed by thirty minutes, a partida foi atrasada em trinta minutos, mas o texto não estabelece automaticamente um novo horário exato de chegada. Compare The bus arrives at the station at six e The bus departs from the station at six. A primeira indica chegada; a segunda, saída. Pergunte What time does the train depart? para confirmar partida e When is the expected arrival? para confirmar chegada esperada. Pratique interpretar uma tabela com duas viagens e responder qual parte primeiro e qual chega mais tarde. Em viagens entre fusos, não calcule a duração simplesmente subtraindo horários locais sem verificar a diferença de fuso. O exercício distingue informação linguística de inferência sobre duração."
       ],
       "warnings": [
         "Não presuma que a diferença dos horários publicados sempre corresponde à duração, devido aos fusos."
@@ -1518,10 +1546,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Reservation": {
       "theory": [
-        "Reservation e booking são termos comuns para reservas. Confirmações podem envolver nome, datas, número de pessoas e condições de alteração."
+        "Reservation e booking são termos comuns para reservas. Confirmações podem envolver nome, datas, número de pessoas e condições de alteração.",
+        "Reservation e booking podem indicar a reserva de um quarto, mesa, passagem ou serviço. To make a reservation significa realizar uma reserva; to confirm, confirmar; to cancel, cancelar; to modify ou change, alterar. A reserva pode estar under a name, isto é, em nome de alguém. Available descreve disponibilidade, enquanto fully booked indica que todas as vagas relevantes estão ocupadas. A confirmação pode incluir datas, quantidade de pessoas e condições específicas."
       ],
       "worked": [
-        "I have a reservation under the name Silva for two nights."
+        "I have a reservation under the name Silva for two nights.",
+        "Leia: I'd like to make a reservation for two people for Friday evening. — What time would you prefer? — Seven thirty, if available. — We have a table at eight. Would that work for you? — Yes, please confirm it. A solicitação inicial foi para duas pessoas às 19h30, mas a alternativa oferecida foi às 20h. A aceitação confirma a alternativa, não o horário originalmente solicitado. Em I have a booking under the name Costa, a pessoa informa uma reserva existente. Compare Could I change my reservation to Saturday? com Could I cancel my reservation? A primeira solicita alteração; a segunda, cancelamento. Pratique um diálogo fictício de hotel com data de chegada, saída e número de hóspedes. Ao final, repita os dados confirmados: So the reservation is for two nights, starting on Friday, correct? Essa estratégia evita confundir preferência, disponibilidade e confirmação. Não trate uma solicitação como reserva concluída sem uma resposta que a confirme."
       ],
       "warnings": [
         "Reservation também pode ter outros significados fora de hotelaria; o contexto determina a tradução."
@@ -1532,10 +1562,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Luggage": {
       "theory": [
-        "Luggage e baggage são geralmente substantivos incontáveis. Para unidades individuais, use bag, suitcase ou piece of luggage; carry-on luggage indica bagagem de mão."
+        "Luggage e baggage são geralmente substantivos incontáveis. Para unidades individuais, use bag, suitcase ou piece of luggage; carry-on luggage indica bagagem de mão.",
+        "Luggage e baggage são normalmente incontáveis em inglês padrão, mesmo quando representam vários volumes. Use two bags, three suitcases ou two pieces of luggage para contar itens. Carry-on bag designa bagagem levada na cabine; checked baggage, bagagem despachada. Baggage claim indica área de retirada. Overweight baggage descreve bagagem acima do limite aplicável, que depende da empresa e da tarifa. Weight e size indicam peso e dimensões, respectivamente."
       ],
       "worked": [
-        "I have two suitcases and one carry-on bag. Where is baggage claim?"
+        "I have two suitcases and one carry-on bag. Where is baggage claim?",
+        "Leia: How many bags are you checking in? — One suitcase. I also have a small carry-on bag. — Could you place the suitcase on the scale, please? A pessoa despachará uma mala e possui uma bagagem de mão. The scale é a balança. Se o atendente disser Your suitcase weighs twenty-four kilograms, o peso é 24 kg, mas não é possível determinar excesso sem conhecer a franquia. Em Where can I collect my luggage?, o passageiro pergunta onde retirar a bagagem. A resposta At baggage claim area number three indica a área de retirada. Pratique solicitar informações sobre limite de peso com What is the baggage allowance for this ticket? e perguntar se uma bagagem adicional é permitida. Não use luggages para contar malas nesse contexto: diga two bags. Em questões de compreensão, distinga bagagem de mão e despachada e observe se um aviso fala de peso, quantidade ou dimensões. O exercício não estabelece regras de nenhuma companhia aérea."
       ],
       "warnings": [
         "Não use two luggages no inglês padrão."
@@ -1546,10 +1578,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Asking directions": {
       "theory": [
-        "Pedidos de direção combinam abertura cortês, destino e confirmação de percurso. Excuse me e Could you tell me how to get to...? são construções frequentes."
+        "Pedidos de direção combinam abertura cortês, destino e confirmação de percurso. Excuse me e Could you tell me how to get to...? são construções frequentes.",
+        "Para solicitar orientação, utilize Excuse me, followed by Could you tell me how to get to...? ou Is there a ... near here? A primeira construção pede um percurso para destino específico; a segunda pergunta se existe um serviço nas proximidades. Instruções podem usar go straight, take the second left, cross the street e walk past. Across from significa em frente, do outro lado; next to significa ao lado. A distância pode ser indicada em blocks ou minutes, conforme o contexto."
       ],
       "worked": [
-        "Excuse me, how do I get to the nearest station? Is it within walking distance?"
+        "Excuse me, how do I get to the nearest station? Is it within walking distance?",
+        "Leia: Excuse me, could you tell me how to get to the train station? — Go straight for one block, then turn left at the pharmacy. The station is across from the supermarket. — Is it far? — About five minutes on foot. A estação fica do outro lado em frente ao supermercado, depois de virar na farmácia. About five minutes indica estimativa, não garantia. Compare Where is the station? com Could you tell me where the station is? Na pergunta indireta, where the station is segue ordem declarativa. Pratique desenhar um mapa fictício com três pontos de referência e pedir instruções a partir de um ponto definido. O interlocutor deve indicar a sequência e confirmar o destino. Se houver dúvida, pergunte Do I turn left before or after the pharmacy? Não deduza que a mesma orientação funciona a partir de qualquer local; o ponto de partida determina o percurso."
       ],
       "warnings": [
         "Em perguntas indiretas, use ordem declarativa: Could you tell me where the station is?"
@@ -1560,10 +1594,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Hotel requests": {
       "theory": [
-        "Solicitações de hotel usam expressões como Could I have...? e Is it possible to...? para pedir serviços, informar problemas ou confirmar condições."
+        "Solicitações de hotel usam expressões como Could I have...? e Is it possible to...? para pedir serviços, informar problemas ou confirmar condições.",
+        "Solicitações de hospedagem podem envolver towels, blankets, room keys, Wi-Fi access e housekeeping. Could I have another towel? pede um item; Could someone check the air conditioning? solicita verificação de um problema. Is breakfast included? pergunta se um serviço integra a reserva. A construção There is a problem with... permite descrever a situação sem acusar o interlocutor. Ao formular pedidos, indique quarto ou local quando necessário, utilizando apenas informações fictícias em exercícios."
       ],
       "worked": [
-        "Could I have an extra towel, please? The air conditioning isn't working."
+        "Could I have an extra towel, please? The air conditioning isn't working.",
+        "Leia: Good evening. There seems to be a problem with the air conditioning in my room. Could someone check it, please? — Certainly. We'll contact maintenance. — Thank you. Do you know when someone might be available? O hóspede relata uma dificuldade, solicita verificação e pergunta disponibilidade. A resposta informa que a equipe entrará em contato com a manutenção; não garante que o reparo já ocorreu. Em Could I have an extra blanket?, a pessoa pede um cobertor adicional. Compare I'd like to change rooms, que solicita mudança de quarto, com I'd like to extend my stay, que solicita prolongar a hospedagem. Pratique três situações: pedir uma toalha, confirmar se café da manhã está incluído e informar que a chave não funciona. Use frases claras e corteses. Ao interpretar respostas, observe se a solicitação foi confirmada, encaminhada ou recusada. Uma promessa de verificar disponibilidade não equivale a serviço confirmado."
       ],
       "warnings": [
         "Não confunda room service com housekeeping em todos os contextos: têm funções distintas."
@@ -1574,10 +1610,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Emergency assistance": {
       "theory": [
-        "Em emergências, priorize frases claras que indiquem necessidade, localização e natureza do problema. Help, emergency, ambulance e police são termos úteis; números de emergência variam conforme o país."
+        "Em emergências, priorize frases claras que indiquem necessidade, localização e natureza do problema. Help, emergency, ambulance e police são termos úteis; números de emergência variam conforme o país.",
+        "Em comunicação de emergência, frases curtas e diretas podem transmitir a natureza do problema e a localização. I need help indica necessidade de auxílio; Please call an ambulance solicita atendimento de emergência; I'm lost indica desorientação. Where is the nearest hospital? pede localização, mas não garante que deslocar-se sozinho seja apropriado. Quando houver risco imediato, siga orientações dos serviços locais. Números de emergência e procedimentos variam entre países; o vocabulário não substitui informações locais verificadas."
       ],
       "worked": [
-        "I need help. There has been an accident. Please call an ambulance. We are near the main entrance."
+        "I need help. There has been an accident. Please call an ambulance. We are near the main entrance.",
+        "Em um diálogo fictício: I need emergency assistance. Someone is injured near the main entrance. — Can you tell me your exact location? — We are outside the station, next to the information desk. O interlocutor fornece o tipo geral de situação e uma referência de localização. Exact location significa localização exata. Se não compreender uma instrução, diga Could you repeat that slowly? Em I don't speak English very well. Could you get an interpreter?, a pessoa explica a dificuldade linguística e pede intérprete. Pratique em ambiente de aula informar uma localização inventada, descrever necessidade de assistência sem inventar diagnóstico e confirmar uma instrução recebida. Em caso real, utilize serviços de emergência locais e não dependa de uma frase memorizada como orientação médica. Na interpretação de diálogos, diferencie o pedido de ajuda de uma afirmação de que o atendimento já chegou. A clareza da mensagem é mais importante que a complexidade gramatical."
       ],
       "warnings": [
         "Não presuma que um único número de emergência funcione em todos os destinos."
@@ -1588,10 +1626,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Customs and immigration": {
       "theory": [
-        "Immigration trata de controles relacionados à entrada de pessoas; customs, de mercadorias e declarações. Perguntas podem solicitar finalidade, duração e bens transportados."
+        "Immigration trata de controles relacionados à entrada de pessoas; customs, de mercadorias e declarações. Perguntas podem solicitar finalidade, duração e bens transportados.",
+        "Immigration refere-se frequentemente ao controle de entrada ou saída de pessoas, enquanto customs trata de mercadorias, bagagens e declarações. Perguntas podem utilizar purpose of your visit, length of stay, accommodation e goods to declare. Business trip significa viagem de negócios; tourism ou holiday descreve outras finalidades possíveis. A resposta deve corresponder à situação verdadeira. Declare significa informar ou declarar conforme exigência aplicável. O exercício de língua não estabelece quais documentos ou bens são autorizados em um país."
       ],
       "worked": [
-        "What is the purpose of your visit? — Tourism. Do you have anything to declare?"
+        "What is the purpose of your visit? — Tourism. Do you have anything to declare?",
+        "Leia o diálogo fictício: What is the purpose of your visit? — Tourism. — How long are you staying? — For ten days. — Where are you staying? — At a hotel in the city centre. As perguntas solicitam finalidade, duração e hospedagem. For ten days informa intervalo de tempo, não a data de retorno. Em um contexto de alfândega, Do you have anything to declare? solicita informação sobre bens sujeitos a declaração conforme regras aplicáveis. Se não compreender, uma resposta adequada é Could you explain what you mean by declare? Compare Are you travelling alone? com Are these your bags? A primeira pergunta sobre companhia, a segunda sobre posse. Pratique diálogos com dados inventados e respostas completas, evitando utilizar números reais de documentos. Não deduza aprovação de entrada apenas porque perguntas foram feitas. O objetivo é interpretar a linguagem e comunicar informações corretas; requisitos oficiais devem ser consultados separadamente."
       ],
       "warnings": [
         "Não confunda autorização migratória com regras aduaneiras nem invente respostas em controles oficiais."
