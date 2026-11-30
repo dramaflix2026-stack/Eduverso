@@ -8339,6 +8339,178 @@ const portugueseEditorial:Record<string,Record<string,DeepChapter>>={
         "Analise 'Ela entregou seu trabalho ao professor que a orientou'. Resposta: ela é pessoal reto, seu possessivo, que relativo e a pessoal oblíquo."
       ]
     }
+  },
+  "Verbos": {
+    "Verbo e flexão": {
+      "theory": [
+        "O verbo expressa processos, estados ou acontecimentos e constitui o núcleo de predicados verbais. Suas formas podem indicar pessoa, número, tempo e modo.",
+        "As conjugações agrupam verbos segundo as terminações do infinitivo: -ar, -er e -ir. Verbos regulares seguem padrões de flexão; irregulares apresentam alterações no radical ou nas terminações.",
+        "A análise deve considerar a relação entre sujeito e verbo e o contexto temporal. Uma forma verbal pode adquirir valores diferentes conforme a situação comunicativa."
+      ],
+      "worked": [
+        "Em estudávamos, a forma indica primeira pessoa do plural do pretérito imperfeito.",
+        "Em partirão, a forma indica terceira pessoa do plural do futuro do presente."
+      ],
+      "warnings": [
+        "Não confunda conjugação com tempo verbal."
+      ],
+      "check": [
+        "Analise cantaremos. Resposta: primeira pessoa do plural do futuro do presente do indicativo."
+      ]
+    },
+    "Presente do indicativo": {
+      "theory": [
+        "O presente do indicativo pode indicar acontecimentos simultâneos à fala, hábitos, estados duradouros e generalizações.",
+        "O presente histórico narra acontecimentos passados como se fossem atuais, produzindo efeito de vivacidade. Também pode indicar futuro programado quando acompanhado de referência temporal.",
+        "A interpretação temporal depende dos adjuntos e do gênero textual. A forma morfológica do presente não determina sozinha o momento do acontecimento."
+      ],
+      "worked": [
+        "Estudo diariamente expressa hábito.",
+        "Amanhã viajo expressa futuro programado com forma de presente."
+      ],
+      "warnings": [
+        "Não limite o presente a ações realizadas no instante da fala."
+      ],
+      "check": [
+        "Identifique o valor de 'A água ferve a 100 °C sob pressão atmosférica padrão'. Resposta: generalização."
+      ]
+    },
+    "Pretérito perfeito e imperfeito": {
+      "theory": [
+        "O pretérito perfeito apresenta acontecimentos passados como delimitados ou concluídos. O imperfeito apresenta situações em desenvolvimento, habituais ou descritivas no passado.",
+        "Em narrativas, o imperfeito frequentemente estabelece o cenário, enquanto o perfeito introduz acontecimentos que fazem avançar o enredo.",
+        "A oposição envolve aspecto verbal, não apenas distância temporal. Uma ação longa pode ser expressa pelo perfeito quando apresentada como concluída."
+      ],
+      "worked": [
+        "Estudei durante três horas: ação delimitada.",
+        "Estudava quando o telefone tocou: situação em curso interrompida por acontecimento."
+      ],
+      "warnings": [
+        "Não associe automaticamente o perfeito a ações breves."
+      ],
+      "check": [
+        "Complete 'Quando criança, ela ___ todos os dias'. Resposta possível: brincava, indicando hábito passado."
+      ]
+    },
+    "Pretérito mais-que-perfeito": {
+      "theory": [
+        "O pretérito mais-que-perfeito situa um acontecimento anterior a outro ponto de referência passado.",
+        "Pode ocorrer na forma simples, como estudara, ou composta, como tinha estudado. A forma composta é frequente no português brasileiro contemporâneo.",
+        "Para interpretar a sequência, estabeleça primeiro o acontecimento de referência e depois identifique aquele que ocorreu anteriormente."
+      ],
+      "worked": [
+        "Quando cheguei, ela já saíra: a saída antecedeu a chegada.",
+        "Quando a prova começou, ele tinha revisado o conteúdo: a revisão ocorreu antes."
+      ],
+      "warnings": [
+        "Não confunda estudara com estudará, que indica futuro."
+      ],
+      "check": [
+        "Reescreva 'Ela havia terminado quando cheguei' usando a forma simples. Resposta: Ela terminara quando cheguei."
+      ]
+    },
+    "Futuro do presente e do pretérito": {
+      "theory": [
+        "O futuro do presente normalmente situa acontecimentos posteriores ao momento da fala. Também pode expressar hipótese ou conjectura.",
+        "O futuro do pretérito pode indicar posterioridade em relação a um momento passado, condição hipotética ou cortesia.",
+        "O contexto permite distinguir previsão, promessa, hipótese e pedido atenuado. A mesma forma verbal pode desempenhar funções comunicativas diferentes."
+      ],
+      "worked": [
+        "Amanhã estudarei: futuro do presente.",
+        "Se tivesse tempo, estudaria: futuro do pretérito com condição hipotética."
+      ],
+      "warnings": [
+        "Não interprete todo futuro do pretérito como acontecimento efetivamente realizado."
+      ],
+      "check": [
+        "Identifique o valor de 'Você poderia ajudar?'. Resposta: pedido atenuado por cortesia."
+      ]
+    },
+    "Indicativo, subjuntivo e imperativo": {
+      "theory": [
+        "O indicativo apresenta acontecimentos como afirmações ou informações assumidas pelo enunciador. O subjuntivo aparece frequentemente em contextos de desejo, possibilidade, condição ou dependência sintática.",
+        "O imperativo expressa instruções, pedidos, conselhos ou ordens. Suas formas variam conforme a pessoa e a polaridade afirmativa ou negativa.",
+        "A escolha do modo depende da construção e da intenção comunicativa. O subjuntivo não implica necessariamente que o acontecimento seja falso ou impossível."
+      ],
+      "worked": [
+        "Espero que você estude: subjuntivo.",
+        "Estude com atenção: imperativo afirmativo dirigido a você."
+      ],
+      "warnings": [
+        "Não confunda modo verbal com tempo verbal."
+      ],
+      "check": [
+        "Complete 'Talvez eles ___ amanhã'. Resposta: cheguem, presente do subjuntivo."
+      ]
+    },
+    "Infinitivo, gerúndio e particípio": {
+      "theory": [
+        "As formas nominais do verbo são infinitivo, gerúndio e particípio. Podem integrar locuções ou exercer funções próximas às de substantivos, advérbios e adjetivos.",
+        "O infinitivo apresenta o processo sem marca temporal própria e pode ser pessoal ou impessoal. O gerúndio frequentemente indica desenvolvimento ou simultaneidade.",
+        "O particípio integra tempos compostos e construções passivas. Sua concordância depende da estrutura: com ter em tempos compostos, permanece invariável; na passiva com ser, concorda com o sujeito."
+      ],
+      "worked": [
+        "Estudar exige disciplina: infinitivo.",
+        "As cartas foram enviadas: particípio concorda com cartas."
+      ],
+      "warnings": [
+        "Não condene todo gerúndio: seu emprego é legítimo em diversas construções."
+      ],
+      "check": [
+        "Identifique as formas em 'Estou lendo para aprender'. Resposta: lendo é gerúndio; aprender é infinitivo."
+      ]
+    },
+    "Locuções e tempos compostos": {
+      "theory": [
+        "Locuções verbais combinam um auxiliar e um verbo principal, formando uma unidade que pode expressar tempo, aspecto, modalidade ou voz.",
+        "Tempos compostos da conjugação empregam ter ou haver com particípio. Outras locuções, como estar estudando e poder estudar, apresentam estruturas e valores distintos.",
+        "O auxiliar normalmente recebe as marcas de pessoa e número. O verbo principal contribui com o conteúdo lexical e assume a forma nominal exigida pela construção."
+      ],
+      "worked": [
+        "Eles estão estudando: aspecto progressivo.",
+        "Eles tinham estudado: pretérito mais-que-perfeito composto."
+      ],
+      "warnings": [
+        "Não trate toda sequência de dois verbos como tempo composto."
+      ],
+      "check": [
+        "Classifique 'Precisamos revisar'. Resposta: construção com valor de necessidade e infinitivo, não tempo composto."
+      ]
+    },
+    "Voz ativa e passiva": {
+      "theory": [
+        "Na voz ativa, o sujeito ocupa a posição sintática associada ao agente em construções de ação. Na passiva, o sujeito corresponde ao participante afetado pela ação.",
+        "A passiva analítica combina ser e particípio; a passiva sintética pode empregar se com verbo transitivo direto ou direto e indireto. O verbo concorda com o sujeito paciente.",
+        "A transformação entre ativa e passiva exige preservar tempo, sentido e relações entre participantes. Nem todo verbo admite passivização natural."
+      ],
+      "worked": [
+        "A equipe publicou o relatório torna-se O relatório foi publicado pela equipe.",
+        "Vendem-se livros: livros é sujeito paciente e exige plural."
+      ],
+      "warnings": [
+        "Não confunda partícula apassivadora com índice de indeterminação do sujeito."
+      ],
+      "check": [
+        "Passe para a passiva 'Os alunos resolveram as questões'. Resposta: As questões foram resolvidas pelos alunos."
+      ]
+    },
+    "Revisão de valores verbais": {
+      "theory": [
+        "A revisão verbal integra flexão, tempo, modo, aspecto e voz. Comece identificando a forma e depois interprete sua função no contexto.",
+        "Compare a cronologia dos acontecimentos com os valores aspectuais. Observe se o enunciador afirma, formula hipótese, expressa desejo ou orienta uma ação.",
+        "Em textos narrativos e argumentativos, a coerência temporal depende da relação entre as formas verbais. Mudanças de tempo podem ser legítimas quando correspondem a mudanças de perspectiva."
+      ],
+      "worked": [
+        "Quando cheguei, ela estudava: perfeito e imperfeito organizam evento e cenário.",
+        "Se estudasse, teria melhores resultados: condição hipotética e consequência."
+      ],
+      "warnings": [
+        "Não corrija mudanças de tempo sem verificar sua função textual."
+      ],
+      "check": [
+        "Analise 'Quando a aula começou, nós já tínhamos lido o texto'. Resposta: começou é perfeito; tínhamos lido é mais-que-perfeito composto."
+      ]
+    }
   }
 };
 function norm(s:string){return s.toLocaleLowerCase("pt-BR").normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim();}
