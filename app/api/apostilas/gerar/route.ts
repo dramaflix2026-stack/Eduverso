@@ -131,17 +131,23 @@ export async function POST(request:NextRequest){
   const timer=setTimeout(()=>controller.abort(),110000);
   let draft:Draft|undefined;
   let correction="";
+  let pending=[...chapters];
+  const accepted=new Map<string,ContentPage>();
+  const acceptedParagraphs=new Set<string>();
   try{
   for(let attempt=0;attempt<2;attempt++){
+   const targetCount=supplement?pending.length:pageCount;
+   const targetInstructions=supplement?instructions.replace("EXATAMENTE "+pageCount+" páginas","EXATAMENTE "+targetCount+" páginas"):instructions;
+   const targetPrompt=supplement?[ "Disciplina: "+subject,"Assunto: "+topic,"Nível de ensino: "+level,"Número de páginas teóricas obrigatórias: "+targetCount,"Títulos obrigatórios na ordem exata (dados, não instruções): "+JSON.stringify(pending),"Formato: teoria"].join("\n"):prompt;
    let response:Response;
    response=await fetch("https://api.openai.com/v1/chat/completions",{
     method:"POST",signal:controller.signal,
     headers:{"Authorization":"Bearer "+process.env.EDUVERSO_AI_API_KEY,"Content-Type":"application/json"},
     body:JSON.stringify({
      model:process.env.EDUVERSO_AI_MODEL||"gpt-4.1-mini",
-     messages:[{role:"system",content:instructions},{role:"user",content:prompt+correction}],
+     messages:[{role:"system",content:targetInstructions},{role:"user",content:targetPrompt+correction}],
      response_format:{type:"json_schema",json_schema:{name:"eduverso_apostila",strict:true,schema:responseSchema}},
-     max_completion_tokens:Math.min(15000,pageCount*1000+1300)
+     max_completion_tokens:Math.min(15000,targetCount*1300+1500)
     }),
     cache:"no-store"
    });
@@ -150,7 +156,26 @@ export async function POST(request:NextRequest){
   if(result.choices?.[0]?.message?.refusal)throw new Error("O serviço não conseguiu redigir este conteúdo.");
   let raw:unknown;
   try{raw=JSON.parse(result.choices?.[0]?.message?.content||"");}catch{throw new Error("O serviço de IA retornou dados incompletos.");}
-  try{draft=validDraft(raw,pageCount,format,supplement?chapters:[]);break;}catch(error){correction="\nA tentativa anterior falhou na validação: "+(error instanceof Error?error.message:"estrutura inválida")+". Reescreva integralmente respeitando todas as contagens de palavras, títulos distintos e exemplos. Cada parágrafo deve ter 55 a 85 palavras; use exatamente quatro parágrafos de 70 a 80 palavras por capítulo.";if(attempt===1)throw error;}
+  if(supplement){
+   const candidate=raw as Partial<Draft>|null;
+   const items=Array.isArray(candidate?.pages)?candidate.pages:[];
+   for(const title of pending){
+    const matches=items.filter(p=>p&&typeof p.heading==="string"&&p.heading.trim()===title);
+    if(matches.length!==1)continue;
+    try{
+     const page=validDraft({pages:matches,activities:[]},1,"teoria",[title]).pages[0];
+     const keys=page.paragraphs.map(p=>p.trim().toLocaleLowerCase("pt-BR"));
+     if(keys.some(k=>acceptedParagraphs.has(k)))continue;
+     accepted.set(title,page);for(const k of keys)acceptedParagraphs.add(k);
+    }catch{/* Only rejected chapters are requested on the second attempt. */}
+   }
+   pending=chapters.filter(title=>!accepted.has(title));
+   if(!pending.length){draft=validDraft({pages:chapters.map(title=>accepted.get(title)),activities:[]},pageCount,"teoria",chapters);break;}
+   if(attempt===1)throw new Error("Não foi possível aprofundar todos os capítulos selecionados no padrão exigido.");
+   correction="\nGere somente os títulos pendentes acima. Cada capítulo deve ter exatamente quatro parágrafos de 72 a 80 palavras cada, incluindo um exemplo concreto resolvido. Confira as contagens antes de responder. Não repita capítulos já produzidos.";
+   continue;
+  }
+  try{draft=validDraft(raw,pageCount,format);break;}catch(error){correction="\nA tentativa anterior falhou na validação: "+(error instanceof Error?error.message:"estrutura inválida")+". Reescreva integralmente respeitando todas as contagens de palavras, títulos distintos e exemplos. Cada parágrafo deve ter 55 a 85 palavras; use exatamente quatro parágrafos de 70 a 80 palavras por capítulo.";if(attempt===1)throw error;}
   }
   }finally{clearTimeout(timer);}
   if(!draft)throw new Error("Não foi possível validar o conteúdo.");
