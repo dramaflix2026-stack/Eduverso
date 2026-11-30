@@ -11435,6 +11435,178 @@ const portugueseEditorial:Record<string,Record<string,DeepChapter>>={
         "Compare Parnasianismo e Simbolismo. Resposta: o primeiro privilegia frequentemente precisão formal e descritiva; o segundo, sugestão e musicalidade."
       ]
     }
+  },
+  "Literatura brasileira": {
+    "Literatura colonial e Quinhentismo": {
+      "theory": [
+        "Os registros portugueses do século XVI incluem cartas, relatos de viagem e textos missionários. A literatura de informação descreve territórios e populações segundo interesses da Coroa e dos viajantes.",
+        "A Carta de Caminha, de 1500, combina observação e avaliação das possibilidades da terra. Textos de catequese, como os de José de Anchieta, empregam recursos didáticos e religiosos.",
+        "A leitura crítica distingue a perspectiva colonial das experiências indígenas, cujas tradições orais não se reduzem aos registros europeus."
+      ],
+      "worked": [
+        "Na carta de Caminha, a descrição da paisagem também comunica expectativas ao destinatário régio.",
+        "Um auto catequético pode combinar representação teatral e ensino religioso."
+      ],
+      "warnings": [
+        "Não trate a visão do colonizador como descrição neutra."
+      ],
+      "check": [
+        "Por que a Carta de Caminha é literatura de informação? Porque registra observações sobre a terra e seus habitantes para a Coroa."
+      ]
+    },
+    "Barroco no Brasil": {
+      "theory": [
+        "A produção barroca colonial articula conflitos religiosos, hierarquias sociais e elaboração retórica no século XVII.",
+        "Gregório de Matos explora poesia satírica, lírica e religiosa; antíteses e paradoxos podem expressar conflitos entre desejo e moral.",
+        "Antônio Vieira organiza sermões por meio de argumentos, analogias e interpretação bíblica, buscando persuadir públicos específicos."
+      ],
+      "worked": [
+        "Uma sátira de Gregório pode expor contradições da sociedade baiana.",
+        "No Sermão da Sexagésima, Vieira examina a eficácia da pregação."
+      ],
+      "warnings": [
+        "Não reduza toda a poesia de Gregório à sátira."
+      ],
+      "check": [
+        "Como distinguir sátira e sermão? A sátira critica por recursos como ironia; o sermão organiza uma exposição persuasiva religiosa."
+      ]
+    },
+    "Arcadismo e Inconfidência": {
+      "theory": [
+        "O Arcadismo brasileiro do século XVIII dialoga com modelos clássicos e ideais de simplicidade pastoril.",
+        "Em Minas Gerais, a produção letrada relaciona-se à economia mineradora e às tensões políticas coloniais. Alguns autores participaram da Inconfidência Mineira de 1789.",
+        "Tomás Antônio Gonzaga e Cláudio Manuel da Costa empregam convenções pastoris que podem coexistir com experiências pessoais e referências locais."
+      ],
+      "worked": [
+        "Marília de Dirceu constrói uma voz pastoril amorosa.",
+        "A paisagem montanhosa em Cláudio Manuel da Costa pode tensionar modelos europeus de natureza idealizada."
+      ],
+      "warnings": [
+        "Não identifique automaticamente todo poema árcade como manifesto político."
+      ],
+      "check": [
+        "Qual relação existe entre Arcadismo e Inconfidência? Alguns escritores árcades participaram da conspiração, mas suas obras não se limitam a ela."
+      ]
+    },
+    "Romantismo e identidade nacional": {
+      "theory": [
+        "Após a Independência, parte da literatura romântica brasileira participou da construção simbólica da nação.",
+        "O indianismo de Gonçalves Dias e José de Alencar idealiza personagens indígenas e paisagens, segundo projetos literários do século XIX.",
+        "A poesia social de Castro Alves e o romance urbano ampliam o repertório romântico, expondo conflitos que não se resumem à identidade nacional."
+      ],
+      "worked": [
+        "Iracema associa narrativa amorosa e mito de origem nacional.",
+        "A poesia abolicionista de Castro Alves denuncia a escravidão."
+      ],
+      "warnings": [
+        "Não confunda personagens indianistas com retratos etnográficos."
+      ],
+      "check": [
+        "Como o indianismo contribui para a identidade nacional? Constrói imagens simbólicas de origem e pertencimento, frequentemente idealizadas."
+      ]
+    },
+    "Machado de Assis e Realismo": {
+      "theory": [
+        "Machado de Assis examina relações de poder, prestígio e interesse por meio de ironia e experimentação narrativa.",
+        "Em Memórias Póstumas de Brás Cubas, o narrador defunto rompe convenções autobiográficas e expõe contradições de sua classe.",
+        "Em Dom Casmurro, a perspectiva retrospectiva de Bentinho exige distinguir acontecimentos narrados de interpretações e suspeitas do narrador."
+      ],
+      "worked": [
+        "A autojustificação de Brás Cubas pode revelar egoísmo em vez de virtude.",
+        "A suspeita de Bentinho não constitui prova independente da conduta de Capitu."
+      ],
+      "warnings": [
+        "Não confunda opinião do narrador com posição do autor."
+      ],
+      "check": [
+        "Por que Bentinho é um narrador cuja confiabilidade deve ser examinada? Porque seleciona e interpreta os fatos segundo sua perspectiva interessada."
+      ]
+    },
+    "Naturalismo e crítica social": {
+      "theory": [
+        "O Naturalismo brasileiro incorpora modelos deterministas e cientificistas do século XIX à representação literária.",
+        "Em O Cortiço, Aluísio Azevedo organiza conflitos em torno da habitação coletiva, do trabalho e da exploração econômica.",
+        "A análise contemporânea deve reconhecer tanto a crítica às desigualdades quanto os preconceitos e reducionismos presentes em concepções históricas de raça e hereditariedade."
+      ],
+      "worked": [
+        "A ascensão econômica de João Romão evidencia relações de exploração.",
+        "O espaço coletivo do cortiço condiciona relações entre personagens."
+      ],
+      "warnings": [
+        "Não apresente o determinismo racial oitocentista como ciência válida."
+      ],
+      "check": [
+        "Como o ambiente atua em O Cortiço? Integra a construção dos conflitos sociais e das trajetórias das personagens."
+      ]
+    },
+    "Pré-Modernismo e Brasil profundo": {
+      "theory": [
+        "O Pré-Modernismo reúne autores de estilos distintos que problematizam desigualdades e contradições da República inicial.",
+        "Os Sertões, de Euclides da Cunha, articula descrição territorial, interpretação social e narrativa histórica de Canudos, com pressupostos científicos de sua época.",
+        "Lima Barreto critica burocracia, racismo e nacionalismo idealizado; sua prosa oferece outra perspectiva sobre a modernização brasileira."
+      ],
+      "worked": [
+        "Triste Fim de Policarpo Quaresma confronta ideal patriótico e instituições republicanas.",
+        "Os Sertões evidencia a distância entre interpretações oficiais e realidades sertanejas."
+      ],
+      "warnings": [
+        "Não trate o Pré-Modernismo como programa estético uniforme."
+      ],
+      "check": [
+        "O que aproxima Euclides da Cunha e Lima Barreto? A investigação crítica de contradições nacionais, embora por procedimentos diferentes."
+      ]
+    },
+    "Primeira fase modernista": {
+      "theory": [
+        "A primeira fase modernista, convencionalmente situada entre 1922 e 1930, intensifica a experimentação e a crítica às convenções acadêmicas.",
+        "Mário de Andrade explora registros linguísticos e repertórios culturais; Oswald de Andrade emprega concisão, paródia e reflexão sobre apropriação cultural.",
+        "A antropofagia cultural propõe reelaborar criticamente influências externas, não simplesmente rejeitá-las."
+      ],
+      "worked": [
+        "Macunaíma articula mitos, falares e deslocamentos para problematizar a identidade brasileira.",
+        "A poesia Pau-Brasil reelabora cenas históricas por montagem e humor."
+      ],
+      "warnings": [
+        "Não suponha que liberdade formal signifique ausência de elaboração."
+      ],
+      "check": [
+        "O que significa antropofagia cultural? Apropriação e transformação crítica de referências culturais."
+      ]
+    },
+    "Modernismo de 1930 e poesia moderna": {
+      "theory": [
+        "O romance de 1930 explora conflitos regionais, sociais e psicológicos, com estratégias narrativas diversas.",
+        "Em Vidas Secas, Graciliano Ramos combina linguagem econômica e aproximação da perspectiva das personagens para representar precariedade e opressão.",
+        "A poesia de Carlos Drummond de Andrade articula experiência individual, vida cotidiana e tensões históricas, sem se limitar a um único tema."
+      ],
+      "worked": [
+        "A dificuldade de expressão de Fabiano evidencia relações de poder e exclusão.",
+        "A poesia de Drummond pode transformar objetos cotidianos em problemas existenciais."
+      ],
+      "warnings": [
+        "Não reduza o romance de 1930 à descrição geográfica do Nordeste."
+      ],
+      "check": [
+        "Como a linguagem de Vidas Secas contribui para o sentido? A economia verbal e a focalização aproximam o leitor das limitações e experiências das personagens."
+      ]
+    },
+    "Literatura contemporânea e diversidade": {
+      "theory": [
+        "A literatura brasileira contemporânea reúne diferentes gêneros, territórios, experiências sociais e projetos estéticos, sem constituir escola homogênea.",
+        "Conceição Evaristo desenvolve a noção de escrevivência, articulando criação literária, memória e experiências coletivas, especialmente de mulheres negras.",
+        "Produções indígenas, periféricas e de outras tradições ampliam perspectivas de autoria e circulação; a análise deve considerar tanto contexto quanto escolhas formais."
+      ],
+      "worked": [
+        "Ponciá Vicêncio articula memória familiar, deslocamento e desigualdade.",
+        "A literatura indígena de autoria própria pode contestar representações coloniais e afirmar perspectivas específicas."
+      ],
+      "warnings": [
+        "Não reduza uma obra à identidade social de seu autor."
+      ],
+      "check": [
+        "Por que diversidade de autoria importa? Amplia perspectivas e repertórios, sem dispensar a análise da construção literária."
+      ]
+    }
   }
 };
 function norm(s:string){return s.toLocaleLowerCase("pt-BR").normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim();}
