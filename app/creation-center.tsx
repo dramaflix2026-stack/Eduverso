@@ -9,7 +9,7 @@ import {medicalTracks,getMedicalChoices,getMedicalTopics,getMedicalContent,choos
 import {buildExercises,type LessonSource,type ExerciseItem} from "./exercise-bank";
 import {downloadStudyPdf,type PdfDocumentRequest,type PdfSection} from "./lib/lesson-pdf";
 import {makeBooklet,type BookletFormat} from "./booklet-content";
-import {createOfflineBooklet} from "./booklet-offline";
+import {createOfflineBooklet,combineOfflineBooklets} from "./booklet-offline";
 import {professionalTracks,getProfessionalTrack} from "./learning-professions";
 import {makeProfessionalBooklet} from "./professional-course-pdf";
 
@@ -213,20 +213,13 @@ export default function CreationCenter({tool,onNavigate,subjects,initialProfessi
    const track=professionalMode?getProfessionalTrack(t.id):undefined;
    const med=sourceArea!=="escolar"&&sourceArea!=="profissional"?getMedicalContent(sourceArea,resolvedMedChoice,t.id,entranceTopics):null;
    const items=track?.lessons??med?.lessons??allLessons(subject,t.id);
-   return {name:t.name,result:createOfflineBooklet({subject:track?.category??med?.subjectLabel??activeSubject,topic:track?.name??med?.label??t.name,limit:Math.min(lessonLimit,Math.max(1,items.length)),lessons:items,format:bookletFormat,professional:track})};
+   return {name:t.name,result:createOfflineBooklet({subject:track?.category??med?.subjectLabel??activeSubject,topic:track?.name??med?.label??t.name,limit:Math.min(lessonLimit,Math.max(1,items.length)),lessons:items,format:bookletFormat,professional:track,sourceSubject:track?.category??med?.subjectLabel??activeSubject,sourceTopic:track?.name??med?.label??t.name})};
   })];
   return parts;
  },[singleBooklet,selectedBookletExtras,explicitMedicalTopics,professionalMode,sourceArea,resolvedMedChoice,entranceTopics,subject,activeSubject,activeTopic,lessonLimit,bookletFormat]);
  const offlineMaterial=useMemo(()=>{
   if(tool!=="apostilas"||!selectedBookletExtras.length)return singleBooklet;
-  const parts=bookletParts;
-  const requested=parts.reduce((n,p)=>n+p.result.requested,0),reviewed=parts.reduce((n,p)=>n+p.result.reviewed,0);
-  const missing=parts.flatMap(p=>p.result.document?[]:[p.name+": "+p.result.reason,...p.result.missing.map(m=>p.name+" — "+m)]);
-  if(missing.length)return {document:null,requested,reviewed,missing,reason:"Um ou mais assuntos não possuem cobertura suficiente. Ajuste a quantidade de capítulos ou os temas selecionados."};
-  let chapter=0;
-  const sections:PdfSection[]=parts.flatMap(p=>[{heading:p.name,kind:"chapter" as const,pageBreakBefore:true,paragraphs:["Bloco de estudo: "+p.name]},...p.result.document!.sections.map(sec=>({...sec,heading:sec.kind==="chapter"&&/^\d{2,}\s{2}/.test(sec.heading)?String(++chapter).padStart(2,"0")+"  "+sec.heading.replace(/^\d{2,}\s{2}/,""):sec.heading}))]);
-  const document:PdfDocumentRequest={title:"Apostila de estudos — "+activeSubject,subtitle:parts.map(p=>p.name).join(" · "),fileName:"eduverso-apostila-"+fileSafe(activeSubject)+"-multitemas.pdf",coverPage:true,sections,note:"Material editorial organizado por assunto. Confira as referências e a precisão pedagógica antes de distribuir."};
-  return {document,requested,reviewed,missing:[],reason:"Cobertura estrutural verificada para todos os assuntos."};
+  return combineOfflineBooklets(activeSubject,bookletParts);
  },[tool,singleBooklet,selectedBookletExtras,bookletParts,activeSubject]);
  function switchSubject(next:string){setBookletTopics([]);setVersionDrafts({});setEdits({});setExtraTopics([]);setExcluded([]);setSubject(next);setTopic(choices.find(s=>s.name===next)?.topics[0]?.name||"");setCustomSubject("");setCustomTopic("");setSeed(0);setNotice("");}
  function switchArea(next:"escolar"|"profissional"|MedicalTrack){setBookletTopics([]);setVersionDrafts({});setEdits({});setExtraTopics([]);setExcluded([]);setLevel("all");setSourceArea(next);setCustomSubject("");setCustomTopic("");setMedChoice(next==="vestibular"?"biologia":next==="atlas"?"esqueleto":"geral");setMedTopic("");setSeed(0);setNotice("");}
