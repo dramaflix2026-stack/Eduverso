@@ -1,3 +1,4 @@
+import { historyEditorial } from "./booklet-history-editorial";
 import { portugueseCompletionEditorial } from "./booklet-portuguese-completion";
 import { anatomyEditorial } from "./booklet-anatomy-editorial";
 /**
@@ -19801,6 +19802,7 @@ const mathCompletionEditorial:Record<string,Record<string,DeepChapter>> = {
 function norm(s:string){return s.toLocaleLowerCase("pt-BR").normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim();}
 export function getDeepChapter(subject:string,topic:string,heading:string):DeepChapter|undefined{
  const key=norm(heading);
+ if(norm(subject)==="historia"){const group=Object.entries(historyEditorial).find(([label])=>norm(label)===norm(topic))?.[1];const entry=group&&Object.entries(group).find(([label])=>norm(label)===key);if(entry)return entry[1];}
  if(norm(subject)==="anatomia"){const group=Object.entries(anatomyEditorial).find(([label])=>norm(label)===norm(topic))?.[1];const entry=group&&Object.entries(group).find(([label])=>norm(label)===key);if(entry)return entry[1];}
  if(norm(subject)==="biologia"&&norm(topic)==="celulas"){const existing=Object.entries(cell).find(([label])=>norm(label)===key)?.[1];if(existing)return existing;}
  if(norm(subject)==="biologia"){const group=Object.entries(biologyEditorial).find(([label])=>norm(label)===norm(topic))?.[1];const entry=group&&Object.entries(group).find(([label])=>norm(label)===key);if(entry)return entry[1];}
