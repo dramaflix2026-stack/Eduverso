@@ -4,10 +4,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
   "Introdução à Geografia": {
     "Espaço geográfico": {
       "theory": [
-        "O espaço geográfico é continuamente produzido pela interação entre processos naturais, trabalho, técnicas e relações de poder. Objetos materiais e fluxos conectam lugares em diferentes escalas."
+        "O espaço geográfico é continuamente produzido pela interação entre processos naturais, trabalho, técnicas e relações de poder. Objetos materiais e fluxos conectam lugares em diferentes escalas.",
+        "A produção do espaço resulta de decisões tomadas por agentes com capacidades diferentes, como governos, empresas, comunidades e trabalhadores. Uma infraestrutura não transforma somente a superfície em que foi construída: também modifica fluxos de pessoas, mercadorias, energia e informação. O espaço possui dimensão material, expressa em edificações e redes técnicas, e dimensão relacional, percebida na maneira como atividades e grupos se conectam. A natureza participa desse processo, oferecendo condições e limites que são interpretados e modificados socialmente."
       ],
       "worked": [
-        "Uma barragem altera o curso da água, cria infraestrutura energética e modifica atividades econômicas e assentamentos."
+        "Uma barragem altera o curso da água, cria infraestrutura energética e modifica atividades econômicas e assentamentos.",
+        "Imagine uma área rural atravessada por uma nova rodovia. A redução do tempo de transporte pode favorecer a comercialização de produtos e a instalação de serviços próximos aos acessos. Ao mesmo tempo, a valorização de terrenos pode alterar usos anteriores e dificultar a permanência de alguns moradores. Um levantamento antes e depois da obra deve considerar mudanças na cobertura vegetal, preços de terras e deslocamentos cotidianos. A rodovia não explica automaticamente todas as mudanças observadas, pois políticas de crédito, preços agrícolas e outros investimentos também interferem. O exemplo demonstra que o espaço geográfico é resultado de relações entre materialidade, técnica, natureza e organização social, e não apenas um conjunto estático de elementos localizados sobre um mapa."
       ],
       "warnings": [
         "Não reduza o espaço a um cenário natural imóvel."
@@ -18,10 +20,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Paisagem": {
       "theory": [
-        "A paisagem reúne elementos perceptíveis de um lugar, naturais e construídos, acumulados em diferentes tempos históricos. Fotografias são recortes sujeitos à posição do observador."
+        "A paisagem reúne elementos perceptíveis de um lugar, naturais e construídos, acumulados em diferentes tempos históricos. Fotografias são recortes sujeitos à posição do observador.",
+        "A análise da paisagem distingue elementos, processos e temporalidades. Elementos visíveis, como vegetação, ruas e edifícios, oferecem pistas sobre processos que não são diretamente observáveis, como valorização imobiliária ou mudanças nas atividades econômicas. Uma paisagem pode reunir formas produzidas em períodos diferentes, que permanecem, são reutilizadas ou desaparecem. Sons, odores e outras percepções também podem participar da experiência paisagística, embora fotografias registrem sobretudo aspectos visuais."
       ],
       "worked": [
-        "Uma estação ferroviária antiga cercada por edifícios recentes revela camadas de ocupação urbana."
+        "Uma estação ferroviária antiga cercada por edifícios recentes revela camadas de ocupação urbana.",
+        "Compare duas fotografias hipotéticas da mesma margem fluvial. Na primeira, existem vegetação, pequenas construções e caminhos de terra; na segunda, aparecem avenidas, edifícios e um trecho canalizado. É possível identificar mudanças físicas, mas não determinar somente pelas imagens quem realizou as obras, se houve deslocamento de moradores ou como variou a qualidade da água. Para aprofundar a análise, consulte mapas históricos, registros de uso do solo e relatos de diferentes grupos. Verifique se as imagens foram obtidas da mesma posição e em condições sazonais comparáveis. Uma área verde fotografada em período seco pode apresentar aparência diferente sem ter sido desmatada. O exercício distingue descrição da paisagem, interpretação dos indícios e explicação histórica, evitando transformar uma observação visual isolada em conclusão causal."
       ],
       "warnings": [
         "Paisagem não equivale exclusivamente a beleza ou natureza."
@@ -32,10 +36,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Lugar": {
       "theory": [
-        "Lugar é a dimensão do espaço vivida por indivíduos e grupos, constituída por experiências, vínculos, práticas cotidianas e sentidos de pertencimento."
+        "Lugar é a dimensão do espaço vivida por indivíduos e grupos, constituída por experiências, vínculos, práticas cotidianas e sentidos de pertencimento.",
+        "O conceito de lugar enfatiza os significados construídos nas experiências cotidianas. Um mesmo espaço pode despertar pertencimento, memória, segurança ou exclusão em pessoas diferentes, dependendo de suas trajetórias e possibilidades de acesso. Os vínculos locais não impedem conexões com outros lugares: deslocamentos, comunicação digital e migração podem transformar práticas e identidades. A análise geográfica combina observação da materialidade com escuta das experiências dos grupos que utilizam o espaço."
       ],
       "worked": [
-        "Uma praça é simultaneamente espaço de passagem, encontro, trabalho e memória para diferentes moradores."
+        "Uma praça é simultaneamente espaço de passagem, encontro, trabalho e memória para diferentes moradores.",
+        "Considere uma praça fictícia utilizada por crianças durante o dia, comerciantes em determinados horários e trabalhadores que a atravessam a caminho do transporte. Para moradores antigos, a praça pode representar lembranças de festas comunitárias; para novos moradores, pode ser sobretudo um ponto de passagem. Uma reforma que substitui bancos e áreas sombreadas por estruturas de circulação modifica a experiência desses usuários de modos diferentes. Entrevistas, observações em horários variados e mapas dos percursos cotidianos permitem avaliar essas diferenças. Não se deve atribuir um sentimento único a toda a população nem concluir que a reforma melhorou a vida de todos apenas porque sua aparência foi renovada. O conceito de lugar ajuda a compreender como decisões sobre espaços públicos afetam práticas e significados que nem sempre aparecem em indicadores agregados."
       ],
       "warnings": [
         "Não suponha que todos atribuem o mesmo significado ao lugar."
@@ -46,10 +52,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Território": {
       "theory": [
-        "Território corresponde ao espaço apropriado, controlado ou disputado mediante relações de poder. Pode envolver Estado, comunidades, empresas ou grupos locais e apresentar fronteiras sobrepostas."
+        "Território corresponde ao espaço apropriado, controlado ou disputado mediante relações de poder. Pode envolver Estado, comunidades, empresas ou grupos locais e apresentar fronteiras sobrepostas.",
+        "A territorialidade manifesta-se por regras de acesso, controle de recursos, delimitação de áreas e práticas de pertencimento. O território estatal é uma forma importante de organização política, mas não esgota o conceito. Redes empresariais, comunidades tradicionais e instituições podem estabelecer formas distintas de controle, inclusive sobre espaços parcialmente coincidentes. É necessário distinguir limites formalmente reconhecidos de áreas de influência e analisar as relações históricas que sustentam cada forma de apropriação."
       ],
       "worked": [
-        "Um território indígena relaciona direitos coletivos, usos ambientais e disputas pelo controle dos recursos."
+        "Um território indígena relaciona direitos coletivos, usos ambientais e disputas pelo controle dos recursos.",
+        "Imagine uma área costeira utilizada por comunidades pesqueiras, atividades turísticas e instalações industriais. Cada grupo depende de determinadas condições de acesso à água e à terra, mas suas capacidades de negociar decisões podem ser diferentes. Uma mudança nas regras de circulação pode favorecer um uso e restringir outro. A análise territorial identifica agentes, recursos disputados, normas aplicáveis e escalas de decisão. Um mapa de propriedades mostra parte da organização espacial, mas pode não representar práticas tradicionais de uso ou percursos cotidianos. Em vez de interpretar a disputa como simples diferença de preferências, investigue como decisões institucionais e relações de poder distribuem benefícios e restrições. O território é produzido e transformado por essas relações, e seus limites não precisam coincidir com todas as outras divisões espaciais existentes."
       ],
       "warnings": [
         "Território não é sinônimo exclusivo de país."
@@ -60,10 +68,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Região": {
       "theory": [
-        "Regionalizar significa estabelecer recortes espaciais segundo critérios explícitos, como clima, redes urbanas, economia ou administração. Os limites variam conforme a finalidade do estudo."
+        "Regionalizar significa estabelecer recortes espaciais segundo critérios explícitos, como clima, redes urbanas, economia ou administração. Os limites variam conforme a finalidade do estudo.",
+        "Uma região é construída analiticamente a partir de um critério e uma finalidade. Regiões homogêneas destacam semelhanças selecionadas, enquanto regiões funcionais podem ser delimitadas por fluxos e relações com determinados centros. Divisões administrativas respondem a necessidades de gestão. Nenhuma dessas classificações representa automaticamente todas as características de um espaço. Um limite regional pode atravessar áreas de transição, e a escolha de indicadores altera os resultados da classificação."
       ],
       "worked": [
-        "Um recorte por bacias hidrográficas difere da divisão político-administrativa estadual."
+        "Um recorte por bacias hidrográficas difere da divisão político-administrativa estadual.",
+        "Imagine quatro municípios. Dois possuem clima semelhante, três utilizam o mesmo hospital regional e todos pertencem a uma mesma divisão administrativa. Uma regionalização climática pode reunir apenas os dois primeiros; uma regionalização funcional de saúde pode reunir os três que dependem do hospital; uma divisão administrativa pode abranger os quatro. Não existe contradição necessária entre esses recortes, porque respondem a perguntas diferentes. Se o objetivo for planejar atendimento hospitalar, os fluxos de pacientes são mais relevantes que a semelhança climática. Se o objetivo for estudar disponibilidade de água, bacias e condições atmosféricas podem ser mais adequadas. Antes de comparar mapas regionais, examine o critério, o período e a escala. A regionalização permite organizar a análise, mas não elimina diferenças internas nem estabelece fronteiras naturais para todos os fenômenos."
       ],
       "warnings": [
         "Uma região não precisa ser homogênea em todas as características."
@@ -74,10 +84,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Escala geográfica": {
       "theory": [
-        "A escala de análise define o nível espacial em que um fenômeno é interpretado. Processos locais, regionais, nacionais e globais podem se articular sem apresentar o mesmo padrão."
+        "A escala de análise define o nível espacial em que um fenômeno é interpretado. Processos locais, regionais, nacionais e globais podem se articular sem apresentar o mesmo padrão.",
+        "A escala geográfica organiza o nível de análise de fenômenos, distinguindo processos que se manifestam em bairros, cidades, regiões, países e redes internacionais. Ela não equivale à escala cartográfica, que expressa uma relação entre medidas do mapa e do terreno. Dados agregados podem esconder diferenças internas, enquanto observações locais podem ser insuficientes para explicar estruturas amplas. A seleção da escala deve responder à pergunta investigada e reconhecer conexões entre níveis."
       ],
       "worked": [
-        "Uma seca regional afeta agricultores locais e pode alterar preços em mercados nacionais."
+        "Uma seca regional afeta agricultores locais e pode alterar preços em mercados nacionais.",
+        "Considere dois bairros de uma cidade fictícia. Um dispõe de transporte frequente e outro possui poucas conexões. A média municipal de tempo de deslocamento pode ocultar essa desigualdade. Uma investigação local revela a distribuição das linhas e as dificuldades de cada bairro; uma análise metropolitana examina concentração de empregos e ligações entre municípios; a escala nacional permite considerar políticas de financiamento de infraestrutura. Essas perspectivas são complementares, mas não intercambiáveis. Se uma política nacional amplia recursos para transporte, seu efeito local depende da execução e das características da rede existente. Da mesma maneira, o caso de um bairro não prova que todas as cidades enfrentam o mesmo problema. Uma interpretação multiescalar identifica o mecanismo que conecta decisões amplas a resultados locais, sem assumir que padrões observados em um nível necessariamente se repetem em outro."
       ],
       "warnings": [
         "Não confunda escala de análise com a razão numérica da escala cartográfica."
@@ -88,10 +100,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Geografia física": {
       "theory": [
-        "A geografia física investiga processos da atmosfera, hidrosfera, biosfera e superfície terrestre, considerando suas interações, ritmos e distribuição espacial."
+        "A geografia física investiga processos da atmosfera, hidrosfera, biosfera e superfície terrestre, considerando suas interações, ritmos e distribuição espacial.",
+        "A investigação dos sistemas naturais considera fluxos de energia e matéria, interações entre atmosfera, água, rochas, solos e seres vivos e variações temporais. O relevo influencia a circulação da água; o clima condiciona processos de intemperismo e vegetação; a cobertura do solo modifica infiltração e escoamento. Esses processos não ocorrem isoladamente. A ocupação humana pode alterar suas condições, tornando necessário relacionar mecanismos físicos e usos territoriais sem confundir fenômeno natural com desastre."
       ],
       "worked": [
-        "Chuvas intensas sobre encostas íngremes e solos saturados aumentam a suscetibilidade a movimentos de massa."
+        "Chuvas intensas sobre encostas íngremes e solos saturados aumentam a suscetibilidade a movimentos de massa.",
+        "Imagine uma encosta que recebe uma chuva intensa após vários dias úmidos. A infiltração pode elevar a pressão da água nos poros do solo e reduzir sua resistência, dependendo das características do material. A inclinação e a drenagem influenciam a estabilidade. A remoção de vegetação e cortes inadequados podem aumentar a suscetibilidade, mas o efeito exige avaliação específica. Se existem moradias expostas, a ocorrência de um movimento de massa pode produzir danos sociais. Um estudo deve comparar declividade, geologia, precipitação, cobertura e ocupação, sem concluir que a chuva explica sozinha todos os deslizamentos. O exemplo mostra a interação entre processos físicos, exposição humana e vulnerabilidade. Para planejar medidas preventivas reais, são necessários levantamentos técnicos locais; a análise didática identifica relações gerais."
       ],
       "warnings": [
         "Risco de desastre depende também da exposição e vulnerabilidade humanas."
@@ -102,10 +116,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Geografia humana": {
       "theory": [
-        "A geografia humana examina a organização espacial das sociedades, incluindo população, economia, cultura, política, mobilidade e desigualdade."
+        "A geografia humana examina a organização espacial das sociedades, incluindo população, economia, cultura, política, mobilidade e desigualdade.",
+        "A geografia humana investiga a distribuição e a organização espacial das atividades sociais. O estudo inclui localização de serviços, redes de mobilidade, produção econômica, dinâmicas populacionais e relações políticas. Padrões territoriais refletem condições históricas, investimentos e decisões coletivas, e não apenas escolhas individuais. Indicadores como densidade, renda e tempo de deslocamento ajudam a descrever diferenças, mas precisam ser interpretados em relação à população e ao contexto."
       ],
       "worked": [
-        "A localização de empregos e moradias afeta o tempo de deslocamento de trabalhadores."
+        "A localização de empregos e moradias afeta o tempo de deslocamento de trabalhadores.",
+        "Imagine uma cidade onde grande parte dos empregos está no centro e muitos trabalhadores residem em áreas periféricas. Uma análise pode comparar trajetos, tarifas, frequência de transporte e distribuição dos horários de trabalho. Se os deslocamentos mais longos se concentram em determinadas regiões, isso indica desigualdade espacial de acesso, mas não permite atribuir a mesma experiência a todos os moradores. A construção de uma nova linha pode reduzir tempos em alguns corredores e produzir benefícios menores onde faltam conexões. Para avaliar a mudança, compare dados anteriores e posteriores e considere outros fatores, como alteração da oferta de empregos. O caso demonstra que fenômenos econômicos e sociais possuem expressão territorial e que políticas de localização e mobilidade podem modificar oportunidades de participação na vida urbana."
       ],
       "warnings": [
         "Distribuição populacional não é explicada apenas pelo ambiente físico."
@@ -116,10 +132,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Técnica e espaço": {
       "theory": [
-        "Técnicas e infraestruturas alteram acessibilidade, produtividade e circulação de informações. Sua distribuição depende de investimentos, políticas e condições históricas."
+        "Técnicas e infraestruturas alteram acessibilidade, produtividade e circulação de informações. Sua distribuição depende de investimentos, políticas e condições históricas.",
+        "As técnicas envolvem conhecimentos, instrumentos e formas de organização do trabalho. Redes de transporte, telecomunicações e energia permitem conectar atividades separadas no espaço e modificar custos e tempos de circulação. Entretanto, a presença de infraestrutura não garante acesso universal. Disponibilidade, preço, qualidade e capacidade de utilização podem diferir entre regiões e grupos. O desenvolvimento técnico ocorre de maneira historicamente desigual e pode reorganizar centralidades econômicas."
       ],
       "worked": [
-        "Uma rodovia reduz custos de acesso para certas cidades, mas pode deslocar atividades de antigas rotas."
+        "Uma rodovia reduz custos de acesso para certas cidades, mas pode deslocar atividades de antigas rotas.",
+        "Considere duas comunidades rurais fictícias, uma conectada por estrada pavimentada e outra atendida por via que se torna difícil de percorrer na estação chuvosa. A primeira pode transportar produtos com maior regularidade, enquanto a segunda enfrenta custos e atrasos maiores. A instalação de internet pode melhorar comunicação comercial, mas não elimina dificuldades de transporte físico. Uma política de desenvolvimento precisa identificar quais barreiras cada infraestrutura resolve e quais permanecem. Compare indicadores de tempo de viagem, custo de frete e acesso à comunicação antes e depois de um investimento. Mudanças nos preços de mercado também podem afetar resultados, de modo que a associação observada não prova causalidade exclusiva. O exemplo destaca que técnicas transformam relações espaciais e oportunidades, mas seus benefícios dependem de distribuição, manutenção e condições sociais de acesso."
       ],
       "warnings": [
         "Inovação técnica não elimina automaticamente desigualdades territoriais."
@@ -130,10 +148,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Leitura crítica do espaço": {
       "theory": [
-        "Interpretar o espaço requer confrontar mapas, dados, observações e fontes, distinguindo evidências de explicações causais e reconhecendo desigualdades."
+        "Interpretar o espaço requer confrontar mapas, dados, observações e fontes, distinguindo evidências de explicações causais e reconhecendo desigualdades.",
+        "Uma interpretação crítica utiliza fontes complementares e examina seus limites. Mapas selecionam informações, indicadores dependem de definições e fotografias representam recortes específicos. A ausência de um fenômeno em um mapa pode decorrer da escala, da metodologia ou de lacunas de coleta, e não necessariamente de sua inexistência. Diferencie associação espacial, mecanismo causal e avaliação normativa. Também é importante considerar quem produz os dados e para qual finalidade."
       ],
       "worked": [
-        "Um mapa de enchentes deve ser comparado com drenagem, topografia, uso do solo e distribuição da população."
+        "Um mapa de enchentes deve ser comparado com drenagem, topografia, uso do solo e distribuição da população.",
+        "Imagine um mapa de ocorrências de alagamento que concentra registros em áreas centrais. Uma conclusão precipitada seria afirmar que essas áreas são necessariamente as mais suscetíveis. É possível que regiões centrais possuam maior população circulante ou canais mais acessíveis de registro. Compare o mapa com cotas topográficas, redes de drenagem, impermeabilização e informações de chuva. Observe ainda a frequência de ocorrências por área e os períodos analisados. Se bairros periféricos têm poucos registros, investigue se existem dados ausentes antes de concluir que não há risco. Uma análise robusta também distingue perigo físico, exposição de pessoas e vulnerabilidade das construções. A combinação de fontes permite formular hipóteses mais precisas, orientar novas investigações e reconhecer que representações do espaço não são reproduções completas e neutras da realidade."
       ],
       "warnings": [
         "Não conclua causalidade apenas pela coincidência espacial de dois indicadores."
@@ -146,10 +166,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
   "Geologia e Relevo": {
     "Estrutura interna da Terra": {
       "theory": [
-        "Crosta, manto e núcleo são camadas definidas por composição. A litosfera rígida inclui crosta e manto superior e recobre a astenosfera, capaz de deformação lenta."
+        "Crosta, manto e núcleo são camadas definidas por composição. A litosfera rígida inclui crosta e manto superior e recobre a astenosfera, capaz de deformação lenta.",
+        "A divisão composicional distingue crosta, manto e núcleo, enquanto a divisão mecânica considera propriedades físicas como rigidez e capacidade de deformação. A crosta oceânica e a continental diferem em espessura e composição típicas. O manto é predominantemente sólido, embora possa deformar-se lentamente ao longo de tempos geológicos. A astenosfera apresenta comportamento mecânico relativamente dúctil em parte do manto superior. O núcleo externo é líquido e o interno é sólido sob as condições de pressão e temperatura existentes."
       ],
       "worked": [
-        "Ondas sísmicas mudam velocidade em interfaces internas; ondas S não atravessam o núcleo externo líquido."
+        "Ondas sísmicas mudam velocidade em interfaces internas; ondas S não atravessam o núcleo externo líquido.",
+        "Como não é possível observar diretamente a maior parte do interior terrestre, geofísicos interpretam ondas produzidas por terremotos. Ondas P podem propagar-se por sólidos e líquidos, enquanto ondas S não se propagam por líquidos no modo de cisalhamento considerado. Mudanças na velocidade e nas trajetórias das ondas ajudam a identificar interfaces internas. Imagine estações sísmicas distribuídas em diferentes regiões registrando um evento. A ausência de determinadas ondas em setores previstos e a chegada de outras após refração fornecem pistas sobre a estrutura. Essas observações devem ser comparadas com modelos físicos, não interpretadas isoladamente como fotografia das camadas. O exemplo explica por que evidências indiretas sustentam o conhecimento do interior terrestre e por que a litosfera não deve ser confundida com toda a crosta ou com todo o manto."
       ],
       "warnings": [
         "O manto não é um oceano integralmente líquido."
@@ -160,10 +182,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Placas tectônicas": {
       "theory": [
-        "Placas são segmentos da litosfera que se deslocam em relação umas às outras. Gravidade, convecção do manto e forças associadas às placas participam da dinâmica."
+        "Placas são segmentos da litosfera que se deslocam em relação umas às outras. Gravidade, convecção do manto e forças associadas às placas participam da dinâmica.",
+        "As placas litosféricas podem conter áreas continentais e oceânicas. Seus movimentos relativos formam limites convergentes, divergentes e transformantes, associados a diferentes padrões de deformação, sismicidade e magmatismo. A dinâmica envolve forças gravitacionais, interação com o manto e processos como o afundamento de litosfera oceânica fria. As velocidades são pequenas na escala cotidiana, mas seus efeitos acumulados transformam oceanos e continentes ao longo de milhões de anos."
       ],
       "worked": [
-        "A placa Sul-Americana interage com a placa de Nazca na margem ocidental do continente."
+        "A placa Sul-Americana interage com a placa de Nazca na margem ocidental do continente.",
+        "Imagine duas regiões monitoradas por estações de posicionamento geodésico. Se a distância entre elas aumenta dois centímetros por ano de modo constante, em um milhão de anos a separação acumulada seria de vinte quilômetros. Essa é uma extrapolação didática; velocidades reais podem mudar. Em um limite transformante, o movimento relativo pode ser principalmente lateral, produzindo terremotos sem a mesma criação ou destruição de crosta típica de outras fronteiras. Para interpretar um mapa de placas, compare direção dos vetores de movimento, distribuição dos focos sísmicos e formas do relevo. Um agrupamento de terremotos pode indicar uma zona de deformação, mas nem todo evento ocorre exatamente sobre limites de placas. O conceito explica padrões globais e não permite prever com exatidão o momento de um terremoto individual."
       ],
       "warnings": [
         "Continentes não correspondem necessariamente a placas inteiras."
@@ -174,10 +198,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Limites convergentes": {
       "theory": [
-        "Na convergência, placas se aproximam; pode ocorrer subducção de litosfera oceânica ou colisão continental. Formam-se fossas, arcos vulcânicos ou cadeias montanhosas conforme o contexto."
+        "Na convergência, placas se aproximam; pode ocorrer subducção de litosfera oceânica ou colisão continental. Formam-se fossas, arcos vulcânicos ou cadeias montanhosas conforme o contexto.",
+        "Quando duas placas se aproximam, o resultado depende da natureza da litosfera envolvida. A litosfera oceânica pode mergulhar sob outra placa em uma zona de subducção, produzindo fossas oceânicas, deformação e magmatismo em muitos contextos. Na colisão de massas continentais, a crosta pode sofrer encurtamento, espessamento e formação de grandes cadeias montanhosas. Os processos evoluem ao longo de extensos períodos geológicos e não ocorrem de modo idêntico em todos os limites."
       ],
       "worked": [
-        "A subducção da placa de Nazca sob a Sul-Americana está associada aos Andes."
+        "A subducção da placa de Nazca sob a Sul-Americana está associada aos Andes.",
+        "Em um esquema hipotético de subducção oceânica sob continente, localize a fossa próxima à margem, o plano inclinado de sismos e uma cadeia vulcânica em posição continental. A distribuição dos terremotos pode revelar profundidades crescentes em direção ao interior, compatíveis com o mergulho da placa. A liberação de fluidos pela placa subductada pode favorecer fusão parcial no manto sobrejacente. Compare esse modelo com uma colisão continental, em que o encurtamento e o espessamento crustal desempenham papel central. A presença de montanhas não permite determinar sozinha o tipo de convergência: são necessárias informações sobre sismicidade, rochas e história tectônica. Os Andes exemplificam a associação entre subducção e formação de relevo, sem que toda sua evolução possa ser reduzida a um único mecanismo simples."
       ],
       "warnings": [
         "Nem toda convergência produz o mesmo tipo de vulcanismo."
@@ -188,10 +214,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Limites divergentes": {
       "theory": [
-        "Na divergência, placas se afastam e a ascensão de material do manto pode produzir magmatismo e nova crosta oceânica. Em continentes, o processo pode formar riftes."
+        "Na divergência, placas se afastam e a ascensão de material do manto pode produzir magmatismo e nova crosta oceânica. Em continentes, o processo pode formar riftes.",
+        "Em limites divergentes oceânicos, o afastamento das placas favorece ascensão de material do manto e fusão parcial por descompressão. O magma pode solidificar-se, contribuindo para a formação de nova crosta oceânica. Em continentes, a extensão pode gerar falhas normais, subsidência e vales de rifte; em alguns casos, a evolução prolongada pode resultar na formação de uma nova bacia oceânica. Nem todo rifte continental chega a esse estágio."
       ],
       "worked": [
-        "Na dorsal Mesoatlântica ocorre expansão do assoalho oceânico."
+        "Na dorsal Mesoatlântica ocorre expansão do assoalho oceânico.",
+        "Considere um perfil simplificado atravessando uma dorsal oceânica. A crosta junto ao eixo tende a ser mais jovem, enquanto porções mais distantes geralmente apresentam idades maiores. Faixas de polaridade magnética registradas em rochas oceânicas podem fornecer evidências da expansão do assoalho quando interpretadas com a história do campo magnético. Se uma placa se afasta do eixo a dois centímetros por ano, uma faixa formada há um milhão de anos estaria, em um modelo de velocidade constante, a cerca de vinte quilômetros desse eixo. A taxa de separação total entre duas placas simétricas seria o dobro. O cálculo distingue movimento de uma placa e afastamento relativo. Para reconhecer divergência em mapas, analise idade das rochas, relevo da dorsal e vetores de movimento, sem concluir que toda atividade vulcânica ocorre exclusivamente em limites divergentes."
       ],
       "warnings": [
         "As placas não se afastam em velocidades iguais em todas as regiões."
@@ -202,10 +230,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Terremotos": {
       "theory": [
-        "Terremotos resultam da liberação súbita de energia associada ao deslocamento em falhas. Magnitude expressa tamanho do evento; intensidade descreve efeitos observados em determinado local."
+        "Terremotos resultam da liberação súbita de energia associada ao deslocamento em falhas. Magnitude expressa tamanho do evento; intensidade descreve efeitos observados em determinado local.",
+        "O foco ou hipocentro corresponde à região de início da ruptura, e o epicentro é sua projeção na superfície. Ondas sísmicas transportam energia e são registradas por instrumentos. A magnitude de momento descreve o tamanho físico do evento a partir de parâmetros da fonte; escalas de intensidade classificam efeitos observados em locais específicos. A vulnerabilidade de edificações e a exposição da população influenciam as consequências de um terremoto, independentemente de sua magnitude."
       ],
       "worked": [
-        "Um mesmo evento pode causar intensidades diferentes conforme distância, solo e qualidade das construções."
+        "Um mesmo evento pode causar intensidades diferentes conforme distância, solo e qualidade das construções.",
+        "Imagine duas cidades a distâncias semelhantes da região de ruptura de um mesmo evento. Uma possui construções projetadas para resistir a esforços sísmicos e substrato rochoso; outra possui edificações vulneráveis e sedimentos capazes de amplificar determinadas vibrações. As intensidades observadas podem diferir, embora a magnitude do evento seja única. A comparação deve considerar características do solo, direção da ruptura, profundidade e qualidade das construções. Em mapas de risco, diferencie perigo sísmico, exposição e vulnerabilidade. A redução de danos envolve planejamento, normas construtivas adequadas e preparação da população. Não é possível determinar com precisão o dia e a hora de um futuro terremoto a partir de uma simples sequência de pequenos tremores. O estudo didático explica por que eventos naturais semelhantes podem produzir consequências sociais muito diferentes."
       ],
       "warnings": [
         "Magnitude e intensidade não são sinônimos."
@@ -216,10 +246,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Vulcanismo": {
       "theory": [
-        "Vulcanismo envolve a ascensão e extrusão de magma e gases. Composição, temperatura e teor de voláteis influenciam viscosidade e comportamento eruptivo."
+        "Vulcanismo envolve a ascensão e extrusão de magma e gases. Composição, temperatura e teor de voláteis influenciam viscosidade e comportamento eruptivo.",
+        "O magma é material rochoso parcialmente ou totalmente fundido com componentes dissolvidos e cristais, conforme suas condições. Quando alcança a superfície, a fração fluida emitida pode ser chamada lava. A viscosidade depende de temperatura, composição e proporção de cristais, enquanto gases e condições de ascensão influenciam o comportamento eruptivo. Vulcões podem ocorrer em limites de placas e em contextos intraplaca. A forma do edifício vulcânico resulta da história de deposição e erosão."
       ],
       "worked": [
-        "Lavas basálticas geralmente apresentam menor viscosidade que magmas ricos em sílica, embora o estilo eruptivo dependa de outros fatores."
+        "Lavas basálticas geralmente apresentam menor viscosidade que magmas ricos em sílica, embora o estilo eruptivo dependa de outros fatores.",
+        "Compare duas situações idealizadas. Em uma, lava relativamente fluida se espalha por grandes distâncias, contribuindo para construir um relevo de declives suaves. Em outra, magma mais viscoso e gases retidos podem favorecer atividade explosiva e deposição de materiais fragmentados. Esses padrões não autorizam prever o comportamento de qualquer vulcão apenas pela composição das rochas. O monitoramento considera deformação do terreno, gases, sismicidade e outros indicadores interpretados por especialistas. Para ler um mapa geológico, diferencie áreas de depósitos de lava e de materiais piroclásticos e observe sua relação com o relevo. A exposição de comunidades depende da localização, das vias de circulação e dos perigos específicos. O vulcanismo participa da formação de rochas e paisagens, mas seus efeitos sociais exigem análise de vulnerabilidade e prevenção."
       ],
       "warnings": [
         "Vulcanismo não ocorre apenas em limites de placas."
@@ -230,10 +262,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Rochas ígneas": {
       "theory": [
-        "Rochas ígneas se formam pela solidificação de magma ou lava. Resfriamento lento em profundidade tende a favorecer cristais maiores; resfriamento rápido pode formar textura fina."
+        "Rochas ígneas se formam pela solidificação de magma ou lava. Resfriamento lento em profundidade tende a favorecer cristais maiores; resfriamento rápido pode formar textura fina.",
+        "Rochas ígneas cristalizam a partir de material fundido. A composição mineral depende da composição do magma e das condições de cristalização. A textura reflete aspectos como velocidade de resfriamento, formação de cristais e presença de gases. Rochas intrusivas solidificam abaixo da superfície; extrusivas solidificam na superfície ou em condições próximas dela. Algumas texturas apresentam cristais maiores envolvidos por uma matriz fina, indicando uma história de resfriamento em etapas."
       ],
       "worked": [
-        "Granito é exemplo intrusivo; basalto é frequentemente extrusivo."
+        "Granito é exemplo intrusivo; basalto é frequentemente extrusivo.",
+        "Considere três amostras didáticas. A primeira apresenta cristais visíveis interligados, sugerindo resfriamento relativamente lento; a segunda possui textura fina, compatível com resfriamento mais rápido; a terceira apresenta cavidades que podem ter resultado de bolhas de gás. Essas observações fornecem pistas, mas não identificam todas as rochas sem considerar mineralogia e composição. Granito e basalto ilustram diferenças comuns de composição e textura, embora existam muitas outras rochas ígneas. Em um perfil geológico, uma intrusão que corta camadas anteriores fornece uma relação de idade relativa: a intrusão é posterior às unidades que atravessa, desde que a interpretação estrutural esteja correta. Pratique distinguir textura de composição e registrar evidências observáveis antes de classificar uma amostra. A formação de rochas ígneas integra o ciclo das rochas e conecta processos internos da Terra à evolução do relevo."
       ],
       "warnings": [
         "Textura não depende exclusivamente da composição química."
@@ -244,10 +278,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Rochas sedimentares": {
       "theory": [
-        "Rochas sedimentares podem resultar da deposição e litificação de partículas, precipitação química ou acumulação de materiais biogênicos."
+        "Rochas sedimentares podem resultar da deposição e litificação de partículas, precipitação química ou acumulação de materiais biogênicos.",
+        "Sedimentos podem originar-se do intemperismo e erosão de rochas preexistentes, da atividade biológica ou da precipitação de substâncias dissolvidas. O transporte seleciona partículas conforme tamanho, densidade e energia do meio. Após deposição, compactação e cimentação podem produzir rochas sedimentares detríticas. Outros tipos formam-se por processos químicos ou biogênicos. Estratificação, fósseis e estruturas sedimentares podem preservar informações sobre ambientes anteriores, embora a preservação dependa de condições específicas."
       ],
       "worked": [
-        "Areia depositada e posteriormente compactada e cimentada pode originar arenito."
+        "Areia depositada e posteriormente compactada e cimentada pode originar arenito.",
+        "Imagine um rio que transporta seixos, areia e partículas finas. Quando a velocidade diminui, parte dos materiais mais grossos pode depositar-se, enquanto partículas finas permanecem em suspensão por mais tempo. Em um ambiente de baixa energia, a deposição de lama pode produzir camadas distintas das formadas por correntes mais intensas. Ao analisar uma sucessão sedimentar, observe tamanho dos grãos, arredondamento, composição e estruturas. Uma camada de arenito não demonstra isoladamente que existiu um deserto, pois areia também pode acumular-se em rios, praias e outros ambientes. Compare múltiplos indícios antes de reconstruir o cenário. Em camadas não invertidas, o princípio da superposição ajuda a estabelecer ordem relativa, com unidades inferiores geralmente mais antigas. O exemplo demonstra como rochas sedimentares registram processos da superfície e parte da história ambiental terrestre."
       ],
       "warnings": [
         "Nem toda rocha sedimentar contém fósseis."
@@ -258,10 +294,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Intemperismo e erosão": {
       "theory": [
-        "Intemperismo desagrega ou transforma minerais no local; erosão remove e transporta materiais por água, vento, gelo ou gravidade."
+        "Intemperismo desagrega ou transforma minerais no local; erosão remove e transporta materiais por água, vento, gelo ou gravidade.",
+        "O intemperismo físico fragmenta materiais sem exigir alteração de sua composição química; o químico envolve transformações minerais; organismos podem contribuir para ambos. Temperatura, água, tempo, composição das rochas e relevo influenciam esses processos. A erosão envolve remoção e transporte, enquanto a deposição ocorre quando materiais se acumulam. A formação de solos depende da interação entre alteração das rochas, matéria orgânica e outras condições ambientais. A perda de solo pode superar sua reposição em escalas de tempo humanas."
       ],
       "worked": [
-        "Raízes ampliam fraturas; chuva pode transportar partículas liberadas até um rio."
+        "Raízes ampliam fraturas; chuva pode transportar partículas liberadas até um rio.",
+        "Imagine duas parcelas de terreno com declividade semelhante, uma coberta por vegetação e outra com solo exposto. Durante chuva intensa, a vegetação pode reduzir o impacto das gotas e modificar escoamento, enquanto o solo exposto pode apresentar maior transporte de partículas em determinadas condições. Para testar essa hipótese, compare volume de água escoada e massa de sedimentos, mantendo características de solo e precipitação semelhantes. Se as parcelas apresentam compactação diferente, essa condição também pode influenciar o resultado. O material removido pode acumular-se a jusante, reduzindo profundidade de canais ou reservatórios. A análise diferencia alteração local do material, remoção e deposição, evitando chamar todos esses processos de intemperismo. Medidas de conservação do solo devem considerar características locais e o uso da área."
       ],
       "warnings": [
         "Intemperismo não é o mesmo que transporte de sedimentos."
@@ -272,10 +310,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Formas de relevo": {
       "theory": [
-        "Planaltos, planícies e depressões são categorias geomorfológicas relacionadas à evolução da superfície e aos processos predominantes, não apenas à altitude."
+        "Planaltos, planícies e depressões são categorias geomorfológicas relacionadas à evolução da superfície e aos processos predominantes, não apenas à altitude.",
+        "A geomorfologia investiga as formas da superfície e os processos responsáveis por sua evolução. Planícies são áreas em que processos deposicionais frequentemente predominam; planaltos apresentam, em classificações geomorfológicas usuais, predomínio relativo de processos erosivos; depressões correspondem a áreas rebaixadas em relação aos terrenos vizinhos ou, em determinados casos, ao nível do mar. Altitude absoluta e declividade são importantes, mas não bastam para identificar a categoria."
       ],
       "worked": [
-        "Uma planície fluvial tende a acumular sedimentos; um planalto pode apresentar dissecação erosiva."
+        "Uma planície fluvial tende a acumular sedimentos; um planalto pode apresentar dissecação erosiva.",
+        "Considere um perfil topográfico fictício com uma área elevada de 800 metros, um vale a 400 metros e uma superfície próxima ao rio a 450 metros. A área elevada pode integrar um planalto, mas essa classificação exige investigar evolução e processos atuantes. A superfície fluvial pode ser uma planície se houver predomínio de sedimentação, mesmo estando a centenas de metros acima do nível do mar. O vale pode ser uma depressão relativa se apresentar posição rebaixada em relação às áreas vizinhas. Compare curvas de nível, rede de drenagem, depósitos e tipos de rocha antes de classificar as formas. Curvas muito próximas geralmente indicam maior declividade na escala representada, enquanto curvas espaçadas indicam declives menores. O exemplo evita confundir planície com altitude necessariamente baixa e mostra como relevo, materiais e dinâmica superficial se relacionam."
       ],
       "warnings": [
         "Planaltos não precisam ter superfícies perfeitamente planas."
