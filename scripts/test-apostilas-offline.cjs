@@ -14,7 +14,7 @@ require.extensions[".ts"]=(mod,filename)=>{
  mod._compile(js,filename);
 };
 
-const {createOfflineBooklet}=require("../app/booklet-offline.ts");
+const {createOfflineBooklet,combineOfflineBooklets}=require("../app/booklet-offline.ts");
 const {downloadStudyPdf}=require("../app/lib/lesson-pdf.ts");
 function result(subject,topic,limit,format="teoria",options={}){
  return createOfflineBooklet({subject,topic,limit,format,lessons:[],...options});
@@ -224,6 +224,55 @@ async function main(){
    assert.equal(tested.document.sections.filter(s=>s.kind==="answer").length,format==="com-atividades"?limit:0);
   }
  }
+
+ // Real multi-topic selection, including global sequence, complete index and final answer key.
+ for(const [subject,topics,limit] of [
+  ["Geografia",["Cartografia","Clima","Biomas e Vegetação"],10],
+  ["Inglês",["Vocabulário","Conversação","Gramática"],20],
+  ["ENEM e Vestibulares",["Matemática ENEM","Redação ENEM","Ciências da Natureza"],20]
+ ])for(const format of ["teoria","com-atividades"]){
+  const parts=topics.map(topic=>{
+   const lessons=getLessons(subject,topic).map(l=>({...l,body:l.explain}));
+   return {name:topic,lessons,result:createOfflineBooklet({subject,topic,limit,lessons,format,sourceSubject:subject,sourceTopic:topic})};
+  });
+  const merged=combineOfflineBooklets(subject,parts);
+  assert.ok(merged.document,subject+": "+merged.reason+" "+merged.missing.join(", "));
+  const total=topics.length*limit;
+  assert.equal(merged.requested,total);
+  assert.equal(merged.reviewed,total);
+  const sections=merged.document.sections;
+  const headings=sections.filter(s=>s.kind==="chapter"&&/^\d{2,}\s{2}/.test(s.heading));
+  const expected=parts.flatMap(p=>p.lessons.slice(0,limit));
+  assert.deepEqual(headings.map(s=>s.heading),expected.map((l,i)=>String(i+1).padStart(2,"0")+"  "+l.title));
+  const indexes=sections.filter(s=>s.kind==="summary");
+  assert.equal(indexes.length,1);
+  assert.equal(indexes[0].paragraphs.length,total);
+  const questions=sections.filter(s=>s.kind==="question"),answers=sections.filter(s=>s.kind==="answer");
+  assert.equal(questions.length,format==="com-atividades"?total:0);
+  assert.equal(answers.length,questions.length);
+  if(questions.length){
+   assert.ok(sections.indexOf(questions.at(-1))<sections.indexOf(answers[0]),"Gabarito aparece antes do fim das questões");
+   assert.equal(new Set(questions.map(q=>q.heading)).size,total);
+   assert.deepEqual(questions.map(q=>q.heading),answers.map(a=>a.heading));
+   questions.forEach((q,i)=>{
+    assert.equal(q.paragraphs[0],expected[i].question);
+    assert.ok(answers[i].paragraphs.includes("Resposta: "+String.fromCharCode(65+expected[i].correct)+") "+expected[i].options[expected[i].correct]));
+   });
+  }
+  const blocked=combineOfflineBooklets(subject,[...parts,{name:"Tema indisponível",result:{document:null,requested:5,reviewed:0,missing:["Capítulo ausente"],reason:"Sem acervo"}}]);
+  assert.equal(blocked.document,null);
+  assert.ok(blocked.missing.some(m=>m.includes("Tema indisponível")));
+ }
+ // The legacy no-catalog route still exists, but a supplied catalog must never be silently replaced.
+ const mechanicsLessons=getLessons("Física","Mecânica").map(l=>({...l,body:l.explain}));
+ assert.equal(mechanicsLessons.length,20);
+ const actualMechanics=createOfflineBooklet({subject:"Física",topic:"Mecânica",limit:20,lessons:mechanicsLessons,format:"teoria",sourceSubject:"Física",sourceTopic:"Mecânica"});
+ if(actualMechanics.document){
+  const actualTitles=actualMechanics.document.sections.filter(s=>s.kind==="chapter"&&/^\d{2}\s{2}/.test(s.heading)).map(s=>s.heading.replace(/^\d{2}\s{2}/,""));
+  assert.deepEqual(actualTitles,mechanicsLessons.map(l=>l.title));
+ }else assert.ok(actualMechanics.missing.length>0,"Catálogo de Mecânica bloqueado sem diagnóstico");
+ const fakeMechanics=createOfflineBooklet({subject:"Física",topic:"Mecânica",limit:5,lessons:[{title:"Tema sem cobertura",body:"Curto",question:"Qual é a resposta correta?",options:["A","B","C"],correct:0}],format:"teoria"});
+ assert.equal(fakeMechanics.document,null,"Mecânica não pode substituir uma fonte incompleta por capítulos de outra origem.");
  await validatePdf();
  await validateMechanicsPdf();
  console.log("TODOS OS TESTES DE APOSTILAS OFFLINE PASSARAM");
