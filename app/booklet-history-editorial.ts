@@ -1846,5 +1846,823 @@ export const historyEditorial: Record<string, Record<string, DeepChapter>> = {
         "A proteção do patrimônio deve considerar diversidade cultural e participação das comunidades."
       ]
     }
+  },
+  "História antiga": {
+    "Civilizações fluviais": {
+      "theory": [
+        "As primeiras sociedades estatais desenvolveram-se em diferentes ambientes fluviais, como os vales do Nilo, Tigre e Eufrates, Indo e Huang He. Rios favoreceram agricultura e circulação, mas instituições resultaram também de escolhas políticas, trabalho e relações sociais."
+      ],
+      "worked": [
+        "No Egito, cheias do Nilo influenciaram calendário agrícola; na Mesopotâmia, canais contribuíram para gestão da água em condições ambientais distintas."
+      ],
+      "warnings": [
+        "Não trate os rios como causa suficiente ou universal da formação de Estados."
+      ],
+      "check": [
+        "Compare condições ambientais e instituições de cada sociedade, evitando determinismo geográfico."
+      ]
+    },
+    "Grécia antiga": {
+      "theory": [
+        "O mundo grego antigo compreendia comunidades politicamente diversas conectadas por língua, práticas religiosas e redes comerciais. Pólis, colonização mediterrânea, conflitos e intercâmbios marcaram sua trajetória."
+      ],
+      "worked": [
+        "Atenas desenvolveu instituições democráticas restritas a cidadãos, enquanto Esparta organizou instituições distintas relacionadas ao domínio sobre populações dependentes."
+      ],
+      "warnings": [
+        "Grécia antiga não era um Estado nacional unificado."
+      ],
+      "check": [
+        "A pólis constituía uma comunidade política com território e instituições próprias."
+      ]
+    },
+    "Roma antiga": {
+      "theory": [
+        "Roma passou por fases convencionalmente denominadas monarquia, república e império. Expansão territorial, cidadania, escravização e disputas sociais transformaram suas instituições ao longo de séculos."
+      ],
+      "worked": [
+        "A expansão republicana no Mediterrâneo ampliou recursos e poder, mas também intensificou conflitos políticos. Augusto estabeleceu o Principado a partir de 27 a.C."
+      ],
+      "warnings": [
+        "O Império Romano não começou com as primeiras conquistas territoriais de Roma: a expansão já ocorria na República."
+      ],
+      "check": [
+        "A cidadania romana foi ampliada progressivamente e não significava igualdade social completa."
+      ]
+    },
+    "Legados da Antiguidade": {
+      "theory": [
+        "Legados antigos incluem tradições jurídicas, técnicas, filosóficas, linguísticas e políticas, transmitidas e reinterpretadas por sociedades posteriores. A transmissão ocorreu por redes diversas, e não por continuidade linear."
+      ],
+      "worked": [
+        "Textos jurídicos romanos foram compilados sob Justiniano e posteriormente estudados em contextos europeus medievais e modernos, com adaptações."
+      ],
+      "warnings": [
+        "Não confunda instituições antigas com suas versões modernas ou atribua toda inovação a uma única civilização."
+      ],
+      "check": [
+        "A transmissão de conhecimentos também envolveu estudiosos de sociedades islâmicas e outras tradições."
+      ]
+    },
+    "Revolução Neolítica": {
+      "theory": [
+        "A domesticação de plantas e animais modificou relações entre pessoas, paisagens e recursos. O processo ocorreu independentemente em diferentes regiões e foi gradual, com consequências demográficas, alimentares e sociais variadas."
+      ],
+      "worked": [
+        "O cultivo de cereais em partes do sudoeste asiático e a domesticação de espécies nas Américas mostram centros e trajetórias distintos de produção alimentar."
+      ],
+      "warnings": [
+        "Agricultura não melhorou necessariamente a nutrição ou reduziu trabalho em todos os contextos."
+      ],
+      "check": [
+        "Excedentes podem favorecer armazenamento e especialização, sem determinar sozinhos hierarquias políticas."
+      ]
+    },
+    "Primeiras cidades": {
+      "theory": [
+        "Urbanização antiga envolveu concentração populacional, especialização do trabalho, infraestrutura e organização de trocas e instituições em diferentes combinações. Cidades surgiram por processos regionais variados."
+      ],
+      "worked": [
+        "Uruk, na Mesopotâmia, exemplifica crescimento urbano associado a administração, produção e redes de circulação, sem representar modelo obrigatório para todas as primeiras cidades."
+      ],
+      "warnings": [
+        "Um assentamento grande não é necessariamente cidade segundo todos os critérios arqueológicos."
+      ],
+      "check": [
+        "Urbanização e formação estatal podem relacionar-se, mas não são conceitos idênticos."
+      ]
+    },
+    "Mesopotâmia": {
+      "theory": [
+        "Mesopotâmia designa região associada aos rios Tigre e Eufrates e abrigou diferentes sociedades, como sumérios, acádios, babilônios e assírios. Cidades, agricultura, escrita, instituições palacianas e religiosas integraram sua história."
+      ],
+      "worked": [
+        "Ur e Uruk constituíram centros urbanos importantes; o poder político alternou entre cidades-Estado e formações territoriais mais amplas."
+      ],
+      "warnings": [
+        "Mesopotâmia não era um único povo ou império permanente."
+      ],
+      "check": [
+        "O termo Mesopotâmia refere-se a uma região histórica, não a uma etnia única."
+      ]
+    },
+    "Escrita cuneiforme": {
+      "theory": [
+        "A escrita cuneiforme desenvolveu-se na Mesopotâmia a partir de sistemas antigos de registro e utilizou sinais frequentemente impressos em argila. Foi adaptada a diferentes línguas e empregada em registros administrativos, jurídicos e literários."
+      ],
+      "worked": [
+        "Tabuletas com inventários documentam gestão de bens; textos literários, como versões da epopeia de Gilgamesh, demonstram usos além da contabilidade."
+      ],
+      "warnings": [
+        "Cuneiforme é sistema de escrita, não uma língua única."
+      ],
+      "check": [
+        "A argila preservada permite estudar práticas administrativas e culturais antigas."
+      ]
+    },
+    "Código de Hamurábi": {
+      "theory": [
+        "A coleção de leis associada ao rei babilônico Hamurábi, no século XVIII a.C., reúne disposições sobre propriedade, família, trabalho, danos e outros assuntos, expressando hierarquias e concepções de justiça do período."
+      ],
+      "worked": [
+        "Penalidades por determinados danos variavam conforme a posição social das partes, evidenciando tratamento jurídico desigual."
+      ],
+      "warnings": [
+        "Não o apresente como primeiro conjunto de leis da história nem como código moderno aplicado uniformemente."
+      ],
+      "check": [
+        "A estela constitui fonte para estudar ideologia real e relações sociais."
+      ]
+    },
+    "Egito e o Nilo": {
+      "theory": [
+        "Sociedades do Egito antigo organizaram atividades agrícolas, administrativas e religiosas em interação com o Nilo e outras regiões. A formação de poderes faraônicos e suas transformações atravessaram longos períodos de unidade, fragmentação e intercâmbio."
+      ],
+      "worked": [
+        "A agricultura irrigada e os ciclos do rio relacionaram-se a tributos e organização do trabalho. Construções monumentais evidenciam mobilização de recursos e conhecimentos especializados."
+      ],
+      "warnings": [
+        "O Nilo foi importante, mas não explica sozinho instituições e relações sociais egípcias."
+      ],
+      "check": [
+        "O Egito antigo integra a história africana e manteve conexões com regiões vizinhas."
+      ]
+    },
+    "Poder dos faraós": {
+      "theory": [
+        "A realeza faraônica articulava autoridade política, administração, religião e concepções de ordem cósmica. O alcance efetivo do poder variava com dinastias, instituições e condições regionais."
+      ],
+      "worked": [
+        "Templos e administrações locais mobilizavam recursos e trabalho; períodos de fragmentação demonstram que o controle central podia enfraquecer."
+      ],
+      "warnings": [
+        "Não suponha que todos os faraós detiveram poder absoluto e idêntico em toda a história egípcia."
+      ],
+      "check": [
+        "A ideia de maat relacionava ordem, justiça e legitimidade na sociedade egípcia antiga."
+      ]
+    },
+    "Religião egípcia": {
+      "theory": [
+        "Religiões egípcias antigas incluíam cultos a numerosas divindades, práticas funerárias, templos e concepções de continuidade após a morte. Crenças e ritos transformaram-se ao longo de milênios."
+      ],
+      "worked": [
+        "Textos funerários e práticas de mumificação revelam concepções sobre preservação, identidade e destino após a morte; acesso a rituais variou socialmente."
+      ],
+      "warnings": [
+        "Não descreva a religião egípcia como sistema uniforme e imutável."
+      ],
+      "check": [
+        "Os cultos locais e a religião de Estado podiam coexistir e interagir."
+      ]
+    },
+    "Fenícios e comércio": {
+      "theory": [
+        "Cidades fenícias como Tiro, Sídon e Biblos integraram redes marítimas mediterrâneas, conectando produção, comércio e assentamentos. Sua organização política foi predominantemente urbana e regionalmente diversificada."
+      ],
+      "worked": [
+        "Cartago, tradicionalmente associada à fundação por colonos de Tiro, tornou-se um centro próprio de poder e comércio no Mediterrâneo ocidental."
+      ],
+      "warnings": [
+        "Os fenícios não formaram necessariamente um império unificado sob autoridade única."
+      ],
+      "check": [
+        "Redes marítimas favoreceram circulação de mercadorias e técnicas."
+      ]
+    },
+    "Alfabeto fenício": {
+      "theory": [
+        "O sistema alfabético fenício empregava sinais predominantemente consonantais e foi difundido por redes de circulação mediterrâneas. Sua adaptação por outras sociedades contribuiu para tradições alfabéticas posteriores."
+      ],
+      "worked": [
+        "Gregos adaptaram sinais fenícios e empregaram alguns para representar vogais, transformando o sistema conforme necessidades linguísticas."
+      ],
+      "warnings": [
+        "Não confunda o alfabeto fenício com a invenção da escrita em geral."
+      ],
+      "check": [
+        "Sistemas de escrita são apropriados e modificados em diferentes contextos."
+      ]
+    },
+    "Pérsia aquemênida": {
+      "theory": [
+        "O Império Aquemênida, consolidado por Ciro II e sucessores a partir do século VI a.C., integrou territórios extensos por administrações provinciais, tributos e redes de comunicação. Práticas locais coexistiam com autoridade imperial."
+      ],
+      "worked": [
+        "Satrapias organizavam a administração regional; estradas e mensageiros favoreciam comunicação entre centros imperiais."
+      ],
+      "warnings": [
+        "A diversidade administrativa não significava ausência de coerção ou conflitos."
+      ],
+      "check": [
+        "Dario I promoveu reorganizações administrativas e fiscais do império."
+      ]
+    },
+    "Pólis gregas": {
+      "theory": [
+        "Pólis era comunidade política composta por núcleo urbano e território associado, com instituições e formas de cidadania próprias. Sua autonomia coexistia com alianças, conflitos e conexões culturais."
+      ],
+      "worked": [
+        "Atenas, Corinto e Esparta constituíram pólis distintas, com diferentes relações econômicas e políticas."
+      ],
+      "warnings": [
+        "Não traduza pólis simplesmente como cidade sem considerar sua comunidade política."
+      ],
+      "check": [
+        "A cidadania na pólis dependia de critérios históricos e frequentemente excludentes."
+      ]
+    },
+    "Democracia ateniense": {
+      "theory": [
+        "A democracia ateniense clássica baseava-se em participação direta de cidadãos em instituições como assembleia, conselhos e tribunais. Cidadania política excluía mulheres, pessoas escravizadas e estrangeiros residentes, entre outros grupos."
+      ],
+      "worked": [
+        "A assembleia deliberava sobre questões públicas e muitos cargos eram preenchidos por sorteio, enquanto certas funções, como a de estratego, eram eletivas."
+      ],
+      "warnings": [
+        "Democracia direta ateniense não era democracia universal representativa moderna."
+      ],
+      "check": [
+        "A participação política deve ser analisada junto às exclusões que sustentavam a cidadania."
+      ]
+    },
+    "Esparta": {
+      "theory": [
+        "Esparta organizou instituições políticas e sociais próprias, com dois reis, conselho de anciãos, éforos e assembleia de cidadãos. A exploração de populações hilotas sustentava parte importante da estrutura econômica e social."
+      ],
+      "worked": [
+        "A educação coletiva dos cidadãos masculinos, conhecida como agogê, relacionava-se a objetivos de disciplina e integração cívico-militar."
+      ],
+      "warnings": [
+        "Não descreva todos os habitantes de Esparta como guerreiros com direitos iguais."
+      ],
+      "check": [
+        "Hilotas constituíam população submetida a relações coercivas."
+      ]
+    },
+    "Alexandre e o helenismo": {
+      "theory": [
+        "Alexandre da Macedônia expandiu seu domínio pelo antigo Império Persa e outras regiões no século IV a.C. Após sua morte, reinos sucessores articularam tradições gregas, macedônicas e locais em processos culturais e políticos diversos."
+      ],
+      "worked": [
+        "Alexandria no Egito tornou-se importante centro intelectual e comercial durante o período helenístico, conectado a redes mediterrâneas e regionais."
+      ],
+      "warnings": [
+        "Helenismo não foi simples substituição das culturas locais pela grega."
+      ],
+      "check": [
+        "Os reinos sucessores de Alexandre possuíam instituições e dinastias distintas."
+      ]
+    },
+    "Roma: República e Império": {
+      "theory": [
+        "A República romana articulava magistraturas, Senado e assembleias, com disputas de poder e desigualdades sociais. Crises republicanas e guerras civis antecederam a concentração de autoridade no Principado de Augusto."
+      ],
+      "worked": [
+        "A transição para o Principado preservou formalmente instituições republicanas, mas reorganizou o poder em torno do imperador."
+      ],
+      "warnings": [
+        "República romana não corresponde a uma democracia representativa contemporânea."
+      ],
+      "check": [
+        "A mudança de regime deve ser relacionada à expansão, aos conflitos internos e às transformações militares e sociais."
+      ]
+    }
+  },
+  "História do Brasil": {
+    "Povos originários": {
+      "theory": [
+        "Antes da colonização portuguesa, o território hoje brasileiro era habitado por sociedades indígenas com línguas, cosmologias, técnicas e organizações políticas variadas. Agricultura, pesca, caça, coleta e manejo florestal assumiam formas distintas segundo o ambiente e as tradições locais."
+      ],
+      "worked": [
+        "Vestígios de terras pretas amazônicas e estruturas de assentamento revelam intervenções humanas duradouras na paisagem, contrariando a ideia de uma floresta historicamente intocada."
+      ],
+      "warnings": [
+        "Não trate os povos indígenas como uma cultura única, nem como populações sem história."
+      ],
+      "check": [
+        "A diversidade linguística e territorial é fundamental para compreender as sociedades indígenas."
+      ]
+    },
+    "Colonização portuguesa": {
+      "theory": [
+        "A colonização portuguesa na América envolveu ocupação territorial, exploração econômica, administração imperial, missões religiosas e relações coercivas e negociadas com povos indígenas e africanos. A organização colonial variou por região e período."
+      ],
+      "worked": [
+        "Engenhos açucareiros, mineração e atividades de abastecimento conectaram a colônia a mercados atlânticos e a redes internas de circulação."
+      ],
+      "warnings": [
+        "Não reduza a economia colonial exclusivamente à exportação de açúcar ou ao controle direto da Coroa."
+      ],
+      "check": [
+        "A colonização envolveu resistência, negociação e transformação das sociedades locais."
+      ]
+    },
+    "Independência": {
+      "theory": [
+        "A Independência resultou de conflitos sobre autoridade e autonomia após a transferência da corte portuguesa em 1808 e a Revolução Liberal do Porto de 1820. A ruptura política de 1822 estabeleceu uma monarquia independente, consolidada por disputas e negociações em diferentes províncias."
+      ],
+      "worked": [
+        "A resistência e os conflitos na Bahia, cuja independência local se consolidou em 1823, demonstram que a formação do novo Estado não se resumiu ao episódio do Ipiranga."
+      ],
+      "warnings": [
+        "A independência não aboliu a escravidão nem instituiu cidadania universal."
+      ],
+      "check": [
+        "Ruptura política e permanência das hierarquias sociais coexistiram em 1822."
+      ]
+    },
+    "Abolição e República": {
+      "theory": [
+        "A abolição legal da escravidão em 1888 e a proclamação da República em 1889 foram processos distintos, relacionados a transformações sociais e disputas políticas do fim do Império. Nenhum dos eventos eliminou automaticamente hierarquias raciais ou econômicas."
+      ],
+      "worked": [
+        "A Lei Áurea encerrou juridicamente a escravidão sem instituir uma política abrangente de reparação e inclusão. A mudança republicana alterou o regime político, mantendo exclusões importantes."
+      ],
+      "warnings": [
+        "Não trate a República como consequência automática ou exclusiva da abolição."
+      ],
+      "check": [
+        "Distinguir emancipação jurídica, cidadania política e igualdade material é indispensável."
+      ]
+    },
+    "Povos indígenas antes de 1500": {
+      "theory": [
+        "Antes da colonização portuguesa, o território hoje brasileiro era habitado por sociedades indígenas com línguas, cosmologias, técnicas e organizações políticas variadas. Agricultura, pesca, caça, coleta e manejo florestal assumiam formas distintas segundo o ambiente e as tradições locais."
+      ],
+      "worked": [
+        "Vestígios de terras pretas amazônicas e estruturas de assentamento revelam intervenções humanas duradouras na paisagem, contrariando a ideia de uma floresta historicamente intocada."
+      ],
+      "warnings": [
+        "Não trate os povos indígenas como uma cultura única, nem como populações sem história."
+      ],
+      "check": [
+        "A diversidade linguística e territorial é fundamental para compreender as sociedades indígenas."
+      ]
+    },
+    "Chegada portuguesa": {
+      "theory": [
+        "A expedição de Pedro Álvares Cabral chegou à costa em abril de 1500, no contexto das navegações portuguesas e da disputa europeia por rotas comerciais. O contato inicial abriu relações desiguais de intercâmbio, apropriação territorial e violência que se ampliaram com a colonização."
+      ],
+      "worked": [
+        "A carta de Pero Vaz de Caminha registra uma perspectiva portuguesa sobre o encontro. Sua análise exige considerar a finalidade do documento e a ausência de relatos indígenas equivalentes naquela fonte."
+      ],
+      "warnings": [
+        "Chegada portuguesa não significa descoberta de território desabitado ou início da história local."
+      ],
+      "check": [
+        "O contato de 1500 deve ser situado na expansão marítima e nas histórias indígenas preexistentes."
+      ]
+    },
+    "Pau-brasil e escambo": {
+      "theory": [
+        "A exploração do pau-brasil, valorizado por sua madeira e corante, integrou os primeiros circuitos comerciais portugueses no litoral. Feitorias e trocas com grupos indígenas precederam e coexistiram com formas mais intensas de ocupação e coerção."
+      ],
+      "worked": [
+        "O escambo podia envolver madeira obtida por trabalhadores indígenas em troca de objetos europeus; alianças e disputas locais influenciavam a relação comercial."
+      ],
+      "warnings": [
+        "Não confunda exploração inicial de recursos com ocupação agrícola uniforme de todo o território."
+      ],
+      "check": [
+        "A extração do pau-brasil integrou redes mercantis atlânticas."
+      ]
+    },
+    "Capitanias hereditárias": {
+      "theory": [
+        "A Coroa portuguesa instituiu capitanias hereditárias na década de 1530, concedendo extensas faixas territoriais a donatários, com direitos e deveres definidos por instrumentos jurídicos. Buscava incentivar ocupação, defesa e exploração sem assumir integralmente seus custos."
+      ],
+      "worked": [
+        "Pernambuco e São Vicente obtiveram resultados econômicos importantes em fases iniciais, enquanto outras capitanias enfrentaram problemas de recursos, conflitos e administração."
+      ],
+      "warnings": [
+        "Donatários não eram proprietários soberanos independentes da Coroa; seus poderes eram delimitados."
+      ],
+      "check": [
+        "As capitanias combinaram delegação administrativa e interesses econômicos coloniais."
+      ]
+    },
+    "Governo-geral": {
+      "theory": [
+        "Criado em 1548 e instalado em Salvador em 1549 com Tomé de Sousa, o governo-geral buscou ampliar coordenação administrativa, defesa e fiscalização colonial. Coexistiu com capitanias e instituições locais."
+      ],
+      "worked": [
+        "A criação de Salvador como centro administrativo favoreceu articulação entre autoridades régias, interesses econômicos e instituições religiosas, sem eliminar disputas locais."
+      ],
+      "warnings": [
+        "O governo-geral não extinguiu imediatamente as capitanias hereditárias."
+      ],
+      "check": [
+        "A medida reforçou a presença administrativa da Coroa portuguesa."
+      ]
+    },
+    "Economia açucareira": {
+      "theory": [
+        "A produção açucareira colonial articulou cultivo de cana, engenhos, terras, crédito e comércio atlântico. Expandiu-se especialmente em áreas litorâneas do Nordeste, apoiada em trabalho coercivo indígena e, crescentemente, africano escravizado."
+      ],
+      "worked": [
+        "O engenho compreendia instalações de processamento e relações de produção que incluíam lavradores, senhores, trabalhadores livres e escravizados. O açúcar circulava por redes comerciais internacionais."
+      ],
+      "warnings": [
+        "A economia colonial não se limitava ao açúcar; produção de alimentos, pecuária e comércio interno também eram relevantes."
+      ],
+      "check": [
+        "A análise deve relacionar produção, escravização, propriedade e mercados atlânticos."
+      ]
+    },
+    "Escravização africana": {
+      "theory": [
+        "A escravização de africanos e seus descendentes sustentou atividades econômicas coloniais por meio de coerção, violência e restrição de direitos. O tráfico atlântico conectou regiões africanas e americanas, e pessoas escravizadas desenvolveram formas variadas de resistência e organização comunitária."
+      ],
+      "worked": [
+        "Quilombos, negociações cotidianas, ações judiciais, preservação de vínculos familiares e práticas culturais demonstram agência histórica em condições de opressão."
+      ],
+      "warnings": [
+        "Evite descrever pessoas escravizadas exclusivamente como mão de obra ou negar sua capacidade de ação."
+      ],
+      "check": [
+        "A escravidão constituiu uma instituição econômica, jurídica e social, não apenas uma relação laboral."
+      ]
+    },
+    "Quilombos e resistência": {
+      "theory": [
+        "Quilombos constituíram comunidades e redes de resistência à escravidão, com formas diversas de organização, produção e relações com espaços vizinhos. Resistência também envolveu fugas, negociações, ações judiciais e práticas cotidianas."
+      ],
+      "worked": [
+        "Palmares, na região da atual Serra da Barriga, reuniu diferentes mocambos e resistiu por décadas a expedições repressivas coloniais."
+      ],
+      "warnings": [
+        "Não reduza quilombos a esconderijos temporários nem suponha uma organização única para todos."
+      ],
+      "check": [
+        "Quilombos expressam agência e construção de autonomia diante da escravização."
+      ]
+    },
+    "Mineração no século XVIII": {
+      "theory": [
+        "A descoberta e exploração de ouro em escala significativa no final do século XVII e no século XVIII transformaram a ocupação do interior, a fiscalidade régia e os circuitos comerciais. O trabalho escravizado permaneceu central, embora existissem ocupações livres diversas."
+      ],
+      "worked": [
+        "Vilas mineradoras estimularam mercados de alimentos, animais de transporte, serviços e manufaturas. A Coroa instituiu mecanismos de arrecadação como o quinto."
+      ],
+      "warnings": [
+        "A mineração não eliminou a agricultura, a escravidão ou a concentração de riqueza."
+      ],
+      "check": [
+        "A urbanização mineradora ampliou conexões econômicas entre diferentes regiões coloniais."
+      ]
+    },
+    "Inconfidência Mineira": {
+      "theory": [
+        "A Inconfidência Mineira de 1789 foi uma conspiração contra o domínio português associada a tensões fiscais, interesses de setores locais e circulação de ideias de autonomia e república. Seus participantes apresentavam projetos e interesses diferentes."
+      ],
+      "worked": [
+        "A investigação e repressão do movimento resultaram em condenações; Tiradentes foi executado em 1792. Sua imagem foi posteriormente reelaborada como símbolo republicano."
+      ],
+      "warnings": [
+        "O movimento não defendia de forma consensual a abolição da escravidão nem chegou a instaurar um governo."
+      ],
+      "check": [
+        "É necessário distinguir a conspiração de 1789 de suas representações políticas posteriores."
+      ]
+    },
+    "Chegada da corte em 1808": {
+      "theory": [
+        "A transferência da corte portuguesa para o Rio de Janeiro em 1808 ocorreu no contexto das guerras napoleônicas e da pressão francesa sobre Portugal. A presença da monarquia transformou instituições administrativas, comerciais e culturais no Brasil."
+      ],
+      "worked": [
+        "A abertura dos portos às nações amigas alterou o antigo regime de exclusividade comercial. Novas instituições e mudanças urbanas reforçaram a centralidade do Rio de Janeiro."
+      ],
+      "warnings": [
+        "A transferência não significou independência imediata nem igualdade econômica entre grupos sociais."
+      ],
+      "check": [
+        "Em 1815, o Brasil foi elevado à condição de reino no Reino Unido de Portugal, Brasil e Algarves."
+      ]
+    },
+    "Independência de 1822": {
+      "theory": [
+        "A Independência resultou de conflitos sobre autoridade e autonomia após a transferência da corte portuguesa em 1808 e a Revolução Liberal do Porto de 1820. A ruptura política de 1822 estabeleceu uma monarquia independente, consolidada por disputas e negociações em diferentes províncias."
+      ],
+      "worked": [
+        "A resistência e os conflitos na Bahia, cuja independência local se consolidou em 1823, demonstram que a formação do novo Estado não se resumiu ao episódio do Ipiranga."
+      ],
+      "warnings": [
+        "A independência não aboliu a escravidão nem instituiu cidadania universal."
+      ],
+      "check": [
+        "Ruptura política e permanência das hierarquias sociais coexistiram em 1822."
+      ]
+    },
+    "Segundo Reinado": {
+      "theory": [
+        "O Segundo Reinado (1840–1889) combinou estabilidade relativa das instituições imperiais, expansão cafeeira, escravidão, conflitos internacionais e mudanças sociais. Partidos e gabinetes operavam sob influência das competências imperiais."
+      ],
+      "worked": [
+        "O sistema parlamentar brasileiro do período possuía características próprias: o imperador podia intervir na escolha de gabinetes e na dissolução da Câmara, dentro da estrutura constitucional."
+      ],
+      "warnings": [
+        "Estabilidade institucional não significou ausência de violência, exclusão política ou conflitos."
+      ],
+      "check": [
+        "O período terminou com a deposição da monarquia em 1889."
+      ]
+    },
+    "Abolição da escravidão": {
+      "theory": [
+        "A Lei n.º 3.353, de 13 de maio de 1888, declarou extinta a escravidão no Brasil. Foi resultado de prolongados conflitos e mobilizações, mas não estabeleceu políticas abrangentes de reparação, acesso à terra, educação ou inserção econômica para a população liberta."
+      ],
+      "worked": [
+        "Após a abolição jurídica, trabalhadores negros continuaram enfrentando barreiras de acesso a recursos e instituições, enquanto desenvolveram estratégias próprias de autonomia e organização."
+      ],
+      "warnings": [
+        "Fim legal da escravidão não equivale ao fim do racismo ou da desigualdade racial."
+      ],
+      "check": [
+        "A Lei Áurea representa ruptura jurídica com importantes permanências sociais."
+      ]
+    },
+    "Proclamação da República": {
+      "theory": [
+        "A República foi proclamada em 15 de novembro de 1889 por movimento militar associado a disputas entre setores políticos, militares e econômicos e ao desgaste da monarquia. A mudança de regime não resultou de ampla consulta popular."
+      ],
+      "worked": [
+        "O governo provisório de Deodoro da Fonseca iniciou reorganização institucional e substituição da monarquia pelo regime republicano, formalizado constitucionalmente em 1891."
+      ],
+      "warnings": [
+        "A proclamação não deve ser interpretada como participação popular unânime ou democratização imediata."
+      ],
+      "check": [
+        "A mudança de regime ocorreu com continuidade de importantes hierarquias sociais."
+      ]
+    },
+    "Constituição de 1988": {
+      "theory": [
+        "Promulgada em 5 de outubro de 1988, a Constituição estabeleceu fundamentos democráticos, direitos individuais e sociais e mecanismos de participação e controle institucional. Resultou de processo constituinte marcado por negociações e mobilização de grupos sociais."
+      ],
+      "worked": [
+        "O reconhecimento da saúde como direito de todos e dever do Estado fundamentou a organização constitucional do sistema público de saúde. Direitos indígenas e garantias sociais também foram incorporados."
+      ],
+      "warnings": [
+        "Previsão constitucional não implica efetivação imediata e integral de todos os direitos."
+      ],
+      "check": [
+        "A Constituição de 1988 é marco jurídico da reconstrução democrática brasileira."
+      ]
+    }
+  },
+  "História moderna": {
+    "Renascimento": {
+      "theory": [
+        "O Renascimento reuniu movimentos intelectuais e artísticos desenvolvidos em diferentes regiões europeias entre os séculos XIV e XVI, relacionados ao humanismo, releitura de tradições clássicas, patronagem e mudanças culturais."
+      ],
+      "worked": [
+        "A perspectiva geométrica em determinadas pinturas italianas exemplifica investigação de técnicas de representação espacial. A imprensa ampliou a circulação de textos em contextos específicos."
+      ],
+      "warnings": [
+        "Não descreva a Idade Média como período sem produção intelectual ou artística."
+      ],
+      "check": [
+        "O Renascimento envolveu continuidades e transformações, não ruptura absoluta com a cultura medieval."
+      ]
+    },
+    "Reforma protestante": {
+      "theory": [
+        "A Reforma Protestante reuniu movimentos de transformação religiosa no século XVI que questionaram aspectos da autoridade e das práticas da Igreja latina. Divergências teológicas, circulação de textos, apoio político e conflitos sociais influenciaram sua expansão."
+      ],
+      "worked": [
+        "As proposições de Martinho Lutero em 1517 tornaram-se marco convencional; outras reformas, como as associadas a João Calvino e ao contexto inglês, seguiram trajetórias distintas."
+      ],
+      "warnings": [
+        "Não reduza a Reforma exclusivamente à questão das indulgências nem trate todas as correntes protestantes como iguais."
+      ],
+      "check": [
+        "A imprensa e disputas políticas contribuíram para a circulação e institucionalização de ideias reformistas."
+      ]
+    },
+    "Expansão marítima": {
+      "theory": [
+        "A expansão marítima europeia dos séculos XV e XVI articulou navegação, interesses comerciais, formação de poderes imperiais, conhecimentos técnicos e relações com sociedades africanas, asiáticas e americanas."
+      ],
+      "worked": [
+        "A chegada portuguesa à Índia por via marítima em 1498 conectou novas rotas europeias a redes comerciais do Índico que já existiam havia séculos."
+      ],
+      "warnings": [
+        "Não apresente os territórios alcançados como espaços vazios ou desconhecidos de seus habitantes."
+      ],
+      "check": [
+        "A expansão produziu intercâmbios e também conquista, coerção e escravização."
+      ]
+    },
+    "Iluminismo": {
+      "theory": [
+        "Iluminismo reúne movimentos intelectuais dos séculos XVII e XVIII que debateram razão, investigação, liberdade, autoridade e reforma das instituições. Seus autores divergiam quanto a religião, governo, economia e extensão dos direitos."
+      ],
+      "worked": [
+        "Montesquieu discutiu relações entre poderes e limites à autoridade; Rousseau analisou soberania e vontade geral. Essas propostas influenciaram debates políticos posteriores de maneiras diferentes."
+      ],
+      "warnings": [
+        "Não apresente todos os iluministas como defensores de igualdade universal na prática."
+      ],
+      "check": [
+        "O pensamento iluminista contribuiu para questionar fundamentos tradicionais de autoridade."
+      ]
+    },
+    "Renascimento cultural": {
+      "theory": [
+        "O Renascimento reuniu movimentos intelectuais e artísticos desenvolvidos em diferentes regiões europeias entre os séculos XIV e XVI, relacionados ao humanismo, releitura de tradições clássicas, patronagem e mudanças culturais."
+      ],
+      "worked": [
+        "A perspectiva geométrica em determinadas pinturas italianas exemplifica investigação de técnicas de representação espacial. A imprensa ampliou a circulação de textos em contextos específicos."
+      ],
+      "warnings": [
+        "Não descreva a Idade Média como período sem produção intelectual ou artística."
+      ],
+      "check": [
+        "O Renascimento envolveu continuidades e transformações, não ruptura absoluta com a cultura medieval."
+      ]
+    },
+    "Reforma Protestante": {
+      "theory": [
+        "A Reforma Protestante reuniu movimentos de transformação religiosa no século XVI que questionaram aspectos da autoridade e das práticas da Igreja latina. Divergências teológicas, circulação de textos, apoio político e conflitos sociais influenciaram sua expansão."
+      ],
+      "worked": [
+        "As proposições de Martinho Lutero em 1517 tornaram-se marco convencional; outras reformas, como as associadas a João Calvino e ao contexto inglês, seguiram trajetórias distintas."
+      ],
+      "warnings": [
+        "Não reduza a Reforma exclusivamente à questão das indulgências nem trate todas as correntes protestantes como iguais."
+      ],
+      "check": [
+        "A imprensa e disputas políticas contribuíram para a circulação e institucionalização de ideias reformistas."
+      ]
+    },
+    "Contrarreforma": {
+      "theory": [
+        "A Reforma Católica e a chamada Contrarreforma envolveram renovação interna, reafirmação doutrinária e respostas à expansão protestante. Concílio de Trento, novas ordens e instituições disciplinares participaram do processo."
+      ],
+      "worked": [
+        "O Concílio de Trento, reunido entre 1545 e 1563, reafirmou doutrinas e promoveu reformas eclesiásticas. A Companhia de Jesus desenvolveu atividades educacionais e missionárias."
+      ],
+      "warnings": [
+        "Não reduza a Reforma Católica a simples reação repressiva; reformas internas também tiveram dinâmica própria."
+      ],
+      "check": [
+        "O Concílio de Trento foi central na reorganização católica do século XVI."
+      ]
+    },
+    "Absolutismo": {
+      "theory": [
+        "Absolutismo é conceito usado para analisar formas de centralização monárquica na Europa moderna, com ampliação de competências régias e administração fiscal e militar. Autoridade real coexistia com privilégios, instituições locais e limites práticos."
+      ],
+      "worked": [
+        "Luís XIV da França representa uma referência histórica da centralização monárquica, sustentada por redes de nobres, burocracias e recursos fiscais."
+      ],
+      "warnings": [
+        "Não interprete absolutismo como capacidade ilimitada de governar sem negociar ou enfrentar restrições."
+      ],
+      "check": [
+        "A construção do poder régio foi desigual e variou entre monarquias."
+      ]
+    },
+    "Mercantilismo": {
+      "theory": [
+        "Mercantilismo designa retrospectivamente políticas e ideias econômicas da Europa moderna associadas à regulação comercial, proteção de atividades produtivas, arrecadação e competição entre Estados. As práticas variaram segundo contexto."
+      ],
+      "worked": [
+        "Monarquias podiam conceder monopólios a companhias e estabelecer restrições comerciais coloniais para direcionar recursos e fortalecer interesses imperiais."
+      ],
+      "warnings": [
+        "Não trate mercantilismo como teoria única aplicada de modo idêntico por todos os Estados."
+      ],
+      "check": [
+        "Metalismo e balança comercial favorável são elementos recorrentes em certas formulações mercantilistas."
+      ]
+    },
+    "Revolução Industrial": {
+      "theory": [
+        "Industrialização envolve transformação de técnicas produtivas, fontes de energia, organização do trabalho, transportes e mercados. Começou de forma marcante na Grã-Bretanha e expandiu-se por trajetórias nacionais e regionais diferentes."
+      ],
+      "worked": [
+        "A mecanização têxtil e o uso crescente do vapor contribuíram para fábricas e urbanização; trabalhadores enfrentaram novas disciplinas laborais e desenvolveram formas de organização coletiva."
+      ],
+      "warnings": [
+        "Não confunda industrialização com melhoria imediata e uniforme das condições de vida."
+      ],
+      "check": [
+        "Mudanças técnicas devem ser analisadas junto a capital, trabalho, recursos e instituições."
+      ]
+    },
+    "Independência dos EUA": {
+      "theory": [
+        "A independência das treze colônias britânicas resultou de disputas sobre tributação, representação, autonomia e autoridade imperial. A Declaração de 1776 expressou princípios políticos que conviveram com escravidão, exclusão indígena e restrições de cidadania."
+      ],
+      "worked": [
+        "O lema de oposição à tributação sem representação sintetiza uma reivindicação colonial. A Constituição de 1787 estruturou instituições federais após a independência reconhecida em 1783."
+      ],
+      "warnings": [
+        "Não confunda declaração de independência com reconhecimento internacional ou inclusão política universal."
+      ],
+      "check": [
+        "A independência criou um novo Estado, mas manteve profundas contradições sociais."
+      ]
+    },
+    "Revolução Francesa": {
+      "theory": [
+        "Revolução Francesa iniciou-se em 1789 em contexto de crise fiscal, disputas políticas e mobilização social. Transformou instituições do Antigo Regime e passou por experiências constitucionais, republicanas e conflitos sobre cidadania e soberania."
+      ],
+      "worked": [
+        "A Declaração dos Direitos do Homem e do Cidadão afirmou princípios de liberdade e igualdade jurídica, mas a extensão efetiva dos direitos permaneceu disputada, inclusive por mulheres e populações escravizadas."
+      ],
+      "warnings": [
+        "Não reduza a revolução à tomada da Bastilha nem suponha uma trajetória política uniforme."
+      ],
+      "check": [
+        "A revolução questionou privilégios de ordem e redefiniu relações entre Estado e cidadãos."
+      ]
+    },
+    "Era Napoleônica": {
+      "theory": [
+        "Após o golpe de 1799, Napoleão Bonaparte consolidou poder no Consulado e depois no Império. Reformas administrativas e jurídicas coexistiram com centralização autoritária, guerras e expansão territorial."
+      ],
+      "worked": [
+        "O Código Civil de 1804 sistematizou normas de propriedade e relações civis, preservando certas conquistas jurídicas revolucionárias enquanto mantinha desigualdades, especialmente de gênero."
+      ],
+      "warnings": [
+        "Napoleão não representou simplesmente continuidade integral ou rejeição completa da Revolução Francesa."
+      ],
+      "check": [
+        "A derrota de 1815 encerrou seu retorno ao poder durante os Cem Dias."
+      ]
+    },
+    "Independências latino-americanas": {
+      "theory": [
+        "Independências na América espanhola envolveram crise da monarquia ibérica, juntas locais, conflitos militares, interesses regionais e mobilização de diferentes grupos sociais. Projetos de unidade e autonomias regionais coexistiram."
+      ],
+      "worked": [
+        "A crise de 1808 abriu disputas sobre legitimidade e soberania; lideranças como Simón Bolívar e José de San Martín atuaram em processos distintos de emancipação."
+      ],
+      "warnings": [
+        "Não suponha que todas as independências tenham resultado de uma única liderança ou ocorrido simultaneamente."
+      ],
+      "check": [
+        "A fragmentação política posterior relacionou-se a múltiplas disputas regionais e institucionais."
+      ]
+    },
+    "Imperialismo do século XIX": {
+      "theory": [
+        "Imperialismo moderno refere-se à expansão de controle político, econômico ou territorial de potências sobre outras sociedades, especialmente marcante no século XIX e início do XX. Envolveu interesses estratégicos, econômicos e discursos de legitimação racial e civilizatória."
+      ],
+      "worked": [
+        "A Conferência de Berlim de 1884–1885 estabeleceu regras entre potências europeias relacionadas à ocupação e ao comércio na África, sem participação representativa das populações africanas afetadas."
+      ],
+      "warnings": [
+        "Não suponha ausência de resistência ou agência das sociedades submetidas."
+      ],
+      "check": [
+        "Imperialismo e colonialismo são relacionados, mas controle informal também pode ocorrer."
+      ]
+    },
+    "Primeira Guerra Mundial": {
+      "theory": [
+        "A Primeira Guerra Mundial (1914–1918) resultou de rivalidades imperiais, sistemas de alianças, militarização, nacionalismos e crises diplomáticas. O conflito mobilizou sociedades e economias em escala global e alterou fronteiras e regimes políticos."
+      ],
+      "worked": [
+        "O assassinato do arquiduque Francisco Ferdinando em Sarajevo funcionou como estopim de uma crise internacional, em contexto de tensões anteriores. Tratados do pós-guerra reorganizaram partes da Europa e do Oriente Médio."
+      ],
+      "warnings": [
+        "Não confunda o estopim com a totalidade das causas estruturais."
+      ],
+      "check": [
+        "A guerra contribuiu para o fim de impérios e para disputas políticas do período entre guerras."
+      ]
+    },
+    "Segunda Guerra Mundial": {
+      "theory": [
+        "A Segunda Guerra Mundial (1939–1945, na cronologia europeia usual) envolveu expansão militarista, regimes fascistas, conflitos imperiais e fracassos da ordem internacional do entreguerras. Na Ásia, guerras relevantes já ocorriam antes de 1939. O conflito teve consequências políticas, humanitárias e econômicas globais."
+      ],
+      "worked": [
+        "A invasão alemã da Polônia em 1939 desencadeou a entrada britânica e francesa na guerra. O genocídio perpetrado pelo regime nazista e seus colaboradores evidencia a centralidade das políticas raciais de perseguição e extermínio."
+      ],
+      "warnings": [
+        "Não explique o conflito exclusivamente pelo Tratado de Versalhes ou por uma personalidade."
+      ],
+      "check": [
+        "A criação da ONU em 1945 relaciona-se às tentativas de reorganização da ordem internacional."
+      ]
+    },
+    "Guerra Fria": {
+      "theory": [
+        "Após 1945, Estados Unidos e União Soviética emergiram como potências centrais, com projetos políticos e econômicos rivais e disputas por influência. A bipolaridade não eliminou a autonomia de outros Estados ou movimentos."
+      ],
+      "worked": [
+        "A divisão da Alemanha e as divergências sobre a reorganização europeia exemplificaram tensões entre antigos aliados. Outros países buscaram alternativas de alinhamento."
+      ],
+      "warnings": [
+        "Não reduza todos os conflitos internacionais do período a decisões de Washington e Moscou."
+      ],
+      "check": [
+        "A Guerra Fria combinou rivalidade ideológica, estratégica, econômica e tecnológica."
+      ]
+    }
   }
 };
