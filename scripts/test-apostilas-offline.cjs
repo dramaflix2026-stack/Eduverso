@@ -460,7 +460,7 @@ async function main(){
  console.log("MATEMÁTICA: 22 novos capítulos testados nos dois formatos; 413 aulas preservadas, zero títulos duplicados");
 
  // Fully deepened foundational math topics must remain exportable without AI.
- for(const [topic,expected] of [["Conjuntos numéricos",14],["Potenciação e radiciação",13],["Produtos notáveis e fatoração",12],["Equações e inequações",13],["Função afim",15],["Função quadrática",16],["Funções exponenciais e logarítmicas",15],["Progressões PA e PG",15],["Trigonometria",16]]){
+ for(const [topic,expected] of [["Conjuntos numéricos",14],["Potenciação e radiciação",13],["Produtos notáveis e fatoração",12],["Equações e inequações",13],["Função afim",15],["Função quadrática",16],["Funções exponenciais e logarítmicas",15],["Progressões PA e PG",15],["Trigonometria",16],["Matrizes e determinantes",15]]){
   const lessons=getMathLessons(topic).map(l=>({...l,explain:l.body}));
   assert.equal(lessons.length,expected);
   for(const format of ["teoria","com-atividades"]){
