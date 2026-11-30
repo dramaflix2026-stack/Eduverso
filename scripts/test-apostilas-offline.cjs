@@ -188,6 +188,7 @@ async function main(){
   const lessons=getLessons("Inglês",topic).map(l=>({...l,body:l.explain}));
   const expected=["Vocabulário","Conversação","Gramática"].includes(topic)?20:10;
   assert.equal(lessons.length,expected,topic+": quantidade inesperada de capítulos");
+  assert.equal(new Set(lessons.map(l=>l.title.normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim().toLowerCase())).size,expected,topic+": títulos duplicados no catálogo");
   for(const limit of (expected===20?[5,10,15,20]:[5,10]))for(const format of ["teoria","com-atividades"]){
    const tested=createOfflineBooklet({subject:"Inglês",topic,limit,lessons,format});
    assert.ok(tested.document,topic+": "+tested.reason+" "+tested.missing.join(", "));
@@ -204,6 +205,7 @@ async function main(){
   const lessons=getLessons("Geografia",topic).map(l=>({...l,body:l.explain}));
   const expected=["Cartografia","Clima","Geopolítica"].includes(topic)?20:10;
   assert.equal(lessons.length,expected,topic+": quantidade inesperada de capítulos");
+  assert.equal(new Set(lessons.map(l=>l.title.normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim().toLowerCase())).size,expected,topic+": títulos duplicados no catálogo");
   for(const lesson of lessons){
    const chapter=geographyEditorial[topic]?.[lesson.title];
    assert.ok(chapter,topic+": capítulo editorial ausente: "+lesson.title);
