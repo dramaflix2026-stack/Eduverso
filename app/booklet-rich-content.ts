@@ -3914,6 +3914,246 @@ const highSchoolEditorial:Record<string,Record<string,DeepChapter>>={
         "O conjugado de −7+2i é −7−2i."
       ]
     }
+  },
+  "Polinômios": {
+    "Conceitos e fundamentos": {
+      "theory": [
+        "Um polinômio em x é uma soma finita de termos aₖxᵏ, com expoentes inteiros não negativos. Os coeficientes podem pertencer aos reais ou complexos.",
+        "O grau de um polinômio não nulo é o maior expoente com coeficiente não nulo. A forma reduzida reúne termos semelhantes e elimina coeficientes nulos.",
+        "Polinômios permitem modelar relações algébricas, estudar raízes e construir funções contínuas. Expressões com expoentes negativos ou variáveis no denominador não são polinômios em geral."
+      ],
+      "worked": [
+        "3x³−2x+1 tem grau 3.",
+        "x²+2x²−3x²+4 reduz-se à constante 4."
+      ],
+      "warnings": [
+        "Determine o grau somente após reduzir termos semelhantes."
+      ],
+      "check": [
+        "Classifique 2x⁴−7x+3: polinômio de grau 4."
+      ]
+    },
+    "Termos e grau de polinômios": {
+      "theory": [
+        "Cada termo de um polinômio possui coeficiente e expoente inteiro não negativo. O termo independente corresponde ao expoente zero.",
+        "O coeficiente líder acompanha a maior potência não nula. Constantes não nulas têm grau zero; o polinômio nulo não possui grau finito usual.",
+        "No produto de polinômios não nulos sobre os reais, os graus se somam. Na soma, o grau pode diminuir se os termos líderes se cancelarem."
+      ],
+      "worked": [
+        "−4x⁵+2x²−8 tem grau 5 e coeficiente líder −4.",
+        "(x³+1)+(−x³+x)=x+1, grau 1."
+      ],
+      "warnings": [
+        "Não atribua grau zero ao polinômio nulo sem explicitar uma convenção."
+      ],
+      "check": [
+        "Qual o grau de (x²+1)(x³−2)? 5."
+      ]
+    },
+    "Valor numérico de polinômio": {
+      "theory": [
+        "Avaliar P(x) em x=a significa substituir todas as ocorrências de x por a e executar as operações na ordem correta.",
+        "O método de Horner reescreve o polinômio em forma aninhada, reduzindo multiplicações. Ele também auxilia na divisão por fatores lineares.",
+        "Um valor a é raiz exatamente quando P(a)=0. Avaliar candidatos permite verificar raízes, mas não demonstra que todas foram encontradas."
+      ],
+      "worked": [
+        "P(x)=2x²−3x+1: P(−2)=8+6+1=15.",
+        "P(x)=x³−4x+1: P(2)=8−8+1=1."
+      ],
+      "warnings": [
+        "Use parênteses ao substituir números negativos em potências."
+      ],
+      "check": [
+        "P(x)=x²−5x+6; P(3)=0."
+      ]
+    },
+    "Adição e subtração": {
+      "theory": [
+        "A adição reúne coeficientes de termos com o mesmo expoente. Termos de graus diferentes permanecem separados.",
+        "Na subtração, distribua o sinal negativo por todos os termos do segundo polinômio. Ordenar os termos por grau ajuda a evitar omissões.",
+        "O grau da soma não excede o maior grau dos operandos, quando a soma não é nula. O cancelamento de termos líderes pode reduzir o grau."
+      ],
+      "worked": [
+        "(2x²+3x)+(x²−5x+4)=3x²−2x+4.",
+        "(x³+2x−1)−(x³−x+2)=3x−3."
+      ],
+      "warnings": [
+        "Não some expoentes ao adicionar termos semelhantes."
+      ],
+      "check": [
+        "(4x²−x+2)−(x²+3x−1)=3x²−4x+3."
+      ]
+    },
+    "Multiplicação de polinômios": {
+      "theory": [
+        "A multiplicação aplica a distributividade a cada par de termos. Multiplique coeficientes e some expoentes das potências de mesma base.",
+        "Depois de expandir, reúna termos semelhantes. Identidades como quadrado da soma e diferença de quadrados aceleram produtos específicos.",
+        "Para polinômios não nulos com coeficientes reais, o grau do produto é a soma dos graus, pois o produto dos coeficientes líderes não é zero."
+      ],
+      "worked": [
+        "(x+2)(x−3)=x²−x−6.",
+        "(2x−1)(x²+x+3)=2x³+x²+5x−3."
+      ],
+      "warnings": [
+        "Não esqueça os produtos cruzados."
+      ],
+      "check": [
+        "(x−4)(x+4)=x²−16."
+      ]
+    },
+    "Divisão por monômio": {
+      "theory": [
+        "Dividir um polinômio por um monômio não nulo equivale a dividir cada termo pelo monômio, nos pontos em que o divisor não se anula.",
+        "Divida os coeficientes e subtraia os expoentes da mesma variável. Se algum expoente resultante for negativo, o quociente termo a termo não será um polinômio.",
+        "Quando o divisor contém x, preserve a restrição x≠0 da expressão original mesmo se a simplificação eliminar o denominador."
+      ],
+      "worked": [
+        "(12x³−6x²)/(3x)=4x²−2x, para x≠0.",
+        "(8x⁴+4x²)/(4x²)=2x²+1, para x≠0."
+      ],
+      "warnings": [
+        "Não cancele termos isolados em uma soma sem dividir todos os termos."
+      ],
+      "check": [
+        "(15x³−10x²)/(5x)=3x²−2x, x≠0."
+      ]
+    },
+    "Divisão euclidiana": {
+      "theory": [
+        "Dados P e D não nulo, existem quociente Q e resto R únicos tais que P=DQ+R, com R nulo ou de grau menor que D.",
+        "Na divisão longa, divida o termo líder do dividendo pelo termo líder do divisor, multiplique e subtraia. Repita até que o grau do resto seja menor.",
+        "A identidade P=DQ+R verifica o resultado. Quando R=0, D é fator de P."
+      ],
+      "worked": [
+        "(x²+3x+2) dividido por x+1 dá Q=x+2 e R=0.",
+        "x²+1=(x−1)(x+1)+2; quociente x+1, resto 2."
+      ],
+      "warnings": [
+        "Não encerre a divisão enquanto o resto não nulo tiver grau igual ou maior que o divisor."
+      ],
+      "check": [
+        "Divida x²+2x+5 por x+2: Q=x, R=5."
+      ]
+    },
+    "Teorema do resto": {
+      "theory": [
+        "Ao dividir P(x) por x−a, o resto é uma constante, pois seu grau deve ser inferior a um.",
+        "Da identidade P(x)=(x−a)Q(x)+R, substituindo x=a obtemos P(a)=R. Assim, basta avaliar o polinômio para determinar o resto.",
+        "O teorema evita executar a divisão completa quando somente o resto é solicitado. Para divisor linear bx+c, com b não nulo, avalie em −c/b."
+      ],
+      "worked": [
+        "P(x)=x³−2x+4 dividido por x−2 tem resto P(2)=8.",
+        "P(x)=2x²+1 dividido por x+3 tem resto P(−3)=19."
+      ],
+      "warnings": [
+        "Para divisor x+a, avalie em −a, não em a."
+      ],
+      "check": [
+        "Resto de x³+2x−1 por x−1: 2."
+      ]
+    },
+    "Teorema do fator": {
+      "theory": [
+        "O fator x−a divide P(x) exatamente quando P(a)=0. Essa equivalência decorre do teorema do resto.",
+        "Uma raiz conhecida permite reduzir o grau do polinômio por divisão exata. O quociente pode ser analisado para encontrar outras raízes.",
+        "Sobre os reais, fatores quadráticos irredutíveis podem permanecer sem raízes reais. Sobre os complexos, todo polinômio não constante se decompõe em fatores lineares."
+      ],
+      "worked": [
+        "P(x)=x²−5x+6 tem P(2)=0, logo x−2 é fator.",
+        "x³−4x=x(x−2)(x+2), com raízes 0,2,−2."
+      ],
+      "warnings": [
+        "Não confunda raiz a com fator x+a."
+      ],
+      "check": [
+        "x−3 é fator de x²−9? Sim, pois P(3)=0."
+      ]
+    },
+    "Raízes e multiplicidade": {
+      "theory": [
+        "Uma raiz a tem multiplicidade m quando (x−a)ᵐ divide P, mas (x−a)ᵐ⁺¹ não divide. A multiplicidade registra quantas vezes o fator aparece.",
+        "Em polinômios reais, raízes de multiplicidade ímpar produzem mudança de sinal local; raízes de multiplicidade par não produzem essa mudança.",
+        "Um polinômio não nulo de grau n possui no máximo n raízes distintas e exatamente n raízes complexas contando multiplicidades, se n≥1."
+      ],
+      "worked": [
+        "(x−2)³(x+1) tem raiz 2 tripla e −1 simples.",
+        "(x−4)² é não negativo e toca o eixo x em 4."
+      ],
+      "warnings": [
+        "Não conte uma raiz dupla como duas raízes distintas."
+      ],
+      "check": [
+        "Em x²(x−3)⁴, zero tem multiplicidade 2 e 3 tem multiplicidade 4."
+      ]
+    },
+    "Relações entre coeficientes e raízes": {
+      "theory": [
+        "Para ax²+bx+c, a≠0, a fatoração a(x−r₁)(x−r₂) permite comparar coeficientes e obter r₁+r₂=−b/a e r₁r₂=c/a.",
+        "Para um cúbico ax³+bx²+cx+d, a soma das raízes é −b/a, a soma dos produtos aos pares é c/a e o produto das três é −d/a.",
+        "Essas relações de Viète valem contando multiplicidades e incluindo raízes complexas. Elas permitem construir polinômios a partir de raízes e verificar soluções."
+      ],
+      "worked": [
+        "Em 2x²−10x+12, soma das raízes=5 e produto=6; raízes 2 e 3.",
+        "Raízes 1,2,3 geram o polinômio mônico x³−6x²+11x−6."
+      ],
+      "warnings": [
+        "Divida os coeficientes pelo coeficiente líder e preserve os sinais alternados."
+      ],
+      "check": [
+        "Construa um quadrático mônico com raízes −2 e 5: x²−3x−10."
+      ]
+    },
+    "Grau de um polinômio": {
+      "theory": [
+        "Cada termo de um polinômio possui coeficiente e expoente inteiro não negativo. O termo independente corresponde ao expoente zero.",
+        "O coeficiente líder acompanha a maior potência não nula. Constantes não nulas têm grau zero; o polinômio nulo não possui grau finito usual.",
+        "No produto de polinômios não nulos sobre os reais, os graus se somam. Na soma, o grau pode diminuir se os termos líderes se cancelarem."
+      ],
+      "worked": [
+        "−4x⁵+2x²−8 tem grau 5 e coeficiente líder −4.",
+        "(x³+1)+(−x³+x)=x+1, grau 1."
+      ],
+      "warnings": [
+        "Não atribua grau zero ao polinômio nulo sem explicitar uma convenção."
+      ],
+      "check": [
+        "Qual o grau de (x²+1)(x³−2)? 5."
+      ]
+    },
+    "Valor numérico": {
+      "theory": [
+        "Avaliar P(x) em x=a significa substituir todas as ocorrências de x por a e executar as operações na ordem correta.",
+        "O método de Horner reescreve o polinômio em forma aninhada, reduzindo multiplicações. Ele também auxilia na divisão por fatores lineares.",
+        "Um valor a é raiz exatamente quando P(a)=0. Avaliar candidatos permite verificar raízes, mas não demonstra que todas foram encontradas."
+      ],
+      "worked": [
+        "P(x)=2x²−3x+1: P(−2)=8+6+1=15.",
+        "P(x)=x³−4x+1: P(2)=8−8+1=1."
+      ],
+      "warnings": [
+        "Use parênteses ao substituir números negativos em potências."
+      ],
+      "check": [
+        "P(x)=x²−5x+6; P(3)=0."
+      ]
+    },
+    "Adição de polinômios": {
+      "theory": [
+        "A adição reúne coeficientes de termos com o mesmo expoente. Termos de graus diferentes permanecem separados.",
+        "Na subtração, distribua o sinal negativo por todos os termos do segundo polinômio. Ordenar os termos por grau ajuda a evitar omissões.",
+        "O grau da soma não excede o maior grau dos operandos, quando a soma não é nula. O cancelamento de termos líderes pode reduzir o grau."
+      ],
+      "worked": [
+        "(2x²+3x)+(x²−5x+4)=3x²−2x+4.",
+        "(x³+2x−1)−(x³−x+2)=3x−3."
+      ],
+      "warnings": [
+        "Não some expoentes ao adicionar termos semelhantes."
+      ],
+      "check": [
+        "(4x²−x+2)−(x²+3x−1)=3x²−4x+3."
+      ]
+    }
   }
 };
 function norm(s:string){return s.toLocaleLowerCase("pt-BR").normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim();}
