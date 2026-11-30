@@ -10231,6 +10231,178 @@ const portugueseEditorial:Record<string,Record<string,DeepChapter>>={
         "Analise 'O diretor ratificou a decisão'. Resposta: confirmou a decisão; retificar significaria corrigi-la."
       ]
     }
+  },
+  "Figuras de linguagem": {
+    "Linguagem figurada e efeitos de sentido": {
+      "theory": [
+        "A linguagem figurada explora relações de semelhança, associação, contraste e intensidade para produzir sentidos que ultrapassam a leitura literal.",
+        "As figuras de linguagem podem atuar no significado, na organização sintática ou na sonoridade. Sua identificação deve estar associada à interpretação do efeito produzido no contexto.",
+        "Em textos publicitários, literários e cotidianos, uma mesma expressão pode cumprir funções diferentes. Analise o referente, a situação comunicativa e as pistas do enunciado antes de classificar a figura."
+      ],
+      "worked": [
+        "A cidade acordou: atribuição de comportamento humano à cidade, sugerindo o início das atividades.",
+        "Estou morrendo de fome: exagero que intensifica a sensação de fome."
+      ],
+      "warnings": [
+        "Não basta nomear a figura sem explicar sua contribuição para o texto."
+      ],
+      "check": [
+        "Interprete 'A esperança iluminou o caminho'. Resposta: a luz representa figuradamente orientação e perspectiva positiva."
+      ]
+    },
+    "Metáfora": {
+      "theory": [
+        "A metáfora estabelece uma associação entre domínios de significado com base em uma semelhança percebida, sem necessariamente explicitar um conectivo comparativo.",
+        "A interpretação exige identificar o elemento caracterizado e a propriedade transferida de outro domínio. A expressão pode destacar uma qualidade física, emocional ou abstrata.",
+        "Metáforas podem ser convencionais ou inovadoras. Expressões cristalizadas são frequentes na comunicação cotidiana, enquanto construções literárias podem exigir interpretação mais elaborada."
+      ],
+      "worked": [
+        "Aquele professor é uma enciclopédia: destaca seu amplo conhecimento.",
+        "O tempo voa: representa figuradamente a percepção de passagem rápida do tempo."
+      ],
+      "warnings": [
+        "Não interprete a identidade metafórica como equivalência literal entre os elementos."
+      ],
+      "check": [
+        "Explique 'Sua voz era música'. Resposta: metáfora que associa a voz à musicalidade ou ao efeito agradável da música."
+      ]
+    },
+    "Comparação ou símile": {
+      "theory": [
+        "A comparação figurada aproxima elementos de domínios diferentes mediante uma característica compartilhada, frequentemente explicitada por como, tal qual ou semelhante a.",
+        "A estrutura comparativa permite identificar os dois elementos relacionados e a propriedade destacada. O efeito pode ser expressivo, descritivo ou argumentativo.",
+        "Nem toda comparação constitui figura de linguagem: comparações quantitativas ou literais podem apenas apresentar relações objetivas. O contexto determina se existe construção figurada."
+      ],
+      "worked": [
+        "Correu como um raio: enfatiza a velocidade.",
+        "O lago parecia um espelho: destaca a superfície lisa e reflexiva."
+      ],
+      "warnings": [
+        "Não classifique automaticamente qualquer ocorrência de como como símile."
+      ],
+      "check": [
+        "Transforme 'Ela é uma rocha' em comparação figurada. Resposta possível: Ela é firme como uma rocha."
+      ]
+    },
+    "Metonímia": {
+      "theory": [
+        "A metonímia substitui uma expressão por outra associada a ela por uma relação de contiguidade, como autor e obra, recipiente e conteúdo ou instituição e seus representantes.",
+        "Ao contrário da metáfora, a associação metonímica não depende principalmente de semelhança. Ela se apoia em uma conexão reconhecível entre referentes.",
+        "A interpretação recupera o referente pretendido a partir do contexto. A metonímia pode condensar informações e destacar determinados aspectos de uma situação."
+      ],
+      "worked": [
+        "Li Machado de Assis: li uma obra do autor.",
+        "Bebeu dois copos de água: copos indica a quantidade de conteúdo."
+      ],
+      "warnings": [
+        "Não confunda associação entre referentes com comparação por semelhança."
+      ],
+      "check": [
+        "Explique 'O estádio aplaudiu'. Resposta: o local representa metonimicamente o público presente."
+      ]
+    },
+    "Personificação": {
+      "theory": [
+        "A personificação, também chamada prosopopeia, atribui características ou comportamentos humanos a seres não humanos, objetos ou conceitos abstratos.",
+        "Essa atribuição pode criar imagens expressivas, aproximar o leitor de fenômenos naturais ou representar sentimentos por meio de elementos concretos.",
+        "A identificação depende da propriedade atribuída. Nem toda ação de um animal ou objeto constitui personificação: é preciso reconhecer a projeção de uma característica humana."
+      ],
+      "worked": [
+        "O vento sussurrava entre as árvores: atribuição de comportamento humano ao vento.",
+        "A saudade bateu à porta: conceito abstrato apresentado como visitante."
+      ],
+      "warnings": [
+        "Não classifique um comportamento natural de um animal como personificação apenas por envolver um verbo de ação."
+      ],
+      "check": [
+        "Identifique a figura em 'As estrelas sorriam no céu'. Resposta: personificação, pela atribuição de sorriso às estrelas."
+      ]
+    },
+    "Hipérbole e eufemismo": {
+      "theory": [
+        "A hipérbole intensifica uma ideia mediante exagero expressivo, sem exigir que o leitor interprete literalmente a quantidade ou intensidade apresentada.",
+        "O eufemismo suaviza uma informação considerada desagradável, delicada ou socialmente sensível. Pode expressar cortesia, mas também atenuar responsabilidades em determinados discursos.",
+        "As duas figuras modificam a intensidade percebida do enunciado em direções diferentes. A análise deve considerar o contexto e a intenção comunicativa sustentada pelo texto."
+      ],
+      "worked": [
+        "Esperei uma eternidade: hipérbole que enfatiza a demora.",
+        "Ele faleceu: formulação eufemística em relação a morreu, conforme o contexto."
+      ],
+      "warnings": [
+        "Não confunda exagero figurado com informação quantitativa comprovada."
+      ],
+      "check": [
+        "Classifique 'Já expliquei isso mil vezes'. Resposta: hipérbole que intensifica a repetição."
+      ]
+    },
+    "Ironia": {
+      "theory": [
+        "A ironia produz um contraste entre o conteúdo aparentemente expresso e o sentido sugerido pelo contexto. Pode manifestar crítica, humor ou distanciamento.",
+        "Sua interpretação depende de pistas como contradições, circunstâncias, escolhas lexicais e, na fala, entonação. A leitura literal isolada pode não revelar o efeito irônico.",
+        "Nem toda ironia consiste em afirmar exatamente o contrário do que se pretende comunicar. O efeito pode surgir de uma discrepância mais ampla entre expectativa e realidade."
+      ],
+      "worked": [
+        "Que pontualidade!, dito a alguém que chegou muito atrasado: crítica irônica.",
+        "Excelente planejamento!, diante de uma atividade desorganizada: avaliação aparentemente positiva que sugere crítica."
+      ],
+      "warnings": [
+        "Não atribua ironia sem evidências contextuais."
+      ],
+      "check": [
+        "Interprete 'Que dia perfeito!', dito após sucessivos contratempos. Resposta: possível ironia que expressa insatisfação."
+      ]
+    },
+    "Antítese e paradoxo": {
+      "theory": [
+        "A antítese aproxima ideias ou palavras opostas para destacar um contraste. Os elementos podem coexistir sem produzir contradição lógica.",
+        "O paradoxo reúne ideias aparentemente incompatíveis em uma construção que pode adquirir sentido figurado ou reflexivo quando interpretada no contexto.",
+        "A distinção depende da relação entre os termos. A mera presença de antônimos não caracteriza necessariamente paradoxo; examine se há incompatibilidade aparente na proposição."
+      ],
+      "worked": [
+        "Entre risos e lágrimas, terminou a cerimônia: antítese.",
+        "O silêncio gritava: paradoxo associado à personificação, sugerindo intensidade expressiva da ausência de fala."
+      ],
+      "warnings": [
+        "Não trate qualquer contraste como contradição paradoxal."
+      ],
+      "check": [
+        "Classifique 'Quanto mais aprendo, mais percebo que sei pouco'. Resposta: formulação paradoxal aparente que expressa consciência dos limites do conhecimento."
+      ]
+    },
+    "Aliteração, assonância e onomatopeia": {
+      "theory": [
+        "A aliteração explora a repetição expressiva de sons consonantais. A assonância explora a recorrência de sons vocálicos.",
+        "A onomatopeia representa ou evoca sons por meio de formas linguísticas, como ruídos, batidas e vocalizações. Sua realização varia conforme a língua e a convenção escrita.",
+        "As figuras sonoras podem produzir ritmo, reforçar imagens ou contribuir para a musicalidade. A análise considera os fonemas efetivamente pronunciados, não apenas letras repetidas."
+      ],
+      "worked": [
+        "O rato roeu a roupa: repetição expressiva de sons consonantais.",
+        "Tic-tac: representação convencional do som de um relógio."
+      ],
+      "warnings": [
+        "Não confunda repetição gráfica com repetição sonora quando as letras têm pronúncias diferentes."
+      ],
+      "check": [
+        "Identifique a figura em 'A mala clara balança na sala'. Resposta: assonância pela recorrência expressiva do som vocálico a."
+      ]
+    },
+    "Revisão integrada de figuras": {
+      "theory": [
+        "A análise integrada começa pela distinção entre sentido literal e figurado. Identifique os elementos relacionados e determine se a relação envolve semelhança, contiguidade, contraste, intensidade ou sonoridade.",
+        "Uma passagem pode apresentar mais de uma figura simultaneamente. A classificação deve reconhecer os mecanismos presentes e priorizar aquele relevante para a pergunta.",
+        "Em questões interpretativas, fundamente a resposta em palavras do texto e explique o efeito de sentido. Evite limitar a análise à memorização de definições."
+      ],
+      "worked": [
+        "A notícia caiu como uma bomba: comparação figurada que destaca o impacto.",
+        "A floresta chorava sob a chuva: personificação que pode sugerir tristeza."
+      ],
+      "warnings": [
+        "Não force uma classificação exclusiva quando mecanismos figurativos coexistem."
+      ],
+      "check": [
+        "Analise 'Li Camões enquanto o vento cantava'. Resposta: metonímia em li Camões e personificação em o vento cantava."
+      ]
+    }
   }
 };
 function norm(s:string){return s.toLocaleLowerCase("pt-BR").normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim();}
