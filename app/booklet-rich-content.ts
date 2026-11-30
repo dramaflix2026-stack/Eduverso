@@ -12723,6 +12723,158 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
         "Para fonte e observador parados em relação ao meio, a frequência percebida coincide com a emitida."
       ]
     }
+  },
+  "Física Moderna": {
+    "Relatividade restrita": {
+      "theory": [
+        "As leis físicas são invariantes em referenciais inerciais e c é constante no vácuo. A simultaneidade de eventos espacialmente separados depende do referencial.",
+        "A transformação de Lorentz substitui a transformação galileana em velocidades relativísticas."
+      ],
+      "worked": [
+        "Uma nave a 0,6c emite luz para frente: um observador inercial externo mede c, não 1,6c."
+      ],
+      "warnings": [
+        "Não some velocidades relativísticas pela regra clássica."
+      ],
+      "check": [
+        "O valor de c é aproximadamente 3×10⁸ m/s."
+      ]
+    },
+    "Dilatação temporal": {
+      "theory": [
+        "O tempo próprio Δτ é medido pelo relógio presente nos dois eventos. Para movimento uniforme, Δt=γΔτ, com γ=1/√(1−v²/c²).",
+        "O efeito torna-se relevante quando v é comparável a c."
+      ],
+      "worked": [
+        "A 0,8c, γ=5/3; um intervalo próprio de 3 s corresponde a 5 s no laboratório."
+      ],
+      "warnings": [
+        "Não confunda tempo próprio com tempo medido em outro referencial."
+      ],
+      "check": [
+        "A 0,6c, γ=1,25."
+      ]
+    },
+    "Equivalência massa-energia": {
+      "theory": [
+        "A energia de repouso é E₀=mc². A energia total de uma partícula livre satisfaz E²=p²c²+m²c⁴.",
+        "A energia de ligação contribui para a massa de um sistema composto."
+      ],
+      "worked": [
+        "Uma diferença de massa de 10⁻⁹ kg corresponde a 9×10⁷ J."
+      ],
+      "warnings": [
+        "A massa de repouso não aumenta com a velocidade."
+      ],
+      "check": [
+        "Para partícula em repouso, p=0 e E=mc²."
+      ]
+    },
+    "Fótons e quantização": {
+      "theory": [
+        "Cada fóton possui energia E=hf e momento p=h/λ no vácuo. A constante de Planck vale aproximadamente 6,626×10⁻³⁴ J·s.",
+        "A relação c=λf permite escrever E=hc/λ."
+      ],
+      "worked": [
+        "Para λ=500 nm, E≈3,98×10⁻¹⁹ J, ou 2,48 eV."
+      ],
+      "warnings": [
+        "Intensidade maior não implica maior energia individual do fóton."
+      ],
+      "check": [
+        "Reduzir λ à metade dobra E."
+      ]
+    },
+    "Efeito fotoelétrico": {
+      "theory": [
+        "No modelo fotoelétrico de um fóton, a energia cinética máxima é Kmax=hf−φ, sendo φ a função trabalho.",
+        "A frequência limiar é f₀=φ/h; acima dela, a intensidade pode aumentar o número de elétrons emitidos."
+      ],
+      "worked": [
+        "Fótons de 5 eV incidentes em metal com φ=2 eV produzem elétrons com Kmax=3 eV."
+      ],
+      "warnings": [
+        "Abaixo do limiar, aumentar intensidade não resolve no regime de um fóton."
+      ],
+      "check": [
+        "Para Kmax=3 eV, o potencial de corte tem magnitude 3 V."
+      ]
+    },
+    "Dualidade onda-partícula": {
+      "theory": [
+        "A matéria apresenta propriedades quânticas ondulatórias e detecções localizadas. O comprimento de onda de de Broglie é λ=h/p.",
+        "A interferência resulta da superposição de amplitudes quânticas; obter informação de caminho pode reduzir a interferência."
+      ],
+      "worked": [
+        "Uma partícula com p=6,626×10⁻²⁴ kg·m/s tem λ=10⁻¹⁰ m."
+      ],
+      "warnings": [
+        "Não interprete a onda quântica como trajetória clássica definida."
+      ],
+      "check": [
+        "Dobrar o momento reduz λ à metade."
+      ]
+    },
+    "Modelo atômico de Bohr": {
+      "theory": [
+        "Para hidrogênio, o modelo de Bohr prevê níveis En=−13,6/n² eV, com n inteiro positivo.",
+        "A energia do fóton em uma transição é o módulo da diferença entre níveis; o modelo tem limitações para átomos multieletrônicos."
+      ],
+      "worked": [
+        "Na transição n=2 para n=1, emite-se fóton de 10,2 eV."
+      ],
+      "warnings": [
+        "Órbitas de Bohr não equivalem aos orbitais da mecânica quântica moderna."
+      ],
+      "check": [
+        "A ionização do hidrogênio no estado fundamental exige 13,6 eV."
+      ]
+    },
+    "Radioatividade alfa beta gama": {
+      "theory": [
+        "Decaimento alfa emite núcleo de hélio; beta menos converte nêutron em próton com emissão de elétron e antineutrino; gama corresponde à desexcitação nuclear por fóton.",
+        "Os decaimentos obedecem às leis de conservação de carga e energia."
+      ],
+      "worked": [
+        "Em emissão alfa, A diminui 4 e Z diminui 2. Em beta menos, A permanece e Z aumenta 1."
+      ],
+      "warnings": [
+        "Radiação gama não é partícula alfa nem elétron."
+      ],
+      "check": [
+        "Emissão gama não altera A nem Z."
+      ]
+    },
+    "Meia-vida": {
+      "theory": [
+        "O número esperado de núcleos remanescentes é N=N₀·2^(−t/T½). A atividade é proporcional ao número de núcleos radioativos.",
+        "O decaimento individual é probabilístico; a lei exponencial descreve o comportamento estatístico."
+      ],
+      "worked": [
+        "Uma amostra com 800 núcleos esperados e meia-vida de 5 dias terá 100 após 15 dias."
+      ],
+      "warnings": [
+        "Meia-vida não significa que todos os núcleos decaem em duas meias-vidas."
+      ],
+      "check": [
+        "Após quatro meias-vidas restam 6,25%."
+      ]
+    },
+    "Fissão e fusão": {
+      "theory": [
+        "Fissão divide núcleos pesados; fusão combina núcleos leves. A energia liberada relaciona-se à diferença de massa e à energia de ligação por núcleon.",
+        "A curva de energia de ligação explica por que processos em direção a núcleos mais fortemente ligados podem liberar energia."
+      ],
+      "worked": [
+        "A fusão no Sol converte hidrogênio em hélio por uma cadeia de reações; parte da energia é transportada por radiação e neutrinos."
+      ],
+      "warnings": [
+        "Reações nucleares não são reações químicas; envolvem alterações nucleares."
+      ],
+      "check": [
+        "A fonte primária de energia solar é a fusão."
+      ]
+    }
   }
 };
 function norm(s:string){return s.toLocaleLowerCase("pt-BR").normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim();}
