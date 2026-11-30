@@ -3674,6 +3674,246 @@ const highSchoolEditorial:Record<string,Record<string,DeepChapter>>={
         "Entre (−1,−2) e (2,2), d=5."
       ]
     }
+  },
+  "Números complexos": {
+    "Conceitos e fundamentos": {
+      "theory": [
+        "Os números complexos ampliam os reais introduzindo a unidade imaginária i, definida por i²=−1. Cada complexo possui forma a+bi, com a e b reais.",
+        "A parte real é a e a parte imaginária é b. Os reais correspondem aos complexos com b=0, enquanto os imaginários puros não nulos possuem a=0.",
+        "As operações preservam as propriedades algébricas usuais, respeitando i²=−1. Essa extensão permite resolver equações quadráticas sem raízes reais."
+      ],
+      "worked": [
+        "x²+4=0 possui soluções ±2i.",
+        "(2+i)+(3−4i)=5−3i."
+      ],
+      "warnings": [
+        "A parte imaginária é o coeficiente de i, não o termo inteiro bi."
+      ],
+      "check": [
+        "Resolva x²+25=0: x=±5i."
+      ]
+    },
+    "Unidade imaginária": {
+      "theory": [
+        "A unidade i satisfaz i²=−1 e não pertence aos reais. Ela permite representar soluções de equações que exigem quadrados negativos.",
+        "Para r positivo, as soluções de z²=−r são ±√r i. A raiz principal complexa de −r é √r i.",
+        "A multiplicação por i corresponde geometricamente a uma rotação de 90° no sentido anti-horário no plano complexo."
+      ],
+      "worked": [
+        "i×i=−1.",
+        "As soluções de z²=−49 são ±7i."
+      ],
+      "warnings": [
+        "Não aplique indiscriminadamente a propriedade √a√b=√(ab) a radicandos negativos."
+      ],
+      "check": [
+        "Calcule (3i)²: −9."
+      ]
+    },
+    "Potências de i": {
+      "theory": [
+        "As potências inteiras não negativas de i repetem um ciclo de quatro: 1,i,−1,−i. Isso ocorre porque i⁴=1.",
+        "Para calcular iⁿ, divida n por quatro e utilize o resto como expoente. A periodicidade também vale para expoentes inteiros negativos, pois i é não nulo.",
+        "Em expressões com várias potências, reduza cada expoente antes de reunir as partes reais e imaginárias."
+      ],
+      "worked": [
+        "i²³=i³=−i.",
+        "i¹⁰+i¹¹=−1−i."
+      ],
+      "warnings": [
+        "O resto zero corresponde a 1, não a zero."
+      ],
+      "check": [
+        "Calcule i¹⁰²: −1."
+      ]
+    },
+    "Parte real e imaginária": {
+      "theory": [
+        "Na forma a+bi, Re(z)=a e Im(z)=b. Ambos são números reais e determinam unicamente o complexo.",
+        "Para identificar as partes, simplifique potências de i e reúna termos reais e imaginários. Um termo ausente possui coeficiente zero.",
+        "No plano complexo, a parte real é a coordenada horizontal e a imaginária é a vertical."
+      ],
+      "worked": [
+        "Para z=−3+7i, Re(z)=−3 e Im(z)=7.",
+        "Para z=4i, Re(z)=0 e Im(z)=4."
+      ],
+      "warnings": [
+        "Im(z) não inclui o símbolo i."
+      ],
+      "check": [
+        "Para z=2−5i, Re(z)=2 e Im(z)=−5."
+      ]
+    },
+    "Igualdade de números complexos": {
+      "theory": [
+        "Dois complexos a+bi e c+di são iguais exatamente quando a=c e b=d. A unicidade da representação permite comparar coeficientes.",
+        "Equações complexas podem ser convertidas em sistemas reais separando partes reais e imaginárias. Isso é útil quando os coeficientes contêm incógnitas reais.",
+        "Antes de comparar, reduza produtos e potências de i à forma algébrica padrão."
+      ],
+      "worked": [
+        "x+2i=3+yi implica x=3 e y=2.",
+        "(x+1)+(2y−1)i=5+7i implica x=4 e y=4."
+      ],
+      "warnings": [
+        "Não iguale apenas os módulos dos complexos."
+      ],
+      "check": [
+        "Se 2x+yi=8−3i, x=4 e y=−3."
+      ]
+    },
+    "Soma e subtração": {
+      "theory": [
+        "A soma de complexos reúne separadamente partes reais e imaginárias: (a+bi)+(c+di)=(a+c)+(b+d)i.",
+        "A subtração equivale a somar o oposto, portanto é necessário distribuir o sinal negativo pelos dois termos do segundo complexo.",
+        "Geometricamente, a soma corresponde à adição de vetores no plano complexo; a diferença representa o vetor entre os pontos."
+      ],
+      "worked": [
+        "(3+2i)+(−1+5i)=2+7i.",
+        "(4−3i)−(2+6i)=2−9i."
+      ],
+      "warnings": [
+        "Distribua o sinal negativo também à parte imaginária."
+      ],
+      "check": [
+        "(7+i)−(3−2i)=4+3i."
+      ]
+    },
+    "Multiplicação de complexos": {
+      "theory": [
+        "A multiplicação utiliza a distributividade e i²=−1. Assim, (a+bi)(c+di)=(ac−bd)+(ad+bc)i.",
+        "O produto de um complexo pelo conjugado é real não negativo: (a+bi)(a−bi)=a²+b².",
+        "Na interpretação polar, multiplicar complexos não nulos multiplica seus módulos e soma seus argumentos, explicando rotações e mudanças de escala."
+      ],
+      "worked": [
+        "(2+3i)(1−i)=5+i.",
+        "(3+2i)(3−2i)=13."
+      ],
+      "warnings": [
+        "O produto bi×di é −bd, não +bd."
+      ],
+      "check": [
+        "(1+2i)(3+i)=1+7i."
+      ]
+    },
+    "Conjugado de complexo": {
+      "theory": [
+        "O conjugado de z=a+bi é z̄=a−bi. Ele preserva a parte real e inverte o sinal da imaginária.",
+        "O produto zz̄=a²+b² é real e não negativo. A soma z+z̄=2a permite recuperar a parte real.",
+        "Geometricamente, a conjugação reflete o ponto no eixo real. Ela preserva o módulo e transforma o argumento em seu oposto módulo 2π."
+      ],
+      "worked": [
+        "O conjugado de 4−3i é 4+3i.",
+        "(2+5i)(2−5i)=29."
+      ],
+      "warnings": [
+        "Não inverta o sinal da parte real ao conjugar."
+      ],
+      "check": [
+        "O conjugado de −7+2i é −7−2i."
+      ]
+    },
+    "Divisão de complexos": {
+      "theory": [
+        "Para dividir por c+di não nulo, multiplique numerador e denominador pelo conjugado c−di. O denominador torna-se c²+d².",
+        "Expanda o numerador usando i²=−1 e divida separadamente os coeficientes reais e imaginários pelo denominador real.",
+        "A divisão é indefinida quando c=d=0. Na forma polar, divide-se o módulo e subtraem-se os argumentos."
+      ],
+      "worked": [
+        "(3+i)/(1−i)=(2+4i)/2=1+2i.",
+        "1/(2+i)=(2−i)/5."
+      ],
+      "warnings": [
+        "Multiplique ambos os membros da fração pelo conjugado do denominador."
+      ],
+      "check": [
+        "(4+2i)/(1+i)=3−i."
+      ]
+    },
+    "Módulo de um complexo": {
+      "theory": [
+        "O módulo de z=a+bi é |z|=√(a²+b²), a distância entre seu ponto e a origem.",
+        "O módulo é sempre não negativo e só é zero quando z=0. Complexos conjugados possuem o mesmo módulo.",
+        "A propriedade |zw|=|z||w| permite calcular módulos de produtos sem expandir. A desigualdade triangular estabelece |z+w|≤|z|+|w|."
+      ],
+      "worked": [
+        "|3−4i|=5.",
+        "|2i|=2 e |(3−4i)2i|=10."
+      ],
+      "warnings": [
+        "Não confunda módulo com soma das partes."
+      ],
+      "check": [
+        "|−5+12i|=13."
+      ]
+    },
+    "Plano de Argand-Gauss": {
+      "theory": [
+        "O plano de Argand-Gauss representa a+bi pelo ponto (a,b). O eixo horizontal representa os reais e o vertical os imaginários puros.",
+        "O módulo é a distância à origem e o argumento é o ângulo orientado do eixo real positivo até o vetor do complexo não nulo.",
+        "Conjugação reflete no eixo real; multiplicação por i gira o vetor 90° no sentido anti-horário. A origem não possui argumento definido."
+      ],
+      "worked": [
+        "−2+3i está no segundo quadrante.",
+        "Multiplicar 2+i por i produz −1+2i."
+      ],
+      "warnings": [
+        "Considere o quadrante ao determinar o argumento."
+      ],
+      "check": [
+        "−3−4i está no terceiro quadrante e possui módulo 5."
+      ]
+    },
+    "Forma trigonométrica": {
+      "theory": [
+        "Um complexo não nulo pode ser escrito z=r(cosθ+i senθ), com r=|z| e θ um argumento. Argumentos que diferem por múltiplos de 2π representam o mesmo número.",
+        "Para converter a forma algébrica, calcule r e determine cosθ=a/r e senθ=b/r, respeitando o quadrante.",
+        "A fórmula de De Moivre estabelece zⁿ=rⁿ(cos nθ+i sen nθ) para expoentes inteiros. Ela facilita potências e a obtenção de raízes complexas."
+      ],
+      "worked": [
+        "1+i=√2(cos45°+i sen45°).",
+        "[2(cos30°+i sen30°)]³=8i."
+      ],
+      "warnings": [
+        "Não multiplique o módulo pelo expoente; ele deve ser elevado à potência."
+      ],
+      "check": [
+        "Escreva −2i na forma trigonométrica: 2(cos270°+i sen270°)."
+      ]
+    },
+    "Produto de complexos": {
+      "theory": [
+        "A multiplicação utiliza a distributividade e i²=−1. Assim, (a+bi)(c+di)=(ac−bd)+(ad+bc)i.",
+        "O produto de um complexo pelo conjugado é real não negativo: (a+bi)(a−bi)=a²+b².",
+        "Na interpretação polar, multiplicar complexos não nulos multiplica seus módulos e soma seus argumentos, explicando rotações e mudanças de escala."
+      ],
+      "worked": [
+        "(2+3i)(1−i)=5+i.",
+        "(3+2i)(3−2i)=13."
+      ],
+      "warnings": [
+        "O produto bi×di é −bd, não +bd."
+      ],
+      "check": [
+        "(1+2i)(3+i)=1+7i."
+      ]
+    },
+    "Conjugado complexo": {
+      "theory": [
+        "O conjugado de z=a+bi é z̄=a−bi. Ele preserva a parte real e inverte o sinal da imaginária.",
+        "O produto zz̄=a²+b² é real e não negativo. A soma z+z̄=2a permite recuperar a parte real.",
+        "Geometricamente, a conjugação reflete o ponto no eixo real. Ela preserva o módulo e transforma o argumento em seu oposto módulo 2π."
+      ],
+      "worked": [
+        "O conjugado de 4−3i é 4+3i.",
+        "(2+5i)(2−5i)=29."
+      ],
+      "warnings": [
+        "Não inverta o sinal da parte real ao conjugar."
+      ],
+      "check": [
+        "O conjugado de −7+2i é −7−2i."
+      ]
+    }
   }
 };
 function norm(s:string){return s.toLocaleLowerCase("pt-BR").normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim();}
