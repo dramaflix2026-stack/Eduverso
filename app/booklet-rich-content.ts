@@ -8511,6 +8511,178 @@ const portugueseEditorial:Record<string,Record<string,DeepChapter>>={
         "Analise 'Quando a aula começou, nós já tínhamos lido o texto'. Resposta: começou é perfeito; tínhamos lido é mais-que-perfeito composto."
       ]
     }
+  },
+  "Preposições e conjunções": {
+    "Preposição e relação entre termos": {
+      "theory": [
+        "Preposições são palavras invariáveis que estabelecem relações de dependência entre constituintes. Introduzem complementos e adjuntos, articulando nomes, verbos e outros elementos da oração.",
+        "A relação semântica pode expressar origem, destino, instrumento, matéria, causa ou finalidade. Uma mesma preposição assume valores diferentes conforme os termos associados.",
+        "Para analisar uma construção, identifique o termo regente e o termo introduzido pela preposição. Diferencie exigência sintática de circunstância acrescentada ao enunciado."
+      ],
+      "worked": [
+        "Em 'preciso de ajuda', de introduz complemento exigido pelo verbo.",
+        "Em 'escreveu com lápis', com introduz instrumento."
+      ],
+      "warnings": [
+        "Não atribua um significado único a cada preposição."
+      ],
+      "check": [
+        "Identifique o valor de de em 'mesa de madeira'. Resposta: matéria."
+      ]
+    },
+    "Preposições essenciais e acidentais": {
+      "theory": [
+        "Preposições essenciais são formas tradicionalmente classificadas como preposições, entre elas a, ante, após, até, com, contra, de, desde, em, entre, para, por, sem, sob e sobre.",
+        "Preposições acidentais são palavras de outras classes que, em determinados contextos, passam a estabelecer relações prepositivas, como conforme, durante, mediante e segundo.",
+        "A classificação depende do emprego efetivo. Segundo pode indicar ordem como numeral ou conformidade como preposição; conforme pode também introduzir uma oração."
+      ],
+      "worked": [
+        "Durante a aula, os alunos anotaram: durante introduz circunstância temporal.",
+        "Segundo o relatório, houve melhora: segundo indica conformidade com uma fonte."
+      ],
+      "warnings": [
+        "Não classifique uma palavra sem observar seu contexto."
+      ],
+      "check": [
+        "Classifique mediante em 'Entrada mediante autorização'. Resposta: preposição acidental."
+      ]
+    },
+    "Contrações e combinações": {
+      "theory": [
+        "Preposições podem unir-se a artigos, pronomes e outros elementos. Na terminologia escolar, combinação ocorre sem perda fonética relevante, enquanto contração envolve alteração ou fusão de formas.",
+        "A união de a com o produz ao; de com o produz do; em com a produz na. A fusão de a preposição com a artigo feminino é marcada pelo acento grave.",
+        "Reconhecer os elementos originais permite analisar a regência e a determinação nominal. Nem toda ocorrência de a representa simultaneamente preposição e artigo."
+      ],
+      "worked": [
+        "Ao mercado resulta de a mais o.",
+        "Na escola resulta de em mais a; à escola resulta de a mais a."
+      ],
+      "warnings": [
+        "Não empregue acento grave em ao."
+      ],
+      "check": [
+        "Decomponha 'pelas'. Resposta: por mais as."
+      ]
+    },
+    "Regência e sentido": {
+      "theory": [
+        "Regência descreve as relações pelas quais um verbo ou nome seleciona complementos, frequentemente introduzidos por preposição específica.",
+        "A mudança de preposição pode acompanhar mudança de significado ou de estrutura argumental. Na norma formal, assistir a um filme significa vê-lo; assistir um paciente pode significar prestar assistência.",
+        "A revisão deve considerar a acepção do termo regente e a construção completa. A regência nominal também ocorre em expressões como necessidade de apoio e respeito a regras."
+      ],
+      "worked": [
+        "Gosto de música: gostar seleciona de.",
+        "Sou favorável à proposta: favorável seleciona a, que se funde com o artigo."
+      ],
+      "warnings": [
+        "Não escolha a preposição apenas por analogia sonora."
+      ],
+      "check": [
+        "Corrija 'Obedeceu as regras'. Resposta: Obedeceu às regras."
+      ]
+    },
+    "Conjunções coordenativas aditivas": {
+      "theory": [
+        "Conjunções aditivas articulam constituintes ou orações estabelecendo relação de acréscimo. E e nem são exemplos frequentes.",
+        "A construção correlativa não só... mas também acrescenta informações e pode conferir ênfase ao segundo elemento. Nem normalmente acrescenta conteúdo negativo.",
+        "O valor de um conectivo depende do contexto. E pode sugerir sequência temporal, consequência ou contraste, além da adição propriamente dita."
+      ],
+      "worked": [
+        "Leu o texto e resolveu as questões: acréscimo de ações.",
+        "Não telefonou nem escreveu: adição negativa."
+      ],
+      "warnings": [
+        "Não suponha que e sempre expresse apenas soma."
+      ],
+      "check": [
+        "Una 'Não estudou. Não revisou.' Resposta: Não estudou nem revisou."
+      ]
+    },
+    "Conjunções adversativas e alternativas": {
+      "theory": [
+        "Conjunções adversativas estabelecem oposição, contraste ou quebra de expectativa entre unidades coordenadas. Mas, porém, contudo e entretanto são exemplos.",
+        "Conjunções alternativas apresentam possibilidades, alternância ou escolha. Ou e estruturas correlativas como ora... ora podem organizar essas relações.",
+        "A interpretação depende da compatibilidade entre alternativas. Ou pode expressar escolha exclusiva ou possibilidades não excludentes, conforme o contexto."
+      ],
+      "worked": [
+        "Estudou bastante, mas não passou: quebra de expectativa.",
+        "Ou revisamos hoje, ou revisamos amanhã: alternativas temporais."
+      ],
+      "warnings": [
+        "Não confunda oposição com exclusão entre alternativas."
+      ],
+      "check": [
+        "Classifique porém em 'Tentou, porém desistiu'. Resposta: adversativa."
+      ]
+    },
+    "Conjunções conclusivas e explicativas": {
+      "theory": [
+        "Conectivos conclusivos introduzem uma conclusão ou consequência inferida a partir de uma informação anterior. Logo, portanto e por conseguinte são exemplos.",
+        "Conjunções explicativas apresentam justificativa para uma afirmação, ordem ou recomendação. Porque e pois podem exercer essa função em determinados contextos.",
+        "A posição e a relação discursiva ajudam a distinguir valores. Pois posposto ao verbo pode ser conclusivo; antes do verbo, frequentemente introduz explicação."
+      ],
+      "worked": [
+        "Estudou regularmente; portanto, estava preparado: conclusão.",
+        "Feche a janela, porque está frio: justificativa da ordem."
+      ],
+      "warnings": [
+        "Não classifique porque como explicativo em todos os contextos."
+      ],
+      "check": [
+        "Classifique logo em 'O prazo acabou; logo, não podemos enviar'. Resposta: conclusivo."
+      ]
+    },
+    "Conjunções subordinativas causais e condicionais": {
+      "theory": [
+        "Conjunções causais introduzem circunstâncias apresentadas como motivo de um acontecimento. Porque, visto que e já que são exemplos.",
+        "Conjunções condicionais introduzem uma condição para a realização ou validade de outra situação. Se, caso e desde que podem assumir esse valor.",
+        "A distinção envolve a relação entre os acontecimentos: a causa explica uma ocorrência, enquanto a condição estabelece uma hipótese ou requisito. O modo verbal pode contribuir para essa interpretação."
+      ],
+      "worked": [
+        "Faltou porque estava doente: causa.",
+        "Se estudar, terá mais chances: condição."
+      ],
+      "warnings": [
+        "Não confunda condição com garantia de resultado."
+      ],
+      "check": [
+        "Classifique caso em 'Caso chova, ficaremos em casa'. Resposta: condicional."
+      ]
+    },
+    "Concessivas, finais e temporais": {
+      "theory": [
+        "Conjunções concessivas apresentam circunstância que poderia impedir um acontecimento, mas não o impede. Embora e ainda que são exemplos.",
+        "Conjunções finais expressam finalidade, como para que e a fim de que. Conjunções temporais situam acontecimentos em relação a outros, como quando, enquanto e assim que.",
+        "Para identificar a relação, pergunte se a oração subordinada apresenta obstáculo, objetivo ou referência temporal. Observe também a seleção de modos verbais."
+      ],
+      "worked": [
+        "Embora estivesse cansado, estudou: concessão.",
+        "Revisou para que pudesse explicar o assunto: finalidade."
+      ],
+      "warnings": [
+        "Não confunda concessão subordinativa com coordenação adversativa."
+      ],
+      "check": [
+        "Classifique quando em 'Quando chegou, a aula começou'. Resposta: temporal."
+      ]
+    },
+    "Revisão das relações lógicas": {
+      "theory": [
+        "A revisão dos conectivos exige identificar a relação de sentido entre os segmentos, além da classificação gramatical de cada forma.",
+        "Compare causa, consequência, oposição, concessão, condição, finalidade e tempo. A substituição de um conectivo por outro pode alterar a argumentação ou exigir mudanças sintáticas.",
+        "Em textos argumentativos, escolha conectivos que expressem relações efetivamente sustentadas pelas ideias. A presença de portanto não transforma uma afirmação sem fundamento em conclusão válida."
+      ],
+      "worked": [
+        "Embora chovesse, saiu: concessão; chovia, mas saiu: contraste coordenado.",
+        "Estudou porque queria aprender: causa; estudou para aprender: finalidade."
+      ],
+      "warnings": [
+        "Não substitua conectivos apenas para evitar repetição sem verificar o sentido."
+      ],
+      "check": [
+        "Complete 'O prazo terminou; ___, não serão aceitas inscrições'. Resposta possível: portanto, indicando conclusão."
+      ]
+    }
   }
 };
 function norm(s:string){return s.toLocaleLowerCase("pt-BR").normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim();}
