@@ -8167,6 +8167,178 @@ const portugueseEditorial:Record<string,Record<string,DeepChapter>>={
         "Compare 'Elas falam baixo' e 'As mesas são baixas'. Resposta: baixo tem função adverbial; baixas é adjetivo."
       ]
     }
+  },
+  "Pronomes": {
+    "Pessoas do discurso": {
+      "theory": [
+        "As pessoas do discurso organizam a comunicação em torno de quem fala, de quem recebe a mensagem e de quem ou do que se fala. A primeira pessoa corresponde ao enunciador, a segunda ao interlocutor e a terceira aos demais referentes.",
+        "Os pronomes pessoais expressam essas relações e podem indicar singular ou plural. No português brasileiro, você designa o interlocutor, mas exige concordância verbal de terceira pessoa.",
+        "A interpretação depende da situação comunicativa: o referente de eu muda quando muda o falante. Em diálogos, essa alternância permite acompanhar as diferentes perspectivas."
+      ],
+      "worked": [
+        "Em 'Eu estudo', eu indica primeira pessoa do singular.",
+        "Em 'Vocês estudam', vocês indica os interlocutores, com verbo na terceira pessoa do plural."
+      ],
+      "warnings": [
+        "Não confunda pessoa do discurso com pessoa da concordância verbal."
+      ],
+      "check": [
+        "Identifique a pessoa verbal em 'Você chegou'. Resposta: terceira pessoa do singular."
+      ]
+    },
+    "Pronomes retos e oblíquos": {
+      "theory": [
+        "Os pronomes pessoais retos exercem tipicamente a função de sujeito. Os oblíquos desempenham funções complementares e podem ser átonos ou tônicos.",
+        "Os átonos o, a, os e as geralmente representam objetos diretos; lhe e lhes representam tipicamente objetos indiretos. Me, te, nos e vos podem desempenhar ambas as funções.",
+        "Os oblíquos tônicos aparecem frequentemente após preposição. A escolha entre eu e mim depende da função: em para eu estudar, eu é sujeito do infinitivo."
+      ],
+      "worked": [
+        "'Ela me viu': me é objeto direto.",
+        "'Entreguei-lhe o livro': lhe é objeto indireto."
+      ],
+      "warnings": [
+        "Evite usar mim como sujeito de infinitivo na escrita formal."
+      ],
+      "check": [
+        "Complete 'Trouxe o livro para ___ ler'. Resposta: eu."
+      ]
+    },
+    "Pronomes de tratamento": {
+      "theory": [
+        "Pronomes e expressões de tratamento estabelecem relações de formalidade, respeito ou proximidade com o interlocutor. Seu emprego depende do gênero textual e da situação institucional.",
+        "Embora se refiram ao interlocutor, formas como Vossa Excelência e você exigem concordância verbal de terceira pessoa. Os possessivos associados seguem essa construção.",
+        "Na tradição formal, Vossa é empregado ao dirigir-se à autoridade e Sua ao mencioná-la. A escolha concreta deve respeitar as convenções do documento e da instituição."
+      ],
+      "worked": [
+        "'Vossa Excelência recebeu o documento?' dirige-se à autoridade.",
+        "'Sua Excelência recebeu o documento' menciona a autoridade."
+      ],
+      "warnings": [
+        "Não empregue verbo na segunda pessoa com Vossa Excelência."
+      ],
+      "check": [
+        "Corrija 'Vossa Excelência decidistes'. Resposta: Vossa Excelência decidiu."
+      ]
+    },
+    "Pronomes possessivos": {
+      "theory": [
+        "Possessivos estabelecem relações entre um referente e uma pessoa do discurso. Essas relações podem expressar posse, parentesco, autoria ou outros vínculos.",
+        "Meu, teu, seu, nosso e vosso apresentam flexões que concordam com o elemento possuído, não necessariamente com o gênero ou número do possuidor.",
+        "Seu e sua podem gerar ambiguidade quando há vários referentes de terceira pessoa. Construções com dele ou dela ajudam a explicitar a relação."
+      ],
+      "worked": [
+        "'Minhas anotações': minhas concorda com anotações.",
+        "'Ana encontrou Pedro e leu seu relatório': o possuidor pode ser ambíguo."
+      ],
+      "warnings": [
+        "Não interprete todo possessivo como propriedade material."
+      ],
+      "check": [
+        "Reescreva a frase anterior indicando que o relatório pertence a Pedro. Resposta: Ana encontrou Pedro e leu o relatório dele."
+      ]
+    },
+    "Pronomes demonstrativos": {
+      "theory": [
+        "Demonstrativos situam referentes no espaço, no tempo ou na organização do texto. Este, esse e aquele apresentam flexões de gênero e número; isto, isso e aquilo são invariáveis.",
+        "Na distinção tradicional, este indica proximidade do falante, esse do interlocutor e aquele distância de ambos. No uso brasileiro, este e esse frequentemente se sobrepõem.",
+        "Na organização textual, demonstrativos podem antecipar ou retomar informações. A interpretação exige observar a referência efetiva, não apenas memorizar regras espaciais."
+      ],
+      "worked": [
+        "'Isto é importante: revisar diariamente' antecipa informação.",
+        "'Estudamos diariamente. Isso ajudou' retoma informação."
+      ],
+      "warnings": [
+        "Não suponha que todo demonstrativo indique distância física."
+      ],
+      "check": [
+        "Identifique a referência de isso no segundo exemplo. Resposta: o hábito de estudar diariamente."
+      ]
+    },
+    "Pronomes indefinidos": {
+      "theory": [
+        "Pronomes indefinidos referem-se a pessoas, coisas ou quantidades sem identificação precisa. Exemplos incluem alguém, ninguém, tudo, algum e vários.",
+        "Algumas formas são invariáveis, enquanto outras concordam com o substantivo. A posição pode alterar o significado, como em algum problema e problema algum.",
+        "A interpretação também depende da polaridade da oração. Em português, construções como não vi ninguém são regulares e expressam uma única negação semântica."
+      ],
+      "worked": [
+        "'Alguém telefonou': referente não identificado.",
+        "'Não encontrei problema algum': ausência de problemas."
+      ],
+      "warnings": [
+        "Não trate a dupla marcação negativa portuguesa como erro lógico."
+      ],
+      "check": [
+        "Identifique o indefinido em 'Poucos alunos faltaram'. Resposta: poucos."
+      ]
+    },
+    "Pronomes interrogativos": {
+      "theory": [
+        "Pronomes interrogativos introduzem perguntas diretas ou indiretas sobre identidade, escolha ou quantidade. Quem, que, qual e quanto são formas frequentes.",
+        "A pergunta indireta integra outra oração e não exige ponto de interrogação quando o período é declarativo. A função interrogativa permanece presente.",
+        "Qual e quanto podem apresentar flexões conforme a construção. A escolha depende do tipo de informação solicitada e da função sintática."
+      ],
+      "worked": [
+        "'Quem chegou?' solicita identificação de pessoa.",
+        "'Não sei quantos chegaram' contém interrogativa indireta."
+      ],
+      "warnings": [
+        "Não confunda ausência de ponto de interrogação com ausência de interrogativa."
+      ],
+      "check": [
+        "Identifique o interrogativo em 'Perguntei qual era o horário'. Resposta: qual."
+      ]
+    },
+    "Pronomes relativos": {
+      "theory": [
+        "Pronomes relativos retomam antecedentes e introduzem orações subordinadas adjetivas. Que, quem, o qual, cujo e onde são formas recorrentes.",
+        "A escolha depende da função sintática e da relação com o antecedente. A preposição exigida pelo verbo ou nome deve ser preservada antes do relativo.",
+        "Cujo estabelece relação possessiva e concorda com o termo seguinte, sem artigo entre ambos. Onde indica lugar na norma formal."
+      ],
+      "worked": [
+        "'O livro de que preciso': precisar exige de.",
+        "'A autora cujo livro li': cujo relaciona autora e livro."
+      ],
+      "warnings": [
+        "Evite cujo o livro e onde para antecedentes sem sentido locativo em textos formais."
+      ],
+      "check": [
+        "Corrija 'O assunto que gosto'. Resposta: O assunto de que gosto."
+      ]
+    },
+    "Ambiguidade pronominal": {
+      "theory": [
+        "A ambiguidade pronominal ocorre quando mais de um referente pode ser associado a um pronome. Isso pode dificultar a compreensão de quem realiza uma ação ou possui determinado objeto.",
+        "A concordância de gênero e número ajuda a restringir referentes, mas nem sempre resolve a ambiguidade. A proximidade textual também não garante uma interpretação única.",
+        "Para revisar, explicite o referente por meio de substantivo, nome próprio ou expressão possessiva inequívoca. Preserve a informação original sem acrescentar fatos não estabelecidos."
+      ],
+      "worked": [
+        "'Ana disse a Maria que ela venceu': ela pode indicar Ana ou Maria.",
+        "'Ana informou Maria da vitória de Maria' explicita uma das interpretações."
+      ],
+      "warnings": [
+        "Não escolha arbitrariamente um referente quando o contexto não permite decidir."
+      ],
+      "check": [
+        "Reescreva 'Pedro encontrou João em sua casa' indicando a casa de João. Resposta: Pedro encontrou João na casa de João."
+      ]
+    },
+    "Revisão integrada de pronomes": {
+      "theory": [
+        "A análise integrada de pronomes considera classe, função sintática, concordância e referência textual. Um pronome pode substituir um grupo nominal ou acompanhar um substantivo.",
+        "Identifique primeiro o referente e a relação estabelecida. Depois examine a função na oração, a regência e as marcas de pessoa, gênero e número pertinentes.",
+        "Em textos mais extensos, revise a cadeia de referências para garantir continuidade temática e evitar ambiguidades. A substituição deve preservar o sentido e a adequação ao registro."
+      ],
+      "worked": [
+        "'Li o artigo e o recomendei': o retoma artigo como objeto direto.",
+        "'A pesquisadora cujo estudo citei chegou': cujo estabelece relação possessiva."
+      ],
+      "warnings": [
+        "Não classifique todo que como pronome relativo; verifique se retoma antecedente."
+      ],
+      "check": [
+        "Analise 'Ela entregou seu trabalho ao professor que a orientou'. Resposta: ela é pessoal reto, seu possessivo, que relativo e a pessoal oblíquo."
+      ]
+    }
   }
 };
 function norm(s:string){return s.toLocaleLowerCase("pt-BR").normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim();}
