@@ -385,18 +385,52 @@ async function main(){
   assert.equal(merged.reviewed,20);assert.equal(merged.requested,20);assert.equal(merged.missing.length,0);
   console.log("Matemática print Álgebra: "+format+"; 20/20 capítulos editoriais SEM IA");
  }
- // Inventory across all mathematics topics: expose actual gaps without disguising them as complete.
- const {mathTopics}=require("../app/math-curriculum.ts");
- for(const topic of mathTopics){
-  const lessons=topic==="Frações"?fractionUnits.map(l=>({...l,feedback:l.explain})):getMathLessons(topic).map(l=>({...l,explain:l.body}));
-  let reviewed=0;const missing=[];
-  for(let offset=0;offset<lessons.length;offset+=20){
-   const batch=lessons.slice(offset,offset+20);
-   const r=createOfflineBooklet({subject:"Matemática",topic,limit:batch.length,lessons:batch,format:"teoria",sourceSubject:"Matemática",sourceTopic:topic});
-   reviewed+=r.reviewed;missing.push(...r.missing);
+ // Audit the exact school catalog rendered by the platform, including Frações.
+ // Keep diagnostic output separate from pass/fail claims; unfinished topics remain visible.
+ const shell=ts.createSourceFile("platform-shell.tsx",fs.readFileSync(path.join(__dirname,"../app/plataforma/platform-shell.tsx"),"utf8"),ts.ScriptTarget.Latest,true,ts.ScriptKind.TSX);
+ const property=(node,key)=>node.properties.find(p=>ts.isPropertyAssignment(p)&&p.name.getText(shell).replace(/^["']|["']$/g,"")===key)?.initializer;
+ const declarations=shell.statements.filter(ts.isVariableStatement).flatMap(n=>Array.from(n.declarationList.declarations));
+ const catalog=declarations.find(d=>d.name.getText(shell)==="subjects")?.initializer;
+ assert.ok(catalog&&ts.isArrayLiteralExpression(catalog),"Catálogo da plataforma não localizado");
+ const schoolNames=["Matemática","Português","Física","Química","Biologia","História","Geografia","Inglês","Anatomia"];
+ const selection=catalog.elements.filter(ts.isObjectLiteralExpression).map(n=>({subject:property(n,"name")?.text,topics:property(n,"topics")?.elements?.filter(ts.isObjectLiteralExpression).map(t=>property(t,"name")?.text)})).filter(s=>schoolNames.includes(s.subject));
+ assert.equal(selection.length,schoolNames.length);
+ selection.push({subject:"ENEM e Vestibulares",topics:["Matemática ENEM","Redação ENEM","Ciências da Natureza","Educação física","Filosofia","Sociologia","Artes","Espanhol"]});
+ const {getDeepChapter}=require("../app/booklet-rich-content.ts");
+ const normTitle=s=>s.trim().normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+ const report=[];
+ for(const {subject,topics} of selection){
+  const total={subject,topics:topics.length,chapters:0,unique:0,linked:0,withoutEditorial:0,offlineTheory:0,offlineActivities:0,duplicateSlots:0,emptyTopics:0};
+  const topicReports=[];
+  for(const topic of topics){
+   const lessons=subject==="Matemática"?(topic==="Frações"?fractionUnits.map(l=>({...l,feedback:l.explain})):getMathLessons(topic).map(l=>({...l,explain:l.body}))):getLessons(subject,topic).map(l=>({...l,body:l.explain}));
+   const unique=new Set(lessons.map(l=>normTitle(l.title))).size;
+   const row={topic,chapters:lessons.length,unique,linked:0,withoutEditorial:0,offlineTheory:0,offlineActivities:0,duplicateSlots:lessons.length-unique,emptyTopics:lessons.length?0:1,missingEditorial:[],insufficient:[],duplicates:[]};
+   const seen=new Set();
+   for(const lesson of lessons){
+    const key=normTitle(lesson.title);
+    if(seen.has(key))row.duplicates.push(lesson.title);seen.add(key);
+    if(getDeepChapter(subject,topic,lesson.title))row.linked++;
+    else{row.withoutEditorial++;row.missingEditorial.push(lesson.title);}
+   }
+   for(const format of ["teoria","com-atividades"]){
+    for(let offset=0;offset<lessons.length;offset+=20){
+     const batch=lessons.slice(offset,offset+20);
+     const result=createOfflineBooklet({subject,topic,limit:batch.length,lessons:batch,format,sourceSubject:subject,sourceTopic:topic});
+     row[format==="teoria"?"offlineTheory":"offlineActivities"]+=result.reviewed;
+     if(format==="teoria")row.insufficient.push(...result.missing);
+    }
+   }
+   for(const key of ["chapters","unique","linked","withoutEditorial","offlineTheory","offlineActivities","duplicateSlots","emptyTopics"])total[key]+=row[key];
+   topicReports.push(row);
+   if(row.offlineTheory!==row.chapters||row.offlineActivities!==row.chapters||row.duplicateSlots||row.emptyTopics)console.log("AUDITORIA LACUNA "+subject+" / "+topic+": "+row.offlineTheory+"/"+row.chapters+" teoria; "+row.offlineActivities+" atividades; "+row.withoutEditorial+" sem vínculo; "+row.duplicateSlots+" duplicados");
   }
-  console.log("AUDITORIA MATEMÁTICA "+topic+": "+reviewed+"/"+lessons.length+(missing.length?" | "+missing.join("; "):""));
+  console.log("AUDITORIA INTEGRACAO "+JSON.stringify(total));
+  report.push({...total,details:topicReports});
  }
+ fs.mkdirSync(path.join(__dirname,"../test-artifacts"),{recursive:true});
+ fs.writeFileSync(path.join(__dirname,"../test-artifacts/booklet-coverage-audit.json"),JSON.stringify(report,null,2));
+ console.log("AUDITORIA GLOBAL "+JSON.stringify(report.reduce((acc,r)=>{for(const key of ["topics","chapters","unique","linked","withoutEditorial","offlineTheory","offlineActivities","duplicateSlots","emptyTopics"])acc[key]=(acc[key]||0)+r[key];return acc;},{})));
 
  // Reproduce the reported four-topic selection, 5 chapters per topic, in both formats.
  // Synthetic paragraphs verify only structure, ordering and preservation, not factual content or real AI.
