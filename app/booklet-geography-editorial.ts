@@ -1462,10 +1462,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
   "Questões Ambientais": {
     "Mudança climática": {
       "theory": [
-        "Mudança climática envolve alterações persistentes nas estatísticas do clima. O aquecimento global recente é impulsionado principalmente por emissões humanas de gases de efeito estufa; impactos dependem da exposição e vulnerabilidade."
+        "Mudança climática envolve alterações persistentes nas estatísticas do clima. O aquecimento global recente é impulsionado principalmente por emissões humanas de gases de efeito estufa; impactos dependem da exposição e vulnerabilidade.",
+        "Tempo atmosférico descreve condições em determinado momento; clima corresponde a padrões estatísticos observados em períodos mais extensos. A mudança climática pode alterar médias, variabilidade e frequência de extremos. O aquecimento decorrente das emissões humanas modifica o balanço energético do planeta, mas seus efeitos regionais dependem da circulação atmosférica, dos oceanos e de características locais. A atribuição de eventos extremos utiliza evidências e modelos para comparar probabilidades em diferentes condições climáticas."
       ],
       "worked": [
-        "Ondas de calor podem elevar riscos à saúde em bairros com pouca vegetação e moradias mal ventiladas."
+        "Ondas de calor podem elevar riscos à saúde em bairros com pouca vegetação e moradias mal ventiladas.",
+        "Imagine uma série fictícia de temperaturas médias anuais em que a média de um período de trinta anos é 20 °C e a de um período posterior é 21 °C. Um ano frio dentro do segundo período não elimina a diferença entre as médias. Entretanto, para interpretar uma série real, verifique mudanças de instrumentos, localização das estações, cobertura de dados e variabilidade natural. Uma cidade pode enfrentar aumento de exposição ao calor por aquecimento regional e mudanças na urbanização simultaneamente. Distinguir esses fatores exige comparar observações em escalas diferentes. O planejamento deve considerar cenários de risco, condições sociais e capacidade de adaptação. O exercício mostra por que um episódio meteorológico isolado não comprova nem refuta uma tendência climática."
       ],
       "warnings": [
         "Um dia frio não invalida tendências climáticas de longo prazo."
@@ -1476,10 +1478,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Efeito estufa": {
       "theory": [
-        "Gases atmosféricos absorvem e reemitem parte da radiação infravermelha emitida pela superfície, contribuindo para o equilíbrio térmico terrestre. A elevação de suas concentrações altera o balanço energético."
+        "Gases atmosféricos absorvem e reemitem parte da radiação infravermelha emitida pela superfície, contribuindo para o equilíbrio térmico terrestre. A elevação de suas concentrações altera o balanço energético.",
+        "A superfície terrestre absorve parte da radiação solar e emite radiação infravermelha. Gases como vapor de água, dióxido de carbono e metano interagem com faixas dessa radiação, alterando a transferência de energia na atmosfera. O efeito estufa natural é importante para as condições térmicas do planeta. O aumento das concentrações de certos gases produzido pelas atividades humanas modifica o equilíbrio energético. Retroalimentações, como mudanças no vapor de água e na cobertura de gelo, influenciam a resposta do sistema climático."
       ],
       "worked": [
-        "A queima de combustíveis fósseis adiciona dióxido de carbono à atmosfera e intensifica a retenção de energia no sistema climático."
+        "A queima de combustíveis fósseis adiciona dióxido de carbono à atmosfera e intensifica a retenção de energia no sistema climático.",
+        "Considere um esquema em que chegam 100 unidades de energia solar ao sistema terrestre e 30 são refletidas. Restam 70 unidades absorvidas; em equilíbrio de longo prazo, a energia emitida ao espaço também deve corresponder a 70. Se uma alteração atmosférica reduzir temporariamente a saída de radiação para 68, haverá desequilíbrio de duas unidades até que o sistema responda. Os valores são apenas didáticos. Não interprete gases de efeito estufa como uma barreira que impede toda saída de calor, nem confunda o processo com destruição da camada de ozônio. Identifique no esquema radiação incidente, reflexão, absorção e emissão. A análise diferencia o mecanismo físico natural de sua intensificação por mudanças na composição atmosférica."
       ],
       "warnings": [
         "Efeito estufa natural não é sinônimo de destruição da camada de ozônio."
@@ -1490,10 +1494,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Desmatamento": {
       "theory": [
-        "Desmatamento é a remoção de cobertura florestal, frequentemente associada a mudanças no uso da terra. Pode alterar biodiversidade, fluxos de carbono, água e estabilidade dos solos."
+        "Desmatamento é a remoção de cobertura florestal, frequentemente associada a mudanças no uso da terra. Pode alterar biodiversidade, fluxos de carbono, água e estabilidade dos solos.",
+        "A conversão de florestas pode reduzir habitats, modificar evapotranspiração e alterar armazenamento de carbono. Seus efeitos dependem da extensão, localização, tipo de vegetação e uso posterior do solo. Desmatamento difere de degradação florestal, na qual a cobertura pode permanecer parcialmente presente apesar de alterações ecológicas importantes. Imagens de satélite permitem acompanhar mudanças, mas resolução espacial, nuvens e critérios de classificação influenciam resultados. A recuperação da cobertura arbórea não implica restauração imediata de toda a biodiversidade."
       ],
       "worked": [
-        "Conversão de floresta em pastagem reduz estoques de carbono e modifica a evapotranspiração."
+        "Conversão de floresta em pastagem reduz estoques de carbono e modifica a evapotranspiração.",
+        "Considere uma área hipotética com mil hectares de floresta, dos quais 80 são removidos em um intervalo. A perda corresponde a 8% da cobertura inicial, se não houver outras alterações. Se 20 hectares começarem a se regenerar, a cobertura registrada posteriormente dependerá do critério utilizado para identificar vegetação recuperada. A perda bruta e a variação líquida não são medidas idênticas. Para avaliar impactos, examine conectividade dos fragmentos, espécies presentes, cursos de água e atividades implantadas. Uma área pequena situada entre habitats pode ter importância desproporcional para deslocamento de organismos. Não conclua que todo hectare possui função ecológica idêntica. O exercício relaciona análise quantitativa de cobertura e avaliação territorial dos impactos."
       ],
       "warnings": [
         "Reflorestamento com uma única espécie não recompõe automaticamente a biodiversidade original."
@@ -1504,10 +1510,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Poluição do ar": {
       "theory": [
-        "Poluentes atmosféricos incluem partículas e gases provenientes de combustão, processos industriais e outras fontes. Sua concentração depende de emissão, reações químicas e dispersão atmosférica."
+        "Poluentes atmosféricos incluem partículas e gases provenientes de combustão, processos industriais e outras fontes. Sua concentração depende de emissão, reações químicas e dispersão atmosférica.",
+        "Poluentes primários são emitidos diretamente por fontes; poluentes secundários podem formar-se por reações na atmosfera. Material particulado, óxidos de nitrogênio e ozônio troposférico apresentam origens e comportamentos distintos. A concentração medida resulta da combinação de emissões, dispersão, transformação e remoção. Ventos fracos e determinadas situações de estabilidade atmosférica podem limitar a dispersão. A exposição depende também de onde as pessoas vivem, trabalham e circulam, e não apenas da média de uma cidade."
       ],
       "worked": [
-        "Inversão térmica pode restringir dispersão vertical e agravar concentração de poluentes próximos ao solo."
+        "Inversão térmica pode restringir dispersão vertical e agravar concentração de poluentes próximos ao solo.",
+        "Imagine duas estações de monitoramento fictícias. Uma fica junto a uma avenida movimentada e a outra em área afastada do tráfego intenso. Se a primeira registra maior concentração de partículas durante horários de pico, existe associação que merece investigação. Compare vento, umidade, outras fontes e séries temporais para avaliar a contribuição do transporte. Um episódio de inversão térmica pode dificultar mistura vertical, elevando concentrações mesmo sem crescimento equivalente das emissões. Isso não significa que a inversão produza os poluentes. Medidas de controle podem incluir redução de emissões na fonte e reorganização da mobilidade, conforme diagnóstico. O exercício distingue emissão, concentração e exposição. Para interpretar dados reais, verifique unidade, período de média, poluente e critérios de qualidade aplicáveis."
       ],
       "warnings": [
         "Inversão térmica não produz poluentes por si mesma."
@@ -1518,10 +1526,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Poluição das águas": {
       "theory": [
-        "A degradação da qualidade hídrica pode resultar de esgoto, efluentes industriais, resíduos agrícolas e sedimentos. Fontes pontuais e difusas exigem medidas diferentes."
+        "A degradação da qualidade hídrica pode resultar de esgoto, efluentes industriais, resíduos agrícolas e sedimentos. Fontes pontuais e difusas exigem medidas diferentes.",
+        "Fontes pontuais lançam contaminantes em locais identificáveis, enquanto fontes difusas distribuem contribuições pela superfície de uma bacia. Nutrientes em excesso podem favorecer eutrofização; matéria orgânica biodegradável pode aumentar consumo de oxigênio; determinados contaminantes persistentes exigem monitoramento específico. A concentração não equivale à carga total transportada, pois a vazão também influencia a quantidade que passa por uma seção. Avaliações devem considerar diferentes usos da água e possíveis efeitos sobre ecossistemas e pessoas."
       ],
       "worked": [
-        "Fertilizantes transportados por escoamento podem elevar nutrientes em lagos, favorecendo florações e déficit de oxigênio."
+        "Fertilizantes transportados por escoamento podem elevar nutrientes em lagos, favorecendo florações e déficit de oxigênio.",
+        "Considere um rio fictício com concentração de determinada substância de 2 mg/L e vazão de 10 L/s. A carga instantânea simplificada é 20 mg/s. Após chuva, a concentração diminui para 1 mg/L, mas a vazão sobe para 40 L/s; a carga passa a 40 mg/s. Portanto, uma concentração menor pode coexistir com maior transporte total. Os valores são hipotéticos e não indicam segurança para consumo. Para investigar origens, compare amostras a montante e a jusante, precipitação, usos do solo e horários de lançamento. Tratamento de esgoto pode reduzir contribuições pontuais, enquanto manejo de solo e fertilizantes pode atuar sobre fontes difusas. O exercício demonstra por que qualidade, vazão e carga precisam ser interpretadas conjuntamente."
       ],
       "warnings": [
         "Diluir um contaminante não elimina necessariamente seus efeitos."
@@ -1532,10 +1542,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Resíduos sólidos": {
       "theory": [
-        "A gestão de resíduos prioriza prevenção, redução, reutilização, reciclagem, tratamento e destinação adequada dos rejeitos. Exige separação, logística e responsabilidade dos agentes envolvidos."
+        "A gestão de resíduos prioriza prevenção, redução, reutilização, reciclagem, tratamento e destinação adequada dos rejeitos. Exige separação, logística e responsabilidade dos agentes envolvidos.",
+        "A hierarquia de gestão procura evitar geração de resíduos, reduzir consumo de materiais e favorecer reutilização e reciclagem quando adequadas. Resíduo recuperável e rejeito não são necessariamente equivalentes: rejeito corresponde ao material sem possibilidade viável de recuperação nas condições consideradas. A separação na origem influencia qualidade dos materiais destinados à reciclagem. Resíduos orgânicos podem receber tratamento apropriado, como compostagem em condições controladas. A destinação final precisa considerar características dos materiais e riscos ambientais."
       ],
       "worked": [
-        "Compostagem transforma resíduos orgânicos adequados em material que pode ser utilizado no solo."
+        "Compostagem transforma resíduos orgânicos adequados em material que pode ser utilizado no solo.",
+        "Imagine um município que gera 100 toneladas diárias de resíduos. Em um cenário hipotético, 25 toneladas seguem para recuperação de recicláveis, 30 para tratamento de orgânicos e 45 para destinação final. Se parte das 25 toneladas separadas estiver contaminada e for rejeitada no processamento, o volume efetivamente reciclado será menor. Não confunda quantidade coletada seletivamente com quantidade recuperada. Compare geração por habitante, cobertura de coleta, recuperação efetiva e disposição dos rejeitos. A redução de embalagens pode evitar resíduos antes mesmo da etapa de coleta, enquanto programas de logística reversa atuam sobre produtos específicos. O exercício mostra que melhorar um único indicador não assegura gestão adequada de toda a cadeia e que condições de trabalho dos agentes envolvidos também integram a avaliação."
       ],
       "warnings": [
         "Reciclagem não substitui a redução da geração de resíduos."
@@ -1546,10 +1558,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Ilhas de calor urbanas": {
       "theory": [
-        "O contraste térmico urbano decorre de armazenamento de calor em materiais, baixa evapotranspiração, geometria das edificações e fontes antropogênicas. Pode variar entre dia e noite."
+        "O contraste térmico urbano decorre de armazenamento de calor em materiais, baixa evapotranspiração, geometria das edificações e fontes antropogênicas. Pode variar entre dia e noite.",
+        "Materiais urbanos podem absorver e armazenar energia durante o dia e liberá-la posteriormente. A redução de superfícies vegetadas e úmidas altera evapotranspiração; a geometria das ruas influencia sombra, ventilação e trocas radiativas. O calor liberado por transportes, edifícios e outras atividades também contribui. A ilha de calor não possui intensidade fixa e pode variar dentro da mesma cidade. Medidas de temperatura superficial e temperatura do ar representam grandezas diferentes."
       ],
       "worked": [
-        "Telhados de maior refletância e arborização podem reduzir parte do aquecimento local."
+        "Telhados de maior refletância e arborização podem reduzir parte do aquecimento local.",
+        "Imagine uma pesquisa fictícia que registra 35 °C na superfície de uma praça sombreada e 50 °C em pavimento exposto ao sol. A diferença superficial é 15 °C, mas não permite afirmar que o ar nesses locais difere na mesma magnitude. Para avaliar conforto térmico de pedestres, considere temperatura do ar, radiação, umidade e vento. Realize comparações em horários e condições meteorológicas equivalentes. Arborização apropriada pode oferecer sombra e favorecer evapotranspiração, mas sua efetividade depende de espécie, disponibilidade hídrica e manutenção. Se bairros com menos vegetação também possuem moradias vulneráveis ao calor, os impactos sociais podem ser maiores. O exemplo distingue mecanismos locais da tendência climática global e mostra que estratégias de redução do calor devem avaliar exposição e desigualdade territorial."
       ],
       "warnings": [
         "Temperatura de superfície medida por satélite não equivale diretamente à temperatura do ar."
@@ -1560,10 +1574,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Desertificação": {
       "theory": [
-        "Desertificação é a degradação das terras em zonas áridas, semiáridas e subúmidas secas, resultante de fatores climáticos e atividades humanas. Envolve perda de produtividade e funções ecológicas."
+        "Desertificação é a degradação das terras em zonas áridas, semiáridas e subúmidas secas, resultante de fatores climáticos e atividades humanas. Envolve perda de produtividade e funções ecológicas.",
+        "Desertificação é degradação de terras em zonas áridas, semiáridas e subúmidas secas, relacionada a variações climáticas e atividades humanas. Pode envolver erosão, perda de matéria orgânica, salinização e redução de produtividade biológica. Não corresponde simplesmente ao avanço físico de um deserto sobre outra área. Secas podem agravar condições, mas manejo inadequado e pressão sobre recursos também influenciam a vulnerabilidade. A vegetação de ambientes secos possui adaptações próprias, e sua aparência sazonal não comprova degradação."
       ],
       "worked": [
-        "Sobrepastoreio combinado com seca prolongada pode reduzir cobertura vegetal e agravar erosão em áreas suscetíveis."
+        "Sobrepastoreio combinado com seca prolongada pode reduzir cobertura vegetal e agravar erosão em áreas suscetíveis.",
+        "Considere duas áreas semiáridas hipotéticas submetidas a precipitação semelhante. Uma mantém cobertura vegetal adequada e práticas de conservação do solo; outra apresenta solo exposto e sinais persistentes de erosão. A comparação sugere diferenças de vulnerabilidade, mas exige examinar tipos de solo, declividade e histórico de manejo. Uma fotografia obtida durante a estação seca pode mostrar plantas sem folhas em ambas as áreas. Para distinguir variação sazonal de perda persistente de funções ecológicas, utilize séries temporais, produtividade, cobertura e observações de campo. Medidas de recuperação devem adequar-se às condições locais e às necessidades das comunidades, considerando água e vegetação nativa. O exemplo mostra que baixa precipitação não é sinônimo de desertificação e que o diagnóstico requer evidências de degradação."
       ],
       "warnings": [
         "Desertificação não é simplesmente expansão geográfica de desertos."
@@ -1574,10 +1590,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Mitigação e adaptação": {
       "theory": [
-        "Mitigação climática busca limitar emissões e ampliar remoções de gases de efeito estufa; adaptação reduz danos diante de impactos atuais ou esperados. Medidas podem produzir benefícios conjuntos."
+        "Mitigação climática busca limitar emissões e ampliar remoções de gases de efeito estufa; adaptação reduz danos diante de impactos atuais ou esperados. Medidas podem produzir benefícios conjuntos.",
+        "Mitigação atua sobre as causas da mudança climática, reduzindo emissões ou ampliando remoções de gases de efeito estufa. Adaptação procura reduzir vulnerabilidade e danos ou aproveitar oportunidades decorrentes das condições climáticas. Uma medida pode contribuir para ambos os objetivos, mas sua classificação depende do mecanismo analisado. Risco climático relaciona perigo, exposição e vulnerabilidade. Investimentos precisam considerar efeitos futuros, distribuição de benefícios e possibilidade de transferir riscos para outros territórios."
       ],
       "worked": [
-        "Substituir geração fóssil por renovável contribui para mitigação; preparar alertas de calor contribui para adaptação."
+        "Substituir geração fóssil por renovável contribui para mitigação; preparar alertas de calor contribui para adaptação.",
+        "Imagine uma cidade que substitui iluminação ineficiente para reduzir consumo de eletricidade e implanta áreas sombreadas em locais de grande circulação. A primeira medida pode contribuir para mitigação se reduzir emissões associadas à energia utilizada. A segunda pode diminuir exposição de pedestres ao calor, funcionando como adaptação. Arborização adequada também pode armazenar carbono, embora sua contribuição dependa de crescimento, sobrevivência e manejo. Se a cidade construir uma estrutura contra alagamentos que desloca água para bairros vizinhos, a avaliação precisa considerar o sistema completo. Não basta classificar uma iniciativa como sustentável sem identificar resultados. Compare indicadores de emissões evitadas, pessoas atendidas e redução de exposição. O exercício distingue objetivos complementares e evidencia que adaptação e mitigação não são alternativas mutuamente excludentes."
       ],
       "warnings": [
         "Adaptação não substitui a necessidade de reduzir emissões."
@@ -1588,10 +1606,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Desenvolvimento sustentável": {
       "theory": [
-        "Desenvolvimento sustentável busca atender necessidades presentes sem comprometer a capacidade de gerações futuras, integrando dimensões ambientais, sociais e econômicas."
+        "Desenvolvimento sustentável busca atender necessidades presentes sem comprometer a capacidade de gerações futuras, integrando dimensões ambientais, sociais e econômicas.",
+        "O desenvolvimento sustentável articula necessidades sociais, viabilidade econômica e conservação das condições ambientais que sustentam a vida. Decisões presentes podem produzir benefícios imediatos e custos futuros, distribuídos de maneira desigual. A avaliação deve considerar ciclo de vida, uso de recursos, impactos acumulados e participação dos grupos afetados. Eficiência por unidade produzida pode reduzir impactos relativos sem garantir redução absoluta se o volume total crescer. Indicadores precisam refletir objetivos concretos, não apenas declarações institucionais."
       ],
       "worked": [
-        "Uma política de eficiência energética pode reduzir emissões e custos, mas precisa considerar acesso e impactos produtivos."
+        "Uma política de eficiência energética pode reduzir emissões e custos, mas precisa considerar acesso e impactos produtivos.",
+        "Imagine uma fábrica que reduz consumo de água de dez para oito litros por unidade, mas aumenta produção de mil para duas mil unidades. A intensidade hídrica cai 20%, enquanto o consumo total cresce de dez mil para dezesseis mil litros. A melhoria de eficiência é real, porém não houve redução absoluta. Para avaliar sustentabilidade, examine disponibilidade local de água, qualidade dos efluentes, condições de trabalho e valor gerado. Uma medida complementar pode recuperar água em processos adequados, desde que sejam avaliados consumo energético e qualidade necessária. Compare resultados ao longo do tempo e considere a distribuição dos benefícios e custos. O exercício demonstra que ganhos relativos, limites ambientais e objetivos sociais devem ser analisados conjuntamente antes de classificar uma trajetória de desenvolvimento."
       ],
       "warnings": [
         "Crescimento econômico isolado não comprova sustentabilidade."
@@ -1604,10 +1624,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
   "Energia e Recursos Naturais": {
     "Recursos renováveis e não renováveis": {
       "theory": [
-        "Recursos renováveis podem se recompor em escalas temporais relevantes ao uso humano, desde que a exploração respeite sua capacidade de regeneração. Não renováveis possuem estoques cuja reposição natural é muito lenta."
+        "Recursos renováveis podem se recompor em escalas temporais relevantes ao uso humano, desde que a exploração respeite sua capacidade de regeneração. Não renováveis possuem estoques cuja reposição natural é muito lenta.",
+        "Recursos renováveis dependem de fluxos naturais ou processos de regeneração em escalas relevantes, como radiação solar, vento e determinados recursos biológicos. A renovabilidade não garante disponibilidade contínua nem ausência de impactos. Recursos não renováveis, como combustíveis fósseis e muitos minerais, possuem reposição geológica muito lenta em relação à exploração. Reservas economicamente utilizáveis dependem de conhecimento, tecnologia e condições econômicas, não correspondendo necessariamente a todo recurso existente. Reciclagem pode reduzir demanda por extração de materiais."
       ],
       "worked": [
-        "Florestas manejadas podem regenerar biomassa; jazidas de petróleo não se recompõem em escala humana."
+        "Florestas manejadas podem regenerar biomassa; jazidas de petróleo não se recompõem em escala humana.",
+        "Considere uma floresta hipotética manejada em que o crescimento líquido de biomassa aproveitável é estimado em mil toneladas anuais. Se a retirada alcançar 1.300 toneladas por ano de modo persistente, o estoque poderá diminuir, considerando as hipóteses simplificadas do exemplo. Ainda que a biomassa seja renovável, a taxa de retirada supera a regeneração estimada. Compare com um recurso mineral cujo estoque não se recompõe em ritmo semelhante; reaproveitar o material pode prolongar sua utilização, mas não torna a jazida renovável. Para avaliar uma fonte energética, considere disponibilidade, impactos de extração, transformação e descarte. O exercício diferencia natureza do recurso, ritmo de exploração e sustentabilidade do uso."
       ],
       "warnings": [
         "Renovável não significa inesgotável ou sem impacto."
@@ -1618,10 +1640,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Energia hidrelétrica": {
       "theory": [
-        "Hidrelétricas convertem energia da água em eletricidade por turbinas e geradores. Produção depende de vazão, desnível e eficiência; reservatórios podem modificar ecossistemas e usos territoriais."
+        "Hidrelétricas convertem energia da água em eletricidade por turbinas e geradores. Produção depende de vazão, desnível e eficiência; reservatórios podem modificar ecossistemas e usos territoriais.",
+        "A potência hidráulica disponível depende da vazão, do desnível e da aceleração da gravidade. Em modelo simplificado, a potência elétrica é aproximadamente densidade da água multiplicada por gravidade, vazão, altura de queda e rendimento. A energia produzida corresponde à potência integrada no tempo. Reservatórios podem permitir alguma regularização de geração, dependendo de capacidade e operação, mas modificam ambientes fluviais e ocupação territorial. Usinas a fio d'água também apresentam impactos e dependência da vazão."
       ],
       "worked": [
-        "Uma estiagem pode reduzir geração disponível, dependendo dos estoques e da operação do sistema."
+        "Uma estiagem pode reduzir geração disponível, dependendo dos estoques e da operação do sistema.",
+        "Considere uma instalação hipotética com vazão de 10 m³/s, altura útil de 20 m e rendimento de 80%. Adotando densidade de 1.000 kg/m³ e gravidade de 10 m/s², a potência estimada é 1,6 MW. Se operar nessa potência durante cinco horas, produzirá 8 MWh. Uma redução de vazão pela metade reduziria a potência aproximadamente pela metade, mantendo as demais condições. O cálculo não representa avaliação de uma usina real. Para analisar impactos, considere inundação de áreas, conectividade dos rios, sedimentos, usos a jusante e comunidades afetadas. A geração renovável não implica ausência de impactos territoriais. O exemplo distingue potência instalada, geração efetiva e condições ambientais necessárias à operação."
       ],
       "warnings": [
         "Energia hidrelétrica não é ambientalmente neutra."
@@ -1632,10 +1656,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Energia solar": {
       "theory": [
-        "A energia solar pode ser convertida diretamente em eletricidade por módulos fotovoltaicos ou aproveitada como calor. Produção varia com irradiância, temperatura, sombreamento e instalação."
+        "A energia solar pode ser convertida diretamente em eletricidade por módulos fotovoltaicos ou aproveitada como calor. Produção varia com irradiância, temperatura, sombreamento e instalação.",
+        "Módulos fotovoltaicos convertem parte da energia da radiação solar em eletricidade. Sistemas solares térmicos aproveitam o calor para finalidades como aquecimento de água. A produção fotovoltaica varia com irradiância, orientação, sombreamento, temperatura dos módulos e perdas elétricas. Potência nominal é medida sob condições padronizadas e não corresponde a produção constante. Sistemas distribuídos e grandes instalações apresentam necessidades distintas de área, conexão à rede e manutenção."
       ],
       "worked": [
-        "Um sistema fotovoltaico gera menos energia sob forte nebulosidade, mas pode continuar produzindo."
+        "Um sistema fotovoltaico gera menos energia sob forte nebulosidade, mas pode continuar produzindo.",
+        "Imagine um sistema fotovoltaico hipotético de 4 kW de potência nominal. Se produzir energia equivalente a quatro horas diárias nessa potência, a geração será aproximadamente 16 kWh por dia, antes de perdas adicionais não incluídas na hipótese. Isso não significa que opere exatamente a 4 kW durante quatro horas consecutivas: a potência varia ao longo do dia. Em períodos sem radiação, a demanda precisa ser atendida por outras fontes, rede ou armazenamento, conforme o sistema. Para avaliar alternativas de localização, compare sombreamento, recurso solar, uso do terreno e proximidade de conexão. A fabricação e o descarte de equipamentos também integram a análise ambiental. O exercício diferencia potência de energia e evita supor geração uniforme apenas pela presença de painéis."
       ],
       "warnings": [
         "Potência nominal em kW não equivale à energia mensal em kWh."
@@ -1646,10 +1672,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Energia eólica": {
       "theory": [
-        "Aerogeradores convertem parte da energia cinética do vento em eletricidade. Recurso eólico varia com relevo, altura, sazonalidade e condições atmosféricas."
+        "Aerogeradores convertem parte da energia cinética do vento em eletricidade. Recurso eólico varia com relevo, altura, sazonalidade e condições atmosféricas.",
+        "Aerogeradores aproveitam parte da energia cinética do vento. A potência disponível no fluxo de ar é proporcional à densidade do ar, à área atravessada e ao cubo da velocidade, sob modelo físico simplificado. A potência efetiva da máquina segue sua curva operacional, com limites de funcionamento e controle. Recurso eólico varia ao longo do dia e do ano, influenciado por relevo e condições atmosféricas. A avaliação territorial considera conexão elétrica, ocupação do solo e efeitos sobre comunidades e fauna."
       ],
       "worked": [
-        "Uma área de ventos frequentes pode produzir mais energia ao longo do ano que outra com mesma potência instalada."
+        "Uma área de ventos frequentes pode produzir mais energia ao longo do ano que outra com mesma potência instalada.",
+        "Imagine duas condições de vento de 5 e 10 m/s. No modelo ideal de potência disponível, mantendo densidade e área constantes, dobrar a velocidade multiplica a potência do vento por oito. Isso não significa que um aerogerador real sempre produzirá oito vezes mais eletricidade, pois rendimento, potência nominal e controles limitam a geração. Se um parque de 10 MW produzir 30 MWh em determinado intervalo, sua energia pode ser comparada à produção máxima teórica do mesmo período para calcular aproveitamento relativo. A seleção de áreas requer medições representativas e avaliação ambiental, não somente observação de um dia ventoso. O exercício distingue recurso natural, capacidade instalada e produção efetiva, considerando a variabilidade espacial e temporal do vento."
       ],
       "warnings": [
         "Potência instalada não representa geração constante."
@@ -1660,10 +1688,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Biomassa": {
       "theory": [
-        "Biomassa energética utiliza matéria orgânica para produzir calor, eletricidade ou combustíveis. Benefícios climáticos dependem do ciclo de vida, uso do solo e manejo."
+        "Biomassa energética utiliza matéria orgânica para produzir calor, eletricidade ou combustíveis. Benefícios climáticos dependem do ciclo de vida, uso do solo e manejo.",
+        "Biomassa energética inclui materiais orgânicos que podem ser utilizados em processos de obtenção de calor, eletricidade ou combustíveis. Resíduos agrícolas, florestais e outros materiais possuem características distintas de umidade, composição e disponibilidade. O balanço ambiental depende de origem, regeneração, transporte, transformação e possíveis mudanças no uso do solo. Emissões da utilização não devem ser ignoradas apenas porque o carbono tem origem biológica. O aproveitamento de resíduos também precisa considerar usos alternativos, como manutenção da matéria orgânica do solo."
       ],
       "worked": [
-        "Bagaço da cana pode alimentar cogeração de vapor e eletricidade em uma usina."
+        "Bagaço da cana pode alimentar cogeração de vapor e eletricidade em uma usina.",
+        "Considere uma unidade hipotética que utiliza resíduos de uma atividade agrícola para produzir energia. Se a retirada de todo resíduo reduzir a proteção do solo ou a reposição de nutrientes, o benefício energético pode coexistir com perdas ambientais. Uma avaliação deve determinar quantidade efetivamente disponível, distância de transporte e eficiência da conversão. Se 100 unidades de energia contidas no material geram 30 unidades úteis de eletricidade, o rendimento elétrico simplificado é 30%, sem contabilizar eventual aproveitamento de calor. Isso não indica sozinho o balanço de emissões do processo. Compare o cenário com a destinação anterior do resíduo e considere impactos de ciclo de vida. O exercício demonstra que origem renovável, eficiência energética e benefício ambiental são critérios diferentes."
       ],
       "warnings": [
         "Queimar biomassa não garante neutralidade de carbono."
@@ -1674,10 +1704,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Combustíveis fósseis": {
       "theory": [
-        "Carvão, petróleo e gás natural são fontes formadas ao longo de tempos geológicos. Sua combustão libera energia e gases de efeito estufa, além de outros poluentes em condições específicas."
+        "Carvão, petróleo e gás natural são fontes formadas ao longo de tempos geológicos. Sua combustão libera energia e gases de efeito estufa, além de outros poluentes em condições específicas.",
+        "Combustíveis fósseis armazenam energia química em materiais formados ao longo de períodos geológicos. Carvão, petróleo e gás natural possuem composições e cadeias de extração, processamento e transporte distintas. Sua combustão libera dióxido de carbono e, conforme combustível e processo, outros poluentes. Vazamentos durante produção e transporte podem contribuir adicionalmente para emissões. A energia disponível não equivale integralmente à energia útil obtida, pois sistemas de conversão apresentam perdas. A dependência de infraestrutura e mercados internacionais influencia sua distribuição territorial."
       ],
       "worked": [
-        "Uma termelétrica a gás pode emitir menos CO₂ por unidade elétrica que uma a carvão, dependendo da eficiência; vazamentos de metano também importam."
+        "Uma termelétrica a gás pode emitir menos CO₂ por unidade elétrica que uma a carvão, dependendo da eficiência; vazamentos de metano também importam.",
+        "Imagine uma instalação que consome 100 unidades de energia de combustível para fornecer 40 unidades de energia útil. Seu rendimento simplificado é 40%; as demais unidades são transferidas em outras formas, como calor. Uma tecnologia que fornece a mesma energia útil consumindo 80 unidades reduz o consumo de combustível em 20%, mantendo as condições do exemplo. O efeito sobre emissões depende do tipo de combustível, eficiência e demais etapas da cadeia. Para analisar dependência territorial, examine fornecedores, rotas de transporte e alternativas disponíveis. Uma redução de preço pode estimular consumo, modificando resultados agregados. O exercício relaciona energia útil, eficiência e impactos sem pressupor que todas as fontes fósseis tenham composição ou intensidade de emissões idênticas."
       ],
       "warnings": [
         "Gás natural é combustível fóssil, não fonte renovável."
@@ -1688,10 +1720,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Energia nuclear": {
       "theory": [
-        "Usinas nucleares comerciais utilizam fissão controlada para produzir calor, vapor e eletricidade. A operação exige sistemas de segurança, gestão de rejeitos e controle radiológico."
+        "Usinas nucleares comerciais utilizam fissão controlada para produzir calor, vapor e eletricidade. A operação exige sistemas de segurança, gestão de rejeitos e controle radiológico.",
+        "A geração nuclear comercial utiliza a energia liberada em processos de fissão controlada para produzir calor e acionar sistemas de geração elétrica. A fonte térmica difere da combustão de combustíveis fósseis, embora ambas possam utilizar ciclos termodinâmicos de conversão. A avaliação energética considera mineração e preparação do combustível, construção, operação e descomissionamento. A segurança depende de sistemas técnicos, regulação, monitoramento e gestão de materiais radioativos. Rejeitos de características distintas exigem estratégias apropriadas de acondicionamento e destinação."
       ],
       "worked": [
-        "O calor da fissão aquece um fluido; o vapor aciona turbinas conectadas a geradores."
+        "O calor da fissão aquece um fluido; o vapor aciona turbinas conectadas a geradores.",
+        "Imagine uma usina hipotética com potência elétrica de 1.000 MW que opera nessa potência durante 24 horas. Produz 24.000 MWh nesse intervalo. Caso permaneça indisponível durante seis horas, a geração correspondente às dezoito horas restantes será 18.000 MWh, mantendo potência constante. O cálculo demonstra a diferença entre capacidade e produção, mas não estima segurança, custo ou impacto ambiental. Para comparar alternativas de geração, avalie continuidade de fornecimento, emissões ao longo do ciclo de vida, requisitos de água, prazos e gestão de rejeitos. Uma fonte com baixas emissões operacionais não é necessariamente isenta de riscos ou impactos. O exemplo apresenta a geração nuclear sob perspectiva energética e territorial, sem substituir avaliações especializadas de segurança."
       ],
       "warnings": [
         "Energia nuclear de fissão não é o mesmo processo que combustão química."
@@ -1702,10 +1736,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Matriz energética e elétrica": {
       "theory": [
-        "Matriz energética representa fontes utilizadas em todos os usos de energia, inclusive transportes e calor; matriz elétrica considera fontes de geração de eletricidade."
+        "Matriz energética representa fontes utilizadas em todos os usos de energia, inclusive transportes e calor; matriz elétrica considera fontes de geração de eletricidade.",
+        "A matriz energética reúne fontes utilizadas para atender demandas de energia em transportes, indústria, edificações e outros setores. A matriz elétrica considera especificamente as fontes relacionadas à geração de eletricidade. Percentuais dessas matrizes possuem denominadores diferentes e não devem ser comparados diretamente como se representassem a mesma composição. Fontes primárias e formas secundárias de energia também precisam ser distinguidas conforme metodologia. A eletrificação de atividades altera a relação entre demanda elétrica e consumo de outros combustíveis."
       ],
       "worked": [
-        "Um país pode ter eletricidade majoritariamente renovável e ainda usar muito petróleo nos transportes."
+        "Um país pode ter eletricidade majoritariamente renovável e ainda usar muito petróleo nos transportes.",
+        "Considere um país fictício que consome 100 unidades de energia em determinado balanço simplificado, das quais 30 correspondem à parcela elétrica aqui definida. Se 80% da eletricidade provém de fontes renováveis, isso representa 24 unidades nessa parcela, não 80 unidades de todo o consumo. A composição das demais demandas precisa ser conhecida para calcular a participação renovável total no modelo. Na prática, balanços energéticos utilizam convenções sobre energia primária, transformação e consumo final, que devem ser respeitadas. Se o transporte depende fortemente de derivados de petróleo, uma matriz elétrica renovável não elimina essa dependência. O exercício evidencia a importância de identificar o denominador de cada indicador antes de comparar fontes ou formular conclusões sobre transição energética."
       ],
       "warnings": [
         "Não compare percentuais das duas matrizes como se tivessem o mesmo denominador."
@@ -1716,10 +1752,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Mineração e impactos": {
       "theory": [
-        "Mineração extrai recursos minerais mediante intervenções no solo e subsolo. Impactos podem envolver rejeitos, água, habitats, poeira e deslocamentos, exigindo prevenção, fiscalização e recuperação."
+        "Mineração extrai recursos minerais mediante intervenções no solo e subsolo. Impactos podem envolver rejeitos, água, habitats, poeira e deslocamentos, exigindo prevenção, fiscalização e recuperação.",
+        "A extração mineral envolve pesquisa, retirada de materiais, beneficiamento, transporte e gestão de resíduos, com processos distintos conforme o recurso e o local. Impactos podem incluir alteração do relevo, retirada de vegetação, consumo e contaminação de água, poeira e geração de rejeitos. A intensidade depende da escala, tecnologia, características geológicas e medidas de prevenção. Recuperação de áreas e monitoramento após o encerramento são dimensões relevantes do planejamento. Benefícios econômicos e custos ambientais podem distribuir-se de maneira desigual."
       ],
       "worked": [
-        "Drenagem de mina pode alterar qualidade da água conforme composição mineral e condições químicas."
+        "Drenagem de mina pode alterar qualidade da água conforme composição mineral e condições químicas.",
+        "Imagine uma operação hipotética que processa mil toneladas de material e obtém cem toneladas de produto concentrado. As demais novecentas toneladas não podem ser classificadas automaticamente como rejeito de uma única natureza, pois o processo pode gerar fluxos distintos e materiais reaproveitáveis. O balanço de massa precisa identificar cada saída e considerar água e outros insumos. Para avaliar efeitos territoriais, observe ocupação do solo, qualidade das águas a montante e a jusante, condições de trabalho e dependência econômica local. Uma atividade pode aumentar arrecadação e simultaneamente criar obrigações de recuperação ambiental. Não conclua que a existência de autorização elimina riscos. O exercício mostra como dados produtivos, monitoramento e governança precisam ser combinados para analisar impactos da mineração."
       ],
       "warnings": [
         "Importância econômica não elimina obrigações ambientais e de segurança."
@@ -1730,10 +1768,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Transição energética": {
       "theory": [
-        "Transição energética envolve transformação das fontes, tecnologias e padrões de consumo para reduzir impactos, especialmente emissões. Requer redes, armazenamento, eficiência e políticas de acesso."
+        "Transição energética envolve transformação das fontes, tecnologias e padrões de consumo para reduzir impactos, especialmente emissões. Requer redes, armazenamento, eficiência e políticas de acesso.",
+        "A transição energética envolve mudanças na oferta, transformação e utilização da energia, incluindo expansão de fontes de menor emissão, eficiência e eletrificação de aplicações adequadas. Redes elétricas, armazenamento e gestão da demanda podem contribuir para integrar fontes variáveis. A substituição de tecnologias possui efeitos sobre mineração, uso do solo, cadeias industriais e qualificação profissional. A dimensão social inclui acessibilidade econômica, continuidade de serviços e apoio a trabalhadores e regiões afetados pela reorganização produtiva."
       ],
       "worked": [
-        "A expansão de fontes variáveis pode ser acompanhada de gestão da demanda, armazenamento e geração complementar."
+        "A expansão de fontes variáveis pode ser acompanhada de gestão da demanda, armazenamento e geração complementar.",
+        "Imagine um sistema fictício que precisa atender demanda de 100 unidades de energia em determinado período. Uma política de eficiência reduz a necessidade para 90, enquanto novas fontes de menor emissão substituem parte da oferta anterior. Avalie separadamente energia economizada e energia gerada para evitar dupla contagem. Se fontes variáveis produzem mais em certos horários, a operação precisa combinar geração, armazenamento, intercâmbio ou ajuste da demanda conforme viabilidade. A expansão de capacidade nominal não garante produção suficiente em todos os momentos. Compare emissões do ciclo de vida, custos, confiabilidade e acesso dos consumidores. O exercício evidencia que transição não significa apenas trocar uma fonte por outra: envolve reorganizar infraestrutura, padrões de consumo e condições sociais de fornecimento."
       ],
       "warnings": [
         "Instalar capacidade renovável não garante sozinho a substituição de combustíveis fósseis."
