@@ -3723,5 +3723,400 @@ export const sceneOverrides:Record<number,Partial<ExpandedScene>&{blocked?:boole
         "description": "A circulação cutânea fornece nutrientes aos tecidos; a vascularização da cicatriz não é individualizada."
       }
     ]
+  },
+  "245": {
+    "label": "Globo ocular em vista externa",
+    "description": "Vista didática: Modelo estilizado; os músculos extrínsecos não apresentam origens e inserções suficientemente precisas para identificação individual.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Íris",
+        "x": 30,
+        "y": 44,
+        "description": "Estrutura pigmentada que regula o diâmetro da pupila."
+      },
+      {
+        "name": "Pupila",
+        "x": 24,
+        "y": 49,
+        "description": "Abertura central da íris pela qual a luz entra no olho."
+      },
+      {
+        "name": "Esclera",
+        "x": 39,
+        "y": 49,
+        "description": "Túnica fibrosa externa que protege o globo ocular."
+      }
+    ]
+  },
+  "246": {
+    "label": "Globo ocular em corte",
+    "description": "Vista didática: Corte esquemático com exposição da retina; as túnicas e os meios transparentes não estão em escala.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Cristalino",
+        "x": 30,
+        "y": 48,
+        "description": "Lente transparente que contribui para a focalização da luz na retina."
+      },
+      {
+        "name": "Superfície retiniana representada",
+        "x": 65,
+        "y": 37,
+        "description": "Contém circuitos neurais e fotorreceptores que participam da transdução luminosa."
+      },
+      {
+        "name": "Nervo óptico representado",
+        "x": 88,
+        "y": 59,
+        "description": "Conduz sinais provenientes dos axônios das células ganglionares da retina."
+      }
+    ]
+  },
+  "247": {
+    "label": "Segmento anterior e corte ocular",
+    "description": "Imagem retida: A íris com pupila aparece sobre a face do cristalino em uma perspectiva incompatível com o corte apresentado; as relações do segmento anterior ficam ambíguas.",
+    "blocked": true,
+    "mapped": false
+  },
+  "248": {
+    "label": "Fundo de olho esquemático",
+    "description": "Vista didática: Representação de fundoscopia; não é fotografia clínica e não permite distinguir com segurança artérias de veias.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Disco óptico",
+        "x": 32,
+        "y": 49,
+        "description": "Local de convergência dos axônios ganglionares e passagem dos vasos retinianos; não contém fotorreceptores."
+      },
+      {
+        "name": "Região macular",
+        "x": 60,
+        "y": 49,
+        "description": "Área central da retina associada à visão de detalhes; a fóvea ocupa sua região central."
+      },
+      {
+        "name": "Vaso retiniano representado",
+        "x": 48,
+        "y": 66,
+        "description": "Integra a circulação que nutre as camadas internas da retina."
+      }
+    ]
+  },
+  "249": {
+    "label": "Retina e circulação retiniana",
+    "description": "Vista didática: Vista esquemática da superfície interna do globo; vasos e espessuras são ilustrativos.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Superfície retiniana",
+        "x": 48,
+        "y": 39,
+        "description": "Tecido neural sensível à luz que inicia o processamento visual."
+      },
+      {
+        "name": "Ramo vascular retiniano representado",
+        "x": 65,
+        "y": 65,
+        "description": "Os vasos retinianos contribuem para a nutrição das camadas internas."
+      },
+      {
+        "name": "Região de saída do nervo óptico",
+        "x": 75,
+        "y": 53,
+        "description": "Local em que axônios ganglionares deixam o globo ocular."
+      }
+    ]
+  },
+  "250": {
+    "label": "Circuito retiniano em modelo conceitual",
+    "description": "Vista didática: Esquema simplificado de três populações neuronais; não representa as dez camadas histológicas, sinapses individuais ou proporções reais.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Fotorreceptores simbolizados",
+        "x": 42,
+        "y": 21,
+        "description": "Cones e bastonetes convertem estímulos luminosos em sinais elétricos."
+      },
+      {
+        "name": "Neurônios bipolares simbolizados",
+        "x": 49,
+        "y": 43,
+        "description": "Participam da transmissão de sinais dos fotorreceptores para as células ganglionares."
+      },
+      {
+        "name": "Células ganglionares simbolizadas",
+        "x": 56,
+        "y": 56,
+        "description": "Seus axônios constituem o nervo óptico."
+      }
+    ]
+  },
+  "251": {
+    "label": "Cones e bastonetes",
+    "description": "Imagem retida: Os grupos coloridos têm praticamente a mesma forma tubular e conexões neuronais indistintas; não demonstram diferenças morfológicas confiáveis entre cones e bastonetes.",
+    "blocked": true,
+    "mapped": false
+  },
+  "252": {
+    "label": "Mácula e disco óptico",
+    "description": "Imagem retida: A estrutura central lembra uma íris com pupila no interior do globo e os vasos convergem em posição distinta da saída do nervo óptico.",
+    "blocked": true,
+    "mapped": false
+  },
+  "253": {
+    "label": "Trajeto do nervo óptico",
+    "description": "Imagem retida: Um único olho apresenta feixes que percorrem sua superfície e se conectam a massas encefálicas sem representar a via óptica normal.",
+    "blocked": true,
+    "mapped": false
+  },
+  "254": {
+    "label": "Cabeça do nervo óptico",
+    "description": "Imagem retida: O feixe nervoso aparece projetado sobre a face interna da retina como um disco elevado e desproporcional, sem relação confiável com a saída posterior do nervo.",
+    "blocked": true,
+    "mapped": false
+  },
+  "255": {
+    "label": "Convergência das fibras ópticas",
+    "description": "Imagem retida: As fibras e vasos parecem convergir para dois polos opostos, sem organização coerente da retina e do disco óptico.",
+    "blocked": true,
+    "mapped": false
+  },
+  "256": {
+    "label": "Quiasma óptico",
+    "description": "Imagem retida: As fibras formam múltiplos anéis e cruzamentos que não correspondem à decussação parcial das fibras retinianas nasais.",
+    "blocked": true,
+    "mapped": false
+  },
+  "257": {
+    "label": "Via visual até o encéfalo",
+    "description": "Imagem retida: Os feixes formam alças externas e ramificações livres, sem representar quiasma, trato óptico, corpo geniculado lateral e radiações ópticas.",
+    "blocked": true,
+    "mapped": false
+  },
+  "258": {
+    "label": "Meios ópticos e retina",
+    "description": "Vista didática: Corte simplificado; não ilustra raios luminosos, acomodação ou trajetórias ópticas.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Córnea representada",
+        "x": 12,
+        "y": 49,
+        "description": "Superfície transparente anterior responsável por grande parte da refração ocular."
+      },
+      {
+        "name": "Cristalino",
+        "x": 37,
+        "y": 49,
+        "description": "Ajusta a focalização por meio de alterações de sua curvatura durante a acomodação."
+      },
+      {
+        "name": "Retina representada",
+        "x": 71,
+        "y": 35,
+        "description": "Converte a informação luminosa em sinais neurais."
+      }
+    ]
+  },
+  "260": {
+    "label": "Projeções centrais da visão",
+    "description": "Imagem retida: Os feixes saem de múltiplas regiões do globo, cruzam-se externamente e se ramificam livremente; não representam uma via visual reconhecível.",
+    "blocked": true,
+    "mapped": false
+  },
+  "261": {
+    "label": "Orelha externa, média e interna",
+    "description": "Vista didática: Corte esquemático; a cadeia ossicular, os canais semicirculares e os limites ósseos não estão em escala.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Meato acústico externo",
+        "x": 38,
+        "y": 49,
+        "description": "Conduz ondas sonoras em direção à membrana timpânica."
+      },
+      {
+        "name": "Membrana timpânica",
+        "x": 54,
+        "y": 49,
+        "description": "Vibra em resposta às variações de pressão acústica."
+      },
+      {
+        "name": "Cóclea representada",
+        "x": 77,
+        "y": 50,
+        "description": "Estrutura espiral da orelha interna relacionada à audição."
+      }
+    ]
+  },
+  "262": {
+    "label": "Pavilhão auricular",
+    "description": "Vista didática: Modelo externo estilizado; vasos e nervos não estão individualizados por trajeto.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Hélice",
+        "x": 28,
+        "y": 25,
+        "description": "Margem cartilaginosa curva do pavilhão auricular."
+      },
+      {
+        "name": "Entrada do meato acústico externo",
+        "x": 58,
+        "y": 53,
+        "description": "Abertura que comunica o pavilhão auricular com o canal auditivo externo."
+      },
+      {
+        "name": "Lóbulo",
+        "x": 54,
+        "y": 82,
+        "description": "Região inferior do pavilhão, constituída principalmente por tecido mole."
+      }
+    ]
+  },
+  "263": {
+    "label": "Ossículos da audição",
+    "description": "Imagem retida: As peças apresentam formas fundidas e ramificações incompatíveis com a cadeia martelo-bigorna-estribo, sem articulações distinguíveis.",
+    "blocked": true,
+    "mapped": false
+  },
+  "264": {
+    "label": "Labirinto da orelha interna",
+    "description": "Vista didática: Modelo simplificado que mostra apenas duas alças; o labirinto normal possui três canais semicirculares. Não distingue os órgãos otolíticos.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Alça semicircular representada",
+        "x": 38,
+        "y": 12,
+        "description": "Os canais semicirculares participam da detecção de acelerações angulares."
+      },
+      {
+        "name": "Cóclea",
+        "x": 71,
+        "y": 48,
+        "description": "Estrutura espiral responsável pela transdução de vibrações sonoras por meio do órgão de Corti."
+      },
+      {
+        "name": "Feixe vestibulococlear simbolizado",
+        "x": 64,
+        "y": 75,
+        "description": "O nervo vestibulococlear transmite informações auditivas e vestibulares ao tronco encefálico."
+      }
+    ]
+  },
+  "265": {
+    "label": "Compartimentos da cóclea",
+    "description": "Imagem retida: O modelo espiral plano não demonstra o modíolo nem a organização dos três compartimentos cocleares; os feixes nervosos parecem ocupar o lúmen.",
+    "blocked": true,
+    "mapped": false
+  },
+  "266": {
+    "label": "Corte dos compartimentos cocleares",
+    "description": "Imagem retida: As cavidades e alças não permitem distinguir escala vestibular, ducto coclear, escala timpânica ou membranas separadoras.",
+    "blocked": true,
+    "mapped": false
+  },
+  "267": {
+    "label": "Células ciliadas em modelo do órgão de Corti",
+    "description": "Vista didática: Modelo conceitual ampliado; não distingue a organização normal em uma fileira interna e três externas, nem todas as células de sustentação.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Feixes de estereocílios simbolizados",
+        "x": 56,
+        "y": 30,
+        "description": "A deflexão dos estereocílios participa da mecanotransdução auditiva."
+      },
+      {
+        "name": "Célula ciliada simbolizada",
+        "x": 53,
+        "y": 50,
+        "description": "Converte estímulos mecânicos em alterações do potencial elétrico celular."
+      },
+      {
+        "name": "Membrana tectória representada",
+        "x": 55,
+        "y": 15,
+        "description": "Estrutura acelular que participa da interação mecânica com os feixes ciliados."
+      }
+    ]
+  },
+  "268": {
+    "label": "Inervação coclear",
+    "description": "Imagem retida: O aglomerado celular e os feixes dentro de uma cavidade não demonstram o gânglio espiral no modíolo ou a distribuição das fibras até o órgão de Corti.",
+    "blocked": true,
+    "mapped": false
+  },
+  "269": {
+    "label": "Aparelho vestibular em modelo conceitual",
+    "description": "Vista didática: As três alças são estilizadas; não permite distinguir nominalmente os canais nem a anatomia do utrículo, sáculo e máculas.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Canal semicircular simbolizado",
+        "x": 60,
+        "y": 9,
+        "description": "Participa da detecção de acelerações angulares da cabeça."
+      },
+      {
+        "name": "Outra alça semicircular simbolizada",
+        "x": 27,
+        "y": 20,
+        "description": "Canais orientados em planos distintos contribuem para detectar rotações em diferentes direções."
+      },
+      {
+        "name": "Fibras vestibulares simbolizadas",
+        "x": 48,
+        "y": 83,
+        "description": "Conduzem informações relacionadas ao equilíbrio ao sistema nervoso central."
+      }
+    ]
+  },
+  "270": {
+    "label": "Utrículo e sáculo",
+    "description": "Imagem retida: As massas esféricas desproporcionais e as alças fundidas não permitem identificar de forma confiável os órgãos otolíticos e suas máculas.",
+    "blocked": true,
+    "mapped": false
+  },
+  "271": {
+    "label": "Ampola vestibular",
+    "description": "Imagem retida: A cavidade aberta não demonstra a crista ampular e a cúpula gelatinosa; não permite localizar as estruturas responsáveis pela transdução.",
+    "blocked": true,
+    "mapped": false
+  },
+  "272": {
+    "label": "Mácula vestibular e otocônias",
+    "description": "Imagem retida: A massa granular ocupa quase toda a cavidade e não apresenta membrana otolítica e epitélio sensorial distinguíveis com segurança.",
+    "blocked": true,
+    "mapped": false
+  },
+  "273": {
+    "label": "Região olfatória e bulbo",
+    "description": "Imagem retida: A rede nervosa estende-se amplamente pela cavidade nasal, sem individualizar a região olfatória superior, a lâmina cribriforme ou o bulbo.",
+    "blocked": true,
+    "mapped": false
+  },
+  "274": {
+    "label": "Epitélio olfatório",
+    "description": "Imagem retida: As células uniformes e a camada apical espessa não demonstram cílios olfatórios, células de sustentação e basais com organização confiável.",
+    "blocked": true,
+    "mapped": false
+  },
+  "275": {
+    "label": "Papilas linguais",
+    "description": "Imagem retida: A figura combina superfície papilar posterior com vasos superficiais e pregas incompatíveis com uma vista dorsal ou ventral coerente; os tipos de papilas não são distinguíveis.",
+    "blocked": true,
+    "mapped": false
+  },
+  "276": {
+    "label": "Botão gustativo",
+    "description": "Imagem retida: O botão aparece como massa que protrui acima da superfície, com prolongamento apical único; não demonstra sua localização intraepitelial e poro gustativo.",
+    "blocked": true,
+    "mapped": false
   }
 };
