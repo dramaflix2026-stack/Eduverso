@@ -174,7 +174,14 @@ export function createOfflineBooklet(args:{
 }):OfflineBookletResult{
  const limit=Number.isFinite(args.limit)?Math.max(1,Math.min(20,Math.floor(args.limit))):5;
  const subject=normalize(args.subject.trim()),topic=normalize(args.topic.trim());
- if(subject==="geografia"&&/bioma|vegetac/.test(topic)){
+ // A custom subject cannot silently inherit the lesson bank from the previously selected subject.
+ // This would output an unrelated booklet with a misleading title.
+ if((args.sourceSubject&&normalize(args.sourceSubject)!==subject)||
+    (args.sourceTopic&&normalize(args.sourceTopic)!==topic)){
+  return {document:null,reviewed:0,requested:limit,missing:[],
+   reason:"Este assunto personalizado ainda não possui acervo editorial próprio. Selecione um tema cadastrado; nunca misturaremos conteúdos de disciplinas diferentes."};
+ }
+ if(subject==="geografia"&&["biomas e vegetacao","biomas","vegetacao"].includes(topic)){
   return curatedBooklet({topic:args.topic,limit,format:args.format,chapters:geographyBiomes,
    practice:biomePractice,file:"eduverso-biomas-editorial-sem-ia.pdf",
    sourceLines:[
@@ -183,7 +190,7 @@ export function createOfflineBooklet(args:{
     "Esquemas vetoriais autorais e simplificados, não são mapas, fotografias ou medições."
    ]});
  }
- if(subject==="fisica"&&/mecanica/.test(topic)){
+ if(subject==="fisica"&&topic==="mecanica"){
   if(limit>mechanicsChapters.length)return {
    document:null,reviewed:mechanicsChapters.length,requested:limit,
    missing:Array.from({length:limit-mechanicsChapters.length},(_,i)=>
@@ -195,7 +202,7 @@ export function createOfflineBooklet(args:{
   return {document,reviewed:limit,requested:limit,missing:[],
    reason:"Mecânica com explicações, resolução de problemas e revisão elaboradas sem API."};
  }
- if(subject==="geografia"&&/clima|climat/.test(topic)){
+ if(subject==="geografia"&&["clima","climas","climatologia"].includes(topic)){
   return curatedBooklet({topic:args.topic,limit,format:args.format,chapters:geographyClimates,
    practice:climatePractice,file:"eduverso-climas-editorial-sem-ia.pdf",
    sourceLines:[
@@ -203,13 +210,6 @@ export function createOfflineBooklet(args:{
     "IBGE Educa — Tipos de clima no Brasil: https://educa.ibge.gov.br/professores/educa-atividades/17613-os-tipos-de-clima-no-brasil.html",
     "Diagramas autorais ilustrativos, sem medição e sem escala."
    ]});
- }
- // A custom subject cannot silently inherit the lesson bank from the previously selected subject.
- // This would output an unrelated booklet with a misleading title.
- if((args.sourceSubject&&normalize(args.sourceSubject)!==subject)||
-    (args.sourceTopic&&normalize(args.sourceTopic)!==topic)){
-  return {document:null,reviewed:0,requested:limit,missing:[],
-   reason:"Este assunto personalizado ainda não possui acervo editorial próprio. Selecione um tema cadastrado; nunca misturaremos conteúdos de disciplinas diferentes."};
  }
  const all=args.professional?.lessons??args.lessons;
  if(all.length<limit){
