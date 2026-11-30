@@ -9887,6 +9887,178 @@ const portugueseEditorial:Record<string,Record<string,DeepChapter>>={
         "Pontue 'Durante a reunião Ana apresentou os resultados mas o diretor solicitou revisão'. Resposta: Durante a reunião, Ana apresentou os resultados, mas o diretor solicitou revisão."
       ]
     }
+  },
+  "Colocação pronominal": {
+    "Pronomes átonos e posições": {
+      "theory": [
+        "Pronomes oblíquos átonos como me, te, se, o, a, lhe e nos associam-se ao verbo e desempenham funções sintáticas distintas.",
+        "Próclise é a posição anterior ao verbo; ênclise, a posterior; mesóclise, a inserção entre o radical verbal e a terminação do futuro.",
+        "A colocação depende da estrutura sintática e do registro. A tradição normativa escrita apresenta convenções diferentes de muitos usos espontâneos brasileiros."
+      ],
+      "worked": [
+        "Não me avisou: próclise.",
+        "Avisou-me: ênclise."
+      ],
+      "warnings": [
+        "Não confunda posição do pronome com sua função sintática."
+      ],
+      "check": [
+        "Classifique 'Dir-lhe-ei'. Resposta: mesóclise."
+      ]
+    },
+    "Próclise com negação": {
+      "theory": [
+        "Palavras negativas como não, nunca e jamais favorecem a próclise na norma-padrão quando integram a mesma oração do verbo.",
+        "O pronome aparece antes do verbo ao qual se associa. A negação deve efetivamente incidir sobre a construção verbal analisada.",
+        "Em locuções verbais, existem possibilidades adicionais de colocação. Convém distinguir essas construções dos casos com um único verbo."
+      ],
+      "worked": [
+        "Não me disseram a verdade.",
+        "Nunca se esqueceu do compromisso."
+      ],
+      "warnings": [
+        "Evite 'Não disseram-me' na escrita formal."
+      ],
+      "check": [
+        "Corrija 'Jamais contou-me isso'. Resposta: Jamais me contou isso."
+      ]
+    },
+    "Próclise com relativos": {
+      "theory": [
+        "Pronomes relativos introduzem orações subordinadas adjetivas e favorecem a próclise na norma-padrão.",
+        "Identifique o verbo da oração relativa e o pronome átono associado a ele. O relativo pode exercer função sintática diferente da desempenhada pelo pronome átono.",
+        "A presença de um antecedente ajuda a distinguir o relativo que da conjunção integrante. Ambos podem introduzir contextos de próclise."
+      ],
+      "worked": [
+        "O aluno que me ajudou chegou.",
+        "A pessoa a quem se referiu saiu."
+      ],
+      "warnings": [
+        "Não desloque o pronome para depois do verbo em uma relativa formal simples."
+      ],
+      "check": [
+        "Corrija 'O livro que entregaram-me chegou'. Resposta: O livro que me entregaram chegou."
+      ]
+    },
+    "Próclise com conjunções subordinativas": {
+      "theory": [
+        "Conjunções subordinativas introduzem orações dependentes e geralmente determinam próclise na norma-padrão.",
+        "Conectivos como quando, embora, se e porque podem estabelecer relações temporais, concessivas, condicionais ou causais. O pronome átono precede o verbo da subordinada.",
+        "Delimite a oração subordinada antes de aplicar a regra, pois a posição pronominal da oração principal pode seguir critérios diferentes."
+      ],
+      "worked": [
+        "Quando me chamaram, entrei.",
+        "Embora se esforçasse, não terminou."
+      ],
+      "warnings": [
+        "Não estenda automaticamente a influência do conectivo ao verbo de outra oração."
+      ],
+      "check": [
+        "Corrija 'Se avisarem-me, comparecerei'. Resposta: Se me avisarem, comparecerei."
+      ]
+    },
+    "Ênclise em início de oração formal": {
+      "theory": [
+        "Na tradição normativa, evita-se iniciar uma oração independente com pronome oblíquo átono. A ênclise é uma solução quando não há fator de próclise.",
+        "No português brasileiro falado e em textos informais, a próclise inicial é frequente e natural. A adequação depende do gênero e do registro solicitado.",
+        "A regra formal não deve ser aplicada indiscriminadamente aos futuros do indicativo, que apresentam condições próprias para mesóclise ou próclise."
+      ],
+      "worked": [
+        "Informaram-me sobre a reunião.",
+        "Entregou-se o documento ao responsável."
+      ],
+      "warnings": [
+        "Não trate a próclise inicial cotidiana como sinal de incapacidade linguística."
+      ],
+      "check": [
+        "Reescreva formalmente 'Me avisaram ontem'. Resposta: Avisaram-me ontem."
+      ]
+    },
+    "Ênclise com imperativo afirmativo": {
+      "theory": [
+        "No imperativo afirmativo, a tradição normativa geralmente posiciona o pronome átono depois do verbo.",
+        "O imperativo negativo apresenta comportamento diferente, pois a palavra negativa favorece a próclise.",
+        "A combinação com o pronome pode exigir alterações gráficas, sobretudo com o, a, os e as após formas terminadas em r, s ou z."
+      ],
+      "worked": [
+        "Ajude-me com a tarefa.",
+        "Não me interrompa: imperativo negativo."
+      ],
+      "warnings": [
+        "Não aplique a ênclise afirmativa automaticamente ao imperativo negativo."
+      ],
+      "check": [
+        "Reescreva 'Me explique o exercício' segundo a colocação tradicional. Resposta: Explique-me o exercício."
+      ]
+    },
+    "Mesóclise com futuro": {
+      "theory": [
+        "A mesóclise ocorre tradicionalmente com o futuro do presente ou do pretérito do indicativo, quando não há fator que determine próclise.",
+        "O pronome é inserido entre a base verbal e a terminação do futuro, com hífens. É uma construção característica de registros formais e hoje pouco frequente na fala brasileira.",
+        "Quando existe palavra atrativa, emprega-se a próclise. A ênclise diretamente após a forma simples do futuro não corresponde à convenção tradicional."
+      ],
+      "worked": [
+        "Enviar-lhe-ei o relatório.",
+        "Não lhe enviarei o relatório: próclise por negação."
+      ],
+      "warnings": [
+        "Não escreva 'Enviarei-lhe' em exercício de colocação tradicional."
+      ],
+      "check": [
+        "Reescreva com mesóclise 'Eu lhe contaria a verdade', omitindo o sujeito. Resposta: Contar-lhe-ia a verdade."
+      ]
+    },
+    "Colocação em locuções verbais": {
+      "theory": [
+        "Locuções verbais combinam um auxiliar e um verbo principal em forma nominal. A colocação do pronome admite possibilidades condicionadas pela estrutura e pelo registro.",
+        "Com infinitivo ou gerúndio, pode ocorrer ênclise ao verbo principal ou colocação junto ao auxiliar, conforme a construção. Com particípio, não se emprega ênclise ao particípio na norma-padrão.",
+        "Fatores de próclise influenciam a posição junto ao auxiliar. No português brasileiro, a posição entre os verbos sem hífen também é frequente."
+      ],
+      "worked": [
+        "Quero ajudá-lo: ênclise ao infinitivo.",
+        "Não me tinham avisado: próclise ao auxiliar."
+      ],
+      "warnings": [
+        "Evite 'tinham avisado-me' na escrita formal."
+      ],
+      "check": [
+        "Corrija 'Ela tinha explicado-me o assunto'. Resposta: Ela tinha-me explicado o assunto, ou Ela me tinha explicado o assunto."
+      ]
+    },
+    "Variação entre fala e escrita": {
+      "theory": [
+        "A colocação pronominal varia entre registros, regiões e variedades do português. A próclise é particularmente produtiva no português brasileiro.",
+        "A norma-padrão escolar conserva convenções de ênclise e mesóclise que podem divergir da fala cotidiana. Textos jurídicos, acadêmicos e informais apresentam diferentes expectativas.",
+        "A competência linguística inclui reconhecer essas diferenças e adaptar a escrita à situação comunicativa, sem desvalorizar variedades legítimas."
+      ],
+      "worked": [
+        "Me conta depois: uso coloquial brasileiro.",
+        "Conte-me depois: colocação tradicional formal."
+      ],
+      "warnings": [
+        "Não confunda adequação de registro com superioridade de uma variedade."
+      ],
+      "check": [
+        "Adapte 'Me informe o horário' ao padrão tradicional formal. Resposta: Informe-me o horário."
+      ]
+    },
+    "Revisão de colocação pronominal": {
+      "theory": [
+        "Identifique o pronome átono, o verbo associado e os limites da oração. Em seguida, verifique palavras negativas, relativos e conjunções subordinativas.",
+        "Observe o tempo e o modo verbal, especialmente futuros simples e imperativos. Nas locuções, examine a forma nominal do verbo principal e as alternativas normativas.",
+        "Revise também hífens e alterações na forma dos pronomes. A escolha deve considerar o gênero textual e a convenção exigida pela atividade."
+      ],
+      "worked": [
+        "Não se preocupe: próclise por negação.",
+        "Entregar-lhe-ei o documento: mesóclise no futuro sem fator atrativo."
+      ],
+      "warnings": [
+        "Não aplique uma regra única a todos os contextos."
+      ],
+      "check": [
+        "Corrija 'Nunca disseram-me a verdade; explique-me o motivo'. Resposta: Nunca me disseram a verdade; explique-me o motivo."
+      ]
+    }
   }
 };
 function norm(s:string){return s.toLocaleLowerCase("pt-BR").normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim();}
