@@ -3451,6 +3451,229 @@ const highSchoolEditorial:Record<string,Record<string,DeepChapter>>={
         "Base de 30 cm² e altura 12 cm: V=120 cm³."
       ]
     }
+  },
+  "Geometria analítica": {
+    "Conceitos e fundamentos": {
+      "theory": [
+        "A geometria analítica representa objetos geométricos por coordenadas e equações. Um ponto no plano é identificado por um par ordenado (x,y).",
+        "Distâncias, pontos médios e inclinações podem ser calculados algebricamente. A distância euclidiana decorre do teorema de Pitágoras aplicado às diferenças de coordenadas.",
+        "Retas e circunferências são conjuntos de pontos que satisfazem equações específicas. A interpretação geométrica permite conferir resultados algébricos."
+      ],
+      "worked": [
+        "A distância entre (0,0) e (3,4) é 5.",
+        "A reta y=2x+1 contém (2,5)."
+      ],
+      "warnings": [
+        "Não troque a ordem das coordenadas."
+      ],
+      "check": [
+        "O ponto médio de (2,4) e (6,8) é (4,6)."
+      ]
+    },
+    "Plano cartesiano e quadrantes": {
+      "theory": [
+        "Os eixos x e y são perpendiculares e se cruzam na origem. A abscissa mede deslocamento horizontal e a ordenada mede deslocamento vertical.",
+        "Os quadrantes I, II, III e IV correspondem respectivamente aos sinais (+,+), (−,+), (−,−) e (+,−). Pontos sobre os eixos não pertencem a quadrantes.",
+        "Refletir um ponto no eixo x troca o sinal de y; refletir no eixo y troca o sinal de x. A reflexão na origem troca ambos."
+      ],
+      "worked": [
+        "(−3,5) está no segundo quadrante.",
+        "O reflexo de (4,−2) no eixo x é (4,2)."
+      ],
+      "warnings": [
+        "Pontos com coordenada zero estão sobre eixos."
+      ],
+      "check": [
+        "(−2,−7) pertence ao terceiro quadrante."
+      ]
+    },
+    "Distância entre dois pontos": {
+      "theory": [
+        "A distância entre A(x₁,y₁) e B(x₂,y₂) é √[(x₂−x₁)²+(y₂−y₁)²]. As diferenças são os catetos de um triângulo retângulo.",
+        "A distância é não negativa e independe da ordem dos pontos. Se uma coordenada coincide, reduz-se ao módulo da diferença da outra.",
+        "Em aplicações, as coordenadas devem utilizar escalas compatíveis. A fórmula mede distância em linha reta, não necessariamente o percurso por ruas."
+      ],
+      "worked": [
+        "A(1,2), B(4,6): d=√(9+16)=5.",
+        "A(−2,3), B(−2,−4): d=7."
+      ],
+      "warnings": [
+        "Não some diferenças sem elevá-las ao quadrado."
+      ],
+      "check": [
+        "Entre (−1,−2) e (2,2), d=5."
+      ]
+    },
+    "Ponto médio de um segmento": {
+      "theory": [
+        "O ponto médio divide um segmento em duas partes de mesmo comprimento. Suas coordenadas são as médias aritméticas das coordenadas dos extremos.",
+        "Para A(x₁,y₁) e B(x₂,y₂), M=((x₁+x₂)/2,(y₁+y₂)/2). A fórmula corresponde a percorrer metade do vetor de A até B.",
+        "Se um extremo e o ponto médio forem conhecidos, o outro extremo é B=2M−A, calculado coordenada a coordenada."
+      ],
+      "worked": [
+        "A(−2,4), B(6,0): M=(2,2).",
+        "A(1,3), M(4,5): B=(7,7)."
+      ],
+      "warnings": [
+        "Calcule a média de cada coordenada separadamente."
+      ],
+      "check": [
+        "O ponto médio de (−4,2) e (8,6) é (2,4)."
+      ]
+    },
+    "Coeficiente angular da reta": {
+      "theory": [
+        "A inclinação de uma reta não vertical é m=(y₂−y₁)/(x₂−x₁). Ela mede a variação vertical por unidade horizontal.",
+        "Inclinação positiva indica crescimento; negativa indica decrescimento; zero indica reta horizontal. Uma reta vertical não possui coeficiente angular finito.",
+        "Retas não verticais paralelas têm a mesma inclinação. Para retas perpendiculares com inclinações finitas, o produto das inclinações é −1."
+      ],
+      "worked": [
+        "Entre (1,2) e (3,8), m=6/2=3.",
+        "Entre (2,5) e (6,1), m=−4/4=−1."
+      ],
+      "warnings": [
+        "Não divida por zero ao calcular inclinação de reta vertical."
+      ],
+      "check": [
+        "Entre (0,3) e (4,11), m=2."
+      ]
+    },
+    "Equação reduzida da reta": {
+      "theory": [
+        "A equação reduzida y=mx+b representa uma reta não vertical. O coeficiente m indica inclinação e b indica a interseção com o eixo y.",
+        "Conhecendo um ponto e a inclinação, use y−y₀=m(x−x₀) e reorganize para obter a forma reduzida.",
+        "Para determinar a reta por dois pontos com abscissas diferentes, calcule m e substitua um dos pontos para encontrar b."
+      ],
+      "worked": [
+        "Reta de inclinação 2 passando por (3,7): y=2x+1.",
+        "Pontos (0,4) e (2,0): y=−2x+4."
+      ],
+      "warnings": [
+        "Retas verticais têm forma x=k, não y=mx+b."
+      ],
+      "check": [
+        "Reta de inclinação −3 passando por (1,2): y=−3x+5."
+      ]
+    },
+    "Equação geral da reta": {
+      "theory": [
+        "A forma geral Ax+By+C=0 representa uma reta quando A e B não são simultaneamente nulos.",
+        "Se B≠0, a forma reduzida é y=−(A/B)x−C/B. Se B=0, a reta é vertical e x=−C/A.",
+        "Multiplicar todos os coeficientes por uma constante não nula produz uma equação equivalente da mesma reta."
+      ],
+      "worked": [
+        "2x+3y−6=0 equivale a y=−2x/3+2.",
+        "x−4=0 representa uma reta vertical."
+      ],
+      "warnings": [
+        "Não permita A=B=0 na equação de uma reta."
+      ],
+      "check": [
+        "Converta y=4x−7: 4x−y−7=0."
+      ]
+    },
+    "Retas paralelas e perpendiculares": {
+      "theory": [
+        "Retas paralelas distintas não se interceptam e têm a mesma direção. Na forma reduzida, possuem inclinações iguais e interceptos diferentes.",
+        "Retas perpendiculares formam ângulo de 90°. Quando ambas têm inclinação finita, m₁m₂=−1. Uma reta horizontal é perpendicular a uma vertical.",
+        "Na forma geral, vetores normais proporcionais indicam direções paralelas; produto escalar nulo entre vetores normais indica perpendicularidade."
+      ],
+      "worked": [
+        "y=2x+1 e y=2x−3 são paralelas distintas.",
+        "y=3x e y=−x/3+2 são perpendiculares."
+      ],
+      "warnings": [
+        "Inclinações iguais e interceptos iguais indicam retas coincidentes."
+      ],
+      "check": [
+        "Uma reta perpendicular a y=−2x+4 tem inclinação 1/2."
+      ]
+    },
+    "Distância de ponto a reta": {
+      "theory": [
+        "A distância de P(x₀,y₀) à reta Ax+By+C=0 é |Ax₀+By₀+C|/√(A²+B²).",
+        "A distância corresponde ao comprimento do segmento perpendicular à reta. O denominador normaliza o vetor normal (A,B).",
+        "Se o numerador é zero, o ponto pertence à reta. O módulo garante distância não negativa, independentemente do lado da reta."
+      ],
+      "worked": [
+        "De (0,0) à reta 3x+4y−10=0: d=10/5=2.",
+        "De (2,3) à reta x−2=0: d=0."
+      ],
+      "warnings": [
+        "Não omita o módulo nem a raiz do denominador."
+      ],
+      "check": [
+        "De (1,2) à reta 3x+4y−1=0: d=10/5=2."
+      ]
+    },
+    "Equação da circunferência": {
+      "theory": [
+        "Uma circunferência reúne pontos cuja distância a um centro fixo é igual ao raio positivo r. Para centro (a,b), sua equação é (x−a)²+(y−b)²=r².",
+        "A equação expandida pode ser convertida à forma reduzida completando quadrados. Os sinais dentro dos parênteses são opostos aos das coordenadas do centro.",
+        "O raio é a raiz positiva do lado direito. Um valor negativo após completar quadrados não representa circunferência real."
+      ],
+      "worked": [
+        "Centro (2,−3), raio 4: (x−2)²+(y+3)²=16.",
+        "x²+y²−6x+4y−3=0 equivale a (x−3)²+(y+2)²=16."
+      ],
+      "warnings": [
+        "Não confunda raio com raio ao quadrado."
+      ],
+      "check": [
+        "Em (x+1)²+(y−5)²=9, centro (−1,5), raio 3."
+      ]
+    },
+    "Posição relativa de ponto e circunferência": {
+      "theory": [
+        "Compare a distância d do ponto ao centro com o raio r. Se d<r, o ponto é interno; se d=r, pertence à circunferência; se d>r, é externo.",
+        "É possível comparar diretamente d² com r², evitando calcular raízes. Isso preserva a ordem porque ambos os valores são não negativos.",
+        "A circunferência é apenas a fronteira; o círculo inclui a região interna. A distinção importa ao interpretar desigualdades."
+      ],
+      "worked": [
+        "Centro (0,0), raio 5: (3,4) pertence à circunferência.",
+        "Para o mesmo centro e raio, (1,2) é interno pois 5<25."
+      ],
+      "warnings": [
+        "Compare distâncias ao centro, não à origem quando o centro é deslocado."
+      ],
+      "check": [
+        "Centro (1,1), raio 2: (4,1) é externo, pois d=3."
+      ]
+    },
+    "Ponto médio": {
+      "theory": [
+        "O ponto médio divide um segmento em duas partes de mesmo comprimento. Suas coordenadas são as médias aritméticas das coordenadas dos extremos.",
+        "Para A(x₁,y₁) e B(x₂,y₂), M=((x₁+x₂)/2,(y₁+y₂)/2). A fórmula corresponde a percorrer metade do vetor de A até B.",
+        "Se um extremo e o ponto médio forem conhecidos, o outro extremo é B=2M−A, calculado coordenada a coordenada."
+      ],
+      "worked": [
+        "A(−2,4), B(6,0): M=(2,2).",
+        "A(1,3), M(4,5): B=(7,7)."
+      ],
+      "warnings": [
+        "Calcule a média de cada coordenada separadamente."
+      ],
+      "check": [
+        "O ponto médio de (−4,2) e (8,6) é (2,4)."
+      ]
+    },
+    "Distância entre pontos": {
+      "theory": [
+        "A distância entre A(x₁,y₁) e B(x₂,y₂) é √[(x₂−x₁)²+(y₂−y₁)²]. As diferenças são os catetos de um triângulo retângulo.",
+        "A distância é não negativa e independe da ordem dos pontos. Se uma coordenada coincide, reduz-se ao módulo da diferença da outra.",
+        "Em aplicações, as coordenadas devem utilizar escalas compatíveis. A fórmula mede distância em linha reta, não necessariamente o percurso por ruas."
+      ],
+      "worked": [
+        "A(1,2), B(4,6): d=√(9+16)=5.",
+        "A(−2,3), B(−2,−4): d=7."
+      ],
+      "warnings": [
+        "Não some diferenças sem elevá-las ao quadrado."
+      ],
+      "check": [
+        "Entre (−1,−2) e (2,2), d=5."
+      ]
+    }
   }
 };
 function norm(s:string){return s.toLocaleLowerCase("pt-BR").normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim();}
