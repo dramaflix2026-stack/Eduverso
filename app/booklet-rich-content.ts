@@ -1904,9 +1904,131 @@ const functionsEditorial:Record<string,DeepChapter>={
     ]
   }
 };
+const operationsEditorial:Record<string,DeepChapter>={
+  "Números naturais": {
+    "theory": [
+      "Os números naturais representam contagens e posições em sequências. Adotamos a convenção N={0,1,2,...}. Cada natural possui um sucessor obtido pela adição de uma unidade; somente zero não possui antecessor natural.",
+      "O sistema decimal é posicional: cada algarismo contribui conforme sua posição, multiplicado por uma potência de dez. Assim, 4072 representa 4 milhares, 0 centenas, 7 dezenas e 2 unidades.",
+      "A ordem dos naturais permite comparar quantidades na reta numérica. A adição e a multiplicação de naturais produzem naturais, mas a subtração e a divisão nem sempre permanecem nesse conjunto."
+    ],
+    "worked": [
+      "O número 3058 é 3000+50+8; o zero preserva a posição das centenas.",
+      "Entre 98 e 102 existem três naturais: 99, 100 e 101."
+    ],
+    "warnings": [
+      "Não confunda algarismo com número. A inclusão do zero depende da convenção adotada."
+    ],
+    "check": [
+      "Decomponha 6204: 6000+200+4."
+    ]
+  },
+  "Adição": {
+    "theory": [
+      "A adição combina parcelas em uma soma. Nos naturais, pode representar reunião de grupos disjuntos ou acréscimo de quantidade. Na reta numérica, adicionar um natural corresponde a deslocar-se para a direita.",
+      "A adição é comutativa e associativa: a+b=b+a e (a+b)+c=a+(b+c). Zero é o elemento neutro. Essas propriedades permitem reorganizar parcelas para facilitar cálculos mentais.",
+      "No algoritmo decimal, alinham-se unidades, dezenas e centenas. Quando uma coluna totaliza dez ou mais, reagrupam-se dez unidades daquela ordem em uma unidade da ordem seguinte."
+    ],
+    "worked": [
+      "48+37: unidades 8+7=15; registramos 5 e transportamos uma dezena. Dezenas 4+3+1=8. Resultado 85.",
+      "198+47=200+45=245, compensando o acréscimo de dois na primeira parcela."
+    ],
+    "warnings": [
+      "Alinhe as ordens decimais e não esqueça os reagrupamentos."
+    ],
+    "check": [
+      "Calcule 275+168: 443."
+    ]
+  },
+  "Subtração": {
+    "theory": [
+      "A subtração calcula diferença, retirada ou complemento. Em a−b=c, a é o minuendo, b o subtraendo e c a diferença. A relação inversa é c+b=a.",
+      "A subtração não é comutativa nem associativa. Nos naturais, a diferença permanece natural somente quando o minuendo é maior ou igual ao subtraendo. Nos inteiros, resultados negativos são permitidos.",
+      "No algoritmo decimal, quando uma ordem do minuendo não possui unidades suficientes, troca-se uma unidade da ordem superior por dez da ordem inferior. O valor total do minuendo permanece inalterado."
+    ],
+    "worked": [
+      "502−178: reagrupamos uma centena em dez dezenas e uma dezena em dez unidades. Calculamos 12−8=4, 9−7=2 e 4−1=3, obtendo 324.",
+      "Para 1000−397, calculamos 1000−400+3=603. A verificação é 603+397=1000."
+    ],
+    "warnings": [
+      "Não subtraia sempre o menor algarismo do maior em cada coluna."
+    ],
+    "check": [
+      "Calcule 804−269: 535; confira 535+269=804."
+    ]
+  },
+  "Multiplicação": {
+    "theory": [
+      "A multiplicação de naturais representa grupos de mesma quantidade e pode ser visualizada por arranjos retangulares. Em a×b=c, a e b são fatores e c é o produto.",
+      "A multiplicação é comutativa, associativa e distributiva em relação à adição. A identidade é 1 e qualquer número multiplicado por zero resulta em zero. A distributividade fundamenta a decomposição de fatores.",
+      "No algoritmo decimal, cada algarismo de um fator gera um produto parcial ponderado pela sua posição. Multiplicar por uma dezena equivale a multiplicar por dez; os produtos parciais são então somados."
+    ],
+    "worked": [
+      "24×13=24×(10+3)=240+72=312.",
+      "Uma caixa contém 18 pacotes de 12 peças. O total é 18×12=216 peças."
+    ],
+    "warnings": [
+      "Não some fatores no lugar de multiplicá-los. Respeite o valor posicional dos produtos parciais."
+    ],
+    "check": [
+      "Calcule 36×25: 36×100/4=900."
+    ]
+  },
+  "Divisão exata": {
+    "theory": [
+      "A divisão exata de naturais reparte uma quantidade em grupos iguais sem sobra. Também pode determinar quantos grupos de tamanho conhecido cabem em uma quantidade. Em a÷b=q, com b positivo, vale a=bq.",
+      "A divisão é inversa da multiplicação, mas não é comutativa. Dividir por 1 preserva o número; dividir zero por um número não nulo resulta em zero. A divisão por zero não é definida.",
+      "Para verificar uma divisão exata, multiplique divisor e quociente. Em situações contextualizadas, identifique se a resposta representa quantidade por grupo ou número de grupos, pois a unidade depende da pergunta."
+    ],
+    "worked": [
+      "Distribuir 144 lápis entre 12 alunos fornece 144÷12=12 lápis por aluno.",
+      "Com 144 lápis em caixas de 8, são necessárias 144÷8=18 caixas. A verificação é 18×8=144."
+    ],
+    "warnings": [
+      "Não inverta dividendo e divisor. Não divida por zero."
+    ],
+    "check": [
+      "Calcule 225÷15: 15, pois 15×15=225."
+    ]
+  },
+  "Divisão com resto": {
+    "theory": [
+      "Na divisão euclidiana de um natural a por um natural positivo b, existem quociente q e resto r únicos tais que a=bq+r e 0≤r<b. O quociente informa quantos grupos completos cabem no dividendo.",
+      "O resto deve ser estritamente menor que o divisor; caso contrário, ainda seria possível formar outro grupo completo. Quando r=0, a divisão é exata e b é divisor de a.",
+      "A interpretação do resto depende do problema. Para contar caixas completas, usa-se o quociente; para acomodar todos os objetos, acrescenta-se uma caixa quando há resto; para calcular sobras, usa-se diretamente r."
+    ],
+    "worked": [
+      "83÷7 fornece q=11 e r=6, pois 7×11+6=83.",
+      "Para transportar 83 pessoas em veículos de sete lugares, são necessários 12 veículos, embora o quociente inteiro seja 11."
+    ],
+    "warnings": [
+      "Não aceite resto igual ou maior que o divisor. Não arredonde automaticamente sem interpretar o contexto."
+    ],
+    "check": [
+      "Determine quociente e resto de 157÷12: q=13 e r=1."
+    ]
+  },
+  "Ordem das operações": {
+    "theory": [
+      "Expressões numéricas seguem uma hierarquia para que a mesma escrita tenha interpretação consistente. Resolvem-se agrupamentos, depois potências e raízes, multiplicações e divisões, e finalmente adições e subtrações.",
+      "Operações de mesma prioridade, como multiplicação e divisão, são executadas da esquerda para a direita na notação usual. Parênteses modificam a ordem e barras de fração agrupam numerador e denominador.",
+      "O sinal negativo antes de uma potência merece atenção: −3² significa −(3²), enquanto (−3)² eleva a base negativa ao quadrado. A escrita explícita dos agrupamentos evita ambiguidades."
+    ],
+    "worked": [
+      "18÷3×2=6×2=12; não se calcula 3×2 primeiro.",
+      "5+2(7−3)²=5+2×16=37."
+    ],
+    "warnings": [
+      "Multiplicação não tem prioridade sobre divisão. Não ignore parênteses ou barras de fração."
+    ],
+    "check": [
+      "Calcule 24÷(2+4)+3²: 4+9=13."
+    ]
+  }
+};
 function norm(s:string){return s.toLocaleLowerCase("pt-BR").normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim();}
 export function getDeepChapter(subject:string,topic:string,heading:string):DeepChapter|undefined{
  const key=norm(heading);
+ if(norm(subject)==="matematica"&&norm(topic)==="operacoes"){const entry=Object.entries(operationsEditorial).find(([label])=>norm(label)===key);if(entry)return entry[1];}
  if(norm(subject)==="matematica"&&norm(topic)==="funcoes"){const entry=Object.entries(functionsEditorial).find(([label])=>norm(label)===key);if(entry)return entry[1];}
  if(norm(subject)==="matematica"&&norm(topic)==="geometria"){const entry=Object.entries(geometryEditorial).find(([label])=>norm(label)===key);if(entry)return entry[1];}
  const school=schoolEditorial.find(x=>norm(x.subject)===norm(subject)&&norm(x.title)===key);
