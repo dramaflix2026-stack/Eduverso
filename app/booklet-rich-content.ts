@@ -1458,6 +1458,142 @@ const geometryEditorial:Record<string,DeepChapter>={
   "check": [
     "Um triângulo de área 30 cm² e base 10 cm tem altura 2 × 30/10 = 6 cm."
   ]
+},
+"Circunferência e círculo": {
+  "theory": [
+    "A circunferência é o conjunto dos pontos do plano situados a uma distância fixa r de um centro O. O círculo inclui a circunferência e sua região interior. O diâmetro passa pelo centro e mede 2r; uma corda une dois pontos da circunferência.",
+    "O comprimento da circunferência é C = 2πr e a área do círculo é A = πr². O número π representa a razão constante entre comprimento e diâmetro. Se o raio dobra, o comprimento dobra e a área quadruplica.",
+    "Um setor circular de ângulo central θ em graus ocupa a fração θ/360 da área total. O arco correspondente possui essa mesma fração do comprimento da circunferência. Essas relações permitem calcular regiões de discos e trajetórias curvas."
+  ],
+  "worked": [
+    "Para raio 6 cm, C = 12π cm e A = 36π cm². Um setor de 60° tem área 36π/6 = 6π cm².",
+    "Uma roda de diâmetro 70 cm percorre 70π cm por volta sem deslizamento; em dez voltas percorre 7π m."
+  ],
+  "warnings": [
+    "Não confunda raio com diâmetro nem comprimento com área."
+  ],
+  "check": [
+    "Determine a área de um círculo de diâmetro 10 cm: π × 5² = 25π cm²."
+  ]
+},
+"Teorema de Pitágoras": {
+  "theory": [
+    "Em um triângulo retângulo, a hipotenusa é o lado oposto ao ângulo reto e os outros lados são catetos. O teorema afirma que a² + b² = c², com c representando a hipotenusa. Geometricamente, a soma das áreas dos quadrados construídos sobre os catetos iguala a área do quadrado sobre a hipotenusa.",
+    "A recíproca também vale: se três comprimentos positivos formam um triângulo e o quadrado do maior lado é igual à soma dos quadrados dos outros dois, o triângulo é retângulo. Para encontrar um cateto, isolamos seu quadrado por subtração e tomamos a raiz positiva.",
+    "O teorema permite calcular diagonais de retângulos, distâncias cartesianas e alturas em figuras decompostas em triângulos retângulos. É necessário identificar a perpendicularidade antes de aplicar a relação."
+  ],
+  "worked": [
+    "Uma escada de 5 m apoiada a 3 m da parede alcança altura √(25 − 9) = 4 m, supondo parede perpendicular ao chão.",
+    "Um retângulo de lados 9 e 12 cm tem diagonal √(81 + 144) = 15 cm."
+  ],
+  "warnings": [
+    "Não some os catetos diretamente nem aplique a fórmula a qualquer triângulo."
+  ],
+  "check": [
+    "Verifique os lados 7, 24 e 25: 49 + 576 = 625, portanto formam um triângulo retângulo."
+  ]
+},
+"Semelhança de triângulos": {
+  "theory": [
+    "Triângulos semelhantes possuem ângulos correspondentes iguais e lados correspondentes proporcionais. A razão de semelhança k é o quociente entre comprimentos correspondentes, mantendo a mesma ordem em todas as comparações.",
+    "Os critérios AA, LAL e LLL permitem demonstrar semelhança: dois ângulos correspondentes iguais; dois pares de lados proporcionais com ângulo compreendido igual; ou três pares de lados proporcionais. Congruência é o caso particular em que k = 1.",
+    "Perímetros variam na razão k e áreas na razão k². A semelhança fundamenta medições indiretas de alturas, mapas e ampliações, desde que as hipóteses geométricas sejam satisfeitas."
+  ],
+  "worked": [
+    "Triângulos de lados 3, 4, 5 e 6, 8, 10 são semelhantes por LLL, com k = 2; a área do maior é quatro vezes a do menor.",
+    "Uma haste vertical de 1,5 m projeta sombra de 2 m. No mesmo instante, em terreno horizontal, uma árvore projeta sombra de 12 m. Pela semelhança, h/12 = 1,5/2, logo h = 9 m."
+  ],
+  "warnings": [
+    "Não compare lados não correspondentes. A razão entre áreas não é a razão linear."
+  ],
+  "check": [
+    "Se k = 3 e a área inicial é 8 cm², a nova área é 9 × 8 = 72 cm²."
+  ]
+},
+"Escala geométrica": {
+  "theory": [
+    "Escala é a razão entre uma distância representada e a distância real correspondente, expressas na mesma unidade. Na escala 1:n, uma unidade no desenho corresponde a n unidades reais. Escalas maiores que 1 representam ampliações.",
+    "Para recuperar a medida real, multiplique a medida desenhada por n; para produzir o desenho, divida a medida real por n. A escala gráfica permanece proporcional quando o desenho e sua barra são redimensionados juntos, ao contrário da indicação numérica original.",
+    "Áreas e volumes variam com o quadrado e o cubo do fator linear, respectivamente. Em mapas, a escala pode sofrer distorções associadas à projeção; em plantas geométricas idealizadas, utiliza-se a razão uniforme indicada."
+  ],
+  "worked": [
+    "Na escala 1:200, 4 cm representam 800 cm = 8 m. Uma sala real de 6 m aparece com 600/200 = 3 cm.",
+    "Uma maquete em escala 1:10 possui área de base 25 cm²; a base real mede 2500 cm², ou 0,25 m²."
+  ],
+  "warnings": [
+    "Converta unidades antes de aplicar a razão. Não use o fator linear diretamente para áreas."
+  ],
+  "check": [
+    "Na escala 1:50 000, 6 cm representam 300 000 cm = 3 km."
+  ]
+},
+"Sólidos geométricos": {
+  "theory": [
+    "Sólidos geométricos ocupam espaço tridimensional. Poliedros possuem faces poligonais planas, arestas e vértices; cilindros, cones e esferas apresentam superfícies curvas. Prismas têm duas bases poligonais congruentes e paralelas; pirâmides têm uma base e faces laterais triangulares que convergem para um vértice.",
+    "Para poliedros convexos, a relação de Euler estabelece V − E + F = 2, em que V é o número de vértices, E o de arestas e F o de faces. A planificação de um poliedro organiza suas faces no plano sem alterar suas dimensões.",
+    "Área superficial mede a extensão da fronteira do sólido em unidades quadradas, enquanto volume mede o espaço ocupado em unidades cúbicas. Prismas e cilindros têm volume igual à área da base vezes a altura perpendicular; pirâmides e cones têm um terço desse produto."
+  ],
+  "worked": [
+    "Um cubo tem 8 vértices, 12 arestas e 6 faces: 8 − 12 + 6 = 2. Com aresta 3 cm, sua área total é 54 cm² e seu volume é 27 cm³.",
+    "Uma pirâmide com base de área 30 cm² e altura 9 cm tem volume 30 × 9/3 = 90 cm³."
+  ],
+  "warnings": [
+    "Não aplique a relação de Euler de poliedros convexos diretamente a qualquer superfície curva."
+  ],
+  "check": [
+    "Um prisma triangular tem 6 vértices, 9 arestas e 5 faces: 6 − 9 + 5 = 2."
+  ]
+},
+"Volume de paralelepípedos": {
+  "theory": [
+    "Um paralelepípedo retângulo possui três pares de faces retangulares opostas e dimensões mutuamente perpendiculares a, b e c. Seu volume é abc, pois cada camada de altura unitária contém uma quantidade de unidades cúbicas igual à área da base.",
+    "Em um paralelepípedo oblíquo, o volume continua sendo área da base vezes altura perpendicular, mas o comprimento da aresta inclinada não substitui essa altura. Para o bloco retangular, a área superficial é 2(ab + ac + bc).",
+    "Um litro corresponde a um decímetro cúbico, e um metro cúbico corresponde a mil litros. Em recipientes, a capacidade depende das dimensões internas; a espessura das paredes pode tornar o volume externo diferente do volume útil."
+  ],
+  "worked": [
+    "Um reservatório interno de 80 cm × 50 cm × 40 cm possui 160 000 cm³ = 160 L de capacidade geométrica.",
+    "Uma caixa de 3 × 4 × 5 cm possui volume 60 cm³ e área superficial 2(12 + 15 + 20) = 94 cm²."
+  ],
+  "warnings": [
+    "Não misture unidades lineares nem use dimensões externas para calcular capacidade interna."
+  ],
+  "check": [
+    "Uma caixa de base 24 cm² e volume 120 cm³ tem altura 120/24 = 5 cm."
+  ]
+},
+"Volume de cilindros": {
+  "theory": [
+    "Um cilindro circular reto possui duas bases circulares congruentes e paralelas. Sua altura h é a distância perpendicular entre os planos das bases. Como a área de cada seção paralela à base é πr², o volume é V = πr²h.",
+    "A superfície lateral de um cilindro reto, quando planificada, forma um retângulo de largura 2πr e altura h. Assim, sua área lateral é 2πrh e a área total de um cilindro fechado é 2πrh + 2πr².",
+    "Mantendo a altura constante, duplicar o raio quadruplica o volume. Mantendo o raio constante, duplicar a altura duplica o volume. Em recipientes cilíndricos verticais, o volume do líquido é proporcional à altura preenchida, considerando seção interna constante."
+  ],
+  "worked": [
+    "Um cilindro de raio 4 cm e altura 10 cm possui volume 160π cm³, aproximadamente 503 cm³.",
+    "Um tanque com diâmetro interno de 1 m e altura útil de 2 m possui volume π × 0,5² × 2 = 0,5π m³, aproximadamente 1571 L."
+  ],
+  "warnings": [
+    "Use o raio, não o diâmetro, na fórmula. Diferencie área lateral de volume."
+  ],
+  "check": [
+    "Com raio 3 cm e volume 45π cm³, a altura é 45π/(9π) = 5 cm."
+  ]
+},
+"Coordenadas cartesianas": {
+  "theory": [
+    "O plano cartesiano é formado por dois eixos perpendiculares orientados, x e y, que se encontram na origem. Um ponto é representado pelo par ordenado (x,y). Os quadrantes I, II, III e IV apresentam respectivamente sinais (+,+), (−,+), (−,−) e (+,−).",
+    "A distância entre A(x₁,y₁) e B(x₂,y₂) é √[(x₂−x₁)² + (y₂−y₁)²], obtida pelo teorema de Pitágoras. O ponto médio tem coordenadas ((x₁+x₂)/2,(y₁+y₂)/2), calculadas pela média de cada componente.",
+    "A inclinação de uma reta não vertical é a razão entre a variação vertical e a horizontal: m = (y₂−y₁)/(x₂−x₁). Retas verticais não possuem coeficiente angular finito. Essas relações conectam geometria, funções e interpretação de gráficos."
+  ],
+  "worked": [
+    "Para A(−2,1) e B(4,9), a distância é √(36 + 64) = 10 e o ponto médio é (1,5).",
+    "A reta pelos pontos (1,2) e (3,8) tem inclinação (8−2)/(3−1) = 3 e equação y = 3x − 1."
+  ],
+  "warnings": [
+    "A ordem das coordenadas importa. Pontos sobre os eixos não pertencem a quadrantes."
+  ],
+  "check": [
+    "Calcule a distância de (0,0) a (5,12): √(25 + 144) = 13."
+  ]
 }
 };
 function norm(s:string){return s.toLocaleLowerCase("pt-BR").normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim();}
