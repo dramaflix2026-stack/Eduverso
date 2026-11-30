@@ -2203,6 +2203,110 @@ export const mathDepthSupplement: Record<string, Record<string, Pick<DeepChapter
       "worked": [
         "Entre A(0,1) e B(2,5), a variação vertical vale 4 e a horizontal vale 2, portanto m=2. Como a reta passa por (0,1), sua equação é y=2x+1. Para C(−2,5) e D(1,−1), calculamos m=−6/3=−2. O sinal negativo indica decrescimento. Já E(3,0) e F(3,7) definem a reta vertical x=3. Não atribua inclinação zero a esse último caso: uma divisão por zero não está definida."
       ]
+    },
+    "Conceitos e fundamentos": {
+      "theory": [
+        "A geometria analítica utiliza coordenadas numéricas para descrever pontos, segmentos, retas e curvas. O plano cartesiano possui dois eixos perpendiculares, com origem comum. Uma posição é identificada por um par ordenado, cuja primeira coordenada indica o deslocamento horizontal e a segunda indica o deslocamento vertical. Para determinar a distância entre dois pontos, calculamos as diferenças entre coordenadas correspondentes e utilizamos o teorema de Pitágoras. Essas diferenças podem ser negativas, mas seus quadrados são não negativos. A distância não depende da ordem em que os pontos são considerados. Quando os pontos possuem uma coordenada igual, o segmento é paralelo a um dos eixos e a distância se reduz ao módulo da diferença da outra coordenada."
+      ],
+      "worked": [
+        "Considere os pontos A=(1,1) e B=(1,6). Como as abscissas são iguais, o segmento é vertical e sua distância é |6−1|=5 unidades. Pela fórmula geral, obtemos √[(1−1)²+(6−1)²]=√25=5. Para C=(−2,3) e D=(4,−5), as diferenças são seis na direção horizontal e menos oito na vertical. Assim a distância vale √(36+64)=10 unidades. O valor permanece dez se a ordem dos pontos for invertida. Em um mapa cartesiano cuja unidade represente um quilômetro, essa distância corresponderia a dez quilômetros em linha reta. Um trajeto composto somente por deslocamentos horizontais e verticais poderia exigir 6+8=14 quilômetros. A distância euclidiana e a extensão de um percurso sujeito a restrições são grandezas distintas."
+      ]
+    },
+    "Ponto médio": {
+      "theory": [
+        "O ponto médio de um segmento é aquele que o divide em duas partes de mesmo comprimento. Suas coordenadas são as médias aritméticas das coordenadas correspondentes dos extremos. Isso ocorre porque o deslocamento do primeiro extremo até o ponto médio é metade do deslocamento total entre os extremos. Essa construção independe da orientação do segmento e permanece válida quando há coordenadas negativas. O ponto médio pertence ao segmento, e não apenas à reta que o contém. A fórmula também permite recuperar um extremo desconhecido quando o outro extremo e o ponto médio são conhecidos. Nesse caso, cada coordenada desconhecida é obtida subtraindo a coordenada conhecida do dobro da coordenada do ponto médio."
+      ],
+      "worked": [
+        "Para A=(0,2) e B=(8,6), temos M=((0+8)/2,(2+6)/2)=(4,4). O deslocamento de A até M é (4,2), igual ao deslocamento de M até B. Portanto ambos os subsegmentos possuem comprimento √20. Se conhecermos A=(−3,1) e M=(2,4), podemos recuperar B=(2·2−(−3),2·4−1)=(7,7). A média entre as coordenadas dos extremos encontrados devolve M=(2,4), confirmando a construção. Em um desenho de planta, o ponto médio pode localizar o centro de uma passagem retilínea entre duas posições conhecidas. Calcular a média das abscissas e ordenadas separadamente evita produzir um ponto que não esteja sobre o segmento desejado."
+      ]
+    },
+    "Distância entre pontos": {
+      "theory": [
+        "A distância euclidiana entre dois pontos no plano pode ser determinada construindo um triângulo retângulo cujos catetos correspondam aos deslocamentos horizontal e vertical entre eles. As medidas dos catetos são os módulos das diferenças das abscissas e das ordenadas. Aplicando Pitágoras, obtemos a raiz quadrada da soma dos quadrados dessas diferenças. O resultado é sempre não negativo e é zero somente quando os dois pontos coincidem. A fórmula permanece válida em qualquer quadrante. Quando as coordenadas utilizam unidades diferentes ou escalas físicas distintas, é necessário convertê-las para uma unidade compatível antes de interpretar o resultado como comprimento."
+      ],
+      "worked": [
+        "Entre A=(0,0) e B=(6,8), a distância vale √(6²+8²)=√100=10. Entre C=(−3,2) e D=(1,5), os deslocamentos são quatro e três, produzindo distância cinco. Se os pontos forem P=(2,−4) e Q=(2,3), o segmento será vertical e o resultado será sete. O cálculo da distância não exige que o primeiro ponto seja a origem. Em uma planta com coordenadas expressas em metros, uma diferença horizontal de seis metros e uma diferença vertical de oito metros determinam uma diagonal de dez metros. Somar os deslocamentos em módulo produziria 14 metros, correspondente a outro tipo de percurso. Conserve o radical quando o resultado não for um quadrado perfeito, salvo quando o enunciado solicitar uma aproximação."
+      ]
+    },
+    "Coeficiente angular da reta": {
+      "theory": [
+        "O coeficiente angular de uma reta não vertical mede a razão entre sua variação vertical e sua variação horizontal. Para calculá-lo a partir de dois pontos distintos, subtraia as ordenadas e as abscissas na mesma ordem. Inverter somente uma das diferenças produz um sinal incorreto. Um coeficiente positivo indica que a reta sobe quando avançamos para a direita; um coeficiente negativo indica que ela desce. Uma reta horizontal possui coeficiente zero, enquanto uma reta vertical não possui coeficiente angular real definido, pois a diferença horizontal é zero. A inclinação numérica também pode possuir unidades, dependendo das grandezas representadas nos eixos."
+      ],
+      "worked": [
+        "A reta que passa por (0,1) e (2,7) possui coeficiente angular (7−1)/(2−0)=3. Como sua interseção com o eixo vertical ocorre em um, a equação reduzida é y=3x+1. Substituindo x=2, obtemos y=7, confirmando o segundo ponto. Entre (1,8) e (4,2), o coeficiente é (2−8)/(4−1)=−2. A reta correspondente diminui duas unidades verticais a cada avanço horizontal de uma unidade. Para pontos (5,1) e (5,9), a diferença horizontal é zero e a reta é vertical, dada por x=5. Não atribua coeficiente zero a esse último caso. Em uma tabela de custos, uma inclinação de três reais por unidade significa que aumentar a quantidade em duas unidades eleva o custo em seis reais, quando a relação for afim."
+      ]
+    },
+    "Plano cartesiano e quadrantes": {
+      "theory": [
+        "Os eixos cartesianos dividem o plano em quatro regiões abertas chamadas quadrantes. No primeiro, ambas as coordenadas são positivas; no segundo, a abscissa é negativa e a ordenada positiva; no terceiro, ambas são negativas; no quarto, a abscissa é positiva e a ordenada negativa. A numeração segue o sentido anti-horário a partir do primeiro quadrante. Pontos cuja abscissa ou ordenada é zero estão sobre os eixos e não pertencem aos quadrantes. O ponto (0,0) é a origem. A representação é ordenada: trocar a posição das coordenadas normalmente muda a localização do ponto. Ao construir um gráfico, respeite as escalas e as orientações escolhidas para os eixos."
+      ],
+      "worked": [
+        "O ponto P=(−2,−5) está no terceiro quadrante, pois ambas as coordenadas são negativas. O ponto Q=(−2,5) está no segundo e R=(2,−5) está no quarto. Já S=(0,5) pertence ao eixo vertical, não ao primeiro nem ao segundo quadrante. Refletir P em relação ao eixo horizontal altera somente a ordenada e produz (−2,5); refletir em relação ao eixo vertical altera somente a abscissa e produz (2,−5). A reflexão pela origem altera ambas e produz (2,5). Essas transformações ajudam a interpretar simetrias de figuras no plano. Para localizar um ponto a partir da origem, percorra primeiro a abscissa na direção horizontal e depois a ordenada na direção vertical. Os sinais indicam o sentido de cada deslocamento."
+      ]
+    },
+    "Distância entre dois pontos": {
+      "theory": [
+        "Para calcular a distância entre dois pontos sem desenhar o segmento, determine as diferenças das coordenadas e aplique a fórmula de Pitágoras. O quadrado da distância, dado pela soma dos quadrados dessas diferenças, também pode ser suficiente para comparar comprimentos. Como a raiz quadrada é crescente para números não negativos, o maior quadrado corresponde à maior distância. Esse recurso evita radicais em algumas comparações. A distância não é calculada tomando apenas a diferença entre os módulos das coordenadas, porque o sinal original contém informação sobre a posição. Quando o problema fornece um ponto desconhecido e uma distância, podemos elevar a condição ao quadrado e resolver a equação resultante, conferindo as soluções."
+      ],
+      "worked": [
+        "Entre (0,0) e (6,8), o quadrado da distância é 36+64=100, portanto a distância é dez. Para comparar A=(1,1) e B=(4,5) com A e C=(6,1), calculamos AB²=3²+4²=25 e AC²=5²+0²=25; as duas distâncias são iguais. Se um ponto P=(x,2) estiver a cinco unidades de Q=(1,2), temos (x−1)²=25, de onde x−1=5 ou x−1=−5. Assim x=6 ou x=−4. Ambas as soluções estão a cinco unidades do ponto conhecido. Em um problema que exija P à direita de Q, somente x=6 será admissível. A interpretação geométrica das soluções evita descartar indevidamente um dos sinais da equação quadrática."
+      ]
+    },
+    "Ponto médio de um segmento": {
+      "theory": [
+        "A localização do ponto médio pode ser interpretada como uma combinação das coordenadas dos extremos com pesos iguais. Para A=(x₁,y₁) e B=(x₂,y₂), o ponto M possui abscissa (x₁+x₂)/2 e ordenada (y₁+y₂)/2. A construção garante que os vetores de A até M e de M até B sejam iguais. Assim não basta verificar que um ponto está à mesma distância dos extremos, porque outros pontos sobre a mediatriz também possuem essa propriedade. É necessário que o ponto esteja no próprio segmento. A fórmula pode ser aplicada para encontrar centros de diagonais de paralelogramos, já que essas diagonais se dividem ao meio. A ordem dos extremos não influencia o resultado."
+      ],
+      "worked": [
+        "Para os extremos (0,2) e (6,4), calculamos M=(3,3). As diferenças de A até M são três e um; de M até B também são três e um. Cada metade mede √10 e o segmento total mede 2√10. Em um paralelogramo com vértices consecutivos A=(0,0), B=(6,0), C=(8,4) e D=(2,4), a diagonal AC possui ponto médio (4,2). A diagonal BD também possui ponto médio ((6+2)/2,(0+4)/2)=(4,2), confirmando a propriedade. Se o ponto médio de um segmento for (0,0) e um extremo for (−4,7), o outro extremo será (4,−7). A origem é, nesse caso, o centro de simetria do segmento. A média deve ser calculada para cada eixo separadamente."
+      ]
+    },
+    "Equação reduzida da reta": {
+      "theory": [
+        "Uma reta não vertical pode ser descrita por y=mx+b, em que m representa seu coeficiente angular e b a ordenada do ponto de interseção com o eixo vertical. A expressão permite calcular a ordenada para qualquer abscissa real, quando não houver restrição de domínio. Para encontrar a equação a partir de dois pontos, determine primeiro m pela razão das diferenças e depois substitua um dos pontos para isolar b. A raiz da expressão, se m não for zero, determina a interseção com o eixo horizontal. Retas verticais não possuem equação reduzida nessa forma, pois uma única abscissa pode corresponder a várias ordenadas."
+      ],
+      "worked": [
+        "Na equação y=4x−7, o coeficiente angular é quatro e a interseção vertical é (0,−7). A interseção horizontal ocorre quando 4x−7=0, ou x=7/4. Para construir o gráfico, podemos utilizar os pontos (0,−7) e (2,1). Considere agora uma reta que passa por (1,3) e (4,9). Seu coeficiente é (9−3)/(4−1)=2. Substituindo o primeiro ponto, obtemos 3=2+b, logo b=1 e a equação é y=2x+1. A substituição do segundo ponto confirma 9=8+1. Se dois pontos possuírem a mesma abscissa, como (3,2) e (3,8), a reta será x=3, não uma expressão reduzida y=mx+b. A condição de existência precisa ser verificada antes do cálculo."
+      ]
+    },
+    "Equação geral da reta": {
+      "theory": [
+        "A forma geral ax+by+c=0 descreve qualquer reta do plano, desde que a e b não sejam simultaneamente nulos. Os coeficientes a e b formam um vetor normal à reta, isto é, perpendicular à sua direção. Quando b é diferente de zero, podemos isolar y e obter y=−(a/b)x−c/b. Quando b é zero, a equação representa uma reta vertical x=−c/a. Multiplicar todos os coeficientes por uma constante não nula produz uma equação equivalente, pois o conjunto de pontos que satisfaz a igualdade permanece o mesmo. Para verificar se um ponto pertence à reta, substitua suas coordenadas e confirme se o resultado é zero."
+      ],
+      "worked": [
+        "A equação y=3x+2 pode ser reorganizada como 3x−y+2=0. Multiplicando por menos um, obtemos −3x+y−2=0, que representa a mesma reta. O ponto (1,5) pertence a ela porque 3−5+2=0. Já o ponto (0,0) não pertence, pois a substituição produz dois. Para a reta 2x+4y−8=0, podemos isolar y e obter y=−x/2+2. Sua inclinação é −1/2 e sua interseção vertical é dois. Na equação 5x−10=0, não há termo em y; portanto x=2 é uma reta vertical. Se a e b fossem ambos zero, a igualdade restante seria uma identidade ou uma contradição, e não descreveria uma reta. Essa condição diferencia uma equação linear válida de uma expressão degenerada."
+      ]
+    },
+    "Retas paralelas e perpendiculares": {
+      "theory": [
+        "Duas retas não verticais com o mesmo coeficiente angular possuem a mesma direção. Se seus interceptos verticais forem distintos, são paralelas distintas; se também possuírem o mesmo intercepto, são coincidentes. Duas retas não verticais são perpendiculares quando o produto de seus coeficientes angulares é menos um. Essa relação decorre da perpendicularidade dos vetores diretores: para direções (1,m₁) e (1,m₂), o produto escalar é 1+m₁m₂ e deve ser zero. Retas horizontais e verticais também são perpendiculares entre si, mas esse caso não pode ser analisado pela multiplicação de dois coeficientes finitos. A identificação dessas relações permite construir retas com uma direção específica passando por pontos conhecidos."
+      ],
+      "worked": [
+        "Uma reta com coeficiente angular quatro é perpendicular a uma reta de inclinação −1/4, pois 4·(−1/4)=−1. A reta perpendicular que passa pelo ponto (0,2) possui equação y=−x/4+2. Já uma reta paralela à original com intercepto três é y=4x+3. Para construir uma reta perpendicular a y=2x−1 que passe por (4,5), utilize m=−1/2 e substitua 5=−2+b, obtendo b=7. Sua equação é y=−x/2+7. Uma reta horizontal y=6 e uma vertical x=2 encontram-se em (2,6) formando ângulo reto. Não confunda coeficiente oposto com inverso negativo: para m=4, a inclinação −4 não produz perpendicularidade, pois o produto seria −16. O critério deve ser aplicado à direção, e não à posição das retas."
+      ]
+    },
+    "Distância de ponto a reta": {
+      "theory": [
+        "A distância entre um ponto e uma reta é o menor comprimento possível entre o ponto e qualquer posição sobre a reta. Esse comprimento é medido ao longo de um segmento perpendicular à reta. Para uma equação geral ax+by+c=0, calculamos o módulo de ax₀+by₀+c e dividimos pela norma √(a²+b²) do vetor normal. O módulo garante um resultado não negativo. O denominador não pode ser zero, o que é assegurado quando a e b não são simultaneamente nulos. A divisão pela norma é importante porque a mesma reta pode ser representada por coeficientes multiplicados por uma constante não nula. Sem essa normalização, o resultado dependeria da forma escolhida para escrever a equação."
+      ],
+      "worked": [
+        "A distância do ponto (2,5) ao eixo horizontal é cinco unidades. Escrevendo o eixo como y=0, temos a=0, b=1 e c=0, de modo que d=|5|/√1=5. Para P=(1,2) e a reta 3x+4y−1=0, obtemos d=|3+8−1|/√(9+16)=10/5=2. Se multiplicarmos a equação da reta por dois, o numerador e o denominador também serão multiplicados por dois em módulo, e a distância permanecerá igual. Um ponto pertencente à reta apresenta numerador zero e distância nula. Para a reta vertical x=7 e o ponto (2,5), a distância é |2−7|=5. Não calcule a distância até um ponto arbitrário da reta, pois esse segmento pode ser inclinado e maior que a distância perpendicular."
+      ]
+    },
+    "Equação da circunferência": {
+      "theory": [
+        "Uma circunferência reúne todos os pontos do plano situados exatamente a uma distância r positiva de um centro C=(a,b). Aplicando a fórmula de distância entre pontos, obtemos (x−a)²+(y−b)²=r². A expressão fornece simultaneamente o centro e o raio da circunferência. Os sinais internos dos parênteses aparecem invertidos em relação às coordenadas do centro: x−a e y−b. A circunferência é somente a linha curva; o disco circular inclui também os pontos interiores. Quando a equação aparece desenvolvida, podemos completar quadrados para recuperar sua forma reduzida. O termo obtido do lado direito precisa ser positivo para representar uma circunferência não degenerada."
+      ],
+      "worked": [
+        "Para centro na origem e raio quatro, a equação é x²+y²=16. O ponto (4,0) pertence à circunferência, assim como (0,−4). O ponto (2,0) está no interior e não satisfaz a igualdade. Para centro (3,−2) e raio cinco, a equação é (x−3)²+(y+2)²=25. Desenvolvendo, obtemos x²+y²−6x+4y−12=0. No sentido inverso, podemos reorganizar essa expressão como x²−6x+y²+4y=12 e acrescentar nove e quatro aos dois membros. Assim recuperamos (x−3)²+(y+2)²=25. O raio vale √25=5, não 25. A conferência pelo ponto (8,−2), localizado cinco unidades à direita do centro, confirma a equação. Um erro no sinal do centro deslocaria indevidamente todo o gráfico."
+      ]
+    },
+    "Posição relativa de ponto e circunferência": {
+      "theory": [
+        "A posição de um ponto em relação a uma circunferência é determinada comparando sua distância ao centro com o raio. Se a distância for menor, o ponto está no interior do disco; se for igual, pertence à circunferência; se for maior, está no exterior. Podemos evitar a extração de raízes comparando diretamente o quadrado da distância com r², porque ambas as grandezas são não negativas. Para uma circunferência de centro (a,b), basta calcular (x₀−a)²+(y₀−b)² e comparar com o segundo membro da equação reduzida. Essa técnica é particularmente útil quando os valores são inteiros ou quando a distância exata é irracional. A igualdade precisa ser preservada para identificar corretamente os pontos da fronteira."
+      ],
+      "worked": [
+        "Na circunferência x²+y²=9, o centro é (0,0) e o raio é três. Para P=(0,2), o quadrado da distância ao centro vale quatro, menor que nove, portanto P está no interior. Para Q=(3,0), o valor é nove e o ponto pertence à circunferência. Para R=(3,2), o valor é treze e o ponto está no exterior. Considere agora (x−2)²+(y+1)²=25. O ponto (5,3) produz (5−2)²+(3+1)²=9+16=25, logo pertence à circunferência. O ponto (2,−1) coincide com o centro e está no interior. Comparar a distância ao quadrado diretamente com o raio, em vez de r², produziria uma classificação incorreta. Utilize grandezas correspondentes nos dois lados da comparação."
+      ]
     }
   },
   "Números complexos": {
