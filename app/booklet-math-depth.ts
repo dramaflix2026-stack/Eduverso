@@ -1970,5 +1970,135 @@ export const mathDepthSupplement: Record<string, Record<string, Pick<DeepChapter
         "Para (x−2)(x−5)>0, os zeros são 2 e 5. Quando x<2, ambos os fatores são negativos e o produto é positivo. Entre 2 e 5, os sinais são opostos e o produto é negativo. Acima de 5, ambos são positivos. Portanto a resposta é (−∞,2)∪(5,+∞). Testando x=0, obtemos 10; testando x=3, obtemos −2; e testando x=6, obtemos 4. Se a comparação fosse ≤0, a solução seria [2,5], incluindo os zeros. Em (x−2)²>0, todos os reais exceto 2 satisfazem a condição, pois a raiz de multiplicidade par não provoca mudança de sinal."
       ]
     }
+  },
+  "Trigonometria": {
+    "Conceitos e fundamentos": {
+      "theory": [
+        "A trigonometria relaciona ângulos a razões entre comprimentos. Em triângulos retângulos semelhantes, os lados correspondentes são proporcionais, de modo que as razões trigonométricas de um mesmo ângulo agudo permanecem constantes mesmo quando as dimensões mudam. A hipotenusa é sempre o lado oposto ao ângulo reto. Já os catetos oposto e adjacente dependem do ângulo agudo escolhido. Para selecionar uma razão adequada, identifique primeiro as medidas fornecidas e a medida que precisa encontrar. A razão trigonométrica não possui unidade, pois corresponde ao quociente de dois comprimentos expressos na mesma unidade."
+      ],
+      "worked": [
+        "Em um triângulo retângulo com catetos três e quatro e hipotenusa cinco, escolha o ângulo cujo cateto adjacente mede quatro. Seu cosseno é 4/5, o seno é 3/5 e a tangente é 3/4. Ao dobrar todas as medidas, obtemos lados seis, oito e dez; as três razões permanecem iguais. Se escolhermos o outro ângulo agudo, os papéis dos catetos se invertem, mas a hipotenusa continua sendo cinco no triângulo original. O seno desse outro ângulo é 4/5. Esse exemplo mostra por que a identificação correta do ângulo de referência precede a substituição dos valores."
+      ]
+    },
+    "Teorema de Pitágoras": {
+      "theory": [
+        "O teorema de Pitágoras estabelece uma relação exclusiva para triângulos retângulos: a soma dos quadrados dos catetos coincide com o quadrado da hipotenusa. Geometricamente, as áreas dos quadrados construídos sobre os catetos somam a área do quadrado construído sobre a hipotenusa. Para encontrar um cateto desconhecido, subtraia o quadrado do outro cateto do quadrado da hipotenusa antes de extrair a raiz positiva. A recíproca também permite verificar se três comprimentos que formam um triângulo correspondem a um ângulo reto. As medidas devem estar na mesma unidade."
+      ],
+      "worked": [
+        "Se os catetos medem cinco e doze centímetros, a hipotenusa satisfaz h²=25+144=169, portanto h=13 cm. Com hipotenusa 10 m e cateto 6 m, o cateto restante vale √(100−36)=8 m. Em uma planta retangular de lados 9 m e 12 m, a diagonal mede √(81+144)=15 m. Para conferir se lados 7, 24 e 25 formam um triângulo retângulo, compare 7²+24²=625 com 25²=625. Não some diretamente os comprimentos dos catetos para obter a hipotenusa: a relação envolve seus quadrados, não a soma linear."
+      ]
+    },
+    "Razões seno, cosseno e tangente": {
+      "theory": [
+        "As três razões fundamentais de um ângulo agudo de um triângulo retângulo descrevem relações distintas entre seus lados. O seno utiliza o cateto oposto e a hipotenusa; o cosseno utiliza o cateto adjacente e a hipotenusa; a tangente utiliza os dois catetos. Dividindo seno por cosseno, a hipotenusa se cancela e obtemos a tangente. Seno e cosseno de ângulos agudos são positivos e menores que um, enquanto a tangente pode exceder um. Uma razão inadequada pode introduzir uma medida desconhecida desnecessariamente, tornando o problema mais difícil."
+      ],
+      "worked": [
+        "Se o cateto oposto mede seis e o adjacente oito, a tangente é 6/8=3/4. Pitágoras fornece hipotenusa dez, de modo que o seno vale 3/5 e o cosseno 4/5. A divisão (3/5)/(4/5)=3/4 confirma a identidade. Em um problema de medição indireta, se uma árvore projeta uma sombra horizontal de oito metros e o ângulo de elevação do Sol tem tangente 3/4, a altura calculada é seis metros, supondo terreno plano e árvore vertical. O seno seria menos conveniente nesse problema porque o comprimento do raio inclinado não foi fornecido."
+      ]
+    },
+    "Ângulos notáveis": {
+      "theory": [
+        "Os valores exatos de 30°, 45° e 60° podem ser deduzidos de triângulos especiais. Dividindo um triângulo equilátero de lado dois ao meio, obtemos um triângulo retângulo com hipotenusa dois e catetos um e √3. Essa construção fornece as razões de 30° e 60°. Em um triângulo retângulo isósceles com catetos unitários, a hipotenusa mede √2, fornecendo as razões de 45°. Memorizar uma tabela é útil, mas conhecer sua origem permite reconstruir os valores e distinguir razões complementares quando necessário."
+      ],
+      "worked": [
+        "No triângulo derivado do equilátero, o ângulo de 30° tem cateto oposto um e hipotenusa dois, portanto seu seno é 1/2. Seu cosseno é √3/2 e sua tangente é 1/√3=√3/3. Para o ângulo de 60°, seno e cosseno trocam de valor e a tangente vale √3. No triângulo isósceles, sen45°=cos45°=√2/2 e tg45°=1. Uma rampa retilínea de comprimento oito metros inclinada a 30° em relação à horizontal possui elevação de quatro metros. A distância horizontal é 4√3 metros. Essas medidas podem ser conferidas por Pitágoras."
+      ]
+    },
+    "Cosseno de 60 graus": {
+      "theory": [
+        "O cosseno relaciona a projeção de um segmento na direção adjacente ao ângulo com o comprimento total desse segmento. Para 60°, seu valor exato é um meio. Esse resultado pode ser obtido dividindo um triângulo equilátero em dois triângulos retângulos: a metade de um lado corresponde ao cateto adjacente ao ângulo de 60°, enquanto o lado inteiro é a hipotenusa. A razão permanece igual independentemente do tamanho do triângulo. Em um círculo unitário, o mesmo valor representa a coordenada horizontal do ponto associado ao ângulo de 60°. A definição no círculo estende a razão a outros quadrantes."
+      ],
+      "worked": [
+        "Considere uma barra retilínea de 12 cm inclinada 60° em relação à horizontal. A projeção horizontal mede 12·cos60°=6 cm. A projeção vertical vale 12·sen60°=6√3 cm. Verifique a igualdade 6²+(6√3)²=144, que corresponde ao quadrado do comprimento total. Se uma questão fornecer apenas o comprimento horizontal de seis centímetros e o ângulo de 60°, a hipotenusa pode ser recuperada dividindo seis por 1/2, obtendo 12. Não confunda cos60° com sen60°, que é √3/2. Para ângulos complementares, cos60°=sen30°, mas as duas razões do mesmo ângulo de 60° possuem valores diferentes."
+      ]
+    },
+    "Seno de 45 graus": {
+      "theory": [
+        "Em um triângulo retângulo isósceles, os dois catetos apresentam comprimentos iguais e os ângulos agudos medem 45°. Se cada cateto mede k, o teorema de Pitágoras fornece hipotenusa k√2. Assim a razão entre um cateto e a hipotenusa é 1/√2, independentemente de k positivo. Racionalizando o denominador, obtemos √2/2. Nesse ângulo, seno e cosseno coincidem porque os catetos têm o mesmo comprimento. A tangente vale um. A representação exata com radical deve ser preferida quando o exercício não pede aproximação decimal, pois evita perda de precisão em cálculos posteriores."
+      ],
+      "worked": [
+        "Uma escada de comprimento 10 m forma um ângulo de 45° com o chão horizontal. A altura atingida é 10·√2/2=5√2 m, aproximadamente 7,07 m. A distância horizontal entre a base e a parede também é 5√2 m, desde que parede e chão formem ângulo reto. Para um triângulo de catetos iguais a oito centímetros, a hipotenusa é 8√2 cm e o seno de qualquer ângulo agudo é 8/(8√2)=√2/2. Se alguém utilizar seno de 45° igual a 1/2, a altura calculada será incorreta. Essa confusão costuma ocorrer pela troca dos valores de 30° e 45°."
+      ]
+    },
+    "Identificação dos catetos": {
+      "theory": [
+        "A hipotenusa é identificada pelo ângulo reto, não pela orientação visual do desenho. Em um triângulo retângulo, ela é o maior lado e não participa da formação do ângulo de 90°. Para um ângulo agudo escolhido, o cateto adjacente compartilha um vértice com esse ângulo e o cateto oposto está do outro lado do triângulo. Girar ou refletir a figura não muda essas relações. Se o ângulo de referência for trocado pelo outro agudo, os dois catetos trocam de papel. Antes de aplicar uma fórmula, marque o ângulo reto e o ângulo analisado."
+      ],
+      "worked": [
+        "Em um triângulo com catetos seis e oito, a hipotenusa vale √(36+64)=10. Se θ está entre o cateto de oito e a hipotenusa, o adjacente mede oito e o oposto mede seis. Assim senθ=6/10 e cosθ=8/10. Para o outro ângulo agudo, o seno passa a 8/10 e o cosseno a 6/10. Em um desenho de escada apoiada em parede vertical, a escada representa a hipotenusa, a parede representa a altura e o chão representa a distância horizontal. Se o ângulo fornecido estiver na parte superior junto à parede, não use automaticamente a altura como cateto oposto: ela será adjacente nesse caso."
+      ]
+    },
+    "Seno no triângulo retângulo": {
+      "theory": [
+        "O seno de um ângulo agudo é definido pela razão entre seu cateto oposto e a hipotenusa. A semelhança de triângulos mostra que essa razão não depende da escala. Quando a hipotenusa e o ângulo são conhecidos, multiplique a hipotenusa pelo seno para obter a medida oposta. Quando o cateto oposto e o seno são conhecidos, divida o cateto pelo seno para recuperar a hipotenusa. A função inversa arco seno pode determinar o ângulo agudo a partir da razão, desde que ela esteja entre zero e um. Em cálculos com calculadora, verifique se a unidade angular corresponde ao enunciado."
+      ],
+      "worked": [
+        "Se o cateto oposto mede três e a hipotenusa cinco, o seno é 3/5=0,6. Em uma rampa de comprimento inclinado 12 m que forma 30° com a horizontal, a elevação é 12·1/2=6 m. Se a elevação precisa ser cinco metros e o ângulo é 30°, a hipotenusa deve medir 5/(1/2)=10 m. Para conferir, calcule a projeção horizontal com o cosseno e utilize Pitágoras. Uma razão de seno igual a 1,2 não pode corresponder a um ângulo real, porque o cateto nunca é maior que a hipotenusa. Essa verificação simples detecta erros de identificação ou inversão de numerador e denominador."
+      ]
+    },
+    "Cosseno no triângulo retângulo": {
+      "theory": [
+        "O cosseno de um ângulo agudo mede a razão entre o cateto adjacente e a hipotenusa. Em aplicações de projeção, ele determina quanto de um segmento inclinado se encontra na direção de referência. Se h representa a hipotenusa e θ o ângulo formado com a horizontal, a projeção horizontal é h·cosθ. Se o ângulo for medido a partir da vertical, essa interpretação precisa ser adaptada. A razão é positiva e inferior a um para ângulos agudos. Em um triângulo retângulo, o cosseno também corresponde ao seno do ângulo complementar. Essas relações oferecem verificações independentes do resultado."
+      ],
+      "worked": [
+        "Com cateto adjacente quatro e hipotenusa cinco, cosθ=4/5=0,8. Pitágoras fornece cateto oposto três e, portanto, senθ=3/5. A identidade (4/5)²+(3/5)²=1 confirma os valores. Uma barra de comprimento 14 cm inclinada 60° em relação à horizontal possui projeção horizontal 14·1/2=7 cm. Se uma questão informar que a projeção horizontal mede nove centímetros e cosθ=3/5, o comprimento inclinado será 9/(3/5)=15 cm. Não use a tangente no lugar do cosseno nessa operação: a tangente relaciona os catetos, enquanto o cosseno envolve diretamente a hipotenusa."
+      ]
+    },
+    "Tangente no triângulo retângulo": {
+      "theory": [
+        "A tangente de um ângulo agudo relaciona o cateto oposto ao cateto adjacente. Ela é particularmente útil quando um problema fornece uma distância horizontal e solicita uma altura, sem informar a medida inclinada. Para um ângulo medido a partir da horizontal, a tangente também expressa a razão entre elevação vertical e avanço horizontal. Essa razão pode ser maior que um quando a elevação supera o avanço. No círculo trigonométrico, a identidade tgθ=senθ/cosθ exige cosseno não nulo. A tangente não está definida nos ângulos em que essa condição falha."
+      ],
+      "worked": [
+        "Se o cateto oposto mede nove e o adjacente três, tgθ=9/3=3. Para um poste vertical cuja base está a 10 m de um observador sobre terreno plano, suponha que o ângulo de elevação até o topo seja 45°. A diferença de altura em relação aos olhos é 10·tg45°=10 m. Se os olhos estiverem a 1,6 m do solo, a altura total será 11,6 m. Essa correção é necessária porque a linha horizontal de referência passa pelos olhos do observador, e não automaticamente pelo solo. Em uma rampa que sobe dois metros a cada dez metros horizontais, a tangente da inclinação é 0,2."
+      ]
+    },
+    "Ângulos de 30, 45 e 60 graus": {
+      "theory": [
+        "Uma tabela de ângulos notáveis pode ser organizada usando a sequência dos valores exatos do seno: 1/2, √2/2 e √3/2 para 30°, 45° e 60°, respectivamente. Os cossenos apresentam a sequência inversa, porque 30° e 60° são complementares e 45° é seu próprio complemento. A tangente de cada ângulo resulta da divisão do seno pelo cosseno. Essa organização evita decorar nove resultados independentes. A dedução geométrica utiliza um triângulo equilátero dividido pela altura e um triângulo retângulo de catetos iguais. Os valores permanecem válidos em qualquer triângulo retângulo semelhante."
+      ],
+      "worked": [
+        "Para 60°, o cosseno é 1/2. Como o seno é √3/2, a tangente vale √3. Para 30°, a tangente é (1/2)/(√3/2)=√3/3. Para 45°, a tangente vale um. Considere duas rampas com avanço horizontal de seis metros: uma inclinada a 30° e outra a 60°. As elevações são 6√3/3=2√3 m e 6√3 m, respectivamente. A segunda elevação é três vezes a primeira, apesar de o ângulo ser apenas o dobro. As razões trigonométricas não variam linearmente com o ângulo, motivo pelo qual duplicar o ângulo não implica duplicar seu seno, cosseno ou tangente."
+      ]
+    },
+    "Graus e radianos": {
+      "theory": [
+        "Graus e radianos são unidades diferentes para medir a mesma abertura angular. Um radiano corresponde ao ângulo central que intercepta um arco cujo comprimento é igual ao raio do círculo. A relação entre arco s, raio r e ângulo θ em radianos é s=rθ. Como o comprimento de uma circunferência completa é 2πr, uma volta equivale a 2π radianos ou 360 graus. Daí obtemos a equivalência π radianos=180°. Para converter graus em radianos, multiplique por π/180; no sentido inverso, multiplique por 180/π. Uma conversão altera a representação numérica, não o ângulo geométrico."
+      ],
+      "worked": [
+        "Para converter 60°, calcule 60π/180=π/3 radianos. Analogamente, 90°=π/2 e 270°=3π/2. Um ângulo de 5π/6 radianos corresponde a 5·180/6=150°. Se um círculo possui raio seis centímetros e seu ângulo central mede π/3 radianos, o arco correspondente mede 6·π/3=2π cm. Não utilize diretamente o número 60 na fórmula s=rθ quando o ângulo foi dado em graus, pois ela exige radianos. Ao utilizar uma calculadora para determinar razões trigonométricas, confira o modo DEG ou RAD. O seno de 30 graus vale 1/2, mas o seno de 30 radianos representa outro ângulo."
+      ]
+    },
+    "Sinais por quadrante": {
+      "theory": [
+        "O círculo trigonométrico unitário permite associar a qualquer ângulo real um ponto cujas coordenadas são (cosθ,senθ). O cosseno assume o sinal da coordenada horizontal e o seno o da vertical. No primeiro quadrante, ambos são positivos. No segundo, o seno é positivo e o cosseno negativo. No terceiro, ambos são negativos; no quarto, o seno é negativo e o cosseno positivo. A tangente assume o sinal do quociente entre essas coordenadas quando o cosseno não é zero. Os pontos situados nos eixos devem ser tratados separadamente, porque uma coordenada pode ser exatamente nula."
+      ],
+      "worked": [
+        "Para 150°, o ângulo de referência é 30° e o ponto está no segundo quadrante. Assim sen150°=1/2, cos150°=−√3/2 e tg150°=−√3/3. Para 210°, no terceiro quadrante, sen210°=−1/2, cos210°=−√3/2 e a tangente é positiva. Em 330°, no quarto quadrante, o seno é −1/2 e o cosseno √3/2. Em 90°, o cosseno vale zero e o seno um; a tangente não está definida. A análise de quadrantes permite recuperar o sinal correto de valores notáveis sem precisar calcular uma nova razão a partir de um desenho de triângulo."
+      ]
+    },
+    "Relação fundamental": {
+      "theory": [
+        "A relação fundamental sen²θ+cos²θ=1 decorre da equação do círculo de raio unitário. Se o ponto associado ao ângulo possui coordenadas x=cosθ e y=senθ, então x²+y²=1. Essa identidade permite determinar o módulo de uma razão trigonométrica a partir da outra. Entretanto, extrair uma raiz quadrada exige escolher o sinal de acordo com o quadrante ou com uma condição adicional. Conhecer somente o valor do seno não determina necessariamente o sinal do cosseno. A identidade vale para todos os ângulos reais, inclusive aqueles situados nos eixos e os que excedem uma volta completa."
+      ],
+      "worked": [
+        "Se senθ=0 e cosθ>0, a identidade fornece cos²θ=1. Como o cosseno é positivo, cosθ=1. Se senθ=3/5, obtemos cos²θ=1−9/25=16/25. O cosseno pode ser 4/5 no primeiro quadrante ou −4/5 no segundo, conforme a posição angular. Para um ângulo do segundo quadrante com esse seno, a tangente é (3/5)/(−4/5)=−3/4. Outra consequência, quando cosθ≠0, é 1+tg²θ=1/cos²θ, obtida dividindo a identidade por cos²θ. Não confunda sen²θ+cos²θ com o seno ou cosseno de um ângulo duplicado; os quadrados são aplicados aos valores das funções."
+      ]
+    },
+    "Lei dos senos": {
+      "theory": [
+        "A lei dos senos relaciona cada lado de um triângulo ao seno do ângulo oposto. A igualdade a/senA=b/senB=c/senC permite resolver problemas em triângulos que não precisam ser retângulos. Para utilizá-la, identifique pelo menos um par formado por um lado e seu ângulo oposto. Em um triângulo não degenerado, os ângulos internos estão entre zero e 180° e seus senos são positivos. Se dois ângulos são conhecidos, o terceiro resulta da diferença para 180°. Em situações com dois lados e um ângulo não compreendido entre eles, pode haver duas soluções geométricas, uma ou nenhuma, de acordo com as medidas fornecidas."
+      ],
+      "worked": [
+        "Se a/senA=10 e senB=1/2, então b/senB=10 e b=10·1/2=5. Em outro triângulo, suponha A=30°, B=45° e a=6 cm. A lei dos senos fornece b=6·(√2/2)/(1/2)=6√2 cm. O terceiro ângulo vale 105°. Se conhecermos b e quisermos determinar B por uma razão de seno, devemos considerar que ângulos suplementares têm o mesmo seno e conferir se a soma dos ângulos é compatível com um triângulo. Uma associação incorreta, como dividir o lado a pelo seno do ângulo B, compromete toda a igualdade. Identifique os pares opostos no desenho antes de substituir os dados."
+      ]
+    },
+    "Lei dos cossenos": {
+      "theory": [
+        "A lei dos cossenos generaliza o teorema de Pitágoras para triângulos quaisquer. Se A é o ângulo compreendido entre os lados b e c, o lado oposto a satisfaz a²=b²+c²−2bc·cosA. O termo adicional ajusta a relação de acordo com a abertura entre os lados conhecidos. Se A=90°, seu cosseno é zero e recuperamos Pitágoras. Para um ângulo agudo, o termo é subtraído de uma quantidade positiva; para um ângulo obtuso, o cosseno é negativo e a subtração aumenta o resultado. A fórmula também pode ser reorganizada para determinar um ângulo quando os três lados são conhecidos."
+      ],
+      "worked": [
+        "Para b=5, c=5 e A=60°, temos a²=25+25−2·5·5·(1/2)=25. Logo a=5, formando um triângulo equilátero. Se o ângulo fosse 90°, o resultado seria a=5√2. Para 120°, o cosseno vale −1/2 e a²=25+25+25=75, portanto a=5√3. Isso demonstra como o lado oposto cresce à medida que a abertura aumenta, mantendo os lados adjacentes fixos. Se os lados de um triângulo medem três, quatro e cinco, o cosseno do ângulo oposto ao lado cinco é (9+16−25)/(2·3·4)=0, confirmando o ângulo reto. A raiz positiva é utilizada porque o resultado representa comprimento."
+      ]
+    }
   }
 };
