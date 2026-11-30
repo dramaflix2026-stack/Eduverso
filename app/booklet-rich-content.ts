@@ -13177,6 +13177,278 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
         "Força média de 8 N por 0,5 s produz impulso de 4 N·s."
       ]
     }
+  },
+  "Energia": {
+    "Trabalho mecânico": {
+      "theory": [
+        "O trabalho de uma força constante é W=Fd cosθ, em joules. O ângulo θ é medido entre a força e o deslocamento.",
+        "O trabalho resultante equivale à variação da energia cinética. Para força variável, o trabalho corresponde à integral da componente tangencial da força ao longo da trajetória."
+      ],
+      "worked": [
+        "Uma força de 50 N aplicada a 60° durante 4 m realiza W=50×4×0,5=100 J. Se o atrito de 10 N se opõe ao movimento, seu trabalho é −40 J; a resultante realiza 60 J."
+      ],
+      "warnings": [
+        "Uma força sem deslocamento não realiza trabalho mecânico sobre o corpo."
+      ],
+      "check": [
+        "Uma força perpendicular ao deslocamento realiza trabalho nulo."
+      ]
+    },
+    "Energia cinética": {
+      "theory": [
+        "A energia cinética translacional é Ec=mv²/2, uma grandeza escalar não negativa. Depende do referencial em que a velocidade é medida.",
+        "O teorema trabalho–energia estabelece Wresultante=ΔEc. Dobrar a velocidade quadruplica Ec para massa constante."
+      ],
+      "worked": [
+        "Um corpo de 4 kg acelera de 3 para 5 m/s: Ec inicial=18 J, Ec final=50 J, logo Wresultante=32 J."
+      ],
+      "warnings": [
+        "Não confunda o crescimento quadrático da energia com o crescimento linear do momento."
+      ],
+      "check": [
+        "Uma massa de 2 kg a 6 m/s tem Ec=36 J."
+      ]
+    },
+    "Energia potencial gravitacional": {
+      "theory": [
+        "Próximo à superfície terrestre, com campo aproximadamente uniforme, Epg=mgh em relação a um nível escolhido.",
+        "A variação ΔEpg=mgΔh independe da escolha do nível zero. O trabalho da gravidade vale −ΔEpg."
+      ],
+      "worked": [
+        "Uma caixa de 5 kg sobe 3 m com g=10 m/s²: ΔEpg=150 J e o trabalho do peso é −150 J."
+      ],
+      "warnings": [
+        "A altura deve ser vertical, não o comprimento de uma rampa."
+      ],
+      "check": [
+        "Uma descida de 2 m de uma massa de 3 kg reduz Epg em 60 J para g=10 m/s²."
+      ]
+    },
+    "Conservação de energia": {
+      "theory": [
+        "Em um sistema isolado, a energia total permanece constante, podendo transformar-se entre formas cinética, potencial, interna e outras.",
+        "Em sistemas não isolados, contabilize as transferências de energia por trabalho, calor e demais mecanismos relevantes."
+      ],
+      "worked": [
+        "Um bloco perde 100 J de energia potencial e ganha 70 J de energia cinética. Se não há outras trocas, 30 J passam à energia interna do sistema bloco-superfície."
+      ],
+      "warnings": [
+        "Atrito não destrói energia; pode converter energia mecânica em interna."
+      ],
+      "check": [
+        "Se um sistema isolado perde 40 J de energia mecânica, outras formas de energia aumentam 40 J."
+      ]
+    },
+    "Formas de energia": {
+      "theory": [
+        "Energia cinética relaciona-se ao movimento; potencial, à configuração de interações; energia interna, aos estados microscópicos do sistema.",
+        "Energia química está associada à composição e às interações químicas. A radiação eletromagnética transporta energia; calor designa transferência por diferença de temperatura."
+      ],
+      "worked": [
+        "Em uma bateria alimentando um motor, transformações químicas fornecem energia elétrica, convertida em trabalho mecânico e aumento de energia interna."
+      ],
+      "warnings": [
+        "Calor não é uma substância armazenada dentro de um objeto."
+      ],
+      "check": [
+        "Uma mola deformada armazena energia potencial elástica."
+      ]
+    },
+    "Energia potencial elástica": {
+      "theory": [
+        "Para uma mola ideal que obedece à lei de Hooke, Epe=kx²/2, com k em N/m e x medido a partir da configuração natural.",
+        "O trabalho da força elástica entre duas deformações é o negativo da variação de Epe."
+      ],
+      "worked": [
+        "Uma mola de 200 N/m comprimida 0,10 m armazena 200×0,10²/2=1 J. Ao dobrar a compressão, armazena 4 J."
+      ],
+      "warnings": [
+        "Converta centímetros para metros e respeite o regime elástico linear."
+      ],
+      "check": [
+        "Uma mola de 100 N/m deformada 0,20 m armazena 2 J."
+      ]
+    },
+    "Conservação da energia": {
+      "theory": [
+        "A conservação da energia é um princípio geral; a conservação da energia mecânica é um caso particular em que não há transferência líquida para outras formas.",
+        "Escolha a fronteira do sistema e contabilize as transformações antes de escrever o balanço energético."
+      ],
+      "worked": [
+        "Uma bola de 2 kg parte do repouso a 5 m de altura. Sem resistência do ar, os 100 J de Epg convertem-se em Ec ao chegar ao nível zero, para g=10 m/s²."
+      ],
+      "warnings": [
+        "Não imponha conservação da energia mecânica se houver dissipação relevante."
+      ],
+      "check": [
+        "No exemplo ideal, a rapidez final é 10 m/s."
+      ]
+    },
+    "Energia mecânica": {
+      "theory": [
+        "A energia mecânica é a soma Ec+Ep, considerando as energias potenciais das interações modeladas.",
+        "Se apenas forças conservativas realizam trabalho, Em permanece constante. O trabalho de forças não conservativas corresponde à variação da energia mecânica nas condições usuais do modelo."
+      ],
+      "worked": [
+        "Um corpo com Ec=40 J e Ep=60 J possui Em=100 J. Após dissipar 25 J, Em=75 J."
+      ],
+      "warnings": [
+        "Não confunda energia mecânica com a energia total do sistema."
+      ],
+      "check": [
+        "Se Em=90 J e Ec=35 J, Ep=55 J."
+      ]
+    },
+    "Potência": {
+      "theory": [
+        "Potência média é a energia transferida ou o trabalho realizado por unidade de tempo: P=W/Δt, em watts.",
+        "Para uma força instantânea aplicada a um corpo em movimento, P=F·v. Uma mesma energia pode ser transferida com diferentes potências."
+      ],
+      "worked": [
+        "Um guincho eleva uma carga realizando 6000 J em 20 s: potência mecânica média=300 W. Em 10 s, seriam 600 W."
+      ],
+      "warnings": [
+        "Watt é unidade de potência; joule é unidade de energia."
+      ],
+      "check": [
+        "Uma máquina que entrega 2400 J em 8 s fornece 300 W."
+      ]
+    },
+    "Rendimento": {
+      "theory": [
+        "O rendimento é a razão entre energia útil e energia fornecida, η=Eútil/Eentrada. Em regime estacionário, pode-se usar a razão entre potências.",
+        "Para uma máquina comum sem outras fontes de energia contabilizadas, o rendimento é menor ou igual a 1; perdas aparecem em formas não aproveitadas."
+      ],
+      "worked": [
+        "Um motor recebe 500 W e fornece 400 W de potência mecânica: η=400/500=0,8=80%. Os 100 W restantes correspondem a outras transferências."
+      ],
+      "warnings": [
+        "Não divida a energia de entrada pela energia útil."
+      ],
+      "check": [
+        "Se η=75% e a entrada é 800 J, a saída útil é 600 J."
+      ]
+    },
+    "Calor e temperatura": {
+      "theory": [
+        "Temperatura caracteriza o estado térmico e está relacionada à distribuição de energia microscópica; calor é energia transferida por diferença de temperatura.",
+        "Dois corpos em equilíbrio térmico possuem a mesma temperatura, mas podem ter diferentes energias internas devido à massa e à composição."
+      ],
+      "worked": [
+        "Ao misturar água quente e fria em recipiente isolado, energia é transferida da água quente para a fria até atingir equilíbrio térmico."
+      ],
+      "warnings": [
+        "Temperatura não mede diretamente a energia interna total de um corpo."
+      ],
+      "check": [
+        "Sem trabalho externo de refrigeração, o calor flui espontaneamente do corpo mais quente para o mais frio."
+      ]
+    },
+    "Calor sensível": {
+      "theory": [
+        "Em uma fase sem mudança de estado e com calor específico aproximadamente constante, Q=mcΔT.",
+        "A capacidade térmica C=mc expressa energia necessária para alterar a temperatura do corpo em uma unidade."
+      ],
+      "worked": [
+        "Para aquecer 0,5 kg de água em 20 °C, com c=4200 J/(kg·°C), Q=0,5×4200×20=42000 J."
+      ],
+      "warnings": [
+        "Não aplique Q=mcΔT isoladamente durante mudança de fase."
+      ],
+      "check": [
+        "Um corpo de capacidade térmica 200 J/K recebe 1000 J: ΔT=5 K."
+      ]
+    },
+    "Calor latente": {
+      "theory": [
+        "Em uma mudança de fase sob condições de pressão adequadas, o calor latente é calculado por Q=mL.",
+        "Durante uma transição de fase de substância pura em equilíbrio a pressão constante, a temperatura permanece constante enquanto a fração de cada fase muda."
+      ],
+      "worked": [
+        "Para fundir 0,2 kg de gelo a 0 °C, com Lf=334000 J/kg, são necessários 66800 J, sem aquecer a água resultante."
+      ],
+      "warnings": [
+        "Não confunda calor latente específico, em J/kg, com calor específico, em J/(kg·K)."
+      ],
+      "check": [
+        "Se L=200000 J/kg e Q=50000 J, a massa transformada é 0,25 kg."
+      ]
+    },
+    "Condução térmica": {
+      "theory": [
+        "Condução é transferência térmica por interações microscópicas, sem transporte macroscópico de matéria.",
+        "Em uma parede plana homogênea em regime estacionário, a taxa de transferência é aproximadamente P=kAΔT/L."
+      ],
+      "worked": [
+        "Uma placa com k=0,5 W/(m·K), A=2 m², L=0,1 m e ΔT=10 K conduz 100 W."
+      ],
+      "warnings": [
+        "Maior espessura reduz a condução quando os demais parâmetros são mantidos."
+      ],
+      "check": [
+        "Dobrar a espessura da placa reduz a taxa à metade."
+      ]
+    },
+    "Convecção térmica": {
+      "theory": [
+        "Convecção envolve transporte de energia térmica associado ao movimento de um fluido.",
+        "Na convecção natural, diferenças de densidade em campo gravitacional podem produzir circulação; na forçada, ventiladores ou bombas movimentam o fluido."
+      ],
+      "worked": [
+        "Ao aquecer água por baixo, a água aquecida tende a subir e a mais fria tende a descer, formando correntes de convecção nas condições usuais."
+      ],
+      "warnings": [
+        "Não confunda movimento macroscópico do fluido com condução microscópica."
+      ],
+      "check": [
+        "Um ventilador que movimenta ar sobre um dissipador intensifica a convecção forçada."
+      ]
+    },
+    "Radiação térmica": {
+      "theory": [
+        "Radiação térmica é transferência de energia por ondas eletromagnéticas e não exige meio material.",
+        "Para uma superfície cinzenta em ambiente idealizado, a potência líquida irradiada é εσA(T⁴−Tamb⁴), usando temperaturas absolutas em kelvin."
+      ],
+      "worked": [
+        "Uma superfície que dobra sua temperatura absoluta emite 16 vezes mais potência bruta se área e emissividade forem mantidas."
+      ],
+      "warnings": [
+        "Não use graus Celsius em expressões com T⁴."
+      ],
+      "check": [
+        "A energia solar chega à Terra por radiação."
+      ]
+    },
+    "Fontes renováveis": {
+      "theory": [
+        "Fontes renováveis utilizam fluxos ou recursos que se recompõem em escalas temporais compatíveis com o uso humano, como sol e vento.",
+        "Renovabilidade não implica impacto ambiental nulo nem fornecimento contínuo. Compare disponibilidade, armazenamento, ocupação territorial e emissões ao longo do ciclo de vida."
+      ],
+      "worked": [
+        "Um sistema fotovoltaico de 2 kW operando por cinco horas equivalentes de potência nominal gera 10 kWh antes de perdas adicionais."
+      ],
+      "warnings": [
+        "Não confunda potência instalada com energia efetivamente produzida."
+      ],
+      "check": [
+        "Uma fonte eólica depende das condições de vento e não entrega potência nominal continuamente."
+      ]
+    },
+    "Matriz energética": {
+      "theory": [
+        "A matriz energética descreve a composição das fontes utilizadas para atender ao consumo de energia de uma região, incluindo transporte, indústria e eletricidade.",
+        "A matriz elétrica é um recorte que considera a geração ou oferta de eletricidade. Percentuais devem usar a mesma base e período de referência."
+      ],
+      "worked": [
+        "Em uma matriz hipotética de 1000 unidades de energia, 350 são renováveis: participação de 35%. Se o consumo sobe para 1200 e as renováveis para 420, a participação continua 35%."
+      ],
+      "warnings": [
+        "Não compare diretamente participação na matriz elétrica com participação na matriz energética total."
+      ],
+      "check": [
+        "Se 240 de 800 unidades são renováveis, a participação é 30%."
+      ]
+    }
   }
 };
 function norm(s:string){return s.toLocaleLowerCase("pt-BR").normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim();}
