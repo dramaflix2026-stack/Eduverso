@@ -4411,6 +4411,246 @@ const highSchoolEditorial:Record<string,Record<string,DeepChapter>>={
         "Amplitude de 12,18,21,30: 18."
       ]
     }
+  },
+  "Matemática financeira": {
+    "Conceitos e fundamentos": {
+      "theory": [
+        "A matemática financeira estuda a evolução do dinheiro ao longo do tempo. Capital é o valor inicial, juros são a remuneração ou custo do capital e montante é a soma do capital com os juros.",
+        "Taxas percentuais devem ser convertidas em fatores decimais e associadas a um período. Uma taxa mensal não pode ser aplicada diretamente a um prazo expresso em anos sem compatibilização.",
+        "A comparação de propostas exige considerar o regime de capitalização, os fluxos de pagamento, as tarifas e o poder de compra. Valores nominais iguais em datas diferentes não são necessariamente equivalentes."
+      ],
+      "worked": [
+        "R$ 1000 com acréscimo de 8% resulta em R$ 1080.",
+        "R$ 500 com desconto de 12% resulta em R$ 440."
+      ],
+      "warnings": [
+        "Não confunda taxa percentual com fator multiplicativo."
+      ],
+      "check": [
+        "Aumente R$ 250 em 6%: R$ 265."
+      ]
+    },
+    "Capital, taxa e tempo": {
+      "theory": [
+        "Capital C representa o principal aplicado ou emprestado. A taxa i expressa a remuneração por unidade de capital em determinado período, e n representa a quantidade de períodos.",
+        "Para aplicar uma fórmula financeira, taxa e prazo precisam estar na mesma unidade temporal. A conversão de taxas depende do regime de capitalização adotado.",
+        "O montante M representa o valor acumulado ao final do prazo, enquanto J=M−C representa os juros. Identificar essas variáveis evita substituir valores em posições incorretas."
+      ],
+      "worked": [
+        "Uma taxa de 2% ao mês corresponde a i=0,02 para cálculos mensais.",
+        "Capital de R$ 800 e montante de R$ 920 implicam juros de R$ 120."
+      ],
+      "warnings": [
+        "Não use 2 no lugar de 0,02 para representar 2%."
+      ],
+      "check": [
+        "C=R$ 1500 e M=R$ 1680: J=R$ 180."
+      ]
+    },
+    "Juros simples": {
+      "theory": [
+        "No regime simples, os juros de cada período incidem exclusivamente sobre o capital inicial. Por isso, os acréscimos absolutos são constantes.",
+        "A expressão J=Cin calcula os juros acumulados quando a taxa e o prazo estão em unidades compatíveis. O montante é C+J.",
+        "A evolução do montante é linear em relação ao prazo. Para descobrir uma variável desconhecida, reorganize a fórmula, verificando se o denominador é não nulo."
+      ],
+      "worked": [
+        "R$ 2000 a 2% ao mês por cinco meses: J=2000×0,02×5=R$ 200.",
+        "J=R$ 90 sobre R$ 1000 em três meses implica i=90/3000=3% ao mês."
+      ],
+      "warnings": [
+        "Não capitalize os juros de períodos anteriores no regime simples."
+      ],
+      "check": [
+        "R$ 1200 a 1,5% ao mês por quatro meses gera R$ 72 de juros."
+      ]
+    },
+    "Montante nos juros simples": {
+      "theory": [
+        "O montante simples é M=C(1+in). O fator 1+in representa o capital inicial acrescido da proporção total de juros.",
+        "Conhecendo montante, taxa e prazo, o capital inicial pode ser recuperado por C=M/(1+in), desde que o fator seja não nulo.",
+        "O montante não é sinônimo de juros: inclui o principal. Em problemas de dívida ou investimento, identifique se a pergunta solicita o valor acumulado ou somente o acréscimo."
+      ],
+      "worked": [
+        "R$ 1500 a 2% por seis períodos: M=1500×1,12=R$ 1680.",
+        "M=R$ 1320 a 1% por dez períodos implica C=1320/1,10=R$ 1200."
+      ],
+      "warnings": [
+        "Não apresente apenas Cin quando o problema solicita montante."
+      ],
+      "check": [
+        "R$ 800 a 3% por cinco períodos: M=R$ 920."
+      ]
+    },
+    "Juros compostos": {
+      "theory": [
+        "Nos juros compostos, cada período remunera o saldo acumulado, incluindo juros anteriores. A evolução é multiplicativa e o montante é M=C(1+i)ⁿ.",
+        "O fator 1+i é aplicado repetidamente. Para taxa positiva constante, os acréscimos absolutos aumentam ao longo do tempo, embora a taxa relativa permaneça igual.",
+        "O capital inicial é M/(1+i)ⁿ. Para descobrir o prazo em um modelo com taxa positiva, pode-se utilizar n=log(M/C)/log(1+i)."
+      ],
+      "worked": [
+        "R$ 1000 a 10% por dois períodos: M=1000×1,1²=R$ 1210.",
+        "R$ 2000 a 5% por três períodos: M=R$ 2315,25."
+      ],
+      "warnings": [
+        "Não substitua a potência por multiplicação entre taxa e prazo."
+      ],
+      "check": [
+        "R$ 500 a 20% por dois períodos resulta em R$ 720."
+      ]
+    },
+    "Comparação entre juros simples e compostos": {
+      "theory": [
+        "Juros simples produzem montante C(1+in), enquanto juros compostos produzem C(1+i)ⁿ. Ambos coincidem após um período quando capital e taxa são iguais.",
+        "Para capital positivo, taxa positiva e número inteiro de períodos maior que um, o montante composto supera o simples porque incorpora juros sobre juros.",
+        "A comparação deve usar o mesmo capital, prazo e unidade de taxa. Em operações reais, custos adicionais e pagamentos intermediários também influenciam o resultado."
+      ],
+      "worked": [
+        "R$ 1000 a 10% por três períodos: simples R$ 1300; composto R$ 1331.",
+        "R$ 2000 a 5% por dois períodos: simples R$ 2200; composto R$ 2205."
+      ],
+      "warnings": [
+        "Não compare taxas de períodos diferentes sem convertê-las."
+      ],
+      "check": [
+        "R$ 1000 a 20% por dois períodos: diferença entre montantes composto e simples de R$ 40."
+      ]
+    },
+    "Taxas equivalentes": {
+      "theory": [
+        "Taxas compostas são equivalentes quando produzem o mesmo fator de acumulação no mesmo intervalo. Uma taxa mensal i corresponde à taxa anual efetiva (1+i)¹²−1.",
+        "A conversão inversa de uma taxa anual efetiva j para mensal é (1+j)^(1/12)−1. A divisão direta por doze não fornece equivalência composta em geral.",
+        "No regime simples, taxas proporcionais são equivalentes para o mesmo prazo. Diferencie taxa nominal, efetiva e periodicidade de capitalização antes de comparar contratos."
+      ],
+      "worked": [
+        "1% ao mês equivale a aproximadamente 12,68% ao ano em juros compostos.",
+        "21% ao ano equivale a 10% ao semestre, pois 1,1²=1,21."
+      ],
+      "warnings": [
+        "Não trate 12% ao ano efetivos como exatamente 1% ao mês composto."
+      ],
+      "check": [
+        "10% ao semestre equivale a 21% ao ano composto."
+      ]
+    },
+    "Desconto percentual": {
+      "theory": [
+        "Um desconto de taxa d sobre preço P produz preço final P(1−d). O valor economizado é Pd.",
+        "Descontos sucessivos incidem sobre preços já reduzidos, portanto seus fatores são multiplicados. Dois descontos de 10% produzem fator 0,9²=0,81.",
+        "Para recuperar o preço original a partir do preço descontado, divida pelo fator 1−d, quando positivo. Acrescentar a mesma porcentagem não desfaz o desconto."
+      ],
+      "worked": [
+        "R$ 400 com 15% de desconto custa R$ 340.",
+        "R$ 200 com descontos de 20% e 10% custa 200×0,8×0,9=R$ 144."
+      ],
+      "warnings": [
+        "Não some descontos sucessivos como se incidissem sobre a mesma base."
+      ],
+      "check": [
+        "Preço final R$ 240 após desconto de 20%: original R$ 300."
+      ]
+    },
+    "Aumento percentual": {
+      "theory": [
+        "Um aumento de taxa i transforma um valor V em V(1+i). A diferença absoluta é Vi.",
+        "Para calcular a taxa de aumento entre valores inicial e final, use (final−inicial)/inicial, com valor inicial positivo.",
+        "Aumentos e reduções percentuais de mesma magnitude não se anulam, pois a base de cálculo muda após a primeira operação."
+      ],
+      "worked": [
+        "R$ 80 com aumento de 25% resulta em R$ 100.",
+        "De R$ 150 para R$ 180, o aumento é 30/150=20%."
+      ],
+      "warnings": [
+        "Calcule a variação relativa sobre o valor inicial."
+      ],
+      "check": [
+        "De R$ 400 para R$ 460: aumento de 15%."
+      ]
+    },
+    "Acréscimos sucessivos": {
+      "theory": [
+        "Acréscimos sucessivos são calculados multiplicando os fatores correspondentes a cada etapa. Para taxas i₁ e i₂, o fator total é (1+i₁)(1+i₂).",
+        "A taxa acumulada é o fator total menos um. O procedimento também permite combinar aumentos e reduções utilizando fatores menores que um para descontos.",
+        "Quando todas as taxas são iguais, a multiplicação repetida pode ser expressa como potência. Essa estrutura é a mesma utilizada na capitalização composta."
+      ],
+      "worked": [
+        "Aumentos de 10% e 20% produzem 1,1×1,2=1,32, ou 32%.",
+        "Aumento de 25% seguido de redução de 20% produz 1,25×0,8=1."
+      ],
+      "warnings": [
+        "Não some taxas sucessivas sem considerar os produtos entre elas."
+      ],
+      "check": [
+        "Dois aumentos de 5% produzem aumento acumulado de 10,25%."
+      ]
+    },
+    "Comparação de descontos": {
+      "theory": [
+        "Compare descontos pelo preço final para a mesma mercadoria e condições de pagamento. Uma porcentagem maior não garante menor preço se os valores iniciais forem diferentes.",
+        "Descontos em reais podem ser convertidos em taxas dividindo a economia pelo preço original. Descontos percentuais são convertidos em reais multiplicando a taxa pelo preço.",
+        "Quando existem cupons sucessivos, frete ou taxas adicionais, calcule o custo total efetivo. Restrições de uso podem alterar qual proposta é mais vantajosa."
+      ],
+      "worked": [
+        "Produto de R$ 200 com 15% de desconto custa R$ 170; outro de R$ 180 com 5% custa R$ 171.",
+        "R$ 300 com desconto fixo de R$ 45 equivale a 15%."
+      ],
+      "warnings": [
+        "Não compare somente os percentuais anunciados."
+      ],
+      "check": [
+        "R$ 250 com 20% ou R$ 220 com 10%: a segunda opção custa menos, R$ 198 contra R$ 200."
+      ]
+    },
+    "Inflação e poder de compra": {
+      "theory": [
+        "Inflação é a elevação do nível geral de preços medida por um índice referente a determinada cesta e período. Ela reduz o poder de compra de uma quantia nominal constante.",
+        "A taxa real de retorno é calculada por (1+taxa nominal)/(1+inflação)−1, utilizando taxas do mesmo intervalo.",
+        "A diferença entre taxa nominal e inflação é apenas uma aproximação da taxa real. A inflação acumulada em vários períodos é obtida pela multiplicação dos fatores de preços."
+      ],
+      "worked": [
+        "Retorno nominal de 10% e inflação de 5% produzem retorno real de aproximadamente 4,76%.",
+        "Com inflação de 20%, uma cesta de R$ 100 passa a custar R$ 120."
+      ],
+      "warnings": [
+        "Não confunda aumento nominal com ganho real de poder de compra."
+      ],
+      "check": [
+        "Retorno nominal de 5% e inflação de 5%: retorno real zero."
+      ]
+    },
+    "Planejamento financeiro": {
+      "theory": [
+        "Um orçamento registra receitas, despesas e compromissos por período. O saldo disponível é a diferença entre entradas e saídas, considerando também obrigações futuras.",
+        "Metas financeiras devem especificar valor, prazo e aportes possíveis. Projeções com rendimentos precisam explicitar hipóteses, custos e riscos, sem tratar retorno incerto como garantido.",
+        "Comparar compras à vista e parceladas exige considerar o custo total, as datas dos pagamentos e a disponibilidade de caixa. Uma reserva para imprevistos reduz a necessidade de crédito emergencial."
+      ],
+      "worked": [
+        "Receita de R$ 3000 e despesas de R$ 2400 deixam saldo mensal de R$ 600.",
+        "Para acumular R$ 3600 em doze meses sem rendimento, são necessários aportes de R$ 300 mensais."
+      ],
+      "warnings": [
+        "Não considere limite de crédito como renda disponível."
+      ],
+      "check": [
+        "Receita de R$ 4200, despesas de R$ 3500 e aporte de R$ 400: saldo restante de R$ 300."
+      ]
+    },
+    "Juros simples e montante": {
+      "theory": [
+        "No regime simples, os juros de cada período incidem exclusivamente sobre o capital inicial. Por isso, os acréscimos absolutos são constantes.",
+        "A expressão J=Cin calcula os juros acumulados quando a taxa e o prazo estão em unidades compatíveis. O montante é C+J.",
+        "O montante simples é M=C(1+in). O fator 1+in representa o capital inicial acrescido da proporção total de juros."
+      ],
+      "worked": [
+        "R$ 2000 a 2% ao mês por cinco meses: J=2000×0,02×5=R$ 200.",
+        "R$ 1500 a 2% por seis períodos: M=1500×1,12=R$ 1680."
+      ],
+      "warnings": [
+        "Diferencie juros acumulados e montante final."
+      ],
+      "check": [
+        "R$ 1000 a 2% por três meses: juros R$ 60 e montante R$ 1060."
+      ]
+    }
   }
 };
 function norm(s:string){return s.toLocaleLowerCase("pt-BR").normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim();}
