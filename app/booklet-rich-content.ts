@@ -7135,9 +7135,184 @@ const highSchoolEditorial:Record<string,Record<string,DeepChapter>>={
     }
   }
 };
+const portugueseEditorial:Record<string,Record<string,DeepChapter>>={
+  "Ortografia": {
+    "Letras, fonemas e grafia": {
+      "theory": [
+        "A ortografia estabelece convenções para representar palavras na escrita. Fonemas distinguem significados, mas não correspondem necessariamente a uma única letra: o som /z/ aparece em casa, exame e zelo.",
+        "A família lexical ajuda a reconhecer regularidades: belo e beleza compartilham uma base, embora a formação do substantivo acrescente o sufixo -eza. A pronúncia regional não altera por si só a grafia normativa.",
+        "Na revisão, identifique a palavra pelo sentido, compare formas da mesma família e consulte um dicionário quando a regra não for suficiente. Esse procedimento é especialmente útil para homófonos."
+      ],
+      "worked": [
+        "Em 'O exame foi marcado', escrevemos exame com X, apesar do som /z/.",
+        "Em 'A sessão começou', sessão significa reunião; seção indica divisão e cessão indica transferência."
+      ],
+      "warnings": [
+        "Não deduza a grafia exclusivamente pela pronúncia."
+      ],
+      "check": [
+        "Complete: 'A ___ de direitos foi assinada'. Resposta: cessão, pois indica transferência."
+      ]
+    },
+    "S, SS, C, Ç e Z": {
+      "theory": [
+        "Entre vogais, um S costuma representar /z/, enquanto SS representa /s/. A posição das letras é decisiva para distinguir palavras como casa e caça.",
+        "O C antes de E ou I pode representar /s/; antes de A, O ou U, usa-se Ç para representar esse som em palavras que exigem essa grafia. Cedilha não inicia palavras.",
+        "Sufixos também oferecem pistas: -ez e -eza formam substantivos abstratos como timidez e beleza; -oso e -osa aparecem em adjetivos como cuidadoso."
+      ],
+      "worked": [
+        "Passar mantém SS entre vogais para representar /s/.",
+        "Açúcar exige Ç antes de U; em açucareiro, a mesma base preserva a cedilha."
+      ],
+      "warnings": [
+        "Não aplique a regra do S intervocálico a todas as palavras com som /z/."
+      ],
+      "check": [
+        "Escolha entre riqueza e riquesa. Resposta: riqueza, formada com -eza."
+      ]
+    },
+    "Uso de G e J": {
+      "theory": [
+        "G antes de E e I pode representar o mesmo fonema que J. A grafia depende da história e da formação das palavras.",
+        "Substantivos terminados em -agem normalmente usam G, como garagem e paisagem. Formas do verbo viajar mantêm J, inclusive no presente do subjuntivo.",
+        "Observe a classe gramatical para distinguir palavras de som semelhante: viagem é substantivo; viajem é forma verbal. A posição sintática esclarece a escolha."
+      ],
+      "worked": [
+        "'A viagem terminou': o artigo indica substantivo.",
+        "'Espero que eles viajem': a oração exige verbo no subjuntivo."
+      ],
+      "warnings": [
+        "Não troque J por G automaticamente antes de E."
+      ],
+      "check": [
+        "Complete: 'Que vocês ___ com segurança'. Resposta: viajem, forma de viajar."
+      ]
+    },
+    "X e CH": {
+      "theory": [
+        "X e CH podem representar o mesmo fonema, mas a letra X também apresenta outros valores sonoros, como em exame e táxi.",
+        "Há tendências ortográficas, como X após ditongo em caixa e peixe, mas existem exceções e palavras cuja grafia depende de tradição lexical.",
+        "A comparação com palavras da mesma família e a consulta ao dicionário são estratégias mais seguras do que criar regras absolutas."
+      ],
+      "worked": [
+        "Chuva e chuveiro preservam CH.",
+        "Peixe e peixaria preservam X."
+      ],
+      "warnings": [
+        "Não generalize tendências como se não houvesse exceções."
+      ],
+      "check": [
+        "Qual grafia é correta: enxada ou enchada? Resposta: enxada."
+      ]
+    },
+    "H, dígrafos e letra muda": {
+      "theory": [
+        "O H inicial em palavras portuguesas como homem e hoje não representa fonema independente.",
+        "Nos dígrafos CH, LH e NH, duas letras representam um fonema consonantal. Isso diferencia dígrafos de encontros consonantais, nos quais os sons permanecem distintos.",
+        "A grafia com H pode decorrer da tradição ortográfica; não se deve eliminar uma letra apenas por ela não possuir som isolado."
+      ],
+      "worked": [
+        "Hoje tem quatro letras e, na análise escolar usual, três fonemas.",
+        "Chave contém CH como dígrafo; prato contém PR como encontro consonantal."
+      ],
+      "warnings": [
+        "Não conte automaticamente cada letra como um fonema."
+      ],
+      "check": [
+        "Identifique o dígrafo de ninho. Resposta: NH."
+      ]
+    },
+    "R, RR e posição na palavra": {
+      "theory": [
+        "A representação dos sons de R depende da posição na palavra e das variedades de pronúncia.",
+        "Entre vogais, RR representa o chamado R forte, enquanto R simples costuma representar o R fraco. No início da palavra, um único R representa o forte.",
+        "Após certas consoantes, como em honra, o R pode ter valor forte sem duplicação. A grafia segue a posição e a estrutura da palavra."
+      ],
+      "worked": [
+        "Caro e carro distinguem significados pela oposição entre R e RR.",
+        "Rato inicia com R simples, embora o som seja forte."
+      ],
+      "warnings": [
+        "Não escreva RR no início de palavra."
+      ],
+      "check": [
+        "Complete: 'O veículo é um ___'. Resposta: carro."
+      ]
+    },
+    "Por que, porque, por quê e porquê": {
+      "theory": [
+        "Por que aparece em interrogativas diretas e indiretas quando equivale a por qual motivo. Também pode combinar preposição e pronome relativo, como em caminhos por que passei.",
+        "Porque introduz explicação ou causa. Por quê recebe acento quando o quê é tônico no fim de uma unidade interrogativa, antes de pausa.",
+        "Porquê é substantivo e admite determinantes e plural: o porquê, os porquês. A escolha depende da função sintática, não apenas da presença de interrogação."
+      ],
+      "worked": [
+        "'Não sei por que saiu': interrogativa indireta.",
+        "'Explique o porquê da ausência': substantivo determinado pelo artigo."
+      ],
+      "warnings": [
+        "Não use porque em toda frase sem ponto de interrogação."
+      ],
+      "check": [
+        "Complete: 'Você faltou ___?' Resposta: por quê."
+      ]
+    },
+    "Mal e mau; mas e mais": {
+      "theory": [
+        "Mau é adjetivo e costuma opor-se a bom, concordando com o substantivo. Mal pode funcionar como advérbio, substantivo ou conjunção temporal, conforme o contexto.",
+        "Mas é conjunção adversativa e introduz contraste; mais pode indicar quantidade, intensidade ou comparação.",
+        "A substituição por bom, bem ou porém ajuda a reconhecer a função da palavra sem depender apenas do som."
+      ],
+      "worked": [
+        "'Má decisão' é o feminino de mau; 'decidiu mal' modifica o verbo.",
+        "'Estudou mais, mas não terminou': quantidade e contraste aparecem juntos."
+      ],
+      "warnings": [
+        "Não trate mal e mau como variantes ortográficas."
+      ],
+      "check": [
+        "Complete: 'O ___ planejamento fez a equipe trabalhar ___'. Resposta: mau, mal."
+      ]
+    },
+    "Revisão de texto real": {
+      "theory": [
+        "A revisão ortográfica começa pela compreensão da mensagem e pela identificação de palavras cuja grafia pode gerar dúvida.",
+        "Uma segunda leitura deve verificar classes gramaticais, homófonos e famílias lexicais. A correção automática não distingue sempre palavras válidas usadas em contexto inadequado.",
+        "Registre a forma original, a correção e sua justificativa. Isso transforma a revisão em aprendizagem e evita alterações desnecessárias de estilo."
+      ],
+      "worked": [
+        "'Espero que eles viagem cedo' torna-se 'Espero que eles viajem cedo', pois a palavra é verbo.",
+        "'O aluno passou mau' torna-se 'O aluno passou mal', pois mal se opõe a bem."
+      ],
+      "warnings": [
+        "Não substitua palavras corretas apenas por preferência estilística."
+      ],
+      "check": [
+        "Revise 'Quero mas tempo'. Resposta: Quero mais tempo; mais indica quantidade."
+      ]
+    },
+    "Desafio integrado de ortografia": {
+      "theory": [
+        "Questões integradas exigem aplicar simultaneamente regras de grafia e interpretação sintática.",
+        "Leia a frase inteira antes de julgar palavras isoladas. Identifique verbos, substantivos, relações de causa e oposição e possíveis homófonos.",
+        "Justifique cada correção com uma regra ou com a função da palavra. Quando não houver regra produtiva, confirme a grafia em fonte lexical confiável."
+      ],
+      "worked": [
+        "'Não sei por que ele passou mal': interrogativa indireta e advérbio.",
+        "'A viagem foi boa, mas cansativa': substantivo com G e conjunção adversativa."
+      ],
+      "warnings": [
+        "Não considere correta uma alternativa apenas porque uma das palavras está bem escrita."
+      ],
+      "check": [
+        "Corrija 'Não sei porque eles viagem tanto'. Resposta: Não sei por que eles viajam tanto."
+      ]
+    }
+  }
+};
 function norm(s:string){return s.toLocaleLowerCase("pt-BR").normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim();}
 export function getDeepChapter(subject:string,topic:string,heading:string):DeepChapter|undefined{
  const key=norm(heading);
+ if(norm(subject)==="portugues"){const group=Object.entries(portugueseEditorial).find(([label])=>norm(label)===norm(topic))?.[1];const entry=group&&Object.entries(group).find(([label])=>norm(label)===key);if(entry)return entry[1];}
  if(norm(subject)==="matematica"){const group=Object.entries(highSchoolEditorial).find(([label])=>norm(label)===norm(topic))?.[1];const entry=group&&Object.entries(group).find(([label])=>norm(label)===key);if(entry)return entry[1];}
  if(norm(subject)==="matematica"&&norm(topic)==="algebra"){const entry=Object.entries(algebraEditorial).find(([label])=>norm(label)===key);if(entry)return entry[1];}
  if(norm(subject)==="matematica"&&norm(topic)==="operacoes"){const entry=Object.entries(operationsEditorial).find(([label])=>norm(label)===key);if(entry)return entry[1];}
