@@ -12875,6 +12875,308 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
         "A fonte primária de energia solar é a fusão."
       ]
     }
+  },
+  "Mecânica": {
+    "Referencial e movimento": {
+      "theory": [
+        "Movimento e repouso descrevem a variação da posição em relação a um referencial escolhido. A trajetória depende desse referencial.",
+        "Em cinemática, defina origem, eixo e sentido antes de atribuir coordenadas."
+      ],
+      "worked": [
+        "Uma mala no trem tem posição constante em relação ao vagão, mas varia em relação à estação."
+      ],
+      "warnings": [
+        "Repouso não é propriedade absoluta."
+      ],
+      "check": [
+        "Uma pessoa sentada no trem está em repouso em relação ao banco."
+      ]
+    },
+    "Velocidade média": {
+      "theory": [
+        "A velocidade vetorial média é a razão entre deslocamento e intervalo de tempo. Em uma dimensão, v=Δx/Δt.",
+        "A rapidez média utiliza distância total, não deslocamento."
+      ],
+      "worked": [
+        "Um móvel vai de x=10 m a x=−20 m em 5 s: Δx=−30 m e v=−6 m/s."
+      ],
+      "warnings": [
+        "Não elimine o sinal do deslocamento."
+      ],
+      "check": [
+        "Se retorna à origem após 20 s, a velocidade média é zero."
+      ]
+    },
+    "Aceleração": {
+      "theory": [
+        "A aceleração média é a variação vetorial da velocidade por unidade de tempo, a=Δv/Δt.",
+        "Pode ocorrer alteração de direção mesmo quando o módulo da velocidade é constante."
+      ],
+      "worked": [
+        "De 4 para 16 m/s em 3 s: a=(16−4)/3=4 m/s²."
+      ],
+      "warnings": [
+        "Aceleração negativa não implica sempre redução da rapidez."
+      ],
+      "check": [
+        "Se v=−2 m/s e a=−1 m/s², a rapidez aumenta."
+      ]
+    },
+    "Leis de Newton": {
+      "theory": [
+        "Em referenciais inerciais, a primeira lei descreve a inércia, a segunda estabelece ΣF=ma para massa constante e a terceira estabelece pares de interação.",
+        "A resultante é a soma vetorial das forças externas sobre o corpo analisado."
+      ],
+      "worked": [
+        "Forças de 12 N e 4 N em sentidos opostos sobre 2 kg produzem a=4 m/s² no sentido da maior."
+      ],
+      "warnings": [
+        "Ação e reação atuam em corpos diferentes."
+      ],
+      "check": [
+        "Resultante nula implica velocidade constante."
+      ]
+    },
+    "Referencial e posição": {
+      "theory": [
+        "Posição é uma coordenada medida em relação à origem de um sistema de referência.",
+        "A coordenada pode ser negativa sem indicar necessariamente movimento para trás."
+      ],
+      "worked": [
+        "Se a origem está no portão, um objeto 3 m à esquerda tem x=−3 m quando a direita é positiva."
+      ],
+      "warnings": [
+        "Posição não equivale a distância percorrida."
+      ],
+      "check": [
+        "Mudar a origem altera x, mas não Δx no mesmo eixo."
+      ]
+    },
+    "Deslocamento e distância": {
+      "theory": [
+        "Deslocamento é a diferença entre posições final e inicial; distância é o comprimento da trajetória.",
+        "O módulo do deslocamento nunca supera a distância total."
+      ],
+      "worked": [
+        "Percorrer 8 m para leste e 3 m para oeste resulta em distância 11 m e deslocamento 5 m para leste."
+      ],
+      "warnings": [
+        "Não some módulos para calcular deslocamento."
+      ],
+      "check": [
+        "Uma volta completa em pista tem deslocamento nulo."
+      ]
+    },
+    "Velocidade escalar média": {
+      "theory": [
+        "A velocidade escalar média, entendida como rapidez média neste contexto, é a distância total dividida pelo tempo total.",
+        "Em trajetos com durações diferentes, não use automaticamente a média aritmética das velocidades."
+      ],
+      "worked": [
+        "60 km em 1 h e 60 km em 2 h: rapidez média=120/3=40 km/h."
+      ],
+      "warnings": [
+        "Inclua paradas se fazem parte do intervalo observado."
+      ],
+      "check": [
+        "30 km em 45 min correspondem a 40 km/h."
+      ]
+    },
+    "Conversão de velocidade": {
+      "theory": [
+        "Um quilômetro equivale a 1000 m e uma hora a 3600 s; assim 1 m/s=3,6 km/h.",
+        "Divida por 3,6 para passar de km/h a m/s; multiplique para a conversão inversa."
+      ],
+      "worked": [
+        "90 km/h=90/3,6=25 m/s; em 4 s à mesma velocidade percorrem-se 100 m."
+      ],
+      "warnings": [
+        "Não converta somente a unidade de comprimento."
+      ],
+      "check": [
+        "15 m/s=54 km/h."
+      ]
+    },
+    "Aceleração média": {
+      "theory": [
+        "A aceleração média em um eixo é (vf−vi)/(tf−ti), com unidade m/s².",
+        "A inclinação da secante no gráfico v×t fornece a aceleração média no intervalo."
+      ],
+      "worked": [
+        "Uma frenagem de 20 a 5 m/s em 3 s produz a=−5 m/s²."
+      ],
+      "warnings": [
+        "Use velocidades com sinal coerente."
+      ],
+      "check": [
+        "De −3 a +3 m/s em 2 s: a=3 m/s²."
+      ]
+    },
+    "Movimento uniforme": {
+      "theory": [
+        "Em movimento uniforme retilíneo, v é constante e x=x₀+vt.",
+        "O gráfico x×t é uma reta cuja inclinação representa v."
+      ],
+      "worked": [
+        "Com x₀=12 m e v=−2 m/s, após 5 s x=2 m; a origem é atingida em 6 s."
+      ],
+      "warnings": [
+        "Não confunda posição inicial com distância percorrida."
+      ],
+      "check": [
+        "Com v=0, a posição permanece constante."
+      ]
+    },
+    "Movimento uniformemente variado": {
+      "theory": [
+        "Para aceleração constante, v=v₀+at, x=x₀+v₀t+at²/2 e v²=v₀²+2aΔx.",
+        "A área algébrica sob v×t fornece o deslocamento."
+      ],
+      "worked": [
+        "Partindo do repouso com a=3 m/s², após 4 s v=12 m/s e Δx=24 m."
+      ],
+      "warnings": [
+        "As fórmulas exigem aceleração constante."
+      ],
+      "check": [
+        "Se v₀=10 m/s e a=−2 m/s², para em 5 s."
+      ]
+    },
+    "Queda livre": {
+      "theory": [
+        "Desprezando resistência do ar, corpos próximos à superfície caem com aceleração gravitacional aproximadamente constante.",
+        "Com eixo positivo para baixo, g≈9,8 m/s² e, partindo do repouso, h=gt²/2."
+      ],
+      "worked": [
+        "Adotando g=10 m/s², uma queda de 45 m dura 3 s e termina com rapidez 30 m/s."
+      ],
+      "warnings": [
+        "A massa não determina o tempo de queda no modelo ideal."
+      ],
+      "check": [
+        "Em 2 s, a distância de queda é 20 m para g=10."
+      ]
+    },
+    "Primeira lei de Newton": {
+      "theory": [
+        "Um corpo mantém repouso ou movimento retilíneo uniforme quando a resultante externa é nula em referencial inercial.",
+        "Inércia é a resistência à mudança do estado de movimento e depende da massa."
+      ],
+      "worked": [
+        "Quando um ônibus freia, um passageiro tende a conservar sua velocidade anterior em relação ao solo."
+      ],
+      "warnings": [
+        "Não é necessária força resultante para manter velocidade constante."
+      ],
+      "check": [
+        "Um objeto com forças equilibradas pode estar em movimento."
+      ]
+    },
+    "Segunda lei de Newton": {
+      "theory": [
+        "Para massa constante em referencial inercial, ΣF=ma; a aceleração tem a direção da resultante.",
+        "Desenhe um diagrama de corpo livre e decomponha as forças nos eixos."
+      ],
+      "worked": [
+        "Sobre 5 kg atuam 30 N para direita e 10 N para esquerda: a=20/5=4 m/s²."
+      ],
+      "warnings": [
+        "Use resultante, não uma força isolada."
+      ],
+      "check": [
+        "Uma resultante de 12 N sobre 3 kg produz 4 m/s²."
+      ]
+    },
+    "Terceira lei de Newton": {
+      "theory": [
+        "Forças de interação ocorrem em pares simultâneos de mesmo módulo e sentidos opostos, aplicadas a corpos distintos.",
+        "Pares de ação e reação não se cancelam no diagrama de um único corpo."
+      ],
+      "worked": [
+        "Um nadador empurra água para trás; a água exerce força para frente sobre o nadador."
+      ],
+      "warnings": [
+        "Peso e normal do mesmo objeto não são par de terceira lei."
+      ],
+      "check": [
+        "A reação à força da Terra sobre um corpo é a força do corpo sobre a Terra."
+      ]
+    },
+    "Peso e massa": {
+      "theory": [
+        "Massa é medida de inércia em kg; peso é força gravitacional, P=mg, em N.",
+        "O peso depende da aceleração gravitacional local."
+      ],
+      "worked": [
+        "Uma pessoa de 60 kg pesa 600 N com g=10 m/s² e 96 N com g=1,6 m/s²."
+      ],
+      "warnings": [
+        "Quilograma não é unidade de força."
+      ],
+      "check": [
+        "Na Lua a massa permanece a mesma."
+      ]
+    },
+    "Atrito": {
+      "theory": [
+        "Atrito estático ajusta-se até o limite μeN; o cinético pode ser modelado por μcN durante deslizamento.",
+        "O atrito se opõe ao deslizamento relativo ou à tendência de deslizamento entre superfícies."
+      ],
+      "worked": [
+        "Com N=50 N e μe=0,4, uma força horizontal de 12 N é equilibrada por 12 N de atrito estático; o limite é 20 N."
+      ],
+      "warnings": [
+        "Não suponha que atrito estático sempre vale μeN."
+      ],
+      "check": [
+        "Com μc=0,2 e N=50 N, o atrito cinético vale 10 N."
+      ]
+    },
+    "Trabalho mecânico": {
+      "theory": [
+        "Para força constante, W=Fd cosθ; o trabalho resultante é igual à variação da energia cinética.",
+        "Trabalho é escalar e pode ser positivo, negativo ou nulo."
+      ],
+      "worked": [
+        "Uma força de 20 N atua a 60° sobre deslocamento de 4 m: W=20×4×0,5=40 J."
+      ],
+      "warnings": [
+        "Uma força perpendicular ao deslocamento realiza trabalho nulo."
+      ],
+      "check": [
+        "Atrito contrário ao movimento realiza trabalho negativo."
+      ]
+    },
+    "Quantidade de movimento": {
+      "theory": [
+        "O momento linear é p=mv, grandeza vetorial. Em sistema com impulso externo resultante nulo, o momento total se conserva.",
+        "Para colisões, fixe um eixo e atribua sinais antes de somar momentos."
+      ],
+      "worked": [
+        "Dois corpos de 2 kg a +3 m/s e 1 kg a −4 m/s têm ptotal=6−4=2 kg·m/s."
+      ],
+      "warnings": [
+        "Energia cinética não se conserva em toda colisão."
+      ],
+      "check": [
+        "Um corpo de 4 kg a −2 m/s tem p=−8 kg·m/s."
+      ]
+    },
+    "Impulso e colisões": {
+      "theory": [
+        "O impulso de uma força é a integral temporal da força e equivale à variação do momento linear. Para força constante, I=FΔt.",
+        "Em colisão perfeitamente inelástica, os corpos permanecem unidos; o momento conserva-se se o impulso externo for desprezível."
+      ],
+      "worked": [
+        "Um corpo de 2 kg a 6 m/s colide e adere a outro de 4 kg parado: vf=12/6=2 m/s."
+      ],
+      "warnings": [
+        "Não imponha conservação da energia cinética em colisão inelástica."
+      ],
+      "check": [
+        "Força média de 8 N por 0,5 s produz impulso de 4 N·s."
+      ]
+    }
   }
 };
 function norm(s:string){return s.toLocaleLowerCase("pt-BR").normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim();}
