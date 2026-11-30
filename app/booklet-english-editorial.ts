@@ -1846,5 +1846,753 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
         "Identifique a posição defendida no texto e a evidência usada para sustentá-la."
       ]
     }
+  },
+  "Vocabulário": {
+    "Greetings": {
+      "theory": [
+        "Saudações dependem do grau de formalidade, horário e relação entre interlocutores. Hello e hi iniciam interações; goodbye, bye e see you encerram ou indicam reencontro."
+      ],
+      "worked": [
+        "Good evening, Mr. Jones. — Hello! See you tomorrow. — Até amanhã."
+      ],
+      "warnings": [
+        "Good night costuma ser uma despedida, não uma saudação ao chegar."
+      ],
+      "check": [
+        "Escolha uma saudação para uma reunião às 9h: Good morning."
+      ]
+    },
+    "Introductions": {
+      "theory": [
+        "Para apresentar-se, use I'm ou My name is; para apresentar outra pessoa, This is. Nice to meet you é comum em primeiros encontros."
+      ],
+      "worked": [
+        "I'm Lucas. This is my colleague, Mia. Nice to meet you both."
+      ],
+      "warnings": [
+        "Não traduza idade com have: I'm 25 years old."
+      ],
+      "check": [
+        "Apresente nome, origem e outra pessoa usando três frases curtas."
+      ]
+    },
+    "Numbers": {
+      "theory": [
+        "Números cardinais representam quantidades; ordinais representam posições. A grafia de forty, twelve e fifth merece atenção, assim como os contrastes thirteen/thirty."
+      ],
+      "worked": [
+        "Twenty-one = 21; one hundred and five = 105; second = 2º."
+      ],
+      "warnings": [
+        "Não confunda fourteen com forty nem escreva fourty."
+      ],
+      "check": [
+        "Escreva 53 e 12º em inglês: fifty-three e twelfth."
+      ]
+    },
+    "Days of the week": {
+      "theory": [
+        "Os dias são Monday, Tuesday, Wednesday, Thursday, Friday, Saturday e Sunday. Nomes de dias têm inicial maiúscula e geralmente recebem on para datas ou rotinas semanais."
+      ],
+      "worked": [
+        "I work on Mondays. The meeting is on Thursday."
+      ],
+      "warnings": [
+        "Não use at Monday para indicar o dia de um compromisso."
+      ],
+      "check": [
+        "Complete: We have English classes on Wednesday."
+      ]
+    },
+    "Family members": {
+      "theory": [
+        "Termos de parentesco incluem parents, siblings, grandparents, aunt, uncle e cousin. O possessivo 's e os adjetivos possessivos ajudam a indicar relações."
+      ],
+      "worked": [
+        "My mother's brother is my uncle. My aunt's daughter is my cousin."
+      ],
+      "warnings": [
+        "Parents significa pais, não parentes em geral; relatives significa parentes."
+      ],
+      "check": [
+        "Identifique your father's mother: your grandmother."
+      ]
+    },
+    "Food and drinks": {
+      "theory": [
+        "Alimentos e bebidas incluem bread, rice, vegetables, meat, juice e water. Substantivos incontáveis podem ser quantificados por unidades ou recipientes."
+      ],
+      "worked": [
+        "I'd like some rice and a glass of water. She bought two loaves of bread."
+      ],
+      "warnings": [
+        "Não use two breads para duas unidades de pão em sentido genérico; especifique loaves ou rolls."
+      ],
+      "check": [
+        "Peça uma xícara de chá e duas maçãs: a cup of tea and two apples."
+      ]
+    },
+    "Numbers and quantities": {
+      "theory": [
+        "How many é usado com plurais contáveis; how much, com incontáveis ou preço. Some, any, a few e a little expressam quantidades de modo dependente da estrutura e do contexto."
+      ],
+      "worked": [
+        "How many apples do you need? How much milk is left? A few apples and a little milk."
+      ],
+      "warnings": [
+        "Não use many milk nem a few water na acepção incontável."
+      ],
+      "check": [
+        "Escolha a few para books e a little para sugar."
+      ]
+    },
+    "Months and seasons": {
+      "theory": [
+        "Meses vão de January a December; seasons incluem spring, summer, autumn/fall e winter. In é comum para meses e estações; on, para datas específicas."
+      ],
+      "worked": [
+        "My birthday is in July. The event is on July 10. In Brazil, July is in winter."
+      ],
+      "warnings": [
+        "Estações não coincidem entre hemisférios; não generalize o calendário climático."
+      ],
+      "check": [
+        "Forme uma frase com in September e outra com on September 15."
+      ]
+    },
+    "Colors and descriptions": {
+      "theory": [
+        "Adjetivos de cor, tamanho e forma geralmente precedem o substantivo ou seguem verbos de ligação. Não recebem marca de plural. A ordem de vários adjetivos depende de seu tipo e ênfase."
+      ],
+      "worked": [
+        "A small red bag; two large green boxes; the boxes are green."
+      ],
+      "warnings": [
+        "Não escreva greens boxes: plural pertence ao substantivo."
+      ],
+      "check": [
+        "Descreva três bolsas azuis pequenas: three small blue bags."
+      ]
+    },
+    "Clothes and accessories": {
+      "theory": [
+        "Vocabulário de vestuário inclui shirt, trousers/pants, dress, shoes e belt. Certos nomes de peças são pluralizados convencionalmente, como trousers, e admitem a pair of."
+      ],
+      "worked": [
+        "I'm wearing a jacket and a pair of jeans. These shoes are too small."
+      ],
+      "warnings": [
+        "Não use a jeans para uma calça jeans na construção padrão."
+      ],
+      "check": [
+        "Peça outro tamanho de sapatos: Do you have these shoes in a larger size?"
+      ]
+    },
+    "House and furniture": {
+      "theory": [
+        "Rooms e objetos domésticos incluem kitchen, bedroom, living room, bed, table e chair. Furniture é geralmente incontável; there is/are indica existência."
+      ],
+      "worked": [
+        "There is a sofa in the living room. There are two chairs next to the table."
+      ],
+      "warnings": [
+        "Não use furnitures para móveis genéricos; use pieces of furniture."
+      ],
+      "check": [
+        "Descreva a posição de uma mesa e de duas cadeiras com there is/are."
+      ]
+    },
+    "City and directions": {
+      "theory": [
+        "Lugares urbanos incluem bank, pharmacy, station, library e square. Preposições como next to, opposite e between ajudam a localizar destinos."
+      ],
+      "worked": [
+        "The library is across from the park, next to the bank."
+      ],
+      "warnings": [
+        "Library é biblioteca, não livraria; bookstore/bookshop designa livraria."
+      ],
+      "check": [
+        "Localize a farmácia entre banco e estação: The pharmacy is between the bank and the station."
+      ]
+    },
+    "Transport and travel": {
+      "theory": [
+        "Expressões de viagem incluem ticket, fare, platform, departure e arrival. By indica modo de transporte em construções como by train; on foot é a forma usual para a pé."
+      ],
+      "worked": [
+        "I travel by train. The bus leaves from stop four. How much is the fare?"
+      ],
+      "warnings": [
+        "Não confunda ticket (bilhete) e fare (tarifa), embora relacionados."
+      ],
+      "check": [
+        "Pergunte de qual plataforma parte o trem: Which platform does the train leave from?"
+      ]
+    },
+    "Health and body": {
+      "theory": [
+        "Body parts incluem head, shoulder, knee e hand. Sintomas podem ser descritos com have ou feel; ache aparece em palavras como headache e toothache."
+      ],
+      "worked": [
+        "I have a headache. My knee hurts. I feel dizzy."
+      ],
+      "warnings": [
+        "Descrever sintomas não equivale a estabelecer diagnóstico; use vocabulário claro ao solicitar ajuda."
+      ],
+      "check": [
+        "Traduza 'Meu ombro dói': My shoulder hurts."
+      ]
+    },
+    "Work and professions": {
+      "theory": [
+        "Profissões incluem engineer, nurse, teacher, accountant e technician. Work as indica função, work for empregador e work in área ou contexto."
+      ],
+      "worked": [
+        "She works as an engineer for a manufacturing company. He works in education."
+      ],
+      "warnings": [
+        "Use an engineer e a technician, não omita o artigo ao declarar profissão singular."
+      ],
+      "check": [
+        "Apresente sua profissão e setor usando duas construções diferentes."
+      ]
+    },
+    "Technology and internet": {
+      "theory": [
+        "Vocabulário digital inclui device, browser, password, upload, download, file e link. Verbos e substantivos devem ser distinguidos conforme a frase."
+      ],
+      "worked": [
+        "Upload the file to the platform, then download a copy. Reset your password if necessary."
+      ],
+      "warnings": [
+        "Upload e download indicam direções opostas de transferência em relação ao dispositivo do usuário."
+      ],
+      "check": [
+        "Explique em inglês como enviar um arquivo: Upload the file."
+      ]
+    },
+    "False friends": {
+      "theory": [
+        "Falsos amigos têm forma semelhante entre idiomas, mas sentidos diferentes ou parcialmente coincidentes. Contexto e classe gramatical ajudam a validar a tradução."
+      ],
+      "worked": [
+        "Actually = na verdade; pretend = fingir; sensible = sensato; eventually = por fim."
+      ],
+      "warnings": [
+        "Eventually não significa eventualmente no sentido de ocasionalmente."
+      ],
+      "check": [
+        "Traduza She eventually found a job: Por fim, ela encontrou um emprego."
+      ]
+    }
+  },
+  "Conversação": {
+    "Asking how someone is": {
+      "theory": [
+        "How are you? e How's it going? são formas de perguntar como alguém está; a resposta depende do relacionamento e do contexto. Em interações breves, é comum retribuir a pergunta."
+      ],
+      "worked": [
+        "How are you? — I'm doing well, thanks. How about you?"
+      ],
+      "warnings": [
+        "Nem toda saudação exige um relato detalhado da saúde ou da vida pessoal."
+      ],
+      "check": [
+        "Responda a How's it going? e devolva a pergunta cordialmente."
+      ]
+    },
+    "Ordering food": {
+      "theory": [
+        "Para pedir comida, use I'd like, Could I have ou Can I get, com nomes de itens e quantidades. Especifique preferências quando necessário."
+      ],
+      "worked": [
+        "I'd like the vegetable soup, please. Could I have it without onions?"
+      ],
+      "warnings": [
+        "Não use I want como única opção de pedido; pode soar excessivamente direto em alguns contextos."
+      ],
+      "check": [
+        "Peça um prato e uma bebida usando I'd like."
+      ]
+    },
+    "Asking directions": {
+      "theory": [
+        "Perguntas de localização podem usar Where is...? ou How do I get to...?; uma abertura como Excuse me é útil em interações com desconhecidos."
+      ],
+      "worked": [
+        "Excuse me, how do I get to the museum? Is it far from here?"
+      ],
+      "warnings": [
+        "Em pergunta indireta, mantenha ordem declarativa: Do you know where the museum is?"
+      ],
+      "check": [
+        "Peça informações sobre a estação mais próxima usando nearest."
+      ]
+    },
+    "Shopping": {
+      "theory": [
+        "Diálogos de compras abrangem localização, preço, disponibilidade, tamanho e forma de pagamento. Demonstrativos this, that, these e those indicam referência espacial e número."
+      ],
+      "worked": [
+        "How much are these shoes? Can I pay by card? — Certainly."
+      ],
+      "warnings": [
+        "Use are com these shoes e is com this shoe."
+      ],
+      "check": [
+        "Pergunte se pode pagar com cartão e peça o recibo: Could I have a receipt?"
+      ]
+    },
+    "Making plans": {
+      "theory": [
+        "Planos podem ser discutidos com Let's, How about + -ing, be going to e present continuous. Confirme horário, lugar e disponibilidade."
+      ],
+      "worked": [
+        "How about meeting at six? — That works for me. Let's meet outside the cinema."
+      ],
+      "warnings": [
+        "Após How about, use substantivo ou -ing, não to meet."
+      ],
+      "check": [
+        "Sugira um encontro, confirme local e obtenha concordância."
+      ]
+    },
+    "Talking about routines": {
+      "theory": [
+        "Rotinas usam simple present, frequência e expressões temporais. Perguntas usam do/does com verbos lexicais, enquanto respostas podem detalhar ordem e horários."
+      ],
+      "worked": [
+        "What time do you get up? — I usually get up at seven and go to work at eight."
+      ],
+      "warnings": [
+        "Na terceira pessoa, use He gets up, mas Does he get up?"
+      ],
+      "check": [
+        "Descreva sua rotina com usually e every day."
+      ]
+    },
+    "Introducing yourself": {
+      "theory": [
+        "Apresentações combinam saudação, nome, origem e informações apropriadas à situação. Use I'm e I'm from; em contexto profissional, acrescente sua função."
+      ],
+      "worked": [
+        "Hi, I'm Sam. I'm from Brazil, and I work as a designer."
+      ],
+      "warnings": [
+        "Não confunda I'm from com I'm living in, que indica residência atual."
+      ],
+      "check": [
+        "Faça uma apresentação de três frases diferenciando origem e profissão."
+      ]
+    },
+    "Asking someone's name": {
+      "theory": [
+        "What's your name? é uma pergunta direta comum; May I ask your name? oferece registro mais formal. Para confirmar grafia, use How do you spell it?"
+      ],
+      "worked": [
+        "May I ask your name? — My name is Julia. — Could you spell that, please?"
+      ],
+      "warnings": [
+        "Não inverta ordem em perguntas indiretas: Could you tell me what your name is?"
+      ],
+      "check": [
+        "Pergunte nome e sobrenome de maneira cortês."
+      ]
+    },
+    "Talking about age": {
+      "theory": [
+        "Idade é expressa com to be + número, opcionalmente years old. How old are you? pergunta idade; em certas situações, considere privacidade e pertinência."
+      ],
+      "worked": [
+        "I'm twenty years old. My sister is eighteen. How old is your brother?"
+      ],
+      "warnings": [
+        "Não use I have twenty years para indicar idade."
+      ],
+      "check": [
+        "Traduza 'Ele tem 32 anos': He's thirty-two years old."
+      ]
+    },
+    "Talking about origin": {
+      "theory": [
+        "Origem pode ser indicada com be from, come from e nacionalidade. Residência atual usa live in; nascimento usa was/were born in."
+      ],
+      "worked": [
+        "I'm from Brazil, but I live in Canada. I was born in Recife."
+      ],
+      "warnings": [
+        "Nacionalidade, lugar de nascimento e residência não são necessariamente iguais."
+      ],
+      "check": [
+        "Pergunte origem e residência com Where are you from? e Where do you live?"
+      ]
+    },
+    "Ordering at a café": {
+      "theory": [
+        "Em cafeterias, pedidos especificam tamanho, tipo de bebida, adicionais e consumo local ou retirada. I'd like e Could I have são úteis."
+      ],
+      "worked": [
+        "Could I have a small coffee with milk, to go, please?"
+      ],
+      "warnings": [
+        "For here e to go são opções frequentes em inglês americano; o uso varia regionalmente."
+      ],
+      "check": [
+        "Peça um chá grande sem açúcar para consumir no local."
+      ]
+    },
+    "Asking the price": {
+      "theory": [
+        "How much is...? pergunta preço singular; How much are...? pergunta preço plural. How much does it cost? usa verbo lexical e auxiliar."
+      ],
+      "worked": [
+        "How much is this bag? — It's fifteen dollars. How much are these pens?"
+      ],
+      "warnings": [
+        "Não confunda how much com how many, usado para número de itens."
+      ],
+      "check": [
+        "Pergunte o preço de dois ingressos: How much are two tickets?"
+      ]
+    },
+    "Shopping for sizes": {
+      "theory": [
+        "Tamanhos são expressos por small, medium, large e medidas específicas, que variam entre marcas e países. Try on significa experimentar roupa ou calçado."
+      ],
+      "worked": [
+        "Do you have this in a medium? Can I try it on? — The fitting room is over there."
+      ],
+      "warnings": [
+        "Não suponha equivalência universal entre tabelas de tamanhos internacionais."
+      ],
+      "check": [
+        "Peça uma peça maior e pergunte onde fica o provador."
+      ]
+    },
+    "Asking for directions": {
+      "theory": [
+        "Para pedir direções, especifique o destino, confirme referências e peça repetição se necessário. Could you tell me how to get to...? é uma formulação cortês."
+      ],
+      "worked": [
+        "Could you tell me how to get to the post office? Should I turn left at the next corner?"
+      ],
+      "warnings": [
+        "Não confunda turn left com on the left: um indica ação, outro posição."
+      ],
+      "check": [
+        "Confirme se o destino está após o próximo cruzamento."
+      ]
+    },
+    "Giving directions": {
+      "theory": [
+        "Instruções de percurso usam imperativos e marcadores sequenciais: first, then e after that. Distâncias e pontos de referência reduzem ambiguidades."
+      ],
+      "worked": [
+        "Go straight for two blocks, turn left at the bank, and the station is on your right."
+      ],
+      "warnings": [
+        "Não dê apenas left ou right sem indicar o ponto em que a pessoa deve virar."
+      ],
+      "check": [
+        "Produza uma instrução com dois passos e um ponto de referência."
+      ]
+    },
+    "Accepting and declining": {
+      "theory": [
+        "Aceitar ou recusar convites envolve expressões de agradecimento, disponibilidade e possíveis alternativas. I'd love to e I'm afraid I can't são formas comuns."
+      ],
+      "worked": [
+        "Would you like to join us? — I'd love to! / Thanks, but I'm afraid I can't. How about next week?"
+      ],
+      "warnings": [
+        "Recusar educadamente não exige inventar uma justificativa pessoal."
+      ],
+      "check": [
+        "Recuse um convite para sábado e sugira domingo."
+      ]
+    },
+    "Talking about the past": {
+      "theory": [
+        "Conversas sobre eventos passados usam simple past para ações situadas no passado e past continuous para contexto em andamento. Perguntas com did exigem verbo base."
+      ],
+      "worked": [
+        "What did you do yesterday? — I visited my friend. We were talking when it started to rain."
+      ],
+      "warnings": [
+        "Não use Did you visited?; a marca de passado fica em did."
+      ],
+      "check": [
+        "Relate duas ações de ontem e formule uma pergunta sobre elas."
+      ]
+    },
+    "Asking for clarification": {
+      "theory": [
+        "Esclarecimento pode envolver repetição, reformulação ou confirmação de entendimento. Could you repeat that?, What do you mean? e Do you mean...? cumprem funções diferentes."
+      ],
+      "worked": [
+        "Sorry, could you say that more slowly? Do you mean the meeting is on Tuesday?"
+      ],
+      "warnings": [
+        "Não finja compreender detalhes importantes quando há dúvida."
+      ],
+      "check": [
+        "Peça repetição de um horário e confirme sua interpretação."
+      ]
+    }
+  },
+  "Gramática": {
+    "Subject pronouns": {
+      "theory": [
+        "I, you, he, she, it, we e they são pronomes sujeitos. Concordância verbal e referência dependem da pessoa, do número e do contexto; singular they também é usado no inglês contemporâneo."
+      ],
+      "worked": [
+        "Anna is studying → She is studying. Anna and Leo are studying → They are studying."
+      ],
+      "warnings": [
+        "Não use me como sujeito de uma oração declarativa padrão."
+      ],
+      "check": [
+        "Substitua The students em The students are ready: They are ready."
+      ]
+    },
+    "Verb to be": {
+      "theory": [
+        "To be funciona como verbo de ligação ou auxiliar. No presente usa am/is/are; no passado, was/were. Negativas usam not e perguntas diretas normalmente invertem sujeito e verbo."
+      ],
+      "worked": [
+        "I am ready. They were tired. Is she at home? — Yes, she is."
+      ],
+      "warnings": [
+        "Não use do para perguntas simples com be como verbo principal."
+      ],
+      "check": [
+        "Transforme They are ready em negativa e pergunta: They aren't ready; Are they ready?"
+      ]
+    },
+    "Articles": {
+      "theory": [
+        "A/an introduzem referentes singulares contáveis não específicos; the indica referência identificável no contexto. Artigo zero ocorre em muitos usos genéricos de plurais e incontáveis."
+      ],
+      "worked": [
+        "I saw a dog. The dog was black. Dogs need water."
+      ],
+      "warnings": [
+        "Não use the em todo substantivo genérico; compare Music is important e The music is loud."
+      ],
+      "check": [
+        "Explique a mudança de a para the quando um referente já foi introduzido."
+      ]
+    },
+    "Simple present": {
+      "theory": [
+        "Simple present indica hábitos, estados e fatos gerais. Verbos lexicais recebem -s na terceira pessoa singular; perguntas e negativas usam do/does, exceto construções com auxiliares apropriados."
+      ],
+      "worked": [
+        "He works here. Does he work here? He doesn't work on Sundays."
+      ],
+      "warnings": [
+        "Não mantenha -s no verbo principal após does."
+      ],
+      "check": [
+        "Transforme She studies English em pergunta e negativa."
+      ]
+    },
+    "Present continuous": {
+      "theory": [
+        "Am/is/are + -ing forma present continuous, usado para ações em andamento e situações temporárias, entre outros sentidos. Alguns verbos de estado tendem a usar simple present."
+      ],
+      "worked": [
+        "I am reading now. She is working from home this week."
+      ],
+      "warnings": [
+        "Não omita o auxiliar nem use I am knowing como padrão para conhecimento."
+      ],
+      "check": [
+        "Compare I work from home e I'm working from home today."
+      ]
+    },
+    "Simple past": {
+      "theory": [
+        "Simple past situa eventos ou estados em um período passado. Verbos regulares usam -ed; irregulares têm formas próprias. Did introduz perguntas e negativas com verbo lexical na base."
+      ],
+      "worked": [
+        "I went home. Did you go home? I didn't go home early."
+      ],
+      "warnings": [
+        "Não use did + verbo no passado marcado."
+      ],
+      "check": [
+        "Transforme He saw the movie em pergunta: Did he see the movie?"
+      ]
+    },
+    "Verb to be: present": {
+      "theory": [
+        "Am concorda com I, is com he/she/it e are com you/we/they. Contrações são frequentes: I'm, he's e they're. To be expressa estados, identidade e localização."
+      ],
+      "worked": [
+        "I'm Brazilian. She isn't busy. Are you tired?"
+      ],
+      "warnings": [
+        "Não use I is ou they am em inglês padrão."
+      ],
+      "check": [
+        "Complete: I am here; he is here; we are here."
+      ]
+    },
+    "Articles a and an": {
+      "theory": [
+        "A precede som consonantal e an precede som vocálico. O artigo indefinido aplica-se a substantivos contáveis singulares e pode indicar profissão ou primeiro referente."
+      ],
+      "worked": [
+        "A university, an umbrella, an hour, a useful tool."
+      ],
+      "warnings": [
+        "A escolha depende do som inicial, não necessariamente da primeira letra."
+      ],
+      "check": [
+        "Complete: an engineer, a European country, an unusual idea."
+      ]
+    },
+    "Plural nouns": {
+      "theory": [
+        "A maioria dos substantivos contáveis forma plural com -s; terminações específicas recebem -es e consonante + y geralmente muda para -ies. Há plurais irregulares e invariáveis."
+      ],
+      "worked": [
+        "Book/books; box/boxes; city/cities; child/children; sheep/sheep."
+      ],
+      "warnings": [
+        "Não use apóstrofo para plural comum nem aplique -s indiscriminadamente."
+      ],
+      "check": [
+        "Forme os plurais de watch, baby e person: watches, babies e people, no uso comum."
+      ]
+    },
+    "Possessive adjectives": {
+      "theory": [
+        "My, your, his, her, its, our e their determinam substantivos e indicam relações de posse ou associação. Diferem dos pronomes possessivos mine, yours, hers, ours e theirs."
+      ],
+      "worked": [
+        "This is my book; this book is mine. Their house is nearby."
+      ],
+      "warnings": [
+        "Its possessivo não leva apóstrofo; it's significa it is ou it has."
+      ],
+      "check": [
+        "Complete: She has a dog. Her dog is friendly."
+      ]
+    },
+    "Present simple affirmative": {
+      "theory": [
+        "A estrutura afirmativa usa sujeito + verbo base, com concordância de terceira pessoa singular em verbos lexicais. Formas como goes, watches e studies seguem padrões ortográficos."
+      ],
+      "worked": [
+        "We study every day. She studies every day. He watches TV at night."
+      ],
+      "warnings": [
+        "Have torna-se has na terceira pessoa singular, não haves."
+      ],
+      "check": [
+        "Complete: My sister goes to school by bus."
+      ]
+    },
+    "Present simple questions": {
+      "theory": [
+        "Perguntas com verbos lexicais geralmente usam do/does + sujeito + base. Perguntas em que who ou what exerce função de sujeito não exigem necessariamente esse auxiliar."
+      ],
+      "worked": [
+        "Do you work here? Does she live nearby? Who lives here?"
+      ],
+      "warnings": [
+        "Não use Does she lives? nem imponha do a toda pergunta com who."
+      ],
+      "check": [
+        "Transforme He likes tea em Does he like tea?"
+      ]
+    },
+    "Present simple negatives": {
+      "theory": [
+        "Negação de verbos lexicais usa don't ou doesn't seguido de base. Be e modais possuem estruturas próprias, sem do nesse uso."
+      ],
+      "worked": [
+        "I don't eat meat. He doesn't eat meat. She isn't hungry."
+      ],
+      "warnings": [
+        "Doesn't eats é inadequado: a concordância já está no auxiliar."
+      ],
+      "check": [
+        "Negue She watches TV every night: She doesn't watch TV every night."
+      ]
+    },
+    "Past simple regular verbs": {
+      "theory": [
+        "Verbos regulares recebem -ed no passado, com ajustes ortográficos como love/loved, study/studied e stop/stopped. A terminação tem três padrões fonéticos principais."
+      ],
+      "worked": [
+        "They walked home. She studied yesterday. Did you study?"
+      ],
+      "warnings": [
+        "Não duplique a consoante final de todo verbo nem pronuncie -ed sempre como sílaba separada."
+      ],
+      "check": [
+        "Forme o passado de play, carry e plan: played, carried, planned."
+      ]
+    },
+    "Past simple irregular verbs": {
+      "theory": [
+        "Verbos irregulares têm formas de passado particulares, que devem ser aprendidas em contexto. O particípio pode ser distinto do passado simples."
+      ],
+      "worked": [
+        "Go/went/gone; see/saw/seen; take/took/taken. She took the bus yesterday."
+      ],
+      "warnings": [
+        "Não confunda past simple saw com particípio seen: I saw, I have seen."
+      ],
+      "check": [
+        "Complete: Yesterday we went to the museum and saw a painting."
+      ]
+    },
+    "Future with going to": {
+      "theory": [
+        "Be going to + verbo base expressa frequentemente intenções e previsões baseadas em evidência atual. Be concorda com o sujeito e pode formar perguntas por inversão."
+      ],
+      "worked": [
+        "I'm going to travel. Are they going to study? Look at the clouds: it's going to rain."
+      ],
+      "warnings": [
+        "Não use She going to travel sem is."
+      ],
+      "check": [
+        "Negue We are going to leave: We aren't going to leave."
+      ]
+    },
+    "Comparatives": {
+      "theory": [
+        "Comparativos expressam diferença entre entidades. Adjetivos curtos frequentemente recebem -er; muitos adjetivos longos usam more. Formas irregulares incluem better e worse."
+      ],
+      "worked": [
+        "This room is larger than that one. This exercise is more difficult than the previous one."
+      ],
+      "warnings": [
+        "Evite double comparative como more bigger; use than para introduzir o termo comparado."
+      ],
+      "check": [
+        "Compare dois livros usando shorter e more interesting."
+      ]
+    },
+    "Modal can": {
+      "theory": [
+        "Can é auxiliar modal seguido de verbo base, usado para capacidade, possibilidade ou permissão conforme contexto. Perguntas invertem can e sujeito; negativas usam cannot/can't."
+      ],
+      "worked": [
+        "She can swim. Can I sit here? He can't come today."
+      ],
+      "warnings": [
+        "Não acrescente -s, to ou do na estrutura modal comum."
+      ],
+      "check": [
+        "Transforme They can help em pergunta e negativa: Can they help? They can't help."
+      ]
+    }
   }
 };
