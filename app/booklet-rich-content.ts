@@ -3687,6 +3687,176 @@ const highSchoolEditorial:Record<string,Record<string,DeepChapter>>={
       "check": [
         "Encontre o vértice de x²+4x+7: (−2,3)."
       ]
+    },
+    "Raízes por fatoração": {
+      "theory": [
+        "Os zeros de uma função quadrática são os valores de x para os quais f(x)=0.",
+        "Quando a expressão está fatorada, a propriedade do produto nulo permite igualar cada fator a zero.",
+        "O coeficiente líder não nulo não altera as raízes da forma a(x−r)(x−s)."
+      ],
+      "worked": [
+        "x²−5x+6=(x−2)(x−3): raízes 2 e 3.",
+        "2x²−8=2(x−2)(x+2): raízes ±2."
+      ],
+      "warnings": [
+        "Não iguale a zero fatores constantes não nulos."
+      ],
+      "check": [
+        "x²−7x+10=0: raízes 2 e 5."
+      ]
+    },
+    "Valor máximo": {
+      "theory": [
+        "Uma parábola com coeficiente a negativo possui máximo global no domínio real.",
+        "A abscissa do vértice é −b/(2a); substitua esse valor na função para obter o máximo.",
+        "Em domínio restrito, compare o vértice, quando admissível, com os extremos incluídos."
+      ],
+      "worked": [
+        "f(x)=−x²+6x tem máximo 9 em x=3.",
+        "f(x)=−2(x−4)²+7 tem máximo 7."
+      ],
+      "warnings": [
+        "Não confunda abscissa do vértice com valor máximo."
+      ],
+      "check": [
+        "f(x)=−x²+8x−3: máximo 13."
+      ]
+    },
+    "Coeficientes da função quadrática": {
+      "theory": [
+        "Na expressão ax²+bx+c, a deve ser diferente de zero.",
+        "O sinal de a determina a concavidade, e c indica a interseção com o eixo vertical.",
+        "Os coeficientes a e b determinam conjuntamente a abscissa do vértice, enquanto o discriminante depende dos três coeficientes."
+      ],
+      "worked": [
+        "Em 2x²−3x+5, a=2,b=−3,c=5.",
+        "Em −x²+4, a=−1,b=0,c=4."
+      ],
+      "warnings": [
+        "Inclua o sinal ao identificar coeficientes."
+      ],
+      "check": [
+        "Em 7x−3x², a=−3,b=7,c=0."
+      ]
+    },
+    "Valor numérico de uma função quadrática": {
+      "theory": [
+        "Calcular f(t) exige substituir x por t em todos os termos da expressão.",
+        "Use parênteses ao substituir valores negativos e execute potências antes das multiplicações.",
+        "O resultado fornece a ordenada do ponto do gráfico correspondente à abscissa t."
+      ],
+      "worked": [
+        "f(x)=2x²−3x+1: f(2)=3.",
+        "f(x)=x²+2x: f(−3)=3."
+      ],
+      "warnings": [
+        "Não interprete (−3)² como −9."
+      ],
+      "check": [
+        "f(x)=3x²−2: f(−2)=10."
+      ]
+    },
+    "Fórmula resolutiva de Bhaskara": {
+      "theory": [
+        "A fórmula x=(−b±√Δ)/(2a), com Δ=b²−4ac, resolve equações quadráticas.",
+        "Organize a equação na forma ax²+bx+c=0 antes de identificar coeficientes.",
+        "Para Δ não negativo, calcule separadamente os sinais positivo e negativo; quando Δ=0 os resultados coincidem."
+      ],
+      "worked": [
+        "x²−3x+2=0: Δ=1, raízes 1 e 2.",
+        "2x²+x−3=0: Δ=25, raízes 1 e −3/2."
+      ],
+      "warnings": [
+        "O denominador 2a divide todo o numerador."
+      ],
+      "check": [
+        "x²+2x−8=0: raízes 2 e −4."
+      ]
+    },
+    "Discriminante e interseções com eixo x": {
+      "theory": [
+        "As interseções com o eixo x correspondem às raízes reais de f(x)=0.",
+        "Δ positivo indica duas interseções; Δ zero indica tangência; Δ negativo indica ausência de interseções reais.",
+        "A concavidade e o discriminante, em conjunto, permitem determinar o sinal da função em intervalos."
+      ],
+      "worked": [
+        "x²−4 cruza o eixo em −2 e 2.",
+        "(x−3)² toca o eixo em 3."
+      ],
+      "warnings": [
+        "Não confunda interseção com eixo x e intercepto vertical."
+      ],
+      "check": [
+        "x²+1 não intercepta o eixo x."
+      ]
+    },
+    "Máximo e mínimo": {
+      "theory": [
+        "O vértice de uma parábola representa mínimo quando a>0 e máximo quando a<0.",
+        "A forma a(x−h)²+k evidencia o vértice (h,k), pois o quadrado é não negativo.",
+        "Em intervalos fechados e limitados, compare os valores nos extremos e no vértice se estiver no intervalo."
+      ],
+      "worked": [
+        "(x−2)²+5 tem mínimo 5.",
+        "−(x+1)²+4 tem máximo 4."
+      ],
+      "warnings": [
+        "Não atribua máximo global a parábola de concavidade positiva."
+      ],
+      "check": [
+        "2(x−3)²−8 tem mínimo −8."
+      ]
+    },
+    "Eixo de simetria": {
+      "theory": [
+        "A reta vertical x=−b/(2a) é o eixo de simetria da parábola.",
+        "Pontos equidistantes dessa reta possuem a mesma ordenada.",
+        "Quando existem duas raízes reais, a abscissa do vértice é a média aritmética delas."
+      ],
+      "worked": [
+        "x²−6x+5 tem eixo x=3.",
+        "Para raízes −2 e 8, o eixo é x=3."
+      ],
+      "warnings": [
+        "O eixo é uma reta vertical, não um ponto."
+      ],
+      "check": [
+        "f(x)=2x²+8x: eixo x=−2."
+      ]
+    },
+    "Sinal da função quadrática": {
+      "theory": [
+        "Com duas raízes distintas, o sinal externo ao intervalo entre raízes coincide com o sinal de a.",
+        "No intervalo interno, o sinal é oposto ao de a. Nas raízes, a função vale zero.",
+        "Com raiz dupla, o sinal não muda ao atravessá-la; sem raízes reais, o sinal coincide sempre com a."
+      ],
+      "worked": [
+        "x²−9 é negativo para −3<x<3.",
+        "−x²+4 é positivo para −2<x<2."
+      ],
+      "warnings": [
+        "Inclua raízes apenas quando a desigualdade admite igualdade."
+      ],
+      "check": [
+        "x²−4x≤0: 0≤x≤4."
+      ]
+    },
+    "Problemas de área com parábolas": {
+      "theory": [
+        "Restrições de perímetro podem expressar um lado de um retângulo em função do outro.",
+        "O produto dos lados gera uma função quadrática cuja concavidade frequentemente é negativa.",
+        "Determine o domínio de comprimentos positivos e verifique se o vértice pertence a ele antes de interpretar a área máxima."
+      ],
+      "worked": [
+        "Perímetro 20: A(x)=x(10−x), máximo 25 em x=5.",
+        "Com soma dos lados 12, A(x)=12x−x², máximo 36."
+      ],
+      "warnings": [
+        "Não aceite comprimentos negativos."
+      ],
+      "check": [
+        "Perímetro 32: área máxima 64, lados 8 e 8."
+      ]
     }
   },
   "Razões e proporções": {
@@ -3739,6 +3909,210 @@ const highSchoolEditorial:Record<string,Record<string,DeepChapter>>={
       ],
       "check": [
         "Cinco trabalhadores levam 12 dias; oito levam 60/8=7,5 dias nas mesmas condições."
+      ]
+    },
+    "Escalas em mapas": {
+      "theory": [
+        "Escala é a razão entre comprimento representado e comprimento real na mesma unidade.",
+        "Na escala 1:n, uma unidade no mapa corresponde a n unidades reais.",
+        "Converta as unidades antes de calcular a razão ou interpretar distâncias."
+      ],
+      "worked": [
+        "Em 1:100000, 3 cm representam 3 km.",
+        "Em 1:50000, 2 km correspondem a 4 cm."
+      ],
+      "warnings": [
+        "Não misture centímetros e quilômetros sem conversão."
+      ],
+      "check": [
+        "Em 1:200000, 5 cm representam 10 km."
+      ]
+    },
+    "Regra de três inversa": {
+      "theory": [
+        "Grandezas inversamente proporcionais possuem produto constante.",
+        "Se uma grandeza dobra, a outra cai à metade, desde que as condições permaneçam constantes.",
+        "Modele a situação pela igualdade dos produtos e verifique a plausibilidade do resultado."
+      ],
+      "worked": [
+        "4 trabalhadores fazem tarefa em 6 dias; 8 fazem em 3 dias, com produtividade igual.",
+        "60 km/h por 4 h corresponde a 80 km/h por 3 h na mesma distância."
+      ],
+      "warnings": [
+        "Não aplique proporcionalidade inversa sem verificar a hipótese."
+      ],
+      "check": [
+        "6 máquinas em 10 h; 12 máquinas em 5 h."
+      ]
+    },
+    "Razão entre grandezas": {
+      "theory": [
+        "Uma razão compara duas quantidades por divisão, com denominador não nulo.",
+        "Razões entre grandezas de mesma natureza podem ser adimensionais após conversão de unidades.",
+        "Razões entre grandezas diferentes possuem unidades compostas, como km/h ou R$/kg."
+      ],
+      "worked": [
+        "12 alunos em 30 representam razão 2/5.",
+        "R$ 24 por 3 kg corresponde a R$ 8/kg."
+      ],
+      "warnings": [
+        "A ordem da comparação altera a razão."
+      ],
+      "check": [
+        "18 para 24 simplifica para 3/4."
+      ]
+    },
+    "Proporções e produto cruzado": {
+      "theory": [
+        "Uma proporção é uma igualdade entre duas razões.",
+        "Para denominadores não nulos, a/b=c/d equivale a ad=bc.",
+        "O produto cruzado permite determinar incógnitas, mas as restrições dos denominadores devem ser preservadas."
+      ],
+      "worked": [
+        "x/6=4/3 implica x=8.",
+        "5/8=15/24, pois 120=120."
+      ],
+      "warnings": [
+        "Não use produto cruzado em expressões que não constituem igualdade de razões."
+      ],
+      "check": [
+        "7/x=14/10 implica x=5."
+      ]
+    },
+    "Regra de três simples direta": {
+      "theory": [
+        "Na proporcionalidade direta, o quociente entre as grandezas é constante.",
+        "Organize os pares correspondentes e escreva uma igualdade de razões na mesma ordem.",
+        "A solução deve aumentar quando a grandeza de referência aumenta, para constantes positivas."
+      ],
+      "worked": [
+        "3 kg custam R$ 21; 5 kg custam R$ 35.",
+        "4 litros cobrem 20 m²; 7 litros cobrem 35 m²."
+      ],
+      "warnings": [
+        "Não suponha proporcionalidade quando existe tarifa fixa adicional."
+      ],
+      "check": [
+        "6 unidades custam R$ 42; 9 custam R$ 63."
+      ]
+    },
+    "Regra de três composta": {
+      "theory": [
+        "A regra de três composta relaciona uma incógnita a duas ou mais grandezas.",
+        "Classifique cada relação como direta ou inversa mantendo as demais constantes.",
+        "Multiplique os fatores de variação adequados, invertendo aqueles que representam relações inversas."
+      ],
+      "worked": [
+        "4 máquinas produzem 120 peças em 3 h; 6 máquinas em 5 h produzem 300 peças.",
+        "6 pessoas concluem 120 unidades em 4 dias; 3 pessoas concluem 180 em 12 dias, com produtividade constante."
+      ],
+      "warnings": [
+        "Não inverta todas as razões indiscriminadamente."
+      ],
+      "check": [
+        "2 máquinas em 3 h fazem 60 peças; 4 máquinas em 6 h fazem 240."
+      ]
+    },
+    "Divisão proporcional": {
+      "theory": [
+        "Dividir um total diretamente em proporção a pesos positivos exige somar os pesos.",
+        "Cada parcela é o total multiplicado pela razão entre seu peso e a soma dos pesos.",
+        "Na divisão inversamente proporcional, use os recíprocos dos pesos e normalize sua soma."
+      ],
+      "worked": [
+        "R$ 500 na razão 2:3 resulta em R$ 200 e R$ 300.",
+        "R$ 600 inversamente a 2 e 4 resulta em R$ 400 e R$ 200."
+      ],
+      "warnings": [
+        "Não divida pelo peso individual sem normalizar."
+      ],
+      "check": [
+        "Divida 840 na razão 3:4: 360 e 480."
+      ]
+    },
+    "Densidade e velocidade média": {
+      "theory": [
+        "Densidade de massa é a razão entre massa e volume; velocidade escalar média é a distância percorrida dividida pelo tempo total.",
+        "As unidades devem ser compatíveis, como kg/m³ e km/h.",
+        "Em percursos com velocidades diferentes, calcule a distância total e o tempo total, em vez de simplesmente tirar a média das velocidades."
+      ],
+      "worked": [
+        "600 g em 200 cm³ correspondem a 3 g/cm³.",
+        "150 km em 3 h correspondem a 50 km/h."
+      ],
+      "warnings": [
+        "Não confunda velocidade escalar média com velocidade vetorial média."
+      ],
+      "check": [
+        "240 km em 4 h: velocidade escalar média 60 km/h."
+      ]
+    },
+    "Grandezas diretamente proporcionais": {
+      "theory": [
+        "Duas grandezas são diretamente proporcionais quando y=kx, com constante k. Para entradas não nulas, y/x permanece constante.",
+        "O gráfico é uma reta que passa pela origem. Dobrar a entrada dobra a saída; uma parcela fixa não nula impede proporcionalidade direta.",
+        "A taxa unitária permite resolver problemas sem memorizar a regra de três. Verifique se preço, rendimento ou velocidade permanecem constantes."
+      ],
+      "worked": [
+        "4 unidades custam R$ 20; sete custam 7×5=R$ 35.",
+        "A 60 km/h constantes, 2,5 horas correspondem a 150 km."
+      ],
+      "warnings": [
+        "Uma relação crescente não é necessariamente diretamente proporcional."
+      ],
+      "check": [
+        "Se 8 kg custam R$ 56, 11 kg custam R$ 77."
+      ]
+    },
+    "Grandezas inversamente proporcionais": {
+      "theory": [
+        "Na proporcionalidade inversa, y=k/x, com x não nulo. O produto xy é constante e multiplicar x por um fator divide y pelo mesmo fator.",
+        "Em problemas de trabalho, a relação pressupõe produtividade individual constante, tarefa divisível e ausência de interferência entre trabalhadores.",
+        "O gráfico não é uma reta: para grandezas positivas, é um ramo de hipérbole. Uma relação decrescente só é inversamente proporcional quando o produto permanece constante."
+      ],
+      "worked": [
+        "3 máquinas levam 12 horas; seis máquinas levam 36/6=6 horas.",
+        "Para percorrer 240 km, a 80 km/h são necessárias três horas; a 60 km/h, quatro horas."
+      ],
+      "warnings": [
+        "Não aplique proporcionalidade inversa sem verificar as hipóteses."
+      ],
+      "check": [
+        "Cinco trabalhadores levam 12 dias; oito levam 60/8=7,5 dias nas mesmas condições."
+      ]
+    },
+    "Regra de três simples inversa": {
+      "theory": [
+        "Grandezas inversamente proporcionais possuem produto constante.",
+        "Se uma grandeza dobra, a outra cai à metade, desde que as condições permaneçam constantes.",
+        "Modele a situação pela igualdade dos produtos e verifique a plausibilidade do resultado."
+      ],
+      "worked": [
+        "4 trabalhadores fazem tarefa em 6 dias; 8 fazem em 3 dias, com produtividade igual.",
+        "60 km/h por 4 h corresponde a 80 km/h por 3 h na mesma distância."
+      ],
+      "warnings": [
+        "Não aplique proporcionalidade inversa sem verificar a hipótese."
+      ],
+      "check": [
+        "6 máquinas em 10 h; 12 máquinas em 5 h."
+      ]
+    },
+    "Escalas cartográficas": {
+      "theory": [
+        "Escala é a razão entre comprimento representado e comprimento real na mesma unidade.",
+        "Na escala 1:n, uma unidade no mapa corresponde a n unidades reais.",
+        "Converta as unidades antes de calcular a razão ou interpretar distâncias."
+      ],
+      "worked": [
+        "Em 1:100000, 3 cm representam 3 km.",
+        "Em 1:50000, 2 km correspondem a 4 cm."
+      ],
+      "warnings": [
+        "Não misture centímetros e quilômetros sem conversão."
+      ],
+      "check": [
+        "Em 1:200000, 5 cm representam 10 km."
       ]
     }
   },
