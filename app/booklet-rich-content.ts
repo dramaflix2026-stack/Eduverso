@@ -10747,6 +10747,178 @@ const portugueseEditorial:Record<string,Record<string,DeepChapter>>={
         "Diferencie uma notícia digital de um comentário de leitor. Resposta: a notícia informa acontecimentos; o comentário reage ou contribui para uma discussão."
       ]
     }
+  },
+  "Tipologia textual": {
+    "Tipos textuais e gêneros": {
+      "theory": [
+        "Tipos textuais são categorias de organização linguística definidas por propriedades predominantes, como narrar acontecimentos, descrever características, expor conhecimentos, argumentar ou orientar ações.",
+        "Gêneros são práticas comunicativas socialmente reconhecidas, como notícia, receita e artigo de opinião. Um gênero pode reunir várias sequências tipológicas, conforme sua finalidade.",
+        "Para identificar a sequência predominante, examine a função dos segmentos, os tempos verbais, os conectivos e a organização das informações. O suporte de publicação não determina sozinho a tipologia."
+      ],
+      "worked": [
+        "Uma receita é um gênero predominantemente injuntivo, embora possa conter descrições.",
+        "Uma reportagem pode combinar exposição de dados e narração de acontecimentos."
+      ],
+      "warnings": [
+        "Não confunda gênero socialmente reconhecido com categoria de organização textual."
+      ],
+      "check": [
+        "Classifique a sequência 'Misture os ingredientes e leve ao forno'. Resposta: injuntiva."
+      ]
+    },
+    "Narração: enredo e acontecimentos": {
+      "theory": [
+        "A narração organiza acontecimentos envolvendo personagens ou agentes em determinado tempo e espaço. O enredo estabelece relações entre eventos, podendo incluir conflitos e transformações.",
+        "Uma narrativa pode apresentar situação inicial, complicação, desenvolvimento e desfecho, mas essa estrutura não é obrigatória. Narrativas experimentais podem alterar a ordem ou deixar conflitos sem resolução.",
+        "Os verbos de ação e marcadores temporais contribuem para a progressão narrativa. A interpretação deve distinguir a sucessão dos fatos da ordem em que o narrador decide apresentá-los."
+      ],
+      "worked": [
+        "Lia perdeu o ônibus, procurou outra rota e chegou à escola: sequência de acontecimentos.",
+        "Uma narrativa pode começar pelo desfecho e recuperar posteriormente suas causas."
+      ],
+      "warnings": [
+        "Não considere toda narrativa necessariamente fictícia."
+      ],
+      "check": [
+        "Identifique a complicação em 'Rui saiu cedo, mas perdeu a chave e precisou voltar'. Resposta: a perda da chave."
+      ]
+    },
+    "Narrador e foco narrativo": {
+      "theory": [
+        "O narrador é a instância textual que apresenta os acontecimentos. Não deve ser automaticamente identificado com o autor real, mesmo quando emprega a primeira pessoa.",
+        "O foco narrativo diz respeito à perspectiva pela qual as informações são apresentadas. Um narrador pode participar da história ou narrá-la externamente, com diferentes graus de acesso aos pensamentos das personagens.",
+        "A análise considera marcas de pessoa gramatical, limites do conhecimento e avaliações do narrador. A terceira pessoa, por si só, não garante onisciência."
+      ],
+      "worked": [
+        "Entrei na sala e senti medo: narrador participante em primeira pessoa.",
+        "Lia entrou na sala; ninguém sabia o que pensava: terceira pessoa sem acesso explícito à interioridade."
+      ],
+      "warnings": [
+        "Não confunda narrador com autor biográfico."
+      ],
+      "check": [
+        "Identifique a pessoa narrativa em 'Observei a chuva pela janela'. Resposta: primeira pessoa."
+      ]
+    },
+    "Tempo e espaço narrativos": {
+      "theory": [
+        "O tempo narrativo envolve a duração, a ordem e a localização temporal dos acontecimentos. A apresentação pode ser cronológica ou incluir antecipações e retrospectivas.",
+        "O espaço corresponde aos ambientes físicos e sociais em que a ação ocorre. Sua descrição pode influenciar conflitos, comportamentos e atmosferas.",
+        "Marcadores temporais e espaciais ajudam a orientar o leitor. A análise distingue o tempo dos acontecimentos do tempo empregado para narrá-los, pois anos podem ser resumidos em poucas linhas."
+      ],
+      "worked": [
+        "Dez anos antes, ela havia deixado a cidade: retrospectiva.",
+        "Na estação deserta, o personagem aguardava o último trem: espaço que contribui para a atmosfera."
+      ],
+      "warnings": [
+        "Não suponha que toda narrativa siga ordem cronológica."
+      ],
+      "check": [
+        "Identifique o recurso em 'Ao abrir a carta, lembrou-se da infância'. Resposta: retrospectiva ou analepse."
+      ]
+    },
+    "Descrição objetiva e subjetiva": {
+      "theory": [
+        "A descrição apresenta características de pessoas, objetos, ambientes ou fenômenos. Pode organizar informações por posição espacial, relevância ou percepção sensorial.",
+        "A descrição objetiva privilegia propriedades observáveis e verificáveis. A subjetiva incorpora avaliações, impressões e escolhas expressivas associadas a uma perspectiva.",
+        "Essas modalidades podem coexistir no mesmo texto. Adjetivos, medidas, comparações e detalhes sensoriais ajudam a construir a imagem do referente."
+      ],
+      "worked": [
+        "A sala mede quatro metros de largura: descrição objetiva.",
+        "A sala parecia acolhedora e silenciosa: descrição com avaliação subjetiva."
+      ],
+      "warnings": [
+        "Não suponha que toda descrição com adjetivos seja subjetiva."
+      ],
+      "check": [
+        "Classifique 'A caixa pesa dois quilogramas'. Resposta: descrição objetiva."
+      ]
+    },
+    "Exposição e explicação": {
+      "theory": [
+        "A exposição apresenta conhecimentos de maneira organizada, recorrendo a definições, classificações, exemplos e dados. A explicação desenvolve relações que ajudam a compreender como ou por que um fenômeno ocorre.",
+        "A organização pode partir de um conceito geral para casos específicos ou de exemplos para uma generalização. Conectivos e reformulações auxiliam a compreensão.",
+        "Em textos didáticos, a precisão conceitual deve ser acompanhada de exemplos pertinentes e distinções entre conceitos próximos. Explicar não equivale necessariamente a defender uma posição controversa."
+      ],
+      "worked": [
+        "Evaporação é a passagem gradual do líquido para o estado gasoso: definição.",
+        "O aumento da temperatura pode acelerar a evaporação porque favorece a energia cinética das moléculas: explicação."
+      ],
+      "warnings": [
+        "Não apresente uma simples repetição da definição como explicação causal."
+      ],
+      "check": [
+        "Identifique a função de 'Mamíferos alimentam seus filhotes com leite'. Resposta: exposição de característica biológica."
+      ]
+    },
+    "Argumentação e tese": {
+      "theory": [
+        "A argumentação busca sustentar uma posição por meio de razões, evidências e relações inferenciais. A tese é a proposição central que o texto pretende defender.",
+        "Argumentos podem mobilizar dados, exemplos, princípios ou relações causais. Sua qualidade depende da pertinência das premissas e da conexão lógica com a conclusão.",
+        "Uma argumentação consistente considera possíveis objeções e evita generalizações indevidas. A tese deve ser distinguida do tema, que designa o assunto mais amplo."
+      ],
+      "worked": [
+        "Tema: mobilidade urbana. Tese: a cidade deve ampliar o transporte coletivo.",
+        "Argumento: maior capacidade de transporte por veículo pode reduzir a ocupação viária, dependendo das condições de operação."
+      ],
+      "warnings": [
+        "Não confunda afirmação enfática com evidência."
+      ],
+      "check": [
+        "Identifique a tese em 'A escola deve ampliar a biblioteca para favorecer o acesso à leitura'. Resposta: a escola deve ampliar a biblioteca."
+      ]
+    },
+    "Injunção e orientação": {
+      "theory": [
+        "A sequência injuntiva orienta comportamentos ou ações, apresentando instruções, recomendações, ordens ou procedimentos. É frequente em manuais, receitas e regulamentos.",
+        "Verbos no imperativo, infinitivos e expressões de obrigação são recursos comuns. A ordem das etapas deve respeitar dependências práticas e condições de execução.",
+        "Instruções claras identificam materiais, ações, condições e resultados esperados quando pertinentes. Recomendações e obrigações devem ser distinguidas para evitar interpretações equivocadas."
+      ],
+      "worked": [
+        "Desligue o aparelho antes da limpeza: instrução.",
+        "Preencher todos os campos obrigatórios: orientação expressa no infinitivo."
+      ],
+      "warnings": [
+        "Não omita condições necessárias para executar uma etapa corretamente."
+      ],
+      "check": [
+        "Classifique 'Leia o enunciado e marque uma alternativa'. Resposta: sequência injuntiva."
+      ]
+    },
+    "Diálogo e sequências híbridas": {
+      "theory": [
+        "O diálogo organiza a alternância de falas entre interlocutores. Pode ser representado por discurso direto, com marcas gráficas, ou incorporado por outras formas de relato.",
+        "Textos reais frequentemente combinam sequências tipológicas. Uma narrativa pode interromper a ação para descrever um ambiente ou inserir uma discussão argumentativa entre personagens.",
+        "A classificação deve considerar a finalidade predominante do texto e a função local de cada segmento. A presença de diálogo não elimina automaticamente a predominância narrativa."
+      ],
+      "worked": [
+        "— Você chegou cedo? — Sim, o trânsito estava livre: sequência dialogal.",
+        "Um manual pode explicar o funcionamento de um aparelho antes de apresentar instruções: exposição e injunção."
+      ],
+      "warnings": [
+        "Não force uma classificação única para todos os segmentos de um texto híbrido."
+      ],
+      "check": [
+        "Uma história descreve uma praça antes de narrar um encontro. Resposta: combina descrição e narração."
+      ]
+    },
+    "Revisão de tipologia textual": {
+      "theory": [
+        "A revisão integrada identifica a finalidade predominante e as propriedades linguísticas de cada sequência. Observe se o texto apresenta acontecimentos, características, explicações, argumentos ou instruções.",
+        "Em seguida, relacione as sequências ao gênero e à situação comunicativa. Um artigo de opinião pode usar narração como exemplo sem deixar de ser predominantemente argumentativo.",
+        "Justifique a classificação com marcas concretas, como verbos de ação, atributos, definições, teses e comandos. Reconheça combinações tipológicas quando elas forem relevantes à interpretação."
+      ],
+      "worked": [
+        "A água ferve em condições determinadas de pressão: exposição.",
+        "Economize água e feche a torneira durante a escovação: injunção."
+      ],
+      "warnings": [
+        "Não classifique um texto exclusivamente por um verbo isolado."
+      ],
+      "check": [
+        "Classifique 'A praça era ampla. Ao anoitecer, os músicos chegaram'. Resposta: descrição seguida de narração."
+      ]
+    }
   }
 };
 function norm(s:string){return s.toLocaleLowerCase("pt-BR").normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim();}
