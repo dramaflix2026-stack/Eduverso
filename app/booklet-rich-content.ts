@@ -11771,6 +11771,168 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
         "Com v₀y=15 m/s e g=10 m/s², o tempo de subida é 1,5 s."
       ]
     }
+  },
+  "Dinâmica": {
+    "Inércia e primeira lei": {
+      "theory": [
+        "Em um referencial inercial, a resultante nula implica velocidade vetorial constante. Repouso é um caso particular.",
+        "A inércia é a resistência à alteração da velocidade; a massa quantifica a inércia translacional."
+      ],
+      "worked": [
+        "Um disco desliza sem atrito a 3 m/s: após 4 s percorre 12 m.",
+        "Ao frear um ônibus, o cinto exerce a força necessária para reduzir a velocidade do passageiro."
+      ],
+      "warnings": [
+        "Não confunda ausência de resultante com ausência de forças."
+      ],
+      "check": [
+        "Um corpo recebe duas forças opostas de 8 N. Sua aceleração é zero."
+      ]
+    },
+    "Força resultante": {
+      "theory": [
+        "A resultante é a soma vetorial das forças externas sobre o corpo. Escolha eixos e some componentes com sinais.",
+        "Para componentes ortogonais Rx e Ry, R=√(Rx²+Ry²). A direção pode ser obtida pela razão entre componentes."
+      ],
+      "worked": [
+        "Forças de 12 N para leste e 5 N para oeste resultam em 7 N para leste.",
+        "Forças perpendiculares de 6 N e 8 N resultam em 10 N."
+      ],
+      "warnings": [
+        "Não some módulos de forças não paralelas diretamente."
+      ],
+      "check": [
+        "Forças de 15 N e 9 N em sentidos opostos: resultante de 6 N no sentido da maior."
+      ]
+    },
+    "Segunda lei de Newton": {
+      "theory": [
+        "Para massa constante em referencial inercial, ΣF=ma. A aceleração tem direção e sentido da resultante.",
+        "O diagrama de corpo livre representa apenas forças externas sobre o objeto escolhido. A unidade de força é N=kg·m/s²."
+      ],
+      "worked": [
+        "Um bloco de 4 kg recebe 18 N para direita e 6 N para esquerda: a=12/4=3 m/s².",
+        "Uma resultante de 30 N produz 5 m/s² em um corpo de 6 kg."
+      ],
+      "warnings": [
+        "Não substitua a resultante por uma força isolada quando houver outras forças."
+      ],
+      "check": [
+        "Massa de 8 kg e resultante de 24 N: aceleração de 3 m/s²."
+      ]
+    },
+    "Ação e reação": {
+      "theory": [
+        "As forças de interação entre dois corpos são simultâneas, de mesmo módulo e sentidos opostos.",
+        "Cada força atua em um corpo diferente. As acelerações podem ser diferentes porque as massas podem diferir."
+      ],
+      "worked": [
+        "Uma pessoa empurra um carrinho com 40 N; o carrinho exerce 40 N sobre a pessoa em sentido contrário.",
+        "A Terra atrai uma maçã e a maçã atrai a Terra com força de mesmo módulo."
+      ],
+      "warnings": [
+        "Peso e normal sobre um livro não constituem um par de ação e reação."
+      ],
+      "check": [
+        "Qual a reação à força da Terra sobre um livro? A força gravitacional do livro sobre a Terra."
+      ]
+    },
+    "Peso e massa": {
+      "theory": [
+        "Massa é uma propriedade inercial expressa em kg; peso é a força gravitacional P=mg.",
+        "A intensidade do campo gravitacional varia com o local. Uma balança de força mede a força de apoio, que pode diferir do peso."
+      ],
+      "worked": [
+        "Uma massa de 70 kg sob g=9,8 m/s² pesa 686 N.",
+        "Na Lua, com g=1,6 m/s², a mesma massa pesa 112 N."
+      ],
+      "warnings": [
+        "Não expresse força peso em quilogramas."
+      ],
+      "check": [
+        "Um objeto de 12 kg sob g=10 m/s² pesa 120 N."
+      ]
+    },
+    "Força normal": {
+      "theory": [
+        "A normal é a componente perpendicular da força de contato exercida pela superfície.",
+        "Seu módulo depende das demais forças e da aceleração perpendicular. Em plano inclinado sem outras forças perpendiculares, N=mg cosθ."
+      ],
+      "worked": [
+        "Um bloco de 5 kg em mesa horizontal recebe força vertical adicional de 20 N para baixo: N=70 N para g=10.",
+        "Em elevador acelerando para cima a 2 m/s², uma pessoa de 60 kg recebe N=60×12=720 N."
+      ],
+      "warnings": [
+        "Não suponha N=mg em qualquer situação."
+      ],
+      "check": [
+        "Bloco de 10 kg em plano de 60°, g=10: N=50 N, sem outras forças perpendiculares."
+      ]
+    },
+    "Atrito": {
+      "theory": [
+        "O atrito estático ajusta-se até o limite μeN; o cinético, no modelo usual, tem módulo μcN.",
+        "O sentido do atrito se opõe ao deslizamento relativo ou à sua tendência, não necessariamente ao movimento do centro de massa."
+      ],
+      "worked": [
+        "Com N=100 N e μe=0,4, uma força horizontal de 25 N é equilibrada por atrito estático de 25 N.",
+        "Se o bloco desliza e μc=0,3, o atrito vale 30 N."
+      ],
+      "warnings": [
+        "Não use μeN como valor obrigatório do atrito estático."
+      ],
+      "check": [
+        "Com N=80 N e μc=0,25, o atrito cinético vale 20 N."
+      ]
+    },
+    "Plano inclinado": {
+      "theory": [
+        "Escolha eixos paralelo e perpendicular ao plano. O peso tem componentes mg senθ e mg cosθ.",
+        "Sem atrito e sem outras forças, a=g senθ ladeira abaixo. Com atrito cinético durante descida, a=g(senθ−μc cosθ)."
+      ],
+      "worked": [
+        "Para θ=30° e g=10, um bloco sem atrito acelera a 5 m/s².",
+        "Para m=4 kg e θ=30°, a componente paralela do peso vale 20 N."
+      ],
+      "warnings": [
+        "Não troque seno e cosseno quando o ângulo é medido em relação à horizontal."
+      ],
+      "check": [
+        "Em plano de 30° sem atrito, partindo do repouso por 2 s: v=10 m/s."
+      ]
+    },
+    "Força centrípeta": {
+      "theory": [
+        "A aceleração radial em movimento circular é v²/r e aponta para o centro.",
+        "A resultante radial é mv²/r; pode ser fornecida por atrito, tração, gravidade ou combinação de forças. Não é uma força adicional."
+      ],
+      "worked": [
+        "Um corpo de 3 kg a 6 m/s em raio de 2 m exige resultante radial de 54 N.",
+        "Dobrar a rapidez mantendo o raio quadruplica a resultante radial."
+      ],
+      "warnings": [
+        "Não confunda velocidade tangencial com aceleração radial."
+      ],
+      "check": [
+        "Massa de 2 kg, rapidez de 5 m/s e raio de 10 m: resultante radial de 5 N."
+      ]
+    },
+    "Equilíbrio de forças": {
+      "theory": [
+        "Equilíbrio translacional exige ΣFx=0 e ΣFy=0, podendo ocorrer em repouso ou movimento uniforme.",
+        "Para equilíbrio estático de um corpo rígido também é necessário torque resultante nulo. O torque depende da força e do braço perpendicular."
+      ],
+      "worked": [
+        "Uma luminária de peso 80 N suspensa por dois cabos verticais iguais recebe 40 N de cada cabo.",
+        "Em uma alavanca ideal, 20 N a 3 m equilibram 60 N a 1 m do lado oposto."
+      ],
+      "warnings": [
+        "Não conclua equilíbrio rotacional apenas pela soma nula de forças."
+      ],
+      "check": [
+        "Uma força horizontal de 35 N é equilibrada por outra de 35 N em sentido oposto."
+      ]
+    }
   }
 };
 function norm(s:string){return s.toLocaleLowerCase("pt-BR").normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim();}
