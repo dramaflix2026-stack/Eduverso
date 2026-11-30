@@ -5093,6 +5093,125 @@ const highSchoolEditorial:Record<string,Record<string,DeepChapter>>={
       "check": [
         "Classifique x−y=1 e 2x−2y=2: infinitas soluções."
       ]
+    },
+    "Método da substituição": {
+      "theory": [
+        "Isole uma incógnita em uma das equações e substitua sua expressão na outra.",
+        "Resolva a equação resultante e recupere a incógnita eliminada. Prefira isolar uma variável cujo coeficiente seja um ou menos um para evitar frações desnecessárias.",
+        "Confirme o par encontrado nas duas equações originais; identidades e contradições indicam casos sem solução única."
+      ],
+      "worked": [
+        "x+y=7, x=2y: 3y=7, logo y=7/3 e x=14/3.",
+        "x+y=8, x−y=2: y=8−x, então 2x=10, x=5 e y=3."
+      ],
+      "warnings": [
+        "Não substitua apenas parte de uma expressão sem usar parênteses."
+      ],
+      "check": [
+        "x=3y, x+y=12: x=9,y=3."
+      ]
+    },
+    "Equações com duas incógnitas": {
+      "theory": [
+        "Uma equação linear ax+by=c com pelo menos um coeficiente não nulo representa uma reta no plano.",
+        "Uma única equação geralmente admite infinitos pares ordenados; escolha uma variável livre e determine a outra.",
+        "Duas equações independentes podem determinar um único par, desde que suas retas se cruzem."
+      ],
+      "worked": [
+        "x+y=5 admite (2,3) e (0,5).",
+        "2x−y=4 implica y=2x−4; para x=3, y=2."
+      ],
+      "warnings": [
+        "Não suponha que uma equação com duas incógnitas tenha solução única."
+      ],
+      "check": [
+        "Em 3x+y=10, para x=2 temos y=4."
+      ]
+    },
+    "Interpretação gráfica": {
+      "theory": [
+        "Cada equação linear não degenerada em duas incógnitas corresponde a uma reta.",
+        "Retas concorrentes representam solução única; paralelas distintas representam sistema impossível; coincidentes representam infinitas soluções.",
+        "O ponto de interseção satisfaz simultaneamente as duas equações, podendo ser confirmado algebricamente."
+      ],
+      "worked": [
+        "y=x+1 e y=−x+5 cruzam em (2,3).",
+        "y=2x+1 e y=2x−4 são paralelas distintas."
+      ],
+      "warnings": [
+        "Não confunda interceptos individuais com solução do sistema."
+      ],
+      "check": [
+        "y=x e y=4−x: interseção (2,2)."
+      ]
+    },
+    "Determinante e solução única": {
+      "theory": [
+        "Para um sistema quadrado de ordem dois, o determinante dos coeficientes é ad−bc.",
+        "Se o determinante é não nulo, a matriz é invertível e o sistema possui solução única para qualquer vetor de constantes.",
+        "Se o determinante é zero, examine a compatibilidade por escalonamento; pode haver infinitas soluções ou nenhuma."
+      ],
+      "worked": [
+        "x+y=3, x−y=1: determinante −2, solução (2,1).",
+        "x+y=3, 2x+2y=6: determinante zero e infinitas soluções."
+      ],
+      "warnings": [
+        "Não conclua que determinante zero significa necessariamente sistema impossível."
+      ],
+      "check": [
+        "Coeficientes [[2,1],[1,3]]: determinante 5, solução única."
+      ]
+    },
+    "Regra de Cramer": {
+      "theory": [
+        "A regra de Cramer resolve sistemas quadrados com determinante principal não nulo.",
+        "Para cada incógnita, substitua a coluna correspondente pelo vetor de constantes e divida o determinante obtido pelo principal.",
+        "O método exige manter a ordem das colunas e não se aplica diretamente quando o determinante principal é zero."
+      ],
+      "worked": [
+        "x+y=5, x−y=1: D=−2,Dx=−6,Dy=−4; x=3,y=2.",
+        "2x+y=7,x+y=4: D=1,Dx=3,Dy=1; x=3,y=1."
+      ],
+      "warnings": [
+        "Não substitua linhas em vez de colunas."
+      ],
+      "check": [
+        "x+y=9,x−y=3: x=6,y=3."
+      ]
+    },
+    "Problemas de preços": {
+      "theory": [
+        "Defina incógnitas para os preços unitários e traduza cada compra em uma equação linear.",
+        "Use unidades monetárias consistentes e resolva o sistema por adição ou substituição.",
+        "Verifique se os valores são não negativos e se reproduzem os totais informados."
+      ],
+      "worked": [
+        "2x+y=11,x+y=7: x=4,y=3.",
+        "x+2y=13,2x+y=14: x=5,y=4."
+      ],
+      "warnings": [
+        "Não confunda quantidade comprada com preço unitário."
+      ],
+      "check": [
+        "2x+y=16,x+y=10: x=6,y=4."
+      ]
+    },
+    "Sistemas com três incógnitas": {
+      "theory": [
+        "Um sistema de três incógnitas pode ser resolvido por eliminação sucessiva de variáveis.",
+        "Operações elementares preservam o conjunto solução: trocar equações, multiplicar por constante não nula e adicionar múltiplos de outra equação.",
+        "Após obter forma escalonada, faça substituição regressiva e examine linhas contraditórias ou variáveis livres."
+      ],
+      "worked": [
+        "x+y+z=6,y+z=5,z=3: x=1,y=2,z=3.",
+        "x+y+z=9,x+y=5,x=2: y=3,z=4."
+      ],
+      "warnings": [
+        "Não descarte uma equação sem verificar se é redundante."
+      ],
+      "check": [
+        "x+y+z=12,y+z=9,z=4: x=3,y=5,z=4."
+      ]
     }
   },
   "Análise combinatória": {
@@ -5145,6 +5264,193 @@ const highSchoolEditorial:Record<string,Record<string,DeepChapter>>={
       ],
       "check": [
         "C(8,3)=8×7×6/6=56."
+      ]
+    },
+    "Arranjos e ordem": {
+      "theory": [
+        "Arranjos simples selecionam p elementos distintos entre n, considerando a ordem.",
+        "A fórmula A(n,p)=n!/(n−p)! decorre das escolhas sucessivas sem reposição.",
+        "Use arranjos quando trocar posições produz resultado diferente, como em classificações ou códigos sem repetição."
+      ],
+      "worked": [
+        "A(5,2)=5×4=20.",
+        "Escolher presidente e vice entre 6 pessoas: 6×5=30."
+      ],
+      "warnings": [
+        "Não divida por p! quando a ordem importa."
+      ],
+      "check": [
+        "A(7,3)=210."
+      ]
+    },
+    "Combinações simples": {
+      "theory": [
+        "Combinações simples selecionam p elementos distintos entre n sem considerar a ordem.",
+        "A fórmula C(n,p)=n!/[p!(n−p)!] elimina as p! ordenações de cada grupo.",
+        "A simetria C(n,p)=C(n,n−p) decorre da correspondência entre escolhidos e não escolhidos."
+      ],
+      "worked": [
+        "C(5,2)=10.",
+        "C(8,3)=56."
+      ],
+      "warnings": [
+        "Não conte diferentes ordenações do mesmo grupo como resultados distintos."
+      ],
+      "check": [
+        "C(6,2)=15."
+      ]
+    },
+    "Princípio fundamental da contagem": {
+      "theory": [
+        "Quando uma escolha ocorre em etapas sucessivas, multiplique o número de possibilidades de cada etapa se essas quantidades forem constantes.",
+        "Se o número de opções depende de escolhas anteriores, separe os casos ou use uma árvore para somar os produtos de cada ramo.",
+        "O princípio fundamenta as fórmulas de arranjos, permutações e combinações."
+      ],
+      "worked": [
+        "3 camisetas e 4 calças formam 12 conjuntos.",
+        "Código de dois algarismos com repetição permitida: 10×10=100."
+      ],
+      "warnings": [
+        "Não some opções de etapas que devem ocorrer juntas."
+      ],
+      "check": [
+        "4 entradas e 5 pratos principais: 20 pares."
+      ]
+    },
+    "Diagrama de árvore": {
+      "theory": [
+        "Um diagrama de árvore representa escolhas sucessivas por ramos.",
+        "Cada caminho completo corresponde a um resultado; a contagem de folhas fornece o total de resultados possíveis.",
+        "A árvore é especialmente útil quando restrições alteram o número de opções entre etapas."
+      ],
+      "worked": [
+        "Duas moedas: CC,CK,KC,KK, quatro resultados.",
+        "Escolher duas letras distintas de A,B,C: três ramos iniciais com dois finais, seis resultados."
+      ],
+      "warnings": [
+        "Não conte nós intermediários como resultados completos."
+      ],
+      "check": [
+        "Três moedas possuem oito resultados ordenados."
+      ]
+    },
+    "Fatorial": {
+      "theory": [
+        "Para inteiro positivo n, n! é o produto de todos os inteiros de 1 até n.",
+        "Define-se 0!=1, coerente com o produto vazio e com as fórmulas combinatórias.",
+        "A relação n!=n(n−1)! permite simplificar quocientes sem calcular produtos enormes."
+      ],
+      "worked": [
+        "5!=120.",
+        "8!/6!=8×7=56."
+      ],
+      "warnings": [
+        "Não confunda n! com n elevado a n."
+      ],
+      "check": [
+        "7!/5!=42."
+      ]
+    },
+    "Permutação com repetição": {
+      "theory": [
+        "Quando n objetos incluem grupos indistinguíveis de tamanhos n₁,n₂,…, o número de ordenações distintas é n!/(n₁!n₂!…).",
+        "O denominador elimina as trocas internas de objetos idênticos que não alteram o resultado.",
+        "Identifique todas as multiplicidades antes de aplicar a fórmula."
+      ],
+      "worked": [
+        "ARARA: 5!/(3!2!)=10.",
+        "BANANA: 6!/(3!2!)=60."
+      ],
+      "warnings": [
+        "Não divida por multiplicidades simples em vez de seus fatoriais."
+      ],
+      "check": [
+        "MAMA: 4!/(2!2!)=6."
+      ]
+    },
+    "Distinguindo arranjo e combinação": {
+      "theory": [
+        "A decisão entre arranjo e combinação depende de a ordem alterar ou não o resultado.",
+        "Cargos diferentes ou posições numeradas normalmente exigem arranjos; grupos sem funções distintas exigem combinações.",
+        "Para seleção sem reposição, A(n,p)=C(n,p)·p!, pois cada grupo possui p! ordenações."
+      ],
+      "worked": [
+        "Entre 5 pessoas, presidente e vice: 20 possibilidades.",
+        "Entre 5 pessoas, dupla sem cargos: 10 possibilidades."
+      ],
+      "warnings": [
+        "Não escolha a fórmula apenas pela palavra selecionar."
+      ],
+      "check": [
+        "Entre 7 pessoas, comissão de três: 35; três cargos distintos: 210."
+      ]
+    },
+    "Contagem com restrições": {
+      "theory": [
+        "Restrições podem ser tratadas fixando posições, separando casos disjuntos ou contando o complemento.",
+        "Quando objetos devem ficar juntos, trate-os como um bloco e multiplique pelas ordenações internas permitidas.",
+        "Quando casos se sobrepõem, evite dupla contagem por inclusão-exclusão."
+      ],
+      "worked": [
+        "Quatro pessoas distintas com A e B juntas: 3!×2!=12.",
+        "Números de três algarismos distintos: 9×9×8=648."
+      ],
+      "warnings": [
+        "Não some casos sobrepostos sem descontar interseções."
+      ],
+      "check": [
+        "Quatro pessoas com A e B separadas: 24−12=12."
+      ]
+    },
+    "Anagramas e aplicações": {
+      "theory": [
+        "Anagramas são ordenações das letras de uma palavra, considerando letras iguais indistinguíveis.",
+        "Conte o total de letras e suas multiplicidades para aplicar a permutação com repetição.",
+        "Restrições de início, fim ou proximidade podem ser resolvidas fixando letras ou formando blocos."
+      ],
+      "worked": [
+        "CASA: 4!/2!=12.",
+        "LIVRO começando por L: 4!=24."
+      ],
+      "warnings": [
+        "Não trate ocorrências da mesma letra como objetos diferentes."
+      ],
+      "check": [
+        "OVO possui 3!/2!=3 anagramas."
+      ]
+    },
+    "Permutação simples": {
+      "theory": [
+        "Uma permutação simples ordena todos os n elementos distintos, sem repetição. Existem n escolhas para a primeira posição, n−1 para a segunda e assim sucessivamente.",
+        "O produto dessas quantidades é n!, com 0!=1. A fórmula pressupõe elementos distinguíveis; se houver repetições indistinguíveis, é necessário dividir pelos fatoriais das multiplicidades.",
+        "Restrições de posição podem ser tratadas fixando elementos ou agrupando elementos que precisam ficar juntos, antes de contar as ordenações restantes."
+      ],
+      "worked": [
+        "Quatro livros distintos podem ser ordenados de 4!=24 formas.",
+        "Cinco pessoas em fila, com uma pessoa específica na primeira posição: 4!=24 formas."
+      ],
+      "warnings": [
+        "Não use n! quando apenas parte dos elementos é selecionada."
+      ],
+      "check": [
+        "Seis objetos distintos podem ser ordenados de 720 formas."
+      ]
+    },
+    "Arranjos simples": {
+      "theory": [
+        "Arranjos simples selecionam p elementos distintos entre n, considerando a ordem.",
+        "A fórmula A(n,p)=n!/(n−p)! decorre das escolhas sucessivas sem reposição.",
+        "Use arranjos quando trocar posições produz resultado diferente, como em classificações ou códigos sem repetição."
+      ],
+      "worked": [
+        "A(5,2)=5×4=20.",
+        "Escolher presidente e vice entre 6 pessoas: 6×5=30."
+      ],
+      "warnings": [
+        "Não divida por p! quando a ordem importa."
+      ],
+      "check": [
+        "A(7,3)=210."
       ]
     }
   },
