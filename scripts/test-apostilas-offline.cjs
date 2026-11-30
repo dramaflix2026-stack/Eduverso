@@ -19,6 +19,63 @@ const {downloadStudyPdf}=require("../app/lib/lesson-pdf.ts");
 function result(subject,topic,limit,format="teoria",options={}){
  return createOfflineBooklet({subject,topic,limit,format,lessons:[],...options});
 }
+// Exercise the real route with a mocked provider and authorization. No network calls or paid usage.
+async function validateSupplementRoute(){
+ const Module=require("node:module");
+ const load=Module._load,originalFetch=global.fetch;
+ const oldEnabled=process.env.EDUVERSO_AI_ENABLED,oldKey=process.env.EDUVERSO_AI_API_KEY;
+ let account=0, authorized=true, paid=true, origin=true, calls=[],responses=[];
+ const page=(heading,tag,n=72)=>({heading,paragraphs:Array.from({length:4},(_,i)=>Array.from({length:n},(_,j)=>tag+"_"+i+"_"+j).join(" "))});
+ const a=page("Porcentagem aplicada","a"),b=page("Geometria aplicada","b");
+ try{
+  process.env.EDUVERSO_AI_ENABLED="true";process.env.EDUVERSO_AI_API_KEY="mock-not-a-real-key";
+  Module._load=function(request,parent,isMain){
+   if(request==="next/server")return {NextResponse:{json:(data,options)=>Response.json(data,options)}};
+   if(request==="../../../lib/eduverso-auth")return {
+    authenticate:async()=>authorized?{user:{id:"apostila-regression-"+account,email:"fixture@example.invalid"}}:null,
+    getPaidPlan:async()=>paid?"active":null,sameOrigin:()=>origin,
+    authResponse:(_req,data,status)=>Response.json(data,{status})
+   };
+   return load.call(this,request,parent,isMain);
+  };
+  const {POST}=require("../app/api/apostilas/gerar/route.ts");
+  Module._load=load;
+  global.fetch=async(url,init)=>{
+   assert.equal(url,"https://api.openai.com/v1/chat/completions");
+   calls.push(JSON.parse(init.body));
+   assert.ok(responses.length,"Unexpected extra provider request");
+   const pages=responses.shift();
+   return Response.json({choices:[{message:{content:JSON.stringify({pages,activities:[]})}}]});
+  };
+  const run=(chapters=["Porcentagem aplicada","Geometria aplicada"])=>POST(new Request("https://fixture.invalid/api/apostilas/gerar",{method:"POST",body:JSON.stringify({mode:"supplement",subject:"Matemática",topic:"Revisão",pageCount:chapters.length,chapters})}));
+  account++;responses=[[a,page(b.heading,"short",50)],[b]];
+  let res=await run();
+  assert.equal(res.status,200);assert.deepEqual((await res.json()).pages,[a,b]);
+  assert.equal(calls.length,2);
+  assert.ok(calls[1].messages[1].content.includes(JSON.stringify([b.heading])));
+  assert.ok(!calls[1].messages[1].content.includes(JSON.stringify([a.heading,b.heading])));
+  assert.equal(responses.length,0);
+  account++;calls=[];responses=[[a,page(b.heading,"short",50)],[page(b.heading,"short-again",50)]];
+  res=await run();assert.equal(res.status,502);assert.equal(calls.length,2);
+  assert.equal((await res.json()).pages,undefined);
+  account++;calls=[];responses=[[a,{...a,heading:b.heading}],[b]];
+  res=await run();assert.equal(res.status,200);assert.deepEqual((await res.json()).pages,[a,b]);assert.equal(calls.length,2);
+  account++;calls=[];responses=[[b,a]];
+  res=await run();assert.equal(res.status,200);assert.deepEqual((await res.json()).pages,[a,b]);assert.equal(calls.length,1);
+  account++;calls=[];responses=[];res=await run([a.heading,a.heading]);assert.equal(res.status,400);assert.equal(calls.length,0);
+  account++;authorized=false;res=await run();assert.equal(res.status,401);authorized=true;
+  origin=false;res=await run();assert.equal(res.status,403);origin=true;
+  account++;calls=[];responses=Array.from({length:4},()=>[a,b]);
+  for(let i=0;i<4;i++)assert.equal((await run()).status,200);
+  assert.equal((await run()).status,429);assert.equal(calls.length,4);
+  console.log("API apostilas: 8 cenários de regressão com provedor simulado passaram");
+ }finally{
+  Module._load=load;global.fetch=originalFetch;
+  if(oldEnabled===undefined)delete process.env.EDUVERSO_AI_ENABLED;else process.env.EDUVERSO_AI_ENABLED=oldEnabled;
+  if(oldKey===undefined)delete process.env.EDUVERSO_AI_API_KEY;else process.env.EDUVERSO_AI_API_KEY=oldKey;
+ }
+}
+
 async function validatePdf(){
  // Browser download stub: captures the exact pdf-lib output without opening a browser.
  let generated=null;
@@ -331,6 +388,7 @@ async function main(){
  assert.equal(merged.document.sections.filter(s=>s.kind==="question").length,2);
  assert.equal(merged.document.sections.filter(s=>s.kind==="answer").length,2);
  assert.ok(merged.document.sections.findIndex(s=>s.kind==="answer")>merged.document.sections.map(s=>s.kind).lastIndexOf("question"));
+ await validateSupplementRoute();
  await validatePdf();
  await validateMechanicsPdf();
  console.log("TODOS OS TESTES DE APOSTILAS OFFLINE PASSARAM");
