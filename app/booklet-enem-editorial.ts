@@ -688,10 +688,13 @@ export const enemEditorial: Record<string, Record<string, DeepChapter>> = {
   "Educação física": {
     "Práticas corporais e cultura": {
       "theory": [
-        "Práticas corporais incluem jogos, esportes, danças, lutas e ginásticas, constituídas historicamente por regras, valores e identidades. Interpretá-las requer observar contexto, participação e significados sociais."
+        "Práticas corporais incluem jogos, esportes, danças, lutas e ginásticas, constituídas historicamente por regras, valores e identidades. Interpretá-las requer observar contexto, participação e significados sociais.",
+        "As práticas corporais não possuem significados determinados exclusivamente pelo movimento realizado. Um jogo pode ser recreativo, competitivo, ritual ou educativo, dependendo das regras, dos participantes e da situação. As modalidades esportivas institucionalizadas possuem regulamentos e organizações, enquanto jogos populares frequentemente admitem adaptações negociadas pelos próprios participantes. Danças e lutas também podem expressar histórias, identidades e relações sociais.",
+        "Uma análise crítica considera quem consegue participar, quais conhecimentos são valorizados e quais barreiras podem existir. Regras, espaços, equipamentos e estratégias pedagógicas podem ser adaptados para ampliar a participação, respeitando as características da prática e a autonomia dos participantes. Preservar a memória cultural não exige congelar uma tradição: manifestações corporais podem ser transmitidas e transformadas pelas comunidades que as vivenciam."
       ],
       "worked": [
-        "Uma dança comunitária pode preservar memórias e vínculos sociais, além de envolver coordenação motora e ritmo."
+        "Uma dança comunitária pode preservar memórias e vínculos sociais, além de envolver coordenação motora e ritmo.",
+        "Considere uma escola que organiza uma atividade de dança com estudantes que possuem diferentes experiências corporais. Se o objetivo for compreender a diversidade cultural, a avaliação não deve se limitar à precisão técnica dos movimentos. A turma pode pesquisar o contexto da manifestação, discutir seus significados, experimentar sequências acessíveis e refletir sobre as formas de participação. Caso algum estudante encontre barreiras para executar uma sequência, podem ser propostas adaptações de movimento, ritmo ou organização espacial. A atividade articula conhecimento histórico, expressão corporal e convivência. Em uma questão interpretativa, a alternativa mais adequada será aquela que reconhece essas dimensões, em vez de reduzir a dança a gasto energético ou rendimento competitivo."
       ],
       "warnings": [
         "Não reduza educação física à competição, desempenho ou gasto calórico."
@@ -702,10 +705,13 @@ export const enemEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Atividade física e saúde": {
       "theory": [
-        "Atividade física compreende movimentos corporais com gasto energético acima do repouso; exercício é uma forma planejada e estruturada de atividade. Saúde também depende de condições sociais, ambientais e psicológicas."
+        "Atividade física compreende movimentos corporais com gasto energético acima do repouso; exercício é uma forma planejada e estruturada de atividade. Saúde também depende de condições sociais, ambientais e psicológicas.",
+        "A atividade física pode ocorrer no lazer, no deslocamento, no trabalho ou nas tarefas domésticas. O exercício físico corresponde a uma prática planejada e estruturada, normalmente orientada para desenvolver ou manter componentes da aptidão física. Esses conceitos se distinguem do comportamento sedentário, que envolve atividades realizadas em vigília com baixo gasto energético em posição sentada, reclinada ou deitada. Uma pessoa pode praticar exercício regularmente e ainda acumular longos períodos sedentários.",
+        "Os efeitos das práticas corporais sobre a saúde dependem de fatores como regularidade, intensidade, recuperação e condições individuais. A saúde não se reduz à ausência de doença nem ao desempenho esportivo. Segurança dos espaços públicos, acessibilidade, jornada de trabalho, condições ambientais e oportunidades de lazer podem facilitar ou restringir a participação. Uma política de promoção da saúde precisa considerar essas condições coletivas."
       ],
       "worked": [
-        "Caminhar para o trabalho é atividade física; uma sessão planejada de caminhada com duração e objetivo definidos pode constituir exercício."
+        "Caminhar para o trabalho é atividade física; uma sessão planejada de caminhada com duração e objetivo definidos pode constituir exercício.",
+        "Imagine dois bairros com populações semelhantes. Um possui calçadas acessíveis, iluminação adequada e áreas públicas de lazer; o outro apresenta poucas opções seguras de deslocamento a pé. Mesmo que os moradores tenham interesse semelhante em realizar atividade física, as oportunidades disponíveis podem diferir. Uma intervenção coletiva pode melhorar as condições de circulação e oferecer práticas orientadas em espaços comunitários. Em uma questão de ENEM, esse exemplo favorece a interpretação de que escolhas individuais são influenciadas pelo ambiente social. Não permite concluir que todos os moradores de determinado bairro possuam os mesmos hábitos ou condições de saúde. Também não substitui avaliação individual quando existe necessidade de orientação clínica."
       ],
       "warnings": [
         "Não atribua saúde exclusivamente a esforço individual: acesso, ambiente e condições de vida interferem."
@@ -718,10 +724,13 @@ export const enemEditorial: Record<string, Record<string, DeepChapter>> = {
   "Filosofia": {
     "Ética e moral": {
       "theory": [
-        "Moral reúne valores, normas e práticas de grupos; ética investiga criticamente seus fundamentos e critérios de avaliação. Diferentes teorias podem enfatizar consequências, deveres ou virtudes."
+        "Moral reúne valores, normas e práticas de grupos; ética investiga criticamente seus fundamentos e critérios de avaliação. Diferentes teorias podem enfatizar consequências, deveres ou virtudes.",
+        "A moral compreende normas, costumes e valores que orientam comportamentos em determinados grupos e contextos históricos. A ética examina criticamente esses princípios, investigando suas justificativas e possíveis conflitos. Uma prática socialmente aceita pode ser submetida à reflexão ética, pois aceitação coletiva não equivale automaticamente à legitimidade. Também é possível questionar normas contraditórias e investigar quais responsabilidades decorrem delas.",
+        "Perspectivas consequencialistas enfatizam efeitos das ações; abordagens deontológicas destacam deveres e princípios; a ética das virtudes examina disposições de caráter e formas de agir. Essas tradições possuem variações internas e não devem ser reduzidas a uma única fórmula. Diante de um dilema, identifique os envolvidos, os valores em conflito e os critérios utilizados para justificar a decisão. Distinga a descrição do que acontece da avaliação do que deveria acontecer."
       ],
       "worked": [
-        "Uma regra aceita por uma comunidade pode ser questionada eticamente se discriminar pessoas ou contrariar princípios de justiça."
+        "Uma regra aceita por uma comunidade pode ser questionada eticamente se discriminar pessoas ou contrariar princípios de justiça.",
+        "Considere uma comunidade escolar que pretende divulgar publicamente os resultados individuais dos estudantes para estimular o desempenho. Uma análise baseada nas consequências pode examinar possíveis benefícios e riscos de constrangimento. Uma reflexão centrada em deveres pode questionar se a privacidade e a dignidade dos estudantes estão sendo respeitadas. Uma abordagem das virtudes pode discutir quais atitudes de responsabilidade e cuidado devem orientar a comunidade. A comparação não exige que todas as perspectivas produzam respostas idênticas. Ela mostra que um julgamento moral precisa apresentar razões, considerar as pessoas afetadas e examinar alternativas. Uma questão que solicita reflexão ética não deve ser respondida apenas com a afirmação de que uma regra é tradicional."
       ],
       "warnings": [
         "A existência de um costume não demonstra que ele seja moralmente justificável."
@@ -732,10 +741,13 @@ export const enemEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Conhecimento e argumentação": {
       "theory": [
-        "Argumentos utilizam premissas para sustentar conclusões. Validade dedutiva diz respeito à relação lógica; solidez exige também premissas verdadeiras. Raciocínios indutivos oferecem apoio provável, não garantia."
+        "Argumentos utilizam premissas para sustentar conclusões. Validade dedutiva diz respeito à relação lógica; solidez exige também premissas verdadeiras. Raciocínios indutivos oferecem apoio provável, não garantia.",
+        "Uma proposição é um enunciado que pode ser avaliado quanto à verdade ou falsidade. Em um argumento, uma ou mais proposições desempenham a função de premissas e oferecem razões para aceitar uma conclusão. A validade dedutiva depende da estrutura da inferência: um argumento válido não admite premissas todas verdadeiras e conclusão falsa ao mesmo tempo. A solidez exige validade e premissas verdadeiras.",
+        "Argumentos indutivos e outras inferências não dedutivas podem apoiar conclusões com diferentes graus de força, sem garantir sua verdade. Uma generalização baseada em observações precisa considerar tamanho e representatividade da amostra. Identificar uma falácia envolve examinar uma falha de raciocínio, não simplesmente discordar da conclusão. Avalie separadamente o conteúdo das premissas e a ligação lógica entre elas."
       ],
       "worked": [
-        "Todos os mamíferos são vertebrados; baleias são mamíferos; portanto, baleias são vertebradas. A conclusão decorre das premissas."
+        "Todos os mamíferos são vertebrados; baleias são mamíferos; portanto, baleias são vertebradas. A conclusão decorre das premissas.",
+        "Compare dois argumentos. Primeiro: todos os quadrados possuem quatro lados; esta figura é um quadrado; portanto, possui quatro lados. A conclusão decorre das premissas pela estrutura dedutiva. Segundo: todos os quadrados possuem quatro lados; esta figura possui quatro lados; portanto, é um quadrado. Nesse caso, a conclusão não decorre necessariamente das premissas, pois a figura poderia ser um retângulo que não seja quadrado ou outro quadrilátero. O segundo raciocínio exemplifica a afirmação indevida do consequente em uma estrutura condicional. Mesmo que a figura observada seja realmente um quadrado, isso não corrige a invalidade da inferência. Para interpretar um texto filosófico, reconstrua suas razões e verifique quais conclusões elas permitem sustentar."
       ],
       "warnings": [
         "Uma conclusão verdadeira não torna automaticamente válido qualquer argumento que a sustente."
@@ -748,10 +760,13 @@ export const enemEditorial: Record<string, Record<string, DeepChapter>> = {
   "Sociologia": {
     "Cultura e sociedade": {
       "theory": [
-        "Cultura reúne símbolos, valores, conhecimentos, práticas e significados aprendidos nas relações sociais. Socialização transmite e transforma esses repertórios; diferenças culturais precisam ser interpretadas em contexto."
+        "Cultura reúne símbolos, valores, conhecimentos, práticas e significados aprendidos nas relações sociais. Socialização transmite e transforma esses repertórios; diferenças culturais precisam ser interpretadas em contexto.",
+        "A socialização é o processo pelo qual indivíduos aprendem e reelaboram repertórios culturais durante a vida. Família, escola, grupos de convivência, instituições religiosas e meios de comunicação podem atuar nesse processo de maneiras distintas. Valores e normas influenciam expectativas e comportamentos, mas os indivíduos não são simples receptores passivos: também negociam, questionam e transformam práticas culturais.",
+        "O etnocentrismo ocorre quando os padrões do próprio grupo são tratados como referência exclusiva para avaliar outros modos de vida. O relativismo cultural, como procedimento analítico, procura compreender práticas em seu contexto histórico e social. Isso não impede a discussão ética de violações de direitos. A cultura é dinâmica, apresenta diversidade interna e se transforma por contatos, conflitos, migrações e mudanças nas condições de vida."
       ],
       "worked": [
-        "Formas de saudação variam entre sociedades e situações, revelando convenções aprendidas, não comportamentos biologicamente fixos."
+        "Formas de saudação variam entre sociedades e situações, revelando convenções aprendidas, não comportamentos biologicamente fixos.",
+        "Imagine uma pesquisa sobre hábitos alimentares em famílias de origens diferentes. Uma interpretação etnocêntrica classificaria os hábitos de um grupo como inferiores simplesmente porque não correspondem ao costume do observador. Uma abordagem sociológica investigaria como disponibilidade de alimentos, tradições, memórias familiares e relações de convivência influenciam as práticas. Também observaria que integrantes de uma mesma família podem adotar escolhas diferentes ao longo do tempo. Ao interpretar os resultados, evite atribuir comportamentos complexos a características naturais de um grupo. O estudo da cultura permite compreender como significados são construídos socialmente e como práticas compartilhadas podem contribuir para identidades, sem eliminar a diversidade de experiências individuais."
       ],
       "warnings": [
         "Evite etnocentrismo: julgar práticas alheias exclusivamente pelos padrões do próprio grupo."
@@ -762,10 +777,13 @@ export const enemEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Desigualdade social": {
       "theory": [
-        "Desigualdade social consiste em diferenças estruturadas de acesso a recursos, oportunidades, reconhecimento e poder. Indicadores econômicos, educacionais e territoriais ajudam a analisar mecanismos de reprodução."
+        "Desigualdade social consiste em diferenças estruturadas de acesso a recursos, oportunidades, reconhecimento e poder. Indicadores econômicos, educacionais e territoriais ajudam a analisar mecanismos de reprodução.",
+        "A estratificação social descreve a organização da sociedade em posições que apresentam acesso desigual a recursos, prestígio e poder. Desigualdades podem envolver renda, patrimônio, trabalho, escolaridade, território e reconhecimento social. Essas dimensões interagem, mas não são equivalentes: pessoas com rendimentos semelhantes podem enfrentar condições distintas de mobilidade, acesso a serviços e participação política.",
+        "A mobilidade social diz respeito a mudanças de posição na estrutura social. A existência de trajetórias individuais de ascensão não demonstra, por si só, que todos possuem as mesmas oportunidades. Para analisar desigualdades, observe mecanismos institucionais, condições históricas e distribuição de recursos. Indicadores precisam ser interpretados com atenção à população, ao período e à definição empregada, evitando conclusões causais baseadas apenas em diferenças observadas."
       ],
       "worked": [
-        "Dois estudantes podem enfrentar oportunidades distintas por disponibilidade de transporte, internet e tempo de estudo, mesmo com dedicação semelhante."
+        "Dois estudantes podem enfrentar oportunidades distintas por disponibilidade de transporte, internet e tempo de estudo, mesmo com dedicação semelhante.",
+        "Considere duas comunidades hipotéticas com 100 estudantes cada. Na primeira, 80 possuem acesso doméstico estável à internet; na segunda, 45 possuem esse recurso. As proporções são 80% e 45%, com diferença de 35 pontos percentuais. Essa informação evidencia uma disparidade na condição medida, mas não prova que ela seja a única causa de diferenças educacionais. Uma análise sociológica pode investigar infraestrutura local, custos de conexão, condições habitacionais e políticas de acesso. Também deve reconhecer outras oportunidades de aprendizagem existentes em cada território. O objetivo é explicar como condições coletivas podem produzir possibilidades desiguais, sem atribuir automaticamente os resultados de cada estudante à sua dedicação individual."
       ],
       "warnings": [
         "Não confunda diferença individual com desigualdade estrutural nem reduza toda desigualdade à renda."
@@ -778,10 +796,13 @@ export const enemEditorial: Record<string, Record<string, DeepChapter>> = {
   "Artes": {
     "Linguagens artísticas": {
       "theory": [
-        "Artes mobilizam recursos próprios de cada linguagem, como cor e composição nas artes visuais, ritmo e timbre na música, movimento na dança e ação dramática no teatro. Interpretação combina análise formal e contexto."
+        "Artes mobilizam recursos próprios de cada linguagem, como cor e composição nas artes visuais, ritmo e timbre na música, movimento na dança e ação dramática no teatro. Interpretação combina análise formal e contexto.",
+        "Cada linguagem artística mobiliza materiais, técnicas e convenções que participam da produção de sentido. Nas artes visuais, enquadramento, escala, textura e relações cromáticas podem organizar a percepção. Na música, ritmo, melodia, intensidade, timbre e silêncio estruturam a experiência sonora. No teatro e na dança, gestos, deslocamentos, relações espaciais e temporalidade podem produzir significados em diálogo com outros recursos.",
+        "A análise formal descreve como a obra está organizada; a análise contextual investiga condições de produção, circulação e recepção. Essas abordagens podem se complementar. Uma cor ou um gesto não possui necessariamente o mesmo significado em todas as obras e culturas. Interpretações fundamentadas devem apresentar evidências perceptíveis e considerar informações pertinentes ao contexto, distinguindo descrição, interpretação e julgamento pessoal."
       ],
       "worked": [
-        "Uma pintura com forte contraste de luz pode dirigir a atenção a uma figura; seu significado depende do conjunto e da situação histórica."
+        "Uma pintura com forte contraste de luz pode dirigir a atenção a uma figura; seu significado depende do conjunto e da situação histórica.",
+        "Imagine um cartaz artístico fictício que apresenta figuras humanas pequenas diante de construções muito maiores, utilizando contraste entre tons escuros e uma área central iluminada. Uma descrição identifica proporções, cores e distribuição das formas. Uma interpretação possível é que a escala das construções sugira desigualdade entre indivíduos e estruturas urbanas; a área iluminada pode direcionar o olhar para determinada figura ou ação. Entretanto, essa hipótese precisa ser confrontada com o contexto e os demais elementos da obra. Se o cartaz integrar uma campanha sobre mobilidade, a composição poderá adquirir uma função crítica específica. Em uma questão de interpretação artística, procure a alternativa que relaciona recursos expressivos a sentidos sustentados pelo material apresentado, e não uma associação simbólica arbitrária."
       ],
       "warnings": [
         "Não confunda interpretação fundamentada com preferência pessoal isolada."
@@ -792,10 +813,13 @@ export const enemEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Arte e identidade": {
       "theory": [
-        "Produções artísticas podem construir, preservar e questionar identidades individuais e coletivas. Memória, circulação, autoria e relações de poder influenciam como manifestações são reconhecidas."
+        "Produções artísticas podem construir, preservar e questionar identidades individuais e coletivas. Memória, circulação, autoria e relações de poder influenciam como manifestações são reconhecidas.",
+        "A arte participa da elaboração de memórias e identidades por meio de imagens, sons, narrativas, performances e objetos. Essas produções podem registrar experiências coletivas, estabelecer pertencimentos ou questionar representações dominantes. A identidade cultural não constitui um conjunto fixo de características: é construída e reelaborada em relações históricas, sociais e políticas.",
+        "Processos de circulação artística podem ampliar o reconhecimento de uma manifestação, mas também transformar suas formas e significados. Museus, escolas, festivais, meios digitais e mercados culturais possuem diferentes critérios de seleção e visibilidade. A análise deve considerar a participação dos grupos produtores, suas formas de transmissão e os contextos em que as obras são apresentadas. Valorizar uma tradição não exige pressupor que todos os integrantes de uma comunidade a pratiquem da mesma maneira."
       ],
       "worked": [
-        "Uma manifestação musical regional pode expressar experiências comunitárias e sofrer transformações ao circular em novos contextos."
+        "Uma manifestação musical regional pode expressar experiências comunitárias e sofrer transformações ao circular em novos contextos.",
+        "Considere um grupo comunitário que registra narrativas e canções transmitidas entre gerações e organiza apresentações públicas com a participação dos moradores. A iniciativa pode favorecer a preservação de memórias, a continuidade de práticas e o diálogo entre diferentes faixas etárias. Ao adaptar a apresentação para novos espaços, o grupo pode modificar instrumentos, formatos ou estratégias de comunicação. Essas mudanças não significam necessariamente perda de identidade; podem expressar processos de negociação e continuidade cultural. Uma análise também deve perguntar quem decide como as práticas serão apresentadas e quem recebe reconhecimento por sua produção. Em questões do ENEM, observe se a manifestação artística está relacionada à memória, à representação social, à resistência ou à construção de pertencimento."
       ],
       "warnings": [
         "Não trate identidade cultural como essência imutável ou manifestação homogênea."
@@ -808,10 +832,13 @@ export const enemEditorial: Record<string, Record<string, DeepChapter>> = {
   "Espanhol": {
     "Leitura e contexto": {
       "theory": [
-        "Leitura em espanhol exige identificar tema, gênero, propósito e relações entre ideias. Similaridade com português ajuda em muitos casos, mas falsos amigos devem ser verificados por contexto."
+        "Leitura em espanhol exige identificar tema, gênero, propósito e relações entre ideias. Similaridade com português ajuda em muitos casos, mas falsos amigos devem ser verificados por contexto.",
+        "Uma estratégia de leitura em espanhol começa pela identificação do gênero, do público e da finalidade comunicativa. Uma notícia tende a informar; um anúncio pode persuadir; uma campanha pública pode solicitar mudança de comportamento. Títulos, imagens, subtítulos e repetições lexicais ajudam a estabelecer hipóteses. A interpretação não exige traduzir cada palavra, mas reconhecer os elementos indispensáveis à resposta solicitada.",
+        "Palavras semelhantes ao português podem facilitar a leitura, mas a equivalência precisa ser confirmada pelo contexto. Em espanhol, oficina pode significar escritório; apellido significa sobrenome; largo frequentemente significa comprido ou longo, enquanto ancho significa largo em largura. A presença de negação, quantificadores e conectivos também pode alterar a interpretação. Quando uma palavra desconhecida aparece, examine sua função sintática e as relações com as frases próximas antes de escolher uma tradução."
       ],
       "worked": [
-        "La mujer está embarazada y espera un bebé: o contexto confirma grávida, não envergonhada. Éxito significa sucesso."
+        "La mujer está embarazada y espera un bebé: o contexto confirma grávida, não envergonhada. Éxito significa sucesso.",
+        "Leia este texto original: La biblioteca del barrio ofrece talleres gratuitos para jóvenes. Sin embargo, muchos estudiantes no pueden asistir porque las actividades terminan después de la salida del último autobús. Por eso, el centro está estudiando nuevos horarios. O gênero é um breve informe sobre um serviço comunitário. O tema não é simplesmente a existência de oficinas, mas uma barreira de acesso relacionada ao horário de transporte. Sin embargo introduz contraste entre oferta e possibilidade de participação; porque explica a dificuldade; por eso estabelece uma consequência. A expressão está estudiando indica que o centro avalia novos horários, não que a mudança já ocorreu. Uma alternativa que afirme a implementação definitiva da solução extrapola as informações disponíveis."
       ],
       "warnings": [
         "Não traduza automaticamente toda palavra semelhante ao português."
@@ -822,10 +849,13 @@ export const enemEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Conectivos e sentido": {
       "theory": [
-        "Conectivos espanhóis estabelecem relações discursivas: pero e sin embargo indicam contraste; porque introduz causa; por lo tanto indica consequência ou conclusão."
+        "Conectivos espanhóis estabelecem relações discursivas: pero e sin embargo indicam contraste; porque introduz causa; por lo tanto indica consequência ou conclusão.",
+        "Os conectivos orientam a progressão do texto e permitem reconhecer como diferentes proposições se relacionam. Además e asimismo normalmente acrescentam informações; pero e sin embargo estabelecem oposição; aunque introduz concessão; porque apresenta uma causa ou justificativa; por eso e por lo tanto podem introduzir consequência ou conclusão. O valor de certas expressões depende da construção completa, e não de uma equivalência isolada.",
+        "Na leitura, localize os segmentos ligados pelo conectivo e pergunte qual relação explica sua combinação. Uma concessão reconhece uma condição que poderia produzir determinada expectativa, mas que não impede a ideia principal. Uma causa explica por que algo ocorre, enquanto uma consequência apresenta o efeito ou a inferência. Expressões semelhantes na forma podem desempenhar funções diferentes: porque introduz justificativa, por qué aparece em perguntas diretas ou indiretas, e el porqué pode funcionar como substantivo."
       ],
       "worked": [
-        "Quería salir, pero llovía. No salí porque llovía. Llovía; por lo tanto, me quedé en casa."
+        "Quería salir, pero llovía. No salí porque llovía. Llovía; por lo tanto, me quedé en casa.",
+        "Considere o texto original: Aunque el transporte público llega al centro, algunas personas necesitan caminar largas distancias hasta la parada. Además, los horarios son limitados durante la noche. Por lo tanto, ampliar la cobertura podría facilitar el acceso a los servicios. Aunque estabelece uma concessão: o transporte chega ao centro, mas isso não elimina a dificuldade. Además acrescenta uma segunda limitação. Por lo tanto encaminha uma conclusão relacionada às barreiras descritas. A forma podría indica possibilidade, não certeza de resultado. Uma questão que pergunta a função do último conectivo deve ser respondida com base nessa relação argumentativa, e não apenas pela tradução literal das palavras."
       ],
       "warnings": [
         "Não confunda pero (mas) com perro (cachorro)."
