@@ -10059,6 +10059,178 @@ const portugueseEditorial:Record<string,Record<string,DeepChapter>>={
         "Corrija 'Nunca disseram-me a verdade; explique-me o motivo'. Resposta: Nunca me disseram a verdade; explique-me o motivo."
       ]
     }
+  },
+  "Semântica": {
+    "Significado e contexto": {
+      "theory": [
+        "O significado de uma palavra depende de suas possibilidades lexicais e da situação em que é empregada. O contexto verbal e a situação comunicativa ajudam a selecionar a interpretação pertinente.",
+        "Elementos como o gênero textual, os interlocutores e o assunto fornecem pistas para interpretar expressões que isoladamente admitem diferentes leituras.",
+        "A análise semântica deve distinguir o significado convencional das inferências produzidas em determinado contexto. Uma interpretação precisa ser sustentada por evidências textuais."
+      ],
+      "worked": [
+        "A raiz da planta absorve água: sentido botânico.",
+        "A raiz do problema é financeira: origem ou causa."
+      ],
+      "warnings": [
+        "Não escolha automaticamente a primeira definição do dicionário."
+      ],
+      "check": [
+        "Interprete 'A rede caiu' em uma aula online. Resposta: houve interrupção da conexão, conforme o contexto."
+      ]
+    },
+    "Denotação e conotação": {
+      "theory": [
+        "Denotação corresponde ao emprego de uma expressão em seu sentido referencial convencional. Conotação envolve associações expressivas, culturais ou figuradas ativadas pelo contexto.",
+        "Um mesmo termo pode apresentar usos denotativos e conotativos. A escolha contribui para produzir efeitos como valorização, crítica ou intensidade.",
+        "Textos científicos tendem a privilegiar precisão referencial, enquanto textos literários e publicitários frequentemente exploram associações. Essa distinção não é absoluta."
+      ],
+      "worked": [
+        "A pedra caiu no chão: sentido literal.",
+        "Ele tem um coração de pedra: expressão figurada de insensibilidade."
+      ],
+      "warnings": [
+        "Não suponha que toda expressão conotativa seja necessariamente poética."
+      ],
+      "check": [
+        "Classifique 'A notícia foi um balde de água fria'. Resposta: conotação, indicando frustração."
+      ]
+    },
+    "Sinonímia contextual": {
+      "theory": [
+        "Sinonímia é a relação de proximidade de significado entre expressões. A equivalência costuma ser parcial e dependente do contexto.",
+        "Palavras próximas podem diferir em intensidade, registro, avaliação ou combinações habituais. Substituir uma palavra exige verificar essas propriedades.",
+        "A sinonímia contextual contribui para a coesão lexical, mas a substituição não deve modificar informações essenciais nem introduzir ambiguidades."
+      ],
+      "worked": [
+        "Iniciar e começar são próximos em iniciar uma reunião.",
+        "Casa e residência podem designar o mesmo imóvel, mas diferem em registro."
+      ],
+      "warnings": [
+        "Não trate todos os sinônimos de dicionário como intercambiáveis."
+      ],
+      "check": [
+        "Substitua 'O prazo terminou' sem mudar o sentido central. Resposta possível: O prazo acabou."
+      ]
+    },
+    "Antonímia": {
+      "theory": [
+        "Antonímia estabelece oposição semântica entre expressões. A oposição pode ser gradual, complementar ou relacional.",
+        "Pares graduais, como quente e frio, admitem estados intermediários. Pares complementares, em contextos específicos, dividem possibilidades; pares relacionais descrevem perspectivas inversas de uma relação.",
+        "A oposição depende da acepção ativada. Uma palavra polissêmica pode apresentar antônimos diferentes em construções distintas."
+      ],
+      "worked": [
+        "Alto e baixo: oposição gradual de altura.",
+        "Comprar e vender: perspectivas inversas de uma transação."
+      ],
+      "warnings": [
+        "Não confunda ausência de uma propriedade com seu extremo oposto."
+      ],
+      "check": [
+        "Qual é o antônimo contextual de leve em 'uma mala leve'? Resposta: pesada."
+      ]
+    },
+    "Polissemia": {
+      "theory": [
+        "Polissemia é a existência de sentidos relacionados associados a uma mesma unidade lexical. Esses sentidos podem surgir por extensão metafórica ou metonímica.",
+        "O contexto seleciona a acepção pertinente. A relação entre sentidos permite distinguir muitos casos de polissemia de casos de homonímia.",
+        "A fronteira entre polissemia e homonímia pode depender de critérios históricos e lexicográficos. Em atividades escolares, examine a conexão semântica entre as acepções."
+      ],
+      "worked": [
+        "Cabeça do corpo e cabeça da equipe: extensão para liderança.",
+        "Braço humano e braço de uma cadeira: semelhança funcional ou formal."
+      ],
+      "warnings": [
+        "Não classifique toda coincidência gráfica como polissemia."
+      ],
+      "check": [
+        "Explique 'pé da mesa' e 'pé humano'. Resposta: sentidos relacionados pela ideia de apoio, exemplo de polissemia."
+      ]
+    },
+    "Homonímia": {
+      "theory": [
+        "Homonímia ocorre quando unidades lexicais distintas apresentam coincidência de forma escrita, sonora ou ambas, sem relação semântica relevante na análise adotada.",
+        "Homófonos compartilham pronúncia; homógrafos compartilham grafia. Homônimos perfeitos compartilham grafia e pronúncia.",
+        "O contexto e a classe gramatical auxiliam na identificação da unidade lexical. A origem histórica pode esclarecer casos cuja classificação não é evidente."
+      ],
+      "worked": [
+        "Sessão e seção: homófonos na pronúncia brasileira usual.",
+        "Manga da camisa e manga fruta: homônimos de mesma grafia e pronúncia."
+      ],
+      "warnings": [
+        "Não confunda homonímia com mera semelhança entre palavras."
+      ],
+      "check": [
+        "Classifique cela e sela na pronúncia usual. Resposta: homófonos com grafias distintas."
+      ]
+    },
+    "Paronímia": {
+      "theory": [
+        "Parônimos são palavras semelhantes na forma gráfica ou sonora, mas com significados distintos. A proximidade formal pode provocar trocas indevidas.",
+        "A revisão deve considerar a acepção exigida pelo contexto e as combinações lexicais habituais. Consultar um dicionário é útil quando a distinção não é familiar.",
+        "Em textos técnicos e administrativos, confundir parônimos pode alterar instruções ou informações relevantes. Aprenda cada termo associado a exemplos de uso."
+      ],
+      "worked": [
+        "Ratificar significa confirmar; retificar significa corrigir.",
+        "Descrição apresenta características; discrição indica reserva ou prudência."
+      ],
+      "warnings": [
+        "Não escolha uma palavra apenas pela semelhança sonora."
+      ],
+      "check": [
+        "Complete 'Foi necessário ___ o erro no cadastro'. Resposta: retificar."
+      ]
+    },
+    "Ambiguidade lexical e sintática": {
+      "theory": [
+        "Ambiguidade lexical ocorre quando uma palavra admite mais de uma interpretação pertinente. Ambiguidade sintática decorre de diferentes possibilidades de organização dos constituintes.",
+        "A ambiguidade pode ser intencional em humor e literatura ou indesejada em instruções e textos informativos. O contexto pode eliminar uma das leituras.",
+        "Para revisar, formule as interpretações possíveis e altere o vocabulário ou a ordem dos constituintes de modo a explicitar o sentido pretendido."
+      ],
+      "worked": [
+        "O banco estava fechado: instituição ou assento, conforme contexto.",
+        "Vi o rapaz com o binóculo: o instrumento pode pertencer ao observador ou ao rapaz."
+      ],
+      "warnings": [
+        "Não confunda ambiguidade com qualquer informação incompleta."
+      ],
+      "check": [
+        "Reescreva 'Vi o rapaz com o binóculo' indicando o instrumento do observador. Resposta: Usando o binóculo, vi o rapaz."
+      ]
+    },
+    "Pressupostos e implícitos": {
+      "theory": [
+        "Pressupostos são informações apresentadas como já admitidas por determinadas construções linguísticas. Verbos de mudança de estado e expressões iterativas podem ativá-los.",
+        "Implicaturas são inferências que dependem do contexto e de expectativas comunicativas, sem necessariamente constituírem conteúdo explicitamente afirmado.",
+        "A negação pode ajudar a identificar pressupostos que permanecem mesmo quando a afirmação principal é negada. Inferências contextuais, por sua vez, podem ser canceláveis."
+      ],
+      "worked": [
+        "Ela voltou a estudar: pressupõe que estudava antes.",
+        "Está frio aqui, dito perto de uma janela aberta, pode sugerir um pedido para fechá-la."
+      ],
+      "warnings": [
+        "Não apresente uma inferência contextual como fato explicitamente declarado."
+      ],
+      "check": [
+        "Identifique o pressuposto de 'Pedro parou de fumar'. Resposta: Pedro fumava anteriormente."
+      ]
+    },
+    "Revisão de relações de sentido": {
+      "theory": [
+        "A revisão semântica integra significado contextual, relações lexicais, linguagem figurada e informações implícitas. Comece pela leitura integral do enunciado.",
+        "Compare interpretações possíveis com as pistas linguísticas disponíveis. Distinga oposição, proximidade de sentido, coincidência formal e extensão semântica.",
+        "Em questões de interpretação, justifique a resposta com elementos do texto. Evite atribuir ao autor intenções que não possam ser sustentadas pela passagem analisada."
+      ],
+      "worked": [
+        "A empresa cresceu: expansão econômica, não necessariamente aumento físico.",
+        "Ela ainda trabalha aqui: ainda sugere continuidade de uma situação anterior."
+      ],
+      "warnings": [
+        "Não confunda interpretação plausível com conclusão obrigatória."
+      ],
+      "check": [
+        "Analise 'O diretor ratificou a decisão'. Resposta: confirmou a decisão; retificar significaria corrigi-la."
+      ]
+    }
   }
 };
 function norm(s:string){return s.toLocaleLowerCase("pt-BR").normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim();}
