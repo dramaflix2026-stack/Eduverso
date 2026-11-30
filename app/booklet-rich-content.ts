@@ -15714,6 +15714,1008 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
         "Prevenir geração de resíduos é diferente de tratar resíduos após sua formação."
       ]
     }
+  },
+  "Átomos": {
+    "Prótons, nêutrons e elétrons": {
+      "theory": [
+        "O núcleo contém prótons positivos e nêutrons eletricamente neutros; elétrons negativos ocupam estados quânticos externos ao núcleo. A massa do átomo concentra-se predominantemente no núcleo."
+      ],
+      "worked": [
+        "Para ²³Na neutro (Z=11), há 11 prótons, 12 nêutrons e 11 elétrons; Na⁺ possui 10 elétrons."
+      ],
+      "warnings": [
+        "Não confunda carga líquida do átomo com carga nuclear."
+      ],
+      "check": [
+        "Um átomo neutro de Z=8 possui oito elétrons."
+      ]
+    },
+    "Número atômico": {
+      "theory": [
+        "Z é a quantidade de prótons e define o elemento. Em processos químicos usuais Z permanece constante, inclusive durante ionização."
+      ],
+      "worked": [
+        "Um núcleo com 13 prótons identifica alumínio; Al³⁺ possui 10 elétrons."
+      ],
+      "warnings": [
+        "Z não representa o número de elétrons de um íon."
+      ],
+      "check": [
+        "O elemento de Z=6 é carbono."
+      ]
+    },
+    "Número de massa": {
+      "theory": [
+        "A soma de prótons e nêutrons define o número de massa A; N=A−Z. A é inteiro para um nuclídeo específico."
+      ],
+      "worked": [
+        "Para ⁵⁶Fe, Z=26, então N=56−26=30."
+      ],
+      "warnings": [
+        "Massa atômica média e número de massa não são a mesma grandeza."
+      ],
+      "check": [
+        "A=27 e Z=13 implicam 14 nêutrons."
+      ]
+    },
+    "Íons e isótopos": {
+      "theory": [
+        "Íons diferem em quantidade de elétrons em relação ao átomo neutro; isótopos de um elemento diferem em nêutrons. Essas classificações são independentes."
+      ],
+      "worked": [
+        "³⁵Cl⁻ e ³⁷Cl⁻ têm 17 prótons e 18 elétrons, mas respectivamente 18 e 20 nêutrons."
+      ],
+      "warnings": [
+        "Alterar nêutrons não determina por si só carga elétrica."
+      ],
+      "check": [
+        "Isótopos compartilham Z, mas podem ter A diferentes."
+      ]
+    },
+    "Modelos atômicos": {
+      "theory": [
+        "Dalton descreveu unidades discretas da matéria; Thomson introduziu elétrons; Rutherford identificou núcleo; Bohr propôs níveis discretos. A mecânica quântica descreve estados eletrônicos por funções de onda."
+      ],
+      "worked": [
+        "Espectros de linhas do hidrogênio sustentam a quantização, algo não explicado pelo modelo nuclear clássico isoladamente."
+      ],
+      "warnings": [
+        "Um modelo científico possui domínio de validade, não é fotografia literal do átomo."
+      ],
+      "check": [
+        "O modelo de Rutherford introduziu núcleo concentrado."
+      ]
+    },
+    "Experimento de Rutherford": {
+      "theory": [
+        "Espalhamento de partículas alfa em lâminas metálicas revelou raros desvios grandes, evidência de carga positiva concentrada em região muito pequena."
+      ],
+      "worked": [
+        "A maioria atravessava a lâmina com pouco desvio; o resultado contrariava a distribuição difusa de carga positiva do modelo de Thomson."
+      ],
+      "warnings": [
+        "Não conclua que a eletrosfera é completamente vazia de matéria."
+      ],
+      "check": [
+        "A massa atômica concentra-se principalmente no núcleo."
+      ]
+    },
+    "Isótopos": {
+      "theory": [
+        "Isótopos apresentam o mesmo número de prótons e diferentes números de nêutrons. Propriedades químicas costumam ser semelhantes, embora efeitos isotópicos possam existir."
+      ],
+      "worked": [
+        "¹H, ²H e ³H têm um próton; possuem respectivamente zero, um e dois nêutrons."
+      ],
+      "warnings": [
+        "Nem todo isótopo é instável."
+      ],
+      "check": [
+        "¹²C e ¹⁴C pertencem ao mesmo elemento."
+      ]
+    },
+    "Íons": {
+      "theory": [
+        "A carga de espécie monoatômica em unidades de e é Z−nₑ; perda de elétrons gera cátion e ganho gera ânion."
+      ],
+      "worked": [
+        "S²⁻ tem Z=16 e 18 elétrons; Mg²⁺ tem Z=12 e 10 elétrons."
+      ],
+      "warnings": [
+        "Não modifique o número de prótons ao calcular ionização química."
+      ],
+      "check": [
+        "O íon K⁺ tem 18 elétrons."
+      ]
+    },
+    "Cátions e ânions": {
+      "theory": [
+        "Cátions possuem carga positiva e ânions negativa. Íons monoatômicos e poliatômicos podem compor substâncias iônicas eletricamente neutras."
+      ],
+      "worked": [
+        "Ca²⁺ e Cl⁻ combinam-se na razão 1:2 para resultar em CaCl₂ neutro."
+      ],
+      "warnings": [
+        "O índice da fórmula decorre do balanço de cargas, não de uma regra fixa de trocar números sem simplificar."
+      ],
+      "check": [
+        "Al³⁺ e O²⁻ formam Al₂O₃."
+      ]
+    },
+    "Eletrosfera e níveis": {
+      "theory": [
+        "Estados eletrônicos organizam-se em níveis e subníveis de energia. O número quântico principal n caracteriza camadas; orbitais descrevem estados e distribuições de probabilidade."
+      ],
+      "worked": [
+        "No Na neutro, 1s²2s²2p⁶3s¹, os elétrons ocupam três níveis principais."
+      ],
+      "warnings": [
+        "Camadas não são trajetórias circulares rígidas no modelo quântico."
+      ],
+      "check": [
+        "O nível n=2 admite até oito elétrons."
+      ]
+    },
+    "Configuração eletrônica": {
+      "theory": [
+        "A configuração do estado fundamental segue minimização de energia, exclusão de Pauli e regra de Hund; existem exceções à sequência simplificada de preenchimento."
+      ],
+      "worked": [
+        "Cl (Z=17): 1s²2s²2p⁶3s²3p⁵. Cl⁻ ganha um elétron e adquire configuração do argônio."
+      ],
+      "warnings": [
+        "Em cátions de transição, retire elétrons considerando a energia dos orbitais após ionização, não apenas a ordem de preenchimento."
+      ],
+      "check": [
+        "Ca neutro termina em 4s²."
+      ]
+    },
+    "Elétrons de valência": {
+      "theory": [
+        "Elétrons de valência participam das interações químicas. Para elementos representativos, os elétrons da camada mais externa ajudam a prever ligações e reatividade."
+      ],
+      "worked": [
+        "O enxofre neutro termina em 3s²3p⁴, com seis elétrons de valência; pode formar S²⁻ em compostos iônicos apropriados."
+      ],
+      "warnings": [
+        "Metais de transição podem envolver subníveis d em sua química."
+      ],
+      "check": [
+        "O carbono possui quatro elétrons de valência."
+      ]
+    },
+    "Orbitais": {
+      "theory": [
+        "Orbitais atômicos são funções de onda de um elétron em modelos quânticos. O quadrado do módulo associa-se à densidade de probabilidade; cada orbital espacial admite até dois elétrons."
+      ],
+      "worked": [
+        "O subnível p contém três orbitais espaciais e comporta no máximo seis elétrons."
+      ],
+      "warnings": [
+        "Orbital não é órbita nem caminho clássico."
+      ],
+      "check": [
+        "O subnível d contém cinco orbitais."
+      ]
+    },
+    "Princípio de Pauli": {
+      "theory": [
+        "Dois elétrons de um átomo não podem compartilhar os quatro números quânticos. Em um orbital espacial, dois elétrons devem ter projeções de spin opostas."
+      ],
+      "worked": [
+        "No orbital 1s do hélio, dois elétrons ocupam o mesmo estado espacial com spins opostos."
+      ],
+      "warnings": [
+        "A regra de Hund orienta ocupação de orbitais degenerados; não é sinônimo da exclusão de Pauli."
+      ],
+      "check": [
+        "Um orbital espacial pode conter no máximo dois elétrons."
+      ]
+    },
+    "Transições eletrônicas": {
+      "theory": [
+        "Transições entre estados discretos podem envolver absorção ou emissão de radiação com energia hν=|ΔE|, respeitando as regras de seleção pertinentes."
+      ],
+      "worked": [
+        "Uma transição que libera 3,0 eV emite fóton com λ≈1240/3,0=413 nm."
+      ],
+      "warnings": [
+        "Emissão reduz a energia do sistema; absorção a aumenta."
+      ],
+      "check": [
+        "Uma transição de maior energia corresponde a maior frequência."
+      ]
+    },
+    "Massa atômica média": {
+      "theory": [
+        "A massa atômica de uma amostra natural é média ponderada pelas frações isotópicas; use as massas isotópicas quando fornecidas."
+      ],
+      "worked": [
+        "Para massas aproximadas 10 e 11 u com abundâncias de 20% e 80%, a média é 10×0,2+11×0,8=10,8 u."
+      ],
+      "warnings": [
+        "Abundâncias percentuais precisam ser divididas por 100."
+      ],
+      "check": [
+        "A média ponderada fica entre as massas dos isótopos considerados."
+      ]
+    },
+    "Radioatividade": {
+      "theory": [
+        "Radioatividade envolve transformações espontâneas de núcleos instáveis. Em uma população de nuclídeos, N=N₀(1/2)^(t/T½) descreve o decaimento esperado."
+      ],
+      "worked": [
+        "Após três meias-vidas, uma amostra contém em média 1/8 da quantidade inicial de núcleos radioativos."
+      ],
+      "warnings": [
+        "Radioatividade não é uma reação química comum nem depende apenas da eletrosfera."
+      ],
+      "check": [
+        "Após duas meias-vidas, resta em média 25%."
+      ]
+    }
+  },
+  "Tabela periódica": {
+    "Períodos e grupos": {
+      "theory": [
+        "A tabela periódica organiza elementos por Z crescente. Períodos são linhas; grupos são colunas numeradas de 1 a 18 e reúnem padrões eletrônicos relacionados."
+      ],
+      "worked": [
+        "Na e K estão no grupo 1, mas nos períodos 3 e 4; ambos apresentam configuração externa ns¹."
+      ],
+      "warnings": [
+        "Grupos não são linhas horizontais."
+      ],
+      "check": [
+        "Cl pertence ao período 3 e grupo 17."
+      ]
+    },
+    "Metais e ametais": {
+      "theory": [
+        "Metais geralmente apresentam boa condução elétrica, maleabilidade e ligação metálica; ametais têm comportamento diverso, muitas vezes formando ligações covalentes."
+      ],
+      "worked": [
+        "Cobre conduz por portadores móveis; enxofre sólido molecular é tipicamente mau condutor."
+      ],
+      "warnings": [
+        "Essas propriedades são tendências com exceções, como grafite condutor."
+      ],
+      "check": [
+        "O ferro é metal; o oxigênio é ametal."
+      ]
+    },
+    "Famílias químicas": {
+      "theory": [
+        "Famílias representam grupos com tendências químicas semelhantes, relacionadas à configuração de valência. Alcalinos, halogênios e gases nobres são exemplos."
+      ],
+      "worked": [
+        "Na e K tendem a formar cátions +1; F e Cl frequentemente formam ânions −1."
+      ],
+      "warnings": [
+        "O hidrogênio pertence ao grupo 1, mas não é metal alcalino."
+      ],
+      "check": [
+        "Grupo 17 é a família dos halogênios."
+      ]
+    },
+    "Gases nobres": {
+      "theory": [
+        "Elementos do grupo 18 possuem camadas de valência fechadas no estado fundamental: He 1s²; demais, ns²np⁶. Isso contribui para sua baixa reatividade usual."
+      ],
+      "worked": [
+        "O xenônio pode formar compostos como XeF₂, demonstrando que a inércia não é absoluta."
+      ],
+      "warnings": [
+        "Não afirme que gases nobres jamais formam ligações."
+      ],
+      "check": [
+        "O argônio pertence ao grupo 18."
+      ]
+    },
+    "Organização por número atômico": {
+      "theory": [
+        "A tabela moderna é ordenada por número de prótons, não pela massa atômica. A repetição de padrões eletrônicos produz periodicidade."
+      ],
+      "worked": [
+        "Ar tem Z=18 e K tem Z=19, embora a massa atômica média de Ar seja maior que a de K."
+      ],
+      "warnings": [
+        "Massa atômica não é o critério de ordenação moderno."
+      ],
+      "check": [
+        "O elemento após carbono (Z=6) é nitrogênio (Z=7)."
+      ]
+    },
+    "Períodos": {
+      "theory": [
+        "Os sete períodos correspondem a sequências de preenchimento eletrônico relacionadas aos níveis principais. Para elementos representativos, o maior n ocupado indica o período."
+      ],
+      "worked": [
+        "Mg: [Ne]3s²; maior n=3, portanto período 3."
+      ],
+      "warnings": [
+        "Em metais de transição, subníveis internos d ou f também são preenchidos durante um período."
+      ],
+      "check": [
+        "Br pertence ao período 4."
+      ]
+    },
+    "Grupos": {
+      "theory": [
+        "Os 18 grupos organizam tendências de valência e reatividade. Nos grupos representativos, padrões ns e np auxiliam a previsão de propriedades."
+      ],
+      "worked": [
+        "O grupo 16 possui configuração externa típica ns²np⁴, com seis elétrons de valência."
+      ],
+      "warnings": [
+        "Não aplique a contagem simplificada de elétrons de valência a todos os metais de transição."
+      ],
+      "check": [
+        "O enxofre pertence ao grupo 16."
+      ]
+    },
+    "Metais alcalinos": {
+      "theory": [
+        "Metais alcalinos do grupo 1, exceto hidrogênio, apresentam um elétron de valência e formam frequentemente íons M⁺. A reatividade varia ao longo do grupo."
+      ],
+      "worked": [
+        "No NaCl, sódio contribui formalmente com Na⁺ e cloro com Cl⁻; o balanço de carga é 1:1."
+      ],
+      "warnings": [
+        "Reatividade elevada não autoriza experimentação doméstica com metais alcalinos."
+      ],
+      "check": [
+        "Li, Na e K são metais alcalinos."
+      ]
+    },
+    "Metais alcalino-terrosos": {
+      "theory": [
+        "Elementos do grupo 2 apresentam configuração externa ns² e formam frequentemente cátions +2. Seus compostos variam em solubilidade e basicidade."
+      ],
+      "worked": [
+        "Mg²⁺ e dois ânions Cl⁻ produzem fórmula MgCl₂; Ca²⁺ e O²⁻ produzem CaO."
+      ],
+      "warnings": [
+        "Nem todos os hidróxidos desse grupo têm a mesma solubilidade."
+      ],
+      "check": [
+        "Ca pertence ao grupo 2."
+      ]
+    },
+    "Halogênios": {
+      "theory": [
+        "Elementos do grupo 17 têm configuração externa ns²np⁵. Fluor, cloro, bromo e iodo formam substâncias simples diatômicas nas condições usuais."
+      ],
+      "worked": [
+        "NaBr contém Br⁻, formado formalmente pelo ganho de um elétron pelo bromo."
+      ],
+      "warnings": [
+        "Halogênio elementar e íon haleto têm propriedades distintas."
+      ],
+      "check": [
+        "O ânion cloreto tem carga −1."
+      ]
+    },
+    "Metais de transição": {
+      "theory": [
+        "Elementos de transição possuem átomos ou cátions com subníveis d incompletos, pela definição usual. Muitos apresentam estados de oxidação variados e complexos coloridos."
+      ],
+      "worked": [
+        "Fe pode ocorrer como Fe²⁺ e Fe³⁺, associados a diferentes compostos e processos redox."
+      ],
+      "warnings": [
+        "Nem todos os compostos de metais de transição são coloridos."
+      ],
+      "check": [
+        "Cu pode apresentar estados +1 e +2."
+      ]
+    },
+    "Metais e não metais": {
+      "theory": [
+        "A distinção relaciona estrutura eletrônica, comportamento de ligação e propriedades macroscópicas. Metais frequentemente formam cátions; não metais podem formar ânions ou ligações covalentes."
+      ],
+      "worked": [
+        "MgO é predominantemente iônico, enquanto CO₂ é molecular covalente."
+      ],
+      "warnings": [
+        "Não classifique ligações apenas pela posição dos elementos sem considerar o composto."
+      ],
+      "check": [
+        "O nitrogênio é não metal."
+      ]
+    },
+    "Semimetais": {
+      "theory": [
+        "Semimetais ou metaloides apresentam propriedades intermediárias em classificações escolares, que variam conforme a fonte. Silício e germânio são exemplos típicos."
+      ],
+      "worked": [
+        "A condutividade do silício pode ser ajustada por dopagem, propriedade importante em semicondutores."
+      ],
+      "warnings": [
+        "A classificação não é uma fronteira absoluta nem sinônimo de semimetal na física de bandas."
+      ],
+      "check": [
+        "Silício é amplamente utilizado em eletrônica."
+      ]
+    },
+    "Raio atômico": {
+      "theory": [
+        "Raio atômico é estimado por critérios como distâncias internucleares. Em geral cresce ao descer um grupo e diminui ao avançar em um período representativo devido à carga nuclear efetiva."
+      ],
+      "worked": [
+        "Na e Cl estão no período 3; Na costuma apresentar raio atômico maior que Cl em critérios comparáveis."
+      ],
+      "warnings": [
+        "Compare raios definidos pelo mesmo método; íons apresentam tendências próprias."
+      ],
+      "check": [
+        "K geralmente tem raio maior que Na."
+      ]
+    },
+    "Energia de ionização": {
+      "theory": [
+        "Primeira energia de ionização é a energia necessária para remover um elétron de átomo gasoso neutro. Em geral cresce ao longo de um período e diminui ao descer um grupo."
+      ],
+      "worked": [
+        "Na apresenta primeira ionização relativamente baixa; retirar segundo elétron de Na⁺ exige energia muito maior por atingir camada fechada."
+      ],
+      "warnings": [
+        "Há exceções à tendência, relacionadas a subníveis e emparelhamento."
+      ],
+      "check": [
+        "A segunda ionização de Na é muito maior que a primeira."
+      ]
+    },
+    "Eletronegatividade": {
+      "theory": [
+        "Eletronegatividade mede, em escalas convencionais, a tendência de um átomo em uma ligação atrair densidade eletrônica. Em geral aumenta à direita e para cima na tabela."
+      ],
+      "worked": [
+        "Na ligação H–Cl, Cl atrai mais densidade eletrônica, resultando em polaridade com Cl parcialmente negativo."
+      ],
+      "warnings": [
+        "Eletronegatividade não é energia de ionização nem carga formal."
+      ],
+      "check": [
+        "F é o elemento mais eletronegativo na escala de Pauling."
+      ]
+    },
+    "Afinidade eletrônica": {
+      "theory": [
+        "Afinidade eletrônica relaciona-se à mudança energética quando uma espécie gasosa recebe elétron. É necessário explicitar a convenção de sinal usada."
+      ],
+      "worked": [
+        "A adição de elétron a Cl gasoso libera energia; a variação de energia do processo é negativa, enquanto a afinidade pode ser tabulada como valor positivo liberado."
+      ],
+      "warnings": [
+        "A tendência periódica possui exceções; não confunda afinidade com eletronegatividade."
+      ],
+      "check": [
+        "Receber elétron não é energeticamente favorável para todo átomo."
+      ]
+    },
+    "Estados de oxidação": {
+      "theory": [
+        "Estados de oxidação são atribuições formais de elétrons em compostos. A posição na tabela ajuda a prever valores comuns, mas ambiente químico e estrutura importam."
+      ],
+      "worked": [
+        "Em Fe₂O₃, 2x+3(−2)=0, logo Fe=+3; em FeO, Fe=+2."
+      ],
+      "warnings": [
+        "O NOX não é necessariamente a carga física do átomo em uma ligação covalente."
+      ],
+      "check": [
+        "Em Na₂O, Na tem NOX +1."
+      ]
+    },
+    "Previsão de propriedades": {
+      "theory": [
+        "Combine posição periódica, configuração eletrônica e tipo de composto para prever raio, reatividade e ligações; tendências são pontos de partida, não leis sem exceções."
+      ],
+      "worked": [
+        "Um elemento representativo com configuração externa ns²np⁵ tende a formar haleto −1 em sais com metais eletropositivos."
+      ],
+      "warnings": [
+        "Não use uma única tendência para determinar todas as propriedades."
+      ],
+      "check": [
+        "Elementos do mesmo grupo frequentemente apresentam química semelhante."
+      ]
+    }
+  },
+  "Reações": {
+    "Reagentes e produtos": {
+      "theory": [
+        "Reagentes são espécies consumidas e produtos são espécies formadas na transformação representada. Uma equação química identifica fórmulas, coeficientes e, quando relevantes, estados físicos."
+      ],
+      "worked": [
+        "Em 2H₂+O₂→2H₂O, H₂ e O₂ são reagentes; H₂O é produto. A razão molar é 2:1:2."
+      ],
+      "warnings": [
+        "Catalisador não é necessariamente consumido na reação global."
+      ],
+      "check": [
+        "Em CaCO₃→CaO+CO₂, há dois produtos."
+      ]
+    },
+    "Conservação da massa": {
+      "theory": [
+        "Em reações químicas usuais, a massa total de um sistema fechado permanece constante dentro da precisão química, pois átomos se reorganizam. Em sistemas abertos, gases podem sair ou entrar."
+      ],
+      "worked": [
+        "Se 10 g de reagente produzem 6 g de sólido e 4 g de gás, a massa total permanece 10 g quando ambos são contabilizados."
+      ],
+      "warnings": [
+        "Perda de massa medida em recipiente aberto não demonstra violação da conservação."
+      ],
+      "check": [
+        "Inclua produtos gasosos no balanço de massa."
+      ]
+    },
+    "Balanceamento": {
+      "theory": [
+        "Balancear uma equação significa igualar a quantidade de átomos de cada elemento e a carga total, usando coeficientes estequiométricos."
+      ],
+      "worked": [
+        "Fe+O₂→Fe₂O₃ torna-se 4Fe+3O₂→2Fe₂O₃, com quatro Fe e seis O de cada lado."
+      ],
+      "warnings": [
+        "Não altere índices das fórmulas."
+      ],
+      "check": [
+        "N₂+3H₂→2NH₃ conserva dois N e seis H."
+      ]
+    },
+    "Tipos de reação": {
+      "theory": [
+        "Síntese, decomposição, deslocamento, dupla troca, combustão e redox são classificações úteis, que podem se sobrepor. O mecanismo não é determinado apenas pelo formato da equação."
+      ],
+      "worked": [
+        "CaCO₃→CaO+CO₂ é decomposição; CH₄+2O₂→CO₂+2H₂O é combustão e também redox."
+      ],
+      "warnings": [
+        "Uma reação pode pertencer a mais de uma categoria."
+      ],
+      "check": [
+        "2Mg+O₂→2MgO é síntese e redox."
+      ]
+    },
+    "Evidências de reação": {
+      "theory": [
+        "Mudanças de cor, formação de gás, precipitado ou variação térmica podem indicar reação, mas não são provas isoladas. Identificar novas espécies exige evidências apropriadas."
+      ],
+      "worked": [
+        "Mistura de soluções com Ag⁺ e Cl⁻ pode produzir AgCl(s), observado como precipitado; equação iônica: Ag⁺+Cl⁻→AgCl(s)."
+      ],
+      "warnings": [
+        "Ebulição produz bolhas sem necessariamente ocorrer reação química."
+      ],
+      "check": [
+        "Mudança de estado isolada é transformação física."
+      ]
+    },
+    "Balanceamento de equações": {
+      "theory": [
+        "Um método sistemático consiste em contar átomos, ajustar coeficientes dos elementos menos repetidos e revisar conservação de massa e carga."
+      ],
+      "worked": [
+        "C₂H₆+O₂→CO₂+H₂O: balanceando C e H, depois O, obtém-se 2C₂H₆+7O₂→4CO₂+6H₂O."
+      ],
+      "warnings": [
+        "Fracione coeficientes intermediários se necessário, mas não índices químicos."
+      ],
+      "check": [
+        "A equação final contém 4 C, 12 H e 14 O de cada lado."
+      ]
+    },
+    "Síntese química": {
+      "theory": [
+        "Síntese descreve formação de produtos a partir de precursores. No padrão escolar de combinação, dois ou mais reagentes formam um produto principal."
+      ],
+      "worked": [
+        "N₂+3H₂→2NH₃: 1 mol de N₂ e 3 mol de H₂ formam teoricamente 2 mol de NH₃."
+      ],
+      "warnings": [
+        "Uma equação balanceada não informa por si só condições de viabilidade ou rendimento."
+      ],
+      "check": [
+        "2Ca+O₂→2CaO é reação de combinação."
+      ]
+    },
+    "Decomposição": {
+      "theory": [
+        "Decomposição transforma uma espécie em duas ou mais espécies. Pode depender de energia, catalisadores ou condições químicas adequadas."
+      ],
+      "worked": [
+        "CaCO₃→CaO+CO₂: 1 mol de carbonato produz teoricamente 1 mol de cada produto."
+      ],
+      "warnings": [
+        "Decomposição não é necessariamente espontânea em temperatura ambiente."
+      ],
+      "check": [
+        "2H₂O₂→2H₂O+O₂ é decomposição."
+      ]
+    },
+    "Combustão": {
+      "theory": [
+        "Combustão é reação de oxidação que geralmente libera energia. Combustão completa de hidrocarbonetos com oxigênio produz CO₂ e H₂O; deficiência de oxigênio pode gerar CO e partículas."
+      ],
+      "worked": [
+        "C₃H₈+5O₂→3CO₂+4H₂O. Para 2 mol de propano, a proporção teórica de O₂ é 10 mol."
+      ],
+      "warnings": [
+        "CO é tóxico; não use a aparência de chama como garantia de combustão segura."
+      ],
+      "check": [
+        "A combustão completa de um hidrocarboneto conserva todos os átomos."
+      ]
+    },
+    "Oxidação e redução": {
+      "theory": [
+        "Oxidação aumenta o NOX; redução diminui o NOX. A transferência formal de elétrons permite balancear reações redox."
+      ],
+      "worked": [
+        "2Mg+O₂→2MgO: Mg passa de 0 a +2; O passa de 0 a −2. Dois Mg cedem formalmente quatro elétrons."
+      ],
+      "warnings": [
+        "Oxidação e redução ocorrem de forma acoplada."
+      ],
+      "check": [
+        "Cu²⁺+2e⁻→Cu é redução."
+      ]
+    },
+    "Agentes oxidante e redutor": {
+      "theory": [
+        "O agente oxidante recebe elétrons e é reduzido; o redutor cede elétrons e é oxidado. Identifique os agentes comparando NOX inicial e final."
+      ],
+      "worked": [
+        "Fe+Cu²⁺→Fe²⁺+Cu: Fe é redutor; Cu²⁺ é oxidante."
+      ],
+      "warnings": [
+        "Não nomeie o agente pelo processo que ele sofre: o oxidante promove a oxidação da outra espécie."
+      ],
+      "check": [
+        "Em Zn+2Ag⁺→Zn²⁺+2Ag, Zn é redutor."
+      ]
+    },
+    "Ácidos e bases": {
+      "theory": [
+        "Pelo conceito de Brønsted–Lowry, ácido doa próton e base aceita próton. Os pares conjugados diferem por um H⁺."
+      ],
+      "worked": [
+        "NH₃+H₂O⇌NH₄⁺+OH⁻: NH₃ aceita próton e atua como base; água atua como ácido nesse sentido."
+      ],
+      "warnings": [
+        "Água pode agir como ácido ou base conforme o parceiro."
+      ],
+      "check": [
+        "NH₄⁺ é o ácido conjugado de NH₃."
+      ]
+    },
+    "Neutralização": {
+      "theory": [
+        "Neutralização é uma reação ácido-base; para ácido forte e hidróxido forte, H₃O⁺+OH⁻→2H₂O. A quantidade necessária segue os coeficientes da reação."
+      ],
+      "worked": [
+        "H₂SO₄+2NaOH→Na₂SO₄+2H₂O: para neutralização estequiométrica completa de 0,1 mol de ácido, são necessários 0,2 mol de NaOH."
+      ],
+      "warnings": [
+        "A equivalência ácido-base não garante pH exatamente 7 em todos os sistemas."
+      ],
+      "check": [
+        "HCl e NaOH reagem na razão molar 1:1."
+      ]
+    },
+    "Precipitação": {
+      "theory": [
+        "Precipitação ocorre quando a formação de uma fase sólida é favorecida, por exemplo quando o produto de atividades iônicas supera Kps. A equação iônica líquida destaca as espécies participantes."
+      ],
+      "worked": [
+        "Ba²⁺+SO₄²⁻→BaSO₄(s); íons espectadores podem ser omitidos da equação iônica líquida."
+      ],
+      "warnings": [
+        "Nem toda mistura de sais produz precipitado."
+      ],
+      "check": [
+        "Ag⁺ e Cl⁻ podem formar AgCl pouco solúvel."
+      ]
+    },
+    "Mol e quantidade de matéria": {
+      "theory": [
+        "O mol é a unidade SI de quantidade de matéria e corresponde exatamente a 6,02214076×10²³ entidades especificadas. Os coeficientes químicos relacionam quantidades em mol."
+      ],
+      "worked": [
+        "Em 2H₂+O₂→2H₂O, 0,4 mol de H₂ reage com 0,2 mol de O₂ para formar 0,4 mol de água teoricamente."
+      ],
+      "warnings": [
+        "Não confunda mol de moléculas com mol de átomos constituintes."
+      ],
+      "check": [
+        "1 mol de CO₂ contém 2 mol de átomos de oxigênio."
+      ]
+    },
+    "Massa molar": {
+      "theory": [
+        "Massa molar permite converter massa em quantidade de matéria: n=m/M. Após a conversão, a proporção da equação balanceada determina massa teórica de produto."
+      ],
+      "worked": [
+        "Na reação CaCO₃→CaO+CO₂, 50 g de CaCO₃ (M≈100) correspondem a 0,5 mol, produzindo teoricamente 22 g de CO₂ (M≈44)."
+      ],
+      "warnings": [
+        "Coeficientes indicam proporções molares, não proporções diretas de massa."
+      ],
+      "check": [
+        "18 g de água correspondem aproximadamente a 1 mol."
+      ]
+    },
+    "Reagente limitante": {
+      "theory": [
+        "O menor quociente nᵢ/νᵢ entre reagentes determina a extensão máxima de uma reação completa ideal. Reagentes em excesso podem permanecer após a transformação."
+      ],
+      "worked": [
+        "N₂+3H₂→2NH₃: com 2 mol de N₂ e 3 mol de H₂, os quocientes são 2 e 1. H₂ limita, formando até 2 mol de NH₃ e restando 1 mol de N₂."
+      ],
+      "warnings": [
+        "Não escolha o limitante pela menor quantidade em mol sem normalizar os coeficientes."
+      ],
+      "check": [
+        "Para 1 mol de N₂ e 6 mol de H₂, N₂ é limitante."
+      ]
+    },
+    "Velocidade das reações": {
+      "theory": [
+        "A velocidade depende do mecanismo, das concentrações, temperatura e outras condições. A velocidade média normalizada considera o coeficiente estequiométrico da espécie observada."
+      ],
+      "worked": [
+        "Em A→2B, se [B] aumenta 0,6 mol/L em 30 s, a velocidade média de reação é 0,6/(2×30)=0,01 mol/(L·s)."
+      ],
+      "warnings": [
+        "Velocidade elevada não implica maior rendimento de equilíbrio."
+      ],
+      "check": [
+        "Catalisadores podem acelerar a aproximação ao equilíbrio."
+      ]
+    }
+  },
+  "Ligações": {
+    "Elétrons de valência": {
+      "theory": [
+        "Elétrons de valência são os que participam mais diretamente da formação de ligações. Para elementos representativos, a configuração externa auxilia a construção de estruturas de Lewis."
+      ],
+      "worked": [
+        "O oxigênio tem seis elétrons de valência; em H₂O forma duas ligações e apresenta dois pares não ligantes na estrutura de Lewis."
+      ],
+      "warnings": [
+        "Não trate todos os elétrons internos como igualmente disponíveis para ligações."
+      ],
+      "check": [
+        "N tem cinco elétrons de valência."
+      ]
+    },
+    "Ligação iônica": {
+      "theory": [
+        "Ligação iônica descreve a atração eletrostática em estruturas formadas por cátions e ânions. A estabilidade do sólido resulta da interação coletiva entre íons e outros fatores energéticos."
+      ],
+      "worked": [
+        "Mg²⁺ e O²⁻ formam MgO na proporção 1:1; no sólido, os íons integram uma rede cristalina."
+      ],
+      "warnings": [
+        "Um cristal iônico não é normalmente conjunto de moléculas isoladas MgO."
+      ],
+      "check": [
+        "NaCl sólido possui rede iônica."
+      ]
+    },
+    "Ligação covalente": {
+      "theory": [
+        "Ligações covalentes envolvem distribuição compartilhada de densidade eletrônica entre átomos. Podem apresentar polaridade, diferentes ordens de ligação e deslocalização."
+      ],
+      "worked": [
+        "Em H₂, dois átomos compartilham densidade eletrônica em uma ligação; em HCl, a distribuição é assimétrica."
+      ],
+      "warnings": [
+        "Compartilhamento não implica divisão exatamente igual da densidade eletrônica."
+      ],
+      "check": [
+        "Uma ligação O–H é polar."
+      ]
+    },
+    "Ligação metálica": {
+      "theory": [
+        "Nos metais, elétrons deslocalizados e estrutura de bandas contribuem para coesão, condução elétrica e propriedades mecânicas. A organização cristalina também é relevante."
+      ],
+      "worked": [
+        "Uma diferença de potencial em cobre estabelece campo elétrico que produz movimento médio dos portadores de carga."
+      ],
+      "warnings": [
+        "Não explique toda propriedade metálica apenas por um modelo literal de mar de elétrons."
+      ],
+      "check": [
+        "Maleabilidade típica relaciona-se à possibilidade de rearranjo estrutural sem perda imediata da coesão."
+      ]
+    },
+    "Por que átomos se ligam": {
+      "theory": [
+        "Uma ligação estável corresponde a configuração energeticamente favorável em relação aos fragmentos separados sob condições definidas. A atração e a repulsão determinam a distância de equilíbrio."
+      ],
+      "worked": [
+        "Ao aproximar dois H, existe uma distância em que a energia da molécula é menor que a dos átomos separados; compressão adicional eleva repulsões."
+      ],
+      "warnings": [
+        "Átomos não se ligam por intenção de completar camadas; estabilidade depende da energia do sistema."
+      ],
+      "check": [
+        "Romper ligação exige fornecimento de energia para a dissociação considerada."
+      ]
+    },
+    "Regra do octeto": {
+      "theory": [
+        "O octeto é regra heurística para muitas estruturas de elementos representativos. Há exceções: dueto do H, espécies deficientes em elétrons, radicais e estruturas hipervalentes."
+      ],
+      "worked": [
+        "CH₄ tem quatro ligações simples em torno do C, totalizando oito elétrons compartilhados na contagem de Lewis; H tem dois."
+      ],
+      "warnings": [
+        "Não force octeto em BF₃ ou NO sem considerar suas estruturas."
+      ],
+      "check": [
+        "O hidrogênio segue usualmente o dueto."
+      ]
+    },
+    "Estruturas de Lewis": {
+      "theory": [
+        "Estruturas de Lewis representam elétrons de valência, pares de ligação, pares não ligantes e cargas formais. Carga formal=V−N−B/2, com V de valência, N não ligantes e B elétrons ligantes."
+      ],
+      "worked": [
+        "CO₂ possui 16 elétrons de valência; O=C=O completa octetos, com dois pares não ligantes em cada oxigênio."
+      ],
+      "warnings": [
+        "Estrutura de Lewis não mostra diretamente geometria tridimensional nem toda deslocalização."
+      ],
+      "check": [
+        "No NH₃, o nitrogênio possui um par não ligante."
+      ]
+    },
+    "Ligações simples, duplas e triplas": {
+      "theory": [
+        "Ordens de ligação simples, dupla e tripla correspondem, em estruturas localizadas usuais, a uma, duas e três contribuições de pares ligantes. Duplas e triplas incluem ligações π além de σ."
+      ],
+      "worked": [
+        "Etano tem C–C simples, eteno C=C e etino C≡C; para esses exemplos o comprimento C–C geralmente diminui com a ordem."
+      ],
+      "warnings": [
+        "Não confunda ordem de ligação com número de vizinhos do átomo."
+      ],
+      "check": [
+        "Uma ligação tripla localizada contém uma σ e duas π."
+      ]
+    },
+    "Polaridade de ligação": {
+      "theory": [
+        "Uma ligação polar possui distribuição assimétrica de densidade eletrônica, frequentemente relacionada à diferença de eletronegatividade. O momento de dipolo expressa separação efetiva de cargas."
+      ],
+      "worked": [
+        "Em H–F, F atrai maior densidade eletrônica e apresenta carga parcial negativa; H apresenta carga parcial positiva."
+      ],
+      "warnings": [
+        "Cargas parciais não são necessariamente íons completos."
+      ],
+      "check": [
+        "A ligação Cl–Cl é apolar por simetria."
+      ]
+    },
+    "Geometria molecular": {
+      "theory": [
+        "O modelo VSEPR prevê geometria pela organização dos domínios eletrônicos em torno do átomo central. Pares não ligantes influenciam os ângulos e a geometria molecular."
+      ],
+      "worked": [
+        "CH₄ possui quatro domínios ligantes e forma tetraedro, com ângulos próximos de 109,5°. NH₃ tem geometria piramidal trigonal."
+      ],
+      "warnings": [
+        "Uma ligação múltipla conta como um domínio no modelo básico."
+      ],
+      "check": [
+        "CO₂ é linear, com ângulo O–C–O de 180°."
+      ]
+    },
+    "Polaridade molecular": {
+      "theory": [
+        "A polaridade da molécula depende da soma vetorial dos momentos de dipolo e da distribuição eletrônica. Ligações polares podem produzir molécula apolar se seus efeitos se cancelarem."
+      ],
+      "worked": [
+        "CO₂ possui ligações C=O polares, mas geometria linear simétrica leva ao cancelamento. H₂O possui geometria angular e momento resultante não nulo."
+      ],
+      "warnings": [
+        "Não determine polaridade molecular apenas pela presença de ligação polar."
+      ],
+      "check": [
+        "CH₄ ideal tetraédrico é apolar por simetria."
+      ]
+    },
+    "Forças de London": {
+      "theory": [
+        "Forças de dispersão de London surgem de correlações entre flutuações eletrônicas. Estão presentes em todas as espécies e tendem a crescer com polarizabilidade e contato efetivo."
+      ],
+      "worked": [
+        "I₂ apresenta nuvem eletrônica mais polarizável que F₂ e interações de dispersão geralmente mais intensas."
+      ],
+      "warnings": [
+        "Não restrinja London a moléculas apolares: também contribui em moléculas polares."
+      ],
+      "check": [
+        "Moléculas com maior polarizabilidade tendem a interações de dispersão mais fortes."
+      ]
+    },
+    "Dipolo-dipolo": {
+      "theory": [
+        "Interações dipolo-dipolo ocorrem entre distribuições permanentes de carga assimétricas; a energia depende de distância e orientação. Coexistem com dispersão."
+      ],
+      "worked": [
+        "Moléculas de propanona possuem grupo carbonila polar e podem interagir por alinhamento favorável de dipolos."
+      ],
+      "warnings": [
+        "Moléculas polares também apresentam forças de London."
+      ],
+      "check": [
+        "CO₂ ideal não apresenta dipolo molecular permanente."
+      ]
+    },
+    "Ligação de hidrogênio": {
+      "theory": [
+        "Ligação de hidrogênio é interação atrativa envolvendo H ligado a grupo doador e um sítio aceptor adequado. Exemplos comuns incluem O–H···O e N–H···O."
+      ],
+      "worked": [
+        "Água forma rede dinâmica dessas interações, contribuindo para seu ponto de ebulição elevado em comparação a hidretos semelhantes."
+      ],
+      "warnings": [
+        "Não confunda ligação de hidrogênio intermolecular com ligação covalente O–H intramolecular."
+      ],
+      "check": [
+        "Etanol possui grupo OH capaz de doar ligação de hidrogênio."
+      ]
+    },
+    "Solubilidade e polaridade": {
+      "theory": [
+        "A dissolução depende do balanço de energia livre, incluindo interações soluto-solvente e entropia. A regra semelhante dissolve semelhante é uma aproximação útil."
+      ],
+      "worked": [
+        "NaCl pode dissolver-se em água graças à solvatação dos íons e ao balanço entre energia de rede, hidratação e entropia; óleo apolar apresenta baixa miscibilidade com água."
+      ],
+      "warnings": [
+        "Nem todo composto polar é muito solúvel, nem todo sal se dissolve facilmente."
+      ],
+      "check": [
+        "A solubilidade deve ser analisada nas condições de temperatura e composição dadas."
+      ]
+    },
+    "Ponto de ebulição": {
+      "theory": [
+        "Ebulição ocorre quando a pressão de vapor do líquido iguala a pressão externa. A intensidade das interações intermoleculares, forma molecular e pressão afetam a temperatura de ebulição."
+      ],
+      "worked": [
+        "Etanol apresenta ponto de ebulição superior ao do dimetil éter a mesma pressão, embora ambos tenham fórmula C₂H₆O, em parte pela capacidade de formar ligações de hidrogênio entre moléculas de etanol."
+      ],
+      "warnings": [
+        "Não confunda romper interações intermoleculares com romper ligações covalentes durante ebulição."
+      ],
+      "check": [
+        "Reduzir a pressão externa tende a reduzir a temperatura de ebulição."
+      ]
+    },
+    "Materiais e propriedades": {
+      "theory": [
+        "Propriedades macroscópicas dependem de ligações, estrutura, defeitos e microestrutura. Sólidos iônicos, moleculares, metálicos e redes covalentes apresentam comportamentos característicos."
+      ],
+      "worked": [
+        "Diamante possui rede covalente tridimensional rígida; grafite apresenta camadas com elétrons deslocalizados e propriedades direcionais distintas."
+      ],
+      "warnings": [
+        "Composição química idêntica não garante mesmas propriedades: a estrutura importa."
+      ],
+      "check": [
+        "Grafite e diamante são formas alotrópicas do carbono."
+      ]
+    }
   }
 };
 function norm(s:string){return s.toLocaleLowerCase("pt-BR").normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim();}
