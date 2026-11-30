@@ -12561,6 +12561,168 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
         "Receber 800 J e realizar 200 J implica rendimento de 25% e rejeição de 600 J."
       ]
     }
+  },
+  "Ondulatória e Acústica": {
+    "Conceito de onda": {
+      "theory": [
+        "Uma onda é uma perturbação que se propaga, transportando energia e podendo transmitir informação. Em ondas mecânicas, elementos do meio oscilam localmente em torno do equilíbrio.",
+        "Ondas mecânicas exigem meio material; ondas eletromagnéticas podem propagar-se no vácuo. Uma onda periódica repete seu padrão espacial e temporal."
+      ],
+      "worked": [
+        "Uma pulsação em corda percorre 6 m em 2 s: sua velocidade média é 3 m/s, embora cada ponto da corda oscile localmente.",
+        "Uma onda sonora transfere energia do alto-falante ao ouvido por variações de pressão."
+      ],
+      "warnings": [
+        "Não confunda velocidade de propagação com velocidade de oscilação das partículas."
+      ],
+      "check": [
+        "A luz solar pode chegar à Terra pelo vácuo; o som não."
+      ]
+    },
+    "Ondas transversais e longitudinais": {
+      "theory": [
+        "Em ondas transversais, o deslocamento oscilatório é perpendicular à direção de propagação; em longitudinais, é paralelo.",
+        "No ar, o som consiste em compressões e rarefações longitudinais. Ondas superficiais na água podem combinar componentes de movimento."
+      ],
+      "worked": [
+        "Uma corda horizontal perturbada verticalmente apresenta onda transversal.",
+        "Uma mola comprimida e solta ao longo de seu eixo pode transmitir pulsos longitudinais."
+      ],
+      "warnings": [
+        "A classificação depende da direção da oscilação em relação à propagação, não da orientação absoluta."
+      ],
+      "check": [
+        "Uma onda que avança para a direita enquanto o meio oscila verticalmente é transversal."
+      ]
+    },
+    "Frequência e período": {
+      "theory": [
+        "O período T é o tempo de uma oscilação completa; a frequência f é o número de ciclos por segundo, f=1/T.",
+        "A frequência é medida em hertz (Hz), e o período em segundos. Para N ciclos em intervalo Δt, f=N/Δt."
+      ],
+      "worked": [
+        "Uma fonte completa 120 oscilações em 4 s: f=30 Hz e T≈0,0333 s.",
+        "Um período de 5 ms corresponde a f=1/0,005=200 Hz."
+      ],
+      "warnings": [
+        "Converta milissegundos em segundos antes de calcular a frequência."
+      ],
+      "check": [
+        "Uma fonte de 250 Hz tem período de 4 ms."
+      ]
+    },
+    "Velocidade da onda": {
+      "theory": [
+        "Para onda periódica, v=λf, onde λ é a distância entre pontos consecutivos em mesma fase.",
+        "Em meio não dispersivo, a velocidade depende das propriedades do meio. Em uma corda ideal, v=√(F/μ), com tensão F e densidade linear μ."
+      ],
+      "worked": [
+        "Som a 340 m/s com frequência de 680 Hz possui λ=0,5 m.",
+        "Uma corda sob tensão de 100 N com μ=0,01 kg/m apresenta velocidade de 100 m/s."
+      ],
+      "warnings": [
+        "Não suponha que aumentar a frequência necessariamente aumenta a velocidade no mesmo meio."
+      ],
+      "check": [
+        "Uma onda de 4 Hz e λ=3 m propaga-se a 12 m/s."
+      ]
+    },
+    "Amplitude e intensidade": {
+      "theory": [
+        "Amplitude é o afastamento máximo de uma grandeza oscilante em relação ao equilíbrio. Intensidade é potência média por unidade de área.",
+        "Em ondas harmônicas lineares sob condições equivalentes, a intensidade é proporcional ao quadrado da amplitude."
+      ],
+      "worked": [
+        "Dobrar a amplitude de uma onda mantendo as demais condições quadruplica sua intensidade.",
+        "Uma potência de 2 W distribuída uniformemente em 4 m² resulta em intensidade de 0,5 W/m²."
+      ],
+      "warnings": [
+        "Amplitude não determina por si só a frequência nem o comprimento de onda."
+      ],
+      "check": [
+        "Triplicar a amplitude multiplica a intensidade por nove nas condições indicadas."
+      ]
+    },
+    "Reflexão de ondas": {
+      "theory": [
+        "A reflexão ocorre quando parte da energia incidente retorna ao meio original. Em reflexão especular, o ângulo de reflexão iguala o de incidência, ambos medidos em relação à normal.",
+        "Em uma corda ideal, a reflexão em extremidade fixa inverte o pulso; em extremidade livre, não o inverte."
+      ],
+      "worked": [
+        "Um eco retorna após 0,4 s com velocidade sonora de 340 m/s: a parede está a 68 m.",
+        "Um raio incidente a 35° da normal reflete a 35° da normal."
+      ],
+      "warnings": [
+        "No cálculo do eco, o tempo inclui ida e volta."
+      ],
+      "check": [
+        "Um eco de 0,2 s corresponde a 34 m de distância se v=340 m/s."
+      ]
+    },
+    "Refração de ondas": {
+      "theory": [
+        "Ao atravessar uma interface estacionária, a frequência permanece constante, mas velocidade e comprimento de onda podem mudar.",
+        "Para ondas com velocidades v₁ e v₂, a refração oblíqua obedece à relação senθ₁/v₁=senθ₂/v₂ no modelo isotrópico usual."
+      ],
+      "worked": [
+        "Uma onda de 10 Hz passa de velocidade 4 para 2 m/s: λ muda de 0,4 para 0,2 m.",
+        "Na incidência normal, pode haver mudança de velocidade sem desvio angular."
+      ],
+      "warnings": [
+        "Não atribua mudança de frequência à simples passagem por interface estacionária."
+      ],
+      "check": [
+        "Se a velocidade cai à metade, o comprimento de onda também cai à metade."
+      ]
+    },
+    "Difração e interferência": {
+      "theory": [
+        "Difração é o espalhamento de ondas ao atravessar aberturas ou contornar obstáculos, especialmente quando suas dimensões são comparáveis ao comprimento de onda.",
+        "Na superposição linear, deslocamentos se somam. Para fontes coerentes em fase, diferenças de caminho mλ favorecem máximos e (m+1/2)λ favorecem mínimos."
+      ],
+      "worked": [
+        "Duas ondas em fase de amplitudes iguais a 2 cm podem produzir amplitude resultante de 4 cm.",
+        "Para λ=0,6 m, uma diferença de caminho de 0,3 m produz interferência destrutiva entre fontes em fase e amplitudes iguais."
+      ],
+      "warnings": [
+        "Interferência destrutiva local não significa destruição global de energia."
+      ],
+      "check": [
+        "Uma abertura muito menor que λ favorece espalhamento amplo."
+      ]
+    },
+    "Altura, timbre e intensidade sonora": {
+      "theory": [
+        "Altura distingue sons graves e agudos e se relaciona à frequência fundamental. Timbre depende do espectro e da evolução temporal do som.",
+        "Intensidade física é potência por área; nível sonoro β=10 log₁₀(I/I₀), com I₀=10⁻¹² W/m² no ar. A percepção de volume também depende da frequência e do ouvinte."
+      ],
+      "worked": [
+        "Um som de 880 Hz está uma oitava acima de 440 Hz.",
+        "Se I=10⁻⁶ W/m², o nível sonoro é 60 dB; multiplicar I por dez aumenta o nível em 10 dB."
+      ],
+      "warnings": [
+        "Não confunda altura musical com volume percebido."
+      ],
+      "check": [
+        "Dois instrumentos tocando a mesma nota podem ser distinguidos pelo timbre."
+      ]
+    },
+    "Efeito Doppler": {
+      "theory": [
+        "O efeito Doppler é a alteração da frequência percebida por movimento relativo entre fonte e observador. Para som em meio estacionário, a velocidade deve ser considerada em relação ao meio.",
+        "Em aproximação colinear, f'=f(v+vo)/(v−vs), com vo e vs positivos quando observador e fonte se movem um em direção ao outro; no afastamento, invertem-se os sinais correspondentes."
+      ],
+      "worked": [
+        "Fonte de 600 Hz aproxima-se a 20 m/s de observador parado, com v=340 m/s: f'=600×340/320=637,5 Hz.",
+        "Se a mesma fonte se afasta a 20 m/s, f'=600×340/360≈566,7 Hz."
+      ],
+      "warnings": [
+        "A fórmula acústica clássica não deve ser aplicada diretamente à luz nem a fontes supersônicas."
+      ],
+      "check": [
+        "Para fonte e observador parados em relação ao meio, a frequência percebida coincide com a emitida."
+      ]
+    }
   }
 };
 function norm(s:string){return s.toLocaleLowerCase("pt-BR").normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim();}
