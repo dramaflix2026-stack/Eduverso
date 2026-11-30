@@ -176,10 +176,13 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
   "Pronúncia e Fonética": {
     "TH sonoro": {
       "theory": [
-        "O fonema /ð/ é uma fricativa dental sonora, produzida com fluxo de ar entre língua e dentes e vibração das pregas vocais. Aparece frequentemente em palavras gramaticais."
+        "O fonema /ð/ é uma fricativa dental sonora, produzida com fluxo de ar entre língua e dentes e vibração das pregas vocais. Aparece frequentemente em palavras gramaticais.",
+        "Para produzir /ð/, aproxime a ponta da língua dos dentes superiores ou posicione-a levemente entre os dentes, permitindo a passagem contínua do ar. A vibração laríngea distingue esse fonema de /θ/. Uma maneira de perceber a diferença é tocar suavemente a região externa da garganta enquanto alterna os dois sons, sem exercer pressão. A articulação exata pode variar entre falantes e variedades do inglês.",
+        "O som aparece em muitas palavras de alta frequência, como the, this, these, those, there, then e mother. Em palavras gramaticais, pode sofrer reduções na fala conectada, mas o estudante deve aprender inicialmente a reconhecer o contraste. O objetivo não é eliminar um sotaque, mas desenvolver inteligibilidade e reconhecer palavras que poderiam ser confundidas. Os símbolos entre barras representam fonemas; não são uma escrita alternativa das palavras."
       ],
       "worked": [
-        "This /ðɪs/, that /ðæt/ e they /ðeɪ/ contêm /ð/. Compare com /θ/ em thin."
+        "This /ðɪs/, that /ðæt/ e they /ðeɪ/ contêm /ð/. Compare com /θ/ em thin.",
+        "Pratique a frase These are my mother's books (Estes são os livros da minha mãe). Identifique /ð/ em these e mother's; observe que a letra s final de books representa outro som. Depois compare a frase This is the third book, que reúne /ð/ em this e the e /θ/ em third. Pronuncie as palavras lentamente, depois conecte-as sem acrescentar vogais entre as consoantes. Para verificar a escuta, peça a alguém que alterne palavras como then e thin ou utilize gravações de dicionários com transcrição. A primeira começa com /ð/; a segunda, com /θ/. As vogais também diferem nesse par, portanto ele ilustra dois contrastes, não um par mínimo."
       ],
       "warnings": [
         "TH não tem pronúncia única e /ð/ não é simplesmente o som de d."
@@ -190,10 +193,13 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "TH surdo": {
       "theory": [
-        "O fonema /θ/ é uma fricativa dental surda, articulada sem vibração das pregas vocais. O contraste com /ð/ e /s/ pode distinguir palavras."
+        "O fonema /θ/ é uma fricativa dental surda, articulada sem vibração das pregas vocais. O contraste com /ð/ e /s/ pode distinguir palavras.",
+        "O símbolo /θ/ representa uma consoante produzida com passagem de ar por uma abertura estreita entre língua e dentes, sem vibração regular das pregas vocais. Diferentemente de /t/, uma oclusiva, a fricção pode ser prolongada. Diferentemente de /s/, o ponto de articulação é dental ou interdental, e a qualidade acústica é distinta. É possível treinar a passagem do ar suavemente, sem morder ou tensionar a língua.",
+        "Esse fonema ocorre em início, meio e final de palavras, como think, healthy e bath. A grafia th também pode representar /ð/, por isso não basta reconhecer as letras: é necessário aprender a pronúncia da palavra. Em algumas variedades do inglês, os fonemas dentais podem apresentar realizações alternativas. A prática escolar do contraste ajuda principalmente na compreensão de variedades que o mantêm."
       ],
       "worked": [
-        "Thin /θɪn/ e sin /sɪn/ diferem no primeiro fonema; think e thank começam com /θ/."
+        "Thin /θɪn/ e sin /sɪn/ diferem no primeiro fonema; think e thank começam com /θ/.",
+        "Compare thin e sin, pronunciadas usualmente /θɪn/ e /sɪn/. São palavras distintas, com significados magro e pecado, respectivamente. Depois compare thought e taught em variedades nas quais a vogal coincide: o contraste inicial separa pensamento de ensinou. Pratique a frase I think three things are important (Acho que três coisas são importantes). Localize /θ/ em think, three e things. Diga cada palavra isoladamente e, em seguida, leia a frase inteira. Evite transformar three em tree, que significa árvore. Se a produção ainda for difícil, concentre-se inicialmente em ouvir e reconhecer a diferença em gravações de falantes variados, sem exigir imitação perfeita."
       ],
       "warnings": [
         "Evite substituir sistematicamente /θ/ por t ou f ao praticar o contraste."
@@ -204,10 +210,13 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Vogais curtas e longas": {
       "theory": [
-        "Contrastes vocálicos ingleses envolvem qualidade articulatória e, em certas variedades, duração. Símbolos como /ɪ/ e /iː/ representam categorias diferentes, não apenas tempos de emissão."
+        "Contrastes vocálicos ingleses envolvem qualidade articulatória e, em certas variedades, duração. Símbolos como /ɪ/ e /iː/ representam categorias diferentes, não apenas tempos de emissão.",
+        "As vogais inglesas não correspondem diretamente às vogais do português. A transcrição fonêmica utilizada em muitos dicionários distingue categorias por símbolos e, em alguns casos, pelo marcador de duração /ː/. Contudo, diferenças de abertura, posição da língua e arredondamento também são relevantes. Alongar uma vogal portuguesa nem sempre produz a categoria inglesa desejada. Além disso, a duração é influenciada pelo acento e pelas consoantes vizinhas.",
+        "Observe contrastes como /ɪ/ e /iː/ em sit e seat, ou /ʊ/ e /uː/ em full e fool, conforme transcrições tradicionais de várias variedades. O segundo contraste envolve qualidade vocálica, não somente duração. A grafia não fornece uma regra universal: ea pode representar sons diferentes em seat e head. Aprender palavras em conjunto com sua pronúncia é mais confiável do que inferir o som por uma letra isolada."
       ],
       "worked": [
-        "Ship /ʃɪp/ e sheep /ʃiːp/ formam par mínimo em muitas variedades."
+        "Ship /ʃɪp/ e sheep /ʃiːp/ formam par mínimo em muitas variedades.",
+        "Faça um exercício de discriminação auditiva com sit (sentar), seat (assento), ship (navio) e sheep (ovelha). Primeiro, identifique os pares escritos e seus significados; depois, ouça gravações de cada palavra sem olhar a grafia e registre qual ouviu. Compare as transcrições /sɪt/, /siːt/, /ʃɪp/ e /ʃiːp/. Em seguida, pratique frases como Please take a seat e The ship is near the port. A frase fornece contexto sem eliminar a importância do contraste. Se houver dificuldade, observe as diferenças de qualidade e não tente compensá-las exclusivamente pelo tempo de emissão. A compreensão pode melhorar antes que a produção se torne consistente."
       ],
       "warnings": [
         "Não deduza o som apenas da grafia nem suponha que toda variedade use a mesma duração."
@@ -218,10 +227,13 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Schwa": {
       "theory": [
-        "Schwa /ə/ é uma vogal central frequente em sílabas átonas e formas reduzidas. Ajuda a entender o ritmo do inglês e a diferença entre palavras isoladas e fala contínua."
+        "Schwa /ə/ é uma vogal central frequente em sílabas átonas e formas reduzidas. Ajuda a entender o ritmo do inglês e a diferença entre palavras isoladas e fala contínua.",
+        "O schwa é uma vogal central comum em sílabas sem destaque. Seu símbolo /ə/ não corresponde a uma letra específica: pode aparecer em palavras escritas com a, e, o ou outras combinações. O fenômeno está relacionado à redução vocálica, que pode ocorrer quando uma sílaba recebe menor proeminência. Em inglês, reconhecer essas reduções facilita a compreensão de palavras que soam diferentes de sua grafia.",
+        "Palavras gramaticais frequentemente possuem formas fortes e fracas. A preposição to pode apresentar /tə/ em certos contextos não enfatizados, enquanto uma forma forte é /tuː/. O artigo indefinido a pode ser /ə/ em fala corrente. Essas realizações dependem do contexto fonético, da ênfase e da variedade. Uma sílaba átona não é necessariamente pronunciada com schwa, e a redução não deve ser aplicada indiscriminadamente."
       ],
       "worked": [
-        "A primeira sílaba de about /əˈbaʊt/ contém schwa; a pode ser /ə/ em fala não enfatizada."
+        "A primeira sílaba de about /əˈbaʊt/ contém schwa; a pode ser /ə/ em fala não enfatizada.",
+        "Analise a frase I'm going to a hotel. Em uma realização possível de fala conectada, to e a recebem formas reduzidas; a sílaba inicial de hotel pode apresentar /hə/ em algumas variedades. O destaque principal recai sobre as informações relevantes da frase, como going e hotel, conforme o contexto. Compare a palavra about, frequentemente transcrita /əˈbaʊt/: o símbolo ˈ precede a sílaba tônica, e a primeira vogal é /ə/. Pratique a leitura de about e again, identificando suas sílabas fortes em uma transcrição de dicionário. Depois, ouça uma frase que contenha essas palavras. O objetivo é perceber que a representação ortográfica não exige que todas as vogais sejam pronunciadas com intensidade e qualidade semelhantes."
       ],
       "warnings": [
         "Nem toda vogal átona se reduz a schwa em todas as variedades."
@@ -232,10 +244,13 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Acentuação da palavra": {
       "theory": [
-        "Acento lexical destaca uma sílaba por combinação de duração, intensidade, altura e qualidade vocálica. A posição pode mudar entre palavras relacionadas."
+        "Acento lexical destaca uma sílaba por combinação de duração, intensidade, altura e qualidade vocálica. A posição pode mudar entre palavras relacionadas.",
+        "O acento lexical indica qual sílaba recebe proeminência em uma palavra. Em transcrições fonêmicas, o símbolo ˈ geralmente aparece antes da sílaba com acento principal, enquanto ˌ pode indicar acento secundário. A proeminência pode envolver variação de altura, duração, intensidade e redução das vogais de sílabas não acentuadas. A combinação desses fatores não é idêntica em todos os contextos.",
+        "Famílias de palavras podem apresentar deslocamento do acento, como PHOtograph, phoTOgraphy e photoGRAPHic, em pronúncias comuns. Determinadas terminações influenciam padrões de acentuação, mas não existe uma regra única que permita prever todos os casos. Além do acento lexical, existe a proeminência da frase: uma palavra pode receber destaque adicional quando contrasta com outra informação ou responde a uma pergunta."
       ],
       "worked": [
-        "REcord como substantivo e reCORD como verbo exemplificam mudança de acento em muitas variedades."
+        "REcord como substantivo e reCORD como verbo exemplificam mudança de acento em muitas variedades.",
+        "Compare I bought a record (Comprei um disco ou registro) e They record the lessons (Eles gravam as aulas). Em muitas variedades, record recebe acento na primeira sílaba como substantivo e na segunda como verbo. Essa alternância não ocorre em todos os pares de substantivo e verbo. Consulte a transcrição das palavras present, photograph e information para identificar a posição tônica nos usos estudados. Em seguida, leia a frase I bought a NEW book, não um usado, e compare com I bought a new BOOK, não uma revista. O destaque contrastivo muda a informação enfatizada, mas não redefine o acento lexical da palavra. Separar os dois níveis ajuda a interpretar pronúncia e intenção."
       ],
       "warnings": [
         "Maiúsculas neste exemplo indicam sílaba tônica, não ortografia normal."
@@ -246,10 +261,13 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Entonação de perguntas": {
       "theory": [
-        "Entonação organiza contornos melódicos que expressam estrutura informacional e atitude. Perguntas polares frequentemente sobem e perguntas com wh frequentemente descem, mas há variação pragmática."
+        "Entonação organiza contornos melódicos que expressam estrutura informacional e atitude. Perguntas polares frequentemente sobem e perguntas com wh frequentemente descem, mas há variação pragmática.",
+        "A entonação corresponde a padrões de variação melódica que se desenvolvem ao longo de grupos de fala. Em perguntas, esses padrões podem sinalizar solicitação de informação, confirmação, surpresa ou continuidade. Perguntas de resposta sim ou não frequentemente apresentam contorno ascendente em contextos neutros; perguntas iniciadas por elementos interrogativos frequentemente apresentam contorno descendente. Essas associações são tendências, e não regras obrigatórias.",
+        "Além da direção final da melodia, a posição da palavra destacada influencia a interpretação. Um falante pode enfatizar um nome para confirmar a identidade de alguém ou um horário para verificar uma informação. Entonação também interage com pausas, contexto e registro. A pontuação indica a natureza interrogativa da frase escrita, mas não determina sozinha sua realização melódica na fala."
       ],
       "worked": [
-        "Are you ready? pode ter subida para solicitar confirmação; Where are you going? pode terminar em descida."
+        "Are you ready? pode ter subida para solicitar confirmação; Where are you going? pode terminar em descida.",
+        "Imagine a pergunta Are you leaving today? (Você vai embora hoje?). Com subida final, ela pode funcionar como solicitação de confirmação. Se today receber destaque contrastivo, o falante pode estar verificando se a saída ocorrerá hoje em vez de amanhã. Compare Where are you going? (Aonde você vai?) em uma solicitação neutra e a mesma pergunta pronunciada com surpresa após uma informação inesperada. Os contornos podem diferir sem que a estrutura gramatical mude. Pratique gravar duas versões de uma pergunta em contextos fictícios e explique qual informação você pretende confirmar. Não atribua automaticamente uma emoção a uma gravação com base apenas na subida ou descida da voz; considere a situação comunicativa."
       ],
       "warnings": [
         "Não trate esses contornos como regras sem exceção: surpresa e confirmação podem alterar a melodia."
@@ -260,10 +278,13 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Consoantes finais": {
       "theory": [
-        "Consoantes finais podem carregar contraste lexical e marcas gramaticais, como plural e passado. Sua realização varia, mas inserir uma vogal extra pode dificultar compreensão."
+        "Consoantes finais podem carregar contraste lexical e marcas gramaticais, como plural e passado. Sua realização varia, mas inserir uma vogal extra pode dificultar compreensão.",
+        "As consoantes no final de sílabas e palavras podem distinguir significados e indicar informações gramaticais. Em inglês, grupos consonantais finais como /ts/, /st/ e /nd/ são frequentes. Falantes de português podem inserir uma vogal adicional ao produzir determinadas sequências por influência dos padrões silábicos de sua língua. Essa inserção pode criar uma sílaba inesperada e dificultar o reconhecimento de algumas palavras.",
+        "O contraste entre consoantes sonoras e surdas também pode ser percebido por pistas da vogal precedente e pelo modo de soltura da consoante. Não é necessário produzir uma explosão forte no final de cada oclusiva. Em diversas variedades, oclusivas finais podem ser pouco audíveis ou não ter soltura audível. O importante é manter as pistas relevantes para distinguir palavras e marcas morfológicas."
       ],
       "worked": [
-        "Cap e cab diferem na consoante final; cats e cat distinguem plural e singular."
+        "Cap e cab diferem na consoante final; cats e cat distinguem plural e singular.",
+        "Compare cap (boné) e cab (táxi), back (costas ou atrás) e bag (bolsa), além de cat e cats. Os primeiros pares apresentam contrastes consonantais finais; o último distingue singular e plural. Pratique a frase I packed two bags and three maps (Arrumei duas bolsas e três mapas). Identifique os grupos finais em packed, bags e maps. Leia lentamente sem acrescentar uma vogal depois de cada consoante. Em seguida, ouça a gravação de palavras semelhantes e registre se ouviu singular ou plural. Se um som final for pouco evidente, use o restante da frase como pista, mas não suponha que consoantes não audíveis em uma gravação estejam sempre ausentes da pronúncia."
       ],
       "warnings": [
         "Não acrescente automaticamente uma vogal após toda consoante final."
@@ -274,10 +295,13 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Letras silenciosas": {
       "theory": [
-        "Ortografia inglesa preserva letras que não correspondem a fonemas em determinadas palavras. Identificá-las exige aprender padrões e verificar a pronúncia."
+        "Ortografia inglesa preserva letras que não correspondem a fonemas em determinadas palavras. Identificá-las exige aprender padrões e verificar a pronúncia.",
+        "Uma letra silenciosa é um elemento da ortografia que, em determinada palavra e pronúncia, não corresponde a um som independente. A escrita inglesa preserva marcas de sua história e de relações entre palavras, razão pela qual certas sequências não são pronunciadas como um falante de português poderia esperar. O fenômeno varia de acordo com a palavra e, em alguns casos, com a variedade linguística.",
+        "Alguns padrões frequentes incluem kn no início de palavras como knee e knife, wr em write e wrong, e mb em final de palavras como lamb e comb. Isso não significa que k, w ou b sejam sempre silenciosos. A letra e final em palavras como name frequentemente participa de um padrão ortográfico associado à vogal anterior, embora não forme uma sílaba independente. Nem toda sequência de duas letras representa uma letra silenciosa: sh, por exemplo, funciona como dígrafo."
       ],
       "worked": [
-        "K é silencioso em know; w em write; b em lamb, nas pronúncias usuais."
+        "K é silencioso em know; w em write; b em lamb, nas pronúncias usuais.",
+        "Compare know (saber) e now (agora). Em transcrições usuais, know começa com /n/ e possui vogal diferente de now; a letra k não é pronunciada. Leia I know the answer, but I can't write it now (Sei a resposta, mas não consigo escrevê-la agora). Localize k silencioso em know e w silencioso em write. Em seguida, compare sign e signature: na primeira, g não possui realização independente nas pronúncias usuais; na segunda, a consoante aparece. Esse contraste demonstra que palavras relacionadas podem apresentar padrões fonéticos diferentes. Para estudar, registre a palavra, o significado e a transcrição de um dicionário, em vez de simplesmente riscar letras por analogia com outros exemplos."
       ],
       "warnings": [
         "A mesma letra pode ser pronunciada em outras palavras: k em king."
@@ -288,10 +312,13 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Linked speech": {
       "theory": [
-        "Na fala conectada, palavras se articulam em grupos rítmicos, com ligação entre consoantes e vogais, reduções e possíveis assimilações conforme a variedade e velocidade."
+        "Na fala conectada, palavras se articulam em grupos rítmicos, com ligação entre consoantes e vogais, reduções e possíveis assimilações conforme a variedade e velocidade.",
+        "Na fala conectada, os limites entre palavras nem sempre são marcados por pausas. Uma consoante final pode ser percebida em ligação estreita com a vogal inicial da palavra seguinte. Além disso, palavras não enfatizadas podem apresentar formas reduzidas, e segmentos vizinhos podem influenciar sua realização por processos de assimilação. Esses fenômenos variam de acordo com velocidade, registro, contexto e variedade.",
+        "É útil aprender inicialmente a reconhecer grupos de sentido, não apenas palavras isoladas. Uma sequência aparentemente desconhecida pode conter palavras familiares articuladas em conjunto. Para desenvolver a compreensão, ouça primeiro a mensagem global, depois confira a transcrição e identifique onde as palavras se conectam. Não trate reduções como obrigação nem substitua a escrita padrão por uma representação informal da pronúncia."
       ],
       "worked": [
-        "Pick it up pode soar como uma sequência contínua, sem pausas obrigatórias entre as três palavras."
+        "Pick it up pode soar como uma sequência contínua, sem pausas obrigatórias entre as três palavras.",
+        "Considere Turn it off, please (Desligue isso, por favor). As três primeiras palavras podem ser produzidas em uma sequência contínua, e a consoante final de turn pode ligar-se à vogal de it. Compare Pick it up (Pegue isso) e Put it away (Guarde isso). Em cada caso, marque os limites ortográficos, leia as palavras separadamente e depois pronuncie o grupo sem pausas excessivas. O significado também depende da posição do pronome: turn it off, e não turn off it, no uso separável apresentado. Para praticar a escuta, selecione uma frase curta com transcrição, ouça-a duas vezes e tente reconstruir as palavras antes de conferir o texto. O objetivo é reconhecer a sequência e seu sentido, não reproduzir exatamente todas as reduções de um falante."
       ],
       "warnings": [
         "Fala conectada não significa pronunciar todas as palavras de forma descuidada."
@@ -302,10 +329,13 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Sons de -ed": {
       "theory": [
-        "A terminação de passado regular -ed realiza-se geralmente como /t/ após som surdo exceto /t/, /d/ após som sonoro exceto /d/, e /ɪd/ após /t/ ou /d/."
+        "A terminação de passado regular -ed realiza-se geralmente como /t/ após som surdo exceto /t/, /d/ após som sonoro exceto /d/, e /ɪd/ após /t/ ou /d/.",
+        "A pronúncia da terminação regular -ed é determinada pelo último fonema da forma base. Depois de consoantes surdas como /p/, /k/, /f/, /s/ e /ʃ/, a terminação normalmente recebe /t/. Depois de vogais e consoantes sonoras, exceto /d/, recebe /d/. Quando o verbo termina em /t/ ou /d/, a terminação geralmente forma uma sílaba adicional, frequentemente transcrita /ɪd/ ou /əd/, dependendo da análise e da variedade.",
+        "Para aplicar a regra, identifique o som final da palavra, não sua última letra. Em laugh, a sequência gh representa /f/ na pronúncia usual, de modo que laughed termina com /t/. Em love, a letra e final não representa uma vogal separada; o último fonema é /v/, e loved termina com /d/. A grafia -ed não determina a quantidade de sílabas. Alguns adjetivos lexicalizados apresentam pronúncias diferentes das formas verbais correspondentes."
       ],
       "worked": [
-        "Worked termina em /t/, played em /d/ e wanted em /ɪd/. O som anterior, não a letra, define a regra."
+        "Worked termina em /t/, played em /d/ e wanted em /ɪd/. O som anterior, não a letra, define a regra.",
+        "Classifique os verbos no passado: stopped, opened, started, finished, arrived e decided. Stopped e finished recebem /t/ porque as bases terminam em sons surdos; opened e arrived recebem /d/ porque as bases terminam em sons sonoros; started e decided recebem uma sílaba adicional porque as bases terminam em /t/ e /d/. Leia Yesterday, she finished her work, called a friend and waited for the bus (Ontem, ela terminou o trabalho, ligou para um amigo e esperou o ônibus). Finished, called e waited representam as três categorias. Registre a forma base, identifique o último fonema e classifique a terminação antes de ouvir a gravação. A atividade relaciona fonética, morfologia e compreensão do passado regular."
       ],
       "warnings": [
         "Não pronuncie -ed sempre como uma sílaba adicional."
