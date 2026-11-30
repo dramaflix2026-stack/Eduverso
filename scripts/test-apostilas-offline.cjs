@@ -162,6 +162,24 @@ async function main(){
    example:"Exemplo curto.",body:"Explicação insuficiente."
   }))});
  assert.equal(shallow.document,null,"Apostila superficial foi aceita como aprofundada");
+ // Exact source identity must be checked before any legacy curated route.
+ const wrongClimate=createOfflineBooklet({subject:"Geografia",topic:"Clima",sourceSubject:"Inglês",sourceTopic:"Vocabulário",limit:5,format:"teoria",lessons:[]});
+ assert.equal(wrongClimate.document,null,"Clima não pode ignorar a origem incompatível");
+ const climateChange=result("Geografia","Mudança climática",5);
+ assert.equal(climateChange.document,null,"Assunto diferente não pode receber apostila de Climas");
+ const biomechanics=result("Física","Biomecânica",5);
+ assert.equal(biomechanics.document,null,"Assunto diferente não pode receber apostila de Mecânica");
+ const {getLessons}=require("../app/course-catalog.ts");
+ const mathEnem=getLessons("ENEM e Vestibulares","Matemática ENEM").map(l=>({...l,body:l.explain}));
+ const tenEnem={subject:"ENEM e Vestibulares",topic:"Matemática ENEM",limit:10,lessons:mathEnem};
+ for(const format of ["teoria","com-atividades"]){
+  const tested=createOfflineBooklet({...tenEnem,format});
+  assert.ok(tested.document,"Matemática ENEM: "+tested.reason+" "+tested.missing.join(", "));
+  assert.equal(tested.reviewed,10);
+  assert.equal(tested.document.sections.filter(s=>s.kind==="chapter"&&/^\d{2}\s{2}/.test(s.heading)).length,10);
+  assert.equal(tested.document.sections.filter(s=>s.kind==="question").length,format==="com-atividades"?10:0);
+  assert.equal(tested.document.sections.filter(s=>s.kind==="answer").length,format==="com-atividades"?10:0);
+ }
  await validatePdf();
  await validateMechanicsPdf();
  console.log("TODOS OS TESTES DE APOSTILAS OFFLINE PASSARAM");
