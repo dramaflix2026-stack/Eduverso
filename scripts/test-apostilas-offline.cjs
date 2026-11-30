@@ -170,9 +170,10 @@ async function main(){
  const biomechanics=result("Física","Biomecânica",5);
  assert.equal(biomechanics.document,null,"Assunto diferente não pode receber apostila de Mecânica");
  const {getLessons}=require("../app/course-catalog.ts");
- for(const topic of ["Matemática ENEM","Redação ENEM","Ciências da Natureza"]){
+ for(const topic of ["Matemática ENEM","Redação ENEM","Ciências da Natureza","Educação física","Filosofia","Sociologia","Artes","Espanhol"]){
   const lessons=getLessons("ENEM e Vestibulares",topic).map(l=>({...l,body:l.explain}));
-  for(const limit of [5,10,15,20])for(const format of ["teoria","com-atividades"]){
+  assert.ok(lessons.length===20||lessons.length===2,topic+": quantidade inesperada de capítulos no catálogo");
+  for(const limit of (lessons.length===2?[1,2]:[5,10,15,20]))for(const format of ["teoria","com-atividades"]){
    const tested=createOfflineBooklet({subject:"ENEM e Vestibulares",topic,limit,lessons,format});
    assert.ok(tested.document,topic+": "+tested.reason+" "+tested.missing.join(", "));
    assert.equal(tested.reviewed,limit);
