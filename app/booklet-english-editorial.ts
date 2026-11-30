@@ -1968,10 +1968,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
   "Inglês para o ENEM": {
     "Tema central do texto": {
       "theory": [
-        "O tema central sintetiza o assunto predominante, enquanto a ideia principal expressa o que o texto afirma sobre ele. Título, recorrências lexicais e progressão argumentativa ajudam a identificar ambos."
+        "O tema central sintetiza o assunto predominante, enquanto a ideia principal expressa o que o texto afirma sobre ele. Título, recorrências lexicais e progressão argumentativa ajudam a identificar ambos.",
+        "Para localizar o tema, procure elementos recorrentes no título, no desenvolvimento e no fechamento. A ideia principal acrescenta uma afirmação sobre esse tema. Detalhes como exemplos, datas e personagens podem sustentar o argumento sem representar seu núcleo. Em textos argumentativos, identifique também a tese, isto é, a posição que o autor pretende defender. Em uma questão de múltipla escolha, descarte alternativas excessivamente amplas, restritas a um detalhe ou incompatíveis com a orientação do texto."
       ],
       "worked": [
-        "Em um texto sobre ônibus elétricos, a ideia principal pode ser que a eletrificação reduz emissões urbanas, e não simplesmente transportes."
+        "Em um texto sobre ônibus elétricos, a ideia principal pode ser que a eletrificação reduz emissões urbanas, e não simplesmente transportes.",
+        "Leia o texto original: Community gardens offer more than fresh vegetables. They create spaces where neighbors can meet, share knowledge and work together. However, their success depends on continued participation and access to suitable land. O tema é a contribuição das hortas comunitárias; a ideia principal envolve benefícios sociais e condições para sua continuidade. A alternativa que afirma que hortas substituem todos os supermercados extrapola o texto. A alternativa que trata exclusivamente de vegetais ignora a dimensão coletiva. More than introduz ampliação do enfoque, e however apresenta uma condição limitadora. Pratique formular uma síntese de uma frase em português e outra em inglês: Community gardens can strengthen social connections, but they require resources and participation. Verifique se a síntese preserva tanto a contribuição quanto a ressalva. Esse procedimento ajuda a responder questões sem traduzir literalmente cada expressão."
       ],
       "warnings": [
         "Não escolha uma alternativa verdadeira sobre um detalhe quando a pergunta exige o tema geral."
@@ -1982,10 +1984,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Gêneros textuais": {
       "theory": [
-        "Gêneros textuais são formas de comunicação associadas a finalidades, públicos e situações, como anúncio, artigo, tirinha, poema e instrução. Sua estrutura fornece pistas interpretativas."
+        "Gêneros textuais são formas de comunicação associadas a finalidades, públicos e situações, como anúncio, artigo, tirinha, poema e instrução. Sua estrutura fornece pistas interpretativas.",
+        "O gênero estabelece expectativas sobre estrutura, situação comunicativa e finalidade. Um anúncio pode usar chamadas breves e imperativos; uma notícia tende a apresentar informações contextualizadas; uma tirinha combina quadros, falas e imagens; um poema pode organizar palavras em versos. Essas características funcionam como pistas, não como critérios isolados. Uma publicação digital pode combinar mais de um gênero, e a identificação deve considerar o modo como os recursos são utilizados."
       ],
       "worked": [
-        "Um cartaz com imperativos, imagem e chamada de ação pode configurar campanha de conscientização."
+        "Um cartaz com imperativos, imagem e chamada de ação pode configurar campanha de conscientização.",
+        "Compare três textos fictícios. A: Join our reading club! Meetings every Friday at 4 p.m. B: The reading club held its first meeting last Friday, bringing together twenty students. C: To join the reading club, complete the registration form and return it to the library. A utiliza imperativo e informação de horário para convidar; B relata um acontecimento; C orienta um procedimento de inscrição. Todos tratam do clube de leitura, mas a organização linguística varia. Na questão What is the purpose of text C?, a resposta deve mencionar orientação para inscrição, não a realização do primeiro encontro. Observe também os tempos verbais: held situa um fato passado, enquanto complete e return funcionam como instruções. Pratique classificar textos curtos pela finalidade predominante e justificar a resposta com uma evidência verbal. Não presuma que todo texto com números seja notícia ou que todo texto com imperativo seja necessariamente publicidade."
       ],
       "warnings": [
         "Não determine o gênero apenas pela presença de uma imagem ou palavra isolada."
@@ -1996,10 +2000,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Objetivo comunicativo": {
       "theory": [
-        "O objetivo comunicativo indica a ação que o texto procura realizar: informar, persuadir, alertar, divertir, criticar ou orientar. A identificação requer observar linguagem e público."
+        "O objetivo comunicativo indica a ação que o texto procura realizar: informar, persuadir, alertar, divertir, criticar ou orientar. A identificação requer observar linguagem e público.",
+        "O objetivo comunicativo corresponde ao efeito que o enunciado busca produzir em determinado público. Um texto pode informar sobre um acontecimento, incentivar uma ação, alertar para um risco, expressar crítica ou provocar humor. Elementos como imperativos, perguntas retóricas, escolhas avaliativas e dados contextualizados ajudam a interpretar a intenção. Diferencie o objetivo do autor de um possível efeito no leitor: uma campanha que pretende incentivar uma prática pode não conseguir convencer todas as pessoas."
       ],
       "worked": [
-        "A frase Bring your own bag em uma campanha ambiental procura estimular comportamento, além de informar."
+        "A frase Bring your own bag em uma campanha ambiental procura estimular comportamento, além de informar.",
+        "Leia este aviso original: Bring your reusable bottle to school. You can refill it at the drinking fountains and help reduce disposable plastic waste. Small choices can make a difference. A finalidade predominante é incentivar o uso de garrafas reutilizáveis. O imperativo bring solicita uma ação, enquanto a explicação sobre reabastecimento e resíduos sustenta a proposta. Uma alternativa que diga que o texto ensina a fabricar garrafas não encontra apoio na passagem. Outra que afirme que o aviso comprova a eliminação de todos os resíduos exagera seu alcance. Compare com The school installed three drinking fountains last month, uma afirmação informativa sobre uma ação concluída. Pratique identificar a ação esperada do público e o recurso linguístico utilizado para incentivá-la. Em questões do ENEM, relacione objetivo, contexto de circulação e destinatário, evitando escolher uma finalidade apenas porque compartilha palavras do texto."
       ],
       "warnings": [
         "Não confunda objetivo com tópico: reciclagem é assunto, incentivar reciclagem é possível finalidade."
@@ -2010,10 +2016,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Humor e ironia": {
       "theory": [
-        "Humor pode surgir de ambiguidade, quebra de expectativa, exagero ou contraste verbal e visual. Ironia envolve discrepância entre enunciado e sentido contextual pretendido."
+        "Humor pode surgir de ambiguidade, quebra de expectativa, exagero ou contraste verbal e visual. Ironia envolve discrepância entre enunciado e sentido contextual pretendido.",
+        "O humor pode surgir da diferença entre expectativa e resultado, da ambiguidade de uma palavra ou da combinação inesperada entre fala e situação. A ironia frequentemente envolve contraste entre o sentido literal de uma expressão e o significado sugerido pelo contexto. Entretanto, não toda crítica é irônica e não todo enunciado surpreendente é humorístico. Em tirinhas, observe expressão corporal, objetos, sequência de quadros e informações apresentadas antes da fala final."
       ],
       "worked": [
-        "Em uma cena de chuva intensa, Great weather for a picnic! pode expressar ironia pelo contraste com a situação."
+        "Em uma cena de chuva intensa, Great weather for a picnic! pode expressar ironia pelo contraste com a situação.",
+        "Imagine uma tirinha fictícia. Primeiro quadro: um estudante diz I've finally found the perfect way to organize my homework. Segundo quadro: ele coloca todos os papéis em uma caixa sem identificação. Terceiro quadro: a colega pergunta So, where's your math assignment? Ele responde Somewhere in my perfect system. O humor decorre da incompatibilidade entre a alegada organização e a incapacidade de localizar o trabalho. A repetição de perfect adquire efeito irônico pelo resultado observado. O texto não afirma que o estudante não realizou a atividade; informa apenas que não sabe localizá-la naquele momento. Em outro exemplo, Great weather! dito durante uma chuva intensa pode ser irônico, mas o contexto é indispensável, pois alguém poderia realmente gostar de chuva. Pratique explicar a quebra de expectativa em uma frase, citando uma pista verbal e uma visual do cenário descrito. A interpretação deve identificar o mecanismo do humor, não simplesmente classificar o texto como engraçado."
       ],
       "warnings": [
         "Nem toda afirmação falsa ou exagerada é irônica; o contexto é indispensável."
@@ -2024,10 +2032,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Inferência de vocabulário": {
       "theory": [
-        "Inferir vocabulário exige usar palavras próximas, relações lógicas, formação de palavras e contexto global. É possível chegar a um sentido funcional sem tradução exata."
+        "Inferir vocabulário exige usar palavras próximas, relações lógicas, formação de palavras e contexto global. É possível chegar a um sentido funcional sem tradução exata.",
+        "Palavras desconhecidas podem ser interpretadas por definição, exemplificação, contraste, morfologia e consequências descritas no texto. Prefixos como un- frequentemente expressam negação, enquanto re- pode indicar repetição, mas os sentidos dependem da palavra completa. Sufixos como -less podem indicar ausência, e -ful pode indicar presença de uma característica. Identificar a classe gramatical também restringe hipóteses. Evite utilizar formação de palavras como regra absoluta, pois existem exceções e termos lexicalizados."
       ],
       "worked": [
-        "The device is portable, so you can carry it anywhere. A consequência esclarece que portable indica facilidade de transporte."
+        "The device is portable, so you can carry it anywhere. A consequência esclarece que portable indica facilidade de transporte.",
+        "Leia: The new instructions were misleading. Several visitors went to the wrong entrance because the signs suggested that the exhibition was on the first floor. O contexto indica que misleading significa enganoso ou capaz de induzir a erro: os visitantes foram ao local errado devido à orientação. A interpretação não exige conhecer todos os elementos morfológicos da palavra. Em The container is reusable, so you can wash it and use it again, a expressão use it again confirma o significado de reusable. Compare The instructions were unclear, em que un- contribui para indicar falta de clareza. Pratique identificar pistas em The road was impassable after the flood, so drivers had to find another route. O resultado indica que a estrada não podia ser atravessada nas condições descritas. Não conclua que ela permanecerá fechada para sempre. Ao escolher uma alternativa, procure o sentido necessário para compreender aquela ocorrência, e não qualquer tradução possível de dicionário."
       ],
       "warnings": [
         "Não escolha tradução só porque uma palavra se parece com termo português."
@@ -2038,10 +2048,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Cognatos e falsos cognatos": {
       "theory": [
-        "Cognatos podem facilitar leitura, mas palavras formalmente semelhantes podem apresentar sentidos diferentes. A interpretação deve ser confirmada pela função e pelo contexto."
+        "Cognatos podem facilitar leitura, mas palavras formalmente semelhantes podem apresentar sentidos diferentes. A interpretação deve ser confirmada pela função e pelo contexto.",
+        "Cognatos oferecem pontos de apoio para a leitura, especialmente em textos sobre ciência, cultura, tecnologia e sociedade. Entretanto, palavras semelhantes podem apresentar acepções diferentes. Actually, eventually, pretend e parents são exemplos que exigem atenção em textos destinados a falantes de português. A semelhança ortográfica pode acelerar a formulação de hipóteses, mas a confirmação deve observar sintaxe, relações lógicas e significado global. Negações e quantificadores podem modificar uma frase mesmo quando quase todo o vocabulário é reconhecível."
       ],
       "worked": [
-        "Actually, the library is closed significa Na verdade, a biblioteca está fechada; library não é livraria."
+        "Actually, the library is closed significa Na verdade, a biblioteca está fechada; library não é livraria.",
+        "Leia: The organization planned an educational event for students and their parents. Initially, the organizers expected a small audience. Actually, more than a hundred people attended, and the team eventually had to find a larger room. Organization, educational e event oferecem pistas semelhantes ao português. Parents significa pais, não parentes em sentido geral; actually corrige uma expectativa e significa na verdade; eventually indica por fim. O evento teve público superior ao esperado, exigindo outra sala. A expressão more than a hundred não fornece um número exato. Uma alternativa que traduza eventually como eventualmente pode modificar a relação temporal e sugerir frequência ou possibilidade inexistente. Pratique elaborar uma síntese apoiada em três cognatos e dois falsos amigos, explicando por que as traduções propostas se ajustam ao contexto. Não use semelhança visual como único critério de escolha."
       ],
       "warnings": [
         "Não assuma que toda palavra terminada em -tion possui tradução idêntica em qualquer contexto."
@@ -2052,10 +2064,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Conectivos argumentativos": {
       "theory": [
-        "Conectivos organizam relações de adição, contraste, causa, consequência e exemplificação. Identificá-los ajuda a reconstruir tese, justificativas e contrapontos."
+        "Conectivos organizam relações de adição, contraste, causa, consequência e exemplificação. Identificá-los ajuda a reconstruir tese, justificativas e contrapontos.",
+        "Conectivos explicitam relações entre proposições. Furthermore e moreover podem acrescentar argumentos; however e nevertheless indicam contraste; because introduz causa; therefore e consequently podem apresentar conclusão ou consequência. For example anuncia ilustração, enquanto although introduz concessão. A função depende da estrutura e do contexto, e certas expressões admitem usos diferentes. Identifique quais ideias estão conectadas para reconstruir o percurso argumentativo e não apenas traduzir o marcador isolado."
       ],
       "worked": [
-        "Although the plan is expensive, it may reduce costs later apresenta concessão; therefore introduziria uma consequência."
+        "Although the plan is expensive, it may reduce costs later apresenta concessão; therefore introduziria uma consequência.",
+        "Leia: Online courses can offer flexibility to working students. However, flexibility alone does not guarantee access, because some learners lack reliable internet connections. Therefore, institutions should consider providing alternatives, such as downloadable materials. A primeira frase apresenta uma vantagem; however introduz uma limitação; because explica uma barreira; therefore encaminha uma recomendação; such as exemplifica alternativa. O texto não rejeita cursos online nem afirma que materiais para baixar solucionam todos os problemas. A tese é compatível com a ampliação de alternativas de acesso. Se uma questão perguntar o papel de however, identifique o contraste entre flexibilidade e insuficiência dessa vantagem. Se perguntar a função de because, indique a justificativa relacionada à conexão. Pratique marcar cada conectivo e desenhar setas entre as proposições que ele relaciona. Uma conclusão precisa ser sustentada pelas ideias anteriores; inserir therefore não torna válido um raciocínio sem justificativa."
       ],
       "warnings": [
         "Não confunda however (contraste) com therefore (consequência)."
@@ -2066,10 +2080,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Referência no texto": {
       "theory": [
-        "Elementos referenciais como it, they, this e those podem retomar entidades ou proposições anteriores. A interpretação usa compatibilidade de número, sentido e estrutura."
+        "Elementos referenciais como it, they, this e those podem retomar entidades ou proposições anteriores. A interpretação usa compatibilidade de número, sentido e estrutura.",
+        "Elementos referenciais podem substituir substantivos, grupos nominais ou situações descritas anteriormente. They e them frequentemente retomam entidades plurais; it pode retomar entidades singulares ou funcionar como sujeito gramatical sem referente específico. This e that podem apontar para uma proposição ou acontecimento inteiro. One e ones podem substituir substantivos contáveis em certos contextos. Para resolver referências, teste os antecedentes possíveis e verifique número, significado e continuidade temática."
       ],
       "worked": [
-        "Many people work remotely. This can reduce commuting time. This retoma a situação de trabalhar remotamente."
+        "Many people work remotely. This can reduce commuting time. This retoma a situação de trabalhar remotamente.",
+        "Leia: A school introduced a new recycling program. Students placed separate bins in the classrooms and explained their purpose to other classes. This encouraged more people to participate. Their pode retomar os recipientes, indicando sua finalidade, conforme a leitura mais natural nesse contexto; other classes identifica outros grupos escolares. This provavelmente retoma a combinação das ações descritas ou a iniciativa como situação, não simplesmente uma palavra singular próxima. Compare The bins were full, so the students emptied them: them retoma the bins de maneira clara. Em questões objetivas, substitua mentalmente o pronome pelo antecedente proposto e observe se a frase mantém sentido. Quando o texto permite mais de uma interpretação plausível, examine as alternativas e o contexto seguinte. Pratique reescrever The students explained their purpose em uma versão inequívoca, como The students explained the purpose of the bins. A atividade demonstra como a coesão referencial pode ser analisada sem presumir que todo pronome aponta ao substantivo imediatamente anterior."
       ],
       "warnings": [
         "O referente não precisa ser uma única palavra ou o substantivo imediatamente anterior."
@@ -2080,10 +2096,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Multimodalidade": {
       "theory": [
-        "Textos multimodais constroem sentido pela combinação de palavras, imagens, cores, disposição espacial e outros recursos. Elementos podem se reforçar, complementar ou contradizer."
+        "Textos multimodais constroem sentido pela combinação de palavras, imagens, cores, disposição espacial e outros recursos. Elementos podem se reforçar, complementar ou contradizer.",
+        "Textos multimodais integram diferentes modos de comunicação. Imagens podem apresentar informações ausentes na linguagem verbal, enquanto títulos e legendas orientam sua interpretação. Cores, tipografia, tamanho e disposição espacial podem estabelecer destaque ou relações entre elementos. O sentido global resulta da combinação dos recursos; uma imagem não deve ser interpretada isoladamente quando palavras modificam sua finalidade. Em questões de leitura, descreva primeiro o que está visível e depois explique a relação entre os elementos."
       ],
       "worked": [
-        "Uma tirinha pode apresentar fala otimista e imagem contraditória, produzindo ironia por contraste."
+        "Uma tirinha pode apresentar fala otimista e imagem contraditória, produzindo ironia por contraste.",
+        "Imagine um cartaz fictício com a frase Save water: turn off the tap e uma ilustração de uma torneira aberta da qual caem gotas dentro de um recipiente já cheio. O imperativo solicita fechar a torneira, enquanto a imagem representa desperdício pela continuidade do fluxo após o recipiente estar cheio. Os modos verbal e visual reforçam a mesma orientação. Em outro cartaz, a frase Everything is fine aparece sobre uma ilustração de uma mesa coberta de tarefas atrasadas; a oposição entre texto e situação pode produzir ironia. Não é suficiente traduzir fine como bem sem considerar a imagem. Pratique descrever o público provável, a ação esperada e o recurso visual que sustenta a interpretação. Se uma questão solicitar a função da imagem, explique sua contribuição para o sentido, em vez de simplesmente repetir o objeto representado. O contexto do gênero determina se a combinação informa, persuade, critica ou diverte."
       ],
       "warnings": [
         "Não interprete apenas a legenda quando a pergunta depende da relação entre imagem e texto."
@@ -2094,10 +2112,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Diversidade cultural": {
       "theory": [
-        "Textos sobre diversidade cultural abordam identidades, práticas, direitos, migração e relações de poder. A leitura deve identificar perspectivas, evitar estereótipos e reconhecer a pluralidade de falantes de inglês."
+        "Textos sobre diversidade cultural abordam identidades, práticas, direitos, migração e relações de poder. A leitura deve identificar perspectivas, evitar estereótipos e reconhecer a pluralidade de falantes de inglês.",
+        "Textos em inglês podem apresentar experiências de comunidades multilíngues, migração, tradições, inclusão e direitos. O leitor deve observar quem fala, quais perspectivas aparecem e se determinada afirmação é atribuída a uma pessoa, instituição ou grupo. Expressões como some, many e all delimitam o alcance de generalizações. Reconhecer diversidade cultural implica considerar diferentes trajetórias e evitar pressupor que idioma, nacionalidade e identidade sejam categorias equivalentes."
       ],
       "worked": [
-        "Um artigo que valoriza línguas de comunidades migrantes pode defender preservação cultural, sem rejeitar o aprendizado de outras línguas."
+        "Um artigo que valoriza línguas de comunidades migrantes pode defender preservação cultural, sem rejeitar o aprendizado de outras línguas.",
+        "Leia: At the festival, families shared stories, food and music from different backgrounds. Some participants spoke more than one language, and volunteers offered information in several languages so that more visitors could take part. O texto apresenta práticas de compartilhamento e estratégias para ampliar participação. Some participants não significa todos os participantes, e several languages não informa quais idiomas estavam disponíveis. A expressão so that introduz a finalidade da oferta de informações: permitir a participação de mais visitantes. Uma alternativa que afirme que o evento exige abandono de tradições contradiz o sentido apresentado. Outra que diga que todos os visitantes são multilíngues extrapola a passagem. Pratique identificar duas marcas de diversidade e uma medida de inclusão descrita explicitamente. Depois formule uma interpretação em português apoiada nessas evidências. Em questões culturais, não substitua o conteúdo do texto por estereótipos sobre países ou comunidades; a resposta deve respeitar as perspectivas e condições efetivamente apresentadas."
       ],
       "warnings": [
         "Não confunda a perspectiva de um personagem ou autor com a opinião de todo um grupo."
@@ -2110,10 +2130,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
   "Vocabulário": {
     "Greetings": {
       "theory": [
-        "Saudações dependem do grau de formalidade, horário e relação entre interlocutores. Hello e hi iniciam interações; goodbye, bye e see you encerram ou indicam reencontro."
+        "Saudações dependem do grau de formalidade, horário e relação entre interlocutores. Hello e hi iniciam interações; goodbye, bye e see you encerram ou indicam reencontro.",
+        "As saudações variam conforme relacionamento, horário e situação. Good morning é comum pela manhã; good afternoon e good evening são empregados em outros períodos, com limites flexíveis. Hi e hello podem iniciar interações em diferentes registros, enquanto hey costuma ser mais informal. How are you? frequentemente funciona como fórmula social e pode receber resposta breve. Good night geralmente encerra uma interação noturna, em vez de iniciar uma conversa. See you later e take care são possibilidades de despedida."
       ],
       "worked": [
-        "Good evening, Mr. Jones. — Hello! See you tomorrow. — Até amanhã."
+        "Good evening, Mr. Jones. — Hello! See you tomorrow. — Até amanhã.",
+        "Compare duas situações fictícias. Na entrada de uma escola, um aluno diz Good morning, Ms. Brown. — Good morning! How are you? — I'm fine, thank you. Entre amigos, pode ocorrer Hi! How's it going? — Pretty good. And you? — Great! Os dois diálogos cumprem a função de cumprimentar e estabelecer contato, mas apresentam registros diferentes. Ao sair, o estudante pode dizer See you tomorrow; os amigos podem dizer Bye, take care. Em uma atividade, escolha a saudação adequada para três situações: encontro profissional pela manhã, conversa com amigo e despedida à noite. Justifique suas escolhas sem tratar informalidade como falta de educação. Se alguém diz Good evening ao chegar, responda com uma saudação, não necessariamente com Good night. Observe a finalidade comunicativa de cada expressão. A escolha depende do contexto, e não apenas da tradução palavra por palavra."
       ],
       "warnings": [
         "Good night costuma ser uma despedida, não uma saudação ao chegar."
@@ -2124,10 +2146,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Introductions": {
       "theory": [
-        "Para apresentar-se, use I'm ou My name is; para apresentar outra pessoa, This is. Nice to meet you é comum em primeiros encontros."
+        "Para apresentar-se, use I'm ou My name is; para apresentar outra pessoa, This is. Nice to meet you é comum em primeiros encontros.",
+        "Uma apresentação pessoal pode incluir nome, origem, residência, profissão e interesses. My name is e I'm introduzem identidade; I'm from informa origem; I live in descreve residência. Para apresentar outra pessoa, use This is seguido do nome e, quando pertinente, da relação com o interlocutor. Nice to meet you é frequente em primeiros encontros. Where are you from? e Where do you live? não são equivalentes, pois origem e residência podem ser diferentes."
       ],
       "worked": [
-        "I'm Lucas. This is my colleague, Mia. Nice to meet you both."
+        "I'm Lucas. This is my colleague, Mia. Nice to meet you both.",
+        "Leia: Hi, I'm Lucas. I'm from Brazil, but I live in Canada. I'm a student. This is my friend Maya. — Nice to meet you both. I'm Alex. Where do you study? A apresentação informa que Lucas é brasileiro de origem, reside no Canadá e é estudante; Maya é apresentada como amiga. Alex pergunta onde ele estuda, não de onde ele veio. Observe que I'm a student utiliza artigo indefinido antes de profissão ou classificação contável singular. Em uma apresentação de idade, use I'm twenty years old, e não I have twenty years. Pratique criar um perfil fictício com quatro dados e apresentá-lo em voz alta. Em seguida, formule duas perguntas sobre informações não mencionadas. Compare uma apresentação breve em contexto informal com uma apresentação profissional que inclui responsabilidades. O objetivo é selecionar vocabulário suficiente para estabelecer diálogo, sem reproduzir uma sequência fixa independente da situação."
       ],
       "warnings": [
         "Não traduza idade com have: I'm 25 years old."
@@ -2138,10 +2162,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Numbers": {
       "theory": [
-        "Números cardinais representam quantidades; ordinais representam posições. A grafia de forty, twelve e fifth merece atenção, assim como os contrastes thirteen/thirty."
+        "Números cardinais representam quantidades; ordinais representam posições. A grafia de forty, twelve e fifth merece atenção, assim como os contrastes thirteen/thirty.",
+        "Os números cardinais indicam quantidades, preços, horários e medidas; os ordinais indicam ordem. As formas thirteen, fourteen e fifteen precisam ser distinguidas de thirty, forty e fifty. Em números de 21 a 99 que combinam dezenas e unidades, a escrita costuma utilizar hífen, como twenty-six. Hundred não recebe plural quando precedido por quantidade definida: two hundred people. Já hundreds of people descreve quantidade aproximada ou indefinida. Ordinais como first, second, third, fifth e twelfth possuem formas particulares."
       ],
       "worked": [
-        "Twenty-one = 21; one hundred and five = 105; second = 2º."
+        "Twenty-one = 21; one hundred and five = 105; second = 2º.",
+        "Considere um aviso fictício: The third group has thirty-two students, and the fourth group has twenty-eight. The total is sixty students. Third e fourth identificam posição; thirty-two e twenty-eight expressam quantidades. Em uma loja, The price is thirteen dollars and fifty cents representa 13,50 dólares, não 30,15. Em um diálogo, Did you say fourteen or forty? — Fourteen, one four, a confirmação evita ambiguidade auditiva. Pratique escrever 17, 70, 45, 54, 12º e 21º: seventeen, seventy, forty-five, fifty-four, twelfth e twenty-first. Depois formule duas frases com cardinais e uma com ordinal. Para decimais, three point zero five corresponde a 3,05, mantendo a leitura dos algarismos após point. Em endereços ou telefones, o agrupamento pode variar. Confirme números importantes em vez de depender apenas da primeira impressão sonora."
       ],
       "warnings": [
         "Não confunda fourteen com forty nem escreva fourty."
@@ -2152,10 +2178,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Days of the week": {
       "theory": [
-        "Os dias são Monday, Tuesday, Wednesday, Thursday, Friday, Saturday e Sunday. Nomes de dias têm inicial maiúscula e geralmente recebem on para datas ou rotinas semanais."
+        "Os dias são Monday, Tuesday, Wednesday, Thursday, Friday, Saturday e Sunday. Nomes de dias têm inicial maiúscula e geralmente recebem on para datas ou rotinas semanais.",
+        "Os sete dias da semana recebem inicial maiúscula em inglês: Monday, Tuesday, Wednesday, Thursday, Friday, Saturday e Sunday. On Monday identifica um dia específico; on Mondays geralmente descreve recorrência. Every Monday também indica repetição e normalmente não requer on. Weekday significa dia útil ou dia de semana conforme contexto, e weekend designa fim de semana. Expressões como next Friday e last Tuesday estabelecem relações temporais, mas sua interpretação exata pode depender do dia em que são utilizadas."
       ],
       "worked": [
-        "I work on Mondays. The meeting is on Thursday."
+        "I work on Mondays. The meeting is on Thursday.",
+        "Leia a agenda fictícia: The English club meets on Tuesdays and Thursdays. This week, Thursday's meeting has been moved to Friday at four. There is no meeting on Saturday. A rotina prevê encontros às terças e quintas; nesta semana, o encontro de quinta foi transferido para sexta às 16h. O sábado não possui encontro. Não conclua que a alteração é permanente. Compare I study on Mondays e I'm studying on Monday this week: a primeira indica hábito; a segunda, plano específico. Em What day is the meeting?, o interlocutor pergunta o dia; em What time is it?, pergunta horário, conforme contexto. Pratique escrever uma agenda de três atividades, indicando dia e horário. Depois formule uma pergunta de confirmação, Do you mean this Friday or next Friday? A estratégia é útil quando expressões relativas podem ser interpretadas de formas diferentes. Revise maiúsculas e preposições antes de concluir."
       ],
       "warnings": [
         "Não use at Monday para indicar o dia de um compromisso."
@@ -2166,10 +2194,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Family members": {
       "theory": [
-        "Termos de parentesco incluem parents, siblings, grandparents, aunt, uncle e cousin. O possessivo 's e os adjetivos possessivos ajudam a indicar relações."
+        "Termos de parentesco incluem parents, siblings, grandparents, aunt, uncle e cousin. O possessivo 's e os adjetivos possessivos ajudam a indicar relações.",
+        "O vocabulário de parentesco inclui mother, father, parents, brother, sister, siblings, grandparents, aunt, uncle e cousin. Parents normalmente significa pais, não parentes em sentido amplo; relatives designa familiares ou parentes de maneira mais abrangente. Sibling pode referir-se a irmão ou irmã. O possessivo 's estabelece relações, como Ana's brother, enquanto my, your e their acompanham substantivos. Estruturas familiares são diversas, e o vocabulário deve descrever a situação apresentada sem pressupor uma composição familiar única."
       ],
       "worked": [
-        "My mother's brother is my uncle. My aunt's daughter is my cousin."
+        "My mother's brother is my uncle. My aunt's daughter is my cousin.",
+        "Leia: Sofia has two siblings. Her brother is a teacher, and her sister lives near their grandparents. Their aunt visits them on weekends. O texto informa que Sofia possui dois irmãos no sentido abrangente: um irmão e uma irmã. Their grandparents retoma os avós do grupo; their aunt designa a tia. Them provavelmente retoma os familiares mencionados conforme a situação, mas o trecho não especifica exatamente quais pessoas recebem a visita. Compare My mother's sister is my aunt e My uncle's child is my cousin. Em uma atividade, desenhe uma árvore familiar fictícia e formule cinco relações utilizando possessivos. Depois responda Who is Leo's grandmother? com base apenas no desenho criado. Não use parents para todos os integrantes da família. Ao descrever pessoas reais, respeite a maneira como elas identificam suas relações. O objetivo linguístico é compreender nomes de parentesco e referências, não presumir responsabilidades ou características individuais."
       ],
       "warnings": [
         "Parents significa pais, não parentes em geral; relatives significa parentes."
@@ -2180,10 +2210,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Food and drinks": {
       "theory": [
-        "Alimentos e bebidas incluem bread, rice, vegetables, meat, juice e water. Substantivos incontáveis podem ser quantificados por unidades ou recipientes."
+        "Alimentos e bebidas incluem bread, rice, vegetables, meat, juice e water. Substantivos incontáveis podem ser quantificados por unidades ou recipientes.",
+        "Substantivos contáveis designam itens que podem ser enumerados, como apple, egg e sandwich. Bread, rice, milk e water são geralmente incontáveis quando indicam substâncias ou alimentos em sentido geral. Para quantificar, utilize a slice of bread, a bowl of rice, a glass of water ou two bottles of milk. Some e any são frequentes em contextos de quantidade não especificada. Verbos como eat, drink, cook e have descrevem ações distintas, enquanto menu e meal não são equivalentes."
       ],
       "worked": [
-        "I'd like some rice and a glass of water. She bought two loaves of bread."
+        "I'd like some rice and a glass of water. She bought two loaves of bread.",
+        "Leia: We need some bread, six eggs and a bottle of milk for breakfast. Do we have any fruit? — Yes, there are three apples in the kitchen. A lista inclui pão sem quantidade exata, seis ovos, uma garrafa de leite e três maçãs disponíveis. Any aparece na pergunta sobre fruta. Em Could I have some water, please?, some pode ocorrer em pedido, portanto não é correto afirmar que any aparece em todas as perguntas. Compare I'd like two coffees, que pode indicar duas porções de café em contexto comercial, com I drink coffee every morning, que utiliza o alimento em sentido geral. Pratique montar uma lista de compras com três itens contáveis e três incontáveis, especificando unidades quando necessário. Depois formule duas perguntas sobre disponibilidade e quantidade. Evite adicionar plural indiscriminadamente a palavras como bread. A forma escolhida depende de como a quantidade é conceptualizada no contexto."
       ],
       "warnings": [
         "Não use two breads para duas unidades de pão em sentido genérico; especifique loaves ou rolls."
@@ -2194,10 +2226,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Numbers and quantities": {
       "theory": [
-        "How many é usado com plurais contáveis; how much, com incontáveis ou preço. Some, any, a few e a little expressam quantidades de modo dependente da estrutura e do contexto."
+        "How many é usado com plurais contáveis; how much, com incontáveis ou preço. Some, any, a few e a little expressam quantidades de modo dependente da estrutura e do contexto.",
+        "How many acompanha substantivos contáveis plurais, como How many students?, enquanto how much acompanha quantidades incontáveis, como How much water?, ou perguntas de preço, como How much is this? A few indica uma pequena quantidade de itens contáveis; a little, pequena quantidade de uma substância ou grandeza incontável. Few e little sem artigo frequentemente enfatizam escassez. Some e any dependem de polaridade e função comunicativa. A lot of pode acompanhar tanto contáveis quanto incontáveis em usos comuns."
       ],
       "worked": [
-        "How many apples do you need? How much milk is left? A few apples and a little milk."
+        "How many apples do you need? How much milk is left? A few apples and a little milk.",
+        "Leia: We have a few apples and a little milk, but we don't have enough bread. — How many apples are there? — Four. — How much milk is left? — About half a litre. As maçãs são contáveis; leite e pão são tratados como incontáveis. Half a litre informa quantidade aproximada de leite. Compare Few students attended the meeting com A few students attended the meeting: ambas indicam números reduzidos, mas a primeira destaca escassez e a segunda reconhece a existência de alguns participantes. Em How much are these shoes?, much solicita preço apesar de shoes ser plural. Pratique escolher entre many e much em perguntas sobre books, money, chairs e time. Depois complete uma descrição de estoque fictício com a few, a little e enough. Não confunda número de embalagens com quantidade da substância: two bottles of water especifica recipientes, enquanto two litres of water especifica volume."
       ],
       "warnings": [
         "Não use many milk nem a few water na acepção incontável."
@@ -2208,10 +2242,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Months and seasons": {
       "theory": [
-        "Meses vão de January a December; seasons incluem spring, summer, autumn/fall e winter. In é comum para meses e estações; on, para datas específicas."
+        "Meses vão de January a December; seasons incluem spring, summer, autumn/fall e winter. In é comum para meses e estações; on, para datas específicas.",
+        "Os meses recebem inicial maiúscula: January, February, March, April, May, June, July, August, September, October, November e December. As estações são spring, summer, autumn ou fall e winter, normalmente em minúscula. Use in July para indicar mês e on July 15 para indicar data específica. A associação entre estação e mês depende do hemisfério e da região; o vocabulário inglês não determina padrões climáticos universais. Expressões como early May e late December indicam partes aproximadas de um mês."
       ],
       "worked": [
-        "My birthday is in July. The event is on July 10. In Brazil, July is in winter."
+        "My birthday is in July. The event is on July 10. In Brazil, July is in winter.",
+        "Leia: The course starts in March and ends on November 20. The school offers a short break in July. Our partners in another country have their summer holiday during a different period. O início ocorre em março, o encerramento em 20 de novembro e a pausa em julho. O trecho não determina qual estação corresponde a julho em cada local. Compare In winter, the days are shorter in this region com In December, the office closes for a week: a primeira relaciona condição a uma estação específica do contexto, a segunda indica período de funcionamento. Pratique elaborar um calendário fictício com três datas e dois meses sem dia específico. Escreva frases usando in e on corretamente. Se uma data for apresentada como 03/04, confirme se representa 3 de abril ou 4 de março conforme a convenção utilizada. Nomes escritos de meses reduzem essa ambiguidade em comunicações internacionais."
       ],
       "warnings": [
         "Estações não coincidem entre hemisférios; não generalize o calendário climático."
@@ -2222,10 +2258,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Colors and descriptions": {
       "theory": [
-        "Adjetivos de cor, tamanho e forma geralmente precedem o substantivo ou seguem verbos de ligação. Não recebem marca de plural. A ordem de vários adjetivos depende de seu tipo e ênfase."
+        "Adjetivos de cor, tamanho e forma geralmente precedem o substantivo ou seguem verbos de ligação. Não recebem marca de plural. A ordem de vários adjetivos depende de seu tipo e ênfase.",
+        "Adjetivos descrevem características como cor, tamanho, forma e condição. Em inglês, normalmente precedem o substantivo em posição atributiva: a small round table. Também podem aparecer após verbos de ligação: The table is small. Não recebem marcas de plural ou gênero. Quando vários adjetivos aparecem juntos, existem tendências de ordenação, como avaliação, tamanho, idade, forma, cor e material, mas o contexto pode alterar a ênfase. Light e dark modificam cores; striped e plain descrevem padrões."
       ],
       "worked": [
-        "A small red bag; two large green boxes; the boxes are green."
+        "A small red bag; two large green boxes; the boxes are green.",
+        "Leia: There are two small blue boxes and a large rectangular wooden box on the shelf. The blue boxes are empty, but the wooden one is full. O trecho descreve duas caixas azuis pequenas e uma caixa de madeira grande e retangular. Blue permanece invariável no plural; one retoma box na segunda frase. Em Which box do you need? — The large one, a resposta identifica o objeto por tamanho. Compare a red cotton shirt com The shirt is red and made of cotton: a primeira combina descritores antes do substantivo; a segunda os apresenta depois do verbo. Pratique descrever três objetos fictícios usando cor e tamanho, depois peça a um colega que identifique cada um. Se dois objetos possuem a mesma cor, acrescente outra propriedade para eliminar ambiguidade. Evite transformar uma ordem usual de adjetivos em regra rígida para toda construção. A precisão da descrição deve permitir reconhecer o referente."
       ],
       "warnings": [
         "Não escreva greens boxes: plural pertence ao substantivo."
@@ -2236,10 +2274,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Clothes and accessories": {
       "theory": [
-        "Vocabulário de vestuário inclui shirt, trousers/pants, dress, shoes e belt. Certos nomes de peças são pluralizados convencionalmente, como trousers, e admitem a pair of."
+        "Vocabulário de vestuário inclui shirt, trousers/pants, dress, shoes e belt. Certos nomes de peças são pluralizados convencionalmente, como trousers, e admitem a pair of.",
+        "Shirt, T-shirt, dress, skirt, jacket, shoes e belt designam peças de vestuário e acessórios. Trousers é comum em variedades britânicas; pants em variedades estadunidenses pode designar calças, embora tenha outros usos regionais. Algumas palavras são convencionalmente plurais, como trousers, jeans e shorts. Para contar peças, utilize a pair of jeans ou two pairs of trousers. Wear indica estar usando ou usar habitualmente; put on descreve a ação de vestir; take off pode descrever retirar uma peça."
       ],
       "worked": [
-        "I'm wearing a jacket and a pair of jeans. These shoes are too small."
+        "I'm wearing a jacket and a pair of jeans. These shoes are too small.",
+        "Leia: Mia is wearing a white shirt, black trousers and brown shoes. She puts on a jacket before leaving because it is cold outside. A primeira frase descreve as roupas que Mia está usando; a segunda apresenta a ação de colocar uma jaqueta. Em How much are these jeans? — They're forty dollars, o plural exige are. Para indicar uma peça, diga This pair of jeans is comfortable, pois o núcleo pair é singular. Compare I wear glasses every day e I'm wearing sunglasses today: a primeira indica hábito; a segunda, situação atual. Em uma loja, Could I try this jacket on? solicita experimentar a jaqueta; Do you have it in a larger size? pergunta sobre tamanho disponível. Pratique montar uma descrição de vestuário com quatro itens e um diálogo de compra. Observe que a escolha de roupas varia conforme preferências, clima e contexto cultural; não deduza identidade ou características pessoais apenas pelo vestuário."
       ],
       "warnings": [
         "Não use a jeans para uma calça jeans na construção padrão."
