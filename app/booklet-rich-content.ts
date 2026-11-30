@@ -7995,6 +7995,178 @@ const portugueseEditorial:Record<string,Record<string,DeepChapter>>={
         "Analise 'Os estudantes visitaram uma biblioteca'. Resposta: estudantes é núcleo do sujeito; biblioteca é núcleo do objeto direto; os é artigo definido e uma é indefinido."
       ]
     }
+  },
+  "Adjetivos e advérbios": {
+    "Adjetivos e caracterização": {
+      "theory": [
+        "O adjetivo atribui propriedades, estados ou classificações a um substantivo. Pode integrar o grupo nominal ou funcionar como predicativo, dependendo da estrutura da oração.",
+        "A posição do adjetivo pode modificar o sentido. Um grande homem sugere avaliação positiva, enquanto um homem grande pode indicar dimensão física.",
+        "A caracterização pode ser objetiva ou avaliativa. Em textos argumentativos, a escolha de adjetivos revela posicionamentos e contribui para a construção da imagem do referente."
+      ],
+      "worked": [
+        "Em 'A estrada longa terminou', longa modifica estrada.",
+        "Em 'A estrada parecia longa', longa funciona como predicativo do sujeito."
+      ],
+      "warnings": [
+        "Não confunda classe gramatical com função sintática."
+      ],
+      "check": [
+        "Identifique o adjetivo em 'As crianças estavam felizes'. Resposta: felizes, predicativo do sujeito."
+      ]
+    },
+    "Adjetivos pátrios e relacionais": {
+      "theory": [
+        "Adjetivos pátrios indicam origem geográfica ou vínculo com uma localidade, como brasileiro, paulista e português.",
+        "Adjetivos relacionais classificam substantivos por sua associação com uma área, instituição ou matéria. Em política ambiental, ambiental estabelece relação com o meio ambiente.",
+        "Adjetivos relacionais geralmente não admitem gradação na leitura classificatória. O contexto, entretanto, pode permitir usos figurados ou avaliativos."
+      ],
+      "worked": [
+        "Literatura brasileira indica vínculo com o Brasil.",
+        "Exame cardíaco indica relação com o coração, não intensidade de uma qualidade."
+      ],
+      "warnings": [
+        "Não confunda paulista, relativo ao estado, com paulistano, relativo à cidade de São Paulo."
+      ],
+      "check": [
+        "Identifique a relação em 'energia solar'. Resposta: energia associada ao Sol."
+      ]
+    },
+    "Locuções adjetivas": {
+      "theory": [
+        "Locuções adjetivas são grupos de palavras que exercem função semelhante à de um adjetivo, frequentemente formados por preposição e substantivo.",
+        "A equivalência entre locução e adjetivo depende do sentido contextual. Nem toda locução possui um adjetivo correspondente que preserve exatamente a interpretação.",
+        "A análise deve verificar qual substantivo é modificado e qual relação é estabelecida. Um grupo preposicionado também pode funcionar como complemento nominal ou adjunto adverbial."
+      ],
+      "worked": [
+        "Amor de mãe pode corresponder a amor materno.",
+        "Luz do Sol pode corresponder a luz solar."
+      ],
+      "warnings": [
+        "Não classifique toda expressão iniciada por de como locução adjetiva."
+      ],
+      "check": [
+        "Substitua 'proteção dos dentes' por expressão equivalente. Resposta possível: proteção dentária."
+      ]
+    },
+    "Concordância do adjetivo": {
+      "theory": [
+        "O adjetivo geralmente concorda em gênero e número com o substantivo a que se refere. Adjetivos uniformes apresentam a mesma forma para masculino e feminino.",
+        "Quando um adjetivo posposto modifica dois substantivos de gêneros diferentes, o masculino plural é uma possibilidade normativa; a concordância com o mais próximo também pode ocorrer em determinadas construções atributivas.",
+        "A função predicativa exige atenção à totalidade dos referentes. A interpretação deve indicar claramente se o adjetivo caracteriza um ou vários núcleos."
+      ],
+      "worked": [
+        "Meninas estudiosas: feminino plural.",
+        "O caderno e a mochila estavam novos: predicativo masculino plural."
+      ],
+      "warnings": [
+        "Não flexione advérbios como se fossem adjetivos."
+      ],
+      "check": [
+        "Corrija 'As tarefas ficaram difícil'. Resposta: As tarefas ficaram difíceis."
+      ]
+    },
+    "Grau comparativo": {
+      "theory": [
+        "O comparativo estabelece relação entre propriedades de dois referentes ou entre duas propriedades do mesmo referente.",
+        "As construções de superioridade, igualdade e inferioridade empregam, respectivamente, mais, tão e menos, associados a conectores comparativos adequados.",
+        "Alguns adjetivos apresentam comparativos sintéticos, como melhor e pior. Em certos contextos, formas analíticas são possíveis quando se comparam qualidades diferentes do mesmo referente."
+      ],
+      "worked": [
+        "Ana é mais alta que Pedro: superioridade.",
+        "Ana é tão alta quanto Pedro: igualdade."
+      ],
+      "warnings": [
+        "Evite mais melhor na comparação comum de qualidade."
+      ],
+      "check": [
+        "Transforme 'João é alto' em comparação de inferioridade com Ana. Resposta: João é menos alto que Ana."
+      ]
+    },
+    "Grau superlativo": {
+      "theory": [
+        "O superlativo intensifica uma propriedade ou destaca um referente em relação a um conjunto.",
+        "O superlativo absoluto pode ser analítico, com intensificadores como muito, ou sintético, com formas como altíssimo. O relativo compara um elemento com os demais de um grupo.",
+        "A formação sintética apresenta variantes e formas lexicalizadas, como paupérrimo e pobríssimo. A escolha depende da norma, do registro e do adjetivo empregado."
+      ],
+      "worked": [
+        "Muito rápido e rapidíssimo são superlativos absolutos.",
+        "A mais rápida da turma é superlativo relativo de superioridade."
+      ],
+      "warnings": [
+        "Não confunda superlativo relativo com comparação entre apenas dois referentes."
+      ],
+      "check": [
+        "Classifique 'extremamente difícil'. Resposta: superlativo absoluto analítico."
+      ]
+    },
+    "Advérbios de tempo e lugar": {
+      "theory": [
+        "Advérbios de tempo situam acontecimentos temporalmente; advérbios de lugar estabelecem referências espaciais.",
+        "Essas palavras podem modificar verbos ou incidir sobre a oração inteira. Seu sentido pode depender da situação de fala, como hoje, aqui e amanhã.",
+        "A mobilidade sintática permite deslocar muitos adjuntos adverbiais, embora a posição possa alterar a ênfase e a organização informacional."
+      ],
+      "worked": [
+        "Ontem estudamos: ontem situa a ação no tempo.",
+        "Os livros estão ali: ali indica lugar."
+      ],
+      "warnings": [
+        "Não confunda advérbio com substantivo apenas porque ambos podem expressar tempo."
+      ],
+      "check": [
+        "Identifique os advérbios em 'Amanhã estaremos aqui'. Resposta: amanhã, tempo; aqui, lugar."
+      ]
+    },
+    "Advérbios de modo e intensidade": {
+      "theory": [
+        "Advérbios de modo caracterizam a maneira como uma ação ocorre. Advérbios de intensidade graduam propriedades, ações ou outros advérbios.",
+        "Muitos advérbios de modo terminam em -mente, mas essa terminação não é obrigatória. Bem e mal também podem indicar modo.",
+        "A classe depende da função contextual. Muito pode ser advérbio invariável em muito cansadas ou quantificador variável em muitas tarefas."
+      ],
+      "worked": [
+        "Ela respondeu calmamente: modo.",
+        "As questões eram muito difíceis: intensidade."
+      ],
+      "warnings": [
+        "Não flexione muito quando modifica um adjetivo."
+      ],
+      "check": [
+        "Corrija 'Elas estavam meias cansadas'. Resposta: Elas estavam meio cansadas; meio é advérbio."
+      ]
+    },
+    "Locuções adverbiais": {
+      "theory": [
+        "Locuções adverbiais são grupos de palavras que desempenham função adverbial, expressando circunstâncias como tempo, lugar, modo ou causa.",
+        "Frequentemente apresentam preposição seguida de um grupo nominal. A classificação depende da relação semântica com o verbo ou a oração.",
+        "A posição e a extensão da locução podem influenciar a pontuação. Adjuntos adverbiais deslocados admitem ou exigem vírgula conforme a construção e a clareza."
+      ],
+      "worked": [
+        "De manhã, estudamos: locução temporal.",
+        "Ele respondeu com cuidado: locução de modo."
+      ],
+      "warnings": [
+        "Não classifique uma locução apenas pela preposição inicial."
+      ],
+      "check": [
+        "Classifique 'às pressas' em 'Saiu às pressas'. Resposta: locução adverbial de modo."
+      ]
+    },
+    "Revisão: adjetivo ou advérbio?": {
+      "theory": [
+        "A distinção entre adjetivo e advérbio depende principalmente do termo modificado. Adjetivos caracterizam substantivos; advérbios podem modificar verbos, adjetivos, outros advérbios ou orações.",
+        "A concordância fornece uma pista importante: adjetivos geralmente variam em gênero e número, enquanto advérbios são invariáveis.",
+        "Algumas formas apresentam usos distintos sem mudança gráfica. Compare alto em muros altos e falar alto, observando a função sintática e o significado."
+      ],
+      "worked": [
+        "As atletas correram rápido: rápido funciona adverbialmente.",
+        "As atletas rápidas venceram: rápidas é adjetivo."
+      ],
+      "warnings": [
+        "Não classifique palavras isoladas sem examinar o contexto."
+      ],
+      "check": [
+        "Compare 'Elas falam baixo' e 'As mesas são baixas'. Resposta: baixo tem função adverbial; baixas é adjetivo."
+      ]
+    }
   }
 };
 function norm(s:string){return s.toLocaleLowerCase("pt-BR").normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim();}
