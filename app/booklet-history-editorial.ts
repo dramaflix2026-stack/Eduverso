@@ -852,5 +852,999 @@ export const historyEditorial: Record<string, Record<string, DeepChapter>> = {
         "A fragmentação política posterior relacionou-se a múltiplas disputas regionais e institucionais."
       ]
     }
+  },
+  "Brasil Colonial": {
+    "Povos indígenas": {
+      "theory": [
+        "Antes da colonização portuguesa, o território hoje brasileiro era habitado por sociedades indígenas com línguas, cosmologias, técnicas e organizações políticas variadas. Agricultura, pesca, caça, coleta e manejo florestal assumiam formas distintas segundo o ambiente e as tradições locais."
+      ],
+      "worked": [
+        "Vestígios de terras pretas amazônicas e estruturas de assentamento revelam intervenções humanas duradouras na paisagem, contrariando a ideia de uma floresta historicamente intocada."
+      ],
+      "warnings": [
+        "Não trate os povos indígenas como uma cultura única, nem como populações sem história."
+      ],
+      "check": [
+        "A diversidade linguística e territorial é fundamental para compreender as sociedades indígenas."
+      ]
+    },
+    "Chegada portuguesa": {
+      "theory": [
+        "A expedição de Pedro Álvares Cabral chegou à costa em abril de 1500, no contexto das navegações portuguesas e da disputa europeia por rotas comerciais. O contato inicial abriu relações desiguais de intercâmbio, apropriação territorial e violência que se ampliaram com a colonização."
+      ],
+      "worked": [
+        "A carta de Pero Vaz de Caminha registra uma perspectiva portuguesa sobre o encontro. Sua análise exige considerar a finalidade do documento e a ausência de relatos indígenas equivalentes naquela fonte."
+      ],
+      "warnings": [
+        "Chegada portuguesa não significa descoberta de território desabitado ou início da história local."
+      ],
+      "check": [
+        "O contato de 1500 deve ser situado na expansão marítima e nas histórias indígenas preexistentes."
+      ]
+    },
+    "Pau-brasil": {
+      "theory": [
+        "A exploração do pau-brasil, valorizado por sua madeira e corante, integrou os primeiros circuitos comerciais portugueses no litoral. Feitorias e trocas com grupos indígenas precederam e coexistiram com formas mais intensas de ocupação e coerção."
+      ],
+      "worked": [
+        "O escambo podia envolver madeira obtida por trabalhadores indígenas em troca de objetos europeus; alianças e disputas locais influenciavam a relação comercial."
+      ],
+      "warnings": [
+        "Não confunda exploração inicial de recursos com ocupação agrícola uniforme de todo o território."
+      ],
+      "check": [
+        "A extração do pau-brasil integrou redes mercantis atlânticas."
+      ]
+    },
+    "Capitanias hereditárias": {
+      "theory": [
+        "A Coroa portuguesa instituiu capitanias hereditárias na década de 1530, concedendo extensas faixas territoriais a donatários, com direitos e deveres definidos por instrumentos jurídicos. Buscava incentivar ocupação, defesa e exploração sem assumir integralmente seus custos."
+      ],
+      "worked": [
+        "Pernambuco e São Vicente obtiveram resultados econômicos importantes em fases iniciais, enquanto outras capitanias enfrentaram problemas de recursos, conflitos e administração."
+      ],
+      "warnings": [
+        "Donatários não eram proprietários soberanos independentes da Coroa; seus poderes eram delimitados."
+      ],
+      "check": [
+        "As capitanias combinaram delegação administrativa e interesses econômicos coloniais."
+      ]
+    },
+    "Governo-geral": {
+      "theory": [
+        "Criado em 1548 e instalado em Salvador em 1549 com Tomé de Sousa, o governo-geral buscou ampliar coordenação administrativa, defesa e fiscalização colonial. Coexistiu com capitanias e instituições locais."
+      ],
+      "worked": [
+        "A criação de Salvador como centro administrativo favoreceu articulação entre autoridades régias, interesses econômicos e instituições religiosas, sem eliminar disputas locais."
+      ],
+      "warnings": [
+        "O governo-geral não extinguiu imediatamente as capitanias hereditárias."
+      ],
+      "check": [
+        "A medida reforçou a presença administrativa da Coroa portuguesa."
+      ]
+    },
+    "Economia açucareira": {
+      "theory": [
+        "A produção açucareira colonial articulou cultivo de cana, engenhos, terras, crédito e comércio atlântico. Expandiu-se especialmente em áreas litorâneas do Nordeste, apoiada em trabalho coercivo indígena e, crescentemente, africano escravizado."
+      ],
+      "worked": [
+        "O engenho compreendia instalações de processamento e relações de produção que incluíam lavradores, senhores, trabalhadores livres e escravizados. O açúcar circulava por redes comerciais internacionais."
+      ],
+      "warnings": [
+        "A economia colonial não se limitava ao açúcar; produção de alimentos, pecuária e comércio interno também eram relevantes."
+      ],
+      "check": [
+        "A análise deve relacionar produção, escravização, propriedade e mercados atlânticos."
+      ]
+    },
+    "Escravidão africana": {
+      "theory": [
+        "A escravização de africanos e seus descendentes sustentou atividades econômicas coloniais por meio de coerção, violência e restrição de direitos. O tráfico atlântico conectou regiões africanas e americanas, e pessoas escravizadas desenvolveram formas variadas de resistência e organização comunitária."
+      ],
+      "worked": [
+        "Quilombos, negociações cotidianas, ações judiciais, preservação de vínculos familiares e práticas culturais demonstram agência histórica em condições de opressão."
+      ],
+      "warnings": [
+        "Evite descrever pessoas escravizadas exclusivamente como mão de obra ou negar sua capacidade de ação."
+      ],
+      "check": [
+        "A escravidão constituiu uma instituição econômica, jurídica e social, não apenas uma relação laboral."
+      ]
+    },
+    "Bandeirismo": {
+      "theory": [
+        "Expedições conhecidas como bandeiras partiram sobretudo de São Paulo e envolveram busca de metais, captura e escravização de indígenas e outras atividades. Sua expansão relacionou-se a disputas territoriais e interesses econômicos."
+      ],
+      "worked": [
+        "Ataques a missões jesuíticas e a comunidades indígenas evidenciam o caráter coercitivo de muitas expedições; a expansão territorial portuguesa também foi consolidada por negociações diplomáticas posteriores."
+      ],
+      "warnings": [
+        "Não confunda bandeirismo com exploração heroica de espaços vazios."
+      ],
+      "check": [
+        "A expansão colonial deve ser analisada junto às consequências para populações indígenas."
+      ]
+    },
+    "Mineração": {
+      "theory": [
+        "A descoberta e exploração de ouro em escala significativa no final do século XVII e no século XVIII transformaram a ocupação do interior, a fiscalidade régia e os circuitos comerciais. O trabalho escravizado permaneceu central, embora existissem ocupações livres diversas."
+      ],
+      "worked": [
+        "Vilas mineradoras estimularam mercados de alimentos, animais de transporte, serviços e manufaturas. A Coroa instituiu mecanismos de arrecadação como o quinto."
+      ],
+      "warnings": [
+        "A mineração não eliminou a agricultura, a escravidão ou a concentração de riqueza."
+      ],
+      "check": [
+        "A urbanização mineradora ampliou conexões econômicas entre diferentes regiões coloniais."
+      ]
+    },
+    "Inconfidência Mineira": {
+      "theory": [
+        "A Inconfidência Mineira de 1789 foi uma conspiração contra o domínio português associada a tensões fiscais, interesses de setores locais e circulação de ideias de autonomia e república. Seus participantes apresentavam projetos e interesses diferentes."
+      ],
+      "worked": [
+        "A investigação e repressão do movimento resultaram em condenações; Tiradentes foi executado em 1792. Sua imagem foi posteriormente reelaborada como símbolo republicano."
+      ],
+      "warnings": [
+        "O movimento não defendia de forma consensual a abolição da escravidão nem chegou a instaurar um governo."
+      ],
+      "check": [
+        "É necessário distinguir a conspiração de 1789 de suas representações políticas posteriores."
+      ]
+    }
+  },
+  "Brasil Império": {
+    "Independência de 1822": {
+      "theory": [
+        "A Independência resultou de conflitos sobre autoridade e autonomia após a transferência da corte portuguesa em 1808 e a Revolução Liberal do Porto de 1820. A ruptura política de 1822 estabeleceu uma monarquia independente, consolidada por disputas e negociações em diferentes províncias."
+      ],
+      "worked": [
+        "A resistência e os conflitos na Bahia, cuja independência local se consolidou em 1823, demonstram que a formação do novo Estado não se resumiu ao episódio do Ipiranga."
+      ],
+      "warnings": [
+        "A independência não aboliu a escravidão nem instituiu cidadania universal."
+      ],
+      "check": [
+        "Ruptura política e permanência das hierarquias sociais coexistiram em 1822."
+      ]
+    },
+    "Constituição de 1824": {
+      "theory": [
+        "A Constituição outorgada por D. Pedro I em 1824 organizou a monarquia constitucional brasileira, instituiu quatro poderes e definiu mecanismos censitários de participação eleitoral. O Poder Moderador conferia ao imperador competências relevantes na organização institucional."
+      ],
+      "worked": [
+        "A dissolução da Assembleia Constituinte de 1823 precedeu a outorga constitucional. A Confederação do Equador expressou oposição à centralização em parte do Nordeste."
+      ],
+      "warnings": [
+        "Não confunda existência de constituição com plena democracia ou igualdade de direitos efetivos."
+      ],
+      "check": [
+        "O Poder Moderador distinguia-se dos poderes Executivo, Legislativo e Judiciário."
+      ]
+    },
+    "Primeiro Reinado": {
+      "theory": [
+        "O Primeiro Reinado (1822–1831) foi marcado pela construção do Estado independente, pela Constituição de 1824, por conflitos entre centralização e autonomia provincial e por dificuldades políticas e financeiras."
+      ],
+      "worked": [
+        "A Guerra da Cisplatina contribuiu para desgaste do governo, juntamente com disputas internas e críticas à atuação de D. Pedro I. A independência uruguaia foi reconhecida em 1828."
+      ],
+      "warnings": [
+        "Não explique a instabilidade do período somente pela personalidade do imperador."
+      ],
+      "check": [
+        "A consolidação institucional envolveu conflitos sobre distribuição de poder e recursos."
+      ]
+    },
+    "Abdicação": {
+      "theory": [
+        "D. Pedro I abdicou em 7 de abril de 1831, diante de crescente oposição política, tensões econômicas e disputas em torno de seu governo. Seu filho, Pedro de Alcântara, era menor de idade, exigindo a formação de regências."
+      ],
+      "worked": [
+        "A abdicação modificou o centro do poder político sem encerrar a monarquia. O período seguinte intensificou debates entre autonomia provincial e centralização."
+      ],
+      "warnings": [
+        "Abdicação não equivale à proclamação da República."
+      ],
+      "check": [
+        "A menoridade do herdeiro explica a adoção de um governo regencial."
+      ]
+    },
+    "Período Regencial": {
+      "theory": [
+        "Entre 1831 e 1840, o Império foi governado por regências enquanto Pedro II era menor. Reformas como o Ato Adicional de 1834 alteraram a organização provincial, em meio a disputas políticas e conflitos sociais."
+      ],
+      "worked": [
+        "A criação de assembleias legislativas provinciais ampliou determinados espaços de autonomia; posteriormente, iniciativas centralizadoras reorientaram parte das reformas."
+      ],
+      "warnings": [
+        "O período não foi uma simples ausência de governo ou experiência democrática universal."
+      ],
+      "check": [
+        "A maioridade antecipada de Pedro II em 1840 encerrou a regência."
+      ]
+    },
+    "Revoltas regenciais": {
+      "theory": [
+        "Revoltas regenciais expressaram conflitos distintos envolvendo elites provinciais, populações livres pobres, pessoas escravizadas e outros grupos. Cabanagem, Farroupilha, Balaiada, Sabinada e Revolta dos Malês não possuíam objetivos idênticos."
+      ],
+      "worked": [
+        "A Revolta dos Malês, em Salvador em 1835, envolveu sobretudo africanos muçulmanos escravizados e libertos; a Farroupilha apresentou forte participação de setores proprietários no sul."
+      ],
+      "warnings": [
+        "Não classifique todas as revoltas como separatistas ou movimentos conduzidos exclusivamente por elites."
+      ],
+      "check": [
+        "Compare composição social, reivindicações e contexto regional de cada movimento."
+      ]
+    },
+    "Segundo Reinado": {
+      "theory": [
+        "O Segundo Reinado (1840–1889) combinou estabilidade relativa das instituições imperiais, expansão cafeeira, escravidão, conflitos internacionais e mudanças sociais. Partidos e gabinetes operavam sob influência das competências imperiais."
+      ],
+      "worked": [
+        "O sistema parlamentar brasileiro do período possuía características próprias: o imperador podia intervir na escolha de gabinetes e na dissolução da Câmara, dentro da estrutura constitucional."
+      ],
+      "warnings": [
+        "Estabilidade institucional não significou ausência de violência, exclusão política ou conflitos."
+      ],
+      "check": [
+        "O período terminou com a deposição da monarquia em 1889."
+      ]
+    },
+    "Café e economia": {
+      "theory": [
+        "A expansão cafeeira no século XIX fortaleceu setores proprietários e redes de exportação, crédito, transporte e comércio. A produção deslocou-se e diversificou-se regionalmente; trabalho escravizado e formas de trabalho livre coexistiram durante a transição."
+      ],
+      "worked": [
+        "Ferrovias ligando regiões produtoras a portos reduziram custos de transporte e favoreceram a integração comercial. Imigração e contratos de trabalho tiveram participação crescente em algumas áreas."
+      ],
+      "warnings": [
+        "Não descreva a substituição do trabalho escravizado como automática ou uniforme."
+      ],
+      "check": [
+        "A cafeicultura articulou terra, trabalho, infraestrutura e mercado externo."
+      ]
+    },
+    "Abolicionismo": {
+      "theory": [
+        "O abolicionismo brasileiro reuniu movimentos de pessoas negras, escravizadas e libertas, associações, jornalistas, juristas e outros grupos. A mobilização combinou fugas, ações judiciais, imprensa, campanhas e redes de apoio, pressionando instituições escravistas."
+      ],
+      "worked": [
+        "Luiz Gama utilizou mecanismos jurídicos para defender a liberdade de pessoas escravizadas; organizações abolicionistas também promoveram arrecadações e auxílio a fugas."
+      ],
+      "warnings": [
+        "A abolição não foi concessão isolada da monarquia nem resultado exclusivo da pressão externa."
+      ],
+      "check": [
+        "A resistência das pessoas escravizadas foi componente decisivo do processo abolicionista."
+      ]
+    },
+    "Lei Áurea": {
+      "theory": [
+        "A Lei n.º 3.353, de 13 de maio de 1888, declarou extinta a escravidão no Brasil. Foi resultado de prolongados conflitos e mobilizações, mas não estabeleceu políticas abrangentes de reparação, acesso à terra, educação ou inserção econômica para a população liberta."
+      ],
+      "worked": [
+        "Após a abolição jurídica, trabalhadores negros continuaram enfrentando barreiras de acesso a recursos e instituições, enquanto desenvolveram estratégias próprias de autonomia e organização."
+      ],
+      "warnings": [
+        "Fim legal da escravidão não equivale ao fim do racismo ou da desigualdade racial."
+      ],
+      "check": [
+        "A Lei Áurea representa ruptura jurídica com importantes permanências sociais."
+      ]
+    }
+  },
+  "Brasil República": {
+    "Proclamação de 1889": {
+      "theory": [
+        "A República foi proclamada em 15 de novembro de 1889 por movimento militar associado a disputas entre setores políticos, militares e econômicos e ao desgaste da monarquia. A mudança de regime não resultou de ampla consulta popular."
+      ],
+      "worked": [
+        "O governo provisório de Deodoro da Fonseca iniciou reorganização institucional e substituição da monarquia pelo regime republicano, formalizado constitucionalmente em 1891."
+      ],
+      "warnings": [
+        "A proclamação não deve ser interpretada como participação popular unânime ou democratização imediata."
+      ],
+      "check": [
+        "A mudança de regime ocorreu com continuidade de importantes hierarquias sociais."
+      ]
+    },
+    "Constituição de 1891": {
+      "theory": [
+        "A primeira Constituição republicana estabeleceu federalismo, presidencialismo e separação formal entre Estado e Igreja. Ampliou autonomia estadual, mas manteve importantes restrições eleitorais, como exclusão de analfabetos e, na prática jurídica da época, das mulheres."
+      ],
+      "worked": [
+        "O federalismo permitiu que estados organizassem instituições e receitas próprias dentro da ordem constitucional, fortalecendo elites regionais."
+      ],
+      "warnings": [
+        "Não confunda voto formalmente previsto com participação política universal e livre de coerção."
+      ],
+      "check": [
+        "A Constituição de 1891 substituiu a estrutura monárquica por instituições republicanas federativas."
+      ]
+    },
+    "Coronelismo": {
+      "theory": [
+        "Coronelismo descreve relações de poder local e troca de apoio político na Primeira República, envolvendo elites municipais, autoridades estaduais e mecanismos de controle eleitoral. Dependência econômica e acesso desigual a serviços podiam sustentar essas relações."
+      ],
+      "worked": [
+        "Chefes locais negociavam apoio eleitoral com autoridades estaduais em troca de recursos e influência; eleitores podiam sofrer pressões em contextos de dependência."
+      ],
+      "warnings": [
+        "Não reduza coronelismo à existência de proprietários rurais isolados ou suponha ausência de resistência."
+      ],
+      "check": [
+        "O conceito destaca articulação entre poder privado local e instituições públicas."
+      ]
+    },
+    "Revolta da Vacina": {
+      "theory": [
+        "A Revolta da Vacina ocorreu no Rio de Janeiro em 1904, em contexto de reformas urbanas, remoções, desigualdade social e vacinação obrigatória contra varíola. A oposição reuniu setores diversos, com motivações que ultrapassavam a questão sanitária."
+      ],
+      "worked": [
+        "A demolição de moradias populares e a condução autoritária de determinadas políticas contribuíram para tensões. Medidas de saúde pública devem ser analisadas também pelas condições de implementação."
+      ],
+      "warnings": [
+        "Não interprete o episódio como simples recusa irracional à ciência nem como prova de ineficácia da vacinação."
+      ],
+      "check": [
+        "Políticas sanitárias, direitos individuais e desigualdade urbana estavam entrelaçados no conflito."
+      ]
+    },
+    "Revolução de 1930": {
+      "theory": [
+        "A ruptura de 1930 depôs Washington Luís e impediu a posse de Júlio Prestes, conduzindo Getúlio Vargas ao governo provisório. A crise de 1929, disputas oligárquicas, oposição política e mobilização militar contribuíram para o processo."
+      ],
+      "worked": [
+        "A Aliança Liberal reuniu forças contrárias à candidatura governista. A reorganização posterior reduziu determinadas autonomias estaduais e ampliou a centralização federal."
+      ],
+      "warnings": [
+        "Não atribua a ruptura exclusivamente à crise do café ou considere que eliminou todas as elites anteriores."
+      ],
+      "check": [
+        "1930 inaugurou uma nova configuração política, com rupturas e continuidades."
+      ]
+    },
+    "Estado Novo": {
+      "theory": [
+        "O Estado Novo (1937–1945) foi regime ditatorial de Getúlio Vargas, caracterizado pela suspensão de instituições representativas, repressão, censura, centralização e políticas de organização do trabalho e industrialização."
+      ],
+      "worked": [
+        "A Consolidação das Leis do Trabalho de 1943 sistematizou normas trabalhistas, enquanto o regime restringia autonomia sindical e participação política. Direitos sociais e autoritarismo coexistiram."
+      ],
+      "warnings": [
+        "Não confunda concessão de direitos trabalhistas com garantia de liberdades democráticas."
+      ],
+      "check": [
+        "O Estado Novo encerrou-se em 1945, em contexto de pressões internas e internacionais."
+      ]
+    },
+    "República de 1946": {
+      "theory": [
+        "A Constituição de 1946 restabeleceu instituições democráticas após o Estado Novo. O período até 1964 foi marcado por competição partidária, industrialização, mobilização social e crises políticas, com limites importantes à participação e às liberdades em diferentes momentos."
+      ],
+      "worked": [
+        "Os governos de Vargas e Juscelino Kubitschek expressaram estratégias distintas de desenvolvimento econômico; a renúncia de Jânio Quadros em 1961 desencadeou crise sucessória."
+      ],
+      "warnings": [
+        "Não apresente o período como democracia sem conflitos ou como caminho inevitável para o golpe."
+      ],
+      "check": [
+        "A Constituição de 1946 restabeleceu uma ordem constitucional representativa."
+      ]
+    },
+    "Golpe de 1964": {
+      "theory": [
+        "O golpe civil-militar de 1964 depôs João Goulart e instaurou uma ditadura militar que se estendeu até 1985. Disputas sobre reformas, mobilização social, anticomunismo e articulações políticas internas e internacionais compuseram seu contexto."
+      ],
+      "worked": [
+        "Atos institucionais modificaram a ordem jurídica e restringiram direitos políticos. O AI-5, de 1968, aprofundou instrumentos de exceção e repressão."
+      ],
+      "warnings": [
+        "Não confunda a justificativa apresentada pelos apoiadores do golpe com uma descrição neutra de seus resultados."
+      ],
+      "check": [
+        "A ditadura envolveu censura, perseguição política e violações de direitos humanos documentadas."
+      ]
+    },
+    "Redemocratização": {
+      "theory": [
+        "A redemocratização brasileira foi processo gradual de mobilização social, disputas institucionais, reorganização partidária e abertura política durante o final da ditadura. A campanha das Diretas Já fortaleceu reivindicações democráticas."
+      ],
+      "worked": [
+        "Em 1985, Tancredo Neves foi escolhido indiretamente pelo Colégio Eleitoral; após sua impossibilidade de assumir e morte, José Sarney exerceu a Presidência. A eleição presidencial direta ocorreu em 1989."
+      ],
+      "warnings": [
+        "A redemocratização não se limitou à troca de governantes nem ocorreu em um único dia."
+      ],
+      "check": [
+        "Movimentos sociais e a Assembleia Constituinte foram importantes na reconstrução institucional."
+      ]
+    },
+    "Constituição de 1988": {
+      "theory": [
+        "Promulgada em 5 de outubro de 1988, a Constituição estabeleceu fundamentos democráticos, direitos individuais e sociais e mecanismos de participação e controle institucional. Resultou de processo constituinte marcado por negociações e mobilização de grupos sociais."
+      ],
+      "worked": [
+        "O reconhecimento da saúde como direito de todos e dever do Estado fundamentou a organização constitucional do sistema público de saúde. Direitos indígenas e garantias sociais também foram incorporados."
+      ],
+      "warnings": [
+        "Previsão constitucional não implica efetivação imediata e integral de todos os direitos."
+      ],
+      "check": [
+        "A Constituição de 1988 é marco jurídico da reconstrução democrática brasileira."
+      ]
+    }
+  },
+  "Guerras Mundiais": {
+    "Belle Époque e tensões": {
+      "theory": [
+        "Belle Époque designa convencionalmente um período de transformações culturais e tecnológicas na Europa entre o fim do século XIX e 1914. Prosperidade de determinados setores coexistiu com desigualdades, competição imperial, militarização e conflitos sociais."
+      ],
+      "worked": [
+        "Exposições universais celebravam inovação industrial e técnica, enquanto discursos nacionalistas e disputas coloniais intensificavam rivalidades internacionais."
+      ],
+      "warnings": [
+        "Não generalize a prosperidade das elites urbanas para todas as populações europeias ou colonizadas."
+      ],
+      "check": [
+        "Modernização econômica e tensões políticas coexistiram no período anterior a 1914."
+      ]
+    },
+    "Estopim de 1914": {
+      "theory": [
+        "A crise de julho de 1914 sucedeu o assassinato do arquiduque Francisco Ferdinando em Sarajevo. Rivalidades, alianças, decisões diplomáticas e mobilizações militares contribuíram para transformar uma crise regional em guerra internacional."
+      ],
+      "worked": [
+        "Distinguir o acontecimento desencadeador das condições anteriores permite compreender por que uma crise balcânica produziu consequências tão amplas."
+      ],
+      "warnings": [
+        "Não apresente um atentado isolado como explicação completa da guerra."
+      ],
+      "check": [
+        "O estopim atua em um contexto de causas estruturais e decisões políticas."
+      ]
+    },
+    "Trincheiras": {
+      "theory": [
+        "A guerra de trincheiras tornou-se característica de extensas áreas da Frente Ocidental, associada a impasses militares prolongados, condições sanitárias precárias e desgaste humano. O conflito também incluiu frentes com dinâmicas diferentes."
+      ],
+      "worked": [
+        "Cartas e diários de combatentes permitem investigar medo, rotina, doença, saudade e percepções do conflito, confrontando experiências individuais com discursos públicos."
+      ],
+      "warnings": [
+        "Não generalize as condições da Frente Ocidental para todas as frentes da guerra."
+      ],
+      "check": [
+        "O impasse prolongado ampliou a mobilização econômica e o desgaste social."
+      ]
+    },
+    "Entrada dos EUA em 1917": {
+      "theory": [
+        "Os Estados Unidos entraram na Primeira Guerra Mundial em abril de 1917, após período de neutralidade formal. Interesses econômicos, ataques ao comércio marítimo e conflitos diplomáticos influenciaram a decisão política."
+      ],
+      "worked": [
+        "A participação norte-americana ampliou recursos financeiros, produtivos e humanos disponíveis aos Aliados e fortaleceu o papel internacional do país no pós-guerra."
+      ],
+      "warnings": [
+        "Não atribua a vitória aliada exclusivamente à entrada dos Estados Unidos."
+      ],
+      "check": [
+        "A decisão de 1917 alterou o equilíbrio de recursos do conflito."
+      ]
+    },
+    "Tratado de Versalhes": {
+      "theory": [
+        "Assinado em 1919, o Tratado de Versalhes estabeleceu condições de paz entre a Alemanha e potências aliadas, incluindo restrições militares, perdas territoriais e obrigações de reparação. Sua aplicação e contestação marcaram a política do entreguerras."
+      ],
+      "worked": [
+        "A responsabilização prevista no artigo 231 serviu de base jurídica para reparações e tornou-se objeto de disputas políticas na Alemanha."
+      ],
+      "warnings": [
+        "O Tratado não explica sozinho a ascensão nazista ou a Segunda Guerra Mundial."
+      ],
+      "check": [
+        "Crises econômicas, decisões políticas e propaganda também influenciaram a instabilidade posterior."
+      ]
+    },
+    "Ascensão do nazismo": {
+      "theory": [
+        "O nazismo cresceu na Alemanha em contexto de crise política e econômica, nacionalismo radical, antissemitismo e oposição à democracia. Hitler foi nomeado chanceler em 1933; o regime consolidou ditadura por repressão, propaganda e desmonte institucional."
+      ],
+      "worked": [
+        "A Grande Depressão agravou desemprego e insegurança, explorados eleitoralmente por forças extremistas. Alianças entre elites conservadoras e nazistas também contribuíram para sua chegada ao poder."
+      ],
+      "warnings": [
+        "Não apresente o nazismo como resposta econômica inevitável ou como movimento apoiado unanimemente pela população."
+      ],
+      "check": [
+        "Racismo, antissemitismo e autoritarismo eram elementos centrais da ideologia nazista."
+      ]
+    },
+    "Invasão da Polônia": {
+      "theory": [
+        "A invasão alemã da Polônia em setembro de 1939 marcou o início convencional da Segunda Guerra Mundial na Europa. O contexto incluiu expansionismo nazista, fracassos diplomáticos e o pacto germano-soviético com acordos secretos sobre áreas de influência."
+      ],
+      "worked": [
+        "Reino Unido e França declararam guerra à Alemanha após a agressão contra a Polônia. A União Soviética também ocupou parte do território polonês naquele mês."
+      ],
+      "warnings": [
+        "A cronologia europeia de 1939 não exclui conflitos anteriores na Ásia."
+      ],
+      "check": [
+        "A invasão exemplifica a ruptura da ordem internacional do entreguerras."
+      ]
+    },
+    "Holocausto": {
+      "theory": [
+        "O Holocausto foi o genocídio sistemático dos judeus europeus perpetrado pelo regime nazista e seus colaboradores. A perseguição envolveu discriminação legal, exclusão, deportação e extermínio; outros grupos também sofreram perseguição e assassinato sob políticas nazistas."
+      ],
+      "worked": [
+        "Testemunhos de sobreviventes, documentação administrativa e estudos históricos permitem compreender a responsabilidade de instituições e agentes e preservar a memória das vítimas."
+      ],
+      "warnings": [
+        "Não relativize ou negue o genocídio documentado, nem confunda grupos perseguidos e políticas específicas sem distinção histórica."
+      ],
+      "check": [
+        "O antissemitismo racial e a política estatal de extermínio são centrais para compreender o Holocausto."
+      ]
+    },
+    "Dia D": {
+      "theory": [
+        "O Dia D, em 6 de junho de 1944, foi um marco da campanha aliada para libertar a Europa ocidental da ocupação nazista. A abertura de uma frente ocidental ampliou a pressão sobre a Alemanha, em conjunto com a atuação soviética no leste e outras campanhas."
+      ],
+      "worked": [
+        "O significado histórico do desembarque na Normandia deve ser relacionado à cooperação entre países aliados e ao esforço econômico e humano de várias sociedades."
+      ],
+      "warnings": [
+        "Não atribua a derrota do nazismo exclusivamente ao Dia D ou a uma única potência."
+      ],
+      "check": [
+        "A libertação da Europa resultou de múltiplas frentes e ações de resistência."
+      ]
+    },
+    "Fim da Segunda Guerra": {
+      "theory": [
+        "A Alemanha nazista capitulou em maio de 1945 e o Japão anunciou sua rendição em agosto, formalizada em setembro. O pós-guerra envolveu reconstrução, deslocamentos populacionais, julgamentos de crimes e reorganização das relações internacionais."
+      ],
+      "worked": [
+        "A criação da Organização das Nações Unidas em 1945 expressou esforços de cooperação internacional. A rivalidade entre Estados Unidos e União Soviética logo condicionou a nova ordem."
+      ],
+      "warnings": [
+        "A vitória militar não encerrou imediatamente conflitos, crises humanitárias ou consequências da guerra."
+      ],
+      "check": [
+        "A reorganização internacional do pós-guerra contribuiu para a formação da Guerra Fria."
+      ]
+    }
+  },
+  "Guerra Fria": {
+    "Origens da bipolaridade": {
+      "theory": [
+        "Após 1945, Estados Unidos e União Soviética emergiram como potências centrais, com projetos políticos e econômicos rivais e disputas por influência. A bipolaridade não eliminou a autonomia de outros Estados ou movimentos."
+      ],
+      "worked": [
+        "A divisão da Alemanha e as divergências sobre a reorganização europeia exemplificaram tensões entre antigos aliados. Outros países buscaram alternativas de alinhamento."
+      ],
+      "warnings": [
+        "Não reduza todos os conflitos internacionais do período a decisões de Washington e Moscou."
+      ],
+      "check": [
+        "A Guerra Fria combinou rivalidade ideológica, estratégica, econômica e tecnológica."
+      ]
+    },
+    "Doutrina Truman": {
+      "theory": [
+        "Anunciada em 1947, a Doutrina Truman expressou a política norte-americana de contenção da expansão da influência comunista, inicialmente associada à assistência à Grécia e à Turquia."
+      ],
+      "worked": [
+        "O discurso de Truman justificava apoio a governos considerados ameaçados, vinculando assistência externa à estratégia internacional dos Estados Unidos."
+      ],
+      "warnings": [
+        "Não interprete a doutrina apenas como ajuda econômica desprovida de objetivos geopolíticos."
+      ],
+      "check": [
+        "Contenção tornou-se orientação importante da política externa norte-americana na Guerra Fria."
+      ]
+    },
+    "Plano Marshall": {
+      "theory": [
+        "O Programa de Recuperação Europeia, anunciado em 1947 e implementado a partir de 1948, ofereceu assistência norte-americana à reconstrução de países europeus. Associou recuperação econômica, estabilização política e interesses estratégicos."
+      ],
+      "worked": [
+        "Recursos destinados a reconstrução e comércio contribuíram para articulação de economias da Europa ocidental com os Estados Unidos. A União Soviética e países sob sua influência não participaram."
+      ],
+      "warnings": [
+        "O plano não foi a única causa da recuperação europeia, nem abrangeu igualmente todo o continente."
+      ],
+      "check": [
+        "A reconstrução econômica relacionou-se à consolidação de alianças internacionais."
+      ]
+    },
+    "OTAN": {
+      "theory": [
+        "A Organização do Tratado do Atlântico Norte foi fundada em 1949 como aliança de defesa coletiva. Sua criação relacionou-se à percepção de ameaça soviética e à integração estratégica entre Estados Unidos, Canadá e países europeus participantes."
+      ],
+      "worked": [
+        "O princípio de defesa coletiva estabelece compromisso de resposta a ataque armado contra um membro, nos termos do tratado, sem exigir resposta idêntica de todos."
+      ],
+      "warnings": [
+        "Não confunda a OTAN com a ONU ou com uma organização de integração exclusivamente econômica."
+      ],
+      "check": [
+        "A aliança institucionalizou cooperação militar no bloco ocidental."
+      ]
+    },
+    "Pacto de Varsóvia": {
+      "theory": [
+        "O Pacto de Varsóvia foi criado em 1955 pela União Soviética e Estados aliados do leste europeu, no contexto da rivalidade militar e da entrada da Alemanha Ocidental na OTAN. Foi dissolvido em 1991."
+      ],
+      "worked": [
+        "A estrutura do pacto consolidou coordenação militar sob forte influência soviética; tensões entre seus integrantes revelaram limites da autonomia de alguns governos."
+      ],
+      "warnings": [
+        "A existência de uma aliança formal não significa igualdade de poder entre todos os membros."
+      ],
+      "check": [
+        "O pacto integrou a configuração militar bipolar da Guerra Fria."
+      ]
+    },
+    "Guerra da Coreia": {
+      "theory": [
+        "A Guerra da Coreia (1950–1953) ocorreu após a divisão da península no pós-Segunda Guerra e a formação de governos rivais. Envolveu atores coreanos e intervenção internacional, incluindo forças sob comando da ONU e participação chinesa."
+      ],
+      "worked": [
+        "O armistício de 1953 interrompeu os combates em larga escala sem constituir tratado definitivo de paz. A divisão da península permaneceu."
+      ],
+      "warnings": [
+        "Não reduza a guerra exclusivamente a um conflito entre potências externas, ignorando as disputas coreanas."
+      ],
+      "check": [
+        "O episódio demonstra como conflitos locais se articularam à rivalidade global."
+      ]
+    },
+    "Crise dos Mísseis": {
+      "theory": [
+        "A crise de outubro de 1962 envolveu a descoberta de instalações militares soviéticas em Cuba e a confrontação diplomática entre Estados Unidos e União Soviética. Evidenciou riscos de escalada nuclear e importância de negociação e comunicação."
+      ],
+      "worked": [
+        "O acordo de desescalada envolveu retirada de armamentos soviéticos de Cuba, compromisso norte-americano de não invadir a ilha e entendimento reservado sobre armamentos norte-americanos na Turquia."
+      ],
+      "warnings": [
+        "Não descreva o desfecho como vitória unilateral simples ou ignore a posição cubana."
+      ],
+      "check": [
+        "A crise incentivou mecanismos de comunicação e controle de riscos entre as superpotências."
+      ]
+    },
+    "Guerra do Vietnã": {
+      "theory": [
+        "O conflito vietnamita relacionou-se à luta anticolonial, à divisão política do país e à intervenção internacional durante a Guerra Fria. A participação norte-americana intensificou-se na década de 1960; a guerra terminou em 1975 com a vitória das forças do norte e seus aliados."
+      ],
+      "worked": [
+        "A mobilização contra a guerra nos Estados Unidos exemplifica como conflitos internacionais afetaram a política e a sociedade domésticas. A reunificação formal vietnamita ocorreu em 1976."
+      ],
+      "warnings": [
+        "Não trate a guerra apenas como confronto abstrato entre capitalismo e comunismo, sem considerar a história vietnamita."
+      ],
+      "check": [
+        "Descolonização e rivalidade bipolar foram dimensões interligadas do conflito."
+      ]
+    },
+    "Queda do Muro de Berlim": {
+      "theory": [
+        "A abertura da fronteira berlinense em 9 de novembro de 1989 resultou de mobilizações populares, mudanças políticas no leste europeu e crise do governo da Alemanha Oriental. Tornou-se símbolo do declínio da divisão europeia da Guerra Fria."
+      ],
+      "worked": [
+        "O muro havia sido erguido em 1961 para restringir deslocamentos entre setores de Berlim. Sua abertura antecedeu a reunificação alemã, formalizada em outubro de 1990."
+      ],
+      "warnings": [
+        "A queda do muro não corresponde à dissolução imediata da União Soviética."
+      ],
+      "check": [
+        "O acontecimento expressou mudanças políticas mais amplas no leste europeu."
+      ]
+    },
+    "Dissolução da URSS": {
+      "theory": [
+        "A União Soviética dissolveu-se em dezembro de 1991, após crises econômicas, reformas políticas, disputas entre instituições e movimentos de soberania das repúblicas. A perestroika e a glasnost transformaram condições de debate e organização política."
+      ],
+      "worked": [
+        "A tentativa de golpe de agosto de 1991 enfraqueceu a autoridade central; repúblicas afirmaram independência e novos arranjos interestatais foram negociados."
+      ],
+      "warnings": [
+        "Não explique a dissolução exclusivamente por pressão externa ou por uma única reforma."
+      ],
+      "check": [
+        "O fim da URSS encerrou a estrutura estatal soviética e modificou a ordem bipolar."
+      ]
+    }
+  },
+  "Revoluções Históricas": {
+    "Revolução Inglesa": {
+      "theory": [
+        "As revoluções e guerras civis inglesas do século XVII envolveram disputas sobre prerrogativas monárquicas, autoridade parlamentar, tributação e religião. A execução de Carlos I em 1649 foi seguida por experiência republicana e, posteriormente, restauração monárquica."
+      ],
+      "worked": [
+        "O período de Oliver Cromwell combinou mudanças institucionais e concentração de poder. A restauração de 1660 não eliminou as disputas entre Coroa e Parlamento."
+      ],
+      "warnings": [
+        "Não confunda a guerra civil e a república de meados do século com a Revolução Gloriosa de 1688."
+      ],
+      "check": [
+        "A distribuição de autoridade política esteve no centro dos conflitos."
+      ]
+    },
+    "Revolução Gloriosa": {
+      "theory": [
+        "A Revolução Gloriosa de 1688–1689 resultou na deposição de Jaime II e na ascensão de Guilherme III e Maria II. A Declaração de Direitos de 1689 limitou prerrogativas régias e fortaleceu a autoridade parlamentar."
+      ],
+      "worked": [
+        "Restrições à suspensão de leis e à tributação sem consentimento parlamentar expressaram mudanças na relação entre monarquia e instituições políticas."
+      ],
+      "warnings": [
+        "O adjetivo gloriosa não significa ausência de violência em todos os territórios envolvidos, nem democracia universal."
+      ],
+      "check": [
+        "O processo foi importante para a consolidação de uma monarquia parlamentar."
+      ]
+    },
+    "Revolução Americana": {
+      "theory": [
+        "A Revolução Americana articulou oposição à autoridade imperial britânica, defesa de autonomia colonial e criação de instituições republicanas. A independência declarada em 1776 foi reconhecida pela Grã-Bretanha em 1783."
+      ],
+      "worked": [
+        "A linguagem dos direitos naturais e do consentimento dos governados orientou documentos revolucionários, mas coexistiu com escravidão e exclusão de diversos grupos."
+      ],
+      "warnings": [
+        "Não confunda igualdade proclamada com igualdade efetivamente garantida a toda a população."
+      ],
+      "check": [
+        "A revolução transformou a soberania política, mantendo contradições sociais."
+      ]
+    },
+    "Revolução Francesa": {
+      "theory": [
+        "Iniciada em 1789, a Revolução Francesa resultou de crises fiscais, conflitos entre ordens sociais e mobilizações políticas. A transformação da monarquia, a formação da república e disputas sobre direitos marcaram etapas distintas."
+      ],
+      "worked": [
+        "A abolição de privilégios feudais e a Declaração dos Direitos do Homem e do Cidadão expressaram alterações jurídicas, enquanto mulheres e grupos colonizados contestaram os limites da cidadania."
+      ],
+      "warnings": [
+        "Não trate o período revolucionário como processo homogêneo ou de consenso permanente."
+      ],
+      "check": [
+        "A soberania e a igualdade jurídica tornaram-se eixos centrais do debate político."
+      ]
+    },
+    "Revolução Haitiana": {
+      "theory": [
+        "A Revolução Haitiana começou em 1791 em Saint-Domingue, colônia francesa baseada na escravização. A mobilização de pessoas escravizadas e outros grupos produziu a derrota da ordem colonial e a independência do Haiti em 1804."
+      ],
+      "worked": [
+        "O processo desafiou a escravidão atlântica e as contradições entre direitos proclamados na França e a manutenção da exploração colonial. Toussaint Louverture foi uma liderança importante de parte da revolução."
+      ],
+      "warnings": [
+        "Não apresente a independência como simples extensão da Revolução Francesa ou ignore a agência dos revolucionários negros."
+      ],
+      "check": [
+        "A Revolução Haitiana vinculou emancipação anticolonial e destruição da ordem escravista."
+      ]
+    },
+    "Primeira Revolução Industrial": {
+      "theory": [
+        "A Primeira Revolução Industrial desenvolveu-se inicialmente na Grã-Bretanha a partir do século XVIII, com mecanização, expansão fabril e uso crescente de energia fóssil. Resultou da combinação de capital, trabalho, recursos, mercados e conhecimentos técnicos."
+      ],
+      "worked": [
+        "A mecanização da produção têxtil modificou a organização do trabalho e ampliou a capacidade produtiva. Concentração em fábricas favoreceu novos conflitos e formas de organização operária."
+      ],
+      "warnings": [
+        "Não confunda invenção de máquinas com industrialização completa de uma sociedade."
+      ],
+      "check": [
+        "O sistema fabril alterou ritmos de trabalho e padrões de urbanização."
+      ]
+    },
+    "Segunda Revolução Industrial": {
+      "theory": [
+        "A Segunda Revolução Industrial, associada sobretudo ao final do século XIX e início do XX, envolveu expansão do aço, eletricidade, química industrial, petróleo, comunicações e grandes organizações empresariais. Sua difusão variou entre países e setores."
+      ],
+      "worked": [
+        "Eletrificação permitiu reorganização de instalações produtivas, enquanto novas indústrias ampliaram demanda por pesquisa, capital e infraestrutura."
+      ],
+      "warnings": [
+        "Não suponha que as novas tecnologias tenham substituído imediatamente todas as anteriores."
+      ],
+      "check": [
+        "A integração entre ciência, indústria e grandes investimentos foi característica importante."
+      ]
+    },
+    "Revoluções de 1848": {
+      "theory": [
+        "As revoluções europeias de 1848 reuniram movimentos liberais, nacionais, democráticos e sociais, influenciados por crises econômicas e disputas políticas. Seus objetivos e resultados variaram entre França, Estados alemães, territórios habsburgos e outras regiões."
+      ],
+      "worked": [
+        "Na França, a queda da monarquia de Julho conduziu à Segunda República; em outros contextos, assembleias e mobilizações debateram constituições e reorganização nacional."
+      ],
+      "warnings": [
+        "Não interprete 1848 como uma única revolução com liderança e programa comuns."
+      ],
+      "check": [
+        "As derrotas imediatas de muitos movimentos não anulam seus efeitos políticos posteriores."
+      ]
+    },
+    "Revolução Russa de Fevereiro": {
+      "theory": [
+        "A Revolução de Fevereiro de 1917 ocorreu em contexto de guerra, escassez, greves e crise da monarquia russa. Levou à abdicação de Nicolau II e à formação de um Governo Provisório, coexistindo com sovietes."
+      ],
+      "worked": [
+        "A manutenção da participação russa na guerra e a disputa por terra e abastecimento contribuíram para instabilidade do governo provisório."
+      ],
+      "warnings": [
+        "Fevereiro no calendário juliano então usado corresponde a março no calendário gregoriano."
+      ],
+      "check": [
+        "A revolução derrubou o czarismo, mas não instaurou imediatamente o governo bolchevique."
+      ]
+    },
+    "Revolução Russa de Outubro": {
+      "theory": [
+        "A Revolução de Outubro de 1917 levou os bolcheviques ao poder em meio à crise do Governo Provisório, à mobilização de sovietes e às disputas sobre guerra, terra e autoridade. O novo regime enfrentou guerra civil e transformações institucionais posteriores."
+      ],
+      "worked": [
+        "A reivindicação de paz, terra e poder aos sovietes sintetizou demandas mobilizadas pelos bolcheviques. A União Soviética seria formalmente constituída apenas em 1922."
+      ],
+      "warnings": [
+        "Não confunda a tomada do poder em 1917 com a criação imediata da URSS ou com todas as políticas soviéticas posteriores."
+      ],
+      "check": [
+        "Outubro no calendário juliano corresponde a novembro de 1917 no gregoriano."
+      ]
+    }
+  },
+  "História Cultural e Social": {
+    "História do cotidiano": {
+      "theory": [
+        "A história do cotidiano investiga práticas de alimentação, moradia, trabalho, lazer, família e sociabilidade. Examina como relações de poder e mudanças estruturais se manifestam em experiências concretas."
+      ],
+      "worked": [
+        "Inventários, cartas, objetos domésticos e registros de preços podem revelar padrões de consumo e diferenças sociais que não aparecem em narrativas centradas em governantes."
+      ],
+      "warnings": [
+        "Não trate o cotidiano como conjunto de curiosidades sem relação com processos históricos."
+      ],
+      "check": [
+        "Práticas repetidas também podem revelar resistência, desigualdade e transformação."
+      ]
+    },
+    "História das mulheres": {
+      "theory": [
+        "A história das mulheres investiga experiências e ações de mulheres em contextos diversos, questionando sua invisibilização em narrativas tradicionais. Relações de gênero articulam-se a classe, raça, trabalho e instituições."
+      ],
+      "worked": [
+        "A conquista do sufrágio feminino no Brasil em 1932 relacionou-se a campanhas de organizações e ativistas, além de mudanças institucionais. A participação efetiva continuou sujeita a restrições sociais e jurídicas."
+      ],
+      "warnings": [
+        "Não suponha experiências idênticas para todas as mulheres de um período."
+      ],
+      "check": [
+        "A análise deve reconhecer mulheres como sujeitos históricos e examinar diferenças de posição social."
+      ]
+    },
+    "Movimento operário": {
+      "theory": [
+        "O movimento operário reúne formas de organização coletiva de trabalhadores, como associações, sindicatos, greves e iniciativas políticas. Suas estratégias dependem de condições de trabalho, legislação, repressão e correntes ideológicas."
+      ],
+      "worked": [
+        "A greve geral de 1917 em São Paulo expressou reivindicações relacionadas a salários, condições de trabalho e custo de vida, mobilizando diferentes categorias."
+      ],
+      "warnings": [
+        "Não suponha unidade ideológica permanente entre todos os trabalhadores ou organizações."
+      ],
+      "check": [
+        "A conquista de direitos trabalhistas relaciona-se a conflitos, mobilizações e negociações."
+      ]
+    },
+    "Movimento abolicionista": {
+      "theory": [
+        "Movimentos abolicionistas combateram a escravização por mobilizações coletivas, redes de solidariedade, imprensa, iniciativas legais e resistência direta. No Brasil, pessoas negras escravizadas e livres desempenharam papéis centrais."
+      ],
+      "worked": [
+        "A atuação de Luiz Gama em ações de liberdade e a mobilização de associações abolicionistas demonstram a combinação de estratégias jurídicas e sociais."
+      ],
+      "warnings": [
+        "Não atribua o fim da escravidão exclusivamente a autoridades ou elites brancas."
+      ],
+      "check": [
+        "A abolição jurídica de 1888 não eliminou a necessidade de luta por igualdade."
+      ]
+    },
+    "Movimento negro": {
+      "theory": [
+        "Movimentos negros brasileiros desenvolveram associações, imprensa, manifestações culturais e organizações políticas para combater racismo e desigualdade e reivindicar cidadania. Sua história apresenta diversidade de estratégias e propostas."
+      ],
+      "worked": [
+        "A Frente Negra Brasileira, fundada em 1931, e o Movimento Negro Unificado, constituído em 1978, ilustram experiências organizativas de diferentes contextos históricos."
+      ],
+      "warnings": [
+        "Não trate movimento negro como organização única ou fenômeno iniciado recentemente."
+      ],
+      "check": [
+        "A luta por direitos articula memória, participação política e enfrentamento da discriminação."
+      ]
+    },
+    "Movimentos indígenas": {
+      "theory": [
+        "Movimentos indígenas mobilizam-se pela defesa de territórios, direitos, autonomia, línguas e modos de vida, com estratégias que variam segundo povos e conjunturas. A organização política indígena possui longa história de resistência e negociação."
+      ],
+      "worked": [
+        "A participação de lideranças indígenas no processo constituinte de 1987–1988 contribuiu para o reconhecimento constitucional de direitos originários sobre terras tradicionalmente ocupadas."
+      ],
+      "warnings": [
+        "Não fale de povos indígenas apenas como vítimas passivas nem suponha uma agenda única para todos."
+      ],
+      "check": [
+        "O reconhecimento de direitos territoriais vincula-se à continuidade de identidades e formas de vida."
+      ]
+    },
+    "Direitos humanos": {
+      "theory": [
+        "Direitos humanos constituem princípios e normas de proteção da dignidade e das liberdades fundamentais. Sua construção histórica relaciona-se a lutas sociais, experiências de violência e formulação de instituições nacionais e internacionais."
+      ],
+      "worked": [
+        "A Declaração Universal dos Direitos Humanos de 1948 expressou compromisso internacional após a Segunda Guerra Mundial, articulando direitos civis, políticos, econômicos, sociais e culturais."
+      ],
+      "warnings": [
+        "A proclamação de um direito não garante automaticamente seu cumprimento."
+      ],
+      "check": [
+        "Direitos humanos não se restringem à proteção de um único grupo social ou a uma única categoria de direitos."
+      ]
+    },
+    "História da educação": {
+      "theory": [
+        "A história da educação analisa instituições escolares e práticas de aprendizagem em suas relações com Estado, famílias, trabalho, religião e desigualdades sociais. A expansão de sistemas públicos ocorreu de forma desigual."
+      ],
+      "worked": [
+        "No Brasil, debates sobre escola pública e formação docente, como os associados ao Manifesto dos Pioneiros da Educação Nova de 1932, expressaram disputas sobre objetivos e organização do ensino."
+      ],
+      "warnings": [
+        "Educação não se limita à escolarização formal, nem expansão de matrículas garante igualdade de aprendizagem."
+      ],
+      "check": [
+        "O acesso à educação deve ser examinado junto às condições sociais e políticas de cada época."
+      ]
+    },
+    "Cultura popular": {
+      "theory": [
+        "Cultura popular abrange práticas, manifestações e saberes produzidos e transformados por diferentes grupos sociais. Festas, músicas, narrativas e formas de expressão circulam entre tradições locais, mercados e instituições."
+      ],
+      "worked": [
+        "O samba desenvolveu-se por redes de sociabilidade e experiências afro-brasileiras, passando por repressão, negociação, circulação comercial e reconhecimento público em diferentes momentos."
+      ],
+      "warnings": [
+        "Não trate cultura popular como tradição pura, imóvel ou inferior à cultura erudita."
+      ],
+      "check": [
+        "Manifestações culturais podem expressar identidades, conflitos e apropriações diversas."
+      ]
+    },
+    "Patrimônio histórico": {
+      "theory": [
+        "Patrimônio histórico e cultural inclui bens materiais e práticas imateriais reconhecidos por seus valores sociais, históricos e culturais. Processos de seleção, preservação e transmissão envolvem instituições e comunidades e podem gerar disputas."
+      ],
+      "worked": [
+        "Preservar um centro histórico não consiste somente em manter edifícios; envolve também considerar usos sociais, memórias, moradores e condições de conservação. Saberes tradicionais podem receber reconhecimento como patrimônio imaterial."
+      ],
+      "warnings": [
+        "Não confunda valor patrimonial com antiguidade ou valor comercial isoladamente."
+      ],
+      "check": [
+        "A proteção do patrimônio deve considerar diversidade cultural e participação das comunidades."
+      ]
+    }
   }
 };
