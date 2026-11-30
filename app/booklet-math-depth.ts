@@ -1713,6 +1713,86 @@ export const mathDepthSupplement: Record<string, Record<string, Pick<DeepChapter
       "worked": [
         "No sistema x+y=2 e x+y=5, subtraia as relações: 0=3, portanto não há solução. As retas possuem inclinação −1 e diferentes interceptos. Em 2x+2y=4 e x+y=3, dividir a primeira por dois produz x+y=2, incompatível com a segunda. Compare com x+y=2 e 2x+2y=4, que são coincidentes. Já x+y=2 e x−y=0 apresentam solução única (1,1). Uma identidade resultante da eliminação não significa que as variáveis sejam iguais a zero; ela apenas indica redundância."
       ]
+    },
+    "Conceitos e fundamentos": {
+      "theory": [
+        "Um sistema linear representa condições que precisam ser satisfeitas simultaneamente. Cada equação contém combinações lineares das incógnitas e um termo independente. Uma solução é uma atribuição de valores a todas as variáveis que torna verdadeiras todas as equações. Resolver somente uma delas normalmente não basta para determinar o conjunto solução. Métodos como substituição e eliminação reorganizam as relações sem modificar as soluções, desde que as operações sejam equivalentes. Para duas incógnitas, a interpretação geométrica por retas ajuda a compreender quando existe uma solução única, nenhuma solução ou infinitas soluções."
+      ],
+      "worked": [
+        "Considere x+y=10 e x−y=2. Somando as equações, obtemos 2x=12, logo x=6. Substituindo na primeira, encontramos y=4. A conferência exige verificar 6+4=10 e 6−4=2. O par (5,5), por exemplo, satisfaz a primeira igualdade, mas não a segunda, pois sua diferença é zero. Em uma situação prática, dez ingressos de dois tipos foram vendidos e a quantidade de um tipo excedeu a outra em dois. As mesmas equações permitem encontrar seis ingressos de um tipo e quatro do outro. A escolha das variáveis e a interpretação das unidades devem acompanhar o cálculo."
+      ]
+    },
+    "Método da adição": {
+      "theory": [
+        "O método da adição, também chamado de eliminação, utiliza combinações de equações para remover temporariamente uma incógnita. Quando seus coeficientes são opostos, somar as duas igualdades membro a membro produz uma nova relação sem essa variável. Quando os coeficientes não são opostos, podemos multiplicar uma ou ambas as equações por constantes não nulas para conseguir o cancelamento. Cada multiplicação deve ser aplicada a todos os termos, incluindo o termo independente. Depois de encontrar uma incógnita, mantenha uma equação original para recuperar a outra. O procedimento não autoriza descartar indiscriminadamente as equações iniciais."
+      ],
+      "worked": [
+        "Para x+y=11 e x−y=5, a soma fornece 2x=16 e x=8. Pela primeira equação, y=3. Confira 8−3=5. Em 2x+3y=13 e x−y=4, multiplique a segunda por três: 3x−3y=12. Somando à primeira, obtemos 5x=25, portanto x=5. A segunda igualdade fornece y=1, e a primeira confirma 10+3=13. Se a eliminação produzir 0=0, a nova relação não determina uma incógnita e precisamos analisar a dependência entre as equações. Uma contradição como 0=4 indica que nenhuma atribuição pode satisfazer o sistema inteiro."
+      ]
+    },
+    "Classificação de sistemas": {
+      "theory": [
+        "A classificação de um sistema distingue três possibilidades: solução única, infinitas soluções ou nenhuma solução. Para duas equações lineares não degeneradas em duas incógnitas, a interpretação geométrica envolve retas concorrentes, coincidentes ou paralelas distintas. Coeficientes proporcionais podem indicar dependência, mas é necessário verificar também os termos independentes. Se toda a segunda equação for múltipla da primeira, as duas descrevem a mesma condição. Se somente os coeficientes das incógnitas forem proporcionais e os termos independentes forem incompatíveis, as relações não podem ser satisfeitas simultaneamente. Um sistema com solução única é possível e determinado."
+      ],
+      "worked": [
+        "Em x+y=2 e x+y=5, a subtração produz 0=3. Logo o sistema é impossível. Em x+y=2 e 2x+2y=4, a segunda equação reproduz a primeira após divisão por dois. Para qualquer valor real t, o par (t,2−t) é solução, portanto existem infinitas soluções. Em x+y=2 e x−y=0, somamos para obter 2x=2 e encontramos (1,1), a única solução. Não confunda uma igualdade verdadeira como 0=0 com a conclusão de que x e y valem zero: ela indica apenas que a transformação realizada não forneceu uma restrição adicional."
+      ]
+    },
+    "Método da substituição": {
+      "theory": [
+        "A substituição consiste em isolar uma variável em uma das equações e utilizar a expressão obtida em outra. Quando uma incógnita possui coeficiente um ou menos um, sua escolha normalmente simplifica as contas. A expressão substituída precisa aparecer entre parênteses quando estiver multiplicada por um coeficiente ou precedida de um sinal negativo. Depois de resolver a equação com uma incógnita, retorne à expressão isolada para determinar a segunda. A verificação nas duas equações originais é indispensável, especialmente quando houve frações intermediárias ou distribuição de sinais."
+      ],
+      "worked": [
+        "Considere x+y=9 e x=y+3. Substitua x na primeira: (y+3)+y=9. Reunindo termos, 2y=6 e y=3. Logo x=6. Confira 6+3=9 e 6=3+3. Em 2x+y=10 e x−y=2, isole y=x−2. A primeira se torna 2x+(x−2)=10, portanto 3x=12, x=4 e y=2. Se tivéssemos isolado x na primeira equação, precisaríamos trabalhar com uma divisão por dois. Ambos os caminhos são corretos, mas escolher a igualdade mais conveniente reduz a chance de erros. Não substitua somente uma parcela da expressão isolada: ela representa a variável inteira."
+      ]
+    },
+    "Equações com duas incógnitas": {
+      "theory": [
+        "Uma equação linear ax+by=c, com pelo menos um dos coeficientes a ou b diferente de zero, descreve uma reta no plano cartesiano. Cada ponto dessa reta é um par ordenado que satisfaz a igualdade. Quando b é diferente de zero, podemos isolar y e escrever y=−(a/b)x+c/b. Essa representação permite determinar a inclinação e a interseção vertical. Se b=0 e a não é zero, a equação descreve uma reta vertical. Uma única reta possui infinitos pontos reais; uma segunda condição independente pode restringir essa liberdade a um único par. As variáveis devem conservar a ordem adotada no enunciado."
+      ],
+      "worked": [
+        "Para x+y=7, os pares (0,7), (3,4) e (7,0) são exemplos de soluções. O par (3,5) não satisfaz a condição, pois sua soma é oito. Podemos escrever y=7−x e construir uma tabela escolhendo valores de x. Se acrescentarmos a condição x−y=1, somando as duas relações obtemos 2x=8, logo x=4 e y=3. Assim a segunda equação seleciona um único ponto da reta anterior. Em 2x+0y=8, todos os pares da forma (4,t), para t real, satisfazem a igualdade. O gráfico é a reta vertical x=4, que não pode ser representada como uma função de y dependente de x."
+      ]
+    },
+    "Interpretação gráfica": {
+      "theory": [
+        "Cada equação linear não degenerada com duas incógnitas representa uma reta. Para construir seu gráfico, determine dois pontos distintos e trace a reta que passa por eles. A solução simultânea de duas equações corresponde à interseção dos respectivos gráficos. Retas com inclinações diferentes se cruzam em um ponto. Retas com a mesma inclinação e interceptos distintos são paralelas e não possuem ponto comum. Quando ambas descrevem a mesma reta, todos os seus pontos satisfazem o sistema. O método gráfico é útil para compreender a classificação, mas uma leitura aproximada de coordenadas pode não fornecer a solução exata."
+      ],
+      "worked": [
+        "Considere y=2x+1 e y=−x+7. Igualando as duas expressões, obtemos 3x=6, portanto x=2 e y=5. As retas se cruzam em (2,5). Já y=2x+1 e y=2x−3 possuem a mesma inclinação e interceptos diferentes, de modo que não se cruzam. As equações 2x+y=6 e 4x+2y=12 representam a mesma reta, pois a segunda é o dobro da primeira. Existem infinitas soluções. Se um desenho sugerir interseção próxima de (2,5), use substituição algébrica para confirmar o valor exato. A aparência do gráfico depende das escalas dos eixos, mas as coordenadas matemáticas da interseção não mudam."
+      ]
+    },
+    "Determinante e solução única": {
+      "theory": [
+        "Para um sistema quadrado de duas incógnitas, a matriz de coeficientes organiza os números que multiplicam x e y em cada equação. Seu determinante D=ad−bc indica se essas relações são independentes. Quando D é diferente de zero, a matriz é inversível e existe uma solução única para quaisquer termos independentes. Quando D=0, a regra não determina sozinha se o sistema possui infinitas soluções ou nenhuma. É necessário comparar as equações completas ou aplicar eliminação. A condição de determinante não nulo não exige que todos os coeficientes sejam positivos ou diferentes de zero; depende da combinação entre eles."
+      ],
+      "worked": [
+        "Para 2x+y=7 e x−y=2, a matriz de coeficientes é [[2,1],[1,−1]]. O determinante vale 2·(−1)−1·1=−3, diferente de zero. Somando as equações, encontramos 3x=9 e x=3, logo y=1. Em 2x+4y=8 e x+2y=4, o determinante é 4−4=0 e as equações são equivalentes, gerando infinitas soluções. Se o segundo termo independente mudar de quatro para cinco, surge uma incompatibilidade. O determinante continua zero nos dois exemplos, pois ele utiliza somente os coeficientes. A comparação demonstra por que a classificação completa não pode ser feita apenas verificando a nulidade do determinante."
+      ]
+    },
+    "Regra de Cramer": {
+      "theory": [
+        "A regra de Cramer resolve sistemas quadrados cuja matriz de coeficientes possui determinante D diferente de zero. Para cada incógnita, substitua a coluna correspondente aos seus coeficientes pelo vetor dos termos independentes e calcule o determinante da matriz modificada. Dividindo esse resultado por D, obtemos o valor da incógnita. A ordem das equações e das variáveis deve permanecer consistente em todas as matrizes. O método é conveniente para sistemas pequenos, mas não se aplica diretamente quando D=0, pois haveria divisão por zero. Para sistemas maiores, técnicas de eliminação podem ser mais eficientes."
+      ],
+      "worked": [
+        "Considere 2x+y=5 e x−y=1. O determinante dos coeficientes é 2·(−1)−1·1=−3. Substituindo a primeira coluna pelos termos independentes, obtemos Dₓ=det([[5,1],[1,−1]])=−6. Logo x=(−6)/(−3)=2. Substituindo a segunda coluna, Dᵧ=det([[2,5],[1,1]])=2−5=−3, portanto y=1. A conferência fornece 2·2+1=5 e 2−1=1. Se trocarmos indevidamente as colunas ao montar Dₓ, obteremos a incógnita errada. Uma tabela com as variáveis acima das respectivas colunas pode ajudar a organizar o cálculo e preservar a correspondência entre os coeficientes."
+      ]
+    },
+    "Problemas de preços": {
+      "theory": [
+        "Problemas com preços de dois produtos podem ser modelados por sistemas lineares quando cada preço unitário é constante nas compras descritas. Escolha uma variável para representar cada preço e utilize as quantidades compradas como coeficientes. O valor pago constitui o termo independente de cada equação. Duas compras que apresentam proporções distintas de produtos normalmente permitem determinar os preços de maneira única. Se as compras forem proporcionais, talvez não forneçam informação suficiente. A interpretação exige observar descontos, taxas adicionais e outras condições que possam alterar a relação entre quantidade e preço total. O resultado deve ser expresso na unidade monetária do problema."
+      ],
+      "worked": [
+        "Suponha que um produto A e um produto B custem juntos R$ 15. Dois produtos A e um B custam R$ 23. Se x e y representam os preços unitários, as relações são x+y=15 e 2x+y=23. Subtraindo a primeira da segunda, encontramos x=8. Substituindo, y=7. A primeira compra custa 8+7=15 reais e a segunda 16+7=23 reais. Em outro caso, duas unidades de A e duas de B custariam R$ 30, informação proporcional à primeira compra. Ela não permitiria distinguir os preços individualmente. Antes de resolver, verifique se os dados fornecem duas condições independentes e se as hipóteses de preço constante são adequadas."
+      ]
+    },
+    "Sistemas com três incógnitas": {
+      "theory": [
+        "Um sistema linear com três incógnitas organiza relações entre x, y e z. Uma estratégia de eliminação consiste em escolher uma variável e formar duas equações independentes sem essa incógnita. O sistema reduzido possui duas incógnitas e pode ser resolvido por métodos já conhecidos. Em seguida, substituímos os valores em uma das equações originais para recuperar a terceira variável. A escolha da incógnita a eliminar pode levar em conta coeficientes simples ou já opostos. Cada transformação precisa preservar as soluções do sistema e evitar descartar uma condição independente. Ao final, todas as três equações devem ser verificadas."
+      ],
+      "worked": [
+        "Considere x=2, x+y=5 e x+y+z=9. A segunda fornece y=3 e a terceira fornece z=4. Em um sistema menos imediato, x+y+z=6, 2x+y−z=3 e x−y+z=2, subtraia a terceira equação da primeira: 2y=4, logo y=2. A primeira passa a x+z=4 e a segunda a 2x−z=1. Somando, 3x=5, então x=5/3 e z=7/3. Substituindo na terceira, obtemos 5/3−2+7/3=2, como exigido. Verifique também as outras duas relações. Uma solução pode conter frações mesmo quando todos os coeficientes e termos independentes são inteiros."
+      ]
     }
   },
   "Análise combinatória": {
