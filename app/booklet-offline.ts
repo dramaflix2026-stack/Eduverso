@@ -181,7 +181,8 @@ export function createOfflineBooklet(args:{
   return {document:null,reviewed:0,requested:limit,missing:[],
    reason:"Este assunto personalizado ainda não possui acervo editorial próprio. Selecione um tema cadastrado; nunca misturaremos conteúdos de disciplinas diferentes."};
  }
- if(subject==="geografia"&&["biomas e vegetacao","biomas","vegetacao"].includes(topic)){
+ // Preserve the curated legacy booklet only when no catalog lessons were supplied.
+ if(args.lessons.length===0&&!args.professional&&subject==="geografia"&&["biomas e vegetacao","biomas","vegetacao"].includes(topic)){
   return curatedBooklet({topic:args.topic,limit,format:args.format,chapters:geographyBiomes,
    practice:biomePractice,file:"eduverso-biomas-editorial-sem-ia.pdf",
    sourceLines:[
@@ -202,7 +203,7 @@ export function createOfflineBooklet(args:{
   return {document,reviewed:limit,requested:limit,missing:[],
    reason:"Mecânica com explicações, resolução de problemas e revisão elaboradas sem API."};
  }
- if(subject==="geografia"&&["clima","climas","climatologia"].includes(topic)){
+ if(args.lessons.length===0&&!args.professional&&subject==="geografia"&&["clima","climas","climatologia"].includes(topic)){
   return curatedBooklet({topic:args.topic,limit,format:args.format,chapters:geographyClimates,
    practice:climatePractice,file:"eduverso-climas-editorial-sem-ia.pdf",
    sourceLines:[
