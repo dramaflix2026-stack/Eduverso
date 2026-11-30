@@ -413,6 +413,52 @@ async function main(){
  }
  console.log("MATEMÁTICA: 8 capítulos anteriormente duplicados validados individualmente nos dois formatos, SEM IA");
 
+ // Every remaining repeated math slot now has an independent applied chapter.
+ const remainingMathSlots={
+ "Progressões PA e PG":["PG de razão dois e duplicação sucessiva","Determinação de termos distantes em uma PA","Soma de inteiros consecutivos por emparelhamento","PG de razão três e crescimento multiplicativo"],
+ "Matrizes e determinantes":["Adição matricial com matriz identidade","Multiplicação escalar e leitura de índices"],
+ "Sistemas lineares":["Eliminação direta de incógnita em sistemas","Substituição com incógnita isolada por rearranjo","Eliminação por multiplicação de equações","Sistemas incompatíveis e retas paralelas"],
+ "Análise combinatória":["Formação de comissões sem ordem"],
+ "Probabilidade":["Cálculo do risco pelo evento complementar","Probabilidade em espaço amostral condicionado"],
+ "Geometria espacial":["Volume de prismas com base de área conhecida"],
+ "Geometria analítica":["Ponto médio por média das coordenadas","Inclinação de retas a partir de dois pontos"],
+ "Números complexos":["Distância à origem e módulo no plano complexo"],
+ "Polinômios":["Cálculo direto do resto sem divisão longa"],
+ "Estatística":["Média aritmética em séries de observações","Média ponderada com pesos de avaliação"],
+ "Matemática financeira":["Capitalização composta em dois ou mais períodos","Desconto comercial e recuperação do preço original"]
+ };
+ let revisedCount=0;
+ for(const [topic,titles] of Object.entries(remainingMathSlots)){
+  const lessons=getMathLessons(topic).map(l=>({...l,explain:l.body}));
+  for(const title of titles){
+   const lesson=lessons.find(l=>l.title===title);
+   assert.ok(lesson,title+": aula não localizada");
+   for(const format of ["teoria","com-atividades"]){
+    const result=createOfflineBooklet({subject:"Matemática",topic,limit:1,lessons:[lesson],format,sourceSubject:"Matemática",sourceTopic:topic});
+    assert.ok(result.document,title+": "+result.reason);
+    assert.equal(result.reviewed,1);
+    if(format==="com-atividades"){
+     const q=result.document.sections.find(s=>s.kind==="question"),a=result.document.sections.find(s=>s.kind==="answer");
+     assert.equal(q.paragraphs[0],lesson.question);
+     assert.ok(a.paragraphs.includes("Resposta: "+String.fromCharCode(65+lesson.correct)+") "+lesson.options[lesson.correct]));
+    }
+   }
+   revisedCount++;
+  }
+ }
+ assert.equal(revisedCount,22);
+ const {mathTopics:allMathTopics}=require("../app/math-curriculum.ts");
+ let mathSlotCount=fractionUnits.length;
+ for(const topic of allMathTopics){
+  if(topic==="Frações")continue;
+  const lessons=getMathLessons(topic);
+  mathSlotCount+=lessons.length;
+  const keys=lessons.map(l=>l.title.trim().normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase());
+  assert.equal(new Set(keys).size,keys.length,topic+": colisão de títulos");
+ }
+ assert.equal(mathSlotCount,413,"Quantidade de aulas de Matemática alterada");
+ console.log("MATEMÁTICA: 22 novos capítulos testados nos dois formatos; 413 aulas preservadas, zero títulos duplicados");
+
  // Audit the exact school catalog rendered by the platform, including Frações.
  // Keep diagnostic output separate from pass/fail claims; unfinished topics remain visible.
  const shell=ts.createSourceFile("platform-shell.tsx",fs.readFileSync(path.join(__dirname,"../app/plataforma/platform-shell.tsx"),"utf8"),ts.ScriptTarget.Latest,true,ts.ScriptKind.TSX);
