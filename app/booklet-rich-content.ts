@@ -8855,6 +8855,178 @@ const portugueseEditorial:Record<string,Record<string,DeepChapter>>={
         "Analise 'Os professores entregaram os resultados aos alunos pela manhã'. Resposta: sujeito simples, predicado verbal, objeto direto os resultados, indireto aos alunos e adjunto temporal pela manhã."
       ]
     }
+  },
+  "Período composto": {
+    "Período simples e composto": {
+      "theory": [
+        "O período simples contém uma oração, organizada em torno de um verbo ou locução verbal. O composto contém duas ou mais orações, relacionadas por coordenação, subordinação ou ambas.",
+        "Na coordenação, as orações não exercem função sintática umas dentro das outras. Na subordinação, uma oração integra a estrutura sintática de outra ou estabelece uma relação circunstancial com ela.",
+        "Identifique os núcleos verbais antes de examinar os conectivos. Orações reduzidas podem apresentar infinitivo, gerúndio ou particípio sem conjunção explícita."
+      ],
+      "worked": [
+        "A turma estava lendo: período simples, com locução verbal.",
+        "A turma leu o texto e respondeu às perguntas: período composto por coordenação."
+      ],
+      "warnings": [
+        "Não conte os verbos auxiliares de uma locução como orações independentes."
+      ],
+      "check": [
+        "Classifique 'Espero que você venha'. Resposta: período composto por subordinação."
+      ]
+    },
+    "Coordenação assindética": {
+      "theory": [
+        "Orações coordenadas assindéticas relacionam-se sem conjunção coordenativa explícita. A pontuação e o contexto permitem reconhecer as relações entre elas.",
+        "A ausência de conectivo não significa ausência de relação semântica. A sequência pode expressar adição, sucessão, contraste ou outras relações inferíveis.",
+        "Em narrativas, a coordenação assindética pode acelerar o ritmo. Em textos expositivos, a escolha da pontuação deve tornar clara a organização das informações."
+      ],
+      "worked": [
+        "Cheguei, sentei, esperei: três orações coordenadas sem conjunção.",
+        "O prazo terminou; ninguém entregou o trabalho: relação inferida pelo contexto."
+      ],
+      "warnings": [
+        "Não confunda ausência de conjunção com ausência de verbo."
+      ],
+      "check": [
+        "Identifique as orações em 'Abriu a porta, entrou, fechou a janela'. Resposta: três coordenadas assindéticas."
+      ]
+    },
+    "Coordenação aditiva e adversativa": {
+      "theory": [
+        "A coordenação aditiva estabelece acréscimo entre orações, frequentemente por meio de e ou nem. Estruturas correlativas também podem expressar adição.",
+        "A coordenação adversativa estabelece contraste ou quebra de expectativa, com conectivos como mas, porém e contudo.",
+        "A classificação considera a relação efetiva entre os segmentos. O conectivo e pode assumir valor contrastivo em determinados contextos, apesar de sua classificação tradicional como aditivo."
+      ],
+      "worked": [
+        "Leu o capítulo e fez os exercícios: adição.",
+        "Estudou muito, mas não concluiu a prova: contraste."
+      ],
+      "warnings": [
+        "Não substitua mas por e sem verificar a mudança de sentido."
+      ],
+      "check": [
+        "Classifique 'Não leu o texto nem respondeu às questões'. Resposta: coordenação aditiva negativa."
+      ]
+    },
+    "Coordenação alternativa e conclusiva": {
+      "theory": [
+        "Orações coordenadas alternativas apresentam possibilidades ou alternância. O conectivo ou pode indicar opções excludentes ou compatíveis, conforme a situação.",
+        "Orações conclusivas apresentam uma conclusão decorrente de uma afirmação anterior. Portanto, logo e por conseguinte são conectivos frequentes.",
+        "A conclusão deve ser sustentada pelas premissas do texto. A simples presença de um conectivo conclusivo não garante validade lógica ao argumento."
+      ],
+      "worked": [
+        "Ou você revisa hoje, ou revisa amanhã: alternância.",
+        "O prazo expirou; portanto, as inscrições foram encerradas: conclusão."
+      ],
+      "warnings": [
+        "Não confunda uma conclusão inferida com uma condição hipotética."
+      ],
+      "check": [
+        "Classifique 'O documento está incompleto; logo, precisa de revisão'. Resposta: coordenação conclusiva."
+      ]
+    },
+    "Coordenação explicativa": {
+      "theory": [
+        "Orações coordenadas explicativas justificam uma afirmação, recomendação ou ordem anterior. Porque, que e pois podem introduzi-las.",
+        "A distinção entre explicação coordenada e causa subordinada depende da estrutura e da relação discursiva. Uma justificativa para uma ordem não é necessariamente causa do acontecimento descrito.",
+        "Observe o modo verbal, a intenção comunicativa e a dependência entre orações. A classificação não pode ser determinada exclusivamente pela conjunção empregada."
+      ],
+      "worked": [
+        "Feche a janela, porque está frio: justificativa da ordem.",
+        "Não corra, que o chão está molhado: explicação da recomendação."
+      ],
+      "warnings": [
+        "Não classifique todo porque como conjunção coordenativa explicativa."
+      ],
+      "check": [
+        "Analise 'Estude, pois a prova será amanhã'. Resposta: segunda oração coordenada explicativa."
+      ]
+    },
+    "Subordinadas substantivas": {
+      "theory": [
+        "Orações subordinadas substantivas exercem funções típicas de grupos nominais, como sujeito, objeto direto, objeto indireto, complemento nominal, predicativo ou aposto.",
+        "Frequentemente são introduzidas pelas conjunções integrantes que e se. A substituição por isso pode ajudar a reconhecer a função substantiva, sem determinar sozinha sua classificação específica.",
+        "Identifique a estrutura da oração principal e a função preenchida pela subordinada. Preserve a preposição quando a regência do termo principal a exigir."
+      ],
+      "worked": [
+        "Espero que você chegue: subordinada substantiva objetiva direta.",
+        "É necessário que todos participem: subordinada substantiva subjetiva."
+      ],
+      "warnings": [
+        "Não confunda conjunção integrante que com pronome relativo que."
+      ],
+      "check": [
+        "Classifique 'Tenho certeza de que ele virá'. Resposta: subordinada substantiva completiva nominal."
+      ]
+    },
+    "Subordinadas adjetivas restritivas": {
+      "theory": [
+        "Orações subordinadas adjetivas restritivas delimitam o conjunto de referentes indicado pelo antecedente. Geralmente são introduzidas por pronome relativo.",
+        "Na escrita formal, não são isoladas por vírgulas. Sua retirada pode ampliar o conjunto de referentes e alterar a informação transmitida.",
+        "Para interpretar a restrição, identifique o antecedente e a propriedade usada para selecionar parte do conjunto. O relativo também desempenha função sintática dentro da subordinada."
+      ],
+      "worked": [
+        "Os alunos que estudaram passaram: a afirmação refere-se aos alunos que estudaram.",
+        "O livro de que preciso chegou: a oração identifica o livro pertinente."
+      ],
+      "warnings": [
+        "Não insira vírgulas automaticamente antes de que."
+      ],
+      "check": [
+        "Explique 'Os funcionários que chegaram cedo receberam instruções'. Resposta: a oração restringe a afirmação aos funcionários que chegaram cedo."
+      ]
+    },
+    "Subordinadas adjetivas explicativas": {
+      "theory": [
+        "Orações subordinadas adjetivas explicativas acrescentam informação sobre um antecedente já identificado, sem delimitar um subconjunto de referentes.",
+        "São isoladas por vírgulas na escrita formal. A pontuação diferencia a leitura explicativa da restritiva e pode modificar substancialmente o sentido do período.",
+        "A informação explicativa pode ser relevante para o argumento, embora não seja necessária para delimitar o referente. Sua retirada preserva a identificação, mas elimina conteúdo."
+      ],
+      "worked": [
+        "Os alunos, que estudaram, passaram: a oração apresenta o estudo como informação sobre todos os alunos referidos.",
+        "Brasília, que é a capital do Brasil, foi inaugurada em 1960: informação adicional sobre referente identificado."
+      ],
+      "warnings": [
+        "Não trate a diferença entre restritiva e explicativa como mera preferência de pontuação."
+      ],
+      "check": [
+        "Compare 'Os livros que chegaram foram vendidos' e 'Os livros, que chegaram, foram vendidos'. Resposta: a primeira restringe o conjunto; a segunda acrescenta informação sobre o conjunto referido."
+      ]
+    },
+    "Subordinadas adverbiais": {
+      "theory": [
+        "Orações subordinadas adverbiais estabelecem relações circunstanciais com outra oração, como causa, condição, concessão, finalidade, tempo, comparação, conformidade, consequência e proporção.",
+        "Podem ser desenvolvidas, com verbo flexionado e conectivo, ou reduzidas, com forma nominal. A interpretação depende da relação de sentido entre as proposições.",
+        "Quando uma subordinada adverbial antecede a principal, a vírgula geralmente marca a separação. A escolha do conectivo deve preservar a relação lógica pretendida."
+      ],
+      "worked": [
+        "Embora estivesse cansado, estudou: concessiva.",
+        "Quando a aula terminou, saímos: temporal."
+      ],
+      "warnings": [
+        "Não confunda finalidade pretendida com consequência efetivamente ocorrida."
+      ],
+      "check": [
+        "Classifique 'Se houver tempo, revisaremos o capítulo'. Resposta: subordinada adverbial condicional."
+      ]
+    },
+    "Revisão de relações entre orações": {
+      "theory": [
+        "A análise do período composto começa pela delimitação das orações e identificação dos respectivos núcleos verbais. Depois, examine a dependência sintática e as relações semânticas.",
+        "Distinga coordenação de subordinação e, nesta última, verifique se a oração exerce função substantiva, adjetiva ou adverbial. Um mesmo período pode combinar diferentes processos.",
+        "Revise a pontuação, a regência dos relativos e a adequação dos conectivos. Justifique a classificação com base na estrutura e no sentido, não apenas na presença de uma palavra específica."
+      ],
+      "worked": [
+        "Se estudar, aprenderá e poderá avançar: condição subordinada e coordenação aditiva entre as orações principais.",
+        "Sei que o aluno que chegou cedo estudou: subordinada substantiva que contém uma adjetiva restritiva."
+      ],
+      "warnings": [
+        "Não suponha que todas as orações de um período pertençam ao mesmo tipo de relação."
+      ],
+      "check": [
+        "Analise 'Embora estivesse cansada, Ana leu o texto e resolveu as questões'. Resposta: subordinada adverbial concessiva seguida de duas orações coordenadas entre si por adição."
+      ]
+    }
   }
 };
 function norm(s:string){return s.toLocaleLowerCase("pt-BR").normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim();}
