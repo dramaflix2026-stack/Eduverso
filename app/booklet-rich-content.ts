@@ -19370,9 +19370,864 @@ const biologyEditorial:Record<string,Record<string,DeepChapter>> = {
     }
   }
 };
+const anatomyEditorial:Record<string,Record<string,DeepChapter>> = {
+  "Introdução à Anatomia": {
+    "Posição anatômica": {
+      "theory": [
+        "A posição anatômica de referência descreve o corpo ereto, face e olhar para frente, membros superiores ao lado do tronco, palmas voltadas anteriormente e pés dirigidos para frente. Termos de relação permanecem definidos por essa referência mesmo quando o paciente muda de postura."
+      ],
+      "worked": [
+        "Na posição anatômica, o polegar é lateral ao dedo mínimo. Se a pessoa gira a palma para trás, a descrição anatômica convencional do polegar não muda."
+      ],
+      "warnings": [
+        "Direita e esquerda referem-se ao corpo estudado, não ao observador."
+      ],
+      "check": [
+        "O rádio situa-se lateralmente à ulna na posição anatômica."
+      ]
+    },
+    "Plano sagital": {
+      "theory": [
+        "Planos sagitais dividem o corpo em partes direita e esquerda. O plano mediano é o sagital que passa pela linha média; planos paralelos fora dela são parassagitais. Flexão e extensão frequentemente ocorrem aproximadamente nesse plano, em torno de eixo mediolateral."
+      ],
+      "worked": [
+        "Uma secção mediana do encéfalo permite observar estruturas como corpo caloso e terceiro ventrículo; uma secção parassagital pode atravessar um hemisfério lateralmente."
+      ],
+      "warnings": [
+        "Nem todo plano sagital divide o corpo em metades iguais."
+      ],
+      "check": [
+        "Flexão do cotovelo é movimento predominantemente sagital."
+      ]
+    },
+    "Plano frontal": {
+      "theory": [
+        "O plano frontal ou coronal divide o corpo em porções anterior e posterior. Movimentos de abdução e adução de muitos segmentos são descritos predominantemente nesse plano, em torno de eixo anteroposterior."
+      ],
+      "worked": [
+        "Uma reconstrução coronal do tórax permite comparar simultaneamente os dois pulmões e a posição central do mediastino."
+      ],
+      "warnings": [
+        "Não confunda plano frontal com plano transversal, que separa superior de inferior."
+      ],
+      "check": [
+        "Abdução lateral do braço é predominantemente frontal."
+      ]
+    },
+    "Plano transversal": {
+      "theory": [
+        "O plano transversal ou axial divide o corpo em porções superior e inferior. É usado em cortes tomográficos e na descrição de rotações em torno do eixo longitudinal."
+      ],
+      "worked": [
+        "Em corte axial abdominal, podem ser identificadas relações entre aorta, veia cava inferior e corpos vertebrais; a orientação da imagem deve ser conferida pelas marcações."
+      ],
+      "warnings": [
+        "Em imagens radiológicas axiais, a direita do paciente frequentemente aparece à esquerda da tela."
+      ],
+      "check": [
+        "Rotação da cabeça em torno do eixo vertical ocorre predominantemente no plano transversal."
+      ]
+    },
+    "Superior e inferior": {
+      "theory": [
+        "Superior ou cranial indica posição mais próxima da cabeça; inferior ou caudal indica posição mais próxima da extremidade inferior do tronco. São relações entre estruturas na referência anatômica."
+      ],
+      "worked": [
+        "A traqueia cervical está inferior à laringe; o diafragma está inferior ao coração e separa cavidades torácica e abdominal."
+      ],
+      "warnings": [
+        "Não confunda superior/inferior com proximal/distal em descrições de membros."
+      ],
+      "check": [
+        "O esterno encontra-se superior à sínfise púbica."
+      ]
+    },
+    "Anterior e posterior": {
+      "theory": [
+        "Anterior ou ventral indica direção para a frente do corpo; posterior ou dorsal indica direção para trás. As relações podem variar entre regiões especiais, como o encéfalo, conforme o eixo anatômico empregado."
+      ],
+      "worked": [
+        "O esterno é anterior ao coração; a coluna vertebral torácica é posterior ao esôfago. Essa referência auxilia interpretação de cortes transversais."
+      ],
+      "warnings": [
+        "Não inverta relações quando observar uma imagem a partir da face posterior."
+      ],
+      "check": [
+        "A patela situa-se anteriormente à articulação do joelho."
+      ]
+    },
+    "Medial e lateral": {
+      "theory": [
+        "Medial indica proximidade do plano mediano; lateral indica afastamento desse plano. Ipsilateral significa do mesmo lado e contralateral, do lado oposto."
+      ],
+      "worked": [
+        "Na posição anatômica, a tíbia é medial à fíbula; o coração situa-se medialmente em relação à maior parte dos pulmões."
+      ],
+      "warnings": [
+        "Medial não significa necessariamente central dentro de um órgão; depende da referência."
+      ],
+      "check": [
+        "O dedo mínimo é medial ao polegar na posição anatômica."
+      ]
+    },
+    "Proximal e distal": {
+      "theory": [
+        "Proximal e distal descrevem a relação com a origem ou fixação de uma estrutura, especialmente nos membros e ao longo de estruturas tubulares. Proximal é mais próximo dessa origem."
+      ],
+      "worked": [
+        "O cotovelo é proximal ao punho e distal ao ombro. Em um vaso, a região proximal pode estar mais próxima de seu ponto de origem."
+      ],
+      "warnings": [
+        "Não substitua esses termos automaticamente por superior e inferior."
+      ],
+      "check": [
+        "O tornozelo é distal ao joelho."
+      ]
+    },
+    "Cavidades corporais": {
+      "theory": [
+        "As cavidades dorsal e ventral abrigam e protegem órgãos. A dorsal inclui cavidades craniana e vertebral; a ventral inclui tórax e região abdominopélvica. Diafragma separa tórax e abdome; membranas serosas revestem compartimentos específicos."
+      ],
+      "worked": [
+        "Coração está no mediastino, envolvido pelo pericárdio; pulmões ocupam compartimentos pleurais. Rins são retroperitoneais, embora estejam na região abdominal."
+      ],
+      "warnings": [
+        "Nem todo órgão abdominal está dentro da cavidade peritoneal propriamente dita."
+      ],
+      "check": [
+        "Encéfalo ocupa a cavidade craniana."
+      ]
+    },
+    "Regiões abdominais": {
+      "theory": [
+        "O abdome pode ser dividido em quatro quadrantes ou nove regiões. A divisão em nove inclui hipocôndrios, epigástrio, flancos, região umbilical, regiões ilíacas e hipogástrio. Os limites são referências clínicas de superfície."
+      ],
+      "worked": [
+        "O fígado ocupa predominantemente o hipocôndrio direito e epigástrio; a localização do apêndice costuma relacionar-se à região ilíaca direita, embora varie."
+      ],
+      "warnings": [
+        "Localização de dor não identifica isoladamente o órgão causador."
+      ],
+      "check": [
+        "A região umbilical fica na porção central da divisão em nove regiões."
+      ]
+    }
+  },
+  "Sistema Respiratório": {
+    "Cavidade nasal": {
+      "theory": [
+        "A cavidade nasal é dividida pelo septo e comunica-se com a nasofaringe pelas coanas. Conchas nasais ampliam a área de contato com o ar; mucosa respiratória auxilia filtração, aquecimento e umidificação, enquanto região olfatória contém receptores sensoriais."
+      ],
+      "worked": [
+        "Ar inspirado percorre as passagens nasais, onde muco e cílios participam da remoção de partículas. Os meatos relacionam-se com drenagem de seios paranasais e do ducto nasolacrimal."
+      ],
+      "warnings": [
+        "A mucosa olfatória não ocupa uniformemente toda a cavidade nasal."
+      ],
+      "check": [
+        "As coanas conectam a cavidade nasal à nasofaringe."
+      ]
+    },
+    "Faringe": {
+      "theory": [
+        "A faringe é tubo musculomembranoso dividido em nasofaringe, orofaringe e laringofaringe. Participa da condução de ar e, em seus segmentos inferiores, da passagem do alimento."
+      ],
+      "worked": [
+        "Durante deglutição, elevação do palato mole auxilia o fechamento da comunicação com a nasofaringe; mecanismos laríngeos protegem a via aérea."
+      ],
+      "warnings": [
+        "A faringe não é exclusivamente respiratória nem exclusivamente digestória."
+      ],
+      "check": [
+        "A nasofaringe situa-se posteriormente à cavidade nasal."
+      ]
+    },
+    "Laringe": {
+      "theory": [
+        "A laringe conecta faringe e traqueia, contém cartilagens como tireóidea, cricóidea, aritenoides e epiglote e abriga pregas vocais. Atua na condução de ar, fonação e proteção da via respiratória."
+      ],
+      "worked": [
+        "A aproximação das pregas vocais e a passagem de ar permitem vibração para produção sonora; músculos intrínsecos ajustam sua posição e tensão."
+      ],
+      "warnings": [
+        "A epiglote não é o único mecanismo de proteção durante a deglutição."
+      ],
+      "check": [
+        "A glote relaciona-se às pregas vocais verdadeiras e à abertura entre elas."
+      ]
+    },
+    "Traqueia": {
+      "theory": [
+        "A traqueia estende-se da laringe à bifurcação em brônquios principais. Anéis cartilaginosos hialinos incompletos posteriormente ajudam a manter a luz; músculo traqueal e mucosa ciliada complementam a estrutura."
+      ],
+      "worked": [
+        "A carina localiza-se na bifurcação traqueal e possui sensibilidade importante para reflexos protetores. O transporte mucociliar conduz secreções em direção à faringe."
+      ],
+      "warnings": [
+        "Os anéis traqueais não são círculos cartilaginosos completos."
+      ],
+      "check": [
+        "O esôfago situa-se posteriormente à traqueia cervical e torácica superior."
+      ]
+    },
+    "Brônquios": {
+      "theory": [
+        "Brônquios principais conduzem ar aos pulmões e ramificam-se em brônquios lobares e segmentares. O principal direito costuma ser mais curto, largo e vertical que o esquerdo; a parede brônquica inclui cartilagem e músculo liso."
+      ],
+      "worked": [
+        "O pulmão direito possui três brônquios lobares e o esquerdo dois, correspondendo aos lobos usuais. Corpos aspirados frequentemente seguem o brônquio direito, embora a localização varie."
+      ],
+      "warnings": [
+        "Não confunda brônquios lobares com segmentos broncopulmonares."
+      ],
+      "check": [
+        "Cada segmento broncopulmonar recebe um brônquio segmentar."
+      ]
+    },
+    "Bronquíolos": {
+      "theory": [
+        "Bronquíolos são vias aéreas de menor calibre sem cartilagem em suas paredes, com músculo liso e epitélio que se modifica ao longo da ramificação. Terminais encerram a zona condutora; respiratórios apresentam alvéolos em suas paredes."
+      ],
+      "worked": [
+        "Contração do músculo liso bronquiolar reduz o calibre e pode elevar resistência ao fluxo aéreo. A zona respiratória começa nos bronquíolos respiratórios."
+      ],
+      "warnings": [
+        "Bronquíolos não possuem os anéis cartilaginosos típicos da traqueia."
+      ],
+      "check": [
+        "Bronquíolos terminais não realizam trocas alveolares significativas."
+      ]
+    },
+    "Alvéolos": {
+      "theory": [
+        "Alvéolos são unidades de troca gasosa associadas a redes capilares. Pneumócitos tipo I formam grande parte da superfície delgada de troca; tipo II produzem surfactante e contribuem para renovação epitelial."
+      ],
+      "worked": [
+        "O surfactante reduz tensão superficial na interface ar-líquido, auxiliando estabilidade alveolar. Oxigênio difunde-se pela barreira alveolocapilar segundo gradientes de pressão parcial."
+      ],
+      "warnings": [
+        "Macrófagos alveolares não são pneumócitos produtores de surfactante."
+      ],
+      "check": [
+        "A barreira de troca inclui epitélio alveolar e endotélio capilar."
+      ]
+    },
+    "Pulmões e pleuras": {
+      "theory": [
+        "Pulmões direito e esquerdo apresentam faces costal, mediastinal e diafragmática. Pleura visceral recobre o pulmão; pleura parietal reveste a parede interna do compartimento pleural. Entre elas há espaço potencial com pequena quantidade de líquido."
+      ],
+      "worked": [
+        "O pulmão direito possui geralmente três lobos; o esquerdo dois, com incisura cardíaca. O líquido pleural favorece deslizamento durante a ventilação."
+      ],
+      "warnings": [
+        "O espaço pleural normal não é uma cavidade cheia de ar."
+      ],
+      "check": [
+        "O hilo pulmonar permite passagem de estruturas da raiz do pulmão."
+      ]
+    },
+    "Diafragma": {
+      "theory": [
+        "Diafragma é músculo musculotendíneo que separa tórax e abdome e constitui principal músculo da inspiração tranquila. Recebe inervação motora dos nervos frênicos, predominantemente de C3–C5."
+      ],
+      "worked": [
+        "Sua contração desloca a cúpula inferiormente e amplia o volume torácico. A aorta, o esôfago e a veia cava inferior atravessam regiões distintas relacionadas ao diafragma."
+      ],
+      "warnings": [
+        "Não confunda contração diafragmática com expiração tranquila, geralmente passiva."
+      ],
+      "check": [
+        "A inervação motora principal provém dos nervos frênicos."
+      ]
+    },
+    "Circulação pulmonar": {
+      "theory": [
+        "Tronco pulmonar emerge do ventrículo direito e divide-se em artérias pulmonares. Capilares alveolares participam de trocas gasosas; veias pulmonares retornam sangue ao átrio esquerdo."
+      ],
+      "worked": [
+        "A trajetória é ventrículo direito → tronco pulmonar → artérias → capilares alveolares → veias pulmonares → átrio esquerdo. A circulação brônquica sistêmica nutre parte das estruturas pulmonares."
+      ],
+      "warnings": [
+        "Artéria pulmonar conduz sangue geralmente menos oxigenado; veias pulmonares conduzem sangue geralmente mais oxigenado."
+      ],
+      "check": [
+        "A circulação pulmonar começa no ventrículo direito."
+      ]
+    }
+  },
+  "Sistema Digestório": {
+    "Cavidade oral": {
+      "theory": [
+        "A cavidade oral inclui vestíbulo e cavidade oral propriamente dita, delimitada por lábios, bochechas, palatos e assoalho. Dentes, língua e saliva participam de mastigação, formação do bolo e início da digestão."
+      ],
+      "worked": [
+        "A língua manipula o alimento durante mastigação e o conduz posteriormente na fase oral da deglutição. Amilase salivar inicia hidrólise de parte do amido."
+      ],
+      "warnings": [
+        "A cavidade oral não é apenas via de passagem; possui funções mecânicas, sensoriais e digestivas."
+      ],
+      "check": [
+        "O palato duro separa parcialmente cavidades oral e nasal."
+      ]
+    },
+    "Glândulas salivares": {
+      "theory": [
+        "Glândulas parótidas, submandibulares e sublinguais são as principais glândulas salivares. Suas secreções contêm água, eletrólitos e componentes como mucinas e enzimas; composição varia conforme glândula e estímulo."
+      ],
+      "worked": [
+        "O ducto parotídeo abre-se geralmente no vestíbulo oral próximo ao segundo molar superior; o ducto submandibular abre-se junto ao frênulo lingual."
+      ],
+      "warnings": [
+        "A parótida não é a única fonte de saliva; glândulas menores também contribuem."
+      ],
+      "check": [
+        "A saliva lubrifica alimentos e participa da proteção oral."
+      ]
+    },
+    "Faringe e deglutição": {
+      "theory": [
+        "Deglutição envolve fases oral, faríngea e esofágica coordenadas. Músculos da língua e faringe impulsionam o bolo, enquanto mecanismos de proteção reduzem entrada de alimento na laringe."
+      ],
+      "worked": [
+        "Elevação do palato mole ajuda a impedir passagem do bolo à nasofaringe; o esfíncter esofágico superior relaxa de forma coordenada para permitir trânsito."
+      ],
+      "warnings": [
+        "Não atribua toda proteção da via aérea apenas à epiglote."
+      ],
+      "check": [
+        "A fase oral pode ser iniciada voluntariamente."
+      ]
+    },
+    "Esôfago": {
+      "theory": [
+        "Esôfago é tubo muscular que conduz bolo da faringe ao estômago. Possui porções cervical, torácica e abdominal, atravessa o diafragma pelo hiato esofágico e apresenta esfíncteres funcionais."
+      ],
+      "worked": [
+        "Ondas peristálticas coordenadas transportam o bolo mesmo sem auxílio da gravidade. A barreira antirrefluxo envolve o esfíncter inferior e estruturas diafragmáticas."
+      ],
+      "warnings": [
+        "O esôfago não realiza absorção relevante dos nutrientes alimentares usuais."
+      ],
+      "check": [
+        "O esôfago atravessa o hiato esofágico do diafragma."
+      ]
+    },
+    "Estômago": {
+      "theory": [
+        "O estômago apresenta cárdia, fundo, corpo e região pilórica, com curvaturas maior e menor. Sua parede muscular mistura alimentos; glândulas da mucosa produzem componentes como ácido, pepsinogênio e fator intrínseco."
+      ],
+      "worked": [
+        "Células parietais secretam HCl e fator intrínseco; células principais secretam pepsinogênio. O piloro regula passagem do quimo ao duodeno."
+      ],
+      "warnings": [
+        "O ácido gástrico não substitui todas as enzimas digestivas."
+      ],
+      "check": [
+        "A maior parte da absorção de nutrientes ocorre no intestino delgado, não no estômago."
+      ]
+    },
+    "Duodeno": {
+      "theory": [
+        "Duodeno é a primeira porção do intestino delgado e possui quatro partes na descrição anatômica usual. Recebe quimo gástrico, bile e secreções pancreáticas, desempenhando papel central na digestão."
+      ],
+      "worked": [
+        "Ductos biliar e pancreático principal frequentemente desembocam na papila duodenal maior, na porção descendente. Bicarbonato pancreático ajuda a neutralizar conteúdo ácido."
+      ],
+      "warnings": [
+        "A maior parte do duodeno é secundariamente retroperitoneal, mas sua porção inicial apresenta relação peritoneal distinta."
+      ],
+      "check": [
+        "Duodeno recebe secreções importantes para digestão de lipídios, proteínas e carboidratos."
+      ]
+    },
+    "Jejuno e íleo": {
+      "theory": [
+        "Jejuno e íleo constituem as porções móveis principais do intestino delgado, suspensas pelo mesentério. Pregas circulares, vilosidades e microvilosidades ampliam a área absortiva; características regionais variam gradualmente."
+      ],
+      "worked": [
+        "Jejuno costuma apresentar pregas mais desenvolvidas; íleo terminal participa da absorção de sais biliares e vitamina B12 ligada ao fator intrínseco."
+      ],
+      "warnings": [
+        "Não existe fronteira externa abrupta entre jejuno e íleo."
+      ],
+      "check": [
+        "O íleo termina na junção ileocecal."
+      ]
+    },
+    "Intestino grosso": {
+      "theory": [
+        "Intestino grosso inclui ceco, apêndice, cólon ascendente, transverso, descendente, sigmoide, reto e canal anal. Participa da absorção de água e eletrólitos, interação com microbiota e formação de fezes."
+      ],
+      "worked": [
+        "Tênias do cólon e haustra caracterizam grande parte do cólon; no reto, as tênias se expandem em camada longitudinal mais contínua."
+      ],
+      "warnings": [
+        "Não atribua ao intestino grosso a maior parte da digestão e absorção de macronutrientes."
+      ],
+      "check": [
+        "O apêndice vermiforme comunica-se com o ceco."
+      ]
+    },
+    "Fígado e vesícula": {
+      "theory": [
+        "Fígado possui lobos anatômicos e segmentação funcional baseada em sua vascularização. Recebe sangue pela veia porta e artéria hepática, produz bile e realiza múltiplas funções metabólicas. Vesícula armazena e concentra bile."
+      ],
+      "worked": [
+        "A bile produzida no fígado percorre ductos biliares; pode ser armazenada na vesícula e liberada ao duodeno em resposta a sinais digestivos."
+      ],
+      "warnings": [
+        "Vesícula não produz bile e bile não contém enzimas digestivas como mecanismo principal."
+      ],
+      "check": [
+        "A veia porta conduz ao fígado sangue proveniente de grande parte do sistema digestório."
+      ]
+    },
+    "Pâncreas exócrino": {
+      "theory": [
+        "Pâncreas possui cabeça, processo uncinado, colo, corpo e cauda. Porção exócrina inclui ácinos produtores de enzimas e ductos que fornecem secreção rica em bicarbonato."
+      ],
+      "worked": [
+        "Secreções pancreáticas chegam ao duodeno por ductos, auxiliando hidrólise de nutrientes e neutralização de ácido. Enzimas proteolíticas são frequentemente secretadas como precursores inativos."
+      ],
+      "warnings": [
+        "Não confunda ácinos exócrinos com ilhotas endócrinas."
+      ],
+      "check": [
+        "A cabeça pancreática relaciona-se à curvatura duodenal."
+      ]
+    }
+  },
+  "Sistema Urinário": {
+    "Rins": {
+      "theory": [
+        "Rins são órgãos retroperitoneais situados na parede posterior do abdome, com hilo medial por onde passam vasos, nervos e pelve renal. Filtram plasma e regulam volume, eletrólitos, equilíbrio ácido-base e funções endócrinas."
+      ],
+      "worked": [
+        "O rim direito situa-se geralmente um pouco inferior ao esquerdo devido à relação com o fígado. Urina segue de papilas para cálices, pelve renal e ureter."
+      ],
+      "warnings": [
+        "Rins não apenas removem resíduos; também participam de regulação fisiológica."
+      ],
+      "check": [
+        "A pelve renal continua-se com o ureter."
+      ]
+    },
+    "Córtex renal": {
+      "theory": [
+        "Córtex é região externa do parênquima renal, contendo corpúsculos renais e segmentos tubulares convolutos. Raios medulares incluem segmentos retilíneos e ductos que se projetam na região cortical."
+      ],
+      "worked": [
+        "O glomérulo e a cápsula de Bowman formam o corpúsculo renal situado no córtex; túbulos proximais e distais convolutos também se localizam predominantemente nele."
+      ],
+      "warnings": [
+        "Não confunda córtex com cápsula fibrosa que recobre o rim."
+      ],
+      "check": [
+        "Os corpúsculos renais não se localizam normalmente nas pirâmides medulares."
+      ]
+    },
+    "Medula renal": {
+      "theory": [
+        "Medula organiza-se em pirâmides renais contendo alças de Henle, ductos coletores e vasos associados. Papilas projetam-se para cálices menores; a arquitetura medular contribui para concentração urinária."
+      ],
+      "worked": [
+        "Alças longas de néfrons justamedulares e vasos retos participam do sistema de contracorrente que sustenta gradiente osmótico medular."
+      ],
+      "warnings": [
+        "A medula não é constituída exclusivamente de ductos coletores."
+      ],
+      "check": [
+        "Papilas drenam urina para os cálices menores."
+      ]
+    },
+    "Néfron": {
+      "theory": [
+        "Néfron é unidade funcional renal composta por corpúsculo renal e segmentos tubulares, incluindo túbulo proximal, alça de Henle e túbulo distal. O sistema coletor recebe fluido de múltiplos néfrons."
+      ],
+      "worked": [
+        "Excreção líquida de uma substância corresponde a filtração menos reabsorção mais secreção, considerando quantidades por tempo."
+      ],
+      "warnings": [
+        "Ducto coletor é frequentemente tratado separadamente do néfron em anatomia e embriologia."
+      ],
+      "check": [
+        "Filtração inicial ocorre no corpúsculo renal."
+      ]
+    },
+    "Glomérulo": {
+      "theory": [
+        "Glomérulo é rede capilar entre arteríolas aferente e eferente, associada à cápsula de Bowman. Barreira de filtração inclui endotélio fenestrado, membrana basal glomerular e diafragmas de fenda entre processos de podócitos."
+      ],
+      "worked": [
+        "Água e pequenos solutos podem atravessar a barreira sob forças de filtração; células sanguíneas e grande parte das proteínas plasmáticas são normalmente retidas."
+      ],
+      "warnings": [
+        "Filtração glomerular não é transporte ativo indiscriminado de substâncias."
+      ],
+      "check": [
+        "Podócitos integram a camada visceral da cápsula de Bowman."
+      ]
+    },
+    "Túbulo proximal": {
+      "theory": [
+        "O túbulo proximal apresenta epitélio cúbico com borda em escova e grande capacidade de transporte. Reabsorve parcela majoritária do fluido filtrado e muitos solutos, além de secretar determinadas substâncias."
+      ],
+      "worked": [
+        "Glicose filtrada é normalmente reabsorvida em grande parte por cotransportadores dependentes de gradiente de Na⁺, até os limites de transporte."
+      ],
+      "warnings": [
+        "O túbulo proximal não é o único local de reabsorção renal."
+      ],
+      "check": [
+        "Microvilosidades ampliam a superfície apical do epitélio proximal."
+      ]
+    },
+    "Alça de Henle": {
+      "theory": [
+        "Alça de Henle apresenta ramos descendentes e ascendentes com permeabilidades distintas. Segmento ascendente espesso reabsorve Na⁺, K⁺ e Cl⁻ e é pouco permeável à água, contribuindo para gradiente medular."
+      ],
+      "worked": [
+        "O ramo descendente fino é frequentemente permeável à água; a separação entre transporte de sal e água auxilia multiplicação por contracorrente."
+      ],
+      "warnings": [
+        "Não suponha que toda a alça possua a mesma permeabilidade."
+      ],
+      "check": [
+        "O ramo ascendente espesso contribui para diluição do fluido tubular."
+      ]
+    },
+    "Ducto coletor": {
+      "theory": [
+        "Ductos coletores recebem fluido de vários néfrons e atravessam córtex e medula. Células principais e intercaladas participam da regulação de água, sódio, potássio e equilíbrio ácido-base."
+      ],
+      "worked": [
+        "ADH aumenta inserção de aquaporina-2 na membrana apical de células principais, favorecendo reabsorção de água quando há gradiente osmótico adequado."
+      ],
+      "warnings": [
+        "ADH não cria sozinho o gradiente osmótico medular."
+      ],
+      "check": [
+        "Ductos papilares conduzem urina aos cálices menores."
+      ]
+    },
+    "Ureteres": {
+      "theory": [
+        "Ureteres são tubos musculares retroperitoneais que conduzem urina da pelve renal à bexiga por peristaltismo. Possuem urotélio e segmentos de estreitamento anatômico relativo."
+      ],
+      "worked": [
+        "A entrada oblíqua do ureter na parede vesical contribui para mecanismo antirrefluxo durante aumento da pressão intravesical."
+      ],
+      "warnings": [
+        "Ureter transporta urina ao reservatório vesical; uretra conduz urina da bexiga ao exterior."
+      ],
+      "check": [
+        "A condução ureteral não depende exclusivamente da gravidade."
+      ]
+    },
+    "Bexiga e uretra": {
+      "theory": [
+        "Bexiga é órgão muscular distensível revestido por urotélio; músculo detrusor participa do esvaziamento. Trígono vesical situa-se entre os óstios ureterais e o óstio uretral interno. Uretra conduz urina ao exterior."
+      ],
+      "worked": [
+        "Durante armazenamento, mecanismos neurais favorecem relaxamento do detrusor e continência; micção requer contração coordenada do detrusor e redução da resistência uretral."
+      ],
+      "warnings": [
+        "Bexiga não produz urina; apenas armazena e elimina a urina recebida."
+      ],
+      "check": [
+        "O trígono vesical possui três pontos anatômicos de referência."
+      ]
+    }
+  },
+  "Sistema Endócrino": {
+    "Hipotálamo": {
+      "theory": [
+        "Hipotálamo localiza-se no diencéfalo e integra sinais neurais, metabólicos e endócrinos. Núcleos hipotalâmicos produzem fatores reguladores da adeno-hipófise e hormônios transportados à neuro-hipófise."
+      ],
+      "worked": [
+        "CRH hipotalâmico estimula secreção de ACTH pela adeno-hipófise, que por sua vez estimula o córtex suprarrenal. Cortisol participa do feedback negativo desse eixo."
+      ],
+      "warnings": [
+        "Hipotálamo não é apenas uma glândula isolada; integra múltiplas funções neurais."
+      ],
+      "check": [
+        "Sistema porta hipofisário transporta fatores hipotalâmicos à adeno-hipófise."
+      ]
+    },
+    "Hipófise anterior": {
+      "theory": [
+        "Adeno-hipófise ocupa porção anterior da hipófise na sela túrcica e deriva embriologicamente do ectoderma oral. Produz GH, prolactina, TSH, ACTH, FSH e LH em populações celulares especializadas."
+      ],
+      "worked": [
+        "TSH estimula a tireoide; hormônios tireoidianos exercem feedback regulatório sobre hipófise e hipotálamo. GH possui efeitos diretos e mediados por IGF-1."
+      ],
+      "warnings": [
+        "Adeno-hipófise não é local principal de produção de ADH e ocitocina."
+      ],
+      "check": [
+        "ACTH estimula principalmente secreção de glicocorticoides do córtex suprarrenal."
+      ]
+    },
+    "Hipófise posterior": {
+      "theory": [
+        "Neuro-hipófise constitui extensão neural do hipotálamo e inclui terminações axonais que armazenam e liberam vasopressina (ADH) e ocitocina produzidas em núcleos hipotalâmicos."
+      ],
+      "worked": [
+        "ADH contribui para conservação renal de água; ocitocina participa de contrações uterinas e ejeção do leite em contextos fisiológicos apropriados."
+      ],
+      "warnings": [
+        "A neuro-hipófise libera esses hormônios, mas sua síntese ocorre predominantemente no hipotálamo."
+      ],
+      "check": [
+        "Ocitocina e ADH chegam à neuro-hipófise por transporte axonal."
+      ]
+    },
+    "Tireoide": {
+      "theory": [
+        "Tireoide localiza-se anteriormente à traqueia cervical, com lobos unidos por istmo na anatomia usual. Folículos tireoidianos armazenam coloide rico em tireoglobulina; células foliculares produzem T4 e T3."
+      ],
+      "worked": [
+        "TSH estimula atividade folicular. Células parafoliculares produzem calcitonina, distinta dos hormônios tireoidianos produzidos pelas células foliculares."
+      ],
+      "warnings": [
+        "Tireoide e paratireoides são estruturas endócrinas diferentes."
+      ],
+      "check": [
+        "T3 e T4 participam da regulação metabólica e do desenvolvimento."
+      ]
+    },
+    "Paratireoides": {
+      "theory": [
+        "Paratireoides são pequenas glândulas geralmente situadas junto à face posterior da tireoide, com número e posição variáveis. Células principais produzem PTH, importante na homeostase do cálcio."
+      ],
+      "worked": [
+        "Queda do cálcio ionizado estimula secreção de PTH, que atua em osso e rim e influencia produção renal de calcitriol, favorecendo ajuste do balanço de cálcio."
+      ],
+      "warnings": [
+        "PTH não é hormônio tireoidiano e não atua exclusivamente sobre o osso."
+      ],
+      "check": [
+        "Cálcio extracelular participa da regulação da secreção de PTH."
+      ]
+    },
+    "Suprarrenais": {
+      "theory": [
+        "Glândulas suprarrenais situam-se junto aos polos superiores renais. Córtex apresenta zonas glomerulosa, fasciculada e reticular, relacionadas principalmente a mineralocorticoides, glicocorticoides e andrógenos; medula produz catecolaminas."
+      ],
+      "worked": [
+        "A zona glomerulosa secreta aldosterona sob influência do sistema renina-angiotensina e do potássio; ACTH regula especialmente funções da fasciculada e reticular."
+      ],
+      "warnings": [
+        "Suprarrenal não integra o parênquima renal e seus hormônios não possuem todos o mesmo controle."
+      ],
+      "check": [
+        "A medula suprarrenal recebe estímulos simpáticos pré-ganglionares."
+      ]
+    },
+    "Pâncreas endócrino": {
+      "theory": [
+        "Ilhotas pancreáticas contêm células endócrinas, incluindo beta produtoras de insulina, alfa de glucagon e delta de somatostatina. Distribuem-se pelo pâncreas e possuem vascularização adequada à liberação hormonal."
+      ],
+      "worked": [
+        "Após ingestão de nutrientes, elevação de glicose e outros sinais estimula secreção de insulina; glucagon contribui para disponibilização de glicose em contextos de jejum."
+      ],
+      "warnings": [
+        "Ilhotas endócrinas não despejam hormônios nos ductos pancreáticos."
+      ],
+      "check": [
+        "Insulina é produzida predominantemente por células beta."
+      ]
+    },
+    "Pineal": {
+      "theory": [
+        "Glândula pineal localiza-se no epitálamo e contém pinealócitos produtores de melatonina. Sua atividade relaciona-se a informações luminosas integradas por circuitos circadianos."
+      ],
+      "worked": [
+        "Em condições habituais, secreção de melatonina aumenta durante a noite biológica e pode ser modulada pela exposição luminosa."
+      ],
+      "warnings": [
+        "Melatonina não é o único regulador do sono nem seu efeito é idêntico em todos os contextos."
+      ],
+      "check": [
+        "A pineal integra a sinalização circadiana hormonal."
+      ]
+    },
+    "Gônadas": {
+      "theory": [
+        "Ovários e testículos possuem funções gametogênicas e endócrinas. Ovários produzem esteroides sexuais e outros sinais; células de Leydig testiculares produzem testosterona. A regulação envolve GnRH, LH e FSH."
+      ],
+      "worked": [
+        "LH estimula células de Leydig; no ovário, sinais gonadotróficos coordenam desenvolvimento folicular, ovulação e função do corpo lúteo."
+      ],
+      "warnings": [
+        "Estrogênios e andrógenos não são exclusivos de um único sexo."
+      ],
+      "check": [
+        "Gônadas participam do eixo hipotálamo-hipófise-gonadal."
+      ]
+    },
+    "Feedback hormonal": {
+      "theory": [
+        "Feedback negativo ocorre quando uma resposta reduz o estímulo regulatório inicial. Feedback positivo pode amplificar temporariamente um processo específico. Eixos hormonais também apresentam ritmos, pulsos e modulação por outros sinais."
+      ],
+      "worked": [
+        "No eixo tireoidiano, elevação de T3/T4 tende a reduzir estímulos de TRH e TSH. No ciclo ovulatório, estradiol sustentado pode favorecer pico de LH em contexto apropriado."
+      ],
+      "warnings": [
+        "Não interprete todo valor hormonal isolado sem considerar horário, contexto e hormônios associados."
+      ],
+      "check": [
+        "Feedback negativo contribui para estabilidade de sistemas endócrinos."
+      ]
+    }
+  },
+  "Sistema Reprodutor": {
+    "Testículos": {
+      "theory": [
+        "Testículos são gônadas localizadas no escroto em condições anatômicas usuais. Túbulos seminíferos abrigam células germinativas e de Sertoli; tecido intersticial contém células de Leydig. Túnica albugínea envolve o órgão."
+      ],
+      "worked": [
+        "Células germinativas desenvolvem-se no epitélio seminífero; espermatozoides seguem pelos túbulos retos, rede testicular e ductos eferentes em direção ao epidídimo."
+      ],
+      "warnings": [
+        "Produção de testosterona e formação de gametas ocorrem em compartimentos celulares distintos."
+      ],
+      "check": [
+        "Células de Leydig localizam-se no interstício testicular."
+      ]
+    },
+    "Epidídimo": {
+      "theory": [
+        "Epidídimo é ducto altamente enrolado situado junto à face posterior do testículo, dividido em cabeça, corpo e cauda. Participa da maturação, transporte e armazenamento de espermatozoides."
+      ],
+      "worked": [
+        "Espermatozoides provenientes dos ductos eferentes percorrem o epidídimo e passam por modificações funcionais; sua cauda continua-se com o ducto deferente."
+      ],
+      "warnings": [
+        "Epidídimo não é o local principal de produção inicial de espermatozoides."
+      ],
+      "check": [
+        "Cabeça do epidídimo recebe ductos eferentes."
+      ]
+    },
+    "Ducto deferente": {
+      "theory": [
+        "Ducto deferente possui parede muscular espessa e conduz espermatozoides da cauda do epidídimo em direção à pelve. Percorre o funículo espermático e une-se ao ducto da vesícula seminal para formar o ducto ejaculatório."
+      ],
+      "worked": [
+        "Contrações musculares coordenadas durante emissão promovem transporte de conteúdo pelo deferente; sua ampola situa-se próxima à região posterior da bexiga."
+      ],
+      "warnings": [
+        "Ducto deferente não é uretra nem ureter."
+      ],
+      "check": [
+        "Ductos ejaculatórios atravessam a próstata."
+      ]
+    },
+    "Próstata": {
+      "theory": [
+        "Próstata é glândula localizada inferiormente à bexiga, envolvendo a porção prostática da uretra. Possui tecido glandular e fibromuscular e contribui com componentes do líquido seminal."
+      ],
+      "worked": [
+        "A relação entre próstata e uretra explica por que alterações prostáticas podem influenciar o fluxo urinário. Secreções prostáticas integram o sêmen."
+      ],
+      "warnings": [
+        "Próstata não produz espermatozoides nem armazena urina."
+      ],
+      "check": [
+        "A uretra prostática atravessa a glândula."
+      ]
+    },
+    "Ovários": {
+      "theory": [
+        "Ovários são gônadas localizadas na pelve, com córtex rico em folículos e medula vascularizada. Participam do desenvolvimento oocitário e da secreção de hormônios, com alterações cíclicas após maturação reprodutiva."
+      ],
+      "worked": [
+        "Folículo dominante pode liberar complexo oocitário na ovulação; células foliculares remanescentes contribuem para formação do corpo lúteo."
+      ],
+      "warnings": [
+        "Ovário não se comunica diretamente com a luz da tuba por um ducto fechado."
+      ],
+      "check": [
+        "Corpo lúteo secreta progesterona em ciclos ovulatórios típicos."
+      ]
+    },
+    "Tubas uterinas": {
+      "theory": [
+        "Tubas uterinas incluem infundíbulo com fímbrias, ampola, istmo e parte uterina. Epitélio ciliado e musculatura lisa contribuem para transporte do complexo oocitário e do embrião inicial."
+      ],
+      "worked": [
+        "A fecundação humana ocorre frequentemente na ampola. Fímbrias e movimentos tubários auxiliam captação e transporte em direção ao útero."
+      ],
+      "warnings": [
+        "Tubas não conduzem urina e não são simples tubos passivos."
+      ],
+      "check": [
+        "O istmo é segmento mais estreito próximo ao útero."
+      ]
+    },
+    "Útero": {
+      "theory": [
+        "Útero é órgão muscular pélvico com fundo, corpo, istmo e colo. Endométrio reveste internamente, miométrio constitui camada muscular e perimétrio recobre regiões externas conforme suas relações peritoneais."
+      ],
+      "worked": [
+        "Endométrio funcional sofre alterações cíclicas e pode descamar na menstruação; miométrio participa das contrações uterinas."
+      ],
+      "warnings": [
+        "Não confunda endométrio com miométrio."
+      ],
+      "check": [
+        "O fundo uterino situa-se superiormente às aberturas das tubas."
+      ]
+    },
+    "Colo do útero": {
+      "theory": [
+        "Colo uterino é porção inferior do útero que se projeta parcialmente na vagina. Canal cervical conecta cavidade uterina e vagina; epitélios glandular e escamoso encontram-se em região de transformação variável."
+      ],
+      "worked": [
+        "Muco cervical modifica-se sob influência hormonal. A zona de transformação é importante em programas de rastreamento de alterações cervicais."
+      ],
+      "warnings": [
+        "Colo uterino não é sinônimo de cavidade vaginal."
+      ],
+      "check": [
+        "O orifício externo do colo abre-se na vagina."
+      ]
+    },
+    "Vagina": {
+      "theory": [
+        "Vagina é canal fibromuscular que se estende do vestíbulo vulvar ao colo uterino. Seu revestimento é epitélio estratificado pavimentoso não queratinizado na condição típica, com propriedades influenciadas pelo ambiente hormonal."
+      ],
+      "worked": [
+        "A porção superior da vagina forma recessos ao redor do colo, chamados fórnices. Relações anatômicas incluem bexiga e uretra anteriormente e reto posteriormente."
+      ],
+      "warnings": [
+        "Vulva designa estruturas genitais externas, não o canal vaginal."
+      ],
+      "check": [
+        "A vagina não possui glândulas secretoras próprias típicas em sua parede."
+      ]
+    },
+    "Gametogênese": {
+      "theory": [
+        "Gametogênese envolve mitose de precursores, meiose e diferenciação. Na espermatogênese, divisões meióticas geralmente geram quatro espermátides; na ovogênese humana, divisões assimétricas produzem uma célula principal e corpúsculos polares."
+      ],
+      "worked": [
+        "A redução de 46 para 23 cromossomos na meiose humana normal permite restaurar diploidia após fecundação. Recombinação e segregação contribuem para diversidade genética."
+      ],
+      "warnings": [
+        "Ovogênese e espermatogênese possuem cronologias e resultados celulares diferentes."
+      ],
+      "check": [
+        "Crossing-over ocorre tipicamente na prófase I da meiose."
+      ]
+    }
+  }
+};
 function norm(s:string){return s.toLocaleLowerCase("pt-BR").normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim();}
 export function getDeepChapter(subject:string,topic:string,heading:string):DeepChapter|undefined{
  const key=norm(heading);
+ if(norm(subject)==="anatomia"){const group=Object.entries(anatomyEditorial).find(([label])=>norm(label)===norm(topic))?.[1];const entry=group&&Object.entries(group).find(([label])=>norm(label)===key);if(entry)return entry[1];}
  if(norm(subject)==="biologia"&&norm(topic)==="celulas"){const existing=Object.entries(cell).find(([label])=>norm(label)===key)?.[1];if(existing)return existing;}
  if(norm(subject)==="biologia"){const group=Object.entries(biologyEditorial).find(([label])=>norm(label)===norm(topic))?.[1];const entry=group&&Object.entries(group).find(([label])=>norm(label)===key);if(entry)return entry[1];}
  if(norm(subject)==="quimica"){const group=Object.entries(chemistryEditorial).find(([label])=>norm(label)===norm(topic))?.[1];const entry=group&&Object.entries(group).find(([label])=>norm(label)===key);if(entry)return entry[1];}
