@@ -4167,6 +4167,193 @@ const highSchoolEditorial:Record<string,Record<string,DeepChapter>>={
       "check": [
         "Calcule log₅(1/25): −2."
       ]
+    },
+    "Equações exponenciais": {
+      "theory": [
+        "Uma equação exponencial contém a incógnita no expoente. Para bases positivas diferentes de um, a função exponencial é injetiva.",
+        "Quando os dois membros podem ser escritos com a mesma base, iguale os expoentes. Caso contrário, logaritmos podem isolar a incógnita.",
+        "Verifique as soluções na expressão original, especialmente quando houver substituições ou somas de potências."
+      ],
+      "worked": [
+        "2ˣ=32 implica x=5.",
+        "3^(2x−1)=27 implica 2x−1=3 e x=2."
+      ],
+      "warnings": [
+        "Não iguale expoentes de bases diferentes."
+      ],
+      "check": [
+        "5^(x+1)=125: x=2."
+      ]
+    },
+    "Propriedade do produto dos logaritmos": {
+      "theory": [
+        "Para a>0, a≠1 e u,v positivos, logₐ(uv)=logₐu+logₐv.",
+        "A identidade decorre da multiplicação de potências de mesma base, cujos expoentes se somam.",
+        "Ela permite decompor produtos ou reunir somas de logaritmos, preservando as restrições de domínio."
+      ],
+      "worked": [
+        "log₂(8×4)=3+2=5.",
+        "log₁₀2+log₁₀5=log₁₀10=1."
+      ],
+      "warnings": [
+        "Não distribua logaritmo sobre uma soma."
+      ],
+      "check": [
+        "log₃9+log₃27=5."
+      ]
+    },
+    "Potências de base positiva": {
+      "theory": [
+        "Para a>0, a potência aˣ está definida para todo x real e possui valor positivo.",
+        "Se a>1, a função é crescente; se 0<a<1, é decrescente. A base um produz função constante.",
+        "Expoentes racionais relacionam potências e raízes; expoentes negativos representam recíprocos."
+      ],
+      "worked": [
+        "4^(1/2)=2.",
+        "(1/2)⁻³=8."
+      ],
+      "warnings": [
+        "Uma exponencial de base positiva nunca assume valor zero."
+      ],
+      "check": [
+        "27^(2/3)=9."
+      ]
+    },
+    "Decaimento exponencial": {
+      "theory": [
+        "O modelo y=C·aᵗ, com C>0 e 0<a<1, representa decaimento exponencial.",
+        "Uma redução percentual constante r por período corresponde ao fator a=1−r, com 0<r<1.",
+        "A meia-vida é o intervalo necessário para reduzir o valor à metade; após n meias-vidas resta C/2ⁿ."
+      ],
+      "worked": [
+        "1000 com redução de 20% por período resulta em 640 após dois períodos.",
+        "80 unidades após três meias-vidas tornam-se 10."
+      ],
+      "warnings": [
+        "Não subtraia sempre a mesma quantidade em um decaimento percentual."
+      ],
+      "check": [
+        "500 com redução de 10% por dois períodos: 405."
+      ]
+    },
+    "Equações exponenciais por substituição": {
+      "theory": [
+        "Expressões com potências relacionadas podem ser convertidas em equações algébricas por substituição.",
+        "Se t=aˣ, então a^(2x)=t² e t>0. Resolva a equação em t antes de recuperar x.",
+        "Descarte raízes não positivas de t e confirme as soluções obtidas na equação original."
+      ],
+      "worked": [
+        "4ˣ−5·2ˣ+4=0: t²−5t+4=0, t=1 ou 4; x=0 ou 2.",
+        "9ˣ−10·3ˣ+9=0: t=1 ou 9; x=0 ou 2."
+      ],
+      "warnings": [
+        "Não aceite t negativo quando t representa uma potência positiva."
+      ],
+      "check": [
+        "4ˣ−3·2ˣ+2=0: x=0 ou 1."
+      ]
+    },
+    "Definição de logaritmo": {
+      "theory": [
+        "O logaritmo logₐb é o expoente x que satisfaz aˣ=b, com a>0, a≠1 e b>0.",
+        "A função logarítmica é inversa da exponencial de mesma base. Seu domínio é o conjunto dos reais positivos.",
+        "As identidades logₐ1=0 e logₐa=1 decorrem diretamente da definição."
+      ],
+      "worked": [
+        "log₂32=5.",
+        "log₃(1/9)=−2."
+      ],
+      "warnings": [
+        "Não calcule logaritmo real de argumento negativo ou zero."
+      ],
+      "check": [
+        "log₅125=3."
+      ]
+    },
+    "Logaritmo do quociente": {
+      "theory": [
+        "Para argumentos positivos, logₐ(u/v)=logₐu−logₐv.",
+        "A propriedade decorre da divisão de potências de mesma base, que subtrai expoentes.",
+        "Ao decompor um quociente em logaritmos separados, ambos os argumentos precisam ser positivos."
+      ],
+      "worked": [
+        "log₂(32/4)=5−2=3.",
+        "log₃81−log₃9=4−2=2."
+      ],
+      "warnings": [
+        "Não divida os valores dos logaritmos."
+      ],
+      "check": [
+        "log₅(125/5)=2."
+      ]
+    },
+    "Logaritmo da potência": {
+      "theory": [
+        "Para u>0, logₐ(uʳ)=r logₐu, com base válida e expoente real r.",
+        "A propriedade decorre da potência de potência e permite transformar expoentes em fatores.",
+        "A identidade é útil para resolver equações exponenciais, mas não elimina as restrições de domínio."
+      ],
+      "worked": [
+        "log₂(8²)=2·3=6.",
+        "log₁₀√1000=1,5."
+      ],
+      "warnings": [
+        "Não eleve o logaritmo à potência no lugar de multiplicá-lo."
+      ],
+      "check": [
+        "log₃(27⁴)=12."
+      ]
+    },
+    "Mudança de base": {
+      "theory": [
+        "A identidade logₐb=log꜀b/log꜀a permite utilizar qualquer base c positiva diferente de um.",
+        "O denominador não é zero porque a≠1. A fórmula decorre da aplicação de logaritmo à igualdade aˣ=b.",
+        "Calculadoras com logaritmo decimal ou natural podem avaliar logaritmos de outras bases por essa relação."
+      ],
+      "worked": [
+        "log₄8=log₂8/log₂4=3/2.",
+        "log₉3=1/2."
+      ],
+      "warnings": [
+        "Não inverta numerador e denominador."
+      ],
+      "check": [
+        "log₈4=2/3."
+      ]
+    },
+    "Equações logarítmicas": {
+      "theory": [
+        "Equações logarítmicas exigem argumentos positivos e bases válidas.",
+        "Determine o domínio antes de combinar logaritmos ou converter a equação para forma exponencial.",
+        "Ao resolver a equação algébrica resultante, descarte candidatos que violem as restrições iniciais."
+      ],
+      "worked": [
+        "log₂(x−1)=3 implica x=9.",
+        "log₃x+log₃(x−2)=1 implica x(x−2)=3; somente x=3 satisfaz o domínio."
+      ],
+      "warnings": [
+        "Não aceite raízes que tornem argumentos não positivos."
+      ],
+      "check": [
+        "log₅(x+2)=2: x=23."
+      ]
+    },
+    "Equações exponenciais com mesma base": {
+      "theory": [
+        "Uma equação exponencial contém a incógnita no expoente. Para bases positivas diferentes de um, a função exponencial é injetiva.",
+        "Quando os dois membros podem ser escritos com a mesma base, iguale os expoentes. Caso contrário, logaritmos podem isolar a incógnita.",
+        "Verifique as soluções na expressão original, especialmente quando houver substituições ou somas de potências."
+      ],
+      "worked": [
+        "2ˣ=32 implica x=5.",
+        "3^(2x−1)=27 implica 2x−1=3 e x=2."
+      ],
+      "warnings": [
+        "Não iguale expoentes de bases diferentes."
+      ],
+      "check": [
+        "5^(x+1)=125: x=2."
+      ]
     }
   },
   "Progressões PA e PG": {
@@ -4219,6 +4406,142 @@ const highSchoolEditorial:Record<string,Record<string,DeepChapter>>={
       ],
       "check": [
         "Na PG de primeiro termo 5 e razão 3, a₄=135."
+      ]
+    },
+    "Soma dos termos da PA": {
+      "theory": [
+        "A soma dos n primeiros termos de uma PA é Sₙ=n(a₁+aₙ)/2.",
+        "A fórmula decorre do pareamento dos termos extremos, cuja soma permanece constante.",
+        "Quando o último termo não é conhecido, calcule aₙ=a₁+(n−1)r antes de aplicar a soma."
+      ],
+      "worked": [
+        "2+4+6+8+10=5(2+10)/2=30.",
+        "PA com a₁=3,r=4,n=6: a₆=23 e S₆=78."
+      ],
+      "warnings": [
+        "Não confunda número de termos com número de intervalos."
+      ],
+      "check": [
+        "Some os dez primeiros naturais positivos: 55."
+      ]
+    },
+    "Identificando uma PA": {
+      "theory": [
+        "Uma progressão aritmética possui diferença constante entre termos consecutivos.",
+        "A razão r pode ser positiva, negativa ou nula. O termo geral é aₙ=a₁+(n−1)r.",
+        "Para verificar uma sequência finita, compare todas as diferenças consecutivas, não apenas a primeira."
+      ],
+      "worked": [
+        "3,7,11,15 é PA de razão 4.",
+        "9,6,3,0 é PA de razão −3."
+      ],
+      "warnings": [
+        "Não confunda diferença constante com quociente constante."
+      ],
+      "check": [
+        "5,8,11,14: razão 3."
+      ]
+    },
+    "PA decrescente": {
+      "theory": [
+        "Uma PA é estritamente decrescente quando sua razão é negativa.",
+        "Cada termo é obtido adicionando a razão ao anterior, portanto os valores diminuem por uma quantidade fixa.",
+        "O termo geral permite localizar quando a sequência atinge ou ultrapassa determinado limite."
+      ],
+      "worked": [
+        "20,17,14,11 tem razão −3.",
+        "Com a₁=50,r=−5, a₈=15."
+      ],
+      "warnings": [
+        "Não use o módulo da razão na fórmula do termo geral."
+      ],
+      "check": [
+        "a₁=30,r=−4: a₆=10."
+      ]
+    },
+    "Identificando uma PG": {
+      "theory": [
+        "Uma progressão geométrica satisfaz aₙ₊₁=q·aₙ para uma razão constante q.",
+        "Quando os termos anteriores são não nulos, a razão pode ser encontrada pelo quociente de termos consecutivos.",
+        "Razões negativas alternam sinais; razões entre zero e um reduzem o módulo dos termos não nulos."
+      ],
+      "worked": [
+        "2,6,18,54 tem q=3.",
+        "8,−4,2,−1 tem q=−1/2."
+      ],
+      "warnings": [
+        "Não divida por um termo nulo para determinar a razão."
+      ],
+      "check": [
+        "81,27,9,3: q=1/3."
+      ]
+    },
+    "Soma finita da PG": {
+      "theory": [
+        "Para q≠1, a soma dos n primeiros termos é Sₙ=a₁(1−qⁿ)/(1−q).",
+        "A fórmula resulta da subtração entre a soma original e a soma multiplicada por q.",
+        "Quando q=1, todos os termos são iguais e Sₙ=na₁."
+      ],
+      "worked": [
+        "2+6+18+54=2(1−3⁴)/(1−3)=80.",
+        "5+5+5+5=20."
+      ],
+      "warnings": [
+        "Não aplique a fórmula com denominador zero quando q=1."
+      ],
+      "check": [
+        "1+2+4+8+16=31."
+      ]
+    },
+    "Soma de PG infinita": {
+      "theory": [
+        "Uma PG infinita não trivial possui soma convergente quando |q|<1.",
+        "Nesse caso, qⁿ tende a zero e a soma é S=a₁/(1−q).",
+        "A convergência significa que as somas parciais se aproximam de um limite, não que exista um último termo."
+      ],
+      "worked": [
+        "1+1/2+1/4+…=2.",
+        "3−1,5+0,75−…=3/(1+0,5)=2."
+      ],
+      "warnings": [
+        "Não use a fórmula de soma infinita para |q|≥1."
+      ],
+      "check": [
+        "4+2+1+…=8."
+      ]
+    },
+    "Interpolação aritmética": {
+      "theory": [
+        "Interpolar k meios aritméticos entre A e B significa construir uma PA com k+2 termos.",
+        "Existem k+1 intervalos iguais, portanto r=(B−A)/(k+1).",
+        "Calcule os termos intermediários adicionando sucessivamente a razão ao extremo inicial."
+      ],
+      "worked": [
+        "Entre 2 e 14, inserir dois meios: r=4, termos 6 e 10.",
+        "Entre 20 e 5, inserir dois meios: r=−5, termos 15 e 10."
+      ],
+      "warnings": [
+        "Não divida a diferença apenas pelo número de meios."
+      ],
+      "check": [
+        "Entre 4 e 20, três meios: 8,12,16."
+      ]
+    },
+    "Progressões em situações reais": {
+      "theory": [
+        "Uma PA modela mudanças absolutas constantes; uma PG modela mudanças multiplicativas constantes.",
+        "Identifique o instante inicial e a convenção de índices antes de escolher a fórmula.",
+        "Diferencie o valor em determinado período da soma acumulada dos valores ao longo dos períodos."
+      ],
+      "worked": [
+        "Economizar R$ 100 no primeiro mês e aumentar R$ 20 por mês: sexto aporte R$ 200.",
+        "Uma população inicial de 500 que dobra a cada período chega a 4000 após três períodos."
+      ],
+      "warnings": [
+        "Não modele crescimento percentual constante por PA."
+      ],
+      "check": [
+        "Aportes de R$ 50,60,70,80 totalizam R$ 260."
       ]
     }
   },
