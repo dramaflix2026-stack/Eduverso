@@ -9027,6 +9027,178 @@ const portugueseEditorial:Record<string,Record<string,DeepChapter>>={
         "Analise 'Embora estivesse cansada, Ana leu o texto e resolveu as questões'. Resposta: subordinada adverbial concessiva seguida de duas orações coordenadas entre si por adição."
       ]
     }
+  },
+  "Concordância verbal": {
+    "Sujeito simples": {
+      "theory": [
+        "O verbo concorda em pessoa e número com o núcleo do sujeito simples, independentemente da posição desse núcleo na oração.",
+        "Expressões que modificam o núcleo não determinam por si mesmas a flexão verbal. Em uma construção como o conjunto de documentos, o núcleo é conjunto, e não documentos.",
+        "Para revisar a concordância, localize o verbo, identifique o sujeito e substitua o grupo nominal por um pronome pessoal correspondente."
+      ],
+      "worked": [
+        "A lista de candidatos chegou: lista é núcleo singular.",
+        "Chegaram os resultados: resultados é sujeito plural posposto."
+      ],
+      "warnings": [
+        "Não faça o verbo concordar automaticamente com o substantivo mais próximo."
+      ],
+      "check": [
+        "Corrija 'A qualidade dos materiais melhoraram'. Resposta: A qualidade dos materiais melhorou."
+      ]
+    },
+    "Sujeito composto anteposto": {
+      "theory": [
+        "Quando o sujeito composto antecede o verbo, a regra geral estabelece concordância no plural, pois existem dois ou mais núcleos coordenados.",
+        "Na combinação de pessoas gramaticais, a primeira pessoa prevalece sobre as demais. A combinação de segunda e terceira pessoas admite variação conforme o sistema de tratamento empregado.",
+        "Construções com núcleos sinônimos, gradação ou coordenação alternativa podem apresentar particularidades; a regra geral não elimina a necessidade de interpretar o contexto."
+      ],
+      "worked": [
+        "Ana e Pedro chegaram: terceira pessoa do plural.",
+        "Eu e Ana chegamos: primeira pessoa do plural."
+      ],
+      "warnings": [
+        "Não faça concordância apenas com o último núcleo em sujeitos compostos antepostos comuns."
+      ],
+      "check": [
+        "Complete 'O professor e a diretora ___ presentes'. Resposta: estavam."
+      ]
+    },
+    "Sujeito composto posposto": {
+      "theory": [
+        "Quando o sujeito composto aparece depois do verbo, a norma admite, em muitas construções, concordância com todos os núcleos ou com o núcleo mais próximo.",
+        "O plural explicita a participação conjunta dos núcleos e costuma favorecer a clareza em textos formais. A concordância por proximidade deve respeitar as características sintáticas da construção.",
+        "A posição do sujeito não altera sua função. É necessário distinguir sujeito posposto de objeto direto antes de aplicar a regra."
+      ],
+      "worked": [
+        "Chegaram o diretor e a professora: concordância plural.",
+        "Chegou o diretor e a professora: concordância por proximidade."
+      ],
+      "warnings": [
+        "Não aplique a regra de proximidade indiscriminadamente a sujeitos antepostos."
+      ],
+      "check": [
+        "Reescreva 'Surgiu uma dúvida e uma proposta' com concordância plural. Resposta: Surgiram uma dúvida e uma proposta."
+      ]
+    },
+    "Verbo haver impessoal": {
+      "theory": [
+        "O verbo haver, quando significa existir ou indica tempo decorrido, é impessoal e permanece na terceira pessoa do singular.",
+        "Em locuções verbais com haver impessoal, o auxiliar também permanece no singular. O termo que segue haver existencial não é sujeito na análise tradicional.",
+        "Quando haver funciona como auxiliar de um verbo pessoal, pode flexionar normalmente. O verbo existir, por sua vez, concorda com seu sujeito."
+      ],
+      "worked": [
+        "Havia muitas dúvidas: haver existencial singular.",
+        "Deve haver soluções: auxiliar singular."
+      ],
+      "warnings": [
+        "Não transfira para haver a concordância exigida por existir."
+      ],
+      "check": [
+        "Corrija 'Houveram mudanças'. Resposta: Houve mudanças."
+      ]
+    },
+    "Verbo fazer temporal": {
+      "theory": [
+        "O verbo fazer é impessoal quando indica tempo decorrido ou determinadas condições meteorológicas. Nesses empregos, permanece na terceira pessoa do singular.",
+        "A impessoalidade estende-se ao auxiliar nas locuções que expressam tempo decorrido. O numeral plural não constitui sujeito.",
+        "Em outros sentidos, fazer é pessoal e concorda normalmente com seu sujeito. A interpretação do significado precede a aplicação da regra."
+      ],
+      "worked": [
+        "Faz cinco anos que trabalho aqui.",
+        "Vai fazer dois meses desde a mudança."
+      ],
+      "warnings": [
+        "Não flexione fazer temporal por influência do numeral."
+      ],
+      "check": [
+        "Corrija 'Fazem três semanas que começou'. Resposta: Faz três semanas que começou."
+      ]
+    },
+    "Verbo ser em expressões de tempo": {
+      "theory": [
+        "Nas indicações de horas, o verbo ser geralmente concorda com a expressão numérica: é uma hora, são duas horas.",
+        "Nas indicações de datas, pode ocorrer concordância com o numeral ou com a palavra dia, expressa ou subentendida, conforme a construção.",
+        "Expressões de quantidade avaliadas como unidade podem manter ser no singular, especialmente com predicativos como pouco, muito e suficiente."
+      ],
+      "worked": [
+        "São dez horas: concordância com dez.",
+        "É meio-dia: expressão singular."
+      ],
+      "warnings": [
+        "Não aplique a impessoalidade de haver à indicação de horas com ser."
+      ],
+      "check": [
+        "Complete 'Agora ___ três horas'. Resposta: são."
+      ]
+    },
+    "Pronomes relativos que e quem": {
+      "theory": [
+        "Quando que exerce função de sujeito da oração relativa, o verbo concorda com seu antecedente em pessoa e número.",
+        "Com quem como sujeito, a tradição normativa admite a terceira pessoa do singular ou a concordância com o antecedente em construções como fui eu quem fez ou fiz.",
+        "Antes de aplicar essas regras, determine se o relativo é efetivamente sujeito. Quando funciona como objeto, a concordância depende do sujeito da oração subordinada."
+      ],
+      "worked": [
+        "Fomos nós que organizamos: concordância com nós.",
+        "Fui eu quem resolveu: terceira pessoa do singular."
+      ],
+      "warnings": [
+        "Não faça o verbo concordar com o antecedente quando o relativo é objeto."
+      ],
+      "check": [
+        "Complete 'Foram elas que ___ o relatório'. Resposta: escreveram."
+      ]
+    },
+    "Expressões partitivas": {
+      "theory": [
+        "Expressões partitivas como a maioria de e parte de indicam uma parcela de um conjunto. Quando seguidas de complemento plural, podem admitir concordância singular ou plural.",
+        "O singular destaca a parcela como unidade; o plural pode enfatizar seus integrantes. A escolha deve preservar a coerência da construção.",
+        "Sem complemento plural expresso, a concordância normalmente acompanha o núcleo singular. Outras expressões quantitativas podem seguir regras próprias."
+      ],
+      "worked": [
+        "A maioria dos alunos compareceu: concordância com maioria.",
+        "A maioria dos alunos compareceram: concordância com alunos, variante admitida."
+      ],
+      "warnings": [
+        "Não generalize essa variação para qualquer substantivo seguido de complemento plural."
+      ],
+      "check": [
+        "Complete 'Grande parte dos candidatos ___ a prova'. Resposta: concluiu ou concluíram."
+      ]
+    },
+    "Índice de indeterminação e partícula apassivadora": {
+      "theory": [
+        "Com se apassivador, o verbo transitivo direto ou direto e indireto concorda com o sujeito paciente. A construção pode frequentemente ser convertida em passiva analítica.",
+        "Com se como índice de indeterminação do sujeito, em construções com verbos transitivos indiretos, intransitivos ou de ligação, o verbo permanece na terceira pessoa do singular.",
+        "A distinção exige examinar a transitividade e a possibilidade de passivização, não apenas a presença de se."
+      ],
+      "worked": [
+        "Vendem-se apartamentos: apartamentos são vendidos.",
+        "Precisa-se de funcionários: sujeito indeterminado, verbo singular."
+      ],
+      "warnings": [
+        "Não escreva precisam-se de funcionários na norma formal."
+      ],
+      "check": [
+        "Corrija 'Aluga-se salas'. Resposta: Alugam-se salas."
+      ]
+    },
+    "Revisão de concordância": {
+      "theory": [
+        "A revisão da concordância verbal exige identificar o sujeito, seus núcleos e a natureza pessoal ou impessoal do verbo.",
+        "Examine separadamente construções com sujeito composto, relativos, expressões partitivas e se. A proximidade entre palavras não substitui a análise sintática.",
+        "Em textos formais, prefira construções claras e mantenha as variantes normativas quando forem pertinentes. Justifique cada correção pela regra aplicável."
+      ],
+      "worked": [
+        "Existem problemas, mas há soluções: existir concorda; haver é impessoal.",
+        "Faz dois anos que se vendem livros aqui: fazer temporal singular e passiva sintética plural."
+      ],
+      "warnings": [
+        "Não trate todas as formas plurais próximas ao verbo como sujeitos."
+      ],
+      "check": [
+        "Corrija 'Devem haver vagas e precisa-se de candidatos'. Resposta: Deve haver vagas e precisa-se de candidatos."
+      ]
+    }
   }
 };
 function norm(s:string){return s.toLocaleLowerCase("pt-BR").normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim();}
