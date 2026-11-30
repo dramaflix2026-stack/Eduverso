@@ -2290,10 +2290,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "House and furniture": {
       "theory": [
-        "Rooms e objetos domésticos incluem kitchen, bedroom, living room, bed, table e chair. Furniture é geralmente incontável; there is/are indica existência."
+        "Rooms e objetos domésticos incluem kitchen, bedroom, living room, bed, table e chair. Furniture é geralmente incontável; there is/are indica existência.",
+        "A house pode designar uma construção residencial; home enfatiza o lugar onde alguém vive. Bedroom é quarto de dormir; bathroom, banheiro; kitchen, cozinha; living room, sala de estar. Furniture funciona normalmente como incontável, de modo que se diz some furniture ou three pieces of furniture. Bed, chair e table são contáveis. Para descrever cômodos, there is introduz um elemento singular ou incontável, e there are introduz elementos plurais. In, on e under localizam objetos."
       ],
       "worked": [
-        "There is a sofa in the living room. There are two chairs next to the table."
+        "There is a sofa in the living room. There are two chairs next to the table.",
+        "Leia: There is a sofa in the living room, and there are two chairs next to the window. A small table stands between the chairs. The books are on the table, but the keys are under it. A sala possui sofá, duas cadeiras próximas à janela e mesa entre elas. Os livros estão sobre a mesa; it retoma table na última frase. Compare There is some furniture in the bedroom com There are three pieces of furniture in the bedroom. A primeira não quantifica os móveis; a segunda indica três peças. Desenhe uma planta fictícia com dois cômodos e descreva cinco objetos, utilizando pelo menos três preposições. Depois formule uma pergunta sobre localização, Where are the keys?, e responda com base no desenho. Confira a concordância entre is/are e o grupo nominal que introduz."
       ],
       "warnings": [
         "Não use furnitures para móveis genéricos; use pieces of furniture."
@@ -2304,10 +2306,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "City and directions": {
       "theory": [
-        "Lugares urbanos incluem bank, pharmacy, station, library e square. Preposições como next to, opposite e between ajudam a localizar destinos."
+        "Lugares urbanos incluem bank, pharmacy, station, library e square. Preposições como next to, opposite e between ajudam a localizar destinos.",
+        "O vocabulário urbano distingue street, road, avenue e square, cujos usos dependem da organização local. Library designa biblioteca; bookshop ou bookstore, livraria; pharmacy, farmácia. Across from indica posição do outro lado; next to, proximidade lateral; between, posição entre referências. At the corner pode indicar um ponto de encontro, enquanto on the corner descreve localização na esquina. Uma descrição eficaz informa a posição relativa a um lugar conhecido pelo interlocutor."
       ],
       "worked": [
-        "The library is across from the park, next to the bank."
+        "The library is across from the park, next to the bank.",
+        "Leia o mapa fictício descrito: The library is between the bank and the pharmacy. The station is across from the library, and the bus stop is next to the station. A biblioteca fica entre banco e farmácia, e a estação está do outro lado da biblioteca. O ponto de ônibus fica ao lado da estação, mas não sabemos de qual lado. Para localizar a farmácia, pergunte Where is the pharmacy? Uma resposta fundamentada é It's next to the library, assumindo os estabelecimentos adjacentes conforme a descrição. Para pedir percurso, formule How do I get to the library from the station? O mapa não permite definir um percurso seguro sem informações sobre travessias. Desenhe uma rua hipotética, inclua quatro estabelecimentos e indique suas posições com across from, next to e between. Peça a um colega que reconstrua o mapa."
       ],
       "warnings": [
         "Library é biblioteca, não livraria; bookstore/bookshop designa livraria."
@@ -2318,10 +2322,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Transport and travel": {
       "theory": [
-        "Expressões de viagem incluem ticket, fare, platform, departure e arrival. By indica modo de transporte em construções como by train; on foot é a forma usual para a pé."
+        "Expressões de viagem incluem ticket, fare, platform, departure e arrival. By indica modo de transporte em construções como by train; on foot é a forma usual para a pé.",
+        "A trip é uma viagem ou deslocamento delimitado; travel pode funcionar como verbo ou substantivo incontável; journey enfatiza o percurso em muitos contextos. Ticket é bilhete e fare é o valor cobrado pelo transporte. Platform indica plataforma de embarque, enquanto track pode indicar trilho ou via. Leave e depart descrevem saída; arrive descreve chegada. Para expressar modo, use by train, by bus ou on foot. Take a train indica utilizar determinado serviço."
       ],
       "worked": [
-        "I travel by train. The bus leaves from stop four. How much is the fare?"
+        "I travel by train. The bus leaves from stop four. How much is the fare?",
+        "Considere: I usually go to work by bus, but today I'm taking the train. My ticket is for the 8:20 departure from platform two. The fare was twelve dollars. A primeira parte contrasta rotina e situação de hoje; a segunda identifica partida e plataforma; a terceira informa preço. Em Is this a direct train?, direct indica que não é necessário trocar de trem para o destino, não ausência de paradas. Compare The train leaves at eight twenty e The train arrives at eight twenty: o mesmo horário pode corresponder a acontecimentos diferentes. Pratique interpretar uma tabela inventada de viagens com horários de partida e chegada, destino e tarifa. Formule três perguntas utilizando What time, Which platform e How much. Ao responder, não confunda horário de embarque com partida. Em situações reais, confirme alterações com o operador."
       ],
       "warnings": [
         "Não confunda ticket (bilhete) e fare (tarifa), embora relacionados."
@@ -2332,10 +2338,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Health and body": {
       "theory": [
-        "Body parts incluem head, shoulder, knee e hand. Sintomas podem ser descritos com have ou feel; ache aparece em palavras como headache e toothache."
+        "Body parts incluem head, shoulder, knee e hand. Sintomas podem ser descritos com have ou feel; ache aparece em palavras como headache e toothache.",
+        "Head, neck, shoulder, arm, elbow, hand, leg, knee e foot identificam partes do corpo; feet é o plural irregular de foot. Ache aparece em substantivos como toothache e headache; pain pode descrever dor em várias regiões. I have a headache, My knee hurts e I feel dizzy apresentam estruturas diferentes para transmitir sintomas. Since Monday e for two days indicam início e duração. Descrever sintomas é uma tarefa de comunicação, não uma forma de determinar diagnóstico."
       ],
       "worked": [
-        "I have a headache. My knee hurts. I feel dizzy."
+        "I have a headache. My knee hurts. I feel dizzy.",
+        "Em um diálogo didático, Where does it hurt? — My left shoulder hurts. — When did the pain start? — Yesterday afternoon. A pessoa localiza a dor no ombro esquerdo e informa quando começou. Não há indicação da causa nem de tratamento. Compare I feel tired (sinto-me cansado), I have a sore throat (estou com dor de garganta) e My feet hurt (meus pés doem). A concordância de hurt depende do sujeito; com knee singular, usa-se hurts. Em um atendimento fictício, pratique dizer I need an interpreter ou Could you repeat the question? caso não compreenda a pergunta. Escreva quatro descrições usando partes do corpo, sintomas e referências temporais, sem inventar informações clínicas. Em caso real, a interpretação desses termos deve ser confirmada com profissional habilitado; a atividade de inglês não substitui assistência."
       ],
       "warnings": [
         "Descrever sintomas não equivale a estabelecer diagnóstico; use vocabulário claro ao solicitar ajuda."
@@ -2346,10 +2354,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Work and professions": {
       "theory": [
-        "Profissões incluem engineer, nurse, teacher, accountant e technician. Work as indica função, work for empregador e work in área ou contexto."
+        "Profissões incluem engineer, nurse, teacher, accountant e technician. Work as indica função, work for empregador e work in área ou contexto.",
+        "Profissões podem ser expressas com a/an antes de substantivos contáveis: a nurse, an accountant, an engineer. Work as identifica função; work for, organização empregadora; work in, área ou ambiente. Workplace designa local de trabalho; job refere-se a uma ocupação ou posto; work é frequentemente incontável quando descreve atividade laboral. Colleague ou coworker indica colega de trabalho. Verbs como design, teach, repair e analyze permitem explicar funções, sem depender apenas do título."
       ],
       "worked": [
-        "She works as an engineer for a manufacturing company. He works in education."
+        "She works as an engineer for a manufacturing company. He works in education.",
+        "Leia: Maya works as an engineer for a technology company. Her brother is a teacher, and their friend works in a hospital as a laboratory technician. Maya designs equipment and analyzes test results. As frases identificam funções, ambientes e duas atividades profissionais. Não informam que Maya dirige a empresa nem que o técnico é médico. Compare What do you do? (Qual é sua ocupação?) e What are you working on? (Em que você está trabalhando?). Uma resposta possível à segunda é I'm preparing a report, atividade em curso. Pratique descrever três profissões fictícias usando título e responsabilidade, por exemplo An accountant checks financial records. Depois escreva duas frases com work for e work in. Verifique se o artigo precede o som inicial correto e se o verbo concorda com o sujeito singular. Evite traduzir profissão automaticamente sem considerar a função descrita."
       ],
       "warnings": [
         "Use an engineer e a technician, não omita o artigo ao declarar profissão singular."
@@ -2360,10 +2370,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Technology and internet": {
       "theory": [
-        "Vocabulário digital inclui device, browser, password, upload, download, file e link. Verbos e substantivos devem ser distinguidos conforme a frase."
+        "Vocabulário digital inclui device, browser, password, upload, download, file e link. Verbos e substantivos devem ser distinguidos conforme a frase.",
+        "Device significa dispositivo; software, conjunto de programas; browser, navegador; file, arquivo; folder, pasta. Download descreve transferência de dados para um dispositivo ou ambiente local; upload descreve envio para outro sistema. Sign in e log in indicam entrar em uma conta, enquanto sign out e log out indicam sair. Password é senha; username é nome de usuário. Link permite acesso a uma referência, mas sua presença não comprova a segurança do destino. O contexto determina o sentido de termos técnicos."
       ],
       "worked": [
-        "Upload the file to the platform, then download a copy. Reset your password if necessary."
+        "Upload the file to the platform, then download a copy. Reset your password if necessary.",
+        "Leia: Open your browser and sign in to the learning platform. Download the worksheet, complete the exercises and upload the finished file. Do not share your password. A sequência orienta abrir o navegador, entrar na plataforma, baixar material, resolver exercícios e enviar o arquivo. A última instrução estabelece uma restrição de segurança. Compare I've downloaded the file, que indica download concluído, com I'm downloading the file, que apresenta ação em andamento. Em The link doesn't work, a pessoa relata dificuldade sem indicar a causa. Uma pergunta de suporte é Could you tell me how to reset my password? Pratique escrever instruções fictícias para compartilhar um documento, utilizando open, save e upload. Não inclua senhas, links privados ou credenciais reais. Identifique qual arquivo deve ser enviado e qual ação confirma o envio."
       ],
       "warnings": [
         "Upload e download indicam direções opostas de transferência em relação ao dispositivo do usuário."
@@ -2374,10 +2386,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "False friends": {
       "theory": [
-        "Falsos amigos têm forma semelhante entre idiomas, mas sentidos diferentes ou parcialmente coincidentes. Contexto e classe gramatical ajudam a validar a tradução."
+        "Falsos amigos têm forma semelhante entre idiomas, mas sentidos diferentes ou parcialmente coincidentes. Contexto e classe gramatical ajudam a validar a tradução.",
+        "Falsos amigos podem ser semelhantes na grafia e diferentes em determinadas acepções. Actually significa frequentemente na verdade; currently, atualmente. Pretend significa fingir; intend, pretender ou ter intenção. Eventually indica por fim; occasionally, ocasionalmente. Parents são pais, enquanto relatives são parentes. A palavra fabric geralmente significa tecido, não fábrica; factory designa fábrica. Algumas palavras admitem sentidos compartilhados e divergentes, portanto não transforme listas de falsos amigos em traduções obrigatórias fora de contexto."
       ],
       "worked": [
-        "Actually = na verdade; pretend = fingir; sensible = sensato; eventually = por fim."
+        "Actually = na verdade; pretend = fingir; sensible = sensato; eventually = por fim.",
+        "Leia: I currently work in a factory that produces fabric. My parents thought I intended to study design, but actually I wanted to study engineering. Eventually, I chose an engineering course. A pessoa trabalha atualmente numa fábrica de tecidos, seus pais pensavam que ela pretendia estudar design, mas ela desejava engenharia e acabou escolhendo esse curso. Observe a função de currently e eventually: o primeiro situa a condição presente; o segundo apresenta o resultado de uma sequência. Compare She pretended to be busy com She intended to be busy: a primeira indica fingimento, a segunda intenção, embora a situação possa exigir mais contexto. Pratique traduzir uma frase com library e outra com bookshop. Explique por que o contexto confirma biblioteca e livraria, respectivamente. A interpretação deve preservar o sentido global, não apenas substituir palavras por semelhantes."
       ],
       "warnings": [
         "Eventually não significa eventualmente no sentido de ocasionalmente."
@@ -2390,10 +2404,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
   "Conversação": {
     "Asking how someone is": {
       "theory": [
-        "How are you? e How's it going? são formas de perguntar como alguém está; a resposta depende do relacionamento e do contexto. Em interações breves, é comum retribuir a pergunta."
+        "How are you? e How's it going? são formas de perguntar como alguém está; a resposta depende do relacionamento e do contexto. Em interações breves, é comum retribuir a pergunta.",
+        "How are you? frequentemente funciona como saudação convencional, embora possa também solicitar uma descrição genuína do estado da pessoa. How have you been? pode ser adequado após um período sem contato; How are you feeling? solicita informação mais específica sobre condição ou sentimentos. Respostas breves incluem I'm fine, thanks, Pretty good e Not too bad. A expressão And you? devolve a pergunta. Escolha o grau de detalhe conforme a relação e a situação, sem exigir informações pessoais do interlocutor."
       ],
       "worked": [
-        "How are you? — I'm doing well, thanks. How about you?"
+        "How are you? — I'm doing well, thanks. How about you?",
+        "Compare: Good morning, Ms. Lee. How are you? — I'm well, thank you. And you? — Very well, thanks. Em conversa entre amigos: Hey, how have you been? — I've been busy with classes, but I'm doing well. How about you? O primeiro diálogo é breve e formal; o segundo admite uma atualização mais detalhada. Observe que I've been busy relaciona o período recente ao presente. Em resposta a How are you feeling today?, I'm feeling better pode indicar melhora, sem explicar sua causa. Pratique três diálogos fictícios: saudação a um professor, reencontro com amigo e conversa de acompanhamento. Em cada caso, formule uma pergunta e uma resposta compatível com o contexto. Não interprete toda saudação como convite para um relato longo nem confunda resposta convencional com avaliação objetiva da saúde."
       ],
       "warnings": [
         "Nem toda saudação exige um relato detalhado da saúde ou da vida pessoal."
@@ -2404,10 +2420,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Ordering food": {
       "theory": [
-        "Para pedir comida, use I'd like, Could I have ou Can I get, com nomes de itens e quantidades. Especifique preferências quando necessário."
+        "Para pedir comida, use I'd like, Could I have ou Can I get, com nomes de itens e quantidades. Especifique preferências quando necessário.",
+        "Um pedido pode começar com I'd like ou Could I have, seguido de alimento ou bebida. Para indicar quantidade, use a bowl of soup, two sandwiches ou a glass of water. With e without especificam ingredientes ou preferências. Are you ready to order? pergunta se o cliente já escolheu; Would you like anything else? oferece itens adicionais. Quando uma restrição alimentar for importante, deve-se comunicá-la claramente e confirmar com o estabelecimento, em vez de presumir que o nome do prato garante sua composição."
       ],
       "worked": [
-        "I'd like the vegetable soup, please. Could I have it without onions?"
+        "I'd like the vegetable soup, please. Could I have it without onions?",
+        "Leia: Are you ready to order? — Yes, I'd like a chicken sandwich and a glass of water, please. Could I have the sandwich without cheese? — Certainly. Anything else? — No, thank you. A pessoa pede um sanduíche de frango, água e ausência de queijo. O atendente aceita a solicitação, mas o diálogo não estabelece preço. Compare I'd like a salad com I'd like to order a salad: no primeiro, like é seguido de substantivo; no segundo, de infinitivo. Pratique um diálogo com dois itens, uma preferência e uma pergunta sobre a conta. A resposta a Would you like some dessert? pode ser No, thanks ou Yes, please. Confira se o pedido identifica quantidades e opções sem ambiguidades."
       ],
       "warnings": [
         "Não use I want como única opção de pedido; pode soar excessivamente direto em alguns contextos."
@@ -2418,10 +2436,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Asking directions": {
       "theory": [
-        "Perguntas de localização podem usar Where is...? ou How do I get to...?; uma abertura como Excuse me é útil em interações com desconhecidos."
+        "Perguntas de localização podem usar Where is...? ou How do I get to...?; uma abertura como Excuse me é útil em interações com desconhecidos.",
+        "Para iniciar uma interação com desconhecidos, Excuse me costuma ser uma abertura cortês. Where is the station? pergunta localização; How do I get to the station? solicita instruções de percurso. Is there a pharmacy near here? pergunta se existe um estabelecimento próximo. Could you tell me where the station is? utiliza pergunta indireta, com sujeito antes do verbo na oração subordinada. Para confirmar orientações, use Do I turn left at the bank? ou Could you repeat that?"
       ],
       "worked": [
-        "Excuse me, how do I get to the museum? Is it far from here?"
+        "Excuse me, how do I get to the museum? Is it far from here?",
+        "Leia: Excuse me, how do I get to the library? — Walk straight for two blocks and turn right at the park. It's next to the post office. — So I turn right at the park, correct? — That's right. A pessoa recebe um percurso e confirma o ponto de mudança de direção. Next to significa ao lado, não do outro lado da rua. Se a instrução dissesse across from the post office, a posição seria diferente. Em outra situação, Is the station within walking distance? pergunta se o trajeto pode ser feito a pé segundo o contexto. Pratique desenhar um mapa simples com uma praça e três estabelecimentos, pedir orientação e repetir a resposta para confirmar. As instruções devem partir de uma localização definida. Em situações reais, consulte informações locais quando necessário."
       ],
       "warnings": [
         "Em pergunta indireta, mantenha ordem declarativa: Do you know where the museum is?"
@@ -2432,10 +2452,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Shopping": {
       "theory": [
-        "Diálogos de compras abrangem localização, preço, disponibilidade, tamanho e forma de pagamento. Demonstrativos this, that, these e those indicam referência espacial e número."
+        "Diálogos de compras abrangem localização, preço, disponibilidade, tamanho e forma de pagamento. Demonstrativos this, that, these e those indicam referência espacial e número.",
+        "Em compras, use this e that com itens singulares, these e those com plurais. How much is this bag? pergunta preço singular; How much are those bags? pergunta preço plural. Do you have it in another color? solicita uma alternativa. To try on é experimentar uma peça; receipt é comprovante de compra. Cash e card indicam formas de pagamento. O preço anunciado pode ser por item ou total, e palavras como each e altogether esclarecem essa diferença."
       ],
       "worked": [
-        "How much are these shoes? Can I pay by card? — Certainly."
+        "How much are these shoes? Can I pay by card? — Certainly.",
+        "Leia: How much are these notebooks? — Five dollars each. — I'll take three, please. Can I pay by card? — Yes, of course. O preço é cinco dólares por unidade; três cadernos custam quinze dólares antes de outras cobranças não mencionadas. A pergunta sobre cartão é respondida afirmativamente. Em Do you have a cheaper one?, one retoma um substantivo singular contável, como notebook. Compare Is this on sale? (Está em promoção?) e Is this for sale? (Está à venda?). As expressões não são necessariamente equivalentes. Pratique uma compra fictícia com dois produtos, preço unitário e uma pergunta sobre disponibilidade. Depois simule confirmar o total e solicitar comprovante: Could I have the receipt, please? A clareza depende de identificar o objeto, a quantidade e a condição comercial, em vez de traduzir palavras isoladas."
       ],
       "warnings": [
         "Use are com these shoes e is com this shoe."
@@ -2446,10 +2468,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Making plans": {
       "theory": [
-        "Planos podem ser discutidos com Let's, How about + -ing, be going to e present continuous. Confirme horário, lugar e disponibilidade."
+        "Planos podem ser discutidos com Let's, How about + -ing, be going to e present continuous. Confirme horário, lugar e disponibilidade.",
+        "Let's seguido de verbo base propõe uma atividade conjunta; How about + forma em ing pode sugerir uma alternativa. Be going to apresenta intenções e present continuous pode indicar compromissos combinados. Are you free...? pergunta disponibilidade. A resposta That's fine with me aceita uma proposta; I can't make it at that time indica impossibilidade de comparecer. Uma sugestão ainda não é um plano confirmado até que os participantes cheguem a um entendimento."
       ],
       "worked": [
-        "How about meeting at six? — That works for me. Let's meet outside the cinema."
+        "How about meeting at six? — That works for me. Let's meet outside the cinema.",
+        "Leia: Are you free on Saturday? — I'm visiting my cousin in the morning, but I'm free in the afternoon. — How about meeting at the park at three? — Three works for me. Let's meet near the entrance. O encontro foi combinado para sábado às 15h perto da entrada do parque. O compromisso com o primo ocorre pela manhã e não faz parte do encontro. Compare How about going to the cinema? e Let's go to the cinema: ambas são propostas, mas a estrutura do verbo difere. Se a resposta for I might be free, ainda existe incerteza. Pratique propor uma atividade, apresentar um conflito de horário e oferecer alternativa. Ao final, confirme dia, hora e local em uma frase. Diferencie uma intenção individual de um acordo entre pessoas e não registre uma hipótese como compromisso definitivo."
       ],
       "warnings": [
         "Após How about, use substantivo ou -ing, não to meet."
@@ -2460,10 +2484,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Talking about routines": {
       "theory": [
-        "Rotinas usam simple present, frequência e expressões temporais. Perguntas usam do/does com verbos lexicais, enquanto respostas podem detalhar ordem e horários."
+        "Rotinas usam simple present, frequência e expressões temporais. Perguntas usam do/does com verbos lexicais, enquanto respostas podem detalhar ordem e horários.",
+        "Para conversar sobre hábitos, use present simple e expressões como every day, usually, twice a week e on weekends. What time do you get up? pergunta horário; How often do you exercise? pergunta frequência. Na terceira pessoa singular, o verbo lexical geralmente recebe s na afirmativa, enquanto does aparece na pergunta e exige a base. First, then e after that ajudam a organizar uma sequência de ações."
       ],
       "worked": [
-        "What time do you get up? — I usually get up at seven and go to work at eight."
+        "What time do you get up? — I usually get up at seven and go to work at eight.",
+        "Leia: What time do you usually get up? — At six. I have breakfast at seven and leave home at half past seven. — Does your sister leave at the same time? — No, she leaves at eight. O interlocutor acorda ou se levanta às seis conforme a pergunta, toma café às sete e sai às sete e meia; a irmã sai às oito. Observe a diferença entre Does your sister leave e She leaves. Em I sometimes work from home, sometimes indica frequência sem determinar dias específicos. Compare I'm working from home this week, que descreve circunstância temporária. Pratique entrevistar um personagem fictício sobre quatro ações da rotina e registrar horários e frequência. Depois apresente as respostas na terceira pessoa, ajustando os verbos. Não acrescente hábitos que não foram mencionados."
       ],
       "warnings": [
         "Na terceira pessoa, use He gets up, mas Does he get up?"
