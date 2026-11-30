@@ -366,9 +366,9 @@ async function main(){
 
  // Real catalog regression: the reported Algebra/Operations failure must no longer require any AI.
  for(const format of ["teoria","com-atividades"]){
-  for(const topic of ["Álgebra","Operações"]){
+  for(const topic of ["Álgebra","Operações","Geometria","Funções"]){
    const lessons=getMathLessons(topic).map(l=>({...l,explain:l.body}));
-   const expected=topic==="Álgebra"?18:20;
+   const expected=topic==="Operações"?20:18;
    assert.equal(lessons.length,expected);
    for(const limit of [...new Set([5,10,15,expected])]){
     const r=createOfflineBooklet({subject:"Matemática",topic,limit,lessons,format,sourceSubject:"Matemática",sourceTopic:topic});
@@ -454,7 +454,8 @@ async function main(){
    assert.deepEqual(completed.document.sections.filter(s=>s.kind==="question"||s.kind==="answer"),original.completion.document.sections.filter(s=>s.kind==="question"||s.kind==="answer"));
    return {name:topic,result:completed};
   });
-  assert.equal(initiallyReviewed+pending,20);
+  assert.equal(initiallyReviewed,20,"Seleção original deve funcionar integralmente sem IA");
+  assert.equal(pending,0,"Nenhum capítulo do teste original pode depender de complementação");
   const merged=combineOfflineBooklets("Matemática",parts);
   assert.ok(merged.document,merged.reason);
   assert.equal(merged.reviewed,20);
@@ -472,7 +473,7 @@ async function main(){
     assert.ok(answers[i].paragraphs.includes("Resposta: "+String.fromCharCode(65+expected[i].correct)+") "+expected[i].options[expected[i].correct]));
    });
   }
-  console.log("Matemática quatro assuntos: "+format+"; "+initiallyReviewed+" disponíveis, "+pending+" pendentes, 20 após complementação simulada");
+  console.log("Matemática quatro assuntos: "+format+"; "+initiallyReviewed+" disponíveis, "+pending+" pendentes, 20/20 SEM IA");
  }
 
  // Deterministic fixture: supplement one short chapter without replacing its title or exercise.
