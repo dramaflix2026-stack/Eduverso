@@ -11933,6 +11933,168 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
         "Uma força horizontal de 35 N é equilibrada por outra de 35 N em sentido oposto."
       ]
     }
+  },
+  "Gravitação": {
+    "Gravitação universal": {
+      "theory": [
+        "A interação gravitacional entre massas puntiformes é atrativa e tem intensidade F=Gm₁m₂/r².",
+        "A distância r é medida entre centros para corpos esféricos externamente. A força diminui com o quadrado da distância."
+      ],
+      "worked": [
+        "Triplicar r reduz F a F/9.",
+        "Dobrar ambas as massas quadruplica F para r fixo."
+      ],
+      "warnings": [
+        "Não use distância entre superfícies no lugar da distância entre centros."
+      ],
+      "check": [
+        "Se r cai à metade, F quadruplica."
+      ]
+    },
+    "Constante gravitacional": {
+      "theory": [
+        "G≈6,674×10⁻¹¹ N·m²/kg² é a constante universal da gravitação.",
+        "A análise dimensional de Gm₁m₂/r² fornece newtons. G não é a aceleração local g."
+      ],
+      "worked": [
+        "Duas massas de 1 kg separadas por 1 m atraem-se com aproximadamente 6,674×10⁻¹¹ N.",
+        "Para massas de 2 e 3 kg a 1 m, F≈4,00×10⁻¹⁰ N."
+      ],
+      "warnings": [
+        "Não substitua G por 9,8 m/s²."
+      ],
+      "check": [
+        "Qual a unidade de G? N·m²/kg²."
+      ]
+    },
+    "Campo gravitacional": {
+      "theory": [
+        "O campo de uma massa esférica M, externamente, tem intensidade g=GM/r² e aponta para seu centro.",
+        "A força sobre uma massa de teste é P=mg. Campos de várias fontes somam-se vetorialmente."
+      ],
+      "worked": [
+        "Se g=8 N/kg, uma massa de 5 kg recebe força de 40 N.",
+        "A uma distância de dois raios do centro terrestre, g vale aproximadamente um quarto do valor superficial."
+      ],
+      "warnings": [
+        "Não confunda altitude com distância ao centro."
+      ],
+      "check": [
+        "Se g=4 N/kg e m=3 kg, P=12 N."
+      ]
+    },
+    "Peso em outros astros": {
+      "theory": [
+        "A massa permanece constante quando o corpo muda de astro, mas o peso depende do campo gravitacional local.",
+        "Para um astro esférico, g superficial depende de M/R²; peso aparente também depende da aceleração do apoio."
+      ],
+      "worked": [
+        "Uma massa de 50 kg pesa 80 N na Lua para g=1,6 m/s².",
+        "Na Terra, adotando g=10, a mesma massa pesa 500 N."
+      ],
+      "warnings": [
+        "Não expresse peso em kg."
+      ],
+      "check": [
+        "Uma massa de 20 kg em Marte, g=3,7, pesa 74 N."
+      ]
+    },
+    "Órbitas e gravidade": {
+      "theory": [
+        "Um satélite em órbita ideal está em queda livre contínua sob a atração gravitacional.",
+        "Em órbita circular, GMm/r²=mv²/r. A aceleração aponta para o centro, enquanto a velocidade é tangente."
+      ],
+      "worked": [
+        "Um satélite em órbita circular não necessita de propulsão contínua no modelo sem resistência.",
+        "Astronautas em órbita experimentam ausência aparente de peso por compartilharem a queda livre da nave."
+      ],
+      "warnings": [
+        "Não atribua a flutuação à ausência de gravidade."
+      ],
+      "check": [
+        "Qual força fornece a resultante radial de uma órbita ideal? Gravidade."
+      ]
+    },
+    "Velocidade orbital": {
+      "theory": [
+        "Para órbita circular em torno de massa dominante M, v=√(GM/r).",
+        "O período é T=2πr/v. Aumentar o raio diminui a rapidez orbital e aumenta o período."
+      ],
+      "worked": [
+        "Quadruplicar r reduz v à metade.",
+        "Se v=4 km/s e r=8000 km, T=4000π s, aproximadamente 3,49 h."
+      ],
+      "warnings": [
+        "Não aplique a fórmula circular diretamente a qualquer ponto de uma órbita elíptica."
+      ],
+      "check": [
+        "Se r aumenta nove vezes, v cai a um terço."
+      ]
+    },
+    "Primeira lei de Kepler": {
+      "theory": [
+        "A órbita planetária ideal é uma elipse com o Sol em um dos focos.",
+        "O semieixo maior a caracteriza o tamanho da elipse; a excentricidade caracteriza seu afastamento da forma circular."
+      ],
+      "worked": [
+        "Uma órbita com a=10 unidades e excentricidade 0,2 tem periélio a(1−e)=8.",
+        "O afélio dessa órbita é a(1+e)=12 unidades."
+      ],
+      "warnings": [
+        "Não coloque o Sol obrigatoriamente no centro geométrico."
+      ],
+      "check": [
+        "Para e=0, qual a forma da órbita? Circular."
+      ]
+    },
+    "Segunda lei de Kepler": {
+      "theory": [
+        "O segmento que liga o Sol ao planeta varre áreas iguais em intervalos iguais.",
+        "A lei decorre da conservação do momento angular sob força central. No periélio e afélio, rv tem o mesmo valor."
+      ],
+      "worked": [
+        "Se o afélio tem o dobro da distância do periélio, a rapidez no periélio é o dobro da rapidez no afélio.",
+        "Em tempos iguais, o arco próximo ao periélio tende a ser mais longo."
+      ],
+      "warnings": [
+        "Não confunda áreas iguais com distâncias iguais."
+      ],
+      "check": [
+        "Em qual extremo da órbita a rapidez é maior? Periélio."
+      ]
+    },
+    "Terceira lei de Kepler": {
+      "theory": [
+        "Para corpos de massa desprezível orbitando a mesma massa central, T²/a³=4π²/(GM).",
+        "A razão entre períodos é (a₂/a₁)^(3/2), desde que a massa central seja a mesma."
+      ],
+      "worked": [
+        "Se o semieixo maior quadruplica, o período aumenta oito vezes.",
+        "Uma órbita solar de 4 UA tem período aproximado de 8 anos terrestres."
+      ],
+      "warnings": [
+        "Não compare diretamente constantes de órbitas em torno de astros de massas diferentes."
+      ],
+      "check": [
+        "Se a₂/a₁=9, T₂/T₁=27."
+      ]
+    },
+    "Energia gravitacional": {
+      "theory": [
+        "Para massas puntiformes, U=−GMm/r, escolhendo energia potencial nula no infinito.",
+        "Perto da superfície, ΔU≈mgΔh. Em órbita circular ideal, a energia mecânica total é −GMm/(2r)."
+      ],
+      "worked": [
+        "Elevar 4 kg por 5 m com g=10 aumenta U em 200 J.",
+        "Um objeto em queda ideal perde energia potencial e ganha energia cinética na mesma quantidade."
+      ],
+      "warnings": [
+        "Não use mgh para grandes variações de distância ao centro do astro."
+      ],
+      "check": [
+        "Elevar 3 kg por 2 m com g=10 aumenta U em 60 J."
+      ]
+    }
   }
 };
 function norm(s:string){return s.toLocaleLowerCase("pt-BR").normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim();}
