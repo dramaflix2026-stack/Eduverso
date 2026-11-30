@@ -648,5 +648,177 @@ export const mathDepthSupplement: Record<string, Record<string, Pick<DeepChapter
         "Um evento precisa servir 87 pessoas e cada pacote contém oito porções. A divisão 87=8·10+7 mostra que dez pacotes não bastam; compre 11, totalizando 88 porções. Se cada pacote custa R$ 14,50, o gasto é R$ 159,50 e sobra uma porção. Com orçamento de R$ 180, restam R$ 20,50. A resposta combina divisão com resto, arredondamento contextual, multiplicação e subtração. Confira que os 11 pacotes atendem o número de pessoas e respeitam o orçamento."
       ]
     }
+  },
+"Geometria": {
+    "Escala geométrica": {
+      "theory": [
+        "Escala linear é a razão entre uma distância representada e a distância correspondente no objeto real, expressas na mesma unidade. Uma escala 1:50 significa que cada unidade desenhada representa cinquenta unidades reais. Se duas figuras são semelhantes, multiplicar os comprimentos por k multiplica as áreas por k². A mesma regra espacial produz um fator k³ para volumes de sólidos semelhantes. Não se deve aplicar o fator linear diretamente à área ou ao volume."
+      ],
+      "worked": [
+        "Um quarto de 4 m por 3 m aparece numa planta 1:50 com lados de 8 cm e 6 cm. A área desenhada é 48 cm²; a real é 12 m², ou 120000 cm². A razão das áreas é 1:2500. Se a planta for impressa com o dobro do tamanho, a escala efetiva passa a 1:25."
+      ]
+    },
+    "Volume de paralelepípedos": {
+      "theory": [
+        "Um paralelepípedo retângulo tem três dimensões perpendiculares. Seu volume pode ser entendido como o número de cubos unitários que preenchem o interior, por isso multiplicamos comprimento, largura e altura, após convertê-los para a mesma unidade. Se a base tem área A e a altura perpendicular é h, o volume vale Ah. A capacidade interna de um recipiente não é necessariamente o volume externo: paredes espessas ocupam espaço e precisam ser descontadas."
+      ],
+      "worked": [
+        "Uma caixa tem medidas internas de 60 cm, 40 cm e 25 cm. A área da base é 2400 cm² e o volume é 60000 cm³, equivalente a 60 litros. Enchê-la até 15 cm de altura requer 36000 cm³, isto é, 36 litros. A capacidade não depende da área de papel usada para revestir a caixa."
+      ]
+    },
+    "Volume de cilindros": {
+      "theory": [
+        "Para um cilindro circular reto, a base é um círculo e a altura é a distância perpendicular entre as duas bases. O volume resulta do produto πr²h, porque cada seção paralela à base possui a mesma área. O raio deve ser obtido dividindo o diâmetro por dois antes de calcular a área. Quando a altura dobra mantendo o raio, o volume dobra; quando o raio dobra mantendo a altura, o volume quadruplica. A unidade final é cúbica."
+      ],
+      "worked": [
+        "Um tanque cilíndrico tem diâmetro interno de 80 cm e altura útil de 100 cm. O raio é 40 cm; logo V=160000π cm³, aproximadamente 502655 cm³ ou 502,7 litros. Com água até metade da altura, a capacidade ocupada é aproximadamente 251,3 litros. Usar 80 cm como raio produziria um resultado quatro vezes maior."
+      ]
+    },
+    "Coordenadas cartesianas": {
+      "theory": [
+        "Um sistema cartesiano plano utiliza dois eixos numéricos perpendiculares com origem comum. Um ponto é identificado por um par ordenado: primeiro a abscissa, medida horizontal, depois a ordenada, medida vertical. Os sinais determinam a posição nos quadrantes, exceto quando uma coordenada é zero. A diferença entre coordenadas descreve o deslocamento em cada direção. Para obter uma distância euclidiana entre pontos, aplique Pitágoras aos deslocamentos horizontal e vertical; essa distância nunca é negativa."
+      ],
+      "worked": [
+        "Uma pessoa desloca-se de A(−2,1) para B(4,9). As variações são 6 e 8 unidades. A distância em linha reta é √(36+64)=10, enquanto um trajeto restrito a ruas horizontais e verticais pode exigir 14 unidades. O ponto médio é ((−2+4)/2,(1+9)/2)=(1,5). Não confunda coordenadas absolutas com deslocamentos."
+      ]
+    }
+  },
+  "Funções": {
+    "Domínio e imagem": {
+      "theory": [
+        "O domínio especifica o conjunto de entradas autorizado para uma função; o contradomínio é o conjunto declarado de possíveis saídas e a imagem contém somente aquelas efetivamente atingidas. Uma mesma fórmula pode definir funções diferentes quando os domínios são distintos. Restrições surgem de denominadores não nulos, raízes pares reais e das condições físicas do problema. Ao determinar a imagem, investigue os valores possíveis da expressão, e não apenas os primeiros números encontrados em uma tabela."
+      ],
+      "worked": [
+        "Para f(x)=x² com domínio real, a imagem é [0,+∞), pois todo quadrado é não negativo e cada valor não negativo possui uma raiz real. Se o domínio mudar para {−2,−1,0,1}, a imagem será {0,1,4}. Já g(x)=1/(x−3) não admite x=3 e nunca assume zero. Essas restrições decorrem da própria fórmula, não da escala escolhida para desenhar o gráfico."
+      ]
+    },
+    "Notação f(x)": {
+      "theory": [
+        "A expressão f(x) designa a saída produzida pela função f na entrada x; não representa a multiplicação de f por x. O nome da variável é convencional: f(t) pode descrever a mesma regra, desde que se respeitem domínio e significado. Em uma substituição, envolva números negativos e expressões compostas em parênteses. Calcular f(a) exige avaliar a fórmula; resolver f(x)=a exige determinar entradas que produzam uma saída dada. As duas tarefas podem ter resultados e quantidades de soluções diferentes."
+      ],
+      "worked": [
+        "Se f(x)=2x²−3x+1, então f(−2)=2·4+6+1=15. Para obter f(a+1), substitua toda ocorrência de x: 2(a+1)²−3(a+1)+1=2a²+a. Já resolver f(x)=1 fornece 2x²−3x=0, ou x(2x−3)=0, com soluções 0 e 3/2. A igualdade f(−2)=15 não implica que −2 seja a única entrada que produz 15."
+      ]
+    },
+    "Tabelas de valores": {
+      "theory": [
+        "Uma tabela de função associa cada entrada a uma única saída. Para construir a tabela de uma função conhecida, escolha entradas pertencentes ao domínio, aplique a regra e registre os pares na ordem adequada. Em intervalos iguais de entrada, diferenças constantes nas saídas sugerem uma função afim, enquanto razões constantes entre valores não nulos podem sugerir crescimento exponencial. Uma amostra finita, entretanto, não prova qual fórmula governa todos os valores; outras funções podem coincidir nos pontos observados."
+      ],
+      "worked": [
+        "Para f(x)=3x−2, use x=−1,0,1,2, obtendo −5,−2,1,4. A cada incremento unitário, a saída aumenta 3. Os pares podem ser representados no plano cartesiano. Para g(x)=x², com as mesmas entradas, as saídas são 1,0,1,4, cujas diferenças não são constantes. Se as entradas representam dias inteiros, uma tabela não autoriza automaticamente interpolar dados em frações de dia."
+      ]
+    },
+    "Plano cartesiano": {
+      "theory": [
+        "Ao representar uma função, o eixo horizontal indica a entrada independente e o vertical indica a saída dependente. Os pontos do gráfico obedecem à relação y=f(x). A escala pode diferir entre eixos, o que altera a aparência visual de inclinações, mas não os valores das coordenadas. O teste da reta vertical permite distinguir gráficos de funções: cada reta vertical intercepta o gráfico em no máximo um ponto. Pontos fora do domínio não devem ser preenchidos como se fossem observados."
+      ],
+      "worked": [
+        "Para f(x)=2x−1, os pontos (0,−1), (1,1) e (2,3) estão alinhados. A interseção horizontal ocorre quando 2x−1=0, logo (1/2,0). O círculo x²+y²=4 não representa y como função de x em todo o círculo, pois x=0 corresponde a y=2 e y=−2. Escolher apenas o semicírculo superior resolve essa ambiguidade."
+      ]
+    },
+    "Função constante": {
+      "theory": [
+        "Uma função constante atribui a mesma saída c a todas as entradas de seu domínio. Se o domínio é real, seu gráfico é uma reta horizontal de equação y=c; se for discreto, aparecem somente os pontos autorizados. Sua taxa de variação é zero. A imagem de uma função constante com domínio não vazio é o conjunto unitário {c}. Ela pode representar um valor que permanece inalterado enquanto outra grandeza varia, dentro de um intervalo de validade."
+      ],
+      "worked": [
+        "Um estacionamento oferece tarifa fixa de R$ 18 para permanências de até três horas. No domínio de tempos entre zero e três horas, o custo é C(t)=18; permanecer uma ou duas horas produz a mesma cobrança. A taxa de variação nesse intervalo é zero, mas o modelo não autoriza supor que quatro horas custem R$ 18. Se c=0, todas as entradas do domínio são zeros da função; se c≠0, nenhuma é."
+      ]
+    },
+    "Função linear": {
+      "theory": [
+        "No uso escolar brasileiro, a função linear é o caso particular da função afim cuja parcela constante é zero: f(x)=ax. Sua representação passa pela origem e expressa proporcionalidade direta entre entrada e saída. O coeficiente a é a razão entre f(x) e x para entradas não nulas e determina a taxa de variação. Com a positivo, a função é crescente; com a negativo, é decrescente. A função nula corresponde ao caso degenerado a=0."
+      ],
+      "worked": [
+        "Um posto vende combustível por R$ 6,20 por litro, sem taxa adicional. Para q litros, C(q)=6,2q, com q não negativo. Cinco litros custam R$ 31 e quinze litros custam R$ 93, exatamente o triplo. Se houver taxa fixa de R$ 10, a expressão passa a C(q)=6,2q+10, que não é diretamente proporcional. Compare os interceptos dos dois gráficos para reconhecer a diferença."
+      ]
+    },
+    "Função afim": {
+      "theory": [
+        "A função afim pode ser escrita f(x)=ax+b, com a e b reais. O coeficiente a mede a variação da saída por unidade de entrada e b representa a saída inicial quando zero pertence ao domínio. Se a não é zero, o gráfico real é uma reta não horizontal e existe exatamente uma raiz. Para determinar a expressão a partir de dois pontos distintos, obtenha primeiro a razão entre as variações verticais e horizontais e depois use um ponto para encontrar b."
+      ],
+      "worked": [
+        "Um serviço de entrega cobra R$ 12 fixos e R$ 3 por quilômetro. A regra C(d)=3d+12 fornece R$ 27 para cinco quilômetros. Se uma entrega custou R$ 48, então 3d=36 e d=12 km. O zero algébrico é d=−4, mas não pertence ao domínio físico. A parcela fixa explica por que dobrar a distância não dobra necessariamente o custo."
+      ]
+    },
+    "Coeficiente angular": {
+      "theory": [
+        "O coeficiente angular de uma reta não vertical é a razão Δy/Δx entre variações correspondentes de coordenadas. Ele permanece igual entre quaisquer dois pontos distintos dessa reta, desde que Δx não seja zero. Um valor positivo indica crescimento e um negativo indica decrescimento. O valor absoluto mede a variação vertical por unidade horizontal. Se as grandezas possuem unidades diferentes, a inclinação possui unidades de saída por unidade de entrada, como reais por quilômetro."
+      ],
+      "worked": [
+        "Considere os pontos A(2,5) e B(6,13). A inclinação é (13−5)/(6−2)=2. Usando A na forma y=2x+b, obtemos b=1, logo y=2x+1. Se invertermos simultaneamente a ordem das duas diferenças, a razão permanece 2. Para os pontos (3,1) e (3,8), o denominador seria zero: a reta é vertical e não pode ser expressa como função afim de x."
+      ]
+    },
+    "Raiz da função afim": {
+      "theory": [
+        "A raiz, ou zero, de uma função é a entrada para a qual sua saída vale zero. Para f(x)=ax+b com a diferente de zero, resolver ax+b=0 leva a x=−b/a. No gráfico, corresponde à abscissa do ponto de encontro com o eixo horizontal. O intercepto vertical é b, que não deve ser confundido com a raiz. Uma função constante não nula não possui raiz; a função nula possui como raízes todas as entradas autorizadas."
+      ],
+      "worked": [
+        "Um reservatório possui inicialmente 120 litros e perde 8 litros por minuto. O modelo V(t)=120−8t tem raiz 15, encontrada resolvendo 120−8t=0. Aos dez minutos restam 40 litros. Depois de quinze minutos, o modelo linear produziria volumes negativos, fisicamente impossíveis. Portanto, a raiz também indica o limite de aplicação do modelo de esvaziamento."
+      ]
+    },
+    "Crescimento e decrescimento": {
+      "theory": [
+        "Uma função é estritamente crescente em um intervalo quando entradas maiores produzem saídas maiores; é estritamente decrescente quando entradas maiores produzem saídas menores. A definição compara quaisquer dois pontos do intervalo, e não apenas o sinal dos valores da função. Uma função pode ter trechos crescentes e decrescentes, como uma parábola. Em uma função afim, o sinal do coeficiente angular determina o comportamento global. Taxa de variação média e monotonicidade não são sinônimos para funções arbitrárias."
+      ],
+      "worked": [
+        "Para f(x)=−2x+5, as saídas em x=0,1,2 são 5,3,1; a função decresce mesmo enquanto permanece positiva. Em g(x)=x², os valores em −3,−2,−1 são 9,4,1, enquanto em 1,2,3 são 1,4,9. Portanto g decresce até zero e cresce depois. Observar apenas valores positivos da saída não permite decidir se uma função cresce."
+      ]
+    },
+    "Função quadrática": {
+      "theory": [
+        "Uma função quadrática tem a forma f(x)=ax²+bx+c, com a diferente de zero. Seu gráfico é uma parábola, cuja concavidade é voltada para cima quando a é positivo e para baixo quando a é negativo. O termo c indica a interseção com o eixo vertical. A existência de zeros reais depende do discriminante b²−4ac. A simetria permite estudar pares de pontos igualmente distantes do eixo vertical que passa pelo vértice, e o valor extremo ocorre nesse vértice."
+      ],
+      "worked": [
+        "Para f(x)=x²−4x+3, a fatoração (x−1)(x−3) mostra as raízes 1 e 3. O eixo de simetria é x=2 e f(2)=−1, valor mínimo. Os valores f(0)=3 e f(4)=3 confirmam a simetria. Uma aplicação de área pode limitar o domínio a comprimentos positivos, mesmo que a fórmula matemática seja definida para todo número real."
+      ]
+    },
+    "Vértice da parábola": {
+      "theory": [
+        "O vértice é o ponto de máximo ou mínimo da função quadrática em domínio real. Sua abscissa é xv=−b/(2a); sua ordenada é f(xv), equivalente a −Δ/(4a). Essas expressões decorrem do completamento de quadrado e revelam o eixo de simetria. Com a positivo, o vértice fornece um mínimo; com a negativo, fornece um máximo. Em aplicações com domínio restrito, é necessário verificar se a abscissa do vértice está dentro do intervalo permitido."
+      ],
+      "worked": [
+        "Uma área retangular é modelada por A(x)=20x−x², com 0≤x≤20. O vértice ocorre em x=10, pois −20/(−2)=10. A(10)=100, valor máximo. Nas extremidades A(0)=A(20)=0. Se uma restrição limitar x a valores até 8, a maior área admissível será A(8)=96, porque o vértice original está fora do domínio permitido."
+      ]
+    },
+    "Zeros da função quadrática": {
+      "theory": [
+        "Os zeros de uma função quadrática são soluções reais da equação ax²+bx+c=0. O discriminante determina se há dois zeros distintos, um zero duplo ou nenhum zero real. A fatoração é útil quando os fatores são reconhecíveis, mas a fórmula resolutiva funciona para qualquer equação quadrática com coeficientes reais e discriminante não negativo. As raízes se relacionam aos coeficientes por soma −b/a e produto c/a. Uma raiz dupla corresponde ao contato tangencial da parábola com o eixo horizontal."
+      ],
+      "worked": [
+        "Para f(x)=2x²−7x+3, Δ=49−24=25. As raízes são (7+5)/4=3 e (7−5)/4=1/2. A fatoração correspondente é (2x−1)(x−3). Já x²−6x+9=(x−3)² possui raiz dupla 3; x²+1 não possui zeros reais. Ao interpretar um problema de tempo ou distância, descarte somente as raízes incompatíveis com o domínio físico, explicando a restrição."
+      ]
+    },
+    "Função exponencial": {
+      "theory": [
+        "A função exponencial básica tem forma f(x)=aˣ, com a positivo e diferente de 1. Seu domínio real possui imagem estritamente positiva. O gráfico passa por (0,1); cresce para a>1 e decresce para 0<a<1. Incrementos iguais no expoente multiplicam a saída por um fator constante, em vez de adicionar uma quantidade constante. Modelos com condição inicial C geralmente assumem a forma C·aˣ. Em decaimento, aproximar-se de zero não significa atingir exatamente zero em tempo finito."
+      ],
+      "worked": [
+        "Uma população idealizada inicia com 200 indivíduos e cresce 10% por período. O modelo P(t)=200·1,1ᵗ prevê P(3)=266,2. Como indivíduos são contáveis, a interpretação requer arredondamento adequado e reconhecimento de que se trata de uma estimativa. Para uma quantidade que perde 20% por período, usa-se o fator 0,8; após três períodos restam 51,2% da quantidade inicial, e não 40%."
+      ]
+    },
+    "Função logarítmica": {
+      "theory": [
+        "O logaritmo logₐx é o expoente ao qual se eleva a base a para obter x. Para números reais, exige a>0, a≠1 e x>0. A função logarítmica é inversa da exponencial de mesma base: seus gráficos são simétricos em relação à reta y=x. A imagem é o conjunto dos reais; o domínio contém apenas números positivos. Quando a>1, a função cresce; para 0<a<1, decresce. As propriedades de produto, quociente e potência dependem de argumentos admissíveis."
+      ],
+      "worked": [
+        "Para f(x)=log₂x, temos f(1)=0, f(8)=3 e f(1/4)=−2. Resolver log₂(x−1)=3 exige x>1; convertendo para forma exponencial, x−1=8, então x=9. A resposta satisfaz o domínio. Não se pode escrever log₂(2+6)=log₂2+log₂6: a propriedade de soma de logaritmos corresponde ao produto dos argumentos, não à sua adição."
+      ]
+    },
+    "Interpretação de gráficos": {
+      "theory": [
+        "Interpretar um gráfico exige identificar grandezas, unidades, domínio representado e escalas antes de extrair conclusões. Interseções com eixos, valores máximos e mínimos, intervalos de crescimento e taxas médias respondem a perguntas distintas. A altura de um gráfico não equivale à inclinação: uma grandeza pode ter valor alto e permanecer constante. Segmentos interrompidos podem indicar ausência de dados ou restrições no domínio. Extrapolar além do intervalo observado exige justificar um modelo e reconhecer a incerteza."
+      ],
+      "worked": [
+        "Um gráfico de distância em função do tempo apresenta os pontos (0 h,0 km), (1 h,60 km), (2 h,60 km) e (3 h,90 km), ligados por segmentos. No segundo intervalo a distância permanece constante, indicando parada nesse modelo. A taxa média total é 90/3=30 km/h, embora no primeiro trecho seja 60 km/h. Uma reta mais inclinada indica maior taxa de variação, desde que se comparem os mesmos eixos e unidades."
+      ]
+    },
+    "Modelagem de problemas": {
+      "theory": [
+        "Modelar com funções significa escolher variáveis, estabelecer domínio e identificar uma relação compatível com as condições do problema. Uma função afim é adequada para taxa constante com possível parcela inicial; uma quadrática pode surgir de produtos de grandezas lineares; uma exponencial pode representar variação proporcional ao valor atual. A escolha deve decorrer do mecanismo ou dos dados, não apenas do formato familiar de uma fórmula. Verifique unidades, condições iniciais e previsões antes de usar o resultado para tomar decisões."
+      ],
+      "worked": [
+        "Duas empresas cobram por impressão: A(x)=20+0,5x e B(x)=8+0,8x, para x inteiro não negativo. Igualando, obtemos 12=0,3x, portanto x=40. Ambas cobram R$ 40 nesse ponto. Para 20 impressões, A custa R$ 30 e B custa R$ 24; para 100, A custa R$ 70 e B custa R$ 88. O ponto de interseção permite dividir o domínio em faixas de escolha, respeitando a contagem inteira de impressões."
+      ]
+    }
   }
 };
