@@ -2597,5 +2597,521 @@ export const sceneOverrides:Record<number,Partial<ExpandedScene>&{blocked?:boole
     "description": "Imagem retida: Os prolongamentos verdes parecem conectar as células como vasos; não demonstram contato de membranas ou uma sinapse imunológica confiável.",
     "blocked": true,
     "mapped": false
+  },
+  "181": {
+    "label": "Útero, tubas e ovários",
+    "description": "Vista didática: Modelo frontal simplificado; relações ligamentares e camadas histológicas não são individualizadas.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Corpo uterino",
+        "x": 49,
+        "y": 23,
+        "description": "Porção superior do útero, onde se desenvolve a gestação."
+      },
+      {
+        "name": "Tuba uterina representada",
+        "x": 15,
+        "y": 19,
+        "description": "Conduz o oócito em direção à cavidade uterina."
+      },
+      {
+        "name": "Ovário",
+        "x": 82,
+        "y": 39,
+        "description": "Gônada responsável pela produção de oócitos e hormônios."
+      }
+    ]
+  },
+  "182": {
+    "label": "Relações pélvicas femininas",
+    "description": "Vista didática: Corte sagital esquemático; não individualiza ligamentos ou anexos.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Útero",
+        "x": 46,
+        "y": 28,
+        "description": "Órgão muscular situado entre a bexiga e o reto."
+      },
+      {
+        "name": "Bexiga urinária",
+        "x": 40,
+        "y": 50,
+        "description": "Reservatório de urina anterior ao útero."
+      },
+      {
+        "name": "Reto",
+        "x": 70,
+        "y": 50,
+        "description": "Segmento distal do intestino grosso, posterior à vagina."
+      }
+    ]
+  },
+  "183": {
+    "label": "Relações sagitais da pelve feminina",
+    "description": "Imagem retida: O útero é representado como alça tubular com abertura central, sem cavidade e colo coerentes.",
+    "blocked": true,
+    "mapped": false
+  },
+  "185": {
+    "label": "Regiões macroscópicas do útero",
+    "description": "Vista didática: Vista frontal aberta; cavidade ampliada para fins didáticos.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Fundo uterino",
+        "x": 50,
+        "y": 17,
+        "description": "Porção superior do útero, acima da inserção das tubas."
+      },
+      {
+        "name": "Cavidade uterina",
+        "x": 50,
+        "y": 36,
+        "description": "Espaço revestido pelo endométrio."
+      },
+      {
+        "name": "Colo uterino representado",
+        "x": 56,
+        "y": 61,
+        "description": "Porção inferior que comunica a cavidade uterina com a vagina."
+      }
+    ]
+  },
+  "186": {
+    "label": "Corte frontal uterino",
+    "description": "Vista didática: Modelo macroscópico; não diferencia as fases do endométrio.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Parede muscular uterina",
+        "x": 35,
+        "y": 39,
+        "description": "O miométrio é composto predominantemente por músculo liso."
+      },
+      {
+        "name": "Cavidade uterina",
+        "x": 48,
+        "y": 31,
+        "description": "Espaço interno do corpo uterino."
+      },
+      {
+        "name": "Canal vaginal representado",
+        "x": 50,
+        "y": 81,
+        "description": "Canal muscular que se comunica com o colo uterino."
+      }
+    ]
+  },
+  "187": {
+    "label": "Parede e cavidade uterinas",
+    "description": "Vista didática: Corte esquemático centrado no útero; os anexos são incompletos e as camadas não estão em escala.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Parede uterina",
+        "x": 39,
+        "y": 46,
+        "description": "Contém o miométrio, responsável pelas contrações uterinas."
+      },
+      {
+        "name": "Cavidade uterina",
+        "x": 48,
+        "y": 37,
+        "description": "É revestida internamente pelo endométrio."
+      },
+      {
+        "name": "Região do canal cervical",
+        "x": 49,
+        "y": 64,
+        "description": "Permite comunicação entre a cavidade uterina e a vagina."
+      }
+    ]
+  },
+  "188": {
+    "label": "Útero e anexos",
+    "description": "Imagem retida: As tubas formam anéis fechados fundidos aos ovários, sem fímbrias ou abertura peritoneal demonstráveis.",
+    "blocked": true,
+    "mapped": false
+  },
+  "189": {
+    "label": "Tubas uterinas em vista frontal",
+    "description": "Vista didática: Tubas destacadas em roxo; a cor é convencional e não identifica vasos.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Tuba uterina representada",
+        "x": 15,
+        "y": 20,
+        "description": "Transporta o oócito e normalmente recebe o encontro dos gametas."
+      },
+      {
+        "name": "Fímbrias representadas",
+        "x": 90,
+        "y": 39,
+        "description": "Projeções que auxiliam a captação do oócito."
+      },
+      {
+        "name": "Ovário",
+        "x": 81,
+        "y": 42,
+        "description": "Libera o oócito na ovulação."
+      }
+    ]
+  },
+  "190": {
+    "label": "Extremidade fimbriada da tuba",
+    "description": "Vista didática: Modelo isolado; os segmentos proximais e o lúmen não são individualizados.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Segmento tubular",
+        "x": 28,
+        "y": 47,
+        "description": "A musculatura e o epitélio ciliado contribuem para o transporte tubário."
+      },
+      {
+        "name": "Região infundibular",
+        "x": 73,
+        "y": 42,
+        "description": "Extremidade distal da tuba que se abre na cavidade peritoneal."
+      },
+      {
+        "name": "Fímbrias",
+        "x": 63,
+        "y": 69,
+        "description": "Projeções da extremidade infundibular que auxiliam na captação do oócito."
+      }
+    ]
+  },
+  "191": {
+    "label": "Pregas internas em modelo tubário",
+    "description": "Vista didática: Modelo ampliado simplificado; cílios, epitélio e camadas musculares não são distinguíveis.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Pregas mucosas representadas",
+        "x": 43,
+        "y": 51,
+        "description": "A mucosa tubária forma pregas que variam conforme o segmento."
+      },
+      {
+        "name": "Espaço luminal representado",
+        "x": 50,
+        "y": 27,
+        "description": "Via interna de transporte do oócito e do embrião inicial."
+      },
+      {
+        "name": "Parede tubular",
+        "x": 78,
+        "y": 34,
+        "description": "Inclui tecido conjuntivo e musculatura lisa; as camadas não são individualizadas."
+      }
+    ]
+  },
+  "192": {
+    "label": "Segmentos da tuba uterina",
+    "description": "Imagem retida: A figura cria uma alça com ramificação e dilatações sem continuidade anatômica confiável dos segmentos tubários.",
+    "blocked": true,
+    "mapped": false
+  },
+  "193": {
+    "label": "Ovários e relações pélvicas",
+    "description": "Vista didática: Vista frontal conceitual; vasos e ossos são contextuais, sem relações topográficas precisas.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Ovário representado",
+        "x": 13,
+        "y": 39,
+        "description": "Contém folículos e exerce funções endócrinas e reprodutivas."
+      },
+      {
+        "name": "Ovário contralateral",
+        "x": 85,
+        "y": 39,
+        "description": "Gônada feminina situada na pelve."
+      },
+      {
+        "name": "Fímbrias tubárias representadas",
+        "x": 94,
+        "y": 31,
+        "description": "Auxiliam na captação do oócito liberado."
+      }
+    ]
+  },
+  "194": {
+    "label": "Superfície ovariana vascularizada",
+    "description": "Vista didática: Modelo externo estilizado; vasos não individualizados por origem e drenagem.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Superfície ovariana",
+        "x": 75,
+        "y": 44,
+        "description": "Recobre a gônada; não permite identificar estágios foliculares."
+      },
+      {
+        "name": "Ramo vascular vermelho",
+        "x": 57,
+        "y": 48,
+        "description": "Simboliza o suprimento sanguíneo do ovário."
+      },
+      {
+        "name": "Ramo vascular azul",
+        "x": 59,
+        "y": 62,
+        "description": "Simboliza a drenagem venosa."
+      }
+    ]
+  },
+  "195": {
+    "label": "Folículos ovarianos em modelo conceitual",
+    "description": "Vista didática: Tamanhos ilustrativos; não demonstra antro nem critérios histológicos para classificar estágios.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Folículo menor simbolizado",
+        "x": 26,
+        "y": 39,
+        "description": "Folículos abrigam oócitos em desenvolvimento."
+      },
+      {
+        "name": "Folículo maior simbolizado",
+        "x": 72,
+        "y": 49,
+        "description": "O crescimento folicular envolve mudanças celulares e estruturais."
+      },
+      {
+        "name": "Estroma ovariano representado",
+        "x": 49,
+        "y": 40,
+        "description": "Tecido conjuntivo de sustentação do ovário."
+      }
+    ]
+  },
+  "196": {
+    "label": "Oócito e envoltórios foliculares",
+    "description": "Vista didática: Ampliação esquemática; não permite classificar o estágio do folículo.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Oócito simbolizado",
+        "x": 47,
+        "y": 50,
+        "description": "Célula germinativa feminina em desenvolvimento."
+      },
+      {
+        "name": "Zona pelúcida representada",
+        "x": 47,
+        "y": 35,
+        "description": "Envoltório glicoproteico que circunda o oócito."
+      },
+      {
+        "name": "Células foliculares representadas",
+        "x": 65,
+        "y": 54,
+        "description": "Células da granulosa participam do suporte e da função endócrina folicular."
+      }
+    ]
+  },
+  "197": {
+    "label": "Pelve masculina em corte sagital",
+    "description": "Vista didática: Modelo esquemático; ductos deferentes e vesículas seminais não são individualizados.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Próstata",
+        "x": 49,
+        "y": 47,
+        "description": "Glândula situada inferiormente à bexiga, ao redor da uretra proximal."
+      },
+      {
+        "name": "Testículo",
+        "x": 30,
+        "y": 77,
+        "description": "Produz espermatozoides e hormônios androgênicos."
+      },
+      {
+        "name": "Uretra peniana representada",
+        "x": 19,
+        "y": 66,
+        "description": "Canal que conduz urina e, durante a ejaculação, sêmen."
+      }
+    ]
+  },
+  "199": {
+    "label": "Relações das vias seminais",
+    "description": "Imagem retida: Massas laterais reniformes e ductos duplicados não demonstram relações confiáveis entre vesículas seminais, ductos deferentes e bexiga.",
+    "blocked": true,
+    "mapped": false
+  },
+  "201": {
+    "label": "Testículo em vista externa",
+    "description": "Vista didática: Modelo estilizado; os segmentos do epidídimo e o ducto deferente não são individualizados com segurança.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Corpo testicular",
+        "x": 43,
+        "y": 64,
+        "description": "Contém túbulos seminíferos e tecido intersticial."
+      },
+      {
+        "name": "Superfície testicular",
+        "x": 42,
+        "y": 41,
+        "description": "Revestimento externo do órgão; as túnicas não são individualizadas."
+      },
+      {
+        "name": "Vasos superficiais representados",
+        "x": 57,
+        "y": 49,
+        "description": "Simbolizam a circulação sanguínea do testículo."
+      }
+    ]
+  },
+  "202": {
+    "label": "Lóbulos testiculares em corte",
+    "description": "Vista didática: Modelo macroscópico estilizado; não demonstra a histologia nem o trajeto preciso da rede testicular.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Lóbulo testicular representado",
+        "x": 33,
+        "y": 43,
+        "description": "Compartimento que abriga túbulos seminíferos."
+      },
+      {
+        "name": "Tecido de separação representado",
+        "x": 46,
+        "y": 51,
+        "description": "Os septos conjuntivos delimitam lóbulos testiculares."
+      },
+      {
+        "name": "Envoltório testicular representado",
+        "x": 71,
+        "y": 80,
+        "description": "A túnica albugínea é uma cápsula fibrosa de proteção."
+      }
+    ]
+  },
+  "203": {
+    "label": "Histologia do túbulo seminífero",
+    "description": "Imagem retida: A arquitetura radial de estruturas alongadas não individualiza epitélio germinativo, células de Sertoli ou estágios espermatogênicos.",
+    "blocked": true,
+    "mapped": false
+  },
+  "204": {
+    "label": "Rede dos túbulos testiculares",
+    "description": "Imagem retida: Os trajetos tubulares expostos e interligados não permitem distinguir túbulos seminíferos, rede testicular e ductos eferentes.",
+    "blocked": true,
+    "mapped": false
+  },
+  "205": {
+    "label": "Próstata e colo vesical",
+    "description": "Vista didática: Modelo frontal simplificado; não identifica zonas prostáticas.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Bexiga urinária",
+        "x": 51,
+        "y": 34,
+        "description": "Armazena urina acima da próstata."
+      },
+      {
+        "name": "Próstata representada",
+        "x": 35,
+        "y": 67,
+        "description": "Produz parte do líquido seminal."
+      },
+      {
+        "name": "Uretra prostática representada",
+        "x": 49,
+        "y": 68,
+        "description": "Segmento uretral que atravessa a próstata."
+      }
+    ]
+  },
+  "206": {
+    "label": "Próstata e relações posteriores",
+    "description": "Vista didática: Corte esquemático; não individualiza zonas glandulares, ductos ejaculatórios ou esfíncteres.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Bexiga urinária",
+        "x": 45,
+        "y": 30,
+        "description": "Reservatório de urina superior à próstata."
+      },
+      {
+        "name": "Próstata representada",
+        "x": 54,
+        "y": 60,
+        "description": "Glândula que circunda a porção proximal da uretra."
+      },
+      {
+        "name": "Reto representado",
+        "x": 74,
+        "y": 56,
+        "description": "Segmento intestinal posterior à próstata."
+      }
+    ]
+  },
+  "207": {
+    "label": "Próstata em corte e trígono vesical",
+    "description": "Imagem retida: A presença de múltiplos orifícios vesicais sem correspondência com os dois óstios ureterais impede identificação segura do trígono.",
+    "blocked": true,
+    "mapped": false
+  },
+  "208": {
+    "label": "Vascularização prostática",
+    "description": "Imagem retida: Uma massa vascular ocupa a cavidade de outro órgão e os limites prostáticos são ambíguos; não demonstra irrigação confiável.",
+    "blocked": true,
+    "mapped": false
+  },
+  "209": {
+    "label": "Zigoto em estágio pronuclear",
+    "description": "Vista didática: Modelo conceitual; não demonstra corpúsculos polares ou origem parental de cada pronúcleo.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Pronúcleo simbolizado",
+        "x": 38,
+        "y": 45,
+        "description": "Contém material genético haploide de um dos gametas antes da primeira divisão."
+      },
+      {
+        "name": "Segundo pronúcleo simbolizado",
+        "x": 60,
+        "y": 50,
+        "description": "Contém material genético do outro gameta; a imagem não distingue a origem parental."
+      },
+      {
+        "name": "Citoplasma do zigoto",
+        "x": 49,
+        "y": 67,
+        "description": "Ambiente celular que sustenta os eventos iniciais do desenvolvimento."
+      }
+    ]
+  },
+  "210": {
+    "label": "Clivagem e mórula",
+    "description": "Imagem retida: A célula grande exterioriza-se através do envoltório, sem representação confiável da compactação ou da zona pelúcida.",
+    "blocked": true,
+    "mapped": false
+  },
+  "211": {
+    "label": "Blastocisto",
+    "description": "Imagem retida: A massa celular interna aparece livre no centro da cavidade e não aderida ao polo embrionário do trofectoderma.",
+    "blocked": true,
+    "mapped": false
+  },
+  "212": {
+    "label": "Implantação embrionária",
+    "description": "Imagem retida: A estrutura esférica aparece livre em uma cavidade com vasos superficiais; não demonstra adesão ao epitélio nem invasão trofoblástica.",
+    "blocked": true,
+    "mapped": false
   }
 };
