@@ -2411,6 +2411,22 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
       "check": [
         "Se são 10h em um fuso UTC−3, em UTC+1 são 14h, na mesma data."
       ]
+    },
+    "Distorção e escolha da projeção": {
+      "theory": [
+        "A escolha de uma projeção depende da propriedade que se pretende preservar e da extensão do mapa.",
+        "Representar uma superfície curva em um plano exige aceitar deformações. A propriedade preservada deve corresponder à pergunta que o mapa pretende responder. Projeções conformes mantêm ângulos locais; equivalentes conservam proporções de área; algumas preservam distâncias em linhas ou direções específicas. Mapas locais também podem utilizar parâmetros ajustados ao território para limitar deformações. A escolha da projeção não corrige erros da fonte de dados nem substitui a indicação de escala. Uma comparação de áreas exige ainda verificar se as unidades territoriais possuem limites equivalentes."
+      ],
+      "worked": [
+        "Uma projeção equivalente é adequada para comparar áreas de países.",
+        "Imagine duas regiões com áreas reais de 200 e 400 mil quilômetros quadrados. Uma projeção equivalente representa a segunda com o dobro da área gráfica da primeira, embora os contornos possam ser deformados. Uma projeção conforme mundial pode apresentar uma relação visual diferente se as regiões estiverem em latitudes distintas. Para comparar cobertura vegetal, utilize a área medida e uma representação que preserve áreas; para examinar ângulos locais, avalie a adequação de uma projeção conforme. Observe que nenhuma das duas resolve automaticamente o cálculo de trajetos extensos. Compare o objetivo, a extensão e a propriedade preservada antes de escolher o mapa."
+      ],
+      "warnings": [
+        "Não confunda deformação da representação com alteração física do território. Uma projeção adequada para navegação não precisa ser adequada para comparar superfícies."
+      ],
+      "check": [
+        "Explique por que uma projeção equivalente pode modificar a aparência dos contornos sem alterar a relação entre as áreas representadas."
+      ]
     }
   },
   "Clima": {
@@ -2684,6 +2700,54 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
       ],
       "check": [
         "Diferencie redução de emissões, adaptação e evidência observacional."
+      ]
+    },
+    "Normais climatológicas e séries históricas": {
+      "theory": [
+        "Normais climatológicas sintetizam condições atmosféricas de um período de referência, frequentemente trinta anos.",
+        "Uma normal climatológica expressa uma estatística de referência calculada para determinado local e intervalo. A média de uma variável não descreve necessariamente sua variabilidade, distribuição ou extremos. Precipitações mensais normalmente são acumuladas antes do cálculo de médias de longo prazo, enquanto temperaturas podem ser sintetizadas por médias de valores diários conforme o método. Mudanças de instrumentos, horários e localização das estações podem introduzir descontinuidades artificiais. Por isso, qualidade e homogeneidade da série precisam ser consideradas na interpretação."
+      ],
+      "worked": [
+        "Comparar duas normais exige instrumentos, períodos e critérios compatíveis.",
+        "Considere uma série fictícia com média anual de precipitação de 1.200 mm em um período de referência. Em um ano posterior, registram-se 900 mm. A anomalia absoluta é −300 mm, ou −25% em relação à média. O resultado informa um ano abaixo da referência, mas não estabelece sozinho uma tendência climática. Se os anos seguintes também apresentarem valores menores, investigue a duração do padrão, variabilidade e eventuais alterações do método de coleta. Compare também a distribuição mensal: dois anos com totais iguais podem ter estações chuvosas muito diferentes. Para caracterizar extremos, utilize indicadores adicionais de frequência e intensidade."
+      ],
+      "warnings": [
+        "Não confunda normal climatológica com previsão meteorológica nem com um limite que todos os anos devem respeitar."
+      ],
+      "check": [
+        "Calcule a anomalia de um total de 1.500 mm em relação à referência de 1.200 mm e explique o que esse cálculo não permite concluir."
+      ]
+    },
+    "Climogramas: temperatura e precipitação": {
+      "theory": [
+        "Climogramas representam a distribuição mensal da temperatura e da precipitação em um local.",
+        "Um climograma reúne informações mensais de temperatura e precipitação, normalmente com escalas verticais e unidades diferentes. Sua interpretação envolve identificar meses mais quentes e frios, amplitude térmica anual, total de precipitação e distribuição das chuvas. A posição visual de uma barra em relação à linha não permite comparar diretamente grandezas de naturezas distintas. A classificação climática requer critérios definidos e pode exigir outras informações além do gráfico. É importante verificar se os dados representam médias de longo prazo ou observações de um único ano."
+      ],
+      "worked": [
+        "Barras podem mostrar chuva acumulada, enquanto uma linha indica temperatura média.",
+        "Imagine um gráfico fictício com temperatura média máxima mensal de 28 °C e mínima mensal de 18 °C. A amplitude térmica entre essas médias é 10 °C. Suponha que seis meses registrem 150 mm de chuva cada e os demais seis, 30 mm cada. A precipitação anual totaliza 1.080 mm, com forte concentração em metade do ano. A distribuição permite descrever sazonalidade, mas não determina automaticamente a classificação climática sem conhecer os meses, os critérios utilizados e outras condições. Organize os valores em doze colunas, desenhe barras de precipitação e uma linha de temperatura, identificando unidades e período."
+      ],
+      "warnings": [
+        "Uma barra de 150 mm não pode ser comparada numericamente com uma linha de 28 °C sem considerar os dois eixos."
+      ],
+      "check": [
+        "Explique como duas localidades com precipitação anual igual podem apresentar regimes sazonais distintos."
+      ]
+    },
+    "Eventos extremos e risco climático": {
+      "theory": [
+        "Eventos extremos são condições meteorológicas ou climáticas raras segundo uma referência; o risco depende também de exposição e vulnerabilidade.",
+        "Extremos climáticos podem ser identificados por limiares absolutos ou relativos à distribuição histórica local. Ondas de calor, secas e precipitações intensas apresentam características e durações diferentes. O risco resulta da interação do perigo com elementos expostos e sua vulnerabilidade. A mudança climática pode modificar probabilidades de determinados extremos, mas a atribuição de eventos específicos exige estudos apropriados. Medidas de adaptação devem considerar condições territoriais, capacidade institucional e consequências para grupos com diferentes possibilidades de proteção."
+      ],
+      "worked": [
+        "Uma chuva intensa pode causar danos diferentes em bairros com infraestrutura distinta.",
+        "Imagine dois bairros sujeitos à mesma chuva de 80 mm em poucas horas. O primeiro dispõe de drenagem adequada e áreas permeáveis; o segundo possui grande impermeabilização e moradias em áreas suscetíveis a inundação. Os impactos podem diferir mesmo com precipitação semelhante. Para estimar risco, combine dados de intensidade e duração da chuva com relevo, drenagem, localização de moradias e condições de resposta. Uma intervenção que transfere água para outro bairro pode reduzir um problema local e agravar outro. Compare os resultados antes e depois da medida sem atribuir todas as diferenças exclusivamente à obra. Os números são hipotéticos e não representam limites universais de segurança."
+      ],
+      "warnings": [
+        "Não trate a ocorrência de chuva intensa como sinônimo automático de desastre. A exposição e as condições sociais influenciam as consequências."
+      ],
+      "check": [
+        "Identifique o perigo, os elementos expostos e dois fatores de vulnerabilidade no exemplo dos bairros."
       ]
     }
   },
@@ -2990,6 +3054,22 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
       ],
       "check": [
         "Explique por que cooperação é necessária na gestão de recursos compartilhados."
+      ]
+    },
+    "Redes de poder e dependência internacional": {
+      "theory": [
+        "Redes internacionais podem distribuir capacidades de negociação de maneira assimétrica.",
+        "O poder nas redes internacionais pode decorrer da capacidade de controlar recursos, tecnologias, financiamento, infraestrutura ou acesso a mercados. Interdependência não significa que todos os participantes enfrentem os mesmos custos diante de uma interrupção. A vulnerabilidade depende da concentração de relações, da possibilidade de substituição e do tempo necessário para reorganizar atividades. Estados, empresas e instituições podem ocupar posições diferentes em redes comerciais e tecnológicas. Uma posição central em uma rede não implica necessariamente domínio em todas as demais dimensões."
+      ],
+      "worked": [
+        "Um fornecedor exclusivo pode exercer influência quando existem poucas alternativas.",
+        "Imagine que o país A compre 80% de um componente de B, enquanto B destina somente 5% de suas vendas desse componente a A. A relação apresenta concentração distinta para cada lado. Se as entregas forem interrompidas, A poderá enfrentar dificuldades caso não existam estoques ou alternativas disponíveis. B também pode perder receita, mas talvez consiga redirecionar parte das vendas. Para estimar os efeitos, examine contratos, capacidade produtiva e custos de substituição. Não é possível determinar a consequência final apenas pelos dois percentuais. Uma estratégia de diversificação pode diminuir determinada dependência, mas exige avaliar qualidade, preço e viabilidade de novos fornecedores."
+      ],
+      "warnings": [
+        "Não confunda grande volume de comércio com vulnerabilidade inevitável. O número de alternativas e o tempo de adaptação são relevantes."
+      ],
+      "check": [
+        "Explique por que os países A e B podem enfrentar consequências diferentes diante da mesma interrupção."
       ]
     }
   }
