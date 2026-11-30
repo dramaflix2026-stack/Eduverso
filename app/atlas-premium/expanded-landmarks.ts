@@ -579,5 +579,725 @@ export const sceneOverrides:Record<number,Partial<ExpandedScene>&{blocked?:boole
         "description": "Situa-se principalmente abaixo da cúpula direita."
       }
     ]
+  },
+  "53": {
+    "label": "Cavidade oral aberta",
+    "description": "Vista didática: Vista frontal esquemática.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Incisivos superiores",
+        "x": 46,
+        "y": 18,
+        "description": "Cortam os alimentos."
+      },
+      {
+        "name": "Úvula palatina",
+        "x": 50,
+        "y": 45,
+        "description": "Projeção do palato mole que participa da deglutição."
+      },
+      {
+        "name": "Dorso da língua",
+        "x": 50,
+        "y": 69,
+        "description": "Manipula o alimento e participa da gustação e deglutição."
+      }
+    ]
+  },
+  "54": {
+    "label": "Dorso da língua",
+    "description": "Vista didática: Papilas estilizadas; não permite distinguir seus subtipos.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Dorso lingual",
+        "x": 36,
+        "y": 57,
+        "description": "Superfície superior da língua."
+      },
+      {
+        "name": "Sulco mediano ilustrado",
+        "x": 50,
+        "y": 48,
+        "description": "Marca a linha mediana da superfície dorsal."
+      },
+      {
+        "name": "Ápice da língua",
+        "x": 50,
+        "y": 88,
+        "description": "Extremidade anterior móvel."
+      }
+    ]
+  },
+  "55": {
+    "label": "Corte sagital oral",
+    "description": "Vista didática: Relações esquemáticas da boca e faringe.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Palato duro",
+        "x": 38,
+        "y": 35,
+        "description": "Separa as cavidades oral e nasal anteriormente."
+      },
+      {
+        "name": "Palato mole",
+        "x": 67,
+        "y": 43,
+        "description": "Eleva-se durante a deglutição."
+      },
+      {
+        "name": "Língua",
+        "x": 48,
+        "y": 58,
+        "description": "Participa da formação e propulsão do bolo alimentar."
+      }
+    ]
+  },
+  "56": {
+    "label": "Glândulas salivares ilustradas",
+    "description": "Vista didática: Os ductos e a topografia são simplificados.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Parótida representada",
+        "x": 82,
+        "y": 35,
+        "description": "Glândula salivar maior de secreção predominantemente serosa."
+      },
+      {
+        "name": "Ducto salivar representado",
+        "x": 62,
+        "y": 48,
+        "description": "Conduz secreção em direção à cavidade oral; trajeto esquemático."
+      },
+      {
+        "name": "Língua",
+        "x": 33,
+        "y": 46,
+        "description": "Auxilia a mistura de saliva e alimento."
+      }
+    ]
+  },
+  "57": {
+    "label": "Esôfago e estômago",
+    "description": "Vista didática: Vista isolada; limites cervical, torácico e abdominal não demonstrados.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Luz esofágica",
+        "x": 49,
+        "y": 4,
+        "description": "Canal de trânsito do bolo alimentar."
+      },
+      {
+        "name": "Corpo esofágico",
+        "x": 48,
+        "y": 39,
+        "description": "Transporta o bolo por peristaltismo."
+      },
+      {
+        "name": "Junção gastroesofágica",
+        "x": 52,
+        "y": 72,
+        "description": "Transição entre esôfago e estômago."
+      }
+    ]
+  },
+  "58": {
+    "label": "Relações mediastinais",
+    "description": "Imagem retida: estruturas tubulares parecem fundidas e não distinguem esôfago, traqueia e arco aórtico com segurança.",
+    "blocked": true
+  },
+  "59": {
+    "label": "Corte da parede esofágica",
+    "description": "Vista didática: Camadas representadas esquematicamente.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Lúmen",
+        "x": 49,
+        "y": 47,
+        "description": "Espaço interno de passagem do bolo."
+      },
+      {
+        "name": "Mucosa representada",
+        "x": 33,
+        "y": 65,
+        "description": "Revestimento interno; a histologia não está individualizada."
+      },
+      {
+        "name": "Camada muscular representada",
+        "x": 47,
+        "y": 81,
+        "description": "Promove o transporte por contrações coordenadas."
+      }
+    ]
+  },
+  "60": {
+    "label": "Junção gastroesofágica",
+    "description": "Vista didática: O hiato diafragmático não aparece.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Esôfago distal",
+        "x": 45,
+        "y": 17,
+        "description": "Segmento que desemboca no estômago."
+      },
+      {
+        "name": "Junção gastroesofágica",
+        "x": 47,
+        "y": 31,
+        "description": "Região de transição para a cárdia."
+      },
+      {
+        "name": "Cavidade gástrica",
+        "x": 65,
+        "y": 54,
+        "description": "Recebe e mistura o alimento."
+      }
+    ]
+  },
+  "61": {
+    "label": "Estômago aberto",
+    "description": "Vista didática: Corte didático com curvaturas.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Curvatura menor",
+        "x": 51,
+        "y": 48,
+        "description": "Borda medial côncava do estômago."
+      },
+      {
+        "name": "Curvatura maior",
+        "x": 74,
+        "y": 72,
+        "description": "Borda lateral convexa."
+      },
+      {
+        "name": "Pregas gástricas",
+        "x": 63,
+        "y": 57,
+        "description": "Permitem expansão da mucosa e submucosa."
+      }
+    ]
+  },
+  "62": {
+    "label": "Regiões gástricas",
+    "description": "Vista didática: Vista esquemática das regiões do estômago.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Fundo gástrico",
+        "x": 66,
+        "y": 20,
+        "description": "Porção superior em cúpula."
+      },
+      {
+        "name": "Corpo gástrico",
+        "x": 68,
+        "y": 51,
+        "description": "Região principal do estômago."
+      },
+      {
+        "name": "Região pilórica",
+        "x": 32,
+        "y": 60,
+        "description": "Região distal que conduz ao duodeno."
+      }
+    ]
+  },
+  "63": {
+    "label": "Pregas gástricas",
+    "description": "Vista didática: Vista interna da mucosa.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Pregas gástricas",
+        "x": 66,
+        "y": 48,
+        "description": "Dobras que se atenuam com a distensão."
+      },
+      {
+        "name": "Parede gástrica",
+        "x": 82,
+        "y": 26,
+        "description": "Contém as camadas de sustentação e contração."
+      },
+      {
+        "name": "Região de saída gástrica",
+        "x": 27,
+        "y": 56,
+        "description": "Conduz o quimo para o duodeno."
+      }
+    ]
+  },
+  "64": {
+    "label": "Parede gástrica em corte",
+    "description": "Vista didática: Não diferencia de forma confiável as três orientações da musculatura.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Mucosa gástrica",
+        "x": 68,
+        "y": 48,
+        "description": "Revestimento secretor interno."
+      },
+      {
+        "name": "Parede muscular representada",
+        "x": 82,
+        "y": 69,
+        "description": "Participa da mistura e propulsão do quimo."
+      },
+      {
+        "name": "Luz gástrica",
+        "x": 59,
+        "y": 38,
+        "description": "Compartimento que recebe o alimento."
+      }
+    ]
+  },
+  "65": {
+    "label": "Fígado em vista anterior",
+    "description": "Vista didática: Vista macroscópica esquemática.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Lobo direito",
+        "x": 29,
+        "y": 43,
+        "description": "Maior lobo anatômico."
+      },
+      {
+        "name": "Lobo esquerdo",
+        "x": 72,
+        "y": 39,
+        "description": "Porção anatômica à esquerda do ligamento falciforme."
+      },
+      {
+        "name": "Ligamento falciforme representado",
+        "x": 54,
+        "y": 38,
+        "description": "Marca a divisão anatômica anterior dos lobos."
+      }
+    ]
+  },
+  "66": {
+    "label": "Fígado e vesícula",
+    "description": "Vista didática: Vista anterior inferior; não corresponde a uma face visceral isolada.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Parênquima hepático",
+        "x": 29,
+        "y": 39,
+        "description": "Participa do metabolismo e da produção de bile."
+      },
+      {
+        "name": "Vesícula biliar",
+        "x": 34,
+        "y": 65,
+        "description": "Armazena e concentra bile."
+      },
+      {
+        "name": "Via biliar representada",
+        "x": 53,
+        "y": 72,
+        "description": "Conduz bile; não individualiza todos os ductos."
+      }
+    ]
+  },
+  "67": {
+    "label": "Rede vascular hepática ilustrada",
+    "description": "Vista didática: Corte esquemático; não distingue com segurança sistemas portal e venoso hepático.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Parênquima hepático",
+        "x": 26,
+        "y": 73,
+        "description": "Tecido funcional do fígado."
+      },
+      {
+        "name": "Ramos vasculares azuis",
+        "x": 62,
+        "y": 43,
+        "description": "Representação vascular sem identificação inequívoca do circuito."
+      },
+      {
+        "name": "Ramos vasculares vermelhos",
+        "x": 36,
+        "y": 59,
+        "description": "Representação de irrigação; conexões simplificadas."
+      }
+    ]
+  },
+  "68": {
+    "label": "Lóbulo hepático",
+    "description": "Imagem retida: não demonstra de modo confiável a microarquitetura do lóbulo, sinusoides e tríades portais.",
+    "blocked": true
+  },
+  "69": {
+    "label": "Vesícula e vias biliares",
+    "description": "Vista didática: Esquema com ramificações adicionais não individualizadas.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Corpo da vesícula",
+        "x": 30,
+        "y": 49,
+        "description": "Armazena bile."
+      },
+      {
+        "name": "Ducto cístico representado",
+        "x": 53,
+        "y": 23,
+        "description": "Conecta a vesícula à via biliar principal."
+      },
+      {
+        "name": "Via biliar principal",
+        "x": 65,
+        "y": 43,
+        "description": "Conduz bile em direção ao duodeno."
+      }
+    ]
+  },
+  "70": {
+    "label": "Regiões da vesícula",
+    "description": "Vista didática: Vista parcialmente aberta; conexões ductais simplificadas.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Fundo vesicular",
+        "x": 34,
+        "y": 84,
+        "description": "Extremidade arredondada."
+      },
+      {
+        "name": "Corpo vesicular",
+        "x": 38,
+        "y": 66,
+        "description": "Principal região de armazenamento."
+      },
+      {
+        "name": "Colo vesicular",
+        "x": 46,
+        "y": 36,
+        "description": "Estreitamento que continua no ducto cístico."
+      }
+    ]
+  },
+  "71": {
+    "label": "Corte da vesícula",
+    "description": "Vista didática: Camadas histológicas não individualizadas.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Mucosa representada",
+        "x": 39,
+        "y": 53,
+        "description": "Revestimento interno relacionado à concentração da bile."
+      },
+      {
+        "name": "Parede vesicular",
+        "x": 17,
+        "y": 47,
+        "description": "A musculatura contribui para o esvaziamento."
+      },
+      {
+        "name": "Região do colo",
+        "x": 68,
+        "y": 21,
+        "description": "Transição para o ducto cístico."
+      }
+    ]
+  },
+  "72": {
+    "label": "Ductos biliares",
+    "description": "Vista didática: Representação simplificada das vias extra-hepáticas.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Vesícula biliar",
+        "x": 26,
+        "y": 54,
+        "description": "Reserva bile."
+      },
+      {
+        "name": "Ducto cístico representado",
+        "x": 60,
+        "y": 36,
+        "description": "Comunica a vesícula com a via biliar."
+      },
+      {
+        "name": "Via biliar principal abaixo da junção",
+        "x": 61,
+        "y": 78,
+        "description": "O colédoco conduz bile ao duodeno."
+      }
+    ]
+  },
+  "73": {
+    "label": "Pâncreas e duodeno",
+    "description": "Vista didática: Vista macroscópica; vasos superficiais estilizados.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Cabeça pancreática",
+        "x": 34,
+        "y": 60,
+        "description": "Aloja-se na curva duodenal."
+      },
+      {
+        "name": "Corpo pancreático",
+        "x": 56,
+        "y": 43,
+        "description": "Região intermediária da glândula."
+      },
+      {
+        "name": "Cauda pancreática",
+        "x": 86,
+        "y": 33,
+        "description": "Estende-se em direção ao baço."
+      }
+    ]
+  },
+  "74": {
+    "label": "Ducto pancreático",
+    "description": "Vista didática: Esquema ductal; papila maior não individualizada.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Ducto pancreático representado",
+        "x": 59,
+        "y": 34,
+        "description": "Conduz secreção exócrina ao duodeno."
+      },
+      {
+        "name": "Parênquima pancreático",
+        "x": 24,
+        "y": 30,
+        "description": "Contém componentes exócrinos e endócrinos."
+      },
+      {
+        "name": "Luz duodenal",
+        "x": 57,
+        "y": 77,
+        "description": "Recebe secreções digestivas."
+      }
+    ]
+  },
+  "75": {
+    "label": "Parênquima pancreático esquemático",
+    "description": "Vista didática: Representação conceitual; não é corte histológico fiel.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Ácinos representados",
+        "x": 46,
+        "y": 43,
+        "description": "Produzem enzimas digestivas."
+      },
+      {
+        "name": "Ilhota pancreática representada",
+        "x": 34,
+        "y": 59,
+        "description": "Contém células produtoras de hormônios."
+      },
+      {
+        "name": "Canal representado",
+        "x": 66,
+        "y": 72,
+        "description": "O sistema ductal transporta secreções exócrinas."
+      }
+    ]
+  },
+  "76": {
+    "label": "Relações pancreáticas",
+    "description": "Vista didática: Vista esquemática de relações regionais.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Pâncreas",
+        "x": 49,
+        "y": 48,
+        "description": "Glândula com funções endócrina e exócrina."
+      },
+      {
+        "name": "Duodeno",
+        "x": 14,
+        "y": 61,
+        "description": "Abraça a cabeça pancreática."
+      },
+      {
+        "name": "Baço",
+        "x": 84,
+        "y": 40,
+        "description": "Relaciona-se com a cauda do pâncreas."
+      }
+    ]
+  },
+  "77": {
+    "label": "Alças intestinais em contexto",
+    "description": "Vista didática: Trajeto e limites entre duodeno, jejuno e íleo não individualizados.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Alças do intestino delgado",
+        "x": 48,
+        "y": 49,
+        "description": "Região de digestão e absorção de nutrientes."
+      },
+      {
+        "name": "Cólon transverso representado",
+        "x": 52,
+        "y": 29,
+        "description": "Porção do intestino grosso acima das alças."
+      },
+      {
+        "name": "Vaso mesentérico representado",
+        "x": 57,
+        "y": 55,
+        "description": "Participa do suprimento e retorno sanguíneo intestinal."
+      }
+    ]
+  },
+  "78": {
+    "label": "Papila duodenal maior",
+    "description": "Imagem retida: a projeção esférica exagerada não representa a papila duodenal com segurança.",
+    "blocked": true
+  },
+  "79": {
+    "label": "Pregas circulares intestinais",
+    "description": "Vista didática: Corte didático; camadas simplificadas.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Pregas circulares",
+        "x": 37,
+        "y": 57,
+        "description": "Aumentam a superfície de absorção."
+      },
+      {
+        "name": "Luz intestinal",
+        "x": 56,
+        "y": 43,
+        "description": "Espaço de passagem do conteúdo."
+      },
+      {
+        "name": "Parede muscular representada",
+        "x": 47,
+        "y": 82,
+        "description": "Gera movimentos de mistura e propulsão."
+      }
+    ]
+  },
+  "80": {
+    "label": "Vilosidades e criptas",
+    "description": "Imagem retida: projeções aparentam cavidades internas abertas; não distingue vilosidades e criptas histológicas corretamente.",
+    "blocked": true
+  },
+  "81": {
+    "label": "Intestino grosso",
+    "description": "Vista didática: Vista anterior esquemática.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Cólon ascendente",
+        "x": 22,
+        "y": 37,
+        "description": "Conduz conteúdo do ceco à flexura direita."
+      },
+      {
+        "name": "Cólon transverso",
+        "x": 49,
+        "y": 24,
+        "description": "Atravessa a região superior do abdome."
+      },
+      {
+        "name": "Cólon descendente",
+        "x": 80,
+        "y": 43,
+        "description": "Conduz conteúdo em direção ao sigmoide."
+      }
+    ]
+  },
+  "82": {
+    "label": "Ceco e apêndice",
+    "description": "Vista didática: Vista geral com destaque possível para o ceco.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Ceco",
+        "x": 23,
+        "y": 52,
+        "description": "Recebe conteúdo proveniente do íleo."
+      },
+      {
+        "name": "Apêndice vermiforme",
+        "x": 31,
+        "y": 68,
+        "description": "Estrutura tubular ligada ao ceco com tecido linfoide."
+      },
+      {
+        "name": "Cólon ascendente",
+        "x": 22,
+        "y": 32,
+        "description": "Continuação superior do ceco."
+      }
+    ]
+  },
+  "83": {
+    "label": "Parede colônica em corte",
+    "description": "Vista didática: Esquema macroscópico; criptas não individualizadas.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Mucosa colônica representada",
+        "x": 35,
+        "y": 40,
+        "description": "Absorve água e eletrólitos; não possui vilosidades como as do delgado."
+      },
+      {
+        "name": "Luz colônica",
+        "x": 49,
+        "y": 55,
+        "description": "Compartimento de passagem do conteúdo."
+      },
+      {
+        "name": "Parede colônica",
+        "x": 81,
+        "y": 52,
+        "description": "Participa da motilidade intestinal."
+      }
+    ]
+  },
+  "84": {
+    "label": "Haustras e tênias",
+    "description": "Vista didática: Apêndices epiploicos não individualizados com segurança.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Haustrações",
+        "x": 45,
+        "y": 26,
+        "description": "Saculações características do cólon."
+      },
+      {
+        "name": "Tênia cólica representada",
+        "x": 52,
+        "y": 22,
+        "description": "Faixa longitudinal de musculatura do cólon."
+      },
+      {
+        "name": "Apêndice vermiforme",
+        "x": 32,
+        "y": 71,
+        "description": "Prolongamento tubular do ceco."
+      }
+    ]
   }
 };
