@@ -328,10 +328,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
   "Hidrografia": {
     "Ciclo hidrológico": {
       "theory": [
-        "A circulação da água envolve evaporação, transpiração, condensação, precipitação, infiltração, armazenamento e escoamento. Energia solar e gravidade impulsionam fluxos."
+        "A circulação da água envolve evaporação, transpiração, condensação, precipitação, infiltração, armazenamento e escoamento. Energia solar e gravidade impulsionam fluxos.",
+        "O ciclo da água conecta reservatórios atmosféricos, superficiais e subterrâneos. A evapotranspiração reúne evaporação de superfícies e transpiração dos organismos vegetais. Parte da precipitação infiltra-se, parte retorna à atmosfera e parte escoa para cursos de água; a proporção depende de solo, vegetação, declividade e intensidade da chuva. Em um balanço hídrico simplificado de uma bacia, a precipitação é distribuída entre evapotranspiração, saída de água e variação de armazenamento, considerando as entradas adicionais quando existirem."
       ],
       "worked": [
-        "Pavimentação reduz infiltração e pode aumentar o escoamento superficial durante chuvas."
+        "Pavimentação reduz infiltração e pode aumentar o escoamento superficial durante chuvas.",
+        "Em uma bacia hipotética, chovem 1.000 mm durante um ano. Se a evapotranspiração corresponde a 600 mm e a saída líquida de água a 350 mm, sem outras entradas ou saídas, o armazenamento aumenta 50 mm. Esses valores representam lâminas equivalentes distribuídas sobre a área da bacia. Se a urbanização modificar a infiltração, a resposta à chuva poderá mudar, mesmo que a precipitação anual permaneça igual. Um evento intenso sobre superfícies impermeáveis pode gerar picos de vazão mais rápidos. Para avaliar o efeito, compare séries de precipitação e vazão, características do solo e cobertura vegetal. Não confunda infiltração com recarga efetiva de aquíferos, pois parte da água infiltrada permanece no solo ou retorna à atmosfera."
       ],
       "warnings": [
         "A água não percorre obrigatoriamente uma sequência única de etapas."
@@ -342,10 +344,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Bacia hidrográfica": {
       "theory": [
-        "Uma bacia é a área que contribui para o escoamento em direção a uma saída comum. Divisores topográficos delimitam águas superficiais, enquanto fluxos subterrâneos podem apresentar outros limites."
+        "Uma bacia é a área que contribui para o escoamento em direção a uma saída comum. Divisores topográficos delimitam águas superficiais, enquanto fluxos subterrâneos podem apresentar outros limites.",
+        "Divisores de águas superficiais acompanham pontos elevados que separam direções de drenagem. Uma bacia inclui o curso principal, tributários e áreas que contribuem para o fluxo em direção a um exutório. O termo montante indica posição em direção às cabeceiras, enquanto jusante indica direção da saída. A forma da bacia, sua declividade, cobertura vegetal e propriedades dos solos influenciam a velocidade com que a chuva se transforma em vazão. Limites municipais não necessariamente coincidem com divisores."
       ],
       "worked": [
-        "A retirada de vegetação a montante pode elevar transporte de sedimentos para reservatórios a jusante."
+        "A retirada de vegetação a montante pode elevar transporte de sedimentos para reservatórios a jusante.",
+        "Imagine uma bacia compartilhada por três municípios. O primeiro está nas cabeceiras, o segundo abriga áreas agrícolas e o terceiro possui um reservatório de abastecimento. A erosão em áreas agrícolas pode aumentar a carga de sedimentos que chega ao reservatório. Porém, a contribuição de cada área exige medições, pois margens instáveis e obras também podem fornecer material. Um plano de gestão restrito ao município do reservatório não alcança todas as possíveis origens do problema. Localize os divisores, os tributários e o exutório em um mapa topográfico; depois relacione usos do solo à rede de drenagem. O exemplo evidencia por que o planejamento hidrográfico precisa coordenar decisões a montante e a jusante, respeitando tanto a dinâmica física quanto os diferentes usuários."
       ],
       "warnings": [
         "Bacias não coincidem necessariamente com municípios ou estados."
@@ -356,10 +360,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Nascente e foz": {
       "theory": [
-        "Nascente é um ponto ou zona de origem do curso de água, frequentemente associado à descarga subterrânea; foz é a saída para outro rio, lago ou oceano."
+        "Nascente é um ponto ou zona de origem do curso de água, frequentemente associado à descarga subterrânea; foz é a saída para outro rio, lago ou oceano.",
+        "Nascentes podem ocorrer onde o nível da água subterrânea intercepta a superfície ou onde condições geológicas favorecem a descarga. Algumas mantêm fluxo durante grande parte do ano, enquanto outras são intermitentes. A foz representa a saída do curso de água para outro corpo hídrico. Em zonas costeiras, estuários apresentam mistura de águas fluviais e marinhas em graus variáveis; deltas podem desenvolver-se quando a deposição de sedimentos contribui para construir novas formas. Marés, ondas e correntes condicionam a configuração da desembocadura."
       ],
       "worked": [
-        "Um rio pode desembocar em estuário sujeito à influência de marés ou formar delta deposicional."
+        "Um rio pode desembocar em estuário sujeito à influência de marés ou formar delta deposicional.",
+        "Considere um rio hipotético que nasce em uma área elevada, recebe afluentes e desemboca no oceano. Nas cabeceiras, pequenos canais podem responder rapidamente à chuva. Próximo à foz, o rio pode sofrer influência de marés e apresentar variações de salinidade. Se um reservatório a montante retiver parte dos sedimentos, a disponibilidade de material para deposição na desembocadura poderá mudar. Isso não permite concluir automaticamente que ocorrerá erosão costeira, pois ondas, correntes e outras fontes de sedimento também interferem. Em um perfil, marque nascente, trechos intermediários e foz; depois indique o sentido predominante do escoamento. Não identifique uma nascente apenas pela altitude nem suponha que toda foz esteja no mar: um tributário pode desembocar em outro rio."
       ],
       "warnings": [
         "Nem toda foz apresenta delta e nem toda nascente é permanente."
@@ -370,10 +376,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Afluentes": {
       "theory": [
-        "Afluentes são cursos que deságuam em outro curso, compondo a rede de drenagem. Sua contribuição varia com área drenada, chuva, armazenamento e captações."
+        "Afluentes são cursos que deságuam em outro curso, compondo a rede de drenagem. Sua contribuição varia com área drenada, chuva, armazenamento e captações.",
+        "A rede de drenagem organiza-se em cursos de diferentes ordens, com confluências onde fluxos se encontram. Um afluente contribui com água e materiais para outro canal, mas sua importância não depende apenas do comprimento. Área de drenagem, precipitação, infiltração, captações e reservatórios influenciam a vazão. Margem direita e esquerda são convencionalmente identificadas olhando no sentido do escoamento para jusante. A hierarquia dos canais pode ser descrita por diferentes métodos de classificação."
       ],
       "worked": [
-        "Após chuva em um tributário, a vazão do rio principal pode aumentar com certo atraso."
+        "Após chuva em um tributário, a vazão do rio principal pode aumentar com certo atraso.",
+        "Em uma confluência idealizada, o rio principal apresenta vazão de 40 m³/s imediatamente a montante e um afluente fornece 15 m³/s. Desprezando armazenamento local, captações e outras entradas, a vazão após a confluência será aproximadamente 55 m³/s. Durante uma chuva, os picos dos dois cursos podem ocorrer em momentos diferentes, de modo que somar suas vazões máximas isoladas não necessariamente fornece o pico observado a jusante. Uma investigação deve comparar horários das medições e tempos de resposta. Em um mapa, acompanhe o sentido dos canais e identifique qual curso recebe a contribuição. Se houver uma descarga contaminante em um afluente, sua chegada a outros trechos dependerá de transporte, diluição e transformação. O cálculo didático esclarece a continuidade de vazão sem supor que todos os processos sejam instantâneos."
       ],
       "warnings": [
         "Afluente não significa necessariamente rio curto ou de baixa vazão."
@@ -384,10 +392,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Regime fluvial": {
       "theory": [
-        "Regime fluvial descreve a variação temporal da vazão, relacionada a precipitação, degelo, evapotranspiração, armazenamento e intervenções humanas."
+        "Regime fluvial descreve a variação temporal da vazão, relacionada a precipitação, degelo, evapotranspiração, armazenamento e intervenções humanas.",
+        "Vazão é o volume de água que atravessa uma seção por unidade de tempo, frequentemente expresso em m³/s. O regime fluvial descreve como essa vazão varia ao longo de períodos sazonais ou plurianuais. Rios podem apresentar contribuições de chuva, degelo, armazenamento subterrâneo e outros mecanismos combinados. Barragens e captações alteram a distribuição temporal da vazão. O hidrograma representa sua evolução no tempo e permite distinguir aumentos rápidos, recessão e períodos de menor disponibilidade."
       ],
       "worked": [
-        "Em uma bacia tropical sazonal, vazões tendem a aumentar após a estação chuvosa, com atraso variável."
+        "Em uma bacia tropical sazonal, vazões tendem a aumentar após a estação chuvosa, com atraso variável.",
+        "Considere um rio hipotético cujas vazões médias mensais aumentam de 20 m³/s no período seco para 100 m³/s na estação chuvosa. A vazão média mais alta é cinco vezes a mais baixa, mas isso não significa que todos os dias da estação tenham a mesma vazão. Um evento de chuva intensa pode produzir um pico superior à média mensal. Se um reservatório armazenar parte das afluências e liberar água gradualmente, o padrão observado a jusante poderá tornar-se diferente do regime natural. Para investigar essa alteração, compare séries anteriores e posteriores, chuva e regras de operação, sem atribuir mudanças exclusivamente à barragem. Diferencie vazão, nível do rio e volume armazenado: são grandezas relacionadas, porém distintas. A sazonalidade não significa que um rio necessariamente seque em determinada estação."
       ],
       "warnings": [
         "Regime fluvial não equivale ao volume medido em um único dia."
@@ -398,10 +408,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Águas subterrâneas": {
       "theory": [
-        "Água subterrânea ocupa poros e fraturas em zonas saturadas; aquíferos permitem armazenamento e circulação em condições adequadas de permeabilidade."
+        "Água subterrânea ocupa poros e fraturas em zonas saturadas; aquíferos permitem armazenamento e circulação em condições adequadas de permeabilidade.",
+        "Porosidade descreve a proporção de espaços vazios de um material; permeabilidade está relacionada à facilidade de circulação dos fluidos por poros e fraturas conectados. Um aquífero livre possui superfície de água subterrânea sujeita à pressão atmosférica através da zona não saturada; um confinado encontra-se sob camadas relativamente pouco permeáveis e pode apresentar pressão superior. Recarga ocorre quando água alcança a zona saturada. A circulação subterrânea pode ser lenta e atravessar limites diferentes dos divisores superficiais."
       ],
       "worked": [
-        "Extração superior à recarga por longos períodos pode rebaixar níveis piezométricos."
+        "Extração superior à recarga por longos períodos pode rebaixar níveis piezométricos.",
+        "Imagine uma região em que poços retiram 120 unidades de água por ano, enquanto a recarga estimada é 100, sem considerar outras trocas. O déficit simplificado é de 20 unidades anuais. Se essa situação persistir, parte da retirada poderá ser sustentada pela redução do armazenamento ou pela alteração de descargas naturais. O nível medido nos poços pode diminuir, mas a magnitude depende das propriedades do aquífero. Em áreas costeiras, determinadas condições de bombeamento também podem favorecer intrusão salina. Avalie séries de níveis, vazões captadas, qualidade e incertezas da recarga antes de decidir sobre a sustentabilidade. Não trate um aquífero como uma única caverna cheia de água: muitos armazenam água em poros microscópicos ou fraturas distribuídas pela rocha."
       ],
       "warnings": [
         "Aquíferos não são necessariamente grandes lagos subterrâneos."
@@ -412,10 +424,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Oceanos e mares": {
       "theory": [
-        "Oceanos conectados regulam trocas de calor, umidade e carbono. Correntes, salinidade, temperatura, ventos e marés influenciam ecossistemas e circulação."
+        "Oceanos conectados regulam trocas de calor, umidade e carbono. Correntes, salinidade, temperatura, ventos e marés influenciam ecossistemas e circulação.",
+        "A circulação oceânica envolve correntes superficiais influenciadas por ventos, rotação terrestre e configuração das bacias, além de movimentos associados a diferenças de densidade. Temperatura e salinidade contribuem para a densidade da água. Marés decorrem principalmente da interação gravitacional com a Lua e o Sol, enquanto ondas de superfície são frequentemente geradas pelo vento. Mares possuem configurações geográficas diversas e podem apresentar diferentes graus de conexão com oceanos. Esses sistemas participam da redistribuição de calor e do ciclo do carbono."
       ],
       "worked": [
-        "Correntes superficiais redistribuem calor e influenciam climas costeiros."
+        "Correntes superficiais redistribuem calor e influenciam climas costeiros.",
+        "Compare duas áreas costeiras hipotéticas, localizadas em latitudes semelhantes. Uma recebe influência de uma corrente relativamente quente; outra, de águas superficiais mais frias associadas a circulação regional. As condições oceânicas podem modificar temperatura do ar, umidade e disponibilidade de nutrientes, mas os efeitos dependem dos ventos, relevo e circulação atmosférica. Em certas regiões, ressurgência traz água subsuperficial rica em nutrientes para camadas iluminadas, favorecendo produtividade biológica sob condições adequadas. Não se conclui, entretanto, que toda corrente fria produz automaticamente grande atividade pesqueira. Examine mapas de temperatura, vento e concentração de nutrientes em conjunto. Diferencie correntes persistentes de oscilações de maré e de ondas. A interpretação relaciona mecanismos oceânicos com condições costeiras sem atribuir o clima de uma região a um único fator."
       ],
       "warnings": [
         "Maré não é sinônimo de onda gerada pelo vento."
@@ -426,10 +440,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Poluição hídrica": {
       "theory": [
-        "Poluição da água pode envolver microrganismos, nutrientes, metais, resíduos orgânicos e substâncias persistentes. Os impactos dependem de concentração, exposição e condições ambientais."
+        "Poluição da água pode envolver microrganismos, nutrientes, metais, resíduos orgânicos e substâncias persistentes. Os impactos dependem de concentração, exposição e condições ambientais.",
+        "Contaminação e poluição devem ser interpretadas conforme a presença, concentração e efeitos de agentes no ambiente. Fontes pontuais, como determinada descarga, diferem de fontes difusas, como materiais transportados pelo escoamento de uma área extensa. Oxigênio dissolvido, demanda bioquímica de oxigênio, nutrientes e indicadores microbiológicos podem ajudar a avaliar condições da água. Transparência visual não comprova potabilidade. Os efeitos variam segundo vazão, temperatura, transformação química, exposição e características dos organismos."
       ],
       "worked": [
-        "Esgoto rico em nutrientes favorece eutrofização; decomposição da biomassa pode reduzir oxigênio dissolvido."
+        "Esgoto rico em nutrientes favorece eutrofização; decomposição da biomassa pode reduzir oxigênio dissolvido.",
+        "Imagine dois trechos de um rio, um a montante e outro a jusante de uma área urbana. A análise detecta aumento de nutrientes e redução de oxigênio dissolvido no segundo trecho. Esses resultados podem indicar contribuição de efluentes e maior consumo de oxigênio pela decomposição de matéria orgânica, mas outras fontes precisam ser investigadas. Amostragens repetidas em diferentes épocas permitem distinguir situações persistentes de eventos isolados. Uma chuva intensa pode transportar resíduos de superfícies urbanas e alterar a concentração por diluição ou aumento de cargas. Para avaliar a qualidade da água destinada ao consumo, são necessárias análises compatíveis com padrões aplicáveis; observar cor e odor não basta. O exemplo mostra que prevenir emissões, tratar efluentes e monitorar a bacia são ações complementares, e que um único indicador não caracteriza todos os riscos."
       ],
       "warnings": [
         "Água transparente não é garantia de potabilidade."
@@ -440,10 +456,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Gestão de recursos hídricos": {
       "theory": [
-        "A gestão integrada considera quantidade, qualidade, usos concorrentes, proteção ambiental e participação social. Bacias são unidades importantes de planejamento."
+        "A gestão integrada considera quantidade, qualidade, usos concorrentes, proteção ambiental e participação social. Bacias são unidades importantes de planejamento.",
+        "A gestão precisa articular abastecimento, atividades econômicas, conservação de ecossistemas e outros usos, considerando disponibilidade e qualidade. Instrumentos de planejamento podem incluir monitoramento, definição de prioridades, controle de captações e participação dos usuários. A vazão necessária para manter funções ecológicas não deve ser tratada como sobra automática após o atendimento das demandas humanas. Eficiência, redução de perdas e proteção de áreas de recarga podem complementar investimentos em oferta."
       ],
       "worked": [
-        "Restrições temporárias de captação podem reduzir competição em períodos de estiagem, junto a medidas de eficiência."
+        "Restrições temporárias de captação podem reduzir competição em períodos de estiagem, junto a medidas de eficiência.",
+        "Imagine um reservatório fictício com disponibilidade operacional de 100 unidades mensais. Abastecimento urbano demanda 40, irrigação 35 e indústria 15; outras 15 unidades são necessárias para uma condição ambiental definida no exercício. A soma é 105, superior à disponibilidade. Uma decisão precisa examinar prioridades, redução de perdas, ajustes de demanda e alternativas de abastecimento, em vez de presumir que todas as solicitações podem ser atendidas simultaneamente. Os números são hipotéticos e não substituem critérios legais ou técnicos. Se uma melhoria reduzir a demanda urbana em cinco unidades, o balanço simplificado passa a fechar, mas ainda é necessário considerar variações sazonais e margens de segurança. O caso evidencia que gerir água envolve compatibilizar usos e reconhecer incertezas, não apenas ampliar captações. A escala da bacia ajuda a compreender efeitos compartilhados."
       ],
       "warnings": [
         "Aumentar oferta não resolve sozinho perdas e contaminação."
@@ -454,10 +472,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Crises hídricas": {
       "theory": [
-        "Crises resultam da combinação de disponibilidade, demanda, qualidade, infraestrutura, governança e vulnerabilidade. Secas meteorológicas podem desencadear escassez, mas não são a única causa."
+        "Crises resultam da combinação de disponibilidade, demanda, qualidade, infraestrutura, governança e vulnerabilidade. Secas meteorológicas podem desencadear escassez, mas não são a única causa.",
+        "Seca meteorológica refere-se à deficiência de precipitação em relação a condições de referência. Seus efeitos podem propagar-se para umidade do solo, vazões e reservatórios, em ritmos diferentes. Uma crise de abastecimento também pode ocorrer por falhas de infraestrutura, contaminação de fontes ou demanda superior à capacidade disponível. A vulnerabilidade depende de diversificação de fontes, armazenamento, perdas de distribuição e capacidade de resposta. É necessário distinguir disponibilidade natural de acesso efetivo à água."
       ],
       "worked": [
-        "Uma cidade com reservatórios baixos e perdas elevadas na rede enfrenta risco maior de desabastecimento."
+        "Uma cidade com reservatórios baixos e perdas elevadas na rede enfrenta risco maior de desabastecimento.",
+        "Considere uma cidade fictícia abastecida por um reservatório. Durante determinado mês, entram 60 unidades de água, enquanto retiradas e outras perdas totalizam 90. O armazenamento diminui 30 unidades, desconsideradas trocas adicionais. Se a rede apresentar perdas elevadas, parte da água retirada não chega aos usuários. Uma redução de perdas pode aliviar a pressão sobre a fonte, mas sua contribuição depende da quantidade recuperável e do tempo de implementação. Acompanhamento de chuva, vazão afluente, armazenamento útil, qualidade e consumo ajuda a identificar o problema. Não se deve comparar percentuais de reservatórios sem conhecer capacidade e volume utilizável: dois sistemas com 30% podem dispor de volumes absolutos distintos. Medidas de curto prazo e planejamento de longo prazo cumprem funções complementares. O exemplo demonstra que seca e crise hídrica não são conceitos equivalentes."
       ],
       "warnings": [
         "Escassez física e dificuldade de acesso são problemas distintos."
@@ -470,10 +490,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
   "Biomas e Vegetação": {
     "Biomas e ecossistemas": {
       "theory": [
-        "Biomas são grandes conjuntos ecológicos associados a condições ambientais e formas de vegetação predominantes; ecossistemas envolvem organismos e ambiente físico em interação, em escalas diversas."
+        "Biomas são grandes conjuntos ecológicos associados a condições ambientais e formas de vegetação predominantes; ecossistemas envolvem organismos e ambiente físico em interação, em escalas diversas.",
+        "Biomas são grandes unidades caracterizadas por conjuntos de condições ambientais e formações biológicas, enquanto ecossistemas descrevem interações entre organismos e ambiente em escalas variadas. Uma classificação de biomas não elimina diferenças internas de solo, altitude, drenagem ou vegetação. Áreas de transição podem reunir características de formações vizinhas. A biodiversidade inclui variedade genética, de espécies e de ecossistemas. A distribuição dos organismos depende de processos históricos e de condições ambientais, não apenas da temperatura média."
       ],
       "worked": [
-        "Um lago e uma mata ciliar podem constituir ecossistemas distintos em um mesmo bioma."
+        "Um lago e uma mata ciliar podem constituir ecossistemas distintos em um mesmo bioma.",
+        "Imagine duas áreas pertencentes ao mesmo bioma, uma sobre solo bem drenado e outra sujeita a inundação periódica. Mesmo sob clima regional semelhante, a disponibilidade de oxigênio no solo e a duração do alagamento podem selecionar comunidades diferentes. Para comparar as áreas, registre cobertura vegetal, espécies observadas, condições de água e características do substrato. Uma lista maior de espécies em uma amostra não prova que toda a região seja mais diversa, pois esforço de amostragem e estação do ano influenciam resultados. A proteção de um bioma exige considerar a variedade de ambientes e conexões entre fragmentos, em vez de preservar apenas um tipo de paisagem. O exercício distingue a classificação regional ampla dos processos ecológicos locais, permitindo interpretar mapas de biomas sem tratar suas fronteiras como linhas ecológicas perfeitamente rígidas."
       ],
       "warnings": [
         "Bioma não equivale a uma única comunidade uniforme."
@@ -484,10 +506,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Florestas tropicais": {
       "theory": [
-        "Florestas tropicais apresentam condições climáticas variadas, elevada diversidade biológica em muitos casos e forte ciclagem de nutrientes. Estrutura vertical e disponibilidade hídrica influenciam espécies."
+        "Florestas tropicais apresentam condições climáticas variadas, elevada diversidade biológica em muitos casos e forte ciclagem de nutrientes. Estrutura vertical e disponibilidade hídrica influenciam espécies.",
+        "Florestas tropicais incluem formações diversas, associadas a condições de temperatura, disponibilidade de água, sazonalidade e solo. Florestas úmidas podem apresentar vários estratos de vegetação e intensa ciclagem de nutrientes. Uma grande quantidade de biomassa não significa necessariamente solo naturalmente fértil: parte importante dos nutrientes pode estar armazenada nos organismos e ser reciclada rapidamente. Existem também florestas tropicais com estação seca pronunciada e diferentes padrões de perda de folhas."
       ],
       "worked": [
-        "Na Amazônia, árvores de dossel e plantas de sub-bosque recebem quantidades distintas de luz."
+        "Na Amazônia, árvores de dossel e plantas de sub-bosque recebem quantidades distintas de luz.",
+        "Imagine uma floresta úmida hipotética onde a remoção da cobertura vegetal expõe o solo à chuva. A alteração reduz entradas de matéria orgânica, modifica o microclima e pode favorecer erosão ou perdas de nutrientes, dependendo das características locais. Compare uma parcela florestada e outra convertida para uso agrícola, medindo cobertura, temperatura próxima ao solo e sedimentos no escoamento. Se a fertilidade inicial de uma área convertida for elevada, isso não garante manutenção da produtividade sem manejo adequado. O desmatamento também pode afetar organismos dependentes de ambientes sombreados e conexões entre habitats. Ao interpretar um mapa de floresta tropical, diferencie extensão de cobertura, estrutura da vegetação e estado de conservação. Uma área classificada como florestal pode apresentar distintos níveis de alteração, e o clima não explica sozinho a composição de espécies."
       ],
       "warnings": [
         "Solos de floresta tropical não são necessariamente muito férteis."
@@ -498,10 +522,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Cerrado": {
       "theory": [
-        "O Cerrado inclui formações campestres, savânicas e florestais, com marcada sazonalidade em muitas regiões. Plantas podem apresentar raízes profundas e outras adaptações; regimes de fogo variam entre ambientes."
+        "O Cerrado inclui formações campestres, savânicas e florestais, com marcada sazonalidade em muitas regiões. Plantas podem apresentar raízes profundas e outras adaptações; regimes de fogo variam entre ambientes.",
+        "O Cerrado reúne formações campestres, savânicas e florestais, incluindo matas associadas a cursos de água. Sazonalidade das chuvas e características dos solos influenciam a vegetação. Muitas plantas apresentam raízes profundas, cascas espessas ou capacidade de rebrotar, mas essas características não são universais. O fogo participa de processos ecológicos em determinadas formações; frequência, intensidade e época inadequadas podem provocar danos. A expansão de usos agrícolas e da infraestrutura modifica habitats e sistemas de água."
       ],
       "worked": [
-        "A substituição de vegetação por cultivo altera habitats e pode afetar infiltração e nascentes."
+        "A substituição de vegetação por cultivo altera habitats e pode afetar infiltração e nascentes.",
+        "Considere uma paisagem hipotética de Cerrado com área aberta, vegetação arbórea e mata ciliar. A conversão de parte da área para cultivo altera a cobertura e pode modificar infiltração, escoamento e conectividade de habitats. Não é correto classificar a vegetação aberta como floresta degradada apenas por possuir poucas árvores: ela pode constituir formação natural com espécies próprias. Uma avaliação precisa distinguir vegetação nativa, áreas convertidas e estágios de recuperação. Também deve considerar solos, nascentes e usos da água. Se um mapa mostra aumento de cobertura arbórea, isso não prova automaticamente recuperação de toda a biodiversidade campestre. O planejamento de conservação deve respeitar as diferentes formações e seus processos ecológicos. A análise do fogo exige conhecimento especializado, não uma regra de aplicação indiscriminada."
       ],
       "warnings": [
         "Nem toda vegetação do Cerrado é árvore retorcida e nem todo fogo é benéfico."
@@ -512,10 +538,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Caatinga": {
       "theory": [
-        "A Caatinga é um bioma exclusivamente brasileiro, predominantemente semiárido, com espécies adaptadas à irregularidade das chuvas. Perda sazonal de folhas, armazenamento de água e ciclos rápidos são estratégias variadas."
+        "A Caatinga é um bioma exclusivamente brasileiro, predominantemente semiárido, com espécies adaptadas à irregularidade das chuvas. Perda sazonal de folhas, armazenamento de água e ciclos rápidos são estratégias variadas.",
+        "A Caatinga apresenta ampla diversidade de ambientes adaptados à sazonalidade hídrica do semiárido brasileiro. Muitas plantas perdem folhas em períodos secos, reduzindo perda de água; outras possuem estruturas de armazenamento ou folhas com características que limitam transpiração. A paisagem varia conforme relevo, solos, altitude e condições locais. A irregularidade de chuvas influencia a disponibilidade de água, mas os efeitos sociais da escassez dependem também de infraestrutura e organização territorial."
       ],
       "worked": [
-        "Árvores caducifólias perdem folhas durante períodos secos, reduzindo perda de água."
+        "Árvores caducifólias perdem folhas durante períodos secos, reduzindo perda de água.",
+        "Compare fotografias hipotéticas da mesma área no fim do período seco e após chuvas. Na primeira, numerosas plantas apresentam poucas folhas; na segunda, a cobertura torna-se mais verde. Essa mudança sazonal não demonstra, por si só, recuperação após desmatamento nem morte generalizada durante a seca. Para distinguir dinâmica natural e degradação, observe séries de imagens, composição de espécies, sinais de erosão e histórico de uso do solo. A retirada continuada de vegetação combinada com manejo inadequado pode aumentar vulnerabilidade à degradação em determinados locais. Estratégias de convivência com a sazonalidade incluem armazenamento de água e práticas produtivas ajustadas às condições ambientais, avaliadas caso a caso. A Caatinga não é sinônimo de deserto: abriga ecossistemas e biodiversidade próprios, e a aparência da vegetação muda ao longo do ano."
       ],
       "warnings": [
         "Caatinga não é deserto sem biodiversidade."
@@ -526,10 +554,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Mata Atlântica": {
       "theory": [
-        "A Mata Atlântica reúne diferentes formações florestais e ecossistemas associados, com elevada biodiversidade e endemismo. A ocupação histórica produziu forte fragmentação."
+        "A Mata Atlântica reúne diferentes formações florestais e ecossistemas associados, com elevada biodiversidade e endemismo. A ocupação histórica produziu forte fragmentação.",
+        "A Mata Atlântica abrange diferentes formações florestais e ecossistemas associados, com variações de clima, altitude e proximidade do oceano. Sua distribuição histórica coincide com áreas intensamente ocupadas por cidades, agricultura e infraestrutura. A redução e fragmentação de habitats alteram as relações entre populações biológicas. Remanescentes podem apresentar condições distintas de conservação. A restauração precisa considerar características locais, espécies nativas e conexão com outros ambientes, não apenas o número de árvores plantadas."
       ],
       "worked": [
-        "Corredores ecológicos podem conectar remanescentes, favorecendo movimentação de organismos."
+        "Corredores ecológicos podem conectar remanescentes, favorecendo movimentação de organismos.",
+        "Imagine dois fragmentos florestais separados por uma estrada e áreas urbanizadas. Embora ambos conservem árvores, organismos que dependem de deslocamento entre áreas podem enfrentar barreiras. As bordas também podem apresentar condições de luz, vento e umidade diferentes do interior. Um corredor planejado pode facilitar deslocamento de certas espécies, mas sua eficácia depende de largura, qualidade da vegetação, localização e características dos organismos. Compare mapas de cobertura em dois períodos e calcule tanto a área total quanto a distribuição dos fragmentos. Se a área total permanecer constante, mas um fragmento grande for subdividido em vários menores, a conectividade poderá diminuir. O exemplo demonstra por que avaliar a conservação da Mata Atlântica exige mais do que somar hectares e por que ações de restauração devem considerar a paisagem ao redor."
       ],
       "warnings": [
         "O bioma não se restringe a uma estreita faixa costeira."
@@ -540,10 +570,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Pantanal": {
       "theory": [
-        "O Pantanal é uma extensa planície inundável cujo funcionamento depende do pulso sazonal de cheias e vazantes. A dinâmica da bacia do Alto Paraguai conecta áreas inundadas e regiões a montante."
+        "O Pantanal é uma extensa planície inundável cujo funcionamento depende do pulso sazonal de cheias e vazantes. A dinâmica da bacia do Alto Paraguai conecta áreas inundadas e regiões a montante.",
+        "O Pantanal é caracterizado por extensas planícies e dinâmica de inundação sazonal associada à bacia do alto Paraguai. A expansão e retração das águas transformam a disponibilidade de habitats e recursos ao longo do ano. Áreas mais elevadas podem permanecer secas enquanto setores rebaixados ficam inundados. A intensidade e duração das cheias variam entre regiões e anos. Processos a montante, como alterações de uso do solo e intervenções nos rios, podem influenciar água e sedimentos que chegam à planície."
       ],
       "worked": [
-        "Inundações periódicas redistribuem nutrientes e modificam habitats disponíveis para peixes e aves."
+        "Inundações periódicas redistribuem nutrientes e modificam habitats disponíveis para peixes e aves.",
+        "Imagine um setor pantaneiro observado em três momentos: antes da cheia, durante a inundação e após a retração. Na cheia, ambientes aquáticos se conectam e algumas espécies ampliam áreas de deslocamento; na seca, a água fica concentrada em determinados corpos hídricos. Essa mudança não significa que a planície tenha perdido seu caráter ecológico. Uma obra que interrompa conexões de água pode alterar a duração do alagamento em áreas específicas, mas o efeito depende do relevo e da circulação local. Para avaliar uma mudança, combine séries de nível de rios, mapas de inundação e observações de campo. Um ano seco isolado não permite definir a tendência de longo prazo. A gestão deve considerar o pulso de inundação e as atividades humanas que dependem dele. O estudo evita confundir uma área úmida sazonal com um lago permanentemente inundado."
       ],
       "warnings": [
         "O Pantanal não permanece totalmente inundado o ano inteiro."
@@ -554,10 +586,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Pampa": {
       "theory": [
-        "No Brasil, o Pampa ocorre no Rio Grande do Sul, com predominância de campos e mosaicos de outros ambientes. A diversidade campestre sustenta espécies próprias e usos pecuários."
+        "No Brasil, o Pampa ocorre no Rio Grande do Sul, com predominância de campos e mosaicos de outros ambientes. A diversidade campestre sustenta espécies próprias e usos pecuários.",
+        "O Pampa brasileiro apresenta predomínio de campos naturais, associados a mosaicos de vegetação, áreas úmidas e formações arbóreas em determinados ambientes. A composição vegetal é influenciada por clima, solos, relevo e história de manejo. A diversidade de gramíneas e outras plantas herbáceas é relevante mesmo quando a paisagem não apresenta árvores densas. Atividades pecuárias e agrícolas podem produzir efeitos distintos conforme intensidade, práticas utilizadas e condições ecológicas. Conversão de campos naturais não equivale a simples mudança visual."
       ],
       "worked": [
-        "Conversão de campos nativos em monoculturas pode reduzir habitats de espécies campestres."
+        "Conversão de campos nativos em monoculturas pode reduzir habitats de espécies campestres.",
+        "Imagine uma área campestre comparada a uma área próxima convertida para cultivo uniforme. Ambas podem parecer verdes em uma imagem aérea, mas diferir na composição de espécies, estrutura vegetal e disponibilidade de habitats. Uma avaliação de conservação precisa identificar plantas nativas, condições do solo, histórico de uso e presença de ambientes úmidos. Não é suficiente contabilizar cobertura verde. Em uma propriedade com criação de animais, o efeito sobre campos depende do manejo e da pressão de pastejo, sem que toda pecuária tenha necessariamente o mesmo impacto. Compare indicadores de cobertura de solo e riqueza de espécies ao longo do tempo. A restauração de campos exige recuperar comunidades herbáceas e processos associados, não introduzir árvores indiscriminadamente. O caso destaca o valor ecológico de formações abertas e a necessidade de interpretar paisagens campestres de acordo com suas características naturais."
       ],
       "warnings": [
         "Campos naturais não são necessariamente florestas degradadas."
@@ -568,10 +602,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Tundra": {
       "theory": [
-        "A tundra apresenta baixas temperaturas, estação de crescimento curta e vegetação geralmente baixa. Em muitas áreas árticas ocorre permafrost, que condiciona drenagem e processos do solo."
+        "A tundra apresenta baixas temperaturas, estação de crescimento curta e vegetação geralmente baixa. Em muitas áreas árticas ocorre permafrost, que condiciona drenagem e processos do solo.",
+        "A tundra ocorre principalmente em altas latitudes e também pode apresentar formações análogas em grandes altitudes. Temperaturas baixas e estações de crescimento curtas limitam o desenvolvimento de muitas plantas. Musgos, líquens, gramíneas e arbustos baixos aparecem em diferentes comunidades. Em regiões árticas, o permafrost corresponde a solo ou rocha que permanece a temperatura igual ou inferior a zero por pelo menos dois anos consecutivos. Sua camada superficial pode descongelar sazonalmente. Nem toda tundra apresenta exatamente as mesmas condições de solo."
       ],
       "worked": [
-        "Degelo sazonal da camada ativa pode formar áreas encharcadas acima de solos congelados."
+        "Degelo sazonal da camada ativa pode formar áreas encharcadas acima de solos congelados.",
+        "Considere um terreno ártico hipotético em que a camada superficial descongela no verão, mas existe material congelado em profundidade. A drenagem pode ficar limitada em determinados setores, favorecendo áreas úmidas durante a estação de crescimento. Se o aquecimento modificar a profundidade de descongelamento, podem ocorrer mudanças na estabilidade do terreno, na circulação da água e na decomposição de matéria orgânica. O efeito depende da composição e do conteúdo de gelo do substrato. Compare séries de temperatura do solo e observações de cobertura vegetal antes de inferir tendências. Não confunda permafrost com uma superfície obrigatoriamente coberta de neve durante todo o ano. A interpretação da tundra relaciona condições térmicas, duração da estação favorável e adaptações biológicas, sem tratar a região como um espaço desprovido de vida."
       ],
       "warnings": [
         "Nem toda tundra é ártica ou possui permafrost contínuo."
@@ -582,10 +618,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Taiga": {
       "theory": [
-        "A taiga, ou floresta boreal, distribui-se em altas latitudes do Hemisfério Norte, com invernos prolongados e coníferas predominantes em muitas áreas. Distúrbios naturais influenciam a sucessão."
+        "A taiga, ou floresta boreal, distribui-se em altas latitudes do Hemisfério Norte, com invernos prolongados e coníferas predominantes em muitas áreas. Distúrbios naturais influenciam a sucessão.",
+        "A taiga, ou floresta boreal, ocupa extensas áreas de altas latitudes do Hemisfério Norte. Invernos prolongados e estações de crescimento relativamente curtas influenciam a composição da vegetação. Coníferas são importantes em muitas formações, mas espécies caducifólias também ocorrem, incluindo coníferas que perdem folhas. Neve, solos, incêndios e dinâmica de regeneração participam da organização da paisagem. A floresta boreal não constitui uma faixa uniforme e pode incluir turfeiras, lagos e áreas abertas."
       ],
       "worked": [
-        "Incêndios e surtos de insetos podem renovar ou alterar trechos florestais, conforme intensidade e frequência."
+        "Incêndios e surtos de insetos podem renovar ou alterar trechos florestais, conforme intensidade e frequência.",
+        "Compare dois setores hipotéticos da floresta boreal. Um possui árvores maduras; outro apresenta vegetação em regeneração após um distúrbio. A diferença na altura das árvores pode refletir estágios distintos de sucessão, não necessariamente tipos climáticos diferentes. Em certos ambientes, incêndios fazem parte da dinâmica ecológica, mas alterações de frequência ou intensidade podem modificar a recuperação. Solos encharcados e turfeiras podem armazenar grande quantidade de carbono orgânico, cuja dinâmica depende da temperatura e da água. Para interpretar imagens de satélite, combine informações sobre cobertura, idade da vegetação e histórico de eventos. Não conclua que uma área aberta é sempre resultado de exploração recente. O estudo da taiga articula clima, estrutura florestal e processos de regeneração, permitindo compreender diferenças internas e possíveis mudanças ambientais sem atribuí-las automaticamente a uma única causa."
       ],
       "warnings": [
         "Taiga e tundra não têm a mesma estrutura vegetal."
@@ -596,10 +634,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Desmatamento e fragmentação": {
       "theory": [
-        "Desmatamento remove cobertura vegetal; fragmentação divide habitats contínuos em manchas menores e altera conectividade e condições de borda."
+        "Desmatamento remove cobertura vegetal; fragmentação divide habitats contínuos em manchas menores e altera conectividade e condições de borda.",
+        "Desmatamento envolve remoção de cobertura florestal, enquanto fragmentação descreve divisão de habitats contínuos em áreas menores e frequentemente isoladas. Os efeitos podem incluir perda de área, aumento de bordas e redução de conectividade. Diferentes espécies respondem de maneiras distintas à alteração da paisagem. A matriz que separa fragmentos pode facilitar ou dificultar deslocamentos. Cobertura vegetal total, tamanho dos remanescentes, configuração espacial e qualidade ecológica são indicadores complementares."
       ],
       "worked": [
-        "Uma estrada atravessando floresta pode aumentar isolamento e acesso humano mesmo sem eliminar toda a cobertura."
+        "Uma estrada atravessando floresta pode aumentar isolamento e acesso humano mesmo sem eliminar toda a cobertura.",
+        "Imagine uma floresta quadrada hipotética de 100 hectares. Se uma faixa de infraestrutura dividir a área em dois fragmentos, além da remoção direta de vegetação haverá criação de novas bordas. Mesmo que a perda de hectares seja relativamente pequena, organismos sensíveis à borda podem sofrer redução da área de habitat interior. Compare esse caso com uma retirada de mesma área localizada em uma extremidade da floresta: os efeitos sobre conectividade podem diferir. Para avaliar a paisagem, calcule área remanescente e observe distância entre fragmentos, barreiras e qualidade das áreas vizinhas. Não use apenas a porcentagem de cobertura como medida de conservação. Corredores e restauração podem favorecer conexões quando adequados às espécies e ao contexto. O exemplo distingue perda de habitat de alteração da configuração espacial, dois processos relacionados mas não idênticos."
       ],
       "warnings": [
         "Área remanescente isoladamente não mede toda a qualidade do habitat."
