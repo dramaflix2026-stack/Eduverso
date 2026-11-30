@@ -2500,10 +2500,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Introducing yourself": {
       "theory": [
-        "Apresentações combinam saudação, nome, origem e informações apropriadas à situação. Use I'm e I'm from; em contexto profissional, acrescente sua função."
+        "Apresentações combinam saudação, nome, origem e informações apropriadas à situação. Use I'm e I'm from; em contexto profissional, acrescente sua função.",
+        "Uma apresentação inicial informa identidade e permite estabelecer contato. Hi, I'm... é natural em encontros informais, enquanto Hello, my name is... funciona em diversos registros. I'm from indica origem; I live in indica residência; I work as indica profissão. Se o interlocutor já conhece o nome, concentre-se na informação relevante à situação. Nice to meet you é frequente no primeiro encontro, e Nice to see you again se ajusta a um reencontro."
       ],
       "worked": [
-        "Hi, I'm Sam. I'm from Brazil, and I work as a designer."
+        "Hi, I'm Sam. I'm from Brazil, and I work as a designer.",
+        "Leia: Hello, I'm Clara. I'm from Brazil, but I live in Lisbon. I'm studying environmental science. — Nice to meet you, Clara. I'm Ben. What are you studying this semester? A pessoa apresenta origem, residência e área de estudo. Ben responde à apresentação e faz uma pergunta específica. Compare I'm a student com I'm studying: a primeira identifica condição; a segunda descreve atividade em andamento ou temporária. Em uma reunião profissional, Hi, I'm Clara, a research assistant on this project acrescentaria função relevante. Pratique construir duas apresentações fictícias, uma para uma aula e outra para uma reunião. Inclua três informações diferentes e uma pergunta ao interlocutor. Não use have para idade, nem confunda nationality com cidade de residência. O diálogo deve permitir que a conversa continue naturalmente."
       ],
       "warnings": [
         "Não confunda I'm from com I'm living in, que indica residência atual."
@@ -2514,10 +2516,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Asking someone's name": {
       "theory": [
-        "What's your name? é uma pergunta direta comum; May I ask your name? oferece registro mais formal. Para confirmar grafia, use How do you spell it?"
+        "What's your name? é uma pergunta direta comum; May I ask your name? oferece registro mais formal. Para confirmar grafia, use How do you spell it?",
+        "What's your name? é uma formulação direta para solicitar nome; May I ask your name? e Could you tell me your name? oferecem registros mais corteses. First name designa prenome em muitos formulários, last name ou surname designa sobrenome. How do you spell your name? solicita soletração. A pergunta What should I call you? permite confirmar a forma preferida de tratamento. Perguntar o nome não exige necessariamente solicitar todos os dados de identificação."
       ],
       "worked": [
-        "May I ask your name? — My name is Julia. — Could you spell that, please?"
+        "May I ask your name? — My name is Julia. — Could you spell that, please?",
+        "Leia: Good afternoon. May I ask your name? — My name is Jamie Carter. — Is that Carter with a C? — Yes, C-A-R-T-E-R. — Thank you, Jamie. O atendente solicita identificação e confirma a grafia do sobrenome. With a C indica que a palavra começa com a letra C nesse contexto. Compare What's your last name? com How do you pronounce your last name? A primeira solicita o sobrenome; a segunda, a pronúncia. Em Could you tell me what your name is?, a oração indireta mantém a ordem your name is. Pratique uma conversa em que um participante utiliza nome fictício e outro registra as letras, confirma sobrenome e pergunta a forma de tratamento. Use Could you repeat that, please? quando necessário. Não invente grafia a partir da pronúncia; nomes semelhantes podem ser escritos de maneiras diferentes."
       ],
       "warnings": [
         "Não inverta ordem em perguntas indiretas: Could you tell me what your name is?"
@@ -2528,10 +2532,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Talking about age": {
       "theory": [
-        "Idade é expressa com to be + número, opcionalmente years old. How old are you? pergunta idade; em certas situações, considere privacidade e pertinência."
+        "Idade é expressa com to be + número, opcionalmente years old. How old are you? pergunta idade; em certas situações, considere privacidade e pertinência.",
+        "A idade é normalmente expressa com am, is ou are mais um número, como I'm twenty. Years old é opcional em muitas respostas, mas torna a informação explícita. How old is he? pergunta a idade de uma terceira pessoa, enquanto How old are you? pergunta diretamente ao interlocutor. A forma passada was ou were permite descrever idade em um momento anterior. Para indicar faixa aproximada, in her twenties significa que a pessoa tem entre vinte e vinte e nove anos. A pertinência de perguntar depende do contexto."
       ],
       "worked": [
-        "I'm twenty years old. My sister is eighteen. How old is your brother?"
+        "I'm twenty years old. My sister is eighteen. How old is your brother?",
+        "Leia: How old is your brother? — He's seventeen. — And your sister? — She's twenty-one years old. — Were you seventeen when you started the course? — No, I was eighteen. O diálogo apresenta idades atuais de dois familiares e uma idade anterior do interlocutor. Compare He is ten years old com He was ten years old when he moved here. A segunda não informa a idade atual sem conhecer o tempo transcorrido. Em um cadastro fictício, Age: 25 solicita idade numérica, enquanto Date of birth solicita data de nascimento. Pratique fazer três perguntas utilizando sujeitos diferentes e responder com be na forma apropriada. Evite I have twenty years, que reproduz a estrutura portuguesa sem corresponder ao padrão inglês. Em situações sociais, respeite a opção de não responder."
       ],
       "warnings": [
         "Não use I have twenty years para indicar idade."
@@ -2542,10 +2548,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Talking about origin": {
       "theory": [
-        "Origem pode ser indicada com be from, come from e nacionalidade. Residência atual usa live in; nascimento usa was/were born in."
+        "Origem pode ser indicada com be from, come from e nacionalidade. Residência atual usa live in; nascimento usa was/were born in.",
+        "Be from e come from indicam origem; be born in descreve local de nascimento; live in informa residência. Nacionalidades aparecem com inicial maiúscula, como Brazilian e Canadian. Where are you from? e Where do you come from? podem solicitar origem, enquanto Where were you born? pergunta especificamente nascimento. As respostas não precisam coincidir, pois uma pessoa pode ter nascido em um país, crescido em outro e residir em um terceiro. Não deduza nacionalidade apenas pela residência."
       ],
       "worked": [
-        "I'm from Brazil, but I live in Canada. I was born in Recife."
+        "I'm from Brazil, but I live in Canada. I was born in Recife.",
+        "Leia: Where are you from? — I'm from Brazil. I was born in Recife, but I grew up in São Paulo. Now I live in Toronto. — Do you speak Portuguese at home? — Yes, I do. O interlocutor distingue nascimento, cidade onde cresceu e residência atual. Grew up é o passado de grow up. Compare I'm from Toronto e I live in Toronto: a segunda informa residência, não necessariamente origem. Em What languages do you speak?, a pergunta solicita idiomas, não nacionalidade. Pratique elaborar um perfil fictício com três localidades e responder a perguntas distintas. Traduza as respostas mantendo as relações temporais. Em uma conversa real, não presuma identidade cultural, cidadania ou idioma a partir do local de nascimento; permita que cada pessoa descreva sua própria trajetória."
       ],
       "warnings": [
         "Nacionalidade, lugar de nascimento e residência não são necessariamente iguais."
@@ -2556,10 +2564,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Ordering at a café": {
       "theory": [
-        "Em cafeterias, pedidos especificam tamanho, tipo de bebida, adicionais e consumo local ou retirada. I'd like e Could I have são úteis."
+        "Em cafeterias, pedidos especificam tamanho, tipo de bebida, adicionais e consumo local ou retirada. I'd like e Could I have são úteis.",
+        "Em cafeterias, escolha expressões como I'd like a small coffee, Could I have an iced tea? ou Can I get a sandwich, please? Small, medium e large indicam tamanhos quando o estabelecimento utiliza essas categorias. With milk e without sugar especificam preferências. For here e to go distinguem consumo no local e retirada em muitos contextos. Anything else? pergunta se há pedido adicional; That's all, thanks encerra o pedido. Preços e quantidades devem ser confirmados."
       ],
       "worked": [
-        "Could I have a small coffee with milk, to go, please?"
+        "Could I have a small coffee with milk, to go, please?",
+        "Leia: Hi! Could I have a medium coffee with milk and a slice of cake, please? — Sure. For here or to go? — For here. How much is it altogether? — Eight dollars. O cliente solicita café médio, leite e uma fatia de bolo para consumo no local. Altogether indica preço total, não preço de cada item. Compare I'd like two coffees, que pode significar duas porções, com I'd like some coffee, que não especifica número. Para alterar o pedido, diga Actually, could I have tea instead? Instead introduz substituição. Pratique criar um cardápio fictício com quatro itens e preços, fazer um pedido e conferir o total. Se uma informação estiver ausente, formule uma pergunta em vez de pressupor disponibilidade. O objetivo é comunicar escolha, quantidade, preferência e forma de consumo."
       ],
       "warnings": [
         "For here e to go são opções frequentes em inglês americano; o uso varia regionalmente."
@@ -2570,10 +2580,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Asking the price": {
       "theory": [
-        "How much is...? pergunta preço singular; How much are...? pergunta preço plural. How much does it cost? usa verbo lexical e auxiliar."
+        "How much is...? pergunta preço singular; How much are...? pergunta preço plural. How much does it cost? usa verbo lexical e auxiliar.",
+        "How much is this? é uma pergunta sobre item singular; How much are these? acompanha itens plurais. How much does this cost? utiliza o verbo lexical cost, com auxiliar does. No passado, How much did it cost? usa a base cost após did. Each indica preço por unidade, total ou altogether indica soma. A expressão Is tax included? pergunta sobre inclusão de tributo, sem pressupor a regra comercial local. A moeda e as condições da oferta devem permanecer explícitas."
       ],
       "worked": [
-        "How much is this bag? — It's fifteen dollars. How much are these pens?"
+        "How much is this bag? — It's fifteen dollars. How much are these pens?",
+        "Leia: How much are these pens? — Two dollars each, or five dollars for a pack of three. — I'll take a pack, please. O preço avulso de três canetas seria seis dólares; o pacote custa cinco, diferença de um dólar. Compare How much does the bag cost? — It costs twenty dollars. A concordância aparece em costs na resposta, mas não em cost após does. Em Is there a discount for two items?, o cliente pergunta por desconto; a pergunta não prova que ele existe. Pratique montar uma tabela fictícia com preços de unidades e pacotes. Pergunte por um item singular, um conjunto plural e o valor total. Calcule o resultado de acordo com os dados do diálogo e confira a moeda. Se a resposta disser from ten dollars, significa a partir de dez, não necessariamente preço final de qualquer opção."
       ],
       "warnings": [
         "Não confunda how much com how many, usado para número de itens."
@@ -2584,10 +2596,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Shopping for sizes": {
       "theory": [
-        "Tamanhos são expressos por small, medium, large e medidas específicas, que variam entre marcas e países. Try on significa experimentar roupa ou calçado."
+        "Tamanhos são expressos por small, medium, large e medidas específicas, que variam entre marcas e países. Try on significa experimentar roupa ou calçado.",
+        "Small, medium, large e extra large são categorias frequentes de tamanho; medidas numéricas dependem de sistemas nacionais, marcas e tipos de peça. Do you have this in a larger size? solicita uma opção maior. Does it fit? pergunta se a peça serve, enquanto How does it look? pergunta aparência. Too tight e too loose descrevem ajuste apertado ou folgado. Try on é separável: try the jacket on ou try it on, com pronome no meio."
       ],
       "worked": [
-        "Do you have this in a medium? Can I try it on? — The fitting room is over there."
+        "Do you have this in a medium? Can I try it on? — The fitting room is over there.",
+        "Leia: Can I try this shirt on? — Certainly. The fitting room is over there. — It's a little too tight. Do you have a larger size? — Yes, here's a medium. A pessoa experimenta a camisa e solicita tamanho maior. O atendente oferece medium, mas ainda não sabemos se servirá. Compare This shirt fits me well com This shirt suits me: fit enfatiza ajuste físico, enquanto suit pode indicar adequação de estilo. Em What size do you wear?, o vendedor pergunta tamanho habitual, não necessariamente a medida exata de uma peça. Pratique um diálogo fictício envolvendo sapatos ou roupa, solicitando outro tamanho e descrevendo o ajuste. Use comparativos larger e smaller, e confirme se a opção está disponível. Não interprete uma etiqueta como medida universal; em uma compra real, consulte a tabela da marca."
       ],
       "warnings": [
         "Não suponha equivalência universal entre tabelas de tamanhos internacionais."
@@ -2598,10 +2612,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Asking for directions": {
       "theory": [
-        "Para pedir direções, especifique o destino, confirme referências e peça repetição se necessário. Could you tell me how to get to...? é uma formulação cortês."
+        "Para pedir direções, especifique o destino, confirme referências e peça repetição se necessário. Could you tell me how to get to...? é uma formulação cortês.",
+        "Uma pergunta direta como Where is the museum? solicita localização, enquanto How can I get to the museum? busca orientação de percurso. A formulação Could you tell me how to get to the museum? acrescenta cortesia e contém uma construção indireta. Para evitar ambiguidades, diga de onde está partindo e confirme pontos de referência. Is it within walking distance? pergunta se o trajeto pode ser feito a pé segundo a situação; How far is it? solicita distância."
       ],
       "worked": [
-        "Could you tell me how to get to the post office? Should I turn left at the next corner?"
+        "Could you tell me how to get to the post office? Should I turn left at the next corner?",
+        "Leia: Excuse me, could you tell me how to get to the museum from here? — Walk past the supermarket and take the second street on the left. The museum is opposite the school. — Do you mean the second street after the supermarket? — Exactly. A confirmação esclarece onde contar as ruas. Opposite indica em frente, do outro lado, não simplesmente ao lado. Em Could you show me on the map?, o interlocutor solicita apoio visual. Pratique criar dois percursos fictícios e formular perguntas diferentes para o mesmo destino. Depois repita as instruções recebidas com So I... para confirmar. Não confunda uma indicação de distância com tempo garantido de deslocamento: ambos dependem do caminho e das condições. Em trajetos reais, utilize referências atualizadas e respeite a sinalização local."
       ],
       "warnings": [
         "Não confunda turn left com on the left: um indica ação, outro posição."
@@ -2612,10 +2628,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Giving directions": {
       "theory": [
-        "Instruções de percurso usam imperativos e marcadores sequenciais: first, then e after that. Distâncias e pontos de referência reduzem ambiguidades."
+        "Instruções de percurso usam imperativos e marcadores sequenciais: first, then e after that. Distâncias e pontos de referência reduzem ambiguidades.",
+        "Instruções de percurso são frequentemente expressas por imperativos: go straight, turn left, cross the street e walk past. First, then e finally indicam sequência. At the traffic lights identifica um ponto de referência; after the bridge situa um passo posterior. On your right indica posição relativa ao sentido de deslocamento. É importante não alternar perspectivas sem informar o interlocutor. Quando a distância é aproximada, utilize about ou approximately."
       ],
       "worked": [
-        "Go straight for two blocks, turn left at the bank, and the station is on your right."
+        "Go straight for two blocks, turn left at the bank, and the station is on your right.",
+        "Considere um desenho fictício com estação, praça e biblioteca. A partir da estação, a pessoa deve seguir reto um quarteirão, virar à esquerda na praça e localizar a biblioteca à direita. Uma instrução possível é First, walk straight for one block. Then turn left at the square. The library is on your right. A frase turn left at the square indica mudança de direção, enquanto on your right descreve posição do destino. Acrescente uma confirmação: If you reach the bank, you've gone too far, supondo que o banco esteja depois da biblioteca no desenho. Essa condição permite reconhecer um erro de percurso. Pratique produzir instruções a partir de dois pontos iniciais diferentes e peça a um colega que trace o caminho. Revise se cada passo utiliza uma referência clara. Não presuma que o mesmo caminho funciona na direção inversa."
       ],
       "warnings": [
         "Não dê apenas left ou right sem indicar o ponto em que a pessoa deve virar."
@@ -2626,10 +2644,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Accepting and declining": {
       "theory": [
-        "Aceitar ou recusar convites envolve expressões de agradecimento, disponibilidade e possíveis alternativas. I'd love to e I'm afraid I can't são formas comuns."
+        "Aceitar ou recusar convites envolve expressões de agradecimento, disponibilidade e possíveis alternativas. I'd love to e I'm afraid I can't são formas comuns.",
+        "Convites podem ser formulados com Would you like to...? ou Do you want to...?, dependendo do registro. Respostas de aceitação incluem Yes, I'd love to e That sounds great. Uma recusa pode usar Thanks for inviting me, but I can't make it ou I'm afraid I'm busy. Uma contraproposta, como How about Sunday instead?, oferece alternativa sem confirmar automaticamente um novo encontro. A cortesia não exige revelar razões pessoais; basta comunicar disponibilidade com clareza."
       ],
       "worked": [
-        "Would you like to join us? — I'd love to! / Thanks, but I'm afraid I can't. How about next week?"
+        "Would you like to join us? — I'd love to! / Thanks, but I'm afraid I can't. How about next week?",
+        "Leia: Would you like to join us for lunch on Friday? — I'd love to, but I have a meeting at noon. Could we meet on Saturday instead? — Saturday works for me. Let's meet at one. O convite inicial foi recusado por conflito de agenda, e a alternativa de sábado foi aceita. I'd love to expressa interesse, mas but introduz impedimento. Compare Maybe, I'll let you know com Yes, I'll be there: a primeira deixa confirmação pendente; a segunda estabelece compromisso. Pratique três respostas a convites fictícios: aceitação, recusa sem explicação detalhada e contraproposta. Depois confirme horário e local somente quando houver acordo. Em questões de compreensão, observe toda a resposta: uma expressão positiva inicial não garante aceitação se uma limitação aparece em seguida. Respeite recusas sem exigir justificativas."
       ],
       "warnings": [
         "Recusar educadamente não exige inventar uma justificativa pessoal."
@@ -2640,10 +2660,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Talking about the past": {
       "theory": [
-        "Conversas sobre eventos passados usam simple past para ações situadas no passado e past continuous para contexto em andamento. Perguntas com did exigem verbo base."
+        "Conversas sobre eventos passados usam simple past para ações situadas no passado e past continuous para contexto em andamento. Perguntas com did exigem verbo base.",
+        "O simple past apresenta eventos e estados situados no passado. Perguntas com verbos lexicais utilizam did e forma base, como What did you do yesterday? Be forma perguntas com was ou were. O past continuous apresenta ação em andamento em um momento anterior e pode fornecer contexto para outro acontecimento. Marcadores yesterday, last weekend e two days ago ajudam a identificar o período. Em conversação, perguntas complementares permitem organizar a narrativa."
       ],
       "worked": [
-        "What did you do yesterday? — I visited my friend. We were talking when it started to rain."
+        "What did you do yesterday? — I visited my friend. We were talking when it started to rain.",
+        "Leia: What did you do last Saturday? — I visited a museum and met an old friend. — What were you doing when she called? — I was having lunch. — Did you go back to the museum together? — No, we went to a café. O diálogo distingue acontecimentos concluídos de uma ação em andamento no momento da ligação. Observe met e went como formas irregulares, e go na pergunta após did. A forma was having introduz contexto. Pratique narrar três eventos fictícios em ordem e acrescentar uma ação de fundo com while ou when. Depois faça duas perguntas sobre a narrativa e verifique se elas podem ser respondidas com as informações dadas. Não utilize did followed by went: Did you go? é a forma padrão. A coerência temporal ajuda o ouvinte a reconstruir a história."
       ],
       "warnings": [
         "Não use Did you visited?; a marca de passado fica em did."
@@ -2654,10 +2676,12 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Asking for clarification": {
       "theory": [
-        "Esclarecimento pode envolver repetição, reformulação ou confirmação de entendimento. Could you repeat that?, What do you mean? e Do you mean...? cumprem funções diferentes."
+        "Esclarecimento pode envolver repetição, reformulação ou confirmação de entendimento. Could you repeat that?, What do you mean? e Do you mean...? cumprem funções diferentes.",
+        "Esclarecer uma mensagem pode exigir repetir palavras, reduzir velocidade, reformular uma explicação ou confirmar interpretação. Could you repeat that, please? solicita repetição; Could you speak more slowly? pede ajuste de velocidade; What do you mean by...? questiona significado específico. Do you mean...? apresenta uma hipótese para confirmação. I didn't catch the last part indica que a dificuldade se restringe ao final da fala. Escolha a pergunta que resolve a informação faltante."
       ],
       "worked": [
-        "Sorry, could you say that more slowly? Do you mean the meeting is on Tuesday?"
+        "Sorry, could you say that more slowly? Do you mean the meeting is on Tuesday?",
+        "Leia: The meeting has been moved to Thursday at fifteen thirty. — Sorry, did you say Thursday or Tuesday? — Thursday. — And do you mean 3:30 p.m.? — Exactly. O interlocutor confirma dia e horário em duas etapas. Em outra situação, What do you mean by reschedule? — I mean change the date or time, a dificuldade é lexical, não auditiva. Compare Could you repeat the address? com Could you explain how to get there? A primeira pede repetição de um dado; a segunda pede explicação de percurso. Pratique uma conversa fictícia com informação propositalmente ambígua e formule duas perguntas de esclarecimento. Depois resuma a mensagem com So, if I understand correctly... e permita que o interlocutor corrija a interpretação. Não finja ter entendido uma informação importante quando ainda existe dúvida. A confirmação é parte normal da comunicação."
       ],
       "warnings": [
         "Não finja compreender detalhes importantes quando há dúvida."
