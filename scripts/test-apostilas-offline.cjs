@@ -385,6 +385,34 @@ async function main(){
   assert.equal(merged.reviewed,20);assert.equal(merged.requested,20);assert.equal(merged.missing.length,0);
   console.log("Matemática print Álgebra: "+format+"; 20/20 capítulos editoriais SEM IA");
  }
+ // Check the eight distinct applications that replaced repeated high-school slots.
+ const correctedMathSlots={
+  "Conjuntos numéricos":["União e interseção em problemas de contagem"],
+  "Produtos notáveis e fatoração":["Quadrado da diferença com coeficientes","Diferença de quadrados de monômios","Fator comum numérico e literal"],
+  "Função afim":["Sinal da inclinação e comportamento da reta"],
+  "Função quadrática":["Vértice e otimização em domínio restrito","Raízes por fatoração com coeficiente não unitário"],
+  "Funções exponenciais e logarítmicas":["Crescimento percentual por períodos sucessivos"]
+ };
+ for(const [topic,titles] of Object.entries(correctedMathSlots)){
+  const lessons=getMathLessons(topic).map(l=>({...l,explain:l.body}));
+  assert.equal(new Set(lessons.map(l=>l.title)).size,lessons.length,topic+": títulos ainda repetidos");
+  for(const title of titles){
+   const lesson=lessons.find(l=>l.title===title);
+   assert.ok(lesson,title+": aula não localizada");
+   for(const format of ["teoria","com-atividades"]){
+    const result=createOfflineBooklet({subject:"Matemática",topic,limit:1,lessons:[lesson],format,sourceSubject:"Matemática",sourceTopic:topic});
+    assert.ok(result.document,title+": "+result.reason);
+    assert.equal(result.reviewed,1);
+    if(format==="com-atividades"){
+     const q=result.document.sections.find(s=>s.kind==="question"),a=result.document.sections.find(s=>s.kind==="answer");
+     assert.equal(q.paragraphs[0],lesson.question);
+     assert.ok(a.paragraphs.includes("Resposta: "+String.fromCharCode(65+lesson.correct)+") "+lesson.options[lesson.correct]));
+    }
+   }
+  }
+ }
+ console.log("MATEMÁTICA: 8 capítulos anteriormente duplicados validados individualmente nos dois formatos, SEM IA");
+
  // Audit the exact school catalog rendered by the platform, including Frações.
  // Keep diagnostic output separate from pass/fail claims; unfinished topics remain visible.
  const shell=ts.createSourceFile("platform-shell.tsx",fs.readFileSync(path.join(__dirname,"../app/plataforma/platform-shell.tsx"),"utf8"),ts.ScriptTarget.Latest,true,ts.ScriptKind.TSX);
