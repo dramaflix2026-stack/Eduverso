@@ -1806,6 +1806,118 @@ export const mathDepthSupplement: Record<string, Record<string, Pick<DeepChapter
       "worked": [
         "Para escolher duas pessoas entre seis, existem 6·5=30 seleções ordenadas. Cada dupla aparece duas vezes, portanto existem 15 comissões. Se forem escolhidos um presidente e um secretário, existem 30 resultados, pois as funções distinguem as posições. Para três integrantes entre seis, C(6,3)=6·5·4/(3·2·1)=20. Se uma pessoa específica deve integrar obrigatoriamente a comissão de três, escolha duas das cinco restantes: C(5,2)=10. Se essa pessoa estiver impedida de participar, escolha três das cinco restantes, obtendo C(5,3)=10. A igualdade numérica nesses dois casos não significa que as comissões sejam iguais; os grupos permitidos são diferentes."
       ]
+    },
+    "Conceitos e fundamentos": {
+      "theory": [
+        "Contar configurações exige definir o que constitui um resultado distinto. O princípio multiplicativo aplica-se quando uma escolha pode ser decomposta em etapas e cada escolha anterior admite a mesma quantidade de possibilidades na etapa seguinte. Se essa quantidade variar, é necessário separar os casos e somar os totais correspondentes. O princípio aditivo, por sua vez, conta alternativas que não se sobrepõem. A distinção entre realizar duas etapas juntas e escolher uma entre alternativas evita confundir as duas operações."
+      ],
+      "worked": [
+        "Um restaurante oferece quatro entradas e três pratos principais. Escolher uma entrada e um prato produz 4·3=12 refeições possíveis. Se houver também duas sobremesas opcionais, incluindo a possibilidade de não escolher nenhuma, o total passa a 4·3·3=36. Se uma das entradas admitir somente dois pratos principais, enquanto as demais admitirem todos os três, teremos 2+3·3=11 combinações antes da sobremesa. O cálculo reflete as regras específicas de cada escolha. Listar alguns pares ajuda a conferir que cada refeição foi contada exatamente uma vez."
+      ]
+    },
+    "Permutações simples": {
+      "theory": [
+        "Uma permutação simples organiza todos os elementos distintos disponíveis em posições ordenadas. A primeira posição admite n opções, a segunda admite n−1 e assim sucessivamente até restar apenas um elemento. O produto dessas quantidades é n!. A condição de distinção é essencial: quando existem objetos indistinguíveis, algumas trocas não modificam o resultado e exigem outra técnica de contagem. Em uma fila linear, posições inicial e final são diferentes. Em disposições circulares, porém, rotações podem representar a mesma configuração, dependendo das regras do problema."
+      ],
+      "worked": [
+        "Quatro livros distintos podem ser ordenados em 4·3·2·1=24 maneiras. Se um livro específico precisar ocupar a primeira posição, restam 3!=6 ordens para os outros. Se dois livros específicos precisarem ficar juntos, trate-os temporariamente como um bloco. Existem três unidades para ordenar, com 3!=6 possibilidades, e duas ordens internas do bloco. Assim o total é 12. Para calcular as ordens em que esses livros não ficam juntos, subtraia 12 de 24, obtendo 12. A decomposição em casos complementares evita listar todas as configurações individualmente."
+      ]
+    },
+    "Combinações sem ordem": {
+      "theory": [
+        "Uma combinação corresponde a um subconjunto de tamanho k selecionado de um conjunto de n elementos distintos. O resultado é definido pelos integrantes escolhidos, não pela sequência em que foram selecionados. Para obter a fórmula, podemos começar contando seleções ordenadas e dividir por k!, que é o número de ordens internas de cada subconjunto. A condição 0≤k≤n garante que a seleção seja possível sem repetição. Escolher zero elementos produz um único subconjunto, o conjunto vazio; escolher todos os elementos também produz uma única possibilidade."
+      ],
+      "worked": [
+        "Entre cinco pessoas, há 5·4=20 escolhas ordenadas de duas pessoas. Como cada dupla aparece duas vezes, existem 20/2=10 duplas distintas. Para escolher três entre as mesmas cinco, usamos C(5,3)=5·4·3/(3·2·1)=10. Essa igualdade pode ser compreendida pelo complemento: escolher três pessoas determina exatamente as duas que ficam de fora. Se uma dupla precisar incluir uma pessoa específica, basta escolher sua companheira entre as quatro restantes. Portanto há quatro duplas admissíveis. A exigência de inclusão modifica o conjunto de escolhas e não apenas a ordem."
+      ]
+    },
+    "Arranjos e ordem": {
+      "theory": [
+        "Em arranjos simples, selecionamos parte de um conjunto de elementos distintos para preencher posições diferentes. A ordem é relevante porque trocar os elementos entre posições produz outro resultado. Sem reposição, a quantidade de opções diminui a cada escolha. Assim, para k posições entre n elementos, o produto é n(n−1)…(n−k+1), equivalente a n!/(n−k)!. Quando k=n, o arranjo coincide com uma permutação simples. Se o problema permitir repetição, o número de opções não diminui necessariamente e a fórmula do arranjo simples deixa de representar a situação. Antes de calcular, identifique quais posições têm significados diferentes e quais escolhas já foram utilizadas."
+      ],
+      "worked": [
+        "Em uma competição com cinco participantes, o primeiro lugar admite cinco opções e o segundo admite quatro. Existem 5·4=20 resultados ordenados. A dupla formada por Ana e Bruno pode aparecer como Ana em primeiro ou Bruno em primeiro; por isso não devemos dividir por dois. Se também houver terceiro lugar, teremos 5·4·3=60 resultados. Se uma pessoa específica precisar ocupar o primeiro lugar, restarão quatro possibilidades para o segundo e três para o terceiro, totalizando 12. Em uma senha de duas letras entre cinco símbolos, se houver repetição permitida, o total será 5²=25, e não 20. A reposição altera o conjunto de configurações válidas."
+      ]
+    },
+    "Combinações simples": {
+      "theory": [
+        "A expressão C(n,k) conta grupos não ordenados formados por k elementos distintos entre n disponíveis. Uma maneira de derivá-la é contar todas as listas ordenadas de k elementos, obtendo n!/(n−k)!, e dividir por k!, pois cada grupo possui exatamente esse número de ordenações. A simetria C(n,k)=C(n,n−k) resulta da correspondência entre um grupo escolhido e seu complemento. Em aplicações com pessoas, objetos ou questões, certifique-se de que cada item só pode aparecer uma vez e de que não existem cargos diferentes dentro do grupo. Caso existam papéis específicos, algumas permutações internas passam a distinguir resultados."
+      ],
+      "worked": [
+        "Para escolher duas pessoas entre cinco, calcule C(5,2)=5·4/(2·1)=10. Se duas pessoas específicas não puderem participar juntas, retire exatamente uma dupla do total, obtendo nove. Para selecionar quatro questões entre sete, temos C(7,4)=7·6·5/(3·2·1)=35, usando a simetria para contar as três questões excluídas. Se uma questão for obrigatória, restam três escolhas entre seis, ou C(6,3)=20. Se, em vez disso, cada questão selecionada precisar ocupar uma posição diferente em uma lista, a ordem pode passar a importar. A leitura das condições deve preceder a aplicação da fórmula, evitando contar grupos inválidos ou repetir grupos equivalentes."
+      ]
+    },
+    "Princípio fundamental da contagem": {
+      "theory": [
+        "O princípio fundamental da contagem organiza um procedimento em etapas sucessivas. Se cada possibilidade da primeira etapa admite exatamente n opções na segunda, o número de caminhos completos é o produto das duas quantidades. A regra não exige independência probabilística; trata da quantidade de opções disponíveis após cada escolha. Em processos com restrições, a quantidade pode diminuir ou variar conforme o caminho escolhido. Nesse caso, calcule os produtos dentro de cada categoria de caminhos e depois some os resultados, garantindo que as categorias sejam mutuamente exclusivas."
+      ],
+      "worked": [
+        "Uma senha de dois dígitos de zero a nove, com repetição permitida, tem dez opções em cada posição e total de 100 códigos, incluindo 00 e 07. Se a repetição for proibida, o total cai para 10·9=90. Se o problema solicitar números de dois algarismos, em vez de códigos, a primeira posição não pode ser zero. Com repetição permitida, são 9·10=90 números; sem repetição, são 9·9=81. Embora duas situações possam produzir o mesmo total, seus conjuntos de resultados não são necessariamente iguais. Identifique se zeros iniciais são permitidos e se escolhas anteriores podem ser reutilizadas."
+      ]
+    },
+    "Diagrama de árvore": {
+      "theory": [
+        "Um diagrama de árvore representa uma sequência de escolhas por níveis. Cada ramo corresponde a uma alternativa disponível naquele momento, e cada caminho completo da origem até uma folha representa um resultado. A ferramenta permite visualizar casos em que o número de opções depende das escolhas anteriores. Para uma contagem correta, todas as alternativas válidas devem aparecer e cada resultado deve corresponder a somente um caminho. Quando o experimento possui muitas etapas, o princípio multiplicativo pode substituir o desenho completo, mas a árvore continua útil para planejar a decomposição do problema. A ordem dos níveis deve refletir a ordem das escolhas descritas."
+      ],
+      "worked": [
+        "Ao lançar uma moeda e um dado, o primeiro nível possui cara e coroa. De cada ramo saem seis resultados do dado, totalizando 2·6=12 pares ordenados. Se estivermos interessados apenas em cara seguida de um número par, existem três folhas favoráveis: (cara,2), (cara,4) e (cara,6). Em outra árvore, escolhemos uma letra entre A e B e depois um algarismo. Após A, são permitidos 1, 2 e 3; após B, somente 1 e 2. O total é 3+2=5 códigos. Multiplicar dois por três contaria indevidamente B3. Uma árvore evidencia essa diferença sem depender de tentativa e erro."
+      ]
+    },
+    "Fatorial": {
+      "theory": [
+        "O fatorial de um inteiro não negativo representa o produto dos inteiros positivos até aquele número. Ele aparece naturalmente ao contar ordenações sem repetição, porque cada escolha reduz em uma unidade o número de opções restantes. A relação n!=n·(n−1)! permite calcular ou simplificar expressões fatoriais de maneira eficiente. A definição 0!=1 é coerente com a existência de uma única ordenação vazia e mantém válidas as fórmulas combinatórias nos casos de fronteira. Neste conteúdo, o fatorial é utilizado para índices inteiros não negativos. Em razões de fatoriais, o cancelamento de fatores comuns evita calcular números muito grandes desnecessariamente."
+      ],
+      "worked": [
+        "Para calcular 4!, multiplique 4·3·2·1=24. O valor de 5! é 5·4!=120. Na expressão 8!/6!, escreva 8!=8·7·6! e simplifique, chegando a 56. Para 6!/(4!·2!), cancele 4! e obtenha 6·5/2=15. Esse resultado também representa o número de duplas escolhidas entre seis elementos. Uma fila de quatro pessoas distintas admite 24 ordenações, enquanto uma fila vazia possui exatamente uma configuração possível, sem pessoas. Não confunda 4! com 4² ou com 4·3: o símbolo exige o produto de todos os inteiros positivos até quatro."
+      ]
+    },
+    "Permutação simples": {
+      "theory": [
+        "Uma permutação de elementos distintos pode ser interpretada como uma atribuição bijetiva entre objetos e posições. Todos os objetos aparecem exatamente uma vez e cada posição recebe um único objeto. Quando uma pessoa muda de lugar em uma fila, a configuração muda mesmo que o conjunto de pessoas permaneça o mesmo. Para organizar a contagem sob restrições, identifique posições fixas, blocos de elementos que devem permanecer juntos e possíveis exclusões. O total sem restrições serve como referência para verificar se uma contagem condicionada não excede o número inicial."
+      ],
+      "worked": [
+        "Três pessoas A, B e C podem formar as filas ABC, ACB, BAC, BCA, CAB e CBA. O total é 3!=6. Se A ocupar obrigatoriamente a posição central, restam BAC e CAB, totalizando duas filas. Se A e B precisarem ficar juntos em uma fila de três pessoas, trate os dois como bloco: existem duas posições relativas do bloco e de C, e duas ordens internas, produzindo quatro filas. A permutação considera a posição de todos os participantes; escolher somente dois para uma equipe sem cargos seria um problema diferente."
+      ]
+    },
+    "Permutação com repetição": {
+      "theory": [
+        "Quando uma lista contém elementos indistinguíveis, o fatorial do total de posições superestima a quantidade de configurações distintas. Se inicialmente rotularmos as cópias de cada elemento, obteremos n! ordens. Entretanto, trocar entre si as cópias de um mesmo tipo não altera a sequência observável. Para cada multiplicidade m, existem m! trocas internas equivalentes. Dividimos, portanto, n! pelo produto dos fatoriais das multiplicidades. Essa regra se aplica a anagramas com letras repetidas, mas também a outras sequências nas quais objetos de um mesmo tipo são considerados indistinguíveis. A soma das multiplicidades deve coincidir com a quantidade total de posições."
+      ],
+      "worked": [
+        "A palavra ANA possui três letras, com duas ocorrências de A. O número de anagramas distintos é 3!/2!=3: AAN, ANA e NAA. Para BANANA, existem seis posições, três letras A, duas letras N e uma B. O total é 6!/(3!·2!·1!)=60. Se a palavra precisar começar com B, restam cinco posições para três A e dois N, produzindo 5!/(3!·2!)=10 sequências. Não multiplique por três apenas porque existem três cópias de A: elas não são distinguíveis. Se os objetos repetidos possuírem rótulos individuais relevantes para o problema, a divisão por multiplicidades não será adequada."
+      ]
+    },
+    "Arranjos simples": {
+      "theory": [
+        "O arranjo simples é utilizado para selecionar e ordenar p objetos distintos entre n disponíveis, sem reutilização. A expressão A(n,p)=n!/(n−p)! reúne o produto das opções disponíveis em cada posição. Uma interpretação comum é a de pódios, porque as posições possuem classificações diferentes. O primeiro colocado não pode reaparecer em segundo lugar. Quando existem restrições sobre quem pode ocupar uma posição, é necessário ajustar as quantidades de opções em cada etapa ou dividir a contagem em casos separados. A fórmula geral somente vale quando todos os elementos disponíveis são elegíveis e nenhuma restrição adicional modifica os caminhos de escolha."
+      ],
+      "worked": [
+        "Entre quatro atletas, um pódio com primeiro, segundo e terceiro lugares admite 4·3·2=24 resultados. Se uma atleta específica precisar ocupar o primeiro lugar, restam três opções para o segundo e duas para o terceiro, totalizando seis pódios. Se essa atleta não puder participar do pódio, os três atletas restantes podem ser ordenados de 3!=6 maneiras. Para contar os pódios em que ela participa em qualquer posição, subtraia seis de 24, obtendo 18. Outra forma é escolher uma das três posições para ela e ordenar dois dos demais três atletas: 3·3·2=18. As duas estratégias produzem o mesmo resultado e verificam a coerência da contagem."
+      ]
+    },
+    "Distinguindo arranjo e combinação": {
+      "theory": [
+        "A decisão entre arranjo e combinação depende do critério usado para distinguir resultados. Se duas seleções com os mesmos integrantes são consideradas diferentes quando trocamos suas posições, a ordem importa. Caso contrário, a seleção representa um conjunto e deve ser contada como combinação. Em problemas sem reposição, a relação A(n,k)=C(n,k)·k! explica a diferença entre as duas contagens. A permutação constitui um caso particular em que todos os elementos são usados e a ordem importa. Quando há reposição, outras regras podem ser necessárias; não aplique automaticamente uma fórmula apenas porque o enunciado utiliza a palavra escolha."
+      ],
+      "worked": [
+        "Selecionar três alunos entre seis para uma equipe sem cargos produz C(6,3)=20 equipes. Se a mesma seleção atribuir funções de coordenador, secretário e representante, as três posições são distintas e existem A(6,3)=6·5·4=120 resultados. Cada equipe inicial gera 3!=6 distribuições de funções, confirmando 20·6=120. Se apenas o coordenador for distinto e os outros dois integrantes tiverem papéis equivalentes, existem seis escolhas para coordenador e C(5,2)=10 escolhas para os demais, totalizando 60 configurações. Identifique exatamente quais posições são distinguíveis, em vez de presumir que todas são equivalentes ou todas diferentes."
+      ]
+    },
+    "Contagem com restrições": {
+      "theory": [
+        "Uma restrição modifica o conjunto de escolhas possíveis. Quando um elemento não pode ocupar determinada posição, comece por essa posição ou separe os casos em que a restrição afeta outras etapas. O princípio aditivo exige que os casos sejam disjuntos, para impedir contagem repetida. Em alguns problemas, é mais simples contar todas as configurações e subtrair as proibidas. Para números escritos no sistema decimal, a primeira posição de um número de dois ou mais algarismos não pode ser zero. Códigos e senhas, por outro lado, podem permitir zeros iniciais, se o enunciado autorizar. As regras de repetição também precisam ser analisadas."
+      ],
+      "worked": [
+        "Para formar números de dois algarismos sem repetição, a dezena possui nove escolhas, de um a nove. A unidade possui nove escolhas, incluindo zero e excluindo o algarismo já utilizado. Existem 9·9=81 números. Se desejarmos somente números pares, separe os casos: unidade zero, com nove dezenas possíveis, ou unidade 2,4,6,8, com quatro escolhas e oito dezenas diferentes. O total é 9+4·8=41. Não use cinco opções para a unidade e nove para a dezena em todos os casos, pois quando a unidade não é zero ela também precisa ser excluída da dezena. Essa decomposição conserva as restrições corretamente."
+      ]
+    },
+    "Anagramas e aplicações": {
+      "theory": [
+        "Anagramas correspondem às ordenações das letras de uma palavra, independentemente de a sequência produzida ter significado linguístico. Se todas as letras são distintas, o número de anagramas é o fatorial da quantidade de letras. Se existem repetições, é necessário dividir pelos fatoriais das respectivas multiplicidades. Restrições como começar com vogal, terminar com determinada letra ou manter duas letras juntas modificam a contagem. Fixar a primeira ou a última posição reduz o conjunto de letras disponíveis. Quando várias vogais diferentes podem ocupar uma posição, organize casos disjuntos por letra escolhida e calcule as permutações restantes em cada caso."
+      ],
+      "worked": [
+        "A palavra OVO possui três letras, com duas ocorrências de O. Existem 3!/2!=3 anagramas distintos: OOV, OVO e VOO. Se o anagrama deve começar com O, restam O e V, que podem ser organizados de duas maneiras. Se deve começar com V, restam dois O indistinguíveis e existe uma única sequência. Em CASA, há quatro letras, com duas ocorrências de A, portanto 4!/2!=12 anagramas. Os que começam com A correspondem a permutações das letras C, S e A, totalizando seis. Se o enunciado pedir palavras com significado, a contagem matemática de todos os anagramas não será suficiente; será necessário considerar quais sequências pertencem ao vocabulário solicitado."
+      ]
     }
   },
   "Probabilidade": {
