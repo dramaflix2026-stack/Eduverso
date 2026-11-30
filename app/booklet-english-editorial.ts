@@ -4,10 +4,13 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
   "Fundamentos do Inglês": {
     "Alfabeto e soletração": {
       "theory": [
-        "O alfabeto inglês tem 26 letras, cujos nomes não correspondem necessariamente aos sons que representam nas palavras. Soletrar é dizer os nomes das letras em sequência; é útil para confirmar nomes, endereços e códigos."
+        "O alfabeto inglês tem 26 letras, cujos nomes não correspondem necessariamente aos sons que representam nas palavras. Soletrar é dizer os nomes das letras em sequência; é útil para confirmar nomes, endereços e códigos.",
+        "Os nomes das letras são usados quando a informação precisa ser reproduzida com exatidão. Algumas letras têm nomes próximos para o ouvido de um falante de português: B, D, P, T e V terminam com uma vogal semelhante, mas começam com consoantes distintas. A letra G tem o nome usual /dʒiː/, enquanto J tem /dʒeɪ/. A letra Y tem nome /waɪ/. A letra Z é chamada zed em muitas variedades britânicas e zee em muitas variedades estadunidenses.",
+        "Para confirmar informações, aprenda as expressões Could you spell that, please? (Poderia soletrar, por favor?) e Is that B or D? (É B ou D?). Em endereços eletrônicos, at representa o sinal de arroba e dot representa um ponto. Quando houver repetição, é possível ouvir double, como double L, embora dizer cada letra separadamente também seja correto. A soletração não determina automaticamente o modo como o nome é pronunciado."
       ],
       "worked": [
-        "How do you spell your name? — A-N-A. As letras A e E têm nomes diferentes: /eɪ/ e /iː/."
+        "How do you spell your name? — A-N-A. As letras A e E têm nomes diferentes: /eɪ/ e /iː/.",
+        "Em uma inscrição fictícia, a atendente pergunta What's your last name? (Qual é seu sobrenome?). A resposta é Miller. Para evitar erro, ela pede Could you spell that? O interlocutor responde M-I-L-L-E-R. A atendente confirma Is that double L? (São dois L?). Ele responde Yes, that's right. A atividade pode ser feita em dupla: cada participante dita um nome inventado e o outro registra e confirma letras semelhantes. Depois compare a escrita com o original. O objetivo é transmitir dados com clareza, e não adivinhar a ortografia pela pronúncia."
       ],
       "warnings": [
         "Não confunda nome da letra com sua pronúncia dentro de uma palavra."
@@ -18,10 +21,13 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Cumprimentos": {
       "theory": [
-        "Cumprimentos variam conforme horário, formalidade e contexto. Hello e hi são saudações comuns; good morning, good afternoon e good evening situam a interação no período do dia."
+        "Cumprimentos variam conforme horário, formalidade e contexto. Hello e hi são saudações comuns; good morning, good afternoon e good evening situam a interação no período do dia.",
+        "Uma saudação pode iniciar uma conversa sem necessariamente solicitar informação detalhada sobre a vida do interlocutor. How are you? (Como você está?) frequentemente funciona como fórmula social; uma resposta breve, como I'm good, thanks. And you?, é adequada em muitas situações. How's it going? é mais informal, enquanto Good morning seguido de um tratamento pode ser usado em interações profissionais.",
+        "Cumprimentos e despedidas desempenham funções diferentes. See you later indica expectativa de reencontro; Take care expressa uma despedida cordial; Have a nice day deseja um bom dia. Good evening costuma ser utilizado ao encontrar alguém à noite, enquanto Good night geralmente encerra uma interação. Os horários exatos de transição entre morning, afternoon e evening dependem do contexto e dos hábitos dos falantes."
       ],
       "worked": [
-        "Good morning, Ms. Lee. — Good morning! How are you? — I'm fine, thanks."
+        "Good morning, Ms. Lee. — Good morning! How are you? — I'm fine, thanks.",
+        "Compare dois diálogos originais. No primeiro, um estudante chega a uma aula pela manhã: Good morning, Mr. Clark. — Good morning! How are you today? — I'm well, thank you. No segundo, dois amigos se encontram: Hey! How's it going? — Pretty good. How about you? — Great! Ambos cumprem a função de iniciar uma conversa, mas diferem em registro. Ao final da aula, o estudante pode dizer See you tomorrow; os amigos podem usar See you later. Pratique substituir a saudação inicial conforme o interlocutor e a situação, mantendo uma resposta natural e uma despedida adequada."
       ],
       "warnings": [
         "Good night costuma ser despedida noturna, não saudação ao chegar."
@@ -32,10 +38,13 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Apresentações": {
       "theory": [
-        "Apresentações pessoais usam estruturas como My name is, I'm e Nice to meet you. Para apresentar outra pessoa, This is introduz seu nome; perguntas podem solicitar origem ou ocupação."
+        "Apresentações pessoais usam estruturas como My name is, I'm e Nice to meet you. Para apresentar outra pessoa, This is introduz seu nome; perguntas podem solicitar origem ou ocupação.",
+        "Uma apresentação pessoal pode fornecer nome, origem, residência, atividade e interesses. As estruturas variam conforme a informação: I'm from Brazil indica origem, I live in Recife indica residência, e I work as a technician indica função profissional. Em inglês, o verbo to be introduz identidade e idade, enquanto verbos como live e work descrevem situações ou atividades. Uma apresentação breve não precisa incluir todos esses elementos.",
+        "Em conversas, perguntas ajudam a estabelecer continuidade: What's your name?, Where are you from? e What do you do? solicitam nome, origem e ocupação, respectivamente. Where do you live? não é equivalente a Where are you from?, pois a pessoa pode morar em um lugar diferente daquele de onde veio. Ao apresentar terceiros, This is costuma introduzir a pessoa, seguida de informação relevante para o contexto."
       ],
       "worked": [
-        "Hi, I'm Ana. I'm from Brazil. This is my friend Leo. — Nice to meet you both."
+        "Hi, I'm Ana. I'm from Brazil. This is my friend Leo. — Nice to meet you both.",
+        "Exemplo em uma atividade escolar: Hi, my name is Maya. I'm from Brazil, but I live in Portugal. I'm a student, and I enjoy reading. A colega responde Nice to meet you, Maya. I'm Oliver. Where do you study? Maya pode responder I study at a language school. A tradução das ideias principais é: sou do Brasil, moro em Portugal, sou estudante e gosto de ler. Observe que I'm a student exige artigo porque student é um substantivo contável singular nesse uso. Agora produza uma apresentação com três informações e formule uma pergunta que permita ao interlocutor responder sem repetir o que já foi dito."
       ],
       "warnings": [
         "Não traduza literalmente 'tenho 20 anos' com have: use I'm twenty years old."
@@ -46,10 +55,13 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Pronomes pessoais": {
       "theory": [
-        "Pronomes sujeitos I, you, he, she, it, we e they ocupam a posição do sujeito. Pronomes objetos me, you, him, her, it, us e them aparecem em funções de objeto."
+        "Pronomes sujeitos I, you, he, she, it, we e they ocupam a posição do sujeito. Pronomes objetos me, you, him, her, it, us e them aparecem em funções de objeto.",
+        "Pronomes sujeitos indicam quem ou o que realiza uma ação ou apresenta uma característica. O pronome I é sempre escrito com letra maiúscula. You pode referir-se a uma ou mais pessoas, e they costuma indicar plural, mas também possui usos no singular. It pode retomar objetos, animais em determinados contextos ou situações, além de atuar como sujeito gramatical em construções de clima e horário.",
+        "Pronomes objetos aparecem após muitos verbos e preposições: They helped me (Eles me ajudaram); I spoke to her (Conversei com ela). Não confunda essas formas com determinantes possessivos, como my, your e their, que acompanham substantivos. O referente de um pronome deve permanecer claro, especialmente quando existem várias pessoas mencionadas na mesma passagem."
       ],
       "worked": [
-        "She knows him. They invited us. It is raining usa um sujeito gramatical sem referente pessoal específico."
+        "She knows him. They invited us. It is raining usa um sujeito gramatical sem referente pessoal específico.",
+        "Considere o texto: Julia and Mark have a new project. They invited Anna to join them. She accepted, and Mark sent her the instructions. They substitui Julia and Mark; them retoma o mesmo grupo na posição de objeto; she e her referem-se a Anna, respectivamente como sujeito e objeto. A tradução é que Júlia e Mark têm um projeto, convidaram Anna, ela aceitou e Mark lhe enviou as instruções. Para verificar a compreensão, reescreva The teacher called the students como She called them, supondo que a professora já tenha sido identificada. A substituição preserva o significado quando o referente permanece recuperável."
       ],
       "warnings": [
         "Não troque she por her na posição de sujeito em uma frase declarativa comum."
@@ -60,10 +72,13 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Verbo to be": {
       "theory": [
-        "No presente, to be tem formas am, is e are. Expressa identidade, estado, localização e outras propriedades. Negação acrescenta not; perguntas diretas invertem verbo e sujeito."
+        "No presente, to be tem formas am, is e are. Expressa identidade, estado, localização e outras propriedades. Negação acrescenta not; perguntas diretas invertem verbo e sujeito.",
+        "As formas do presente são I am, he/she/it is e you/we/they are. As contrações I'm, he's, she's, it's, we're e they're são frequentes em fala e escrita informal. A negação pode aparecer como isn't ou aren't; com I, a forma usual é I'm not. O verbo pode ligar o sujeito a um substantivo, adjetivo ou expressão de localização, como She is a doctor, She is busy e She is at work.",
+        "Para perguntar, coloque am, is ou are antes do sujeito: Are you ready? Respostas breves repetem o verbo correspondente: Yes, I am ou No, I'm not. Quando uma palavra interrogativa solicita uma informação, ela normalmente precede essa estrutura: Where are they? O verbo to be também pode atuar como auxiliar em construções como She is studying, mas nesse caso participa da formação de outro tempo verbal."
       ],
       "worked": [
-        "I am tired. She is not at home. Are they ready? — Yes, they are."
+        "I am tired. She is not at home. Are they ready? — Yes, they are.",
+        "Analise um diálogo na recepção de uma escola: Are you a new student? — Yes, I am. My name is Alex. — Is your classroom on the second floor? — No, it isn't. It's on the first floor. A primeira pergunta identifica a condição do interlocutor; a segunda solicita confirmação de localização. A resposta negativa utiliza isn't, e a frase seguinte corrige a informação. Transforme The students are in the library em They aren't in the library e Are they in the library? Observe que não foi necessário acrescentar do ou does. A concordância permanece entre o sujeito plural e are, mesmo após a inversão."
       ],
       "warnings": [
         "Não use do para perguntas simples com to be como verbo principal: Is she ready?, não Does she be ready?"
@@ -74,10 +89,13 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Artigos a e an": {
       "theory": [
-        "A e an introduzem substantivos contáveis singulares não específicos. A precede som consonantal; an precede som vocálico, independentemente da letra inicial."
+        "A e an introduzem substantivos contáveis singulares não específicos. A precede som consonantal; an precede som vocálico, independentemente da letra inicial.",
+        "O artigo indefinido introduz um membro de uma categoria quando o referente ainda não é especificamente identificado. Em profissões e classificações, costuma aparecer antes de um substantivo singular contável: She's a teacher; He's an engineer. Também pode acompanhar um adjetivo antes do substantivo: a useful tool, an interesting book. Nesse caso, o som inicial da palavra imediatamente seguinte determina qual forma utilizar.",
+        "A escolha depende da pronúncia, não da grafia. An MRI scan começa pelo som vocálico do nome da letra M, enquanto a USB cable começa pelo som consonantal /j/ do nome da letra U. Substantivos incontáveis em sentido geral não recebem diretamente a ou an: water, information e furniture são exemplos. Para individualizar uma quantidade, pode-se usar a glass of water ou a piece of information."
       ],
       "worked": [
-        "A university começa com /j/; an hour começa com som vocálico porque o h não é pronunciado."
+        "A university começa com /j/; an hour começa com som vocálico porque o h não é pronunciado.",
+        "Leia: I bought a notebook and an umbrella. The notebook is blue, and the umbrella is black. A primeira frase introduz dois objetos ainda não identificados; a segunda utiliza the porque ambos já foram mencionados. Em a notebook, o som inicial é consonantal; em an umbrella, vocálico. Complete agora a sequência: an old computer, a new computer, an hour, a one-day trip. A palavra one começa com som consonantal /w/, mesmo sendo escrita com a letra O. Traduza as expressões e explique a escolha dos artigos. O exercício verifica simultaneamente a função do artigo e sua relação com a pronúncia."
       ],
       "warnings": [
         "Não use a ou an diretamente com plurais ou substantivos incontáveis em sentido geral."
@@ -88,10 +106,13 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Números": {
       "theory": [
-        "Cardinais expressam quantidade; ordinais indicam ordem. Em números compostos de 21 a 99, a escrita usual usa hífen quando há dezenas e unidades."
+        "Cardinais expressam quantidade; ordinais indicam ordem. Em números compostos de 21 a 99, a escrita usual usa hífen quando há dezenas e unidades.",
+        "Números cardinais aparecem em preços, quantidades, telefones e medidas. A estrutura dos números de treze a dezenove não deve ser confundida com as dezenas: fourteen e forty, fifteen e fifty, eighteen e eighty. Hundred e thousand permanecem normalmente sem plural quando precedidos de quantidade determinada, como three hundred. Expressões vagas como hundreds of people utilizam plural e of.",
+        "Ordinais indicam posição ou sequência. First, second e third possuem formas particulares; fifth, ninth e twelfth também apresentam alterações de grafia. Em datas, é frequente ouvir números ordinais, como the twenty-first of June, embora a escrita possa utilizar June 21. Em números decimais, point separa a parte inteira da decimal, e os algarismos posteriores costumam ser pronunciados individualmente, como three point five."
       ],
       "worked": [
-        "Thirty-five = 35; fifteenth = 15º; two hundred = 200."
+        "Thirty-five = 35; fifteenth = 15º; two hundred = 200.",
+        "Uma pessoa informa um endereço fictício: The appointment is on the twenty-third of April, at number forty-five, Green Street. O dia é 23 de abril e o número do imóvel é 45. A recepcionista confirma: Did you say forty-five or fifty-four? A resposta é Forty-five. Em outra situação, um produto custa eighteen dollars and fifty cents, isto é, 18 dólares e 50 centavos. Não interprete eighteen como eighty. Pratique registrar números ditados e depois repeti-los em voz alta. Escreva 117 como one hundred and seventeen, forma comum em inglês britânico; one hundred seventeen também é usual em inglês estadunidense. Identifique qual número indica quantidade e qual indica posição."
       ],
       "warnings": [
         "Thirteen e thirty não significam o mesmo; a acentuação pode ajudar na escuta."
@@ -102,10 +123,13 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Cores": {
       "theory": [
-        "Adjetivos de cor normalmente precedem o substantivo ou aparecem após to be. Em inglês, adjetivos não flexionam em gênero ou número."
+        "Adjetivos de cor normalmente precedem o substantivo ou aparecem após to be. Em inglês, adjetivos não flexionam em gênero ou número.",
+        "Adjetivos de cor descrevem propriedades visuais sem receber marcas de gênero ou plural. Antes de um substantivo, podem combinar-se com outros adjetivos, como a small black bag. Depois de verbos de ligação, funcionam como complemento: The bag looks black. Modificadores como light, dark, pale e bright acrescentam informações sobre tonalidade ou intensidade, embora percepções e convenções de cor possam variar.",
+        "Quando a cor é utilizada como substantivo para identificar uma opção, a construção pode mudar: I prefer the blue one significa prefiro o azul ou a opção azul, conforme o contexto. One retoma um substantivo contável singular já conhecido; ones pode retomar plurais. Em descrições de objetos, this e these também precisam concordar em número com o substantivo, embora o adjetivo permaneça invariável."
       ],
       "worked": [
-        "A blue shirt; two blue shirts; the shirts are blue. Light green significa verde-claro."
+        "A blue shirt; two blue shirts; the shirts are blue. Light green significa verde-claro.",
+        "Em uma loja fictícia, a cliente pergunta Do you have this shirt in dark green? (Você tem esta camisa em verde-escuro?). O vendedor responde Yes, we have a dark green shirt and two light blue shirts. Ela diz I'd like the green one, please. Observe que green retoma a opção singular por meio de one, enquanto blue permanece invariável antes de shirts. Compare The red shoes are smaller than the black ones: os sapatos vermelhos são menores que os pretos. Produza uma descrição de dois objetos com cores diferentes e uma frase comparando as opções. Verifique se a marca de plural está nos substantivos e não nos adjetivos."
       ],
       "warnings": [
         "Não acrescente plural ao adjetivo: blue shirts, não blues shirts."
@@ -116,10 +140,13 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Perguntas básicas": {
       "theory": [
-        "Question words como what, where, when, who, why e how indicam a informação solicitada. A estrutura da pergunta depende do verbo e da função interrogada."
+        "Question words como what, where, when, who, why e how indicam a informação solicitada. A estrutura da pergunta depende do verbo e da função interrogada.",
+        "What solicita identificação ou informação; where solicita lugar; when solicita tempo; who identifica pessoas; why solicita razão; how pergunta modo, condição ou medida quando combinado com outras palavras. How much pode perguntar preço ou quantidade incontável, enquanto how many acompanha substantivos contáveis plurais. Which costuma indicar escolha entre possibilidades identificáveis, e whose pergunta sobre posse.",
+        "Com verbos lexicais no presente simples, muitas perguntas utilizam do ou does antes do sujeito: What does she study? Com to be, ocorre inversão entre verbo e sujeito: Where is she? Com auxiliares modais, o próprio modal ocupa essa posição: What can you do? Quando a palavra interrogativa exerce a função de sujeito, não se introduz necessariamente do: Who lives here? A estrutura depende do elemento que está sendo perguntado."
       ],
       "worked": [
-        "Where do you live? — In São Paulo. Who called? — Anna. Na segunda pergunta, who é sujeito."
+        "Where do you live? — In São Paulo. Who called? — Anna. Na segunda pergunta, who é sujeito.",
+        "Considere a afirmação Emma studies English at the library every Tuesday. Para perguntar o objeto, use What does Emma study? — English. Para perguntar o local, Where does Emma study? — At the library. Para perguntar o dia, When does Emma study? — Every Tuesday. Para perguntar o sujeito, Who studies English at the library? — Emma. Compare as formas studies e study: quando does aparece, o verbo lexical retorna à forma base. A palavra who, quando ocupa o sujeito da pergunta, permite manter studies nessa estrutura. Esse conjunto de transformações mostra como diferentes perguntas podem ser construídas a partir das mesmas informações sem aplicar uma regra mecânica de inversão."
       ],
       "warnings": [
         "Não aplique do a toda pergunta indiscriminadamente: Where are you? usa to be."
@@ -130,10 +157,13 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Ordem básica da frase": {
       "theory": [
-        "A ordem declarativa comum é sujeito + verbo + objeto ou complemento. Adjetivos atributivos antecedem o substantivo; advérbios têm posições que variam com sua função."
+        "A ordem declarativa comum é sujeito + verbo + objeto ou complemento. Adjetivos atributivos antecedem o substantivo; advérbios têm posições que variam com sua função.",
+        "A ordem sujeito, verbo e objeto é um padrão importante em declarações com verbos transitivos. Alguns verbos não exigem objeto, como sleep, e outros podem ser seguidos por complementos que descrevem o sujeito, como be e seem. Expressões de tempo, lugar e modo podem ocupar posições diferentes conforme a construção e a ênfase desejada. Por isso, a ordem básica é um ponto de partida, não uma regra que determina todos os enunciados.",
+        "Adjetivos atributivos normalmente precedem o substantivo: an old house. Advérbios de frequência como usually e often aparecem frequentemente antes de verbos lexicais e depois de be. Em perguntas com auxiliares, o auxiliar pode preceder o sujeito. Em negativas com do, a sequência usual é sujeito, auxiliar negativo e verbo base. Identificar essas funções ajuda a evitar transferências literais da sintaxe do português."
       ],
       "worked": [
-        "She reads books every day. He is always late. O advérbio de frequência geralmente antecede verbo lexical e segue to be."
+        "She reads books every day. He is always late. O advérbio de frequência geralmente antecede verbo lexical e segue to be.",
+        "Observe a frase The young students usually read books in the library after class. The young students é o sujeito; usually expressa frequência; read é o verbo; books é o objeto; in the library indica lugar; after class indica tempo. A tradução é que os estudantes jovens geralmente leem livros na biblioteca depois da aula. A forma interrogativa é Do the young students usually read books in the library after class? A negativa pode ser The young students don't usually read books there after class. A palavra there retoma o local. Compare ainda She is usually at home, em que usually aparece depois de is. Reordene os elementos de duas frases e explique a função de cada posição."
       ],
       "warnings": [
         "Não copie automaticamente a ordem flexível do português."
