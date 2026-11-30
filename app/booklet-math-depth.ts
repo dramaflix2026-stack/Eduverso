@@ -340,5 +340,313 @@ export const mathDepthSupplement: Record<string, Record<string, Pick<DeepChapter
         "Uma loja compra um produto por R$ 200 e estabelece preço com acréscimo de 40% sobre o custo: R$ 280. Em uma promoção, aplica desconto de 15% sobre o preço de venda, resultando em R$ 238. O ganho bruto por unidade, desconsiderados outros custos, é R$ 38, equivalente a 19% do custo. A margem sobre o preço final é 38/238≈15,97%. Essas duas taxas não são iguais, pois possuem denominadores diferentes. Se uma tarifa de 5% incidir sobre o preço final, a tarifa será R$ 11,90 e o recebimento líquido R$ 226,10. O resultado após o custo será R$ 26,10. Confira cada etapa e identifique a base utilizada."
       ]
     }
+  },
+"Álgebra": {
+    "Expressões algébricas": {
+      "theory": [
+        "Uma expressão pode modelar custo, comprimento ou quantidade sem especificar um único valor. Ao escrever C=12n+8, o coeficiente 12 representa um custo por unidade e o termo 8 representa uma parcela fixa. A letra n precisa respeitar o contexto: para uma contagem de produtos, somente inteiros não negativos fazem sentido. Expressões equivalentes não precisam ter a mesma aparência; a distributividade permite transformar a escrita mantendo o valor para cada entrada admissível."
+      ],
+      "worked": [
+        "Uma gráfica cobra R$ 8 de preparação e R$ 12 por exemplar. Para cinco exemplares, substitua n por 5 em 12n+8: multiplique 12 por 5, obtendo 60, depois some 8, chegando a R$ 68. Para dez exemplares o total é R$ 128, não R$ 136, pois a preparação não dobra. Compare com 4(3n+2), que produz exatamente a mesma expressão. A escrita 12(n+8), entretanto, multiplica indevidamente a parcela fixa."
+      ]
+    },
+    "Variáveis e constantes": {
+      "theory": [
+        "O papel de uma letra depende da situação. Em A=bh, a área varia quando a base ou altura muda; se a altura é mantida em 4 cm, ela funciona como parâmetro fixo e A=4b. Uma constante não é necessariamente um número escrito: π é uma constante, apesar de ser representada por uma letra. Uma incógnita é um valor que se pretende determinar em uma relação, enquanto uma variável pode representar diversos valores permitidos."
+      ],
+      "worked": [
+        "Um reservatório contém inicialmente 30 litros e recebe 6 litros por minuto. O modelo V=30+6t tem t como variável, 30 como volume inicial e 6 como taxa constante. Aos sete minutos, V=30+42=72 litros. Se o tanque comporta 90 litros, a expressão só descreve o enchimento até t=10, quando chega a 90. Assim, identificar constantes e variáveis também ajuda a perceber os limites do modelo e as unidades que precisam acompanhar os números."
+      ]
+    },
+    "Termos e coeficientes": {
+      "theory": [
+        "Em um polinômio, os termos são separados por adição ou subtração no nível principal da expressão; sinais internos a parênteses não fazem automaticamente parte dessa separação. O coeficiente inclui seu sinal: em −4x², ele é −4, e não 4. O termo x equivale a 1x, enquanto −x equivale a −1x. A parte literal inclui as letras e seus expoentes, o que permite distinguir termos que podem ser reunidos daqueles que devem permanecer separados."
+      ],
+      "worked": [
+        "Considere 6a²−3a+8. Há três termos, com coeficientes 6, −3 e 8; o último é constante. Para a=2, calcule 6·4−3·2+8=24−6+8=26. Se adicionarmos −2a²+5a−1, reunimos os termos de mesma parte literal e obtemos 4a²+2a+7. Substituindo a=2, o resultado é 27, igual à soma das duas expressões originais, 26+1. Essa conferência distingue manipulação simbólica de mera troca de números."
+      ]
+    },
+    "Termos semelhantes": {
+      "theory": [
+        "Termos semelhantes podem ser somados porque compartilham o mesmo fator literal. A igualdade 3x+5x=(3+5)x vale pela propriedade distributiva em sentido inverso. Em várias variáveis, 2ab e −7ba são semelhantes devido à comutatividade da multiplicação; já ab² e a²b não são. Ao reunir termos, mantenha a parte literal intacta e opere somente sobre os coeficientes, considerando os sinais. A redução torna mais fácil avaliar expressões e resolver equações posteriores."
+      ],
+      "worked": [
+        "Um terreno é dividido em três faixas com áreas 4x, 7x e 2x² metros quadrados. A área total é 11x+2x², não 13x². Para x=3, as parcelas são 12, 21 e 18, totalizando 51. A expressão reduzida dá 33+18=51. Se uma faixa de área x for removida, resta 10x+2x². Note que a simplificação não é uma aproximação: as expressões permanecem equivalentes para todo x admissível."
+      ]
+    },
+    "Propriedade distributiva": {
+      "theory": [
+        "A distributividade liga multiplicação e adição: a(b+c)=ab+ac e a(b−c)=ab−ac. O fator externo atua sobre todos os termos, inclusive quando há mais de duas parcelas. Quando o fator é negativo, cada produto deve respeitar a regra de sinais. Em sentido inverso, ab+ac=a(b+c) identifica um fator comum e prepara a fatoração. Esse princípio não permite distribuir automaticamente uma potência sobre uma soma: (a+b)² contém também o termo 2ab."
+      ],
+      "worked": [
+        "Uma compra tem três kits, cada um com uma peça de preço x e acessórios de R$ 4 e R$ 6. O custo é 3(x+4+6)=3x+12+18=3x+30. Para x=20, ambas as formas dão R$ 90. Em −2(3x−5), o resultado é −6x+10, pois o produto de dois negativos é positivo. Confira com x=2: a expressão original vale −2(6−5)=−2, e a expandida vale −12+10=−2."
+      ]
+    },
+    "Potências algébricas": {
+      "theory": [
+        "A potência indica multiplicação repetida da base inteira. Em (3x)², o expoente atua sobre 3 e x, produzindo 9x²; em 3x², apenas x está elevado ao quadrado. Ao multiplicar potências de mesma base, somam-se os expoentes; ao dividir, subtraem-se, desde que o divisor seja diferente de zero. A potência de uma potência multiplica os expoentes. O expoente zero produz 1 para bases não nulas, restrição que precisa ser mantida nas expressões simplificadas."
+      ],
+      "worked": [
+        "Simplifique (2a³)²·a: primeiro eleve 2 ao quadrado e multiplique 3 por 2, obtendo 4a⁶; depois some o expoente 1 de a, chegando a 4a⁷. Para a=2, isso vale 512. O cálculo original também dá (2·8)²·2=512. Já (a+2)² não é a²+4: ao multiplicar os dois fatores, surge 4a. Quando a=3, a expressão completa vale 25, enquanto a²+4 vale 13."
+      ]
+    },
+    "Equações do primeiro grau": {
+      "theory": [
+        "Uma equação estabelece igualdade entre duas expressões. Resolver significa identificar os valores da incógnita que tornam a igualdade verdadeira. Em uma equação linear ax+b=c, com a diferente de zero, operações iguais nos dois membros preservam as soluções. A ideia não é simplesmente trocar o sinal de um termo ao mudar de lado, mas realizar a operação inversa em ambos os membros. Se o coeficiente da incógnita for zero, pode haver uma identidade ou uma contradição, conforme as constantes."
+      ],
+      "worked": [
+        "Uma assinatura cobra R$ 24 fixos e R$ 8 por serviço. Uma fatura de R$ 80 corresponde à equação 24+8x=80. Subtraia 24 de ambos os lados, obtendo 8x=56, e divida ambos por 8: x=7. Verifique 24+8·7=80. Se a fatura fosse R$ 81, a solução algébrica seria 57/8, mas uma contagem de serviços inteiros não aceitaria esse valor. A interpretação exige conferir o domínio além de verificar a igualdade."
+      ]
+    },
+    "Equações com multiplicação": {
+      "theory": [
+        "Quando a incógnita é multiplicada por um fator conhecido não nulo, a divisão pelo mesmo fator nos dois membros isola a variável. Se o coeficiente for negativo, a divisão conserva a igualdade, diferentemente das desigualdades. É importante distinguir ax=b de x+a=b: a operação inversa é escolhida pela estrutura da expressão. Em equações com coeficiente fracionário, dividir por uma fração não nula equivale a multiplicar por seu inverso."
+      ],
+      "worked": [
+        "Três caixas idênticas pesam juntas 22,5 kg. Se x é a massa de cada caixa, 3x=22,5, então x=7,5 kg. Verifique multiplicando 7,5 por 3. Agora considere −4x=18: divida os dois lados por −4 e obtenha x=−4,5. Para (2/3)x=10, multiplique ambos os lados por 3/2, encontrando x=15. Não se pode dividir por zero; uma equação como 0x=10 não admite solução em números reais."
+      ]
+    },
+    "Equações com parênteses": {
+      "theory": [
+        "Parênteses agrupam operações e podem ser removidos por distributividade, desde que o fator externo multiplique todos os termos. Em algumas equações, dividir ambos os membros primeiro é mais econômico do que expandir. A escolha depende da estrutura, mas os dois métodos preservam a igualdade quando válidos. Se houver incógnitas dos dois lados, reúna os termos literais em um membro e as constantes no outro, mantendo atenção a sinais negativos."
+      ],
+      "worked": [
+        "Resolva 3(x−2)=2x+7. Distribua o 3: 3x−6=2x+7. Subtraia 2x dos dois lados e some 6, chegando a x=13. Verifique: 3(13−2)=33 e 2·13+7=33. Na equação 5(x+4)=35, é mais rápido dividir primeiro por 5, obtendo x+4=7 e x=3. Expandir 5x+20=35 também funciona. Compare as etapas e escolha o método com menos operações, sem omitir a verificação."
+      ]
+    },
+    "Equações com frações": {
+      "theory": [
+        "As frações podem ser eliminadas multiplicando todos os termos dos dois membros por um múltiplo comum não nulo dos denominadores. Se os denominadores são numéricos, o mínimo múltiplo comum costuma reduzir os cálculos. Quando uma incógnita aparece no denominador, determine antes os valores proibidos; multiplicar por uma expressão que pode zerar exige verificar a solução no domínio original. Somar frações requer denominador comum, e cancelar fatores não significa cancelar parcelas de uma soma."
+      ],
+      "worked": [
+        "Resolva x/3+x/4=7. Multiplique a igualdade inteira por 12: 4x+3x=84, logo 7x=84 e x=12. Verifique 12/3+12/4=4+3=7. Para (x−1)/5=3/2, multiplique por 10, obtendo 2(x−1)=15, então x=8,5. Já 6/(x−2)=3 exige x diferente de 2; a multiplicação conduz a 6=3(x−2) e x=4, que satisfaz a restrição."
+      ]
+    },
+    "Inequações": {
+      "theory": [
+        "Uma inequação compara expressões usando relações como maior ou menor. Sua solução geralmente é um conjunto de valores, não apenas um número. Somar ou subtrair a mesma quantidade nos dois membros preserva o sentido; multiplicar ou dividir por um número negativo inverte a desigualdade. Em problemas práticos, combine o intervalo encontrado com restrições de domínio, como quantidades inteiras. O símbolo de igualdade associado à desigualdade determina se o extremo pertence ou não ao conjunto solução."
+      ],
+      "worked": [
+        "Uma pessoa dispõe de R$ 100 e precisa reservar R$ 16 de transporte. Cada ingresso custa R$ 12. A condição 16+12n≤100 implica 12n≤84 e n≤7; como n é inteiro não negativo, pode comprar até sete ingressos. Em −3x>9, dividir por −3 dá x<−3. Teste x=−4: o produto vale 12, maior que 9; x=0 não serve. Essa substituição ajuda a identificar inversões esquecidas."
+      ]
+    },
+    "Sistemas lineares": {
+      "theory": [
+        "Um sistema linear reúne equações que precisam ser satisfeitas simultaneamente. Cada equação com duas incógnitas pode representar uma reta no plano, e a solução corresponde à interseção das retas. Retas distintas paralelas não produzem solução; retas coincidentes produzem infinitas soluções. Substituição é conveniente quando uma variável já está isolada; eliminação combina equações para cancelar um coeficiente. Operações sobre uma equação devem preservar suas soluções e a interpretação das unidades."
+      ],
+      "worked": [
+        "Uma cantina vendeu 12 lanches, entre sanduíches de R$ 8 e sucos de R$ 4, arrecadando R$ 72. Se s e j são as quantidades, s+j=12 e 8s+4j=72. Multiplique a primeira por 4: 4s+4j=48. Subtraia da segunda e obtenha 4s=24, logo s=6 e j=6. Confira a contagem e a receita: 6+6=12 e 48+24=72. Uma solução negativa seria incompatível com esse contexto."
+      ]
+    },
+    "Produtos notáveis": {
+      "theory": [
+        "Produtos notáveis são identidades algébricas úteis porque aparecem repetidamente na expansão e fatoração. O quadrado da soma resulta de (a+b)(a+b), produzindo a²+2ab+b². O quadrado da diferença contém −2ab, mas o último termo continua positivo. O produto da soma pela diferença elimina os termos cruzados e resulta em a²−b². Essas relações valem para números reais e podem ser verificadas distribuindo cada fator. Não confunda o quadrado de uma soma com a soma dos quadrados."
+      ],
+      "worked": [
+        "Para calcular 49² mentalmente, escreva (50−1)²=2500−100+1=2401. Já 48·52=(50−2)(50+2)=2500−4=2496. Em uma aplicação geométrica, um quadrado de lado x+3 tem área x²+6x+9: o termo intermediário corresponde a dois retângulos de lados x e 3. Para x=4, a área é 49; a soma isolada x²+9 seria 25, omitindo os dois retângulos."
+      ]
+    },
+    "Fatoração por evidência": {
+      "theory": [
+        "Fatorar consiste em escrever uma expressão como produto de fatores, o inverso de expandir por distributividade. Para colocar um fator em evidência, procure um divisor comum dos coeficientes e as menores potências de letras compartilhadas pelos termos. Divida cada termo pelo fator escolhido para construir o conteúdo dos parênteses. Um fator negativo também pode ser conveniente para deixar o primeiro termo interno positivo. A identidade deve ser conferida expandindo o produto obtido."
+      ],
+      "worked": [
+        "Em 12x³+18x², o máximo divisor comum de 12 e 18 é 6, e a menor potência comum de x é x². Logo 12x³+18x²=6x²(2x+3). Para x=2, a forma original vale 96+72=168 e a fatorada vale 6·4·7=168. Em −4y²+8y, colocar −4y em evidência resulta em −4y(y−2). Não divida por y ao resolver uma equação sem considerar que y=0 pode ser solução."
+      ]
+    },
+    "Diferença de quadrados": {
+      "theory": [
+        "A identidade a²−b²=(a−b)(a+b) é válida porque os termos cruzados se anulam na expansão. Antes de aplicar, identifique se ambos os termos são quadrados e se há subtração. A soma a²+b² não admite essa mesma fatoração em fatores lineares reais de modo geral. Uma expressão pode exigir fator comum antes da identidade. Na resolução de equações, a propriedade do produto nulo permite igualar cada fator a zero quando o produto é zero."
+      ],
+      "worked": [
+        "Fatore 9x²−16: reconheça (3x)²−4² e obtenha (3x−4)(3x+4). Se a expressão for igual a zero, as soluções são x=4/3 e x=−4/3. Substitua qualquer uma e confira que 9x²=16. Para calcular 103·97, use (100+3)(100−3)=10000−9=9991. Já 2x²−18 pode ser escrito como 2(x²−9)=2(x−3)(x+3), após retirar o fator comum."
+      ]
+    },
+    "Equação do segundo grau": {
+      "theory": [
+        "Uma equação quadrática tem forma ax²+bx+c=0, com a não nulo. Seus coeficientes precisam ser identificados com os sinais, inclusive quando um termo está ausente. A solução pode ser obtida por fatoração, completamento de quadrado ou fórmula geral. Nem toda quadrática tem raízes reais; a análise do discriminante esclarece essa condição. Em aplicações, as raízes matemáticas devem ser comparadas com as restrições físicas ou geométricas do problema antes de aceitar a resposta."
+      ],
+      "worked": [
+        "Um retângulo tem largura x e comprimento x+3, com área de 40 m². A equação x(x+3)=40 se torna x²+3x−40=0. Fatorando, (x+8)(x−5)=0, resultando em −8 e 5. A largura negativa é descartada; as dimensões são 5 e 8 metros, cuja área é 40. A verificação mostra a importância de distinguir o conjunto de soluções da equação do conjunto de respostas admissíveis no contexto."
+      ]
+    },
+    "Discriminante": {
+      "theory": [
+        "O discriminante Δ=b²−4ac determina a quantidade de raízes reais distintas de uma equação quadrática. Se Δ>0 existem duas; se Δ=0 há uma raiz real dupla; se Δ<0 não há raízes reais. A interpretação gráfica corresponde ao número de interseções da parábola com o eixo horizontal. Ao calcular b², inclua o sinal dentro dos parênteses; o quadrado de um número negativo é positivo. O denominador 2a da fórmula geral vale para todo o numerador."
+      ],
+      "worked": [
+        "Na equação 2x²−5x+2=0, a=2, b=−5 e c=2. Assim Δ=25−16=9. Pela fórmula, x=(5±3)/4, resultando em 2 e 1/2. Verifique x=2: 8−10+2=0. Para x²+2x+1=0, Δ=0 e x=−1 é raiz dupla. Já x²+1=0 tem Δ=−4 e não possui solução real. Esses exemplos conectam o cálculo à forma do gráfico."
+      ]
+    },
+    "Problemas com equações": {
+      "theory": [
+        "Modelar um problema exige definir a incógnita, identificar as unidades e traduzir relações do enunciado em uma igualdade. Antes de calcular, determine se a incógnita representa contagem, medida, preço ou outra grandeza, pois isso restringe respostas aceitáveis. Uma equação pode ser resolvida corretamente e ainda representar o problema errado se as relações tiverem sido interpretadas de forma inadequada. Ao final, substitua o valor obtido no enunciado original e apresente a resposta com a unidade correspondente."
+      ],
+      "worked": [
+        "Dois irmãos têm juntos 34 anos, e um é seis anos mais velho. Seja x a idade do mais novo; a outra é x+6. Escreva x+(x+6)=34, então 2x=28 e x=14. O mais velho tem 20 anos. Verifique soma 34 e diferença 6. Em um problema de perímetro de retângulo com largura x e comprimento x+6, a expressão seria 2x+2(x+6), não a mesma soma das idades. O modelo depende das relações efetivamente descritas."
+      ]
+    }
+  },
+  "Operações": {
+    "Números naturais": {
+      "theory": [
+        "A contagem depende de uma correspondência entre objetos e números naturais. O zero representa ausência de elementos, enquanto os demais naturais podem indicar quantidade ou posição. A representação decimal é posicional: a posição de cada algarismo determina seu valor, mesmo quando um zero aparece entre algarismos não nulos. Os naturais são fechados para adição e multiplicação, mas nem toda subtração ou divisão de naturais produz outro natural. Essa distinção prepara a ampliação para inteiros e racionais."
+      ],
+      "worked": [
+        "Uma biblioteca registra 3058 livros. Esse número corresponde a 3000+0+50+8, não a 358. Se chegam 142 livros, o total é 3200; se saem 201, restam 2999. Compare 3058 e 3508 analisando primeiro milhares, depois centenas: 3508 é maior. Para distribuir 3058 livros em caixas de dez, seriam 305 caixas completas e oito livros restantes. O resultado evidencia a diferença entre contagem, ordenação e agrupamento."
+      ]
+    },
+    "Adição": {
+      "theory": [
+        "A adição combina parcelas da mesma natureza ou unidade e pode representar aumento, reunião ou deslocamento. A propriedade comutativa permite alterar a ordem das parcelas, e a associativa permite reagrupar sem modificar a soma. O zero é elemento neutro. No algoritmo decimal, alinham-se unidades com unidades, dezenas com dezenas e centenas com centenas, transportando uma dezena quando a soma de unidades chega a dez. Estimar previamente a ordem de grandeza ajuda a detectar erros de alinhamento e transporte."
+      ],
+      "worked": [
+        "Uma associação arrecadou R$ 287 na manhã e R$ 468 à tarde. Somando unidades, 7+8=15: registre 5 e transporte uma dezena. Nas dezenas, 8+6+1=15; registre 5 e transporte uma centena. Nas centenas, 2+4+1=7. Total: R$ 755. Pela decomposição, 287+400+60+8=755. A estimativa 300+470≈770 confirma que o resultado é plausível; uma soma de 655 indicaria provavelmente um transporte perdido."
+      ]
+    },
+    "Subtração": {
+      "theory": [
+        "A subtração pode expressar retirada, comparação ou distância entre valores. O minuendo é a quantidade inicial, o subtraendo é o valor retirado, e a diferença é o resultado. A ordem dos operandos importa: a−b não é, em geral, igual a b−a. No sistema decimal, quando uma posição não possui unidades suficientes, reagrupa-se uma unidade da posição imediatamente superior em dez da posição atual. A adição permite conferir a operação inversa."
+      ],
+      "worked": [
+        "Uma loja tinha 503 peças e vendeu 278. Para calcular 503−278, é necessário reagrupar uma centena em dez dezenas e uma dessas dezenas em dez unidades. As unidades ficam 13−8=5, as dezenas 9−7=2 e as centenas 4−2=2. Restam 225 peças. Confira pela adição: 225+278=503. Outra estratégia é subtrair 280 e adicionar 2: 503−280+2=225. Estime 500−280≈220 para evitar aceitar resultados distantes."
+      ]
+    },
+    "Multiplicação": {
+      "theory": [
+        "A multiplicação de naturais representa grupos com a mesma quantidade, uma área retangular ou combinações entre escolhas independentes. A comutatividade permite trocar fatores; a associatividade permite reorganizar produtos. A distributividade facilita cálculos com números de vários algarismos, decompondo um fator em dezenas e unidades. O número 1 é elemento neutro e o zero anula o produto. Em contextos com medidas, o produto pode mudar a unidade, como metros vezes metros produzindo metros quadrados."
+      ],
+      "worked": [
+        "Um depósito contém 24 caixas com 37 peças cada. Decomponha 37 em 30+7: 24·30=720 e 24·7=168. Somando, obtém-se 888 peças. Pelo algoritmo, 24·7=168 e 24·30=720, com o deslocamento correto da segunda parcela. Se cada caixa comportasse 40 peças, o máximo seria 960, portanto 888 é plausível. Para calcular uma área de 24 m por 37 m, o mesmo produto teria unidade m², e não peças."
+      ]
+    },
+    "Divisão exata": {
+      "theory": [
+        "A divisão exata pode responder quantos grupos de um tamanho cabem em uma quantidade ou quanto cabe em cada grupo quando o número de grupos é conhecido. O dividendo é a quantidade inicial, o divisor é o tamanho ou número de grupos e o quociente responde à pergunta. Em uma divisão exata de naturais, o resto é zero e dividendo=divisor×quociente. Dividir por zero não é definido, pois nenhum quociente único pode satisfazer essa relação."
+      ],
+      "worked": [
+        "Uma escola tem 156 lápis para repartir igualmente entre 12 turmas. Como 12·10=120, restam 36; 12·3=36, então cada turma recebe 13 lápis. Confira 12·13=156. Se os mesmos lápis forem embalados em conjuntos de 13, serão 12 embalagens. Observe a diferença de interpretação, embora as operações sejam inversas. Se a quantidade fosse 157, a divisão por 12 não seria exata: haveria uma unidade restante."
+      ]
+    },
+    "Divisão com resto": {
+      "theory": [
+        "Para dividendo natural a e divisor natural positivo b, existem quociente q e resto r tais que a=bq+r e 0≤r<b. O resto não pode ser igual ou maior que o divisor, pois nesse caso ainda seria possível formar outro grupo. A resposta prática depende do enunciado: pode-se descartar o resto, registrá-lo ou precisar de um grupo adicional. Não confunda o resto inteiro com a parte decimal do quociente; são representações diferentes relacionadas pela fração r/b."
+      ],
+      "worked": [
+        "Uma excursão transportará 157 pessoas em veículos de 12 lugares. A divisão dá 13 veículos completos, pois 12·13=156, e uma pessoa restante. Para transportar todos, são necessários 14 veículos. Se a pergunta fosse quantos veículos saem completamente cheios, seriam 13. Em outra situação, 157 objetos empacotados de 12 em 12 deixam um objeto solto. Sempre confira 157=12·13+1 e se 1 é menor que 12."
+      ]
+    },
+    "Ordem das operações": {
+      "theory": [
+        "A convenção de precedência evita resultados ambíguos em expressões numéricas. Resolva agrupamentos internos primeiro, depois potências e raízes, em seguida multiplicações e divisões na ordem da esquerda para a direita e, por fim, adições e subtrações também da esquerda para a direita. Multiplicação não tem prioridade sobre divisão quando aparecem no mesmo nível, e adição não precede subtração. A barra de fração agrupa numerador e denominador inteiros, funcionando como parênteses."
+      ],
+      "worked": [
+        "Calcule 36÷6·2+3²−4. Primeiro 3²=9. Depois 36÷6=6 e 6·2=12. Finalize 12+9−4=17. Se fossem escritos 36÷(6·2), o resultado dessa parte seria 3, não 12. Na expressão 20−8+2, opere da esquerda: 12+2=14. Somar 8+2 antes de subtrair daria 10 e seria incorreto sem parênteses. Escreva uma linha por transformação para preservar a estrutura da expressão."
+      ]
+    },
+    "Números inteiros": {
+      "theory": [
+        "Os inteiros ampliam os naturais para representar valores negativos, zero e positivos. Na reta numérica, valores maiores ficam à direita; por isso −2 é maior que −7, apesar de 7 ter maior valor absoluto. O oposto de um número é sua reflexão em relação ao zero e o módulo mede distância ao zero. Os inteiros são fechados para adição, subtração e multiplicação, mas uma divisão pode gerar um racional que não é inteiro."
+      ],
+      "worked": [
+        "Um elevador está no terceiro subsolo, representado por −3, e sobe cinco níveis. A posição passa a −3+5=2. Se depois desce quatro níveis, chega a −2. A distância entre −3 e 2 é |2−(−3)|=5. Uma temperatura que muda de −4 °C para 3 °C aumenta 7 °C, não diminui 1. Distinga posição, deslocamento e distância, pois cada pergunta exige uma operação diferente."
+      ]
+    },
+    "Soma com sinais": {
+      "theory": [
+        "Somar inteiros de mesmo sinal equivale a somar seus módulos e manter o sinal comum. Quando os sinais são diferentes, subtraem-se os módulos e conserva-se o sinal do número de maior módulo; módulos iguais produzem zero. A subtração pode ser reescrita como adição do oposto. Esse raciocínio também vale para racionais. Modelos de saldo ou deslocamentos na reta numérica tornam a regra compreensível sem depender apenas de memorização."
+      ],
+      "worked": [
+        "Uma conta começa com saldo de −R$ 45. Após depósito de R$ 70, o saldo é −45+70=25 reais. Uma cobrança de R$ 38 leva a 25−38=−13 reais. A soma de dois débitos de 12 e 9 é −12−9=−21. Já retirar uma dívida de R$ 13 significa subtrair −13 do saldo, o que equivale a adicionar 13. Confira cada mudança identificando o sinal da operação e o sinal do valor."
+      ]
+    },
+    "Multiplicação com sinais": {
+      "theory": [
+        "O produto de dois números com o mesmo sinal é positivo, e o de dois números com sinais diferentes é negativo, desde que nenhum fator seja zero. A regra é compatível com a distributividade: 0=(3−3)·4=12+(−3)·4. Assim, (−3)·4 precisa ser −12. Para vários fatores não nulos, o sinal final depende de quantos são negativos: quantidade par produz resultado positivo e quantidade ímpar, negativo. O zero anula qualquer produto."
+      ],
+      "worked": [
+        "Uma temperatura diminui 3 °C por hora durante quatro horas, variação representada por 4·(−3)=−12 °C. Se a temperatura inicial era 7 °C, a final é −5 °C. Em (−2)·(−5)·3, os dois negativos geram produto positivo 30. Já (−2)·(−5)·(−3)=−30. Na divisão, sinais iguais produzem quociente positivo, e sinais diferentes, negativo. Verifique (−30)÷(−5)=6, pois 6·(−5)=−30."
+      ]
+    },
+    "Potenciação": {
+      "theory": [
+        "Uma potência de expoente natural positivo indica multiplicação de fatores iguais. A base deve ser identificada com precisão: (−3)²=9, enquanto −3² significa −(3²)=−9. Para uma base não nula, o expoente zero corresponde a 1; expoentes negativos representam inversos quando definidos. Multiplicar potências de mesma base permite somar expoentes, mas essa regra não se aplica a bases diferentes nem à adição de potências. A notação reduz cálculos e descreve crescimento multiplicativo."
+      ],
+      "worked": [
+        "Uma cultura idealizada dobra de tamanho a cada etapa. Começando com 50 unidades, após quatro etapas terá 50·2⁴=50·16=800 unidades. Não some quatro vezes 50, pois cada etapa multiplica a quantidade atual. Para simplificar 3²·3⁴, use 3⁶=729. Já 3²+3⁴=9+81=90, não 3⁶. Compare ainda (−2)³=−8 com (−2)⁴=16: a paridade do expoente determina o sinal da potência de uma base negativa."
+      ]
+    },
+    "Radiciação": {
+      "theory": [
+        "A raiz quadrada principal de um número real não negativo é o número não negativo cujo quadrado é o radicando. Assim, √25=5, embora a equação x²=25 tenha soluções 5 e −5. Raízes de índice ímpar admitem radicandos negativos em números reais. Para simplificar uma raiz, identifique fatores que sejam potências perfeitas; a raiz de uma soma não é, em geral, a soma das raízes. A unidade também precisa ser interpretada conforme o contexto."
+      ],
+      "worked": [
+        "Um piso quadrado tem área de 144 m². O lado mede √144=12 m, pois 12²=144. Para √72, escreva 72=36·2 e obtenha 6√2, aproximadamente 8,49. Verifique elevando ao quadrado: (6√2)²=72. Compare √(9+16)=5 com √9+√16=7; os resultados diferentes mostram por que não se pode distribuir a raiz sobre a soma. A raiz cúbica de −27, por outro lado, é −3."
+      ]
+    },
+    "Múltiplos e divisores": {
+      "theory": [
+        "Um múltiplo de um inteiro positivo n é um número da forma nk, e um divisor positivo de n divide n sem resto. A relação é recíproca: se 24 é múltiplo de 6, então 6 é divisor de 24. O máximo divisor comum organiza repartições iguais de maior tamanho; o mínimo múltiplo comum organiza coincidências periódicas e denominadores comuns. A fatoração em primos ajuda a calcular ambos sem depender de listas muito longas."
+      ],
+      "worked": [
+        "Dois alarmes tocam a cada 12 e 18 minutos e tocaram juntos agora. Como 12=2²·3 e 18=2·3², o MMC é 2²·3²=36; voltarão a coincidir em 36 minutos. Para dividir 12 lápis e 18 canetas em kits idênticos sem sobra, o MDC é 2·3=6. Cada kit terá dois lápis e três canetas. Observe que a coincidência pede múltiplo comum, enquanto a repartição pede divisor comum."
+      ]
+    },
+    "Números primos": {
+      "theory": [
+        "Um número primo é um natural maior que 1 com exatamente dois divisores positivos: 1 e ele mesmo. O número 1 não é primo nem composto. Todo inteiro maior que 1 pode ser decomposto de forma única em fatores primos, a menos da ordem. Para verificar primalidade de um número, basta testar divisores primos até sua raiz quadrada; um fator maior que a raiz teria um parceiro menor. O número 2 é o único primo par."
+      ],
+      "worked": [
+        "Para investigar 91, a raiz quadrada é menor que 10. Teste 2, 3, 5 e 7: 91 é divisível por 7, pois 7·13=91, portanto composto. Para 97, teste os mesmos primos: não é par, a soma dos algarismos é 16, não termina em 0 ou 5 e 97÷7 deixa resto. Assim 97 é primo. A decomposição de 84 é 2²·3·7, útil para encontrar divisores e simplificar frações."
+      ]
+    },
+    "Frações e operações": {
+      "theory": [
+        "Frações representam quocientes com denominador não nulo. Para somar ou subtrair, obtenha denominadores comuns e opere os numeradores; para multiplicar, multiplique numeradores e denominadores; para dividir por uma fração não nula, multiplique por seu inverso. A simplificação cancela fatores comuns do numerador e denominador, nunca parcelas de uma adição arbitrariamente. A interpretação parte-todo exige identificar o inteiro de referência; frações iguais de inteiros diferentes não correspondem necessariamente à mesma quantidade."
+      ],
+      "worked": [
+        "Uma receita usa 3/4 de litro de leite e depois acrescenta 2/3 de litro. O denominador comum 12 permite calcular 9/12+8/12=17/12 de litro, isto é, 1 litro e 5/12. Para fazer metade dessa receita, multiplique 17/12 por 1/2, obtendo 17/24. Se uma porção usa 1/6 de litro, 17/12÷1/6=17/2, correspondendo a oito porções completas e meia. A estimativa ajuda a verificar se a resposta é compatível."
+      ]
+    },
+    "Decimais": {
+      "theory": [
+        "A notação decimal estende o sistema posicional a décimos, centésimos e ordens menores. Zeros à direita da parte decimal não mudam o valor: 2,5=2,50. Para somar ou subtrair, alinhe as vírgulas; para multiplicar, calcule o produto dos inteiros correspondentes e ajuste a escala pelo total de casas decimais. Na divisão, multiplicar dividendo e divisor pela mesma potência de dez conserva o quociente e pode tornar o divisor inteiro. Arredonde apenas conforme a precisão requerida."
+      ],
+      "worked": [
+        "Uma compra reúne 2,75 kg e 1,8 kg do mesmo produto. Alinhe 2,75+1,80=4,55 kg. Ao preço de R$ 6,40 por kg, o custo é 4,55·6,40=29,12 reais: 455·640=291200 e quatro casas decimais resultam em 29,1200. Para calcular 7,2÷0,6, multiplique ambos por 10 e obtenha 72÷6=12. Verifique 12·0,6=7,2. Não desloque somente a vírgula do divisor."
+      ]
+    },
+    "Razão e proporção": {
+      "theory": [
+        "Uma razão compara duas grandezas por divisão, respeitando a ordem e as unidades. Uma proporção estabelece igualdade entre razões com denominadores não nulos. Em proporcionalidade direta, a razão entre as grandezas permanece constante; em proporcionalidade inversa, o produto permanece constante. Nem toda relação crescente é diretamente proporcional: uma taxa fixa somada ao custo variável rompe essa condição. Identifique a relação antes de escolher a técnica de cálculo."
+      ],
+      "worked": [
+        "Uma mistura usa três partes de água para duas de concentrado. Para preparar 20 litros mantendo a razão 3:2, divida 20 por cinco partes, obtendo quatro litros por parte. Use 12 litros de água e oito de concentrado; 12/8=3/2. Já um trabalho realizado em seis horas por quatro máquinas idênticas exigiria três horas com oito máquinas, se a produção total e a produtividade individual forem constantes. Aqui o produto máquinas×horas permanece 24."
+      ]
+    },
+    "Regra de três simples": {
+      "theory": [
+        "A regra de três resolve problemas com duas grandezas proporcionais e três valores conhecidos. Antes de montar a igualdade, verifique se a relação é direta ou inversa e se as unidades são compatíveis. Em uma relação direta, multiplicar uma grandeza por um fator multiplica a outra pelo mesmo fator. Em relação inversa, o fator atua reciprocamente. Se houver taxa fixa, limites de capacidade ou mudança de produtividade, o modelo proporcional pode não ser válido."
+      ],
+      "worked": [
+        "Se seis metros de tecido custam R$ 90, o preço unitário é 90/6=15 reais por metro; dez metros custam R$ 150, supondo preço constante. Pela proporção, 6/10=90/x, logo 6x=900. Para um trajeto de distância fixa feito em quatro horas a 60 km/h, a distância é 240 km; a 80 km/h, o tempo é 240/80=3 horas. A segunda relação é inversa, e não se deve multiplicar quatro por 80/60."
+      ]
+    },
+    "Expressões numéricas": {
+      "theory": [
+        "Expressões numéricas combinam operações sem incógnitas. A avaliação exige preservar agrupamentos e precedência; parênteses, colchetes e chaves podem organizar níveis internos. Potências de bases negativas precisam de sinais e parênteses explícitos. Quando uma divisão não é exata, conserve a fração ou a precisão necessária em vez de arredondar prematuramente. Reescrever cada etapa mantendo as partes ainda não calculadas diminui erros de cópia e torna possível conferir onde ocorreu uma divergência."
+      ],
+      "worked": [
+        "Calcule 4+[18−2(3+4)]²÷4. Primeiro (3+4)=7; depois 2·7=14 e 18−14=4. A expressão passa a 4+4²÷4=4+16÷4=8. Se elevássemos 18 ao quadrado antes de resolver os colchetes, alteraríamos a expressão original. Em 5−(2−7), o parêntese vale −5, então 5−(−5)=10. Releia a expressão final comparando cada transformação à linha anterior."
+      ]
+    },
+    "Problemas do cotidiano": {
+      "theory": [
+        "Resolver um problema numérico envolve traduzir informações em operações e verificar se o resultado responde à pergunta. Identifique dados relevantes, unidades e eventuais restrições, como número inteiro de embalagens. Uma estimativa prévia permite reconhecer resultados impossíveis. Em cálculos financeiros, mantenha precisão adequada até o final e diferencie preço total, desconto e troco. Em situações de repartição, decida explicitamente como tratar sobras, em vez de aplicar automaticamente a resposta decimal."
+      ],
+      "worked": [
+        "Um evento precisa servir 87 pessoas e cada pacote contém oito porções. A divisão 87=8·10+7 mostra que dez pacotes não bastam; compre 11, totalizando 88 porções. Se cada pacote custa R$ 14,50, o gasto é R$ 159,50 e sobra uma porção. Com orçamento de R$ 180, restam R$ 20,50. A resposta combina divisão com resto, arredondamento contextual, multiplicação e subtração. Confira que os 11 pacotes atendem o número de pessoas e respeitam o orçamento."
+      ]
+    }
   }
 };
