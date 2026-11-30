@@ -16718,9 +16718,864 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     }
   }
 };
+const biologyEditorial:Record<string,Record<string,DeepChapter>> = {
+  "Introdução à Biologia": {
+    "Características da vida": {
+      "theory": [
+        "Organismos celulares apresentam organização, metabolismo e regulação interna; populações biológicas possuem capacidade de evolução. Reprodução individual não é requisito para que um indivíduo seja vivo."
+      ],
+      "worked": [
+        "Uma mula estéril mantém metabolismo, organização celular e respostas fisiológicas, apesar de não produzir descendentes."
+      ],
+      "warnings": [
+        "Não use apenas reprodução como critério de vida; vírus são um caso limítrofe discutido na biologia."
+      ],
+      "check": [
+        "Uma bactéria unicelular realiza metabolismo próprio."
+      ]
+    },
+    "Níveis de organização": {
+      "theory": [
+        "A organização biológica integra moléculas, organelas, células, tecidos, órgãos, sistemas e organismos; em ecologia, populações, comunidades e ecossistemas. Propriedades emergentes resultam das interações entre componentes."
+      ],
+      "worked": [
+        "O coração contém tecidos musculares, conjuntivos, nervosos e epiteliais, cuja interação permite bombear sangue."
+      ],
+      "warnings": [
+        "Nem todos os organismos possuem tecidos ou órgãos."
+      ],
+      "check": [
+        "Uma população reúne indivíduos da mesma espécie em determinada área e período."
+      ]
+    },
+    "Método científico": {
+      "theory": [
+        "A investigação científica envolve observação, perguntas, hipóteses testáveis, coleta de evidências e revisão de explicações. Estudos podem ser experimentais, observacionais ou comparativos."
+      ],
+      "worked": [
+        "Para investigar a influência da luz no crescimento vegetal, compare grupos semelhantes sob intensidades distintas, mantendo água e nutrientes controlados e usando replicatas."
+      ],
+      "warnings": [
+        "Um resultado favorável não prova definitivamente uma hipótese."
+      ],
+      "check": [
+        "Replicação permite avaliar a variabilidade e a robustez dos resultados."
+      ]
+    },
+    "Variáveis experimentais": {
+      "theory": [
+        "Variável independente é o fator manipulado ou explicativo; dependente é a resposta medida. Variáveis de controle ajudam a evitar confundimento; randomização e replicação fortalecem a inferência."
+      ],
+      "worked": [
+        "Ao testar três concentrações de fertilizante e medir massa seca das plantas, concentração é a variável independente e massa seca a dependente."
+      ],
+      "warnings": [
+        "Não confunda grupo controle com variável controlada."
+      ],
+      "check": [
+        "Se luminosidade varia junto com fertilizante, ela pode confundir a interpretação."
+      ]
+    },
+    "Teoria celular": {
+      "theory": [
+        "A teoria celular estabelece que organismos celulares são constituídos por células, unidades básicas da organização biológica, e que novas células derivam de células preexistentes."
+      ],
+      "worked": [
+        "Uma cultura bacteriana aumenta em número pela divisão de células anteriores; um tecido animal cresce por divisão e diferenciação celular."
+      ],
+      "warnings": [
+        "A teoria não implica que todas as células tenham núcleo delimitado."
+      ],
+      "check": [
+        "Bactérias possuem organização celular mesmo sem núcleo membranoso."
+      ]
+    },
+    "Procariontes e eucariontes": {
+      "theory": [
+        "Bactérias e arqueias não possuem núcleo delimitado por envelope nuclear; eucariontes apresentam núcleo e compartimentos membranosos característicos. Todos os tipos celulares possuem membrana, material genético e ribossomos."
+      ],
+      "worked": [
+        "Uma bactéria possui DNA na região do nucleoide; uma célula animal típica possui cromossomos nucleares e mitocôndrias."
+      ],
+      "warnings": [
+        "Procariontes não são organismos sem DNA nem necessariamente estruturalmente simples em todos os aspectos."
+      ],
+      "check": [
+        "Arqueias pertencem a um domínio distinto de Bacteria."
+      ]
+    },
+    "Homeostase": {
+      "theory": [
+        "Homeostase mantém variáveis internas em faixas compatíveis com a função, por mecanismos regulatórios. Feedback negativo reduz desvios em relação à faixa regulada."
+      ],
+      "worked": [
+        "Em resposta ao aumento de temperatura corporal, sudorese e vasodilatação cutânea podem favorecer perda de calor."
+      ],
+      "warnings": [
+        "Homeostase não significa ausência de variações."
+      ],
+      "check": [
+        "Sensores, centros integradores e efetores participam de circuitos regulatórios."
+      ]
+    },
+    "Metabolismo": {
+      "theory": [
+        "Metabolismo reúne reações químicas celulares. Catabolismo degrada moléculas e pode conservar energia; anabolismo sintetiza estruturas e geralmente exige energia e poder redutor."
+      ],
+      "worked": [
+        "A respiração celular oxida substratos e permite síntese de ATP; a síntese proteica utiliza energia para montar polipeptídeos."
+      ],
+      "warnings": [
+        "Catabolismo não significa que toda etapa libere energia diretamente como ATP."
+      ],
+      "check": [
+        "Anabolismo e catabolismo são interdependentes."
+      ]
+    },
+    "Evolução biológica": {
+      "theory": [
+        "Evolução corresponde à mudança de características hereditárias das populações ao longo das gerações. Seleção, deriva, mutação e fluxo gênico podem modificar frequências alélicas."
+      ],
+      "worked": [
+        "Se uma variante hereditária aumenta o sucesso reprodutivo em certo ambiente, sua frequência pode crescer ao longo das gerações."
+      ],
+      "warnings": [
+        "Indivíduos não evoluem geneticamente por esforço ou necessidade durante a vida."
+      ],
+      "check": [
+        "Seleção atua sobre diferenças fenotípicas com componente hereditário."
+      ]
+    },
+    "Biodiversidade": {
+      "theory": [
+        "Biodiversidade inclui diversidade genética, de espécies e de ecossistemas. Riqueza corresponde ao número de espécies; equitabilidade descreve a distribuição relativa de abundâncias."
+      ],
+      "worked": [
+        "Duas comunidades com quatro espécies podem diferir em diversidade se uma concentra quase todos os indivíduos em uma única espécie."
+      ],
+      "warnings": [
+        "Não reduza biodiversidade apenas ao número de espécies."
+      ],
+      "check": [
+        "Diversidade genética contribui para o potencial adaptativo de populações."
+      ]
+    }
+  },
+  "Bioquímica Celular": {
+    "Água nas células": {
+      "theory": [
+        "A polaridade da água e suas ligações de hidrogênio favorecem solvatação de íons, estabilidade térmica e participação em reações. A organização hidrofóbica contribui para membranas."
+      ],
+      "worked": [
+        "Íons Na⁺ e Cl⁻ interagem com moléculas de água por forças íon-dipolo, formando camadas de hidratação."
+      ],
+      "warnings": [
+        "Água não dissolve igualmente todas as substâncias."
+      ],
+      "check": [
+        "O alto calor específico da água ajuda a amortecer variações de temperatura."
+      ]
+    },
+    "Sais minerais": {
+      "theory": [
+        "Íons minerais atuam no equilíbrio osmótico, sinalização, estrutura e catálise. Na⁺ e K⁺ contribuem para potenciais de membrana; Ca²⁺ participa da sinalização e de tecidos mineralizados."
+      ],
+      "worked": [
+        "O gradiente de Na⁺ pode fornecer energia para transporte secundário de glicose em células epiteliais."
+      ],
+      "warnings": [
+        "Minerais não fornecem energia metabólica como carboidratos e lipídios."
+      ],
+      "check": [
+        "Ferro integra grupos heme da hemoglobina."
+      ]
+    },
+    "Carboidratos": {
+      "theory": [
+        "Carboidratos incluem monossacarídeos, oligossacarídeos e polissacarídeos. Ligações glicosídicas unem unidades; funções incluem energia, reserva e estrutura."
+      ],
+      "worked": [
+        "Amido e celulose são polímeros de glicose, mas diferem nas ligações glicosídicas e na organização; humanos digerem amido, não celulose por enzimas próprias."
+      ],
+      "warnings": [
+        "Nem todo carboidrato é açúcar simples ou tem sabor doce."
+      ],
+      "check": [
+        "Glicogênio é importante reserva de glicose em animais."
+      ]
+    },
+    "Lipídios": {
+      "theory": [
+        "Lipídios abrangem moléculas hidrofóbicas ou anfipáticas, como triacilgliceróis, fosfolipídios e esteróis. Participam de reservas energéticas, membranas e sinalização."
+      ],
+      "worked": [
+        "Fosfolipídios formam bicamadas em água; triacilgliceróis acumulam-se em gotículas de reserva energética."
+      ],
+      "warnings": [
+        "Lipídios não constituem todos uma classe de polímeros de unidades repetidas."
+      ],
+      "check": [
+        "Colesterol influencia propriedades de membranas animais."
+      ]
+    },
+    "Proteínas": {
+      "theory": [
+        "Proteínas são cadeias de aminoácidos ligadas por ligações peptídicas, cuja conformação relaciona-se à função. Estruturas primária, secundária, terciária e, quando presente, quaternária descrevem níveis de organização."
+      ],
+      "worked": [
+        "Hemoglobina adulta típica contém quatro subunidades e grupos heme que participam do transporte de oxigênio."
+      ],
+      "warnings": [
+        "Nem toda proteína é enzima; há funções estruturais, de transporte e sinalização."
+      ],
+      "check": [
+        "A sequência de aminoácidos constitui a estrutura primária."
+      ]
+    },
+    "Enzimas": {
+      "theory": [
+        "Enzimas catalisam reações ao favorecer caminhos com menor barreira de ativação. Atividade depende de substrato, temperatura, pH e inibidores, entre outros fatores."
+      ],
+      "worked": [
+        "Para cinética simples de Michaelis–Menten, v=Vmax[S]/(Km+[S]); quando [S]=Km, v=Vmax/2."
+      ],
+      "warnings": [
+        "Enzimas não alteram a constante termodinâmica de equilíbrio da reação."
+      ],
+      "check": [
+        "A saturação de sítios ativos explica o limite de velocidade em altas concentrações de substrato."
+      ]
+    },
+    "Ácidos nucleicos": {
+      "theory": [
+        "DNA e RNA são polímeros de nucleotídeos unidos por ligações fosfodiéster. DNA contém desoxirribose e geralmente timina; RNA contém ribose e geralmente uracila."
+      ],
+      "worked": [
+        "Em DNA dupla fita com 30% de adenina, há aproximadamente 30% de timina e 20% de cada guanina e citosina."
+      ],
+      "warnings": [
+        "As relações de Chargaff não se aplicam automaticamente a toda molécula de RNA de fita simples."
+      ],
+      "check": [
+        "Nucleotídeo contém base nitrogenada, açúcar e fosfato."
+      ]
+    },
+    "ATP": {
+      "theory": [
+        "ATP participa do acoplamento energético celular. Sua hidrólise pode favorecer processos endergônicos quando as reações são mecanisticamente acopladas."
+      ],
+      "worked": [
+        "Bombas iônicas utilizam hidrólise de ATP para transportar íons contra gradientes eletroquímicos; o ATP é regenerado por vias metabólicas."
+      ],
+      "warnings": [
+        "A energia útil decorre do balanço da reação de hidrólise, não simplesmente de romper uma ligação."
+      ],
+      "check": [
+        "ATP é intermediário energético, não principal reserva de longo prazo."
+      ]
+    },
+    "pH celular": {
+      "theory": [
+        "O pH mede atividade de íons hidrogênio em escala logarítmica. Compartimentos celulares mantêm faixas de pH próprias por tampões, transportadores e metabolismo."
+      ],
+      "worked": [
+        "Lisossomos apresentam interior ácido, favorecendo atividade de hidrolases; uma mudança de pH 7 para 6 representa aumento de dez vezes na atividade de H⁺."
+      ],
+      "warnings": [
+        "Não suponha que todos os compartimentos celulares possuam pH 7."
+      ],
+      "check": [
+        "Alterações de pH podem modificar protonação e atividade de proteínas."
+      ]
+    },
+    "Desnaturação": {
+      "theory": [
+        "Desnaturação altera a conformação de macromoléculas, frequentemente prejudicando função. Pode decorrer de temperatura, pH ou agentes químicos e ser reversível ou irreversível."
+      ],
+      "worked": [
+        "Ao cozinhar clara de ovo, proteínas sofrem mudanças conformacionais e agregação, tornando o material opaco."
+      ],
+      "warnings": [
+        "Desnaturação proteica não implica necessariamente hidrólise das ligações peptídicas."
+      ],
+      "check": [
+        "Uma enzima desnaturada pode perder a organização do sítio ativo."
+      ]
+    }
+  },
+  "Citologia Avançada": {
+    "Membrana plasmática": {
+      "theory": [
+        "O modelo do mosaico fluido descreve bicamada lipídica com proteínas associadas, distribuídas de forma dinâmica e assimétrica. A permeabilidade seletiva regula trocas e sinalização."
+      ],
+      "worked": [
+        "O₂ atravessa a bicamada por difusão; íons como Na⁺ normalmente necessitam de proteínas de transporte."
+      ],
+      "warnings": [
+        "A membrana não é parede rígida nem barreira impermeável."
+      ],
+      "check": [
+        "Fosfolipídios possuem regiões hidrofílicas e hidrofóbicas."
+      ]
+    },
+    "Difusão simples": {
+      "theory": [
+        "Difusão simples é transporte passivo associado ao movimento térmico e ao gradiente de potencial químico, sem transportador específico. Em condições usuais, ocorre fluxo líquido da maior para a menor concentração."
+      ],
+      "worked": [
+        "O₂ atravessa a membrana celular quando há gradiente favorável; ao atingir equilíbrio, movimentos microscópicos continuam sem fluxo líquido."
+      ],
+      "warnings": [
+        "Equilíbrio não implica imobilidade molecular."
+      ],
+      "check": [
+        "A difusão simples não exige hidrólise direta de ATP."
+      ]
+    },
+    "Osmose": {
+      "theory": [
+        "Osmose é movimento líquido de água através de membrana seletivamente permeável, governado pela diferença de potencial químico da água. Tonicidade depende especialmente dos solutos não permeantes."
+      ],
+      "worked": [
+        "Uma hemácia em meio fortemente hipotônico pode ganhar água e romper-se; célula vegetal pode tornar-se túrgida devido à parede celular."
+      ],
+      "warnings": [
+        "Osmolaridade e tonicidade não são necessariamente equivalentes."
+      ],
+      "check": [
+        "Em meio hipertônico, uma célula animal tende a perder água."
+      ]
+    },
+    "Transporte ativo": {
+      "theory": [
+        "Transporte ativo desloca substâncias contra gradientes eletroquímicos mediante acoplamento a fonte de energia. O primário pode usar ATP diretamente; o secundário utiliza outro gradiente."
+      ],
+      "worked": [
+        "A Na⁺/K⁺-ATPase transporta tipicamente três Na⁺ para fora e dois K⁺ para dentro por ATP hidrolisado."
+      ],
+      "warnings": [
+        "Nem todo transporte ativo hidrolisa ATP diretamente na proteína transportadora."
+      ],
+      "check": [
+        "Simporte de Na⁺ e glicose pode usar energia do gradiente de Na⁺."
+      ]
+    },
+    "Mitocôndrias": {
+      "theory": [
+        "Mitocôndrias participam da respiração aeróbia, metabolismo e regulação da morte celular. A cadeia respiratória na membrana interna gera gradiente de prótons usado pela ATP sintase."
+      ],
+      "worked": [
+        "Elétrons de NADH chegam à cadeia transportadora; oxigênio atua como aceptor final, formando água. O gradiente impulsiona síntese de ATP."
+      ],
+      "warnings": [
+        "Glicólise ocorre no citosol, não na matriz mitocondrial."
+      ],
+      "check": [
+        "Cristas ampliam a área da membrana interna."
+      ]
+    },
+    "Ribossomos": {
+      "theory": [
+        "Ribossomos são complexos de RNA ribossômico e proteínas que traduzem RNA mensageiro. Ribossomos livres e associados ao retículo participam da produção de proteínas com destinos distintos."
+      ],
+      "worked": [
+        "Uma proteína secretada geralmente começa a ser traduzida no citosol e é direcionada ao retículo rugoso por uma sequência sinal."
+      ],
+      "warnings": [
+        "Ribossomos não são organelas delimitadas por membrana."
+      ],
+      "check": [
+        "A ligação peptídica é catalisada pelo centro ribossômico rico em rRNA."
+      ]
+    },
+    "Retículo endoplasmático": {
+      "theory": [
+        "Retículo rugoso participa da síntese e processamento inicial de proteínas secretadas e de membrana. Retículo liso participa de síntese lipídica, regulação de cálcio e outras funções dependentes do tipo celular."
+      ],
+      "worked": [
+        "Células produtoras de hormônios esteroides frequentemente apresentam retículo liso desenvolvido; células secretoras de proteínas possuem retículo rugoso abundante."
+      ],
+      "warnings": [
+        "Proteínas são sintetizadas pelos ribossomos, não pela membrana do retículo isoladamente."
+      ],
+      "check": [
+        "O retículo sarcoplasmático participa do controle de Ca²⁺ muscular."
+      ]
+    },
+    "Complexo golgiense": {
+      "theory": [
+        "Golgi recebe materiais do retículo, modifica glicanos e classifica proteínas e lipídios para diferentes destinos. Possui polaridade funcional entre faces cis e trans."
+      ],
+      "worked": [
+        "Uma glicoproteína secretada pode passar pelo retículo, Golgi e vesículas que se fundem à membrana plasmática por exocitose."
+      ],
+      "warnings": [
+        "Golgi não traduz RNA mensageiro nem produz todas as proteínas."
+      ],
+      "check": [
+        "A face cis recebe grande parte do tráfego vindo do retículo."
+      ]
+    },
+    "Lisossomos": {
+      "theory": [
+        "Lisossomos são compartimentos ácidos contendo hidrolases que degradam macromoléculas provenientes de endocitose e autofagia. Produtos podem retornar ao metabolismo celular."
+      ],
+      "worked": [
+        "Uma organela danificada pode ser envolvida por autofagossomo que posteriormente se funde a compartimentos lisossômicos para degradação."
+      ],
+      "warnings": [
+        "Autofagia não é necessariamente morte celular; também promove manutenção e reciclagem."
+      ],
+      "check": [
+        "Bombas de prótons contribuem para acidificação lisossômica."
+      ]
+    },
+    "Cloroplastos": {
+      "theory": [
+        "Cloroplastos realizam fotossíntese em plantas e algas fotossintéticas. Reações luminosas nos tilacoides produzem ATP e NADPH; o ciclo de Calvin no estroma fixa carbono."
+      ],
+      "worked": [
+        "A fotólise da água no fotossistema II fornece elétrons e libera O₂; ATP e NADPH contribuem para a redução de carbono no estroma."
+      ],
+      "warnings": [
+        "O oxigênio liberado na fotossíntese oxigênica provém da água, não do CO₂."
+      ],
+      "check": [
+        "Cloroplastos possuem DNA próprio, mas dependem de numerosos genes nucleares."
+      ]
+    }
+  },
+  "Divisão Celular": {
+    "Ciclo celular": {
+      "theory": [
+        "O ciclo celular eucariótico inclui G1, S, G2 e fase M em células proliferativas. Pontos de controle e complexos ciclina-CDK coordenam progressão e integridade do DNA."
+      ],
+      "worked": [
+        "Uma célula diploide com 2n=4 tem quatro cromossomos em G1; após S, continua com quatro cromossomos duplicados e oito cromátides."
+      ],
+      "warnings": [
+        "Duplicação de DNA não equivale à duplicação imediata do número de cromossomos."
+      ],
+      "check": [
+        "G0 pode representar um estado de não proliferação."
+      ]
+    },
+    "Interfase": {
+      "theory": [
+        "Interfase compreende G1, S e G2; há intensa atividade metabólica, crescimento e preparação para divisão. Replicação nuclear ocorre na fase S."
+      ],
+      "worked": [
+        "Uma célula com conteúdo de DNA 2C em G1 atinge 4C ao concluir S, sem alteração da ploidia."
+      ],
+      "warnings": [
+        "Interfase não é fase de repouso metabólico."
+      ],
+      "check": [
+        "Pontos de controle podem impedir progressão diante de dano ao DNA."
+      ]
+    },
+    "Prófase mitótica": {
+      "theory": [
+        "Na prófase mitótica, cromossomos duplicados condensam-se e o fuso começa a organizar-se. Na prometáfase, em mitose aberta, o envelope nuclear se desorganiza e microtúbulos interagem com cinetócoros."
+      ],
+      "worked": [
+        "Cada cromossomo condensado possui duas cromátides-irmãs mantidas por coesinas antes de sua separação."
+      ],
+      "warnings": [
+        "A replicação do DNA ocorreu antes da prófase."
+      ],
+      "check": [
+        "A condensação facilita movimentação organizada dos cromossomos."
+      ]
+    },
+    "Metáfase mitótica": {
+      "theory": [
+        "Cromossomos duplicados alinham-se aproximadamente no plano equatorial, com cinetócoros irmãos ligados a polos opostos. O ponto de controle do fuso verifica condições de ligação adequadas."
+      ],
+      "worked": [
+        "Em célula 2n=6 na metáfase, observam-se seis cromossomos duplicados, totalizando doze cromátides."
+      ],
+      "warnings": [
+        "Cromossomos homólogos não formam bivalentes na metáfase mitótica usual."
+      ],
+      "check": [
+        "Cromátides-irmãs ainda não se separaram."
+      ]
+    },
+    "Anáfase mitótica": {
+      "theory": [
+        "Na anáfase, a coesão entre cromátides-irmãs é removida e elas se separam, tornando-se cromossomos-filhos. Movimento depende do fuso mitótico."
+      ],
+      "worked": [
+        "Em célula com seis cromossomos duplicados na metáfase, cada polo recebe seis cromossomos após separação normal."
+      ],
+      "warnings": [
+        "Não confunda separação de cromátides na mitose com separação de homólogos na meiose I."
+      ],
+      "check": [
+        "A falha de segregação pode causar aneuploidia."
+      ]
+    },
+    "Telófase e citocinese": {
+      "theory": [
+        "Na telófase, cromossomos chegam aos polos e núcleos se reorganizam em mitose aberta. Citocinese divide o citoplasma, por sulco de clivagem em animais ou placa celular em plantas."
+      ],
+      "worked": [
+        "Uma célula diploide que completa mitose e citocinese normais origina duas células diploides com a mesma quantidade cromossômica inicial."
+      ],
+      "warnings": [
+        "Divisão nuclear e citoplasmática são processos distintos e podem não coincidir."
+      ],
+      "check": [
+        "Células vegetais não realizam citocinese típica por sulco contrátil."
+      ]
+    },
+    "Meiose I": {
+      "theory": [
+        "Meiose I é divisão reducional: cromossomos homólogos pareiam, podem recombinar e segregam para células diferentes. Cromátides-irmãs geralmente permanecem unidas até meiose II."
+      ],
+      "worked": [
+        "Em célula 2n=8, ao final de meiose I cada núcleo contém n=4 cromossomos ainda duplicados."
+      ],
+      "warnings": [
+        "A redução da ploidia ocorre na separação dos homólogos, não pela perda aleatória de cromossomos."
+      ],
+      "check": [
+        "A orientação dos bivalentes contribui para assortimento independente."
+      ]
+    },
+    "Crossing-over": {
+      "theory": [
+        "Crossing-over é troca recíproca de segmentos entre cromátides não irmãs de cromossomos homólogos durante prófase I. Pode gerar novas combinações de alelos."
+      ],
+      "worked": [
+        "Para homólogos AB e ab, uma permuta entre loci pode gerar cromátides Ab e aB além das parentais."
+      ],
+      "warnings": [
+        "Recombinação não garante que todos os gametas sejam recombinantes."
+      ],
+      "check": [
+        "Quiasmas representam manifestações citológicas de recombinação."
+      ]
+    },
+    "Meiose II": {
+      "theory": [
+        "Meiose II separa cromátides-irmãs em células já haploides, sem nova replicação de DNA entre as duas divisões. É semelhante à mitose em sua lógica de segregação."
+      ],
+      "worked": [
+        "Uma célula n=4 com cromossomos duplicados gera dois núcleos n=4 com cromossomos não duplicados após meiose II normal."
+      ],
+      "warnings": [
+        "Não existe fase S convencional entre meiose I e II."
+      ],
+      "check": [
+        "Ploidia permanece haploide durante a segunda divisão."
+      ]
+    },
+    "Mitose versus meiose": {
+      "theory": [
+        "Mitose usual preserva ploidia em uma divisão nuclear; meiose inclui duas divisões após uma replicação, reduz ploidia e promove variabilidade genética."
+      ],
+      "worked": [
+        "Em organismo diploide 2n=46, mitose normal origina núcleos 2n=46; meiose normal produz núcleos n=23, considerando gametogênese humana."
+      ],
+      "warnings": [
+        "Nem toda meiose produz quatro gametas funcionais: na ovogênese há divisão desigual."
+      ],
+      "check": [
+        "Crossing-over típico ocorre na prófase I meiótica."
+      ]
+    }
+  },
+  "Histologia": {
+    "Tecido epitelial": {
+      "theory": [
+        "Epitélios apresentam células próximas, pouca matriz extracelular, polaridade e associação à membrana basal. Revestimento, absorção, proteção e secreção dependem da organização celular."
+      ],
+      "worked": [
+        "Epitélio pavimentoso simples dos alvéolos favorece trocas gasosas; epitélio estratificado da epiderme protege contra agressões."
+      ],
+      "warnings": [
+        "Epitélios são geralmente avasculares e recebem nutrientes por difusão dos tecidos subjacentes."
+      ],
+      "check": [
+        "Número de camadas e forma celular são critérios de classificação."
+      ]
+    },
+    "Epitélio glandular": {
+      "theory": [
+        "Glândulas são especializações secretoras. Exócrinas lançam produtos em superfícies ou lúmens, geralmente por ductos; endócrinas liberam hormônios no meio intersticial, alcançando a circulação."
+      ],
+      "worked": [
+        "Glândulas salivares são exócrinas; células das ilhotas pancreáticas secretam hormônios de maneira endócrina."
+      ],
+      "warnings": [
+        "Um órgão pode exercer funções exócrinas e endócrinas, como o pâncreas."
+      ],
+      "check": [
+        "Glândula tireoide é endócrina."
+      ]
+    },
+    "Tecido conjuntivo": {
+      "theory": [
+        "Tecidos conjuntivos apresentam matriz extracelular variável com fibras e substância fundamental; células como fibroblastos participam da síntese e manutenção da matriz."
+      ],
+      "worked": [
+        "Tendões ricos em colágeno organizado resistem à tração em direção predominante; conjuntivo frouxo permite suporte e trocas em diversas regiões."
+      ],
+      "warnings": [
+        "Matriz extracelular não é material inerte."
+      ],
+      "check": [
+        "Colágeno contribui para resistência mecânica à tração."
+      ]
+    },
+    "Tecido adiposo": {
+      "theory": [
+        "Tecido adiposo contém adipócitos e participa de armazenamento energético, isolamento e sinalização endócrina. Adiposo marrom possui especialização para termogênese."
+      ],
+      "worked": [
+        "Em adipócitos marrons, UCP1 permite dissipação do gradiente de prótons mitocondrial como calor, reduzindo acoplamento à síntese de ATP."
+      ],
+      "warnings": [
+        "Tecido adiposo não é apenas depósito passivo de gordura."
+      ],
+      "check": [
+        "Adiposo branco secreta moléculas sinalizadoras, incluindo leptina."
+      ]
+    },
+    "Tecido cartilaginoso": {
+      "theory": [
+        "Cartilagem contém condrócitos em matriz rica em componentes extracelulares. Avascularidade limita reparo e influencia nutrição por difusão. Tipos incluem hialina, elástica e fibrocartilagem."
+      ],
+      "worked": [
+        "Cartilagem hialina articular distribui cargas e reduz atrito; fibrocartilagem dos discos intervertebrais resiste a combinações de compressão e tração."
+      ],
+      "warnings": [
+        "Cartilagem não apresenta a mesma mineralização e vascularização do osso típico."
+      ],
+      "check": [
+        "Condroblastos sintetizam componentes da matriz cartilaginosa."
+      ]
+    },
+    "Tecido ósseo": {
+      "theory": [
+        "Osso possui matriz orgânica rica em colágeno tipo I e fase mineral com cristais de fosfato de cálcio. Osteoblastos formam matriz, osteócitos participam da manutenção e osteoclastos reabsorvem osso."
+      ],
+      "worked": [
+        "Na remodelação, reabsorção osteoclástica e formação osteoblástica permitem renovação estrutural e adaptação a estímulos."
+      ],
+      "warnings": [
+        "Osso é tecido vivo, não estrutura mineral inerte."
+      ],
+      "check": [
+        "A matriz mineral contribui para rigidez; colágeno para resistência à tração."
+      ]
+    },
+    "Tecido sanguíneo": {
+      "theory": [
+        "Sangue é tecido conjuntivo especializado com plasma e elementos figurados. Hemácias transportam gases, leucócitos participam da defesa e plaquetas contribuem para hemostasia."
+      ],
+      "worked": [
+        "A hemoglobina das hemácias liga oxigênio; na lesão vascular, plaquetas aderem e integram a formação do tampão hemostático."
+      ],
+      "warnings": [
+        "Plasma não é sinônimo de soro; soro é obtido após coagulação, com diferenças em fatores de coagulação."
+      ],
+      "check": [
+        "Hemácias maduras humanas normalmente não possuem núcleo."
+      ]
+    },
+    "Músculo esquelético": {
+      "theory": [
+        "Fibras musculares esqueléticas são estriadas, multinucleadas e organizadas em sarcômeros. Contração envolve deslizamento de filamentos de actina e miosina, regulado por Ca²⁺ e ATP."
+      ],
+      "worked": [
+        "Durante contração, as linhas Z aproximam-se; a banda A mantém aproximadamente seu comprimento enquanto regiões I e H diminuem."
+      ],
+      "warnings": [
+        "Filamentos de actina e miosina não encurtam significativamente no modelo de deslizamento."
+      ],
+      "check": [
+        "A junção neuromuscular transmite o sinal do neurônio motor à fibra."
+      ]
+    },
+    "Músculo cardíaco e liso": {
+      "theory": [
+        "Músculo cardíaco é estriado, com células conectadas por discos intercalares; músculo liso não apresenta sarcômeros organizados em estriações típicas. Ambos são predominantemente involuntários."
+      ],
+      "worked": [
+        "Junções comunicantes no miocárdio favorecem coordenação elétrica; músculo liso intestinal contribui para movimentos peristálticos."
+      ],
+      "warnings": [
+        "Involuntário não significa ausência de controle neural ou hormonal."
+      ],
+      "check": [
+        "Músculo cardíaco possui sarcômeros; músculo liso não possui a organização sarcomérica típica."
+      ]
+    },
+    "Tecido nervoso": {
+      "theory": [
+        "Tecido nervoso reúne neurônios e células gliais. Neurônios recebem, integram e transmitem sinais; glia desempenha funções de suporte, mielinização, defesa e regulação do ambiente."
+      ],
+      "worked": [
+        "Oligodendrócitos formam mielina no sistema nervoso central; células de Schwann desempenham essa função no periférico."
+      ],
+      "warnings": [
+        "Glia não é mero preenchimento passivo."
+      ],
+      "check": [
+        "Mielina favorece condução saltatória em axônios mielinizados."
+      ]
+    }
+  },
+  "Embriologia": {
+    "Gametogênese": {
+      "theory": [
+        "Gametogênese inclui proliferação, meiose e diferenciação de células germinativas. Redução cromossômica e recombinação contribuem para continuidade e variabilidade genética."
+      ],
+      "worked": [
+        "Em seres humanos, espermatogênese pode originar quatro espermátides haploides por espermatócito primário; na ovogênese, divisões desiguais preservam citoplasma em uma célula principal."
+      ],
+      "warnings": [
+        "Nem todo produto haploide da meiose torna-se gameta funcional."
+      ],
+      "check": [
+        "Gametas humanos normais têm 23 cromossomos."
+      ]
+    },
+    "Fecundação": {
+      "theory": [
+        "Fecundação envolve interação e fusão de gametas e combinação de genomas parentais. Mecanismos celulares reduzem a possibilidade de poliespermia."
+      ],
+      "worked": [
+        "A fusão de gametas humanos haploides contribui para restaurar a condição diploide no zigoto, que inicia desenvolvimento embrionário."
+      ],
+      "warnings": [
+        "Fecundação não é sinônimo de implantação no útero."
+      ],
+      "check": [
+        "O zigoto recebe contribuição genética nuclear dos dois gametas."
+      ]
+    },
+    "Clivagem": {
+      "theory": [
+        "Clivagem consiste em divisões mitóticas iniciais do embrião, formando blastômeros. Nas primeiras divisões, aumento do número de células pode ocorrer sem crescimento proporcional do volume total."
+      ],
+      "worked": [
+        "De um zigoto para quatro blastômeros por duas divisões sucessivas ideais, cada célula é menor que a original, se o volume total permanece semelhante."
+      ],
+      "warnings": [
+        "Clivagem não é meiose nem diferenciação completa de órgãos."
+      ],
+      "check": [
+        "Os blastômeros resultam de divisões do embrião inicial."
+      ]
+    },
+    "Mórula": {
+      "theory": [
+        "Mórula é estágio embrionário multicelular compacto anterior à formação de cavidade característica do blastocisto em mamíferos. Compactação altera contatos entre blastômeros."
+      ],
+      "worked": [
+        "No desenvolvimento humano típico, a mórula forma-se aproximadamente no terceiro ou quarto dia após fecundação, com variação biológica."
+      ],
+      "warnings": [
+        "Não confunda mórula sólida com blastocisto cavitado."
+      ],
+      "check": [
+        "A mórula sucede as primeiras clivagens."
+      ]
+    },
+    "Blastocisto": {
+      "theory": [
+        "Blastocisto de mamíferos apresenta cavidade, trofectoderma e massa celular interna. A massa interna contribui para linhagens embrionárias; o trofectoderma contribui para estruturas placentárias."
+      ],
+      "worked": [
+        "Durante desenvolvimento humano inicial, o blastocisto expande-se e pode eclodir da zona pelúcida antes da implantação."
+      ],
+      "warnings": [
+        "Trofectoderma não origina sozinho todo o embrião."
+      ],
+      "check": [
+        "A cavidade do blastocisto é chamada blastocele."
+      ]
+    },
+    "Implantação": {
+      "theory": [
+        "Implantação envolve adesão e interação do blastocisto com endométrio receptivo, seguida de invasão regulada por células trofoblásticas. Depende de sincronização embrionária e uterina."
+      ],
+      "worked": [
+        "No desenvolvimento humano típico, implantação inicia-se cerca de seis a sete dias após fecundação, com variações individuais."
+      ],
+      "warnings": [
+        "Implantação e fecundação são eventos distintos."
+      ],
+      "check": [
+        "O endométrio é o revestimento interno do útero."
+      ]
+    },
+    "Gastrulação": {
+      "theory": [
+        "Gastrulação reorganiza células embrionárias e estabelece os três folhetos germinativos em vertebrados: ectoderma, mesoderma e endoderma. Esses tecidos originam diferentes linhagens."
+      ],
+      "worked": [
+        "Ectoderma contribui para epiderme e sistema nervoso; mesoderma para músculo e muitos tecidos conjuntivos; endoderma para epitélios de partes digestórias e respiratórias."
+      ],
+      "warnings": [
+        "Órgãos frequentemente contêm tecidos originários de mais de um folheto."
+      ],
+      "check": [
+        "O sistema nervoso deriva principalmente do ectoderma."
+      ]
+    },
+    "Neurulação": {
+      "theory": [
+        "Neurulação forma o tubo neural a partir de neuroectoderma em vertebrados, por processos morfogenéticos específicos. Células da crista neural migram e originam várias estruturas."
+      ],
+      "worked": [
+        "O tubo neural contribui para encéfalo e medula espinal; crista neural origina, entre outras estruturas, componentes do sistema nervoso periférico."
+      ],
+      "warnings": [
+        "Não confunda tubo neural com notocorda, que participa da sinalização do desenvolvimento axial."
+      ],
+      "check": [
+        "Neurulação ocorre após o estabelecimento inicial dos folhetos."
+      ]
+    },
+    "Organogênese": {
+      "theory": [
+        "Organogênese resulta de proliferação, diferenciação, migração celular, sinalização e remodelação tecidual. Interações entre tecidos coordenam formação de estruturas funcionais."
+      ],
+      "worked": [
+        "Durante desenvolvimento de membros, sinais espaciais e temporais coordenam crescimento e identidade de segmentos; diferentes linhagens contribuem para músculos, ossos e revestimentos."
+      ],
+      "warnings": [
+        "Desenvolvimento de órgãos não ocorre simultaneamente nem termina todo no mesmo estágio."
+      ],
+      "check": [
+        "Diferenciação celular depende de regulação da expressão gênica."
+      ]
+    },
+    "Placenta e anexos": {
+      "theory": [
+        "Placenta humana é interface materno-fetal para trocas, sinalização endócrina e outras funções. Âmnio, córion, saco vitelino e alantoide apresentam papéis no desenvolvimento e variam entre vertebrados."
+      ],
+      "worked": [
+        "Oxigênio e nutrientes atravessam a interface placentária por mecanismos específicos; sangue materno e fetal normalmente circulam em compartimentos distintos."
+      ],
+      "warnings": [
+        "Placenta não bloqueia todas as substâncias ou agentes infecciosos."
+      ],
+      "check": [
+        "O líquido amniótico contribui para proteção mecânica do embrião e feto."
+      ]
+    }
+  }
+};
 function norm(s:string){return s.toLocaleLowerCase("pt-BR").normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim();}
 export function getDeepChapter(subject:string,topic:string,heading:string):DeepChapter|undefined{
  const key=norm(heading);
+ if(norm(subject)==="biologia"){const group=Object.entries(biologyEditorial).find(([label])=>norm(label)===norm(topic))?.[1];const entry=group&&Object.entries(group).find(([label])=>norm(label)===key);if(entry)return entry[1];}
  if(norm(subject)==="quimica"){const group=Object.entries(chemistryEditorial).find(([label])=>norm(label)===norm(topic))?.[1];const entry=group&&Object.entries(group).find(([label])=>norm(label)===key);if(entry)return entry[1];}
  if(norm(subject)==="fisica"){const group=Object.entries(physicsEditorial).find(([label])=>norm(label)===norm(topic))?.[1];const entry=group&&Object.entries(group).find(([label])=>norm(label)===key);if(entry)return entry[1];}
  if(norm(subject)==="portugues"){const group=Object.entries(portugueseEditorial).find(([label])=>norm(label)===norm(topic))?.[1];const entry=group&&Object.entries(group).find(([label])=>norm(label)===key);if(entry)return entry[1];}
