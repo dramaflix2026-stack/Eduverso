@@ -2554,9 +2554,171 @@ const algebraEditorial:Record<string,DeepChapter>={
     ]
   }
 };
+const highSchoolEditorial:Record<string,Record<string,DeepChapter>>={
+  "Conjuntos numéricos": {
+    "Conceitos e fundamentos": {
+      "theory": [
+        "Os naturais N representam contagens; adotamos a inclusão de zero. Os inteiros Z acrescentam os opostos negativos dos naturais e permitem representar saldos e temperaturas abaixo de zero.",
+        "Os racionais Q são quocientes de inteiros com denominador não nulo. Incluem inteiros, decimais finitos e dízimas periódicas. Os irracionais não admitem essa representação fracionária.",
+        "Os reais R reúnem racionais e irracionais e correspondem aos pontos da reta real. Classificar um número exige observar seu valor, não apenas a aparência de sua escrita."
+      ],
+      "worked": [
+        "−8 pertence a Z, Q e R, pois −8=−8/1.",
+        "√16=4 é natural, enquanto √2 é irracional."
+      ],
+      "warnings": [
+        "Nem todo radical é irracional; simplifique antes de classificar."
+      ],
+      "check": [
+        "Classifique 0,125: racional, pois 0,125=1/8."
+      ]
+    },
+    "Inclusão entre conjuntos": {
+      "theory": [
+        "A cadeia N⊂Z⊂Q⊂R indica inclusão própria: cada conjunto está contido no seguinte, mas não coincide com ele. Os irracionais são os reais que não pertencem a Q.",
+        "O símbolo de pertinência relaciona elemento e conjunto; o de inclusão relaciona conjuntos. Assim, 3 pertence a N, enquanto N está contido em Z.",
+        "A classificação mais específica identifica o menor conjunto da cadeia que contém o número. A união de racionais e irracionais é R e sua interseção é vazia."
+      ],
+      "worked": [
+        "−5 pertence a Z, Q e R, mas não a N.",
+        "3/2 pertence a Q e R, mas não a Z."
+      ],
+      "warnings": [
+        "Não confunda pertinência de um número com inclusão entre conjuntos."
+      ],
+      "check": [
+        "Todo inteiro é racional? Sim, pois n=n/1."
+      ]
+    },
+    "Dízimas e irracionais": {
+      "theory": [
+        "Um racional possui expansão decimal finita ou eventualmente periódica. Uma dízima periódica pode ser convertida em fração usando uma potência de dez para alinhar os períodos e subtrair as igualdades.",
+        "Uma fração irredutível tem expansão decimal finita exatamente quando seu denominador positivo contém apenas fatores primos 2 e 5. Outros fatores produzem expansão eventualmente periódica.",
+        "Irracionais possuem expansão decimal infinita não periódica. Aproximações decimais de π ou √2 são racionais, mas não são iguais aos números originais."
+      ],
+      "worked": [
+        "Se x=0,272727..., então 100x−x=27, logo x=27/99=3/11.",
+        "7/40=0,175 é finito, pois 40=2³×5."
+      ],
+      "warnings": [
+        "Uma expansão infinita não é necessariamente irracional: verifique a periodicidade."
+      ],
+      "check": [
+        "Converta 0,1666...: 10x−x=1,5, logo x=1/6."
+      ]
+    }
+  },
+  "Potenciação e radiciação": {
+    "Conceitos e fundamentos": {
+      "theory": [
+        "Potências com expoente inteiro positivo representam produtos de fatores iguais. Para base não nula, o expoente zero resulta em 1 e expoentes negativos representam recíprocos.",
+        "A radiciação inverte a potenciação sob restrições de domínio. Raízes reais de índice par exigem radicando não negativo; raízes de índice ímpar admitem qualquer real.",
+        "Expoentes racionais relacionam raízes e potências: para a positivo, a^(m/n) é a raiz de índice n de aᵐ. Essa escrita permite aplicar propriedades de potências ao cálculo de radicais."
+      ],
+      "worked": [
+        "16^(3/4)=2³=8.",
+        "27^(−2/3)=1/3²=1/9."
+      ],
+      "warnings": [
+        "A raiz principal de índice par não é negativa."
+      ],
+      "check": [
+        "Calcule 81^(1/2): 9."
+      ]
+    },
+    "Produto de potências": {
+      "theory": [
+        "Para potências de mesma base positiva e expoentes reais, o produto é obtido somando os expoentes. Para expoentes inteiros, a propriedade também vale para bases negativas não nulas.",
+        "A divisão de potências de mesma base subtrai expoentes, desde que o denominador exista e seja não nulo. A potência de potência multiplica expoentes nas condições em que as expressões são definidas.",
+        "Quando as bases são diferentes, não se somam expoentes indiscriminadamente. Se os expoentes forem iguais e as operações estiverem definidas, podemos reunir os fatores em uma potência do produto."
+      ],
+      "worked": [
+        "2⁵×2⁻²=2³=8.",
+        "3⁴×2⁴=6⁴=1296."
+      ],
+      "warnings": [
+        "A soma a²+a³ não é igual a a⁵."
+      ],
+      "check": [
+        "Simplifique 5⁷÷5³: 5⁴=625."
+      ]
+    },
+    "Raiz e potência": {
+      "theory": [
+        "A raiz quadrada principal de a≥0 é o único número não negativo cujo quadrado é a. Por isso, √(x²)=|x| para qualquer real x.",
+        "Para raízes de índice ímpar, a operação inversa preserva o sinal: a raiz cúbica de x³ é x. A diferença entre índices pares e ímpares decorre da simetria das potências pares.",
+        "Simplificar radicais exige extrair potências perfeitas. Em produtos de radicandos não negativos, podemos separar a raiz em fatores e reunir radicais semelhantes por seus coeficientes."
+      ],
+      "worked": [
+        "√(−9)²=9.",
+        "√48+√27=4√3+3√3=7√3."
+      ],
+      "warnings": [
+        "Não confunda √(x²) com x quando x é negativo."
+      ],
+      "check": [
+        "Simplifique √(16x²): 4|x|."
+      ]
+    }
+  },
+  "Produtos notáveis e fatoração": {
+    "Conceitos e fundamentos": {
+      "theory": [
+        "Produtos notáveis são identidades obtidas pela distributividade. O quadrado da soma inclui os quadrados das parcelas e duas vezes seu produto.",
+        "Fatoração transforma uma soma em produto, permitindo reconhecer fatores comuns e identidades. A expansão do produto recupera a expressão original e serve como verificação.",
+        "A escolha da técnica depende da estrutura: fator comum, trinômio quadrado perfeito ou diferença de quadrados. Fatorar pode facilitar a resolução de equações pelo produto nulo."
+      ],
+      "worked": [
+        "(2x+5)²=4x²+20x+25.",
+        "x²+10x+25=(x+5)²."
+      ],
+      "warnings": [
+        "Não omita o termo misto."
+      ],
+      "check": [
+        "Fatore x²+8x+16: (x+4)²."
+      ]
+    },
+    "Quadrado da diferença": {
+      "theory": [
+        "A identidade (a−b)²=a²−2ab+b² decorre de multiplicar (a−b) por si mesmo. Os dois produtos cruzados são negativos e o último produto é positivo.",
+        "A identidade permite expandir expressões e reconhecer trinômios quadrados perfeitos. Para fatorar, confira se o termo central corresponde a menos duas vezes o produto das bases dos quadrados extremos.",
+        "Em cálculo mental, podemos escrever um número próximo de uma potência de dez como diferença. Isso reduz a multiplicação a quadrados simples e uma correção."
+      ],
+      "worked": [
+        "(3x−4)²=9x²−24x+16.",
+        "97²=(100−3)²=10000−600+9=9409."
+      ],
+      "warnings": [
+        "O último termo é +b², não −b²."
+      ],
+      "check": [
+        "Fatore 4x²−12x+9: (2x−3)²."
+      ]
+    },
+    "Diferença de quadrados": {
+      "theory": [
+        "A identidade a²−b²=(a−b)(a+b) resulta do cancelamento dos termos cruzados. Os fatores são conjugados e sua multiplicação recupera a diferença original.",
+        "Identifique quadrados perfeitos nos coeficientes e expoentes. Quando houver fator comum, extraia-o primeiro; depois examine se a diferença restante também admite fatoração.",
+        "Em equações, o produto nulo permite encontrar raízes. Em frações algébricas, o cancelamento de fatores não elimina as restrições do domínio original."
+      ],
+      "worked": [
+        "25x²−49=(5x−7)(5x+7).",
+        "(x²−9)/(x+3)=x−3 para x diferente de −3."
+      ],
+      "warnings": [
+        "A soma de quadrados não segue essa identidade."
+      ],
+      "check": [
+        "Fatore x⁴−16: (x²+4)(x−2)(x+2)."
+      ]
+    }
+  }
+};
 function norm(s:string){return s.toLocaleLowerCase("pt-BR").normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim();}
 export function getDeepChapter(subject:string,topic:string,heading:string):DeepChapter|undefined{
  const key=norm(heading);
+ if(norm(subject)==="matematica"){const group=Object.entries(highSchoolEditorial).find(([label])=>norm(label)===norm(topic))?.[1];const entry=group&&Object.entries(group).find(([label])=>norm(label)===key);if(entry)return entry[1];}
  if(norm(subject)==="matematica"&&norm(topic)==="algebra"){const entry=Object.entries(algebraEditorial).find(([label])=>norm(label)===key);if(entry)return entry[1];}
  if(norm(subject)==="matematica"&&norm(topic)==="operacoes"){const entry=Object.entries(operationsEditorial).find(([label])=>norm(label)===key);if(entry)return entry[1];}
  if(norm(subject)==="matematica"&&norm(topic)==="funcoes"){const entry=Object.entries(functionsEditorial).find(([label])=>norm(label)===key);if(entry)return entry[1];}
