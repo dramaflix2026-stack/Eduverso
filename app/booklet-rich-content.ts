@@ -10919,6 +10919,178 @@ const portugueseEditorial:Record<string,Record<string,DeepChapter>>={
         "Classifique 'A praça era ampla. Ao anoitecer, os músicos chegaram'. Resposta: descrição seguida de narração."
       ]
     }
+  },
+  "Variação linguística": {
+    "Língua e diversidade": {
+      "theory": [
+        "A língua é um sistema de comunicação compartilhado por comunidades, mas não constitui um conjunto homogêneo de formas. Seus usos variam conforme fatores sociais, históricos e situacionais.",
+        "As variedades linguísticas possuem regularidades próprias de pronúncia, vocabulário e gramática. A diversidade não significa ausência de organização.",
+        "A análise sociolinguística investiga essas regularidades e as condições de uso, distinguindo descrição científica de prescrições destinadas a determinados contextos formais."
+      ],
+      "worked": [
+        "Mandioca e aipim podem designar o mesmo alimento em diferentes comunidades.",
+        "Nós vamos e a gente vai apresentam estruturas de concordância distintas."
+      ],
+      "warnings": [
+        "Não confunda diversidade linguística com ausência de regras."
+      ],
+      "check": [
+        "Por que diferentes comunidades empregam palavras distintas para o mesmo referente? Resposta: porque os usos linguísticos se desenvolvem em contextos sociais e históricos diversos."
+      ]
+    },
+    "Variação regional": {
+      "theory": [
+        "A variação regional, também denominada diatópica, envolve diferenças associadas à distribuição geográfica dos falantes.",
+        "Pode manifestar-se no léxico, na pronúncia e em construções gramaticais. As fronteiras linguísticas não coincidem necessariamente com limites administrativos.",
+        "Migrações, contatos entre comunidades e circulação de conteúdos influenciam a distribuição das variantes. Uma expressão regional não identifica de maneira inequívoca a origem de um indivíduo."
+      ],
+      "worked": [
+        "Mexerica e bergamota são denominações regionais de frutos cítricos.",
+        "A realização do r em final de sílaba apresenta diferenças entre variedades brasileiras."
+      ],
+      "warnings": [
+        "Não atribua uma variante exclusivamente a todos os habitantes de um estado."
+      ],
+      "check": [
+        "Classifique a alternância regional entre aipim e macaxeira. Resposta: variação diatópica de natureza lexical."
+      ]
+    },
+    "Variação social": {
+      "theory": [
+        "A variação social ou diastrática relaciona usos linguísticos a redes de convivência, gerações, grupos profissionais e outras dimensões da organização social.",
+        "As diferenças podem envolver vocabulário especializado, pronúncia e estruturas gramaticais. Um falante participa de múltiplos grupos e pode mobilizar repertórios diferentes.",
+        "A descrição dessas variedades não estabelece uma hierarquia de capacidade intelectual. O prestígio atribuído a determinadas formas depende de processos sociais e históricos."
+      ],
+      "worked": [
+        "Profissionais de informática empregam termos como depuração em contextos técnicos.",
+        "Grupos de estudantes podem compartilhar expressões próprias de sua convivência."
+      ],
+      "warnings": [
+        "Não deduza escolaridade ou competência individual a partir de uma expressão isolada."
+      ],
+      "check": [
+        "Classifique o vocabulário especializado compartilhado por uma profissão. Resposta: manifestação de variação social."
+      ]
+    },
+    "Variação histórica": {
+      "theory": [
+        "A variação histórica ou diacrônica corresponde às transformações linguísticas observadas ao longo do tempo. Pode atingir sons, grafias, significados e estruturas gramaticais.",
+        "Mudanças surgem e se difundem por processos de interação social. Formas antigas podem coexistir com formas novas durante períodos prolongados.",
+        "A análise histórica deve distinguir mudanças efetivas na língua de reformas ortográficas, que alteram convenções de escrita sem necessariamente modificar a fala."
+      ],
+      "worked": [
+        "Vossa mercê passou por transformações históricas que contribuíram para a formação de você.",
+        "Pharmacia e farmácia ilustram mudanças nas convenções ortográficas."
+      ],
+      "warnings": [
+        "Não interprete toda mudança ortográfica como mudança de pronúncia."
+      ],
+      "check": [
+        "Qual dimensão da variação explica a transformação histórica de vossa mercê em você? Resposta: diacrônica."
+      ]
+    },
+    "Variação situacional e registro": {
+      "theory": [
+        "A variação situacional ou diafásica decorre da adaptação do repertório linguístico à finalidade, aos interlocutores e às circunstâncias comunicativas.",
+        "O registro pode variar em formalidade, grau de especialização e planejamento. Uma mesma pessoa pode utilizar formas diferentes em uma conversa familiar e em um relatório profissional.",
+        "A adequação não depende exclusivamente da formalidade: instruções técnicas exigem precisão, enquanto uma conversa informal pode favorecer espontaneidade e proximidade."
+      ],
+      "worked": [
+        "Oi, tudo bem? pode ser adequado em uma conversa entre amigos.",
+        "Solicito informações sobre o prazo de entrega pode ser adequado em uma comunicação administrativa."
+      ],
+      "warnings": [
+        "Não suponha que o registro mais formal seja sempre o mais adequado."
+      ],
+      "check": [
+        "Adapte 'Me manda o arquivo' a um e-mail profissional. Resposta possível: Por favor, envie-me o arquivo."
+      ]
+    },
+    "Oralidade e escrita": {
+      "theory": [
+        "Oralidade e escrita são modalidades de realização linguística com recursos e condições de produção distintos. Ambas podem apresentar diferentes graus de planejamento e formalidade.",
+        "Na fala, entonação, gestos e interação imediata podem contribuir para o sentido. Na escrita, pontuação, organização gráfica e explicitação de referências desempenham funções importantes.",
+        "As modalidades formam um contínuo de práticas: uma palestra pode ser cuidadosamente planejada, enquanto uma mensagem escrita pode ser espontânea."
+      ],
+      "worked": [
+        "Uma palestra acadêmica é oral e pode apresentar registro formal.",
+        "Uma mensagem instantânea entre amigos é escrita e pode apresentar registro informal."
+      ],
+      "warnings": [
+        "Não associe automaticamente oralidade a informalidade e escrita a formalidade."
+      ],
+      "check": [
+        "Uma conferência científica preparada previamente é exemplo de quê? Resposta: oralidade planejada, geralmente formal."
+      ]
+    },
+    "Norma-padrão e norma culta": {
+      "theory": [
+        "A norma-padrão é um modelo de referência codificado em gramáticas, dicionários e convenções de escrita, utilizado especialmente em contextos institucionais e escolares.",
+        "A norma culta corresponde a usos efetivos de falantes escolarizados em determinadas situações, podendo apresentar diferenças em relação às prescrições tradicionais.",
+        "Distinguir os conceitos permite ensinar convenções formais sem ignorar a realidade linguística. A adequação textual considera o gênero e as exigências comunicativas."
+      ],
+      "worked": [
+        "A tradição normativa recomenda Avisaram-me no início da oração.",
+        "Me avisaram ocorre amplamente no português brasileiro, inclusive entre falantes escolarizados."
+      ],
+      "warnings": [
+        "Não trate norma-padrão e norma culta como conceitos necessariamente idênticos."
+      ],
+      "check": [
+        "Qual conceito designa o modelo codificado de referência? Resposta: norma-padrão."
+      ]
+    },
+    "Preconceito linguístico": {
+      "theory": [
+        "Preconceito linguístico consiste na desvalorização de pessoas ou grupos com base em seus modos de falar. Frequentemente se associa a desigualdades sociais e regionais.",
+        "A sociolinguística reconhece que variedades possuem padrões estruturais. O ensino da norma-padrão amplia possibilidades comunicativas, mas não exige desqualificar repertórios de origem.",
+        "É possível orientar uma adequação textual de maneira respeitosa, explicando as convenções exigidas pelo contexto sem atribuir inferioridade ao falante."
+      ],
+      "worked": [
+        "Orientar a revisão de um relatório segundo convenções formais é ensino de adequação.",
+        "Ridicularizar alguém por seu sotaque é manifestação de preconceito linguístico."
+      ],
+      "warnings": [
+        "Não confunda correção contextual de um texto com julgamento do valor de uma pessoa."
+      ],
+      "check": [
+        "Como orientar uma variante em uma redação formal sem preconceito? Resposta: explicar a convenção exigida pelo gênero, respeitando o repertório do estudante."
+      ]
+    },
+    "Gírias e linguagens de grupos": {
+      "theory": [
+        "Gírias são expressões associadas a práticas informais e redes de convivência, podendo marcar pertencimento, identidade e proximidade entre interlocutores.",
+        "Linguagens de grupos também incluem jargões profissionais e vocabulários especializados. Diferentemente de muitas gírias, termos técnicos podem ser necessários em situações formais.",
+        "A circulação de expressões pode ampliar seu alcance e modificar seu significado. A adequação depende do público, da finalidade e da possibilidade de compreensão."
+      ],
+      "worked": [
+        "Dar um rolê é uma expressão informal associada a passeio ou saída.",
+        "Hemograma é um termo técnico empregado na área da saúde."
+      ],
+      "warnings": [
+        "Não classifique todo vocabulário especializado como gíria."
+      ],
+      "check": [
+        "Diferencie gíria e jargão técnico. Resposta: a primeira costuma marcar usos informais e pertencimento; o segundo atende a necessidades comunicativas especializadas."
+      ]
+    },
+    "Revisão de adequação": {
+      "theory": [
+        "A revisão de adequação começa pela identificação do gênero, do público, da finalidade e do suporte. Esses elementos orientam escolhas de vocabulário, estrutura e registro.",
+        "Examine se expressões regionais, técnicas ou informais contribuem para o objetivo ou dificultam a compreensão. Preserve marcas de identidade quando forem pertinentes ao gênero.",
+        "Em textos escolares formais, revise as convenções solicitadas sem confundir diferenças de variedade com incapacidade linguística. Justifique cada alteração por sua função comunicativa."
+      ],
+      "worked": [
+        "Uma entrevista pode preservar marcas de oralidade relevantes à voz do entrevistado.",
+        "Um relatório técnico deve privilegiar terminologia precisa e referências inequívocas."
+      ],
+      "warnings": [
+        "Não elimine automaticamente marcas de variedade de todos os gêneros."
+      ],
+      "check": [
+        "Adapte 'A gente terminou o teste e deu tudo certo' a um relatório. Resposta possível: A equipe concluiu o teste, que apresentou resultados satisfatórios."
+      ]
+    }
   }
 };
 function norm(s:string){return s.toLocaleLowerCase("pt-BR").normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim();}
