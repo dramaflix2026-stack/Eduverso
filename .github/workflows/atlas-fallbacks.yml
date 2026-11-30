@@ -1,0 +1,49 @@
+name: Atlas - referências anatômicas provisórias
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/atlas-fallbacks.yml']
+permissions:
+  contents: write
+jobs:
+  stage:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Convert licensed reference diagrams to WebP
+        run: |
+          python -m pip install --quiet Pillow cairosvg
+          python - <<'PY'
+          import json, io, urllib.request
+          from pathlib import Path
+          from PIL import Image
+          import cairosvg
+          folder=Path("atlas-upload")
+          sources=json.loads((folder/"fallback-sources.json").read_text())
+          for item in sources:
+              target=folder/f"{item['id']:03d}.webp"
+              if target.exists() or list(folder.glob(f"atlas_{item['id']:03d}_attempt_*.webp")):
+                  continue
+              req=urllib.request.Request(item["asset"],headers={"User-Agent":"EduversoAtlas/1.0 (licensed educational illustration import; eduv ersoai.com.br)".replace("eduv erso","eduverso")})
+              with urllib.request.urlopen(req,timeout=25) as resp:
+                  raw=resp.read(8*1024*1024)
+              if item["asset"].endswith(".svg"):
+                  raw=cairosvg.svg2png(bytestring=raw,output_width=900,unsafe=False)
+              with Image.open(io.BytesIO(raw)) as im:
+                  im=im.convert("RGBA")
+                  im.thumbnail((920,920),Image.Resampling.LANCZOS)
+                  canvas=Image.new("RGBA",(1024,1024),(26,12,45,255))
+                  canvas.alpha_composite(im,((1024-im.width)//2,(1024-im.height)//2))
+                  canvas.convert("RGB").save(target,"WEBP",quality=94)
+              print("Staged",target)
+          PY
+      - name: Commit references if missing
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add atlas-upload/*.webp
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "assets: stage licensed provisional Atlas references"
+          git push origin HEAD:main
