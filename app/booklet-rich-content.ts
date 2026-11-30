@@ -11609,9 +11609,174 @@ const portugueseEditorial:Record<string,Record<string,DeepChapter>>={
     }
   }
 };
+const physicsEditorial:Record<string,Record<string,DeepChapter>>={
+  "Cinemática": {
+    "Referencial e trajetória": {
+      "theory": [
+        "A posição é definida em relação a um sistema de coordenadas e a um relógio. Um corpo pode estar em repouso em um referencial e em movimento em outro.",
+        "Para velocidades clássicas em referenciais com translação uniforme, vA/B=vA−vB. A trajetória também depende do observador."
+      ],
+      "worked": [
+        "Um trem a 20 m/s transporta um passageiro que caminha a 2 m/s no mesmo sentido: em relação ao solo, sua velocidade é 22 m/s.",
+        "Uma bola solta dentro de um trem uniforme cai verticalmente para o passageiro, mas descreve uma parábola para o observador externo."
+      ],
+      "warnings": [
+        "Não confunda trajetória com deslocamento."
+      ],
+      "check": [
+        "Dois carros seguem a 15 m/s no mesmo sentido. Velocidade relativa? 0 m/s."
+      ]
+    },
+    "Deslocamento e distância": {
+      "theory": [
+        "Em uma dimensão, Δs=sf−si; o sinal indica o sentido escolhido para o eixo.",
+        "A distância percorrida soma os comprimentos de todos os trechos e nunca é negativa. O módulo do deslocamento não supera a distância."
+      ],
+      "worked": [
+        "De x=2 m até x=9 m e depois x=4 m: distância=7+5=12 m; deslocamento=4−2=2 m.",
+        "Em uma volta completa de pista de 400 m, a distância é 400 m e o deslocamento é zero."
+      ],
+      "warnings": [
+        "Não some deslocamentos em módulo quando houver inversão de sentido."
+      ],
+      "check": [
+        "De x=8 m a x=−3 m diretamente: Δs=−11 m e distância=11 m."
+      ]
+    },
+    "Velocidade média": {
+      "theory": [
+        "A velocidade média vetorial é Δr/Δt; em uma dimensão, vm=Δs/Δt.",
+        "A rapidez média é distância total dividida pelo tempo total. Para converter km/h em m/s, divida por 3,6."
+      ],
+      "worked": [
+        "Um carro percorre 60 km em 1 h e 60 km em 2 h: rapidez média=120/3=40 km/h.",
+        "Em um percurso de ida e volta de 100 m em 50 s, a rapidez média é 4 m/s e a velocidade média é zero."
+      ],
+      "warnings": [
+        "Não use média aritmética das velocidades sem verificar os intervalos de tempo."
+      ],
+      "check": [
+        "Converta 72 km/h: 72/3,6=20 m/s."
+      ]
+    },
+    "Movimento uniforme": {
+      "theory": [
+        "No movimento retilíneo uniforme, a velocidade vetorial é constante e a aceleração é nula.",
+        "A função horária é s=s₀+vt; no gráfico s×t, a inclinação é v. Para encontros, iguale as posições no mesmo instante."
+      ],
+      "worked": [
+        "A parte de 0 m a 5 m/s e B de 100 m a −5 m/s: 5t=100−5t, logo t=10 s e s=50 m.",
+        "Se s₀=30 m e v=−3 m/s, o móvel passa pela origem em 10 s."
+      ],
+      "warnings": [
+        "Não interprete velocidade negativa como redução de rapidez."
+      ],
+      "check": [
+        "Um móvel parte de 12 m a 4 m/s. Após 6 s: s=36 m."
+      ]
+    },
+    "Aceleração média": {
+      "theory": [
+        "A aceleração média é Δv/Δt, expressa em m/s² no SI.",
+        "Em movimento unidimensional, rapidez aumenta quando velocidade e aceleração têm o mesmo sinal e diminui quando têm sinais opostos."
+      ],
+      "worked": [
+        "De 20 m/s para 8 m/s em 4 s: a=(8−20)/4=−3 m/s².",
+        "De −2 m/s para −10 m/s em 2 s: a=−4 m/s² e a rapidez aumenta."
+      ],
+      "warnings": [
+        "Aceleração negativa não implica necessariamente frenagem."
+      ],
+      "check": [
+        "De 5 m/s a 17 m/s em 3 s: a=4 m/s²."
+      ]
+    },
+    "MRUV e velocidade": {
+      "theory": [
+        "Para aceleração constante, v=v₀+at, tomando t como tempo decorrido.",
+        "O gráfico v×t é uma reta cuja inclinação é a aceleração. Uma mudança de sinal da velocidade indica inversão do movimento."
+      ],
+      "worked": [
+        "Com v₀=12 m/s e a=−3 m/s², o móvel para em 4 s.",
+        "Com v₀=−4 m/s e a=2 m/s², após 5 s a velocidade é 6 m/s; a inversão ocorre em 2 s."
+      ],
+      "warnings": [
+        "Não aplique a expressão com aceleração variável sem justificativa."
+      ],
+      "check": [
+        "Partindo de 2 m/s com a=3 m/s² por 6 s: v=20 m/s."
+      ]
+    },
+    "MRUV e posição": {
+      "theory": [
+        "Com aceleração constante, Δs=v₀t+at²/2. Eliminando t, obtém-se v²=v₀²+2aΔs.",
+        "A posição varia quadraticamente com o tempo; o deslocamento é a área algébrica sob o gráfico v×t."
+      ],
+      "worked": [
+        "Um carro a 20 m/s freia com a=−5 m/s²: 0=400−10Δs, logo Δs=40 m.",
+        "Do repouso com a=4 m/s² durante 3 s: Δs=4×9/2=18 m."
+      ],
+      "warnings": [
+        "Não confunda posição final com deslocamento nem omita o quadrado do tempo."
+      ],
+      "check": [
+        "Com v₀=4 m/s, a=2 m/s² e t=3 s: Δs=21 m."
+      ]
+    },
+    "Gráficos do movimento": {
+      "theory": [
+        "A inclinação do gráfico posição-tempo representa velocidade; a inclinação de velocidade-tempo representa aceleração.",
+        "A área algébrica sob v×t representa deslocamento; sob a×t representa variação da velocidade. Áreas abaixo do eixo têm sinal negativo."
+      ],
+      "worked": [
+        "Velocidade cresce de 2 a 8 m/s em 3 s: área do trapézio=(2+8)×3/2=15 m.",
+        "Um gráfico v×t com 4 m/s por 2 s e −2 m/s por 3 s fornece Δs=8−6=2 m e distância=14 m."
+      ],
+      "warnings": [
+        "Não confunda altura, inclinação e área do gráfico."
+      ],
+      "check": [
+        "Velocidade passa de 0 a 10 m/s em 5 s linearmente: a=2 m/s² e Δs=25 m."
+      ]
+    },
+    "Queda livre": {
+      "theory": [
+        "Sem resistência do ar e perto da superfície terrestre, a aceleração é aproximadamente constante e dirigida para baixo.",
+        "Escolhendo o eixo positivo para cima, a=−g. Para soltura do repouso, a distância de queda é gt²/2 e a rapidez é gt."
+      ],
+      "worked": [
+        "Uma pedra solta de 45 m, com g=10 m/s², leva √(90/10)=3 s para atingir o solo.",
+        "Após 3 s de queda a partir do repouso, a rapidez é 30 m/s."
+      ],
+      "warnings": [
+        "Não atribua maior aceleração gravitacional a objetos mais pesados no modelo ideal."
+      ],
+      "check": [
+        "De uma altura de 20 m, com g=10 m/s²: tempo de queda=2 s."
+      ]
+    },
+    "Lançamento oblíquo": {
+      "theory": [
+        "Desprezando o ar, decomponha v₀ em v₀x=v₀cosθ e v₀y=v₀senθ. A aceleração horizontal é zero e a vertical é −g.",
+        "Para lançamento e chegada à mesma altura, T=2v₀y/g, alcance=v₀xT e altura máxima=v₀y²/(2g) acima do lançamento."
+      ],
+      "worked": [
+        "Com v₀x=12 m/s, v₀y=10 m/s e g=10 m/s², T=2 s, alcance=24 m e altura máxima=5 m.",
+        "No ponto mais alto, vy=0, mas vx permanece constante e a aceleração gravitacional não desaparece."
+      ],
+      "warnings": [
+        "Não use a fórmula de alcance para alturas inicial e final diferentes."
+      ],
+      "check": [
+        "Com v₀y=15 m/s e g=10 m/s², o tempo de subida é 1,5 s."
+      ]
+    }
+  }
+};
 function norm(s:string){return s.toLocaleLowerCase("pt-BR").normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim();}
 export function getDeepChapter(subject:string,topic:string,heading:string):DeepChapter|undefined{
  const key=norm(heading);
+ if(norm(subject)==="fisica"){const group=Object.entries(physicsEditorial).find(([label])=>norm(label)===norm(topic))?.[1];const entry=group&&Object.entries(group).find(([label])=>norm(label)===key);if(entry)return entry[1];}
  if(norm(subject)==="portugues"){const group=Object.entries(portugueseEditorial).find(([label])=>norm(label)===norm(topic))?.[1];const entry=group&&Object.entries(group).find(([label])=>norm(label)===key);if(entry)return entry[1];}
  if(norm(subject)==="matematica"){const group=Object.entries(highSchoolEditorial).find(([label])=>norm(label)===norm(topic))?.[1];const entry=group&&Object.entries(group).find(([label])=>norm(label)===key);if(entry)return entry[1];}
  if(norm(subject)==="matematica"&&norm(topic)==="algebra"){const entry=Object.entries(algebraEditorial).find(([label])=>norm(label)===key);if(entry)return entry[1];}
