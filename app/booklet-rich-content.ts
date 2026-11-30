@@ -10575,6 +10575,178 @@ const portugueseEditorial:Record<string,Record<string,DeepChapter>>={
         "Revise 'Ana entregou o trabalho. O trabalho estava completo. Ana recebeu a nota'. Resposta possível: Ana entregou o trabalho completo e recebeu a nota."
       ]
     }
+  },
+  "Gêneros textuais": {
+    "Gênero textual e situação comunicativa": {
+      "theory": [
+        "Gêneros textuais são formas relativamente estáveis de comunicação, constituídas socialmente em função de objetivos, interlocutores e contextos de circulação.",
+        "A identificação de um gênero considera sua finalidade, composição e estilo. Um mesmo gênero pode combinar sequências narrativas, descritivas, expositivas e argumentativas.",
+        "Os gêneros se transformam com as práticas sociais e tecnologias. Uma notícia impressa e uma notícia digital compartilham funções, mas podem apresentar recursos composicionais distintos."
+      ],
+      "worked": [
+        "Uma receita orienta o preparo de um alimento por meio de ingredientes e instruções.",
+        "Uma carta de reclamação apresenta um problema e solicita providências a um destinatário."
+      ],
+      "warnings": [
+        "Não confunda gênero textual com tipologia textual."
+      ],
+      "check": [
+        "Identifique o gênero de um texto com ingredientes e modo de preparo. Resposta: receita culinária."
+      ]
+    },
+    "Notícia": {
+      "theory": [
+        "A notícia informa sobre acontecimentos considerados relevantes para determinado público. Sua produção envolve seleção, verificação e contextualização de informações.",
+        "O título sintetiza o acontecimento; o lide costuma apresentar informações essenciais, como o que aconteceu, quem participou, quando e onde. O desenvolvimento acrescenta circunstâncias e fontes.",
+        "A objetividade jornalística exige distinguir fatos verificáveis, declarações atribuídas e interpretações. A organização das informações pode variar conforme o veículo e o acontecimento."
+      ],
+      "worked": [
+        "Título fictício: Município inaugura biblioteca pública. O lide informa data, local e responsáveis.",
+        "A frase 'Segundo a prefeitura, serão oferecidas oficinas' atribui a informação à fonte."
+      ],
+      "warnings": [
+        "Não confunda uma declaração citada com um fato independentemente confirmado."
+      ],
+      "check": [
+        "Qual a função do lide? Resposta: apresentar as informações essenciais do acontecimento."
+      ]
+    },
+    "Reportagem": {
+      "theory": [
+        "A reportagem desenvolve um tema ou acontecimento com maior contextualização, investigação e diversidade de fontes. Pode combinar dados, entrevistas, descrições e explicações.",
+        "Sua estrutura é flexível: títulos, subtítulos, fotografias, gráficos e relatos podem organizar diferentes dimensões do assunto. A abertura nem sempre segue o modelo tradicional do lide.",
+        "A qualidade da reportagem depende da verificação das evidências, da atribuição das informações e da distinção entre testemunhos e conclusões sustentadas."
+      ],
+      "worked": [
+        "Uma reportagem sobre evasão escolar pode combinar estatísticas, entrevistas com estudantes e análise de políticas públicas.",
+        "Uma matéria sobre enchentes pode investigar causas ambientais e consequências sociais, além de relatar o evento."
+      ],
+      "warnings": [
+        "Não defina reportagem apenas pelo comprimento do texto."
+      ],
+      "check": [
+        "Diferencie notícia e reportagem. Resposta: a notícia prioriza informar o acontecimento; a reportagem tende a aprofundar seu contexto e desdobramentos."
+      ]
+    },
+    "Artigo de opinião": {
+      "theory": [
+        "O artigo de opinião apresenta uma posição autoral sobre questão relevante e procura sustentá-la por meio de argumentos. Geralmente possui autoria identificada.",
+        "A tese orienta a seleção de evidências, exemplos e justificativas. O desenvolvimento pode considerar posições contrárias e responder a elas sem distorcer seus fundamentos.",
+        "A conclusão retoma ou desenvolve a posição defendida. A força argumentativa depende da pertinência das razões apresentadas, não apenas da intensidade das afirmações."
+      ],
+      "worked": [
+        "Tese: bibliotecas públicas devem ampliar seus horários. Argumento: horários mais extensos favorecem trabalhadores que estudam à noite.",
+        "Contra-argumento: a ampliação exige recursos; uma resposta pode propor implantação gradual."
+      ],
+      "warnings": [
+        "Não confunda opinião pessoal sem justificativa com argumentação desenvolvida."
+      ],
+      "check": [
+        "Identifique a tese em 'As escolas devem ampliar o acesso à leitura porque ele favorece a aprendizagem'. Resposta: as escolas devem ampliar o acesso à leitura."
+      ]
+    },
+    "Editorial": {
+      "theory": [
+        "O editorial expressa uma posição institucional de um veículo de comunicação sobre determinado assunto. Diferencia-se do artigo de opinião pela responsabilidade enunciativa institucional.",
+        "Sua composição frequentemente apresenta contextualização do problema, posicionamento, argumentos e conclusão. Pode defender medidas ou avaliar decisões de interesse coletivo.",
+        "A leitura crítica deve identificar a instituição responsável, as evidências mobilizadas e os valores que orientam o posicionamento. Ausência de assinatura individual não implica neutralidade."
+      ],
+      "worked": [
+        "Um jornal publica texto institucional defendendo melhorias no transporte público: exemplo de editorial.",
+        "Um texto assinado por colaborador defendendo a mesma proposta pode ser artigo de opinião."
+      ],
+      "warnings": [
+        "Não trate editorial como notícia neutra nem suponha que todo texto sem assinatura seja editorial."
+      ],
+      "check": [
+        "Quem assume a posição de um editorial jornalístico? Resposta: o veículo ou sua direção editorial, institucionalmente."
+      ]
+    },
+    "Crônica": {
+      "theory": [
+        "A crônica é um gênero frequentemente associado a situações cotidianas, observações e reflexões sobre a experiência social. Pode combinar recursos literários e jornalísticos.",
+        "Sua linguagem pode ser coloquial, humorística, lírica ou crítica. Narradores, personagens e acontecimentos breves são recursos possíveis, mas não obrigatórios.",
+        "O cotidiano pode funcionar como ponto de partida para uma reflexão mais ampla. A interpretação considera o tom, o ponto de vista e os efeitos produzidos pela seleção de detalhes."
+      ],
+      "worked": [
+        "Uma crônica sobre uma fila de ônibus pode refletir sobre a pressa urbana.",
+        "Uma cena doméstica pode servir de ponto de partida para discutir relações familiares."
+      ],
+      "warnings": [
+        "Não suponha que toda crônica seja autobiográfica ou necessariamente humorística."
+      ],
+      "check": [
+        "Explique por que um relato breve de uma cena cotidiana com reflexão pode ser crônica. Resposta: articula observação do cotidiano e elaboração expressiva ou reflexiva."
+      ]
+    },
+    "Resenha": {
+      "theory": [
+        "A resenha apresenta e avalia uma obra, como livro, filme ou produção acadêmica. Combina contextualização, síntese e apreciação fundamentada.",
+        "A síntese seleciona informações relevantes sem substituir integralmente a obra. A avaliação explicita critérios, como consistência argumentativa, composição narrativa ou adequação ao público.",
+        "Uma resenha crítica distingue descrição e julgamento, sustentando avaliações com elementos da obra. Seu formato varia conforme a finalidade acadêmica, cultural ou jornalística."
+      ],
+      "worked": [
+        "Uma resenha de romance apresenta sua premissa e avalia a construção das personagens.",
+        "Uma resenha acadêmica sintetiza a tese de um livro e discute a consistência de suas evidências."
+      ],
+      "warnings": [
+        "Não reduza a resenha a um resumo ou a uma nota sem justificativa."
+      ],
+      "check": [
+        "Qual elemento diferencia uma resenha crítica de um resumo simples? Resposta: a avaliação fundamentada da obra."
+      ]
+    },
+    "Entrevista": {
+      "theory": [
+        "A entrevista organiza uma interação comunicativa voltada à obtenção de informações, opiniões ou relatos de um entrevistado. Pode circular em texto, áudio ou vídeo.",
+        "Perguntas abertas favorecem respostas desenvolvidas; perguntas fechadas podem esclarecer informações específicas. A preparação inclui pesquisa e organização de temas pertinentes.",
+        "Na edição, é necessário preservar o sentido das declarações e identificar adequadamente os participantes. Uma resposta atribuída ao entrevistado não equivale automaticamente a uma informação verificada."
+      ],
+      "worked": [
+        "Pergunta aberta: Quais dificuldades você encontrou durante a pesquisa?",
+        "Pergunta fechada: O projeto começou em março?"
+      ],
+      "warnings": [
+        "Não formule perguntas que pressupõem fatos não estabelecidos como se fossem verdadeiros."
+      ],
+      "check": [
+        "Transforme 'Você gostou do projeto?' em pergunta aberta. Resposta possível: Como você avalia o projeto e por quê?"
+      ]
+    },
+    "Carta aberta e manifesto": {
+      "theory": [
+        "A carta aberta dirige-se a um destinatário identificável, mas é publicada para alcançar uma audiência mais ampla. Pode apresentar reivindicações, críticas ou propostas.",
+        "O manifesto declara publicamente princípios, posições ou objetivos, frequentemente associados a uma causa coletiva. Pode convocar adesão ou mobilização.",
+        "Ambos podem utilizar argumentos e recursos persuasivos. A distinção considera a situação comunicativa, a forma de endereçamento e o propósito predominante."
+      ],
+      "worked": [
+        "Carta aberta à direção escolar solicitando melhorias na biblioteca.",
+        "Manifesto de um coletivo estudantil em defesa do acesso à cultura."
+      ],
+      "warnings": [
+        "Não confunda publicação pública com ausência de destinatário específico."
+      ],
+      "check": [
+        "Um texto público dirigido ao prefeito e solicitando providências caracteriza qual gênero? Resposta provável: carta aberta."
+      ]
+    },
+    "Gêneros digitais e revisão": {
+      "theory": [
+        "Gêneros digitais desenvolvem-se em ambientes mediados por tecnologias, como fóruns, blogs, publicações em redes sociais e mensagens instantâneas.",
+        "A multimodalidade permite combinar escrita, imagem, áudio, vídeo e hiperlinks. A interação, a circulação e a possibilidade de atualização influenciam a composição dos textos.",
+        "Para identificar um gênero, examine finalidade, interlocutores, suporte e organização. O meio digital não elimina as diferenças entre notícia, opinião, publicidade e outras práticas comunicativas."
+      ],
+      "worked": [
+        "Uma publicação de divulgação científica pode combinar explicação breve, infográfico e referência.",
+        "Um comentário em fórum responde a uma discussão e pode apresentar argumentos ou dúvidas."
+      ],
+      "warnings": [
+        "Não classifique todo texto publicado na internet como um único gênero."
+      ],
+      "check": [
+        "Diferencie uma notícia digital de um comentário de leitor. Resposta: a notícia informa acontecimentos; o comentário reage ou contribui para uma discussão."
+      ]
+    }
   }
 };
 function norm(s:string){return s.toLocaleLowerCase("pt-BR").normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim();}
