@@ -19371,6 +19371,432 @@ const biologyEditorial:Record<string,Record<string,DeepChapter>> = {
     }
   }
 };
+const mathCompletionEditorial:Record<string,Record<string,DeepChapter>> = {
+  "Porcentagem": {
+    "Variação percentual": {
+      "theory": [
+        "A variação relativa compara a diferença entre valor final e inicial com o valor inicial não nulo: (Vf−Vi)/Vi×100%. O sinal indica aumento ou redução; a base de comparação deve ser declarada."
+      ],
+      "worked": [
+        "De 80 para 100, a variação é 20/80=25%; de 100 para 80, é −20/100=−20%."
+      ],
+      "warnings": [
+        "Variações inversas não têm necessariamente a mesma magnitude."
+      ],
+      "check": [
+        "De 240 para 180: redução de 25%."
+      ]
+    },
+    "Percentuais acima de 100%": {
+      "theory": [
+        "Uma taxa superior a 100% representa uma quantidade maior que a base quando usada para calcular uma parcela. Aumento de p% corresponde ao fator 1+p/100, distinto de calcular p% da base."
+      ],
+      "worked": [
+        "150% de 80=1,5×80=120; aumentar 80 em 150% resulta em 80×2,5=200."
+      ],
+      "warnings": [
+        "Confundir valor percentual com aumento percentual acrescenta ou retira uma base inteira."
+      ],
+      "check": [
+        "250% de 40=100; aumento de 250% sobre 40 resulta em 140."
+      ]
+    },
+    "Pontos percentuais": {
+      "theory": [
+        "Ponto percentual é a diferença aritmética entre duas taxas expressas em porcentagem. Variação percentual relativa usa a taxa inicial como denominador."
+      ],
+      "worked": [
+        "Uma taxa passa de 20% para 25%: aumento de 5 pontos percentuais, ou 5/20=25% em termos relativos."
+      ],
+      "warnings": [
+        "Não escreva aumento de 5% quando a diferença é de cinco pontos percentuais."
+      ],
+      "check": [
+        "De 8% para 6%: queda de 2 pontos percentuais e de 25% em termos relativos."
+      ]
+    },
+    "Juros simples": {
+      "theory": [
+        "Em juros simples, o juro de cada período incide sobre o capital inicial C. Com taxa decimal i por período e n períodos, J=Cin e M=C+J. Taxa e prazo devem usar períodos compatíveis."
+      ],
+      "worked": [
+        "R$ 800 a 2% ao mês por 5 meses: J=800×0,02×5=80; M=R$ 880."
+      ],
+      "warnings": [
+        "Não use taxa percentual inteira no lugar da taxa decimal."
+      ],
+      "check": [
+        "R$ 500 a 3% por 4 períodos: juros de R$ 60."
+      ]
+    },
+    "Juros compostos": {
+      "theory": [
+        "Em juros compostos, cada período aplica a taxa ao saldo atualizado. Para taxa fixa i, capital C e n períodos, M=C(1+i)^n e J=M−C."
+      ],
+      "worked": [
+        "R$ 1000 a 5% por três períodos: M=1000×1,05³=R$ 1157,63 após arredondamento final."
+      ],
+      "warnings": [
+        "Não multiplique a taxa pelo prazo para calcular o montante composto."
+      ],
+      "check": [
+        "R$ 200 a 10% por dois períodos: M=R$ 242."
+      ]
+    },
+    "Inflação e poder de compra": {
+      "theory": [
+        "Inflação mede a variação de um índice de preços em determinado intervalo. O poder de compra depende da relação entre renda nominal e nível de preços. Variação real da renda=(1+variação nominal)/(1+inflação)−1."
+      ],
+      "worked": [
+        "Se renda aumenta 5% e preços 10%, a renda real varia 1,05/1,10−1≈−4,55%."
+      ],
+      "warnings": [
+        "A diferença direta entre taxas é apenas aproximação; um produto isolado não mede a inflação geral."
+      ],
+      "check": [
+        "Renda fixa e preços 25% maiores implicam poder de compra 20% menor."
+      ]
+    },
+    "Porcentagem em gráficos": {
+      "theory": [
+        "Gráficos percentuais exigem identificação da base, período e escala. Em gráfico de setores, o ângulo de uma categoria corresponde a sua fração do total multiplicada por 360°."
+      ],
+      "worked": [
+        "Uma categoria representa 30% de 500 respostas: são 150 respostas e, em gráfico de setores, 108°."
+      ],
+      "warnings": [
+        "Percentuais de grupos com bases diferentes não devem ser somados ou promediados sem ponderação."
+      ],
+      "check": [
+        "25% de um gráfico de setores corresponde a 90°."
+      ]
+    },
+    "Problemas integrados": {
+      "theory": [
+        "Problemas com porcentagem podem combinar taxas, bases distintas e operações inversas. Organize a sequência por fatores multiplicativos e identifique o total de referência em cada etapa."
+      ],
+      "worked": [
+        "Um produto custa R$ 300, sobe 20% e recebe desconto de 25%. Resultado=300×1,2×0,75=270; redução líquida de 10%."
+      ],
+      "warnings": [
+        "Não some taxas sucessivas nem aplique desconto sobre uma base desatualizada."
+      ],
+      "check": [
+        "Aumento de 25% seguido de desconto de 20% retorna ao valor original."
+      ]
+    }
+  },
+  "Frações": {
+    "O que são frações?": {
+      "theory": [
+        "A fração a/b, com b≠0, representa uma divisão, uma medida ou uma razão. Na representação parte-todo, a unidade é dividida em b partes iguais e a indica quantas são consideradas."
+      ],
+      "worked": [
+        "Uma barra dividida em oito partes iguais com três destacadas representa 3/8; duas barras e mais três oitavos representam 19/8."
+      ],
+      "warnings": [
+        "Partes desiguais não podem ser contadas como frações iguais do inteiro."
+      ],
+      "check": [
+        "Cinco partes de um total de doze partes iguais representam 5/12."
+      ]
+    },
+    "Numerador e denominador": {
+      "theory": [
+        "Numerador é o termo superior de a/b; denominador indica o divisor e, na interpretação parte-todo, define o tamanho da parte unitária. O denominador deve ser diferente de zero."
+      ],
+      "worked": [
+        "Em 7/9, o numerador é 7 e o denominador 9. Cada parte corresponde a 1/9 da unidade."
+      ],
+      "warnings": [
+        "Numerador zero é permitido; denominador zero não é."
+      ],
+      "check": [
+        "Em 0/5, o valor é zero."
+      ]
+    },
+    "Leitura e representação": {
+      "theory": [
+        "A leitura de frações identifica numerador e denominador: meios, terços, quartos, quintos, entre outros. Uma representação gráfica exige uma unidade explicitada e partes de mesma medida."
+      ],
+      "worked": [
+        "Para representar 5/6, divida um retângulo em seis regiões de áreas iguais e destaque cinco. A leitura é cinco sextos."
+      ],
+      "warnings": [
+        "Regiões de formato diferente podem representar partes iguais se suas áreas forem iguais."
+      ],
+      "check": [
+        "3/8 lê-se três oitavos."
+      ]
+    },
+    "Frações próprias e impróprias": {
+      "theory": [
+        "Para frações não negativas com denominador positivo, próprias têm numerador menor que denominador; impróprias têm numerador maior ou igual. As primeiras são menores que 1; as demais são pelo menos 1."
+      ],
+      "worked": [
+        "3/5 é própria; 7/4 é imprópria e vale 1¾; 8/8 é imprópria e representa um inteiro."
+      ],
+      "warnings": [
+        "A classificação escolar costuma pressupor numeradores não negativos."
+      ],
+      "check": [
+        "9/5 representa mais de uma unidade."
+      ]
+    },
+    "Frações aparentes e inteiros": {
+      "theory": [
+        "Frações aparentes representam números inteiros quando o numerador é múltiplo do denominador não nulo. Qualquer inteiro k pode ser escrito como kb/b."
+      ],
+      "worked": [
+        "12/4=3; 18/6=3. Ambas são aparentes e equivalentes ao inteiro 3."
+      ],
+      "warnings": [
+        "Nem toda fração imprópria é aparente."
+      ],
+      "check": [
+        "15/5 é aparente; 16/5 não é."
+      ]
+    },
+    "Números mistos": {
+      "theory": [
+        "Número misto representa um inteiro somado a uma fração própria. Para converter q r/b em fração imprópria, calcule (qb+r)/b; para converter no sentido inverso, use quociente e resto."
+      ],
+      "worked": [
+        "17/5=3 2/5, pois 17=3×5+2; 2 3/7=(14+3)/7=17/7."
+      ],
+      "warnings": [
+        "A escrita mista indica soma, não multiplicação entre inteiro e fração."
+      ],
+      "check": [
+        "23/6=3 5/6."
+      ]
+    },
+    "Máximo divisor comum": {
+      "theory": [
+        "O MDC é o maior divisor positivo comum a dois inteiros não ambos nulos. Pode ser determinado por fatoração ou algoritmo de Euclides e utilizado para reduzir frações."
+      ],
+      "worked": [
+        "MDC(84,126)=42; dividindo ambos os termos de 84/126 por 42, obtém-se 2/3."
+      ],
+      "warnings": [
+        "MDC não é MMC; o primeiro ajuda a simplificar e o segundo a encontrar denominadores comuns."
+      ],
+      "check": [
+        "MDC(18,24)=6, logo 18/24=3/4."
+      ]
+    },
+    "Comparação com denominadores iguais": {
+      "theory": [
+        "Com denominadores positivos iguais, cada unidade fracionária tem o mesmo tamanho. Assim, a ordem das frações coincide com a ordem dos numeradores."
+      ],
+      "worked": [
+        "Compare 3/11 e 8/11: 3<8, portanto 3/11<8/11."
+      ],
+      "warnings": [
+        "A regra exige denominadores iguais e positivos."
+      ],
+      "check": [
+        "7/13 é maior que 5/13."
+      ]
+    },
+    "Comparação com numeradores iguais": {
+      "theory": [
+        "Para numerador positivo comum e denominadores positivos, a fração com menor denominador possui maior valor, pois divide a unidade em partes maiores."
+      ],
+      "worked": [
+        "Compare 4/7 e 4/9: quatro sétimos são maiores que quatro nonos."
+      ],
+      "warnings": [
+        "Para numerador negativo, a ordem se inverte; para numerador zero, as frações são iguais."
+      ],
+      "check": [
+        "3/5 é maior que 3/8."
+      ]
+    },
+    "Comparação com denominadores diferentes": {
+      "theory": [
+        "Para denominadores positivos, compare produtos cruzados: a/b<c/d se, e somente se, ad<bc. Também é possível obter denominador comum."
+      ],
+      "worked": [
+        "Compare 5/6 e 7/9: 5×9=45 e 7×6=42, portanto 5/6>7/9. Com MMC 18, são 15/18 e 14/18."
+      ],
+      "warnings": [
+        "Não compare somente numeradores ou somente denominadores quando ambos variam."
+      ],
+      "check": [
+        "2/3 é maior que 3/5, pois 10>9."
+      ]
+    },
+    "Frações na reta numérica": {
+      "theory": [
+        "Frações representam pontos na reta. Divida o intervalo de uma unidade em partes iguais segundo o denominador; frações equivalentes ocupam o mesmo ponto. Números negativos ficam à esquerda de zero."
+      ],
+      "worked": [
+        "7/4 localiza-se entre 1 e 2, a três quartos de distância de 1. −1/2 situa-se entre −1 e 0."
+      ],
+      "warnings": [
+        "A distância entre marcas deve manter a escala constante."
+      ],
+      "check": [
+        "5/3 fica entre 1 e 2."
+      ]
+    },
+    "Adição com denominadores iguais": {
+      "theory": [
+        "Para somar frações com denominador comum, some numeradores e mantenha o denominador: a/b+c/b=(a+c)/b. Simplifique quando possível."
+      ],
+      "worked": [
+        "3/8+2/8=5/8; 5/12+7/12=12/12=1."
+      ],
+      "warnings": [
+        "Somar denominadores muda a unidade de medida e fornece resultado incorreto."
+      ],
+      "check": [
+        "4/9+2/9=6/9=2/3."
+      ]
+    },
+    "Subtração com denominadores iguais": {
+      "theory": [
+        "Subtraia numeradores mantendo o denominador comum: a/b−c/b=(a−c)/b. O resultado pode ser negativo, zero ou positivo."
+      ],
+      "worked": [
+        "7/10−3/10=4/10=2/5; 2/5−4/5=−2/5."
+      ],
+      "warnings": [
+        "Não subtraia denominadores."
+      ],
+      "check": [
+        "11/12−5/12=1/2."
+      ]
+    },
+    "Mínimo múltiplo comum": {
+      "theory": [
+        "MMC de inteiros positivos é o menor múltiplo positivo compartilhado. Para dois inteiros positivos, MMC(a,b)=ab/MDC(a,b). Permite reescrever frações com denominador comum."
+      ],
+      "worked": [
+        "MMC(12,18)=36. Assim, 5/12=15/36 e 7/18=14/36."
+      ],
+      "warnings": [
+        "O produto dos denominadores é múltiplo comum, mas nem sempre o mínimo."
+      ],
+      "check": [
+        "MMC(8,12)=24."
+      ]
+    },
+    "Adição com denominadores diferentes": {
+      "theory": [
+        "Encontre denominador comum, preferencialmente MMC, converta cada fração sem alterar seu valor e some os numeradores. A regra geral é a/b+c/d=(ad+bc)/(bd)."
+      ],
+      "worked": [
+        "3/4+5/6=9/12+10/12=19/12=1 7/12."
+      ],
+      "warnings": [
+        "Não some as frações antes de igualar as unidades fracionárias."
+      ],
+      "check": [
+        "2/5+1/3=11/15."
+      ]
+    },
+    "Subtração com denominadores diferentes": {
+      "theory": [
+        "Converta as frações para denominador comum, subtraia numeradores na ordem dada e simplifique. Em geral a/b−c/d=(ad−bc)/(bd)."
+      ],
+      "worked": [
+        "7/8−1/6=21/24−4/24=17/24."
+      ],
+      "warnings": [
+        "A subtração não é comutativa; inverter a ordem troca o sinal."
+      ],
+      "check": [
+        "5/6−1/4=7/12."
+      ]
+    },
+    "Multiplicação de frações": {
+      "theory": [
+        "O produto de duas frações é o produto dos numeradores dividido pelo produto dos denominadores. Pode-se cancelar fatores comuns entre numeradores e denominadores antes da multiplicação."
+      ],
+      "worked": [
+        "5/6×9/10=(5×9)/(6×10)=45/60=3/4."
+      ],
+      "warnings": [
+        "Cancelamento só é válido entre fatores, não entre termos de uma soma."
+      ],
+      "check": [
+        "4/7×21/8=3/2."
+      ]
+    },
+    "Divisão de frações": {
+      "theory": [
+        "Dividir por uma fração não nula equivale a multiplicar por seu inverso: (a/b)÷(c/d)=(a/b)×(d/c), desde que b,c,d≠0."
+      ],
+      "worked": [
+        "3/5÷9/10=3/5×10/9=2/3. Verificação: 2/3×9/10=3/5."
+      ],
+      "warnings": [
+        "Inverta apenas o divisor, não o dividendo; divisão por zero é indefinida."
+      ],
+      "check": [
+        "7/8÷1/4=7/2."
+      ]
+    },
+    "Fração de uma quantidade": {
+      "theory": [
+        "Para determinar a/b de uma quantidade Q, calcule Q×a/b. A unidade da quantidade permanece no resultado. Em problema inverso, divida a parte conhecida pela fração não nula."
+      ],
+      "worked": [
+        "3/5 de 80 alunos=80÷5×3=48 alunos; se 48 são 3/5 do total, o total é 48×5/3=80."
+      ],
+      "warnings": [
+        "Identifique se a pergunta fornece a parte ou o total."
+      ],
+      "check": [
+        "7/12 de 60=35."
+      ]
+    },
+    "Frações e números decimais": {
+      "theory": [
+        "Dividir numerador pelo denominador fornece representação decimal. Fração irredutível tem decimal finito em base dez se o denominador possui apenas fatores primos 2 e 5; caso contrário, é periódica."
+      ],
+      "worked": [
+        "7/20=0,35; 2/3=0,666…; 0,125=125/1000=1/8."
+      ],
+      "warnings": [
+        "Arredondamento de dízima não é igualdade exata."
+      ],
+      "check": [
+        "3/8=0,375."
+      ]
+    },
+    "Frações e porcentagens": {
+      "theory": [
+        "Para transformar fração em porcentagem, multiplique seu valor por 100%; para voltar, escreva o número percentual sobre 100 e simplifique."
+      ],
+      "worked": [
+        "7/8=0,875=87,5%; 35%=35/100=7/20."
+      ],
+      "warnings": [
+        "Não mova a vírgula sem identificar se a entrada está em decimal ou já em porcentagem."
+      ],
+      "check": [
+        "3/5=60%."
+      ]
+    },
+    "Problemas e revisão final": {
+      "theory": [
+        "Resolva problemas identificando a unidade, a operação e a plausibilidade. Fração de quantidade usa multiplicação; comparação pode exigir denominador comum; divisão responde, entre outras situações, quantas porções cabem em uma medida."
+      ],
+      "worked": [
+        "Uma receita precisa de 3/4 L; há 1/2 L. Faltam 1/4 L. Se cada porção utiliza 1/8 L, o volume total de 3/4 L rende seis porções."
+      ],
+      "warnings": [
+        "Não opere frações de unidades diferentes sem converter as medidas."
+      ],
+      "check": [
+        "Uma fita de 5/6 m perde 1/3 m: restam 1/2 m."
+      ]
+    }
+  }
+};
 function norm(s:string){return s.toLocaleLowerCase("pt-BR").normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim();}
 export function getDeepChapter(subject:string,topic:string,heading:string):DeepChapter|undefined{
  const key=norm(heading);
@@ -19380,6 +19806,7 @@ export function getDeepChapter(subject:string,topic:string,heading:string):DeepC
  if(norm(subject)==="quimica"){const group=Object.entries(chemistryEditorial).find(([label])=>norm(label)===norm(topic))?.[1];const entry=group&&Object.entries(group).find(([label])=>norm(label)===key);if(entry)return entry[1];}
  if(norm(subject)==="fisica"){const group=Object.entries(physicsEditorial).find(([label])=>norm(label)===norm(topic))?.[1];const entry=group&&Object.entries(group).find(([label])=>norm(label)===key);if(entry)return entry[1];}
  if(norm(subject)==="portugues"){const group=Object.entries(portugueseEditorial).find(([label])=>norm(label)===norm(topic))?.[1];const entry=group&&Object.entries(group).find(([label])=>norm(label)===key);if(entry)return entry[1];}
+ if(norm(subject)==="matematica"){const group=Object.entries(mathCompletionEditorial).find(([label])=>norm(label)===norm(topic))?.[1];const entry=group&&Object.entries(group).find(([label])=>norm(label)===key);if(entry)return entry[1];}
  if(norm(subject)==="matematica"){const group=Object.entries(highSchoolEditorial).find(([label])=>norm(label)===norm(topic))?.[1];const entry=group&&Object.entries(group).find(([label])=>norm(label)===key);if(entry)return entry[1];}
  if(norm(subject)==="matematica"&&norm(topic)==="algebra"){const entry=Object.entries(algebraEditorial).find(([label])=>norm(label)===key);if(entry)return entry[1];}
  if(norm(subject)==="matematica"&&norm(topic)==="operacoes"){const entry=Object.entries(operationsEditorial).find(([label])=>norm(label)===key);if(entry)return entry[1];}
