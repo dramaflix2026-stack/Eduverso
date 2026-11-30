@@ -1942,6 +1942,110 @@ export const mathDepthSupplement: Record<string, Record<string, Pick<DeepChapter
       "worked": [
         "Se um dado honesto mostrou número par, as possibilidades restantes são 2, 4 e 6. A probabilidade de sair 2 é 1/3, enquanto sem essa informação seria 1/6. Em uma turma de 30 pessoas, 12 usam óculos e seis dessas estudam pela manhã. Entre as pessoas que usam óculos, a proporção do turno da manhã é 6/12=1/2. Para calcular a probabilidade inversa, precisamos conhecer a quantidade total de estudantes da manhã. O denominador deve representar exatamente o grupo definido pela condição."
       ]
+    },
+    "Conceitos e fundamentos": {
+      "theory": [
+        "Um experimento aleatório é uma situação cujo resultado individual não pode ser determinado antecipadamente, embora possamos descrever seus resultados possíveis. A probabilidade representa uma medida numérica da possibilidade de ocorrência de um evento, variando entre zero e um. A razão entre quantidade de casos favoráveis e quantidade de casos possíveis é apropriada quando os resultados elementares são equiprováveis. Caso tenham chances diferentes, devemos somar as probabilidades dos resultados favoráveis, e não simplesmente contar suas ocorrências. Essa distinção é essencial em situações nas quais um mecanismo de escolha não é uniforme."
+      ],
+      "worked": [
+        "Uma moeda honesta admite cara e coroa com probabilidades iguais. Logo P(cara)=1/2=0,5=50%. Se duas moedas honestas forem lançadas independentemente, os resultados ordenados são CC, CK, KC e KK, onde K representa coroa. Apenas um resultado contém duas caras, portanto a probabilidade correspondente é 1/4. Exatamente uma cara aparece em dois resultados e tem probabilidade 1/2. Não confunda a probabilidade teórica com a frequência observada: em dez lançamentos podem ocorrer sete caras sem que isso prove uma probabilidade de 70% para o próximo lançamento."
+      ]
+    },
+    "Espaço amostral e eventos": {
+      "theory": [
+        "O espaço amostral deve ser definido de acordo com o experimento e com as informações que serão registradas. No lançamento de um dado, os resultados elementares podem ser os números de um a seis. Um evento reúne os resultados que satisfazem determinada condição. Eventos distintos podem compartilhar resultados, e por isso nem sempre são mutuamente exclusivos. O evento impossível é o conjunto vazio e o evento certo coincide com o espaço amostral. Em experimentos compostos, utilizar pares ordenados ou sequências permite preservar a distinção entre resultados que ocorrem em ordens diferentes."
+      ],
+      "worked": [
+        "Para um dado honesto, Ω={1,2,3,4,5,6}. O evento A, sair número par, contém {2,4,6}; portanto P(A)=3/6=1/2. O evento B, sair número superior a três, contém {4,5,6}. A interseção A∩B contém {4,6}, com probabilidade 2/6=1/3. Se forem lançados dois dados honestos e independentes, existem 36 pares ordenados. A soma sete corresponde a seis pares: (1,6), (2,5), (3,4), (4,3), (5,2) e (6,1), logo sua probabilidade é 1/6. Contar somente os valores possíveis da soma produziria uma distribuição incorreta."
+      ]
+    },
+    "Evento complementar": {
+      "theory": [
+        "O complemento de A contém exatamente os resultados do espaço amostral que não pertencem a A. Como os dois eventos são disjuntos e juntos abrangem todo o espaço, suas probabilidades somam um. Essa relação pode simplificar problemas nos quais o evento desejado possui muitas maneiras de ocorrer, mas sua ausência é fácil de calcular. Expressões como pelo menos um geralmente correspondem ao complemento de nenhum, enquanto não mais que um significa zero ou um. É importante traduzir a condição verbal corretamente antes de aplicar a fórmula."
+      ],
+      "worked": [
+        "Se P(A)=0,25, então P(Aᶜ)=1−0,25=0,75. Em três lançamentos independentes de uma moeda honesta, a probabilidade de pelo menos uma cara é obtida excluindo o resultado de três coroas. Assim P(pelo menos uma cara)=1−(1/2)³=7/8. Já a probabilidade de exatamente uma cara é 3/8, pois há três posições possíveis para a cara. Em um dado honesto, a probabilidade de não obter seis é 5/6. Para quatro lançamentos independentes, a probabilidade de não obter seis em nenhum deles é (5/6)⁴. Portanto, a ocorrência de pelo menos um seis tem probabilidade 1−625/1296=671/1296."
+      ]
+    },
+    "Eventos independentes": {
+      "theory": [
+        "Dois eventos são independentes quando conhecer a ocorrência de um não altera a probabilidade de ocorrência do outro. Em termos matemáticos, P(A∩B)=P(A)P(B). Quando P(B)>0, essa condição equivale a P(A|B)=P(A). Independência não deve ser confundida com exclusão mútua: eventos disjuntos não podem ocorrer juntos, enquanto eventos independentes com probabilidades positivas podem ocorrer simultaneamente. A hipótese de independência precisa ser sustentada pelas condições do experimento, especialmente quando objetos são retirados de um recipiente ou quando resultados anteriores alteram o procedimento seguinte."
+      ],
+      "worked": [
+        "Em dois lançamentos independentes de uma moeda honesta, a chance de duas coroas é (1/2)·(1/2)=1/4. Para três lançamentos, a chance de uma sequência específica, como cara, coroa e cara, é 1/8. Já em uma urna com três bolas vermelhas e duas azuis, retirando uma bola e recolocando-a antes da segunda retirada, a chance de duas vermelhas é (3/5)²=9/25, supondo seleção uniforme em cada etapa. Sem reposição, a segunda probabilidade, condicionada à primeira vermelha, passa a 2/4, e a chance conjunta é 3/5·2/4=3/10. Os dois procedimentos possuem espaços amostrais e probabilidades diferentes."
+      ]
+    },
+    "Probabilidade de união": {
+      "theory": [
+        "A união A∪B representa a ocorrência de A, de B ou de ambos. Somar P(A) e P(B) sem considerar a interseção conta duas vezes os resultados compartilhados. A expressão P(A∪B)=P(A)+P(B)−P(A∩B) corrige essa duplicidade. Se os eventos forem disjuntos, a interseção tem probabilidade zero, e a soma direta torna-se válida. A palavra ou costuma ter sentido inclusivo em probabilidade; quando o enunciado exige exatamente um dos eventos, deve-se excluir também a ocorrência simultânea. Um diagrama de Venn permite visualizar as regiões que entram em cada cálculo."
+      ],
+      "worked": [
+        "No lançamento de um dado honesto, A é sair número par, com resultados {2,4,6}, e B é sair cinco, com resultado {5}. Como não existe interseção, P(A∪B)=3/6+1/6=4/6=2/3. Se B passar a representar número maior que três, então B={4,5,6} e A∩B={4,6}. A união passa a conter quatro resultados, e a fórmula produz 3/6+3/6−2/6=4/6. Para calcular a chance de exatamente um desses dois eventos ocorrer, contamos somente {2,5}, obtendo 2/6=1/3. Definir as regiões antes de efetuar as somas evita confundir a união com a exclusão da interseção."
+      ]
+    },
+    "Probabilidade condicional": {
+      "theory": [
+        "Uma probabilidade condicional mede a chance de A dentro da informação de que B ocorreu. Quando P(B)>0, o denominador da expressão P(A|B)=P(A∩B)/P(B) normaliza a probabilidade ao espaço restringido. Em um modelo de resultados equiprováveis, isso equivale a contar os resultados de A que permanecem possíveis dentro de B e dividir pela quantidade de resultados de B. A ordem das condições é relevante: P(A|B) e P(B|A) geralmente são diferentes. Não se deve trocar os eventos nem usar a probabilidade original sem verificar se a informação altera a distribuição."
+      ],
+      "worked": [
+        "Sabendo que um dado honesto mostrou número par, o espaço restringido é {2,4,6}. A chance de ter sido dois é 1/3. Antes de receber a informação, a chance de obter dois era 1/6. Formalmente, P(sair dois|par)=(1/6)/(3/6)=1/3. A probabilidade inversa, P(par|sair dois), é um, porque dois é necessariamente par. Em uma turma de 30 alunos, 18 estudam inglês e 12 desses também estudam espanhol. Entre os estudantes de inglês, a proporção que estuda espanhol é 12/18=2/3. Para calcular a condição inversa, seria necessário conhecer o total de estudantes de espanhol. A informação disponível determina qual denominador é justificável."
+      ]
+    },
+    "Espaço amostral e evento": {
+      "theory": [
+        "O espaço amostral descreve os resultados possíveis de um experimento, enquanto um evento é uma seleção desses resultados segundo uma condição. Ao escolher a representação, preserve informações relevantes, como a ordem de resultados em experimentos sucessivos. Se diferentes resultados elementares forem agrupados, os grupos podem possuir probabilidades diferentes. Assim, uma lista de categorias não constitui automaticamente um conjunto equiprovável. Para calcular a probabilidade de um evento, precisamos conhecer tanto os resultados que o compõem quanto a distribuição de probabilidades adotada. Uma enumeração organizada permite verificar se não existem resultados omitidos."
+      ],
+      "worked": [
+        "Um dado comum possui seis resultados possíveis, representados por Ω={1,2,3,4,5,6}. O evento sair número primo contém {2,3,5}. Para um dado honesto, sua probabilidade é 3/6. Em dois lançamentos independentes de uma moeda honesta, o espaço pode ser descrito por quatro sequências ordenadas. Se registrarmos apenas a quantidade de caras, as categorias serão zero, uma e duas. Elas não são equiprováveis: suas probabilidades são 1/4, 1/2 e 1/4. Portanto, a chance de uma cara não é 1/3. A contagem deve refletir o nível de detalhe e a equiprobabilidade dos resultados elementares."
+      ]
+    },
+    "Probabilidade clássica": {
+      "theory": [
+        "A probabilidade clássica é calculada pela razão entre casos favoráveis e casos possíveis quando o espaço amostral é finito e todos os resultados elementares possuem a mesma chance. Para aplicar corretamente essa definição, identifique a unidade de contagem e verifique se a seleção ocorre de maneira uniforme. Em experimentos com cartas, bolas ou objetos físicos, elementos de um mesmo tipo podem ser tratados como objetos individuais, ainda que compartilhem características. A probabilidade de uma categoria depende da quantidade de elementos individuais que pertencem a ela. O valor zero representa um evento impossível dentro do modelo, e o valor um representa um evento certo."
+      ],
+      "worked": [
+        "Em um dado honesto, a chance de obter cinco é 1/6. A chance de obter um número inferior a quatro é 3/6=1/2. Em uma caixa com sete bolas vermelhas e três azuis, todas igualmente selecionáveis, a probabilidade de retirar uma vermelha é 7/10, embora existam somente duas categorias de cores. Se o mecanismo favorecer fisicamente algumas bolas, a contagem uniforme deixa de ser justificada. Uma escolha aleatória entre os inteiros de 1 a 20 fornece quatro múltiplos de cinco: 5,10,15 e 20. A probabilidade correspondente é 4/20=1/5. Conferir se os casos favoráveis realmente pertencem ao espaço amostral evita resultados superiores a um."
+      ]
+    },
+    "União de eventos": {
+      "theory": [
+        "A fórmula da inclusão e exclusão para dois eventos permite calcular a chance de que pelo menos um deles ocorra. As probabilidades individuais incluem a região compartilhada, por isso a interseção deve ser subtraída uma vez. Quando os eventos são disjuntos, essa região é vazia e a probabilidade da união é a soma simples. Quando um evento está contido no outro, sua união coincide com o evento maior. A independência não autoriza somar diretamente as probabilidades; nesse caso, podemos determinar a interseção multiplicando as probabilidades, mas ainda precisamos aplicar a correção correspondente à sobreposição."
+      ],
+      "worked": [
+        "Se A e B são disjuntos, P(A)=0,2 e P(B)=0,3, a união tem probabilidade 0,5. Se a interseção fosse 0,1, o resultado seria 0,2+0,3−0,1=0,4. Se fossem independentes, a interseção seria 0,2·0,3=0,06 e a união valeria 0,44. Em dois lançamentos independentes de um dado, considere A como obter seis no primeiro e B como obter seis no segundo. Cada evento tem probabilidade 1/6 e a interseção tem probabilidade 1/36. A chance de pelo menos um seis é 1/6+1/6−1/36=11/36. Pelo complemento, obtemos 1−(5/6)²=11/36, confirmando a consistência entre os métodos."
+      ]
+    },
+    "Interseção de eventos independentes": {
+      "theory": [
+        "A interseção A∩B descreve os resultados em que ambos os eventos ocorrem. Quando são independentes, a probabilidade conjunta é o produto das probabilidades individuais. A propriedade pode ser aplicada a várias etapas quando existe independência conjunta adequada entre os eventos. Em situações dependentes, a regra geral da multiplicação é P(A∩B)=P(A)P(B|A), desde que P(A)>0. A diferença entre as duas expressões mostra por que não basta reconhecer a palavra e para multiplicar probabilidades originais. É necessário investigar se a realização de uma etapa modifica as possibilidades ou chances da etapa seguinte."
+      ],
+      "worked": [
+        "Para duas moedas honestas lançadas independentemente, P(duas caras)=1/2·1/2=1/4. Se uma terceira moeda também for independente, a chance de três caras é 1/8. Em dois dados honestos e independentes, a chance de o primeiro ser par e o segundo ser maior que quatro vale 3/6·2/6=1/6. Já se duas cartas forem retiradas sem reposição de um baralho comum, a chance de ambas serem ases é 4/52·3/51=1/221. A segunda chance não é 4/52, porque uma carta e um ás foram removidos. O produto continua válido na forma condicional, mas não como simples multiplicação das probabilidades originais."
+      ]
+    },
+    "Eventos independentes e dependentes": {
+      "theory": [
+        "A dependência entre eventos ocorre quando uma informação sobre um deles altera a probabilidade do outro. Em amostragens sem reposição, retirar um objeto altera a composição do conjunto restante e geralmente modifica a chance das próximas retiradas. Na amostragem com reposição, a composição original é restaurada; se cada escolha for uniforme e não sofrer outras influências, as retiradas podem ser modeladas como independentes. A independência precisa ser analisada em termos probabilísticos e não apenas pela ordem temporal. Para obter a probabilidade conjunta em um processo dependente, utilize as probabilidades condicionais em cada etapa."
+      ],
+      "worked": [
+        "Considere uma urna com quatro bolas vermelhas e duas azuis. Na primeira retirada, a chance de vermelha é 4/6. Se a bola vermelha não for devolvida, restam três vermelhas entre cinco bolas; portanto a chance condicional de vermelha na segunda retirada é 3/5. A probabilidade conjunta de duas vermelhas é 4/6·3/5=2/5. Se houver reposição, a segunda chance permanece 4/6 e a probabilidade conjunta torna-se (4/6)²=4/9. A chance de vermelha na segunda retirada, sem informação sobre a primeira, pode ser calculada separando os dois resultados iniciais: 4/6·3/5+2/6·4/5=2/3. O valor condicional não deve ser confundido com essa probabilidade marginal."
+      ]
+    },
+    "Distribuição binomial básica": {
+      "theory": [
+        "A distribuição binomial modela a quantidade de sucessos em n tentativas independentes, cada uma com dois resultados classificados como sucesso ou fracasso e probabilidade de sucesso constante p. Para exatamente k sucessos, uma sequência específica tem probabilidade pᵏ(1−p)ⁿ⁻ᵏ. Como os k sucessos podem ocupar diferentes posições, multiplicamos pelo número de escolhas dessas posições, C(n,k). O resultado é válido para k inteiro entre zero e n. Se as tentativas forem dependentes ou apresentarem probabilidades de sucesso diferentes, o modelo binomial simples não será adequado. A palavra sucesso é apenas a categoria de interesse e não significa necessariamente um resultado desejável."
+      ],
+      "worked": [
+        "Em duas moedas honestas e independentes, a chance de exatamente uma cara é C(2,1)(1/2)(1/2)=2·1/4=1/2. Para quatro lançamentos, a chance de exatamente duas caras é C(4,2)(1/2)⁴=6/16=3/8. A chance de pelo menos uma cara é 1−P(zero caras)=1−1/16=15/16. Em um modelo idealizado de cinco testes independentes com probabilidade de falha de 0,1 em cada teste, a chance de exatamente uma falha é C(5,1)·0,1·0,9⁴=0,32805, ou 32,805%. Antes de aplicar o modelo a dados reais, verifique se as taxas são comparáveis e se não há fatores comuns que tornem as falhas dependentes."
+      ]
+    },
+    "Probabilidade e porcentagem": {
+      "theory": [
+        "Probabilidades podem ser expressas como frações, números decimais ou porcentagens sem alterar seu significado. Para converter uma fração em decimal, divida o numerador pelo denominador. Para converter o decimal em porcentagem, multiplique por cem e acrescente o símbolo percentual. Na operação inversa, divida o valor percentual por cem. É importante distinguir uma diferença em pontos percentuais de uma variação percentual relativa. Uma chance que passa de 20% para 30% aumenta dez pontos percentuais, mas o aumento relativo é de 50%. Em cálculos intermediários, conservar frações exatas ou suficientes casas decimais evita erros acumulados de arredondamento."
+      ],
+      "worked": [
+        "A fração 1/8 corresponde ao decimal 0,125 e à porcentagem 12,5%. A fração 3/20 corresponde a 0,15=15%. Em uma caixa com cinco itens defeituosos entre 200 igualmente selecionáveis, a chance de retirar um defeituoso é 5/200=0,025=2,5%. A probabilidade complementar vale 97,5%. Uma chance de 2% não é igual a dois pontos em uma escala de zero a um: o decimal correto é 0,02. Se duas ocorrências forem independentes e tiverem probabilidade de 10% cada, a chance de ambas ocorrerem é 0,1·0,1=0,01=1%, não 100% nem 0,01%. Converta as porcentagens para fatores decimais antes de efetuar produtos de probabilidades."
+      ]
     }
   },
   "Geometria espacial": {
