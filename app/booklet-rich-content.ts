@@ -1,3 +1,4 @@
+import { mathDepthSupplement } from "./booklet-math-depth";
 import { enemEditorial } from "./booklet-enem-editorial";
 import { englishEditorial } from "./booklet-english-editorial";
 import { geographyEditorial } from "./booklet-geography-editorial";
@@ -19803,7 +19804,7 @@ const mathCompletionEditorial:Record<string,Record<string,DeepChapter>> = {
   }
 };
 function norm(s:string){return s.toLocaleLowerCase("pt-BR").normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim();}
-export function getDeepChapter(subject:string,topic:string,heading:string):DeepChapter|undefined{
+function getBaseDeepChapter(subject:string,topic:string,heading:string):DeepChapter|undefined{
  const key=norm(heading);
  if(norm(subject)==="enem e vestibulares"){const group=Object.entries(enemEditorial).find(([label])=>norm(label)===norm(topic))?.[1];const entry=group&&Object.entries(group).find(([label])=>norm(label)===key);if(entry)return entry[1];}
  if(norm(subject)==="ingles"){const group=Object.entries(englishEditorial).find(([label])=>norm(label)===norm(topic))?.[1];const entry=group&&Object.entries(group).find(([label])=>norm(label)===key);if(entry)return entry[1];}
@@ -19829,6 +19830,14 @@ export function getDeepChapter(subject:string,topic:string,heading:string):DeepC
  if(norm(subject)==="matematica"&&norm(topic).includes("equac"))return Object.entries(equations).find(([label])=>norm(label)===key)?.[1];
  if(norm(subject)==="biologia"&&norm(topic).includes("celul"))return Object.entries(cell).find(([label])=>norm(label)===key)?.[1];
  return undefined;
+}
+export function getDeepChapter(subject:string,topic:string,heading:string):DeepChapter|undefined{
+ const base=getBaseDeepChapter(subject,topic,heading);
+ if(norm(subject)!=="matematica"||!base)return base;
+ const group=Object.entries(mathDepthSupplement).find(([label])=>norm(label)===norm(topic))?.[1];
+ const supplement=group&&Object.entries(group).find(([label])=>norm(label)===norm(heading))?.[1];
+ if(!supplement)return base;
+ return {...base,theory:[...base.theory,...supplement.theory],worked:[...base.worked,...supplement.worked]};
 }
 export function richChapterCount(subject:string,topic:string,headings:string[]):number{
  return headings.filter(x=>Boolean(getDeepChapter(subject,topic,x))).length;
