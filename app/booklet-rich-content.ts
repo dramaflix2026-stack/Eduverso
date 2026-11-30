@@ -9543,6 +9543,178 @@ const portugueseEditorial:Record<string,Record<string,DeepChapter>>={
         "Corrija 'O cargo que aspiro exige experiência'. Resposta: O cargo a que aspiro exige experiência."
       ]
     }
+  },
+  "Crase": {
+    "Conceito de crase": {
+      "theory": [
+        "Crase é a fusão de duas vogais idênticas. Na escrita portuguesa, o acento grave sinaliza especialmente a fusão da preposição a com o artigo feminino a ou as.",
+        "A ocorrência depende da regência do termo anterior e da possibilidade de artigo diante do termo seguinte. Em certas construções, a preposição também se funde com demonstrativos.",
+        "A análise deve separar os componentes da construção antes de decidir pela marca gráfica. O acento grave não indica tonicidade nem constitui uma preposição independente."
+      ],
+      "worked": [
+        "Fui à biblioteca: ir a mais a biblioteca.",
+        "Visitei a biblioteca: visitar não exige preposição a."
+      ],
+      "warnings": [
+        "Não confunda o acento grave com o agudo."
+      ],
+      "check": [
+        "Explique a crase em 'Obedeceu às normas'. Resposta: preposição a exigida por obedecer mais artigo as."
+      ]
+    },
+    "Teste do masculino": {
+      "theory": [
+        "O teste do masculino consiste em substituir o substantivo feminino por um masculino equivalente, preservando a regência e a determinação nominal.",
+        "Se a construção masculina apresentar ao, a correspondente feminina normalmente apresentará à. Se apresentar apenas o, não haverá fusão de preposição e artigo.",
+        "O teste é auxiliar e não universal. Locuções fixas, nomes próprios e demonstrativos exigem análise específica; a substituição deve preservar a estrutura e o sentido."
+      ],
+      "worked": [
+        "Referiu-se ao relatório: referiu-se à proposta.",
+        "Leu o relatório: leu a proposta."
+      ],
+      "warnings": [
+        "Não altere o verbo ou a regência durante a substituição."
+      ],
+      "check": [
+        "Complete 'Entregou o documento ___ diretora'. Resposta: à; compare ao diretor."
+      ]
+    },
+    "Crase antes de nomes femininos": {
+      "theory": [
+        "Diante de substantivo feminino, a crase ocorre quando a construção exige preposição a e o substantivo admite artigo definido a ou as.",
+        "A determinação nominal é decisiva. Uma expressão genérica sem artigo pode apresentar somente a preposição, enquanto uma expressão determinada pode exigir a fusão.",
+        "Nomes geográficos apresentam usos distintos de artigo. O contraste entre voltar da e voltar de ajuda a identificar a presença do artigo em muitos topônimos."
+      ],
+      "worked": [
+        "Foi à Bahia: volta da Bahia.",
+        "Foi a Brasília: volta de Brasília."
+      ],
+      "warnings": [
+        "Não coloque crase diante de toda palavra feminina."
+      ],
+      "check": [
+        "Complete 'A equipe retornou ___ escola onde estudava'. Resposta: à."
+      ]
+    },
+    "Locuções femininas": {
+      "theory": [
+        "Diversas locuções adverbiais, prepositivas e conjuntivas de base feminina são grafadas com acento grave, como à noite, à procura de e à medida que.",
+        "A grafia dessas expressões é convencional e deve ser aprendida em conjunto com seu significado. Nem toda sequência preposicionada feminina constitui uma locução fixa.",
+        "Algumas expressões de instrumento apresentam variação normativa, especialmente quando não há risco de ambiguidade. Em exercícios escolares, observe a convenção indicada."
+      ],
+      "worked": [
+        "Estudamos à tarde: locução temporal.",
+        "À medida que avançava, compreendia melhor: locução conjuntiva proporcional."
+      ],
+      "warnings": [
+        "Não generalize a regra para expressões masculinas como a pé."
+      ],
+      "check": [
+        "Complete 'Saiu ___ pressas'. Resposta: às."
+      ]
+    },
+    "Antes de verbo": {
+      "theory": [
+        "Verbos no infinitivo não admitem artigo feminino a como determinante. Por isso, a preposição a diante de verbo não recebe acento grave.",
+        "Construções como começar a estudar e disposto a colaborar apresentam apenas preposição. A forma nominal do verbo não altera essa regra.",
+        "É importante identificar se a palavra seguinte é efetivamente verbo ou substantivo. Um infinitivo substantivado pode receber artigo masculino, como o estudar."
+      ],
+      "worked": [
+        "Começou a trabalhar: sem crase.",
+        "Estamos dispostos a aprender: sem crase."
+      ],
+      "warnings": [
+        "Não escreva à partir de na norma-padrão."
+      ],
+      "check": [
+        "Corrija 'O curso começa à funcionar amanhã'. Resposta: O curso começa a funcionar amanhã."
+      ]
+    },
+    "Antes de palavra masculina": {
+      "theory": [
+        "Em regra, não há crase antes de substantivo masculino porque o artigo correspondente é o, e não a. A combinação da preposição a com o artigo o resulta em ao.",
+        "Uma exceção aparente ocorre quando se subentende uma expressão feminina, especialmente à moda de ou à maneira de, antes de nome masculino.",
+        "A identificação da expressão elíptica depende do significado. Não se deve presumir uma locução feminina oculta em qualquer construção com palavra masculina."
+      ],
+      "worked": [
+        "Foi a pé: sem crase.",
+        "Preparou um bife à Oswaldo Aranha: à moda de Oswaldo Aranha."
+      ],
+      "warnings": [
+        "Não escreva pagamento à prazo."
+      ],
+      "check": [
+        "Corrija 'O produto foi vendido à prazo'. Resposta: O produto foi vendido a prazo."
+      ]
+    },
+    "Antes de pronomes": {
+      "theory": [
+        "A maioria dos pronomes pessoais, indefinidos e de tratamento não admite artigo feminino imediatamente antes de si. Nessas construções, a preposição a não recebe acento grave.",
+        "Há exceções conforme a possibilidade de artigo ou fusão com demonstrativo, como diante de senhora e em construções com a qual ou aquela.",
+        "Pronomes possessivos femininos podem admitir artigo facultativo em determinados contextos. A análise deve considerar a função do pronome e a regência."
+      ],
+      "worked": [
+        "Entreguei a ela: sem artigo.",
+        "Referi-me à senhora: preposição mais artigo."
+      ],
+      "warnings": [
+        "Não escreva à você."
+      ],
+      "check": [
+        "Complete 'Enviei a mensagem ___ Vossa Excelência'. Resposta: a."
+      ]
+    },
+    "Àquele, àquela e àquilo": {
+      "theory": [
+        "A preposição a pode fundir-se com a vogal inicial dos demonstrativos aquele, aquela e aquilo. O resultado é marcado pelo acento grave.",
+        "Essa ocorrência não depende do gênero feminino do referente. Àquele é possível porque a fusão envolve a preposição e a vogal inicial do demonstrativo masculino.",
+        "Para verificar a regência, substitua o demonstrativo por este, esta ou isto. Se a preposição permanecer, a fusão com aquele, aquela ou aquilo é pertinente."
+      ],
+      "worked": [
+        "Referiu-se àquele assunto: referiu-se a este assunto.",
+        "Não deu importância àquilo: não deu importância a isto."
+      ],
+      "warnings": [
+        "Não coloque acento grave quando o verbo não exige preposição a."
+      ],
+      "check": [
+        "Complete 'Conheço ___ pessoa', usando aquela. Resposta: aquela, sem crase."
+      ]
+    },
+    "Crase facultativa": {
+      "theory": [
+        "A crase pode ser facultativa quando a preposição a é obrigatória, mas o emprego do artigo feminino é opcional. Isso ocorre em certos contextos com possessivos femininos singulares e nomes próprios femininos.",
+        "Depois de até, a presença de uma segunda preposição a pode ser facultativa em construções de destino. Se houver essa preposição e artigo feminino, ocorre crase.",
+        "A facultatividade depende da estrutura e da variedade de uso. Não se aplica automaticamente a qualquer possessivo, nome próprio ou expressão iniciada por até."
+      ],
+      "worked": [
+        "Entreguei o livro a minha irmã ou à minha irmã.",
+        "Caminhou até a praça ou até à praça."
+      ],
+      "warnings": [
+        "Não confunda crase facultativa com ausência da preposição exigida pelo verbo."
+      ],
+      "check": [
+        "Apresente duas formas aceitas para 'Referiu-se a sua professora'. Resposta: a sua professora e à sua professora."
+      ]
+    },
+    "Revisão integrada de crase": {
+      "theory": [
+        "A revisão começa pela identificação do termo regente e da preposição exigida. Em seguida, examine se o termo seguinte admite artigo feminino ou demonstrativo compatível com a fusão.",
+        "Verifique separadamente locuções convencionais, nomes geográficos, possessivos e construções com até. O teste do masculino auxilia nos casos em que a substituição preserva a estrutura.",
+        "A decisão deve ser justificada pela composição sintática e pela convenção ortográfica. Em textos formais, revise também o plural e a presença de artigos definidos."
+      ],
+      "worked": [
+        "Às oito horas: locução temporal; a partir das oito: preposição diante de verbo.",
+        "Obedeceu à regra, mas ignorou a orientação: apenas obedecer exige a."
+      ],
+      "warnings": [
+        "Não aplique crase por mera proximidade de uma palavra feminina."
+      ],
+      "check": [
+        "Corrija 'Fui a escola à pé e entreguei o trabalho à ela'. Resposta: Fui à escola a pé e entreguei o trabalho a ela."
+      ]
+    }
   }
 };
 function norm(s:string){return s.toLocaleLowerCase("pt-BR").normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim();}
