@@ -2120,5 +2120,482 @@ export const sceneOverrides:Record<number,Partial<ExpandedScene>&{blocked?:boole
     "description": "Imagem retida: Os compartimentos lobulados não demonstram organização tubular, epitélio germinativo ou células de Leydig distinguíveis.",
     "blocked": true,
     "mapped": false
+  },
+  "149": {
+    "label": "Rede linfática do tórax",
+    "description": "Vista didática: Vista conceitual regional; a rede verde é estilizada e não reproduz o trajeto preciso dos ductos.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Vasos linfáticos cervicais representados",
+        "x": 45,
+        "y": 15,
+        "description": "Participam da drenagem da cabeça e do pescoço."
+      },
+      {
+        "name": "Vasos linfáticos do membro superior representados",
+        "x": 13,
+        "y": 39,
+        "description": "Conduzem a linfa em direção aos coletores regionais."
+      },
+      {
+        "name": "Linfonodo representado",
+        "x": 55,
+        "y": 45,
+        "description": "Filtra a linfa e participa da vigilância imunológica."
+      }
+    ]
+  },
+  "150": {
+    "label": "Rede de coletores linfáticos",
+    "description": "Vista didática: Modelo de rede tecidual, sem escala real; não demonstra a microanatomia dos capilares de fundo cego.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Vaso linfático de maior calibre representado",
+        "x": 53,
+        "y": 52,
+        "description": "Conduz a linfa proveniente de vasos menores."
+      },
+      {
+        "name": "Ramo linfático representado",
+        "x": 27,
+        "y": 45,
+        "description": "Participa da drenagem do líquido intersticial."
+      },
+      {
+        "name": "Linfonodo simbolizado",
+        "x": 65,
+        "y": 54,
+        "description": "Estrutura linfoide interposta no trajeto dos vasos linfáticos."
+      }
+    ]
+  },
+  "151": {
+    "label": "Válvulas de um coletor linfático",
+    "description": "Vista didática: Corte longitudinal esquemático; estruturas verdes externas não demonstram relações anatômicas exatas.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Válvula bicúspide representada",
+        "x": 46,
+        "y": 43,
+        "description": "Ajuda a impedir o refluxo da linfa."
+      },
+      {
+        "name": "Lúmen do vaso",
+        "x": 41,
+        "y": 51,
+        "description": "Espaço interno pelo qual a linfa circula."
+      },
+      {
+        "name": "Parede vascular representada",
+        "x": 57,
+        "y": 58,
+        "description": "Nos vasos coletores, inclui musculatura lisa que auxilia a propulsão da linfa."
+      }
+    ]
+  },
+  "152": {
+    "label": "Drenagem linfática cervical",
+    "description": "Vista didática: Vista lateral esquemática; o ângulo venoso e a desembocadura dos ductos não estão demonstrados.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Linfonodo cervical representado",
+        "x": 41,
+        "y": 39,
+        "description": "Participa da filtragem da linfa da região cervical."
+      },
+      {
+        "name": "Linfonodo supraclavicular representado",
+        "x": 21,
+        "y": 74,
+        "description": "Recebe drenagem de territórios que variam conforme o lado e as vias linfáticas."
+      },
+      {
+        "name": "Vaso linfático cervical representado",
+        "x": 32,
+        "y": 30,
+        "description": "Transporta linfa para coletores maiores."
+      }
+    ]
+  },
+  "153": {
+    "label": "Linfonodos e vasos do tronco superior",
+    "description": "Vista didática: Rede conceitual; região inguinal não aparece, e os níveis ganglionares não são individualizados.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Linfonodo cervical representado",
+        "x": 54,
+        "y": 15,
+        "description": "Integra as cadeias de drenagem linfática da cabeça e do pescoço."
+      },
+      {
+        "name": "Linfonodo da região axilar representado",
+        "x": 28,
+        "y": 41,
+        "description": "Participa da drenagem do membro superior e de parte da parede torácica."
+      },
+      {
+        "name": "Vasos da parede torácica representados",
+        "x": 34,
+        "y": 67,
+        "description": "Conduzem a linfa de tecidos regionais."
+      }
+    ]
+  },
+  "154": {
+    "label": "Linfonodo isolado",
+    "description": "Vista didática: Modelo externo simplificado; sem hilo identificado ou indicação de sentido, não distingue vasos aferentes de eferentes.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Corpo do linfonodo",
+        "x": 52,
+        "y": 44,
+        "description": "Órgão linfoide secundário que filtra a linfa."
+      },
+      {
+        "name": "Vaso linfático representado",
+        "x": 31,
+        "y": 39,
+        "description": "Conecta o linfonodo à rede de drenagem."
+      },
+      {
+        "name": "Ramo linfático representado",
+        "x": 76,
+        "y": 56,
+        "description": "Conduz linfa; o sentido do fluxo não é demonstrado."
+      }
+    ]
+  },
+  "155": {
+    "label": "Arquitetura interna do linfonodo",
+    "description": "Imagem retida: A estrutura central ramificada e os compartimentos periféricos não distinguem córtex, paracórtex e medula com segurança.",
+    "blocked": true,
+    "mapped": false
+  },
+  "156": {
+    "label": "Seios e folículos linfáticos",
+    "description": "Imagem retida: Os vasos verdes aparentam penetrar diretamente no parênquima como uma árvore tubular; os seios e folículos não são individualizados.",
+    "blocked": true,
+    "mapped": false
+  },
+  "157": {
+    "label": "Face visceral do baço",
+    "description": "Imagem retida: A forma reniforme e a distribuição dos vasos não permitem distinguir o hilo esplênico com segurança; o desenho sugere um rim.",
+    "blocked": true,
+    "mapped": false
+  },
+  "158": {
+    "label": "Relações viscerais do baço",
+    "description": "Imagem retida: O tubo digestivo aparenta conectar-se diretamente ao rim, o que é anatomicamente incorreto.",
+    "blocked": true,
+    "mapped": false
+  },
+  "159": {
+    "label": "Polpas esplênicas",
+    "description": "Imagem retida: O corte simula um órgão reniforme com estrutura coletora ramificada; não representa adequadamente a organização da polpa branca e vermelha.",
+    "blocked": true,
+    "mapped": false
+  },
+  "160": {
+    "label": "Polpa branca e arteríola central",
+    "description": "Imagem retida: A arteríola central não está identificável e os vasos externos com linfonodos sugerem arquitetura incompatível com a histologia esplênica.",
+    "blocked": true,
+    "mapped": false
+  },
+  "161": {
+    "label": "Timo no mediastino",
+    "description": "Imagem retida: A figura apresenta duas massas semelhantes a pulmões conectadas a um tubo central; não demonstra a posição tímica anterior.",
+    "blocked": true,
+    "mapped": false
+  },
+  "162": {
+    "label": "Timo bilobado esquemático",
+    "description": "Vista didática: Modelo isolado estilizado; a rede verde é apenas contextual e não representa trajetos aferentes ou eferentes específicos.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Lobo tímico representado",
+        "x": 40,
+        "y": 35,
+        "description": "Contém lóbulos que sustentam o desenvolvimento e a seleção dos linfócitos T."
+      },
+      {
+        "name": "Lobo contralateral representado",
+        "x": 66,
+        "y": 66,
+        "description": "Integra o órgão linfoide primário."
+      },
+      {
+        "name": "Lobulação superficial representada",
+        "x": 53,
+        "y": 21,
+        "description": "O tecido tímico é organizado em lóbulos parcialmente separados por septos conjuntivos."
+      }
+    ]
+  },
+  "163": {
+    "label": "Córtex e medula do lóbulo tímico",
+    "description": "Imagem retida: A estrutura interna não apresenta delimitação histológica confiável das regiões cortical e medular.",
+    "blocked": true,
+    "mapped": false
+  },
+  "164": {
+    "label": "Corpúsculos de Hassall",
+    "description": "Imagem retida: Aglomerados esféricos não demonstram as lamelas concêntricas características dos corpúsculos tímicos.",
+    "blocked": true,
+    "mapped": false
+  },
+  "165": {
+    "label": "Medula óssea em osso longo",
+    "description": "Vista didática: Corte macroscópico esquemático; a rede verde externa é contextual, e a distribuição da medula varia com a idade e o osso.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Osso trabecular",
+        "x": 56,
+        "y": 16,
+        "description": "Rede de trabéculas que delimita espaços ocupados por medula."
+      },
+      {
+        "name": "Medula óssea representada",
+        "x": 49,
+        "y": 44,
+        "description": "A medula vermelha contém tecido hematopoético responsável pela produção de células sanguíneas."
+      },
+      {
+        "name": "Osso cortical",
+        "x": 42,
+        "y": 61,
+        "description": "Camada compacta que confere resistência mecânica ao osso."
+      }
+    ]
+  },
+  "166": {
+    "label": "Medula vermelha trabecular",
+    "description": "Imagem retida: Os linfonodos verdes aparecem no interior do osso e a medula é desenhada como massa central isolada, sem ocupar adequadamente os espaços trabeculares.",
+    "blocked": true,
+    "mapped": false
+  },
+  "167": {
+    "label": "Nicho hematopoético",
+    "description": "Imagem retida: As estruturas verdes sugerem linfonodos no interior do compartimento medular; os sinusoides e células hematopoéticas não são distinguíveis.",
+    "blocked": true,
+    "mapped": false
+  },
+  "168": {
+    "label": "Medula amarela",
+    "description": "Imagem retida: O desenho apresenta linfonodos dentro da cavidade medular, associação incompatível com a organização normal.",
+    "blocked": true,
+    "mapped": false
+  },
+  "169": {
+    "label": "Neutrófilo esquemático",
+    "description": "Vista didática: Modelo celular ampliado, com núcleo exposto para fins didáticos; a rede verde de fundo não está na mesma escala.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Núcleo multilobulado",
+        "x": 40,
+        "y": 33,
+        "description": "A segmentação nuclear é característica dos neutrófilos maduros."
+      },
+      {
+        "name": "Ponte nuclear",
+        "x": 44,
+        "y": 48,
+        "description": "Conexão estreita de cromatina entre lobos do núcleo."
+      },
+      {
+        "name": "Citoplasma representado",
+        "x": 77,
+        "y": 48,
+        "description": "Contém grânulos e componentes envolvidos na resposta imune inata."
+      }
+    ]
+  },
+  "170": {
+    "label": "Linfócito esquemático",
+    "description": "Vista didática: Modelo celular ampliado; não distingue subpopulações B, T ou NK por aparência.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Núcleo",
+        "x": 49,
+        "y": 47,
+        "description": "Ocupa parte substancial do volume dos linfócitos típicos."
+      },
+      {
+        "name": "Citoplasma periférico",
+        "x": 67,
+        "y": 65,
+        "description": "Contém componentes necessários à função celular."
+      },
+      {
+        "name": "Contorno celular representado",
+        "x": 26,
+        "y": 36,
+        "description": "Delimita a célula; receptores específicos não estão visíveis."
+      }
+    ]
+  },
+  "171": {
+    "label": "Monócito esquemático",
+    "description": "Vista didática: Modelo celular ampliado com núcleo exposto; a rede de fundo é simbólica.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Núcleo reniforme",
+        "x": 39,
+        "y": 43,
+        "description": "Forma nuclear típica, embora variável, dos monócitos."
+      },
+      {
+        "name": "Citoplasma",
+        "x": 67,
+        "y": 48,
+        "description": "Contém componentes associados à fagocitose e à resposta inflamatória."
+      },
+      {
+        "name": "Contorno celular",
+        "x": 20,
+        "y": 47,
+        "description": "Delimita a célula que pode migrar para tecidos e originar macrófagos em determinados contextos."
+      }
+    ]
+  },
+  "172": {
+    "label": "Fagocitose em modelo conceitual",
+    "description": "Vista didática: Representação de captura de uma partícula; não demonstra escala real ou identidade molecular do alvo.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Célula fagocítica simbolizada",
+        "x": 55,
+        "y": 29,
+        "description": "Macrófagos podem reconhecer e internalizar partículas e microrganismos."
+      },
+      {
+        "name": "Projeção celular representada",
+        "x": 50,
+        "y": 54,
+        "description": "Pseudópodes podem envolver o material durante a fagocitose."
+      },
+      {
+        "name": "Partícula-alvo simbolizada",
+        "x": 37,
+        "y": 63,
+        "description": "Material em processo de captura; sua identidade não é determinada pela cor."
+      }
+    ]
+  },
+  "173": {
+    "label": "Trajeto até o ducto torácico",
+    "description": "Imagem retida: A rede central simétrica e superficial não representa o curso profundo do ducto torácico nem a drenagem venosa assimétrica.",
+    "blocked": true,
+    "mapped": false
+  },
+  "174": {
+    "label": "Capilar e líquido intersticial",
+    "description": "Imagem retida: As cavidades alongadas e o linfonodo lateral não demonstram fundo cego, sobreposição endotelial ou entrada de líquido intersticial.",
+    "blocked": true,
+    "mapped": false
+  },
+  "175": {
+    "label": "Coletor linfático com válvulas",
+    "description": "Vista didática: Modelo longitudinal esquemático; a musculatura da parede vascular não está individualizada.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Válvula linfática superior representada",
+        "x": 48,
+        "y": 35,
+        "description": "Limita o refluxo durante a propulsão da linfa."
+      },
+      {
+        "name": "Segmento entre válvulas",
+        "x": 44,
+        "y": 55,
+        "description": "O segmento funcional entre válvulas é denominado linfangion."
+      },
+      {
+        "name": "Válvula linfática inferior representada",
+        "x": 39,
+        "y": 73,
+        "description": "Contribui para o fluxo predominantemente unidirecional."
+      }
+    ]
+  },
+  "176": {
+    "label": "Ducto torácico e ângulo venoso",
+    "description": "Imagem retida: O ramo verde termina próximo ao coração e não demonstra a junção entre as veias jugular interna e subclávia esquerdas.",
+    "blocked": true,
+    "mapped": false
+  },
+  "177": {
+    "label": "Macrófago fagocitando em tecido",
+    "description": "Imagem retida: A figura funde a membrana celular a estruturas verdes semelhantes a vasos e não distingue núcleo, alvo e compartimento fagocítico.",
+    "blocked": true,
+    "mapped": false
+  },
+  "178": {
+    "label": "Apresentação de antígeno em modelo conceitual",
+    "description": "Vista didática: Identidades celulares simbolizadas, sem escala ou detalhes de receptores; a interação molecular não está desenhada.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Célula dendrítica simbolizada",
+        "x": 30,
+        "y": 45,
+        "description": "Pode apresentar antígenos e fornecer sinais de ativação a linfócitos T."
+      },
+      {
+        "name": "Linfócito T simbolizado",
+        "x": 69,
+        "y": 47,
+        "description": "Reconhece complexos peptídeo-MHC por meio do receptor de célula T."
+      },
+      {
+        "name": "Área de aproximação celular",
+        "x": 51,
+        "y": 51,
+        "description": "A interação funcional envolve contato e sinais moleculares específicos, não individualizados nesta figura."
+      }
+    ]
+  },
+  "179": {
+    "label": "Secreção de anticorpos em modelo conceitual",
+    "description": "Vista didática: A célula simboliza um plasmócito; não demonstra sua morfologia histológica típica nem a via secretora.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Célula produtora simbolizada",
+        "x": 43,
+        "y": 60,
+        "description": "Plasmócitos derivados de linfócitos B secretam imunoglobulinas."
+      },
+      {
+        "name": "Núcleo simbolizado",
+        "x": 48,
+        "y": 45,
+        "description": "Contém o material genético; a cromatina típica do plasmócito não está representada."
+      },
+      {
+        "name": "Anticorpo simbolizado",
+        "x": 31,
+        "y": 18,
+        "description": "Imunoglobulina capaz de reconhecer antígenos específicos."
+      }
+    ]
+  },
+  "180": {
+    "label": "Linfócito citotóxico e célula-alvo",
+    "description": "Imagem retida: Os prolongamentos verdes parecem conectar as células como vasos; não demonstram contato de membranas ou uma sinapse imunológica confiável.",
+    "blocked": true,
+    "mapped": false
   }
 };
