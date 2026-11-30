@@ -2023,6 +2023,125 @@ const operationsEditorial:Record<string,DeepChapter>={
     "check": [
       "Calcule 24÷(2+4)+3²: 4+9=13."
     ]
+  },
+  "Números inteiros": {
+    "theory": [
+      "O conjunto dos inteiros Z reúne naturais, seus opostos negativos e zero. Na reta numérica, números à esquerda são menores que números à direita. O oposto de a é −a e a soma de ambos é zero.",
+      "O módulo |a| representa a distância de a à origem, sendo sempre não negativo. Dois inteiros opostos têm o mesmo módulo, mas ocupam posições diferentes, exceto zero.",
+      "Inteiros descrevem saldos, temperaturas e deslocamentos orientados. A adição, subtração e multiplicação são fechadas em Z, mas a divisão de inteiros nem sempre resulta em inteiro."
+    ],
+    "worked": [
+      "Uma temperatura de −4 °C sobe 9 °C e chega a 5 °C.",
+      "Um saldo de −80 reais recebe 120 reais: −80+120=40 reais."
+    ],
+    "warnings": [
+      "Entre negativos, o maior módulo corresponde ao menor número."
+    ],
+    "check": [
+      "Ordene −7, 2, 0, −3: −7, −3, 0, 2."
+    ]
+  },
+  "Soma com sinais": {
+    "theory": [
+      "Somar um inteiro positivo desloca a posição para a direita na reta numérica; somar um negativo desloca para a esquerda. O zero não altera a posição.",
+      "Parcelas de mesmo sinal têm módulos somados e conservam o sinal. Para sinais diferentes, subtraímos o menor módulo do maior e usamos o sinal da parcela de maior módulo. Módulos iguais com sinais opostos resultam em zero.",
+      "Subtrair um inteiro equivale a somar seu oposto: a−b=a+(−b). A propriedade associativa permite agrupar parcelas positivas e negativas separadamente para simplificar expressões."
+    ],
+    "worked": [
+      "−12+7=−5, pois 12−7=5 e o maior módulo é negativo.",
+      "−8−(−13)=−8+13=5; subtrair uma dívida pode representar aumento de saldo."
+    ],
+    "warnings": [
+      "Não aplique a regra de sinais da multiplicação à adição."
+    ],
+    "check": [
+      "Calcule −15+6−(−4): −15+6+4=−5."
+    ]
+  },
+  "Multiplicação com sinais": {
+    "theory": [
+      "O produto de dois inteiros não nulos é positivo quando os sinais são iguais e negativo quando são diferentes. O módulo do produto é o produto dos módulos dos fatores.",
+      "A distributividade justifica a regra: 0=(−a)(b−b)=(−a)b+(−a)(−b), portanto o segundo produto é o oposto do primeiro. Para vários fatores não nulos, uma quantidade par de negativos produz sinal positivo e uma quantidade ímpar produz sinal negativo.",
+      "A divisão exata de inteiros não nulos segue a mesma regra de sinais. Se algum fator for zero, o produto é zero independentemente dos demais sinais; divisão por zero continua indefinida."
+    ],
+    "worked": [
+      "(−6)×3=−18; (−6)×(−3)=18.",
+      "(−2)×(−3)×(−4)=6×(−4)=−24."
+    ],
+    "warnings": [
+      "Conte os fatores negativos, não os símbolos de subtração presentes em outras operações."
+    ],
+    "check": [
+      "Calcule (−48)÷(−6)×(−2): 8×(−2)=−16."
+    ]
+  },
+  "Potenciação": {
+    "theory": [
+      "Para expoente natural positivo n, a potência aⁿ representa o produto de n fatores iguais a a. A base indica o fator repetido e o expoente indica quantas vezes ele aparece. Para a não nulo, a⁰=1.",
+      "Potências de mesma base são multiplicadas somando expoentes e divididas subtraindo expoentes, desde que a base seja não nula na divisão. Na potência de potência, multiplicamos os expoentes: (aᵐ)ⁿ=aᵐⁿ.",
+      "Expoentes inteiros negativos representam recíprocos: a⁻ⁿ=1/aⁿ para a não nulo. Bases negativas entre parênteses produzem resultados positivos com expoentes pares e negativos com expoentes ímpares."
+    ],
+    "worked": [
+      "2³×2⁴=2⁷=128.",
+      "(−3)²=9, mas −3²=−9. Além disso, 2⁻³=1/8."
+    ],
+    "warnings": [
+      "Não some expoentes em uma soma de potências. Não trate 0⁰ como regra universal."
+    ],
+    "check": [
+      "Simplifique (5²)³÷5⁴: 5⁶÷5⁴=5²=25."
+    ]
+  },
+  "Radiciação": {
+    "theory": [
+      "A raiz quadrada principal √a de um real não negativo a é o único real não negativo cujo quadrado é a. A raiz cúbica existe para todo real e preserva o sinal do radicando.",
+      "Para índices pares, o radicando real deve ser não negativo; para índices ímpares, pode ser negativo. A identidade √(a²)=|a| vale para todo real a, pois a raiz principal não pode ser negativa.",
+      "Radicais podem ser simplificados extraindo fatores que são potências perfeitas. Para a e b não negativos, √(ab)=√a√b. A raiz de uma soma, em geral, não é a soma das raízes."
+    ],
+    "worked": [
+      "√72=√(36×2)=6√2.",
+      "√(−5)²=5, enquanto a raiz cúbica de −27 é −3."
+    ],
+    "warnings": [
+      "Diferencie √49=7 da equação x²=49, que possui soluções −7 e 7."
+    ],
+    "check": [
+      "Simplifique √98: √(49×2)=7√2."
+    ]
+  },
+  "Múltiplos e divisores": {
+    "theory": [
+      "Um inteiro m é múltiplo de um inteiro positivo d quando m=dk para algum inteiro k. Nesse caso, d divide m sem resto. Todo inteiro positivo divide zero, mas zero não é divisor de um número positivo.",
+      "Critérios de divisibilidade simplificam testes: por 2, último algarismo par; por 3 ou 9, soma dos algarismos divisível por 3 ou 9; por 5, final 0 ou 5; por 10, final 0.",
+      "O máximo divisor comum (MDC) é o maior divisor positivo comum a dois inteiros positivos. O mínimo múltiplo comum (MMC) é o menor múltiplo positivo comum. Ambos podem ser calculados por fatoração prima, usando respectivamente os menores e maiores expoentes dos fatores."
+    ],
+    "worked": [
+      "Divisores positivos de 18: 1,2,3,6,9,18. Os múltiplos positivos iniciais de 18 são 18,36,54.",
+      "12=2²×3 e 18=2×3²; MDC=2×3=6 e MMC=2²×3²=36."
+    ],
+    "warnings": [
+      "Não confunda a lista finita de divisores positivos com a lista infinita de múltiplos."
+    ],
+    "check": [
+      "Calcule MDC e MMC de 8 e 12: MDC=4 e MMC=24."
+    ]
+  },
+  "Números primos": {
+    "theory": [
+      "Um número primo é um natural maior que 1 com exatamente dois divisores positivos distintos: 1 e ele próprio. Números maiores que 1 que não são primos são compostos. Zero e um não pertencem a nenhuma dessas duas classes.",
+      "O número 2 é o único primo par, pois qualquer par maior que 2 possui o divisor adicional 2. Para testar se n>1 é primo, basta verificar divisibilidade pelos primos menores ou iguais a √n: qualquer fatoração composta possui pelo menos um fator nessa faixa.",
+      "O teorema fundamental da aritmética afirma que todo inteiro maior que 1 admite fatoração em primos única, desconsiderando a ordem. Essa decomposição auxilia no cálculo de MDC, MMC e simplificação de frações."
+    ],
+    "worked": [
+      "Para testar 29, verificamos 2,3,5, pois √29 está entre 5 e 6. Nenhum divide 29; portanto é primo.",
+      "84=2×42=2²×21=2²×3×7."
+    ],
+    "warnings": [
+      "O número 1 não é primo. Ser ímpar não garante primalidade."
+    ],
+    "check": [
+      "Classifique 91: composto, pois 91=7×13."
+    ]
   }
 };
 function norm(s:string){return s.toLocaleLowerCase("pt-BR").normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim();}
