@@ -3052,6 +3052,108 @@ const highSchoolEditorial:Record<string,Record<string,DeepChapter>>={
       "check": [
         "Fatore x⁴−16: (x²+4)(x−2)(x+2)."
       ]
+    },
+    "Fator comum em evidência": {
+      "theory": [
+        "Fatorar por evidência consiste em extrair um fator presente em todos os termos.",
+        "Identifique o máximo divisor comum dos coeficientes e a menor potência comum de cada variável.",
+        "A distributividade permite verificar a fatoração expandindo o produto."
+      ],
+      "worked": [
+        "6x²+9x=3x(2x+3).",
+        "12ab−8a=4a(3b−2)."
+      ],
+      "warnings": [
+        "Não extraia fatores ausentes em algum termo."
+      ],
+      "check": [
+        "15x²−10x=5x(3x−2)."
+      ]
+    },
+    "Quadrado da soma": {
+      "theory": [
+        "O quadrado da soma é (a+b)²=a²+2ab+b².",
+        "O termo misto surge dos dois produtos ab na distributividade.",
+        "A identidade também permite cálculo mental e reconhecimento de trinômios quadrados perfeitos."
+      ],
+      "worked": [
+        "(x+5)²=x²+10x+25.",
+        "31²=(30+1)²=961."
+      ],
+      "warnings": [
+        "Não omita o termo 2ab."
+      ],
+      "check": [
+        "(2x+3)²=4x²+12x+9."
+      ]
+    },
+    "Produto da soma pela diferença": {
+      "theory": [
+        "O produto (a+b)(a−b) resulta em a²−b².",
+        "Os termos cruzados cancelam-se porque possuem sinais opostos.",
+        "A identidade inversa permite fatorar diferenças de quadrados."
+      ],
+      "worked": [
+        "(x+7)(x−7)=x²−49.",
+        "49×51=50²−1=2499."
+      ],
+      "warnings": [
+        "Não aplique a identidade à soma de quadrados."
+      ],
+      "check": [
+        "(3x+2)(3x−2)=9x²−4."
+      ]
+    },
+    "Fatoração por agrupamento": {
+      "theory": [
+        "Agrupe termos de modo que cada grupo possua um fator comum.",
+        "Extraia os fatores de cada grupo e procure uma expressão comum entre os resultados.",
+        "A expansão do produto final deve recuperar todos os termos originais."
+      ],
+      "worked": [
+        "ax+ay+bx+by=(a+b)(x+y).",
+        "x³+2x²+3x+6=(x²+3)(x+2)."
+      ],
+      "warnings": [
+        "Observe os sinais ao extrair fatores negativos."
+      ],
+      "check": [
+        "xy+2x+3y+6=(x+3)(y+2)."
+      ]
+    },
+    "Trinômio quadrado perfeito": {
+      "theory": [
+        "Um trinômio quadrado perfeito possui forma a²±2ab+b².",
+        "Verifique se os extremos são quadrados e se o termo central é o dobro do produto das respectivas raízes.",
+        "A fatoração resulta em (a±b)² e pode revelar uma raiz dupla."
+      ],
+      "worked": [
+        "x²+8x+16=(x+4)².",
+        "9x²−12x+4=(3x−2)²."
+      ],
+      "warnings": [
+        "Ter extremos quadrados não basta."
+      ],
+      "check": [
+        "x²−14x+49=(x−7)²."
+      ]
+    },
+    "Trinômio de segundo grau": {
+      "theory": [
+        "Para fatorar ax²+bx+c, encontre as raízes r₁ e r₂ quando existirem no conjunto considerado.",
+        "A forma fatorada é a(x−r₁)(x−r₂). Para polinômios mônicos, procure números cuja soma seja −b e produto c.",
+        "Se o discriminante for negativo, não há fatoração em fatores lineares reais."
+      ],
+      "worked": [
+        "x²−7x+12=(x−3)(x−4).",
+        "2x²−6x+4=2(x−1)(x−2)."
+      ],
+      "warnings": [
+        "Preserve o coeficiente líder."
+      ],
+      "check": [
+        "x²+x−6=(x+3)(x−2)."
+      ]
     }
   },
   "Equações e inequações": {
@@ -3090,6 +3192,176 @@ const highSchoolEditorial:Record<string,Record<string,DeepChapter>>={
       ]
     },
     "Inequação e sinal": {
+      "theory": [
+        "A ordem dos números reais é preservada ao adicionar a mesma quantidade a ambos os membros. Multiplicar por um número negativo troca a ordem, pois transforma cada valor em seu oposto escalado.",
+        "Para resolver uma inequação linear, reúna os termos da incógnita, isole-a e inverta o sinal somente se dividir por coeficiente negativo.",
+        "Desigualdades estritas excluem a fronteira; desigualdades não estritas incluem-na quando pertence ao domínio. Testar um valor de cada lado ajuda a verificar a solução."
+      ],
+      "worked": [
+        "−2x≥8 implica x≤−4.",
+        "7−3x<1 implica −3x<−6, logo x>2."
+      ],
+      "warnings": [
+        "Não inverta a desigualdade ao simplesmente subtrair um termo."
+      ],
+      "check": [
+        "Resolva −5x+10≤0: x≥2."
+      ]
+    },
+    "Equação com parênteses": {
+      "theory": [
+        "A distributividade elimina parênteses multiplicando cada termo pelo fator externo.",
+        "Reúna termos semelhantes e aplique operações equivalentes aos dois membros.",
+        "Verifique a solução substituindo-a na equação original."
+      ],
+      "worked": [
+        "2(x+3)=14 implica x=4.",
+        "3(x−2)=x+4 implica x=5."
+      ],
+      "warnings": [
+        "Distribua também sinais negativos."
+      ],
+      "check": [
+        "4(x−1)=12 implica x=4."
+      ]
+    },
+    "Inequação com número negativo": {
+      "theory": [
+        "Multiplicar ou dividir uma desigualdade por número negativo inverte seu sentido.",
+        "Somar ou subtrair o mesmo número em ambos os membros preserva o sentido.",
+        "Represente a solução por intervalo ou reta numérica, respeitando extremos abertos e fechados."
+      ],
+      "worked": [
+        "−2x>6 implica x<−3.",
+        "−3x≤9 implica x≥−3."
+      ],
+      "warnings": [
+        "Não inverta o sinal ao apenas somar um negativo."
+      ],
+      "check": [
+        "−5x<10 implica x>−2."
+      ]
+    },
+    "Equações com frações": {
+      "theory": [
+        "Identifique denominadores e restrições de domínio antes de eliminar frações.",
+        "Multiplique ambos os membros pelo mínimo múltiplo comum dos denominadores constantes.",
+        "Quando há denominadores variáveis, verifique as soluções na expressão original para excluir valores proibidos."
+      ],
+      "worked": [
+        "x/3+x/2=5 implica 5x=30 e x=6.",
+        "(x−1)/4=2 implica x=9."
+      ],
+      "warnings": [
+        "Multiplique todos os termos pelo denominador comum."
+      ],
+      "check": [
+        "x/2−x/5=3 implica x=10."
+      ]
+    },
+    "Equações do segundo grau": {
+      "theory": [
+        "Uma equação quadrática tem forma ax²+bx+c=0 com a≠0.",
+        "O discriminante Δ=b²−4ac determina as raízes reais pela fórmula x=(−b±√Δ)/(2a).",
+        "Fatoração e completamento de quadrados são métodos alternativos; confirme as raízes por substituição."
+      ],
+      "worked": [
+        "x²−5x+6=0 tem raízes 2 e 3.",
+        "2x²−8=0 tem raízes ±2."
+      ],
+      "warnings": [
+        "Não esqueça os dois sinais da raiz."
+      ],
+      "check": [
+        "x²−9x+20=0: x=4 ou 5."
+      ]
+    },
+    "Discriminante e número de raízes": {
+      "theory": [
+        "O discriminante de uma quadrática real é Δ=b²−4ac.",
+        "Se Δ>0 há duas raízes reais distintas; se Δ=0 há uma raiz real dupla; se Δ<0 não há raízes reais.",
+        "Geometricamente, o discriminante indica quantas interseções a parábola possui com o eixo horizontal."
+      ],
+      "worked": [
+        "x²−4x+4 tem Δ=0.",
+        "x²+2x+5 tem Δ=−16."
+      ],
+      "warnings": [
+        "Não confunda ausência de raízes reais com ausência de raízes complexas."
+      ],
+      "check": [
+        "x²−6x+5 tem Δ=16 e duas raízes reais."
+      ]
+    },
+    "Sistemas de inequações": {
+      "theory": [
+        "Um sistema de inequações exige que todas as condições sejam satisfeitas simultaneamente.",
+        "Resolva cada desigualdade separadamente e encontre a interseção dos conjuntos solução.",
+        "Se não houver pontos comuns, a solução é vazia. Extremos devem respeitar todas as condições."
+      ],
+      "worked": [
+        "x>1 e x≤4 resulta em (1,4].",
+        "x<0 e x≥2 resulta no conjunto vazio."
+      ],
+      "warnings": [
+        "Não use união quando as condições são simultâneas."
+      ],
+      "check": [
+        "x≥−2 e x<3: [−2,3)."
+      ]
+    },
+    "Inequação produto": {
+      "theory": [
+        "Uma inequação produto compara o produto de fatores com zero.",
+        "Determine os zeros dos fatores e divida a reta em intervalos. Analise o sinal de cada fator em cada intervalo.",
+        "Inclua os zeros somente quando a desigualdade admite igualdade; respeite restrições de domínio."
+      ],
+      "worked": [
+        "(x−2)(x+1)>0: x<−1 ou x>2.",
+        "(x−3)(x+2)≤0: −2≤x≤3."
+      ],
+      "warnings": [
+        "Não divida por fator de sinal desconhecido."
+      ],
+      "check": [
+        "x(x−4)<0: 0<x<4."
+      ]
+    },
+    "Equações de primeiro grau": {
+      "theory": [
+        "A forma ax+b=c, com a não nulo, admite solução única x=(c−b)/a. A fórmula resulta de operações equivalentes nos dois membros.",
+        "Quando existem incógnitas nos dois membros, reúna seus coeficientes antes de dividir. Se o coeficiente resultante for zero, examine se a igualdade restante é identidade ou contradição.",
+        "A substituição da solução na equação original verifica o resultado e permite detectar erros de sinal ou distribuição."
+      ],
+      "worked": [
+        "5x−7=18: 5x=25, x=5.",
+        "3(x−2)=x+8: 2x=14, x=7."
+      ],
+      "warnings": [
+        "Não divida por coeficiente nulo."
+      ],
+      "check": [
+        "Resolva 4x+9=2x−3: x=−6."
+      ]
+    },
+    "Equações com parênteses": {
+      "theory": [
+        "A distributividade elimina parênteses multiplicando cada termo pelo fator externo.",
+        "Reúna termos semelhantes e aplique operações equivalentes aos dois membros.",
+        "Verifique a solução substituindo-a na equação original."
+      ],
+      "worked": [
+        "2(x+3)=14 implica x=4.",
+        "3(x−2)=x+4 implica x=5."
+      ],
+      "warnings": [
+        "Distribua também sinais negativos."
+      ],
+      "check": [
+        "4(x−1)=12 implica x=4."
+      ]
+    },
+    "Inequações de primeiro grau": {
       "theory": [
         "A ordem dos números reais é preservada ao adicionar a mesma quantidade a ambos os membros. Multiplicar por um número negativo troca a ordem, pois transforma cada valor em seu oposto escalado.",
         "Para resolver uma inequação linear, reúna os termos da incógnita, isole-a e inverta o sinal somente se dividir por coeficiente negativo.",
@@ -3174,6 +3446,176 @@ const highSchoolEditorial:Record<string,Record<string,DeepChapter>>={
       ],
       "check": [
         "C(x)=15+4x; para orçamento de R$ 55, o máximo é x=10 unidades."
+      ]
+    },
+    "Intercepto no eixo vertical": {
+      "theory": [
+        "Para f(x)=ax+b, o intercepto vertical é o ponto (0,b).",
+        "O coeficiente b representa o valor inicial quando a variável independente vale zero.",
+        "Em modelos contextualizados, interprete b apenas quando x=0 pertence ao domínio relevante."
+      ],
+      "worked": [
+        "f(x)=3x−5 intercepta em (0,−5).",
+        "Uma tarifa 8+2x possui valor inicial 8."
+      ],
+      "warnings": [
+        "Não confunda intercepto vertical com raiz."
+      ],
+      "check": [
+        "f(x)=−2x+7 intercepta em (0,7)."
+      ]
+    },
+    "Plano cartesiano e pares ordenados": {
+      "theory": [
+        "Um par ordenado (x,y) identifica um ponto por suas coordenadas horizontal e vertical.",
+        "O gráfico de uma função contém pontos (x,f(x)) para valores de x em seu domínio.",
+        "Uma função afim definida nos reais tem gráfico retilíneo, determinado por dois pontos distintos."
+      ],
+      "worked": [
+        "f(x)=2x+1 contém (0,1) e (2,5).",
+        "O ponto (−1,3) pertence ao segundo quadrante."
+      ],
+      "warnings": [
+        "Não troque a ordem das coordenadas."
+      ],
+      "check": [
+        "Para f(x)=x−4, o ponto com x=6 é (6,2)."
+      ]
+    },
+    "Construção do gráfico": {
+      "theory": [
+        "Para construir o gráfico de uma função afim, calcule dois pares ordenados com abscissas distintas.",
+        "Marque os pontos usando escalas coerentes e trace a reta quando o domínio for real.",
+        "O sinal do coeficiente angular determina se a reta cresce, decresce ou é horizontal."
+      ],
+      "worked": [
+        "f(x)=2x−4 passa por (0,−4) e (2,0).",
+        "f(x)=−x+3 passa por (0,3) e (3,0)."
+      ],
+      "warnings": [
+        "Não prolongue um modelo além de seu domínio contextual sem justificativa."
+      ],
+      "check": [
+        "f(x)=3x+2: pontos (0,2) e (1,5)."
+      ]
+    },
+    "Taxa de variação entre pontos": {
+      "theory": [
+        "A taxa de variação entre dois pontos de abscissas distintas é (y₂−y₁)/(x₂−x₁).",
+        "Em uma função afim, essa razão é constante e coincide com o coeficiente angular.",
+        "A unidade da taxa é a unidade da variável dependente dividida pela unidade da independente."
+      ],
+      "worked": [
+        "Entre (1,4) e (3,10), a taxa é 3.",
+        "Entre (0,8) e (4,0), a taxa é −2."
+      ],
+      "warnings": [
+        "Mantenha a mesma ordem das diferenças."
+      ],
+      "check": [
+        "Entre (2,5) e (6,13), a taxa é 2."
+      ]
+    },
+    "Determinação da lei da função": {
+      "theory": [
+        "Dois pontos com abscissas distintas determinam uma única função afim.",
+        "Calcule a=(y₂−y₁)/(x₂−x₁) e substitua um ponto em b=y−ax.",
+        "Verifique a lei encontrada utilizando o segundo ponto."
+      ],
+      "worked": [
+        "(1,5) e (3,9): a=2, b=3, f(x)=2x+3.",
+        "(0,7) e (2,1): f(x)=−3x+7."
+      ],
+      "warnings": [
+        "Não suponha b=0 sem evidência."
+      ],
+      "check": [
+        "(2,8) e (4,14): f(x)=3x+2."
+      ]
+    },
+    "Função afim no cotidiano": {
+      "theory": [
+        "Modelos afins descrevem situações com valor inicial fixo e variação constante por unidade.",
+        "Identifique a variável independente, o custo fixo e a taxa unitária, mantendo unidades coerentes.",
+        "O domínio pode ser restrito a valores não negativos ou inteiros conforme o contexto."
+      ],
+      "worked": [
+        "Táxi com bandeirada 6 e R$ 3/km: C(x)=6+3x; 4 km custam R$ 18.",
+        "Saldo de 100 com retirada de 10 por dia: S(t)=100−10t, para 0≤t≤10."
+      ],
+      "warnings": [
+        "Não extrapole um modelo além das condições que o justificam."
+      ],
+      "check": [
+        "Plano de R$ 20 mais R$ 2 por uso: 15 usos custam R$ 50."
+      ]
+    },
+    "Interseção entre duas retas": {
+      "theory": [
+        "A interseção de gráficos afins ocorre quando f(x)=g(x).",
+        "Iguale as expressões, resolva a equação e substitua a abscissa em uma das funções para encontrar a ordenada.",
+        "Retas com coeficientes angulares iguais são paralelas distintas ou coincidentes, conforme seus interceptos."
+      ],
+      "worked": [
+        "2x+1=x+4 implica x=3 e y=7.",
+        "3x−2=−x+6 implica x=2 e y=4."
+      ],
+      "warnings": [
+        "Não informe apenas x quando o problema pede o ponto."
+      ],
+      "check": [
+        "x+5=2x+1: interseção (4,9)."
+      ]
+    },
+    "Taxa de variação": {
+      "theory": [
+        "O coeficiente angular a mede a razão entre a variação vertical e a horizontal: a=(y₂−y₁)/(x₂−x₁), para abscissas distintas.",
+        "Se a>0, a função é crescente; se a<0, decrescente; se a=0, constante. O módulo de a indica a intensidade da variação nas unidades escolhidas.",
+        "Em modelos físicos ou econômicos, a possui unidades de saída por unidade de entrada. Interpretar essa taxa permite comparar modelos e estimar mudanças."
+      ],
+      "worked": [
+        "Entre (1,3) e (4,9), a=(9−3)/(4−1)=2.",
+        "f(x)=−2x+5 diminui seis unidades quando x aumenta três."
+      ],
+      "warnings": [
+        "Use a mesma ordem dos pontos no numerador e denominador."
+      ],
+      "check": [
+        "Determine a inclinação entre (2,8) e (6,0): −2."
+      ]
+    },
+    "Coeficiente linear": {
+      "theory": [
+        "Para f(x)=ax+b, o intercepto vertical é o ponto (0,b).",
+        "O coeficiente b representa o valor inicial quando a variável independente vale zero.",
+        "Em modelos contextualizados, interprete b apenas quando x=0 pertence ao domínio relevante."
+      ],
+      "worked": [
+        "f(x)=3x−5 intercepta em (0,−5).",
+        "Uma tarifa 8+2x possui valor inicial 8."
+      ],
+      "warnings": [
+        "Não confunda intercepto vertical com raiz."
+      ],
+      "check": [
+        "f(x)=−2x+7 intercepta em (0,7)."
+      ]
+    },
+    "Raiz da função afim": {
+      "theory": [
+        "O zero é uma entrada para a qual f(x)=0. Para a não nulo, ax+b=0 fornece x=−b/a.",
+        "Graficamente, o zero é a abscissa da interseção com o eixo horizontal. O intercepto vertical é (0,b), um conceito diferente.",
+        "Se a=0 e b não nulo, não há zero; se a=b=0, todo valor do domínio é zero. Em aplicações, uma raiz fora do domínio não representa solução válida."
+      ],
+      "worked": [
+        "f(x)=3x−12 tem zero x=4.",
+        "Um saldo S(t)=120−15t zera em t=8 períodos."
+      ],
+      "warnings": [
+        "Não use b/a sem o sinal negativo."
+      ],
+      "check": [
+        "Encontre o zero de f(x)=−5x+20: 4."
       ]
     }
   },
