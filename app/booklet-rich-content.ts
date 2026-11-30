@@ -20222,6 +20222,858 @@ const anatomyEditorial:Record<string,Record<string,DeepChapter>> = {
         "Crossing-over ocorre tipicamente na prófase I da meiose."
       ]
     }
+  },
+  "Sistema Linfático": {
+    "Linfa": {
+      "theory": [
+        "Linfa é o fluido que entra nos vasos linfáticos a partir do líquido intersticial. Sua composição varia entre tecidos e inclui água, solutos, proteínas e células imunes; no intestino, pode conter quilomícrons absorvidos."
+      ],
+      "worked": [
+        "A filtração capilar e as forças intersticiais produzem líquido que, ao ingressar nos capilares linfáticos, passa a integrar a linfa e retorna posteriormente à circulação venosa."
+      ],
+      "warnings": [
+        "Linfa não é idêntica ao plasma nem apresenta composição uniforme."
+      ],
+      "check": [
+        "O sistema linfático contribui para o balanço de líquido e proteínas nos tecidos."
+      ]
+    },
+    "Capilares linfáticos": {
+      "theory": [
+        "Capilares linfáticos iniciam-se em fundo cego na maioria dos tecidos onde estão presentes. Células endoteliais sobrepostas, filamentos de ancoragem e junções especializadas favorecem entrada de fluido e macromoléculas."
+      ],
+      "worked": [
+        "Quando a pressão intersticial aumenta em relação à luminal, a arquitetura das junções pode favorecer a entrada de líquido nos capilares iniciais."
+      ],
+      "warnings": [
+        "Capilares linfáticos não formam um circuito fechado equivalente ao vascular sanguíneo."
+      ],
+      "check": [
+        "A linfa flui dos capilares iniciais para vasos de maior calibre."
+      ]
+    },
+    "Vasos coletores": {
+      "theory": [
+        "Vasos linfáticos coletores possuem válvulas e, em muitos segmentos, musculatura lisa organizada em unidades contráteis entre válvulas, denominadas linfangions. Movimentos musculares externos e respiração também auxiliam a propulsão."
+      ],
+      "worked": [
+        "Contrações do segmento coletor elevam a pressão intraluminal; válvulas orientam o fluxo em direção aos troncos linfáticos, limitando refluxo."
+      ],
+      "warnings": [
+        "Não existe uma bomba linfática central equivalente ao coração."
+      ],
+      "check": [
+        "Válvulas contribuem para fluxo predominantemente unidirecional."
+      ]
+    },
+    "Linfonodos": {
+      "theory": [
+        "Linfonodos são órgãos linfoides encapsulados interpostos no trajeto de vasos linfáticos. Córtex contém folículos ricos em células B; paracórtex é rico em células T; medula contém cordões e seios. Vasos aferentes entram pela superfície e eferentes saem pelo hilo."
+      ],
+      "worked": [
+        "Antígenos provenientes de um tecido podem alcançar seu linfonodo de drenagem, onde células apresentadoras interagem com linfócitos e favorecem respostas adaptativas."
+      ],
+      "warnings": [
+        "Linfonodos filtram principalmente linfa; o baço monitora o sangue."
+      ],
+      "check": [
+        "O paracórtex é uma região importante para ativação de linfócitos T."
+      ]
+    },
+    "Baço": {
+      "theory": [
+        "Baço localiza-se no hipocôndrio esquerdo, relacionado ao estômago e ao diafragma. Polpa branca participa da resposta imune a antígenos sanguíneos; polpa vermelha remove hemácias alteradas e participa da reciclagem de componentes celulares."
+      ],
+      "worked": [
+        "Hemácias envelhecidas com menor deformabilidade podem ser retidas e removidas na polpa vermelha por mecanismos que envolvem macrófagos."
+      ],
+      "warnings": [
+        "Baço não é um grande linfonodo e não filtra primariamente a linfa."
+      ],
+      "check": [
+        "A polpa branca contém áreas linfoides associadas a vasos sanguíneos."
+      ]
+    },
+    "Timo": {
+      "theory": [
+        "Timo é órgão linfoide primário situado principalmente no mediastino anterior superior, com córtex e medula em seus lóbulos. Participa da maturação e seleção de linfócitos T; apresenta involução relacionada à idade."
+      ],
+      "worked": [
+        "Timócitos passam por seleção de reconhecimento adequado de moléculas próprias do MHC e eliminação ou regulação de muitas células fortemente autorreativas."
+      ],
+      "warnings": [
+        "Involução tímica não significa desaparecimento completo de todas as funções imunes."
+      ],
+      "check": [
+        "Linfócitos T amadurecem no timo a partir de precursores hematopoéticos."
+      ]
+    },
+    "Medula óssea": {
+      "theory": [
+        "Medula óssea vermelha é tecido hematopoético que contém células-tronco, precursores e microambiente de suporte. Em adultos, distribui-se sobretudo no esqueleto axial e em regiões proximais de determinados ossos longos."
+      ],
+      "worked": [
+        "Precursores mieloides e linfoides originam diferentes células sanguíneas. Linfócitos B passam por etapas importantes de desenvolvimento na medula; precursores T migram ao timo."
+      ],
+      "warnings": [
+        "Medula óssea e medula espinal são estruturas diferentes."
+      ],
+      "check": [
+        "A hematopoese depende de células-tronco e sinais do microambiente medular."
+      ]
+    },
+    "Ducto torácico": {
+      "theory": [
+        "Ducto torácico é a principal via de retorno linfático à circulação venosa. Drena a maior parte do corpo, geralmente incluindo ambos os membros inferiores, abdome e quadrante superior esquerdo. Seu trajeto e terminação apresentam variações."
+      ],
+      "worked": [
+        "Em configuração típica, ascende pelo tórax a partir de região associada à cisterna do quilo e desemboca próximo à junção das veias jugular interna e subclávia esquerdas."
+      ],
+      "warnings": [
+        "Não atribua ao ducto torácico a drenagem obrigatória de todo o quadrante superior direito."
+      ],
+      "check": [
+        "Sua terminação usual relaciona-se ao ângulo venoso esquerdo."
+      ]
+    },
+    "Ducto linfático direito": {
+      "theory": [
+        "O ducto linfático direito, quando constituído como ducto único, recebe drenagem do quadrante superior direito do corpo, incluindo membro superior direito, parte direita da cabeça e pescoço e região torácica correspondente."
+      ],
+      "worked": [
+        "Troncos jugular, subclávio e broncomediastinal direitos podem convergir ou desembocar separadamente no sistema venoso próximo ao ângulo venoso direito."
+      ],
+      "warnings": [
+        "A disposição anatômica apresenta variações; não suponha um ducto único em todos os indivíduos."
+      ],
+      "check": [
+        "O membro inferior direito drena predominantemente para o sistema do ducto torácico."
+      ]
+    },
+    "Lacteais intestinais": {
+      "theory": [
+        "Lacteais são capilares linfáticos das vilosidades do intestino delgado. Recebem principalmente lipídios de cadeia longa transportados em quilomícrons após processamento pelos enterócitos, contribuindo para a formação do quilo."
+      ],
+      "worked": [
+        "Quilomícrons deixam enterócitos, ingressam na rede linfática intestinal e alcançam a circulação venosa por vias linfáticas. Muitos outros nutrientes seguem diretamente para capilares sanguíneos e circulação porta."
+      ],
+      "warnings": [
+        "Nem todos os lipídios absorvidos seguem exatamente a mesma rota."
+      ],
+      "check": [
+        "Os lacteais localizam-se no eixo conjuntivo das vilosidades."
+      ]
+    }
+  },
+  "Sistema Imunológico": {
+    "Barreiras físicas": {
+      "theory": [
+        "Pele, epitélios mucosos e mecanismos como junções celulares, muco, cílios e fluxos de secreção constituem barreiras iniciais contra invasão. Fatores químicos e microbiota também contribuem para proteção."
+      ],
+      "worked": [
+        "Na via aérea, muco captura partículas e o movimento ciliar auxilia seu transporte em direção à faringe, reduzindo retenção em regiões profundas."
+      ],
+      "warnings": [
+        "Barreiras não impedem absolutamente toda infecção; sua integridade e funcionamento importam."
+      ],
+      "check": [
+        "A epiderme queratinizada é uma barreira importante da imunidade inata."
+      ]
+    },
+    "Neutrófilos": {
+      "theory": [
+        "Neutrófilos são granulócitos derivados da linhagem mieloide, com núcleo geralmente multilobulado. Recrutados por sinais inflamatórios, podem fagocitar partículas e microrganismos e utilizar mecanismos microbicidas."
+      ],
+      "worked": [
+        "Durante inflamação aguda, neutrófilos circulantes podem aderir ao endotélio, atravessá-lo e migrar segundo gradientes de sinais quimiotáticos."
+      ],
+      "warnings": [
+        "Não confunda neutrófilos com linfócitos produtores de anticorpos."
+      ],
+      "check": [
+        "Neutrófilos integram predominantemente a imunidade inata."
+      ]
+    },
+    "Macrófagos": {
+      "theory": [
+        "Macrófagos são células fagocíticas teciduais com origens diversas, incluindo precursores embrionários e monócitos em diferentes contextos. Participam de remoção de resíduos, defesa, sinalização e reparo."
+      ],
+      "worked": [
+        "Após lesão, macrófagos podem remover células mortas, produzir mediadores e posteriormente contribuir para resolução inflamatória e remodelação tecidual."
+      ],
+      "warnings": [
+        "Macrófagos não exercem apenas funções pró-inflamatórias; seus estados funcionais são variados."
+      ],
+      "check": [
+        "Fagocitose e apresentação de antígenos são funções importantes de muitos macrófagos."
+      ]
+    },
+    "Células dendríticas": {
+      "theory": [
+        "Células dendríticas constituem populações especializadas na captura, processamento e apresentação de antígenos, importantes na iniciação de respostas de linfócitos T. Possuem subtipos com funções distintas."
+      ],
+      "worked": [
+        "Uma célula dendrítica ativada em tecido periférico pode migrar por vasos linfáticos até linfonodo e apresentar peptídeos em moléculas de MHC, acompanhados de sinais coestimuladores."
+      ],
+      "warnings": [
+        "Não basta a presença de antígeno para assegurar ativação completa de linfócitos T virgens."
+      ],
+      "check": [
+        "Células dendríticas conectam reconhecimento inato e resposta adaptativa."
+      ]
+    },
+    "Linfócitos B": {
+      "theory": [
+        "Linfócitos B reconhecem antígenos por receptores de membrana e podem apresentar antígenos a células T. Sob sinais apropriados, diferenciam-se em plasmócitos produtores de anticorpos e células de memória."
+      ],
+      "worked": [
+        "Em centros germinativos, respostas B dependentes de T podem envolver hipermutação somática, seleção por afinidade e troca de classe de imunoglobulina."
+      ],
+      "warnings": [
+        "Linfócitos B virgens não secretam automaticamente grandes quantidades de anticorpos ao reconhecer qualquer antígeno."
+      ],
+      "check": [
+        "Plasmócitos são especializados na secreção de anticorpos."
+      ]
+    },
+    "Linfócitos T auxiliares": {
+      "theory": [
+        "Linfócitos T auxiliares geralmente expressam CD4 e reconhecem peptídeos apresentados em MHC classe II. Seus mediadores e interações celulares coordenam respostas de outras células imunes."
+      ],
+      "worked": [
+        "Células T auxiliares foliculares fornecem sinais importantes para seleção e diferenciação de linfócitos B em centros germinativos."
+      ],
+      "warnings": [
+        "Nem toda célula CD4 possui a mesma função; existem diferentes subpopulações efetoras e reguladoras."
+      ],
+      "check": [
+        "Linfócitos T auxiliares contribuem para coordenação da resposta adaptativa."
+      ]
+    },
+    "Linfócitos T citotóxicos": {
+      "theory": [
+        "Linfócitos T citotóxicos geralmente expressam CD8 e reconhecem peptídeos em MHC classe I. Células efetoras podem induzir morte programada de células-alvo por mecanismos como perforina e granzimas."
+      ],
+      "worked": [
+        "Uma célula infectada que apresenta peptídeo reconhecido por um T citotóxico efetor pode ser eliminada por sinais que ativam vias de morte celular."
+      ],
+      "warnings": [
+        "Linfócitos T citotóxicos não são equivalentes às células NK, embora compartilhem alguns mecanismos efetores."
+      ],
+      "check": [
+        "MHC classe I participa do reconhecimento típico por linfócitos T CD8."
+      ]
+    },
+    "Anticorpos": {
+      "theory": [
+        "Anticorpos são imunoglobulinas produzidas por células da linhagem B, com regiões de reconhecimento antigênico e regiões constantes associadas a funções efetoras. Classes incluem IgM, IgG, IgA, IgE e IgD."
+      ],
+      "worked": [
+        "IgA secretória contribui para defesa de superfícies mucosas; anticorpos podem neutralizar alvos, favorecer fagocitose ou ativar complemento, conforme classe e contexto."
+      ],
+      "warnings": [
+        "Anticorpos não eliminam diretamente todos os patógenos nem garantem proteção absoluta."
+      ],
+      "check": [
+        "A especificidade de ligação depende da região variável da imunoglobulina."
+      ]
+    },
+    "Sistema complemento": {
+      "theory": [
+        "Complemento é uma rede de proteínas plasmáticas e associadas a superfícies, ativada pelas vias clássica, alternativa e das lectinas. Produtos de ativação participam de opsonização, inflamação e formação do complexo de ataque à membrana."
+      ],
+      "worked": [
+        "C3b pode depositar-se em superfícies e facilitar reconhecimento por fagócitos; a formação de C5b-9 pode lesar membranas de alvos suscetíveis."
+      ],
+      "warnings": [
+        "Complemento possui mecanismos reguladores que limitam dano às células do hospedeiro."
+      ],
+      "check": [
+        "As três vias convergem em etapas centrais de ativação de C3."
+      ]
+    },
+    "Memória imunológica": {
+      "theory": [
+        "Memória adaptativa envolve populações de linfócitos B e T persistentes e, em alguns casos, plasmócitos de longa duração. Uma nova exposição ao antígeno pode produzir resposta mais rápida ou eficaz."
+      ],
+      "worked": [
+        "Após vacinação apropriada, células de memória podem reagir a exposições posteriores, reduzindo risco de doença ou gravidade conforme as características da vacina e do agente."
+      ],
+      "warnings": [
+        "Memória não garante imunidade permanente ou esterilizante em todos os casos."
+      ],
+      "check": [
+        "A expansão clonal seletiva participa da formação de memória adaptativa."
+      ]
+    }
+  },
+  "Sistema Tegumentar": {
+    "Epiderme": {
+      "theory": [
+        "Epiderme é epitélio estratificado pavimentoso queratinizado, sem vasos sanguíneos próprios. Seus estratos incluem basal, espinhoso, granuloso e córneo; o lúcido é característico da pele espessa em descrições histológicas usuais."
+      ],
+      "worked": [
+        "Queratinócitos proliferam principalmente no estrato basal e diferenciam-se enquanto migram em direção à superfície, formando barreira córnea."
+      ],
+      "warnings": [
+        "Não confunda epiderme com derme vascularizada."
+      ],
+      "check": [
+        "O estrato córneo é a camada epidérmica mais superficial."
+      ]
+    },
+    "Derme": {
+      "theory": [
+        "Derme é tecido conjuntivo vascularizado situado sob a epiderme, composto por regiões papilar e reticular. Colágeno, fibras elásticas, vasos, nervos e anexos cutâneos contribuem para sustentação, nutrição e função sensorial."
+      ],
+      "worked": [
+        "A derme papilar estabelece interface com a epiderme; a reticular contém feixes conjuntivos mais espessos e abriga muitos anexos cutâneos."
+      ],
+      "warnings": [
+        "Vasos sanguíneos da derme não se estendem normalmente para o interior da epiderme."
+      ],
+      "check": [
+        "Fibras colágenas contribuem para resistência mecânica da pele."
+      ]
+    },
+    "Hipoderme": {
+      "theory": [
+        "Hipoderme ou tecido subcutâneo situa-se abaixo da derme e contém tecido conjuntivo e quantidade variável de tecido adiposo. Participa de isolamento, amortecimento, mobilidade da pele e reserva energética."
+      ],
+      "worked": [
+        "A espessura subcutânea varia entre regiões e indivíduos. Septos conjuntivos conectam a pele a planos profundos e delimitam compartimentos adiposos."
+      ],
+      "warnings": [
+        "Em sentido histológico estrito, hipoderme não é uma das duas camadas da pele propriamente dita."
+      ],
+      "check": [
+        "Epiderme e derme constituem a pele propriamente dita."
+      ]
+    },
+    "Queratinócitos": {
+      "theory": [
+        "Queratinócitos são as células predominantes da epiderme. Produzem queratinas e componentes da barreira, passam por diferenciação terminal e originam corneócitos, que participam da proteção superficial."
+      ],
+      "worked": [
+        "A secreção de lipídios por corpos lamelares e a formação do envelope cornificado ajudam a reduzir a perda de água pela superfície."
+      ],
+      "warnings": [
+        "Queratina é proteína; queratinócitos são células."
+      ],
+      "check": [
+        "Queratinócitos também podem produzir mediadores de resposta a lesão."
+      ]
+    },
+    "Melanócitos": {
+      "theory": [
+        "Melanócitos epidérmicos localizam-se principalmente na camada basal e sintetizam melanina em melanossomos, transferidos a queratinócitos. A distribuição e o tipo de melanina influenciam pigmentação e proteção contra radiação ultravioleta."
+      ],
+      "worked": [
+        "Melanossomos transferidos aos queratinócitos podem organizar-se de modo a contribuir para proteção do material genético nuclear."
+      ],
+      "warnings": [
+        "Melanina oferece proteção parcial, não elimina risco de lesão por radiação ultravioleta."
+      ],
+      "check": [
+        "Melanócitos e queratinócitos possuem funções diferentes na pigmentação."
+      ]
+    },
+    "Glândulas sudoríparas": {
+      "theory": [
+        "Glândulas écrinas possuem porção secretora enrolada e ducto que geralmente abre na superfície cutânea; contribuem para termorregulação. Glândulas apócrinas distribuem-se em regiões específicas e costumam desembocar em folículos pilosos."
+      ],
+      "worked": [
+        "Sudorese écrina favorece perda de calor quando ocorre evaporação. Secreções apócrinas podem sofrer transformação por microbiota, contribuindo para odor."
+      ],
+      "warnings": [
+        "Suor não resfria eficientemente se não consegue evaporar."
+      ],
+      "check": [
+        "Glândulas écrinas são importantes na termorregulação humana."
+      ]
+    },
+    "Glândulas sebáceas": {
+      "theory": [
+        "Glândulas sebáceas são anexos cutâneos que liberam sebo por secreção holócrina. Muitas desembocam em folículos pilosos, embora existam glândulas que se abrem diretamente em superfícies específicas."
+      ],
+      "worked": [
+        "Sebócitos acumulam lipídios e, ao se desintegrarem no processo secretor, contribuem para o sebo presente na unidade pilossebácea."
+      ],
+      "warnings": [
+        "Glândulas sebáceas não são glândulas sudoríparas."
+      ],
+      "check": [
+        "Sebo é uma secreção rica em lipídios."
+      ]
+    },
+    "Folículos pilosos": {
+      "theory": [
+        "Folículo piloso é invaginação epitelial associada a estruturas dérmicas. Bulbo, matriz e papila dérmica participam do crescimento do pelo, que atravessa fases de crescimento, regressão e repouso."
+      ],
+      "worked": [
+        "Na fase anágena, células da matriz proliferam e diferenciam-se para formar estruturas da haste pilosa. Músculo eretor do pelo liga-se à unidade folicular."
+      ],
+      "warnings": [
+        "A haste externa do pelo não contém células vivas metabolicamente ativas como a matriz."
+      ],
+      "check": [
+        "A matriz pilosa situa-se na região do bulbo."
+      ]
+    },
+    "Unhas": {
+      "theory": [
+        "Unhas são estruturas queratinizadas constituídas por lâmina ungueal, leito, matriz e pregas associadas. A matriz contribui de modo importante para o crescimento da lâmina."
+      ],
+      "worked": [
+        "Proliferação e diferenciação de células matriciais impulsionam a lâmina em direção distal, enquanto o leito oferece superfície de suporte."
+      ],
+      "warnings": [
+        "A lâmina ungueal visível não cresce por divisão de suas células mortas."
+      ],
+      "check": [
+        "A lúnula corresponde à região visível de parte da matriz em muitas unhas."
+      ]
+    },
+    "Receptores cutâneos": {
+      "theory": [
+        "A sensibilidade cutânea envolve terminações livres e receptores especializados que respondem a estímulos mecânicos, térmicos e potencialmente lesivos. Distribuição, adaptação e campos receptivos variam."
+      ],
+      "worked": [
+        "Corpúsculos de Pacini respondem especialmente a vibrações e mudanças rápidas de pressão; complexos associados a células de Merkel participam da percepção de pressão localizada e forma."
+      ],
+      "warnings": [
+        "Não existe correspondência perfeita de um único receptor para cada experiência sensorial complexa."
+      ],
+      "check": [
+        "Terminações nervosas livres participam de modalidades como dor e temperatura."
+      ]
+    }
+  },
+  "Órgãos dos Sentidos": {
+    "Córnea": {
+      "theory": [
+        "Córnea é estrutura transparente anterior do globo ocular, avascular em condições normais, com camadas epitelial, estromal e endotelial, entre outras. Sua curvatura e interface com o ar fornecem grande parte do poder refrativo do olho."
+      ],
+      "worked": [
+        "O estroma possui organização colágena que contribui para transparência; endotélio regula hidratação estromal, necessária à manutenção dessa propriedade."
+      ],
+      "warnings": [
+        "Córnea não é cristalino e não realiza a maior parte da acomodação dinâmica."
+      ],
+      "check": [
+        "A córnea é uma das primeiras estruturas atravessadas pela luz incidente."
+      ]
+    },
+    "Íris e pupila": {
+      "theory": [
+        "Íris é diafragma pigmentado anterior ao cristalino, contendo músculos esfíncter e dilatador da pupila. Pupila é abertura central que regula a quantidade de luz que entra no olho."
+      ],
+      "worked": [
+        "Em resposta à luz intensa, o reflexo fotomotor ativa mecanismos parassimpáticos que favorecem contração do esfíncter pupilar e redução do diâmetro da pupila."
+      ],
+      "warnings": [
+        "A pupila é uma abertura, não uma estrutura pigmentada independente."
+      ],
+      "check": [
+        "Midríase significa dilatação pupilar."
+      ]
+    },
+    "Cristalino": {
+      "theory": [
+        "Cristalino é estrutura transparente biconvexa, avascular, suspensa por fibras zonulares relacionadas ao corpo ciliar. Modifica sua forma durante acomodação, contribuindo para focalização de objetos a diferentes distâncias."
+      ],
+      "worked": [
+        "Na acomodação para perto, contração do músculo ciliar reduz a tensão zonular e permite aumento da curvatura do cristalino em condições fisiológicas usuais."
+      ],
+      "warnings": [
+        "Cristalino não regula diretamente a abertura pupilar."
+      ],
+      "check": [
+        "A perda de capacidade de acomodação relacionada à idade contribui para presbiopia."
+      ]
+    },
+    "Retina": {
+      "theory": [
+        "Retina é tecido neural estratificado que contém fotorreceptores, interneurônios e células ganglionares, associado ao epitélio pigmentado. Bastonetes são importantes em baixa luminosidade; cones contribuem para visão de cores e alta resolução."
+      ],
+      "worked": [
+        "A fóvea central possui especialização para acuidade visual, com grande densidade de cones. Axônios de células ganglionares convergem para o disco óptico."
+      ],
+      "warnings": [
+        "O disco óptico não possui fotorreceptores e corresponde ao ponto cego fisiológico."
+      ],
+      "check": [
+        "A fototransdução converte estímulo luminoso em alterações de sinal celular."
+      ]
+    },
+    "Nervo óptico": {
+      "theory": [
+        "Nervo óptico é formado por axônios de células ganglionares retinianas e integra o sistema nervoso central. No quiasma óptico, fibras provenientes das hemirretinas nasais cruzam, enquanto fibras temporais permanecem predominantemente ipsilaterais."
+      ],
+      "worked": [
+        "Informações do hemicampo visual esquerdo de ambos os olhos seguem predominantemente pelo trato óptico direito após o quiasma, em razão da projeção retiniana e do cruzamento parcial."
+      ],
+      "warnings": [
+        "Não suponha cruzamento de todas as fibras do nervo óptico."
+      ],
+      "check": [
+        "O nervo óptico corresponde ao segundo nervo craniano."
+      ]
+    },
+    "Ouvido externo": {
+      "theory": [
+        "Ouvido externo compreende pavilhão auricular e meato acústico externo, terminando na membrana timpânica como limite com o ouvido médio. A geometria dessas estruturas influencia captação e localização sonora."
+      ],
+      "worked": [
+        "Ondas sonoras alcançam a membrana timpânica pelo meato externo e produzem vibrações mecânicas. Cerume contribui para proteção do conduto."
+      ],
+      "warnings": [
+        "A membrana timpânica não pertence ao labirinto interno."
+      ],
+      "check": [
+        "O pavilhão ajuda a modificar o espectro sonoro de acordo com a direção de origem."
+      ]
+    },
+    "Ouvido médio": {
+      "theory": [
+        "Ouvido médio é cavidade aérea na qual se encontram martelo, bigorna e estribo. A cadeia ossicular transmite vibrações da membrana timpânica à janela oval; a tuba auditiva comunica-se com a nasofaringe."
+      ],
+      "worked": [
+        "A relação entre área timpânica efetiva, janela oval e alavancas ossiculares ajuda a transferir energia acústica do ar para os líquidos cocleares."
+      ],
+      "warnings": [
+        "Os ossículos não convertem diretamente vibração em impulsos nervosos."
+      ],
+      "check": [
+        "O estribo relaciona-se à janela oval."
+      ]
+    },
+    "Cóclea": {
+      "theory": [
+        "Cóclea é estrutura espiral do ouvido interno contendo compartimentos líquidos e o órgão espiral de Corti. Movimentos da membrana basilar estimulam células ciliadas, que participam da transdução mecanoelétrica."
+      ],
+      "worked": [
+        "Frequências altas produzem máxima resposta próxima à base coclear; frequências baixas, mais próximas do ápice, refletindo organização tonotópica."
+      ],
+      "warnings": [
+        "Células ciliadas sensoriais não são os mesmos tipos celulares que o epitélio ciliado das vias respiratórias."
+      ],
+      "check": [
+        "A informação auditiva segue por fibras da divisão coclear do nervo vestibulococlear."
+      ]
+    },
+    "Sistema vestibular": {
+      "theory": [
+        "Sistema vestibular inclui canais semicirculares, utrículo e sáculo. Canais respondem especialmente a acelerações angulares; órgãos otolíticos detectam acelerações lineares e inclinação relativa à gravidade."
+      ],
+      "worked": [
+        "Durante rotação da cabeça, movimentos relativos da endolinfa influenciam a deflexão de estruturas sensoriais nas ampolas dos canais semicirculares, desencadeando sinais vestibulares."
+      ],
+      "warnings": [
+        "Equilíbrio depende também de visão, propriocepção e integração central, não somente do labirinto."
+      ],
+      "check": [
+        "Utrículo e sáculo contêm máculas sensoriais associadas a otocônias."
+      ]
+    },
+    "Olfato e paladar": {
+      "theory": [
+        "Olfato depende de receptores em neurônios do epitélio olfatório; seus axônios atravessam a lâmina crivosa em direção ao bulbo olfatório. Paladar envolve células receptoras em botões gustativos e vias dos nervos cranianos VII, IX e X."
+      ],
+      "worked": [
+        "Durante alimentação, compostos voláteis podem alcançar a região olfatória por via retronasal, integrando-se às informações gustativas na percepção do sabor."
+      ],
+      "warnings": [
+        "Não existe um mapa rígido da língua com cada sabor limitado a uma única região."
+      ],
+      "check": [
+        "O sabor percebido combina gustação, olfação e outras informações sensoriais."
+      ]
+    }
+  },
+  "Anatomia do Cérebro": {
+    "Hemisférios cerebrais": {
+      "theory": [
+        "Os hemisférios cerebrais apresentam córtex, substância branca e núcleos profundos. Sulcos e giros organizam a superfície; comissuras como o corpo caloso conectam regiões dos dois hemisférios. Muitas funções dependem de redes bilaterais com especializações relativas."
+      ],
+      "worked": [
+        "Informações motoras e sensoriais de grande parte do corpo relacionam-se predominantemente ao hemisfério contralateral por cruzamentos em vias específicas."
+      ],
+      "warnings": [
+        "Não reduza cognição a uma divisão rígida entre hemisfério lógico e criativo."
+      ],
+      "check": [
+        "O corpo caloso é uma importante comissura inter-hemisférica."
+      ]
+    },
+    "Lobo frontal": {
+      "theory": [
+        "Lobo frontal situa-se anteriormente ao sulco central e inclui córtex motor primário, regiões pré-motoras e áreas pré-frontais. Participa do controle motor, planejamento, regulação comportamental e outras funções executivas."
+      ],
+      "worked": [
+        "O giro pré-central contém córtex motor primário com organização somatotópica; áreas pré-frontais integram informações relevantes a decisões e controle de ações."
+      ],
+      "warnings": [
+        "Funções executivas não são produzidas exclusivamente por uma única região isolada."
+      ],
+      "check": [
+        "O sulco central separa giros pré-central e pós-central."
+      ]
+    },
+    "Lobo parietal": {
+      "theory": [
+        "Lobo parietal situa-se posteriormente ao sulco central e superiormente ao sulco lateral em grande parte da superfície hemisférica. Inclui córtex somatossensorial primário e regiões de integração espacial e multissensorial."
+      ],
+      "worked": [
+        "O giro pós-central recebe informações somatossensoriais organizadas em mapas corporais, enquanto áreas associativas integram diferentes modalidades para orientação espacial."
+      ],
+      "warnings": [
+        "Não confunda córtex somatossensorial primário com córtex motor primário do giro pré-central."
+      ],
+      "check": [
+        "O lobo parietal participa da representação do corpo e do espaço."
+      ]
+    },
+    "Lobo temporal": {
+      "theory": [
+        "Lobo temporal localiza-se inferiormente ao sulco lateral na superfície lateral cerebral. Inclui regiões auditivas, áreas de reconhecimento e estruturas temporais mediais relacionadas à memória e à emoção."
+      ],
+      "worked": [
+        "Giros temporais transversos contêm regiões auditivas primárias; estruturas hipocampais mediais participam da formação de determinadas memórias declarativas."
+      ],
+      "warnings": [
+        "Não atribua toda linguagem ou memória exclusivamente ao lobo temporal."
+      ],
+      "check": [
+        "O hipocampo situa-se na região temporal medial."
+      ]
+    },
+    "Lobo occipital": {
+      "theory": [
+        "Lobo occipital ocupa região posterior dos hemisférios e contém córtex visual primário e áreas visuais associativas. O córtex visual primário relaciona-se ao sulco calcarino na face medial."
+      ],
+      "worked": [
+        "Informações do hemicampo visual contralateral são representadas em cada córtex visual primário, com organização retinotópica e grande representação de regiões centrais do campo visual."
+      ],
+      "warnings": [
+        "Ver envolve redes distribuídas além do lobo occipital, incluindo vias temporais e parietais."
+      ],
+      "check": [
+        "O sulco calcarino é referência anatômica da região visual primária."
+      ]
+    },
+    "Cerebelo": {
+      "theory": [
+        "Cerebelo situa-se na fossa craniana posterior, dorsalmente à ponte e ao bulbo. Possui hemisférios, vermis, córtex e núcleos profundos conectados ao tronco por pedúnculos cerebelares. Participa de coordenação, aprendizagem motora e funções não motoras."
+      ],
+      "worked": [
+        "Circuitos cerebelares comparam informações sensoriais e comandos relacionados ao movimento, contribuindo para ajustes de precisão e temporização."
+      ],
+      "warnings": [
+        "Cerebelo não é a origem exclusiva dos comandos motores voluntários."
+      ],
+      "check": [
+        "O vermis ocupa a região mediana do cerebelo."
+      ]
+    },
+    "Mesencéfalo": {
+      "theory": [
+        "Mesencéfalo é a porção superior do tronco encefálico, entre diencéfalo e ponte. Inclui tectum com colículos, tegmento e pedúnculos cerebrais; o aqueduto cerebral atravessa a região."
+      ],
+      "worked": [
+        "Colículos superiores participam de circuitos de orientação visual e movimentos associados; colículos inferiores integram vias auditivas. A substância negra participa de circuitos motores."
+      ],
+      "warnings": [
+        "Mesencéfalo não é sinônimo de todo o tronco encefálico."
+      ],
+      "check": [
+        "O aqueduto cerebral conecta terceiro e quarto ventrículos."
+      ]
+    },
+    "Ponte": {
+      "theory": [
+        "Ponte situa-se entre mesencéfalo e bulbo e apresenta base pontina e tegmento. Núcleos pontinos e fibras transversas contribuem para comunicação corticocerebelar; diversas vias e núcleos cranianos relacionam-se à região."
+      ],
+      "worked": [
+        "Informação de áreas corticais pode chegar a núcleos pontinos e seguir ao cerebelo por fibras que atravessam o pedúnculo cerebelar médio."
+      ],
+      "warnings": [
+        "A ponte não é apenas uma passagem de fibras; contém circuitos e núcleos próprios."
+      ],
+      "check": [
+        "O pedúnculo cerebelar médio estabelece importante conexão com a ponte."
+      ]
+    },
+    "Bulbo": {
+      "theory": [
+        "Bulbo ou medula oblonga é porção inferior do tronco encefálico, contínua com a medula espinal. Contém pirâmides, olivas e circuitos relevantes ao controle autonômico, respiratório e cardiovascular."
+      ],
+      "worked": [
+        "Grande parte das fibras corticoespinais cruza na decussação das pirâmides caudais. Núcleos bulbares participam de reflexos como deglutição e ajustes cardiovasculares."
+      ],
+      "warnings": [
+        "Bulbo não é a única região envolvida no controle respiratório e cardiovascular."
+      ],
+      "check": [
+        "O bulbo situa-se inferiormente à ponte."
+      ]
+    },
+    "Hipocampo e amígdala": {
+      "theory": [
+        "Hipocampo integra a formação hipocampal na região temporal medial e participa de memória declarativa e espacial. Complexo amigdaloide situa-se mais anteriormente na região temporal medial e contribui para avaliação de relevância emocional e aprendizagem associativa."
+      ],
+      "worked": [
+        "Formação de memórias episódicas envolve circuitos hipocampais; aprendizagem de associações emocionais envolve, entre outras estruturas, núcleos amigdaloides e suas conexões."
+      ],
+      "warnings": [
+        "Amígdala não é um centro exclusivo do medo, e hipocampo não armazena isoladamente todas as memórias."
+      ],
+      "check": [
+        "Ambas as estruturas integram redes distribuídas do encéfalo."
+      ]
+    }
+  },
+  "Anatomia Integrada": {
+    "Troca gasosa e circulação": {
+      "theory": [
+        "Alvéolos e capilares pulmonares formam uma interface de troca por difusão, conectada aos circuitos cardíacos. Ventilação e perfusão adequadas permitem transporte de oxigênio aos tecidos e remoção de dióxido de carbono."
+      ],
+      "worked": [
+        "O ventrículo direito envia sangue à rede capilar alveolar; após troca gasosa, veias pulmonares retornam sangue ao átrio esquerdo, que o encaminha ao ventrículo esquerdo e à circulação sistêmica."
+      ],
+      "warnings": [
+        "Oxigenação não depende apenas da ventilação; perfusão, difusão e transporte sanguíneo também importam."
+      ],
+      "check": [
+        "A circulação pulmonar conecta o ventrículo direito ao átrio esquerdo."
+      ]
+    },
+    "Controle nervoso cardíaco": {
+      "theory": [
+        "O coração possui sistema intrínseco de condução, incluindo nós sinoatrial e atrioventricular e vias especializadas. O sistema nervoso autônomo modula frequência, condução e contratilidade conforme receptores e tecidos envolvidos."
+      ],
+      "worked": [
+        "Estímulo simpático pode aumentar frequência cardíaca e contratilidade; influência parassimpática vagal reduz especialmente frequência do nó sinoatrial e condução atrioventricular."
+      ],
+      "warnings": [
+        "O sistema nervoso autônomo não precisa iniciar cada batimento para que o coração apresente automatismo."
+      ],
+      "check": [
+        "O nó sinoatrial é o marcapasso fisiológico habitual."
+      ]
+    },
+    "Rins e pressão arterial": {
+      "theory": [
+        "Os rins influenciam pressão arterial por regulação de sódio e água e por sistemas hormonais, como renina-angiotensina-aldosterona. Aparelho justaglomerular integra sinais de perfusão, composição tubular e estímulos simpáticos."
+      ],
+      "worked": [
+        "Em condições fisiológicas específicas, redução da perfusão renal pode estimular renina, iniciando vias que contribuem para ajustes vasculares e conservação de sódio."
+      ],
+      "warnings": [
+        "Pressão arterial não é determinada exclusivamente pelo rim; coração, vasos e regulação neural também participam."
+      ],
+      "check": [
+        "A renina é produzida por células granulares justaglomerulares."
+      ]
+    },
+    "Digestão e fígado": {
+      "theory": [
+        "O intestino absorve nutrientes que, em grande parte, alcançam o fígado pelo sistema porta hepático. O fígado processa, armazena e redistribui nutrientes e produz bile para auxiliar digestão de lipídios."
+      ],
+      "worked": [
+        "Após refeição rica em carboidratos, glicose absorvida chega pela circulação porta e pode participar da síntese de glicogênio hepático, conforme regulação metabólica."
+      ],
+      "warnings": [
+        "Quilomícrons intestinais seguem predominantemente via linfática inicial, não diretamente a veia porta."
+      ],
+      "check": [
+        "O fígado recebe suprimento sanguíneo portal e arterial."
+      ]
+    },
+    "Pâncreas e glicemia": {
+      "theory": [
+        "O pâncreas endócrino integra regulação da glicemia por secreção de insulina e glucagon, entre outros sinais. Fígado, músculo e tecido adiposo respondem de modos distintos conforme estado nutricional e hormonal."
+      ],
+      "worked": [
+        "Após refeição, insulina favorece armazenamento energético e, em tecidos sensíveis, captação de glicose; durante jejum, glucagon contribui para produção hepática de glicose."
+      ],
+      "warnings": [
+        "Nem toda captação celular de glicose é diretamente dependente de insulina."
+      ],
+      "check": [
+        "Células alfa produzem glucagon e células beta produzem insulina."
+      ]
+    },
+    "Pele e termorregulação": {
+      "theory": [
+        "Pele integra trocas térmicas por sua vascularização, glândulas sudoríparas e propriedades de barreira. Circuitos hipotalâmicos e respostas autonômicas coordenam ajustes em diferentes condições ambientais."
+      ],
+      "worked": [
+        "Em calor, vasodilatação cutânea pode facilitar transferência térmica à superfície e evaporação do suor pode remover calor. Em frio, vasoconstrição reduz parte das perdas."
+      ],
+      "warnings": [
+        "Vasodilatação não garante perda líquida de calor quando o ambiente está mais quente que a pele; condições ambientais importam."
+      ],
+      "check": [
+        "Evaporação do suor é mecanismo importante de dissipação térmica."
+      ]
+    },
+    "Músculos e ossos": {
+      "theory": [
+        "Ossos atuam como estruturas de suporte e alavancas; articulações permitem ou limitam movimentos. Músculos esqueléticos produzem força de tração transmitida por tendões e coordenada por sistemas neurais."
+      ],
+      "worked": [
+        "Na extensão do joelho, músculos do quadríceps transmitem força ao mecanismo extensor associado à patela e ao ligamento patelar, produzindo torque articular."
+      ],
+      "warnings": [
+        "Tendões conectam tipicamente músculo a osso; ligamentos estabilizam relações articulares entre estruturas."
+      ],
+      "check": [
+        "A produção de movimento depende da força e do braço de momento."
+      ]
+    },
+    "Imunidade e linfa": {
+      "theory": [
+        "Vasos linfáticos transportam fluido, antígenos e células provenientes de tecidos. Linfonodos organizam encontros entre células apresentadoras e linfócitos, permitindo integração de respostas locais e adaptativas."
+      ],
+      "worked": [
+        "Uma célula dendrítica que captura antígeno em tecido periférico pode migrar ao linfonodo de drenagem e interagir com linfócitos T específicos."
+      ],
+      "warnings": [
+        "Drenagem linfática não equivale exclusivamente à remoção de líquidos; participa da vigilância imune."
+      ],
+      "check": [
+        "Linfonodos filtram linfa, enquanto baço monitora antígenos sanguíneos."
+      ]
+    },
+    "Hipotálamo e hipófise": {
+      "theory": [
+        "Hipotálamo integra sinais nervosos e endócrinos. Comunica-se com adeno-hipófise por sistema porta vascular e com neuro-hipófise por projeções axonais, organizando múltiplos eixos regulatórios."
+      ],
+      "worked": [
+        "TRH hipotalâmico pode estimular secreção de TSH na adeno-hipófise. ADH produzido no hipotálamo percorre axônios e é liberado pela neuro-hipófise."
+      ],
+      "warnings": [
+        "As duas regiões hipofisárias não recebem sinais pelo mesmo mecanismo predominante."
+      ],
+      "check": [
+        "Hormônios periféricos podem exercer feedback sobre hipotálamo e adeno-hipófise."
+      ]
+    },
+    "Homeostase multissistêmica": {
+      "theory": [
+        "Homeostase emerge da integração de órgãos, sensores, vias neurais e endócrinas e efetores. A regulação de uma variável pode envolver vários sistemas e diferentes escalas temporais, evitando interpretação isolada de cada órgão."
+      ],
+      "worked": [
+        "Durante exercício, músculos aumentam demanda energética; coração e pulmões ajustam transporte de gases; pele participa da dissipação térmica e rins contribuem para manutenção do balanço hidroeletrolítico."
+      ],
+      "warnings": [
+        "Homeostase não significa valores invariáveis nem respostas idênticas em todos os indivíduos."
+      ],
+      "check": [
+        "Feedback negativo reduz desvios regulados, enquanto coordenação multissistêmica permite adaptação fisiológica."
+      ]
+    }
   }
 };
 function norm(s:string){return s.toLocaleLowerCase("pt-BR").normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim();}
