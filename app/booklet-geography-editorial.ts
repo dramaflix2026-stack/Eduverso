@@ -2416,10 +2416,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
   "Clima": {
     "Tempo e clima": {
       "theory": [
-        "Tempo atmosférico descreve condições momentâneas; clima corresponde à distribuição estatística dessas condições durante períodos prolongados, incluindo médias, variabilidade e extremos."
+        "Tempo atmosférico descreve condições momentâneas; clima corresponde à distribuição estatística dessas condições durante períodos prolongados, incluindo médias, variabilidade e extremos.",
+        "Tempo atmosférico descreve o estado da atmosfera em lugar e momento definidos, enquanto clima envolve a distribuição das condições ao longo de um intervalo representativo. Normais climatológicas frequentemente utilizam períodos de trinta anos para sintetizar médias, mas o estudo do clima inclui também variabilidade, sazonalidade e extremos. Uma média mensal não informa todos os valores diários. A comparação exige séries com métodos compatíveis, observando mudanças de instrumentos, locais de medição e cobertura temporal."
       ],
       "worked": [
-        "Uma chuva hoje descreve tempo; a frequência de chuvas no verão ao longo de décadas caracteriza o clima."
+        "Uma chuva hoje descreve tempo; a frequência de chuvas no verão ao longo de décadas caracteriza o clima.",
+        "Imagine uma cidade fictícia cuja temperatura média de julho, em uma série de trinta anos, seja 18 °C. Em determinado dia do mês, a estação registra 30 °C. O valor diário está acima da média de referência, mas não permite concluir sozinho que o clima da cidade mudou. Para identificar tendências, compare períodos extensos, examine a frequência dos extremos e considere fatores locais. Uma previsão de chuva para amanhã trata do tempo atmosférico, enquanto a descrição de uma estação chuvosa recorrente trata do clima. Em uma atividade, classifique uma temperatura instantânea, a precipitação média anual e uma tendência de várias décadas. O exercício separa observação meteorológica, caracterização climatológica e investigação de mudanças persistentes."
       ],
       "warnings": [
         "Um episódio isolado não demonstra uma tendência climática."
@@ -2430,10 +2432,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Elementos climáticos": {
       "theory": [
-        "Elementos climáticos são variáveis observáveis como temperatura, precipitação, umidade, pressão e vento. Sua distribuição permite caracterizar condições atmosféricas e padrões climáticos."
+        "Elementos climáticos são variáveis observáveis como temperatura, precipitação, umidade, pressão e vento. Sua distribuição permite caracterizar condições atmosféricas e padrões climáticos.",
+        "Temperatura do ar indica seu estado térmico; precipitação mede a água que chega à superfície em formas como chuva, neve ou granizo. A umidade descreve vapor de água presente na atmosfera segundo diferentes grandezas. A pressão atmosférica resulta da ação do ar sobre superfícies, enquanto o vento é descrito por direção e velocidade. Estações meteorológicas utilizam instrumentos e procedimentos específicos para obter registros comparáveis. Médias, valores máximos e totais acumulados representam estatísticas diferentes e precisam de unidades adequadas."
       ],
       "worked": [
-        "Um climograma combina normalmente precipitação mensal e temperatura média para descrever sazonalidade."
+        "Um climograma combina normalmente precipitação mensal e temperatura média para descrever sazonalidade.",
+        "Considere uma estação fictícia que registra temperaturas de 18, 24 e 30 °C em três horários igualmente espaçados. A média aritmética dessas observações é 24 °C, mas não necessariamente corresponde à média diária oficial, pois o procedimento de amostragem pode ser diferente. Se o pluviômetro registra 12 mm, essa lâmina equivale a doze litros por metro quadrado em uma superfície horizontal idealizada. Uma rajada de 60 km/h não significa que o vento médio do dia manteve essa velocidade. Ao interpretar um quadro meteorológico, identifique a unidade, o intervalo e o método de cada variável. Compare registros de locais e horários equivalentes. O exemplo distingue medidas instantâneas, acumuladas e estatísticas."
       ],
       "warnings": [
         "Latitude e altitude são fatores, não elementos meteorológicos medidos no mesmo sentido."
@@ -2444,10 +2448,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Fatores do clima": {
       "theory": [
-        "Fatores climáticos modulam a distribuição dos elementos atmosféricos: latitude, altitude, relevo, distância do mar, correntes oceânicas, circulação e cobertura do solo."
+        "Fatores climáticos modulam a distribuição dos elementos atmosféricos: latitude, altitude, relevo, distância do mar, correntes oceânicas, circulação e cobertura do solo.",
+        "Fatores climáticos são condições geográficas e processos que influenciam a distribuição dos elementos do clima. Latitude relaciona-se à geometria da incidência solar; altitude interfere na pressão e no comportamento térmico; relevo modifica circulação e precipitação. Oceanos armazenam e redistribuem energia, enquanto correntes oceânicas e ventos influenciam condições costeiras. Cobertura vegetal e urbanização podem alterar trocas locais de energia e água. Esses fatores interagem, e sua importância relativa depende da região e da escala analisada."
       ],
       "worked": [
-        "Duas cidades na mesma latitude podem ter temperaturas diferentes em função da altitude e da influência oceânica."
+        "Duas cidades na mesma latitude podem ter temperaturas diferentes em função da altitude e da influência oceânica.",
+        "Imagine duas cidades fictícias situadas na mesma latitude, uma costeira próxima ao nível do mar e outra no interior a 1.500 metros de altitude. Mesmo recebendo padrões astronômicos semelhantes de insolação, elas podem apresentar diferentes temperaturas e amplitudes térmicas. Para investigar o contraste, considere altitude, distância do oceano, ventos e relevo. Não atribua automaticamente toda diferença à continentalidade, pois a altitude também varia. Um desenho comparativo pode indicar localização, elevação e direção predominante das massas de ar, relacionando esses dados a registros de temperatura e precipitação. O exemplo demonstra que um fator isolado não determina todo o clima e que elementos observáveis precisam ser distinguidos das condições que os influenciam."
       ],
       "warnings": [
         "Nenhum fator isolado explica todos os climas."
@@ -2458,10 +2464,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Latitude e insolação": {
       "theory": [
-        "A latitude influencia o ângulo de incidência solar e a duração do dia ao longo do ano. Em geral, radiação mais oblíqua distribui energia por área maior."
+        "A latitude influencia o ângulo de incidência solar e a duração do dia ao longo do ano. Em geral, radiação mais oblíqua distribui energia por área maior.",
+        "A Terra recebe radiação solar com ângulos e duração diária variáveis devido à sua forma, rotação, translação e inclinação do eixo. Raios incidentes mais obliquamente distribuem a energia por uma superfície maior, em comparação com incidência perpendicular sob condições idealizadas. A duração do dia também varia ao longo do ano, especialmente em altas latitudes. As estações astronômicas resultam principalmente da inclinação axial e não da simples distância entre Terra e Sol. Nuvens e propriedades da superfície modificam a energia efetivamente absorvida."
       ],
       "worked": [
-        "Nas altas latitudes, a variação sazonal da duração do dia é maior que nas proximidades do Equador."
+        "Nas altas latitudes, a variação sazonal da duração do dia é maior que nas proximidades do Equador.",
+        "Imagine dois locais fictícios em um equinócio: um próximo ao Equador e outro a 60° de latitude. Ao meio-dia solar, em um modelo ideal, os raios chegam mais próximos da vertical no primeiro local. No segundo, a mesma quantidade de energia interceptada por uma área perpendicular aos raios distribui-se por área horizontal maior. Entretanto, a temperatura observada também depende de atmosfera, oceanos, altitude e histórico térmico. Durante o verão de altas latitudes, dias longos podem ampliar a duração da iluminação apesar de ângulos solares menores que em regiões tropicais. Desenhe a Terra com seu eixo inclinado e identifique o hemisfério que recebe maior duração de iluminação em um solstício. O exercício distingue ângulo de incidência, duração do dia e resposta climática."
       ],
       "warnings": [
         "Latitude não determina sozinha temperatura, pois outros fatores interferem."
@@ -2472,10 +2480,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Altitude e temperatura": {
       "theory": [
-        "Na troposfera, a temperatura do ar geralmente diminui com altitude, mas a taxa varia e inversões podem ocorrer. A expansão de parcelas ascendentes contribui para seu resfriamento."
+        "Na troposfera, a temperatura do ar geralmente diminui com altitude, mas a taxa varia e inversões podem ocorrer. A expansão de parcelas ascendentes contribui para seu resfriamento.",
+        "Na troposfera, a temperatura geralmente diminui com a altitude, mas não existe uma taxa única válida para todos os momentos e lugares. O gradiente térmico ambiental descreve a variação observada, enquanto taxas adiabáticas representam mudanças de temperatura de parcelas de ar em condições específicas. A expansão de ar ascendente e a compressão de ar descendente influenciam essas mudanças. Umidade e condensação modificam o comportamento térmico das parcelas. Inversões podem produzir aumento de temperatura com a altitude em determinadas camadas."
       ],
       "worked": [
-        "Usando uma taxa ilustrativa de 6,5 °C por km, uma diferença de altitude de 1 km corresponde a cerca de 6,5 °C."
+        "Usando uma taxa ilustrativa de 6,5 °C por km, uma diferença de altitude de 1 km corresponde a cerca de 6,5 °C.",
+        "Considere uma cidade a 200 metros de altitude com temperatura de 26 °C e uma estação de montanha a 1.200 metros. Se o exercício fornecer gradiente ambiental de 6 °C por quilômetro e assumir condições comparáveis, a diferença de altitude de um quilômetro corresponde a redução estimada de seis graus, resultando em 20 °C. Esse cálculo não substitui observações reais, pois gradientes e condições locais variam. Em uma noite com céu limpo, uma área de vale pode acumular ar frio e apresentar temperatura inferior à de encostas mais altas, ilustrando uma possível inversão. Para interpretar perfis, identifique altitude, temperatura e horário. O exemplo demonstra por que a altitude influencia o clima, mas não autoriza aplicar uma regra fixa sem conhecer as condições atmosféricas."
       ],
       "warnings": [
         "A taxa média ambiental não é universal nem idêntica à taxa adiabática seca."
@@ -2486,10 +2496,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Maritimidade": {
       "theory": [
-        "Maritimidade é a influência oceânica no clima, associada à elevada capacidade térmica da água, umidade e circulação atmosférica. Pode moderar amplitudes térmicas."
+        "Maritimidade é a influência oceânica no clima, associada à elevada capacidade térmica da água, umidade e circulação atmosférica. Pode moderar amplitudes térmicas.",
+        "A água possui elevada capacidade térmica e os oceanos podem armazenar, transportar e liberar energia em escalas temporais distintas das superfícies continentais. A proximidade do mar pode moderar amplitudes térmicas, especialmente quando a circulação atmosférica transporta ar de origem marítima. Evaporação contribui para disponibilidade de vapor, mas umidade elevada não garante precipitação sem mecanismos de formação de nuvens. Correntes oceânicas, orientação da costa e barreiras de relevo modificam a influência marítima. Os efeitos variam conforme estação e localização."
       ],
       "worked": [
-        "Uma cidade costeira pode apresentar menor amplitude anual que uma cidade interiorana de latitude semelhante."
+        "Uma cidade costeira pode apresentar menor amplitude anual que uma cidade interiorana de latitude semelhante.",
+        "Compare duas cidades fictícias de latitude e altitude semelhantes. A cidade costeira registra médias de 16 °C no mês mais frio e 24 °C no mais quente, enquanto a interiorana apresenta 10 °C e 30 °C. As amplitudes anuais são respectivamente oito e vinte graus. O contraste é compatível com moderação térmica oceânica, mas não comprova que esse seja o único fator. Examine direção dos ventos, nebulosidade, circulação e condições das estações. Uma área costeira influenciada por águas frias pode apresentar baixa precipitação em determinados regimes atmosféricos, mostrando que proximidade do oceano não significa chuva abundante em qualquer situação. O exercício distingue amplitude térmica, umidade e precipitação e explica a necessidade de avaliar mecanismos regionais."
       ],
       "warnings": [
         "Proximidade do mar não garante chuva abundante em qualquer contexto."
@@ -2500,10 +2512,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Continentalidade": {
       "theory": [
-        "Continentalidade expressa influência reduzida do oceano sobre regiões interiores, que frequentemente apresentam amplitudes térmicas maiores. Relevo e circulação podem modificar esse padrão."
+        "Continentalidade expressa influência reduzida do oceano sobre regiões interiores, que frequentemente apresentam amplitudes térmicas maiores. Relevo e circulação podem modificar esse padrão.",
+        "Superfícies continentais e oceânicas apresentam diferentes respostas ao recebimento e à perda de energia. Áreas interiores podem aquecer e resfriar mais rapidamente, favorecendo amplitudes diárias ou sazonais maiores em muitos contextos. A distância do oceano, porém, não atua independentemente da circulação atmosférica, vegetação, relevo e latitude. Massas de ar marítimas podem alcançar regiões interiores e modificar temporariamente suas condições. A continentalidade não significa ausência completa de influência oceânica nem determina necessariamente clima seco."
       ],
       "worked": [
-        "Em condições comparáveis, superfícies continentais aquecem e resfriam mais rapidamente que grandes massas de água."
+        "Em condições comparáveis, superfícies continentais aquecem e resfriam mais rapidamente que grandes massas de água.",
+        "Imagine duas estações fictícias que registram, em determinado dia, temperaturas mínimas e máximas de 20 e 27 °C na costa, e 12 e 32 °C no interior. As amplitudes diárias são sete e vinte graus. Esses dados são compatíveis com respostas térmicas distintas, mas representam apenas um dia. Para caracterizar continentalidade climática, analise séries prolongadas e compare localidades com condições geográficas semelhantes. Uma frente atmosférica pode alterar temporariamente o padrão, enquanto diferenças de altitude podem influenciar temperaturas médias. Em uma atividade, calcule separadamente a amplitude diária e a amplitude entre médias mensais extremas. Não confunda a temperatura máxima isolada com o intervalo térmico. O exemplo mostra como a distância do mar pode influenciar padrões sem constituir explicação universal."
       ],
       "warnings": [
         "Continentalidade não significa obrigatoriamente aridez."
@@ -2514,10 +2528,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Massas de ar": {
       "theory": [
-        "Massas de ar são grandes volumes atmosféricos com características relativamente uniformes de temperatura e umidade adquiridas em regiões de origem. Modificam-se durante o deslocamento."
+        "Massas de ar são grandes volumes atmosféricos com características relativamente uniformes de temperatura e umidade adquiridas em regiões de origem. Modificam-se durante o deslocamento.",
+        "Massas de ar adquirem características térmicas e de umidade ao permanecerem sobre regiões de origem relativamente extensas. Classificações podem combinar origem tropical, polar ou outras categorias com influência continental ou marítima, conforme o sistema empregado. Durante o deslocamento, trocas de calor e água com a superfície modificam suas propriedades. Massas distintas podem encontrar-se e formar zonas frontais. A circulação de grande escala e as condições regionais influenciam seus trajetos, que não seguem fronteiras políticas."
       ],
       "worked": [
-        "Uma massa de origem oceânica pode transportar umidade; ao atravessar superfícies diferentes, altera suas propriedades."
+        "Uma massa de origem oceânica pode transportar umidade; ao atravessar superfícies diferentes, altera suas propriedades.",
+        "Imagine uma massa de ar inicialmente fria deslocando-se sobre uma superfície oceânica relativamente quente. Ela pode receber calor e vapor de água, modificando suas características ao longo do percurso. Se condições de instabilidade favorecerem movimentos ascendentes, podem desenvolver-se nuvens, mas o resultado depende do perfil atmosférico. Em outro cenário, ar quente e úmido desloca-se para uma região mais fria e encontra condições que favorecem condensação. Para interpretar um mapa meteorológico, identifique origem provável, direção de deslocamento e propriedades térmicas e hídricas. Não classifique toda massa de ar marítima como quente, pois existem regiões oceânicas frias. O exercício demonstra que origem e trajetória são dimensões complementares e que uma massa não mantém propriedades imutáveis durante seu movimento."
       ],
       "warnings": [
         "Massas de ar não permanecem invariáveis durante o percurso."
@@ -2528,10 +2544,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Frentes atmosféricas": {
       "theory": [
-        "Frentes são zonas de transição entre massas de ar com propriedades diferentes. Frentes frias e quentes apresentam estruturas e padrões de ascensão distintos."
+        "Frentes são zonas de transição entre massas de ar com propriedades diferentes. Frentes frias e quentes apresentam estruturas e padrões de ascensão distintos.",
+        "Uma frente corresponde a uma zona de transição entre massas de ar com propriedades distintas. Em uma frente fria típica, ar relativamente frio avança e favorece ascensão de ar mais quente; em uma frente quente, ar quente progride sobre ar relativamente frio. Frentes estacionárias apresentam deslocamento reduzido, e frentes oclusas envolvem configurações mais complexas. A ocorrência de chuva depende da umidade, estabilidade e dinâmica de ascensão. Símbolos em mapas indicam tipos e, quando aplicável, direção de deslocamento."
       ],
       "worked": [
-        "Em uma frente fria, ar mais frio pode avançar sob ar mais quente e favorecer sua ascensão."
+        "Em uma frente fria, ar mais frio pode avançar sob ar mais quente e favorecer sua ascensão.",
+        "Imagine uma estação que registra temperatura de 28 °C antes da passagem de uma frente fria e 19 °C depois, acompanhada de mudança de direção do vento. Os registros são compatíveis com substituição de condições atmosféricas, mas a identificação da frente deve utilizar também informações regionais de pressão, massas de ar e cartas meteorológicas. Se uma frente passa por uma área com pouca umidade disponível, a precipitação pode ser limitada. Em outra região, ascensão intensa de ar úmido pode favorecer chuva significativa. Ao analisar um mapa, diferencie a localização da frente do local onde já ocorreu mudança de temperatura. O exercício mostra que uma frente não é simplesmente uma linha de chuva e que sua identificação exige interpretar a estrutura e o movimento das massas de ar."
       ],
       "warnings": [
         "Nem toda passagem frontal produz chuva intensa."
@@ -2542,10 +2560,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Pressão atmosférica": {
       "theory": [
-        "Pressão atmosférica representa força por unidade de área exercida pelo ar. Diminui geralmente com altitude e apresenta diferenças horizontais que participam da circulação."
+        "Pressão atmosférica representa força por unidade de área exercida pelo ar. Diminui geralmente com altitude e apresenta diferenças horizontais que participam da circulação.",
+        "A pressão atmosférica resulta do peso da coluna de ar e das interações moleculares que exercem força sobre superfícies. Geralmente diminui com altitude, porque a quantidade de ar acima do ponto considerado se reduz. Barômetros registram pressão, frequentemente expressa em hectopascais. Mapas sinóticos utilizam isóbaras, linhas que unem pontos de igual pressão segundo a referência adotada. Gradientes horizontais participam da geração de movimentos do ar. Valores medidos em diferentes altitudes podem requerer correção para uma referência comum antes de comparação meteorológica."
       ],
       "worked": [
-        "Mapas de isóbaras conectam pontos de mesma pressão reduzida a uma referência comum."
+        "Mapas de isóbaras conectam pontos de mesma pressão reduzida a uma referência comum.",
+        "Considere duas estações fictícias com pressões de 1.020 e 1.000 hPa, reduzidas ao nível do mar pelo método adotado no exercício. A diferença é vinte hectopascais. Entretanto, para avaliar o gradiente, também precisamos conhecer a distância entre elas: a mesma diferença distribuída em cem ou mil quilômetros representa condições distintas. Isóbaras mais próximas geralmente indicam gradiente horizontal maior na escala do mapa. A velocidade e direção do vento também dependem de rotação, atrito e outros processos. Uma estação de montanha pode registrar pressão local menor simplesmente por sua altitude, sem que isso indique automaticamente um centro meteorológico de baixa pressão. O exemplo distingue valor absoluto, diferença espacial e referência de medição."
       ],
       "warnings": [
         "Pressão baixa não garante chuva em qualquer condição."
@@ -2556,10 +2576,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Ventos": {
       "theory": [
-        "Ventos resultam do movimento do ar, influenciado por gradientes de pressão, rotação terrestre e atrito. Escalas locais e globais apresentam mecanismos distintos."
+        "Ventos resultam do movimento do ar, influenciado por gradientes de pressão, rotação terrestre e atrito. Escalas locais e globais apresentam mecanismos distintos.",
+        "O movimento atmosférico é influenciado por diferenças de pressão, rotação terrestre, atrito e processos de troca de energia. A força associada ao gradiente de pressão atua em direção a pressões menores, enquanto o efeito de Coriolis desvia movimentos em relação à superfície terrestre, com características dependentes da latitude e do hemisfério. Próximo ao solo, o atrito modifica velocidade e direção. Ventos locais, como brisas costeiras, relacionam-se a contrastes térmicos, e a circulação global envolve mecanismos de maior escala."
       ],
       "worked": [
-        "Durante o dia, a brisa marítima pode transportar ar mais fresco do mar para a terra aquecida."
+        "Durante o dia, a brisa marítima pode transportar ar mais fresco do mar para a terra aquecida.",
+        "Imagine uma situação costeira idealizada durante o dia, em que a terra se aquece mais rapidamente que a água. Diferenças térmicas podem favorecer uma circulação com vento próximo à superfície vindo do mar em direção ao continente, denominada brisa marítima. À noite, condições favoráveis podem inverter esse padrão, produzindo brisa terrestre. Ventos regionais fortes podem modificar ou impedir essa circulação local. Em um registro meteorológico, vento de norte indica que o ar vem do norte, e não que se desloca em direção a ele. Compare mapas de pressão e observações de vento sem presumir que o fluxo sempre segue perpendicularmente às isóbaras. O exemplo distingue origem da direção registrada, mecanismos locais e influência das forças atmosféricas."
       ],
       "warnings": [
         "O vento não se desloca sempre em linha reta de alta para baixa pressão."
@@ -2570,10 +2592,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Umidade relativa": {
       "theory": [
-        "Umidade relativa é a razão entre a pressão parcial de vapor presente e a pressão de saturação à mesma temperatura, expressa em porcentagem. Pode mudar sem alteração da quantidade de vapor."
+        "Umidade relativa é a razão entre a pressão parcial de vapor presente e a pressão de saturação à mesma temperatura, expressa em porcentagem. Pode mudar sem alteração da quantidade de vapor.",
+        "A umidade relativa compara a pressão de vapor presente com a pressão de saturação à mesma temperatura. A saturação depende fortemente da temperatura: ar mais quente pode apresentar pressão de saturação maior. Quando uma parcela de ar resfria sem alteração relevante de seu conteúdo de vapor, a umidade relativa tende a aumentar. O ponto de orvalho está relacionado à temperatura em que ocorre saturação sob condições definidas. Umidade relativa não mede diretamente a quantidade absoluta de vapor presente nem garante precipitação."
       ],
       "worked": [
-        "Ao resfriar ar sem retirar vapor, a umidade relativa tende a aumentar até a saturação."
+        "Ao resfriar ar sem retirar vapor, a umidade relativa tende a aumentar até a saturação.",
+        "Imagine que a pressão de vapor em uma parcela de ar seja 12 hPa e a pressão de saturação à temperatura inicial seja 24 hPa. A umidade relativa é 12 dividido por 24, multiplicado por cem, resultando em 50%. Se a parcela resfriar e a pressão de saturação diminuir para 15 hPa, mantendo a pressão de vapor na hipótese simplificada, a umidade relativa passa a 80%. Não houve adição de vapor no cálculo. Caso a saturação seja atingida, condensação poderá ocorrer se as condições forem favoráveis. Compare registros matinais e vespertinos de temperatura e umidade relativa antes de concluir que houve entrada ou saída de vapor. O exercício demonstra por que uma porcentagem de umidade deve ser interpretada em conjunto com a temperatura."
       ],
       "warnings": [
         "Umidade relativa de 50% não significa que metade do ar seja água."
@@ -2584,10 +2608,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Formação das chuvas": {
       "theory": [
-        "Precipitação depende de formação e crescimento de partículas de água ou gelo em nuvens até que possam cair. Ascensão e resfriamento favorecem saturação e condensação."
+        "Precipitação depende de formação e crescimento de partículas de água ou gelo em nuvens até que possam cair. Ascensão e resfriamento favorecem saturação e condensação.",
+        "A precipitação envolve formação e crescimento de gotas de água ou partículas de gelo até que possam alcançar a superfície. A ascensão do ar pode produzir expansão e resfriamento, favorecendo saturação e condensação sobre partículas adequadas. Processos de colisão e coalescência e mecanismos envolvendo gelo contribuem para o crescimento das partículas, conforme as características da nuvem. Nem toda nuvem precipita, e parte da precipitação pode evaporar antes de atingir o solo. Convecção, relevo e sistemas frontais podem favorecer movimentos ascendentes."
       ],
       "worked": [
-        "Ar úmido que sobe pode atingir saturação, formar nuvens e, se as partículas crescerem suficientemente, precipitar."
+        "Ar úmido que sobe pode atingir saturação, formar nuvens e, se as partículas crescerem suficientemente, precipitar.",
+        "Considere uma sequência atmosférica hipotética: ar úmido sobe, resfria, alcança condições de saturação e forma uma nuvem. Se pequenas gotas permanecerem suspensas ou evaporarem, não haverá necessariamente chuva na superfície. Quando processos de crescimento produzem partículas capazes de cair e sobreviver ao percurso, o pluviômetro pode registrar precipitação. Se o instrumento registra 25 mm sobre uma área horizontal ideal de cem metros quadrados, a água equivalente corresponde a 2.500 litros, desconsiderados escoamento e perdas após a chegada. Esse volume não mede diretamente recarga subterrânea, pois infiltração e evaporação dependem do terreno. O exercício distingue formação de nuvens, precipitação observada e destino da água na superfície, evitando reduzir chuva à simples presença de umidade."
       ],
       "warnings": [
         "Nem toda nuvem produz chuva que alcança o solo."
@@ -2598,10 +2624,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Chuva orográfica": {
       "theory": [
-        "Chuva orográfica está associada à ascensão de ar sobre barreiras de relevo, com expansão, resfriamento e possível condensação. A distribuição depende de umidade e direção dos ventos."
+        "Chuva orográfica está associada à ascensão de ar sobre barreiras de relevo, com expansão, resfriamento e possível condensação. A distribuição depende de umidade e direção dos ventos.",
+        "O relevo pode obrigar o ar em movimento a elevar-se sobre encostas. Durante a ascensão, a expansão e o resfriamento podem favorecer saturação, formação de nuvens e precipitação quando existe umidade suficiente. A encosta voltada ao fluxo predominante é chamada barlavento, enquanto sotavento designa o lado protegido do vento incidente. Ar descendente pode aquecer por compressão, reduzindo sua umidade relativa. A distribuição efetiva da chuva depende da altura e forma do relevo, estabilidade atmosférica e condições de circulação."
       ],
       "worked": [
-        "Uma encosta de barlavento pode receber mais chuva, enquanto sotavento apresenta sombra de chuva."
+        "Uma encosta de barlavento pode receber mais chuva, enquanto sotavento apresenta sombra de chuva.",
+        "Imagine ventos úmidos provenientes do oceano encontrando uma cadeia de montanhas. No lado de barlavento, o ar ascende e pode produzir maior precipitação. Após atravessar a barreira, a descida no lado de sotavento pode favorecer condições relativamente mais secas, caracterizando uma possível sombra de chuva. Se duas estações registram totais anuais de 1.800 e 800 mm em lados opostos, a diferença é mil milímetros. Esse contraste é compatível com influência orográfica, mas exige verificar direção predominante dos ventos e outras fontes de chuva. Desenhe um perfil transversal indicando oceano, encostas e movimentos do ar. Não conclua que toda montanha produz chuva em qualquer situação: disponibilidade de umidade e dinâmica atmosférica são condições indispensáveis. O exercício relaciona relevo, circulação e distribuição espacial da precipitação."
       ],
       "warnings": [
         "Montanhas não garantem precipitação se faltar umidade ou ascensão adequada."
@@ -2612,10 +2640,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Chuva convectiva": {
       "theory": [
-        "Chuva convectiva decorre de movimentos ascendentes de ar favorecidos por instabilidade atmosférica. Pode produzir nuvens de grande desenvolvimento vertical e precipitação intensa localizada."
+        "Chuva convectiva decorre de movimentos ascendentes de ar favorecidos por instabilidade atmosférica. Pode produzir nuvens de grande desenvolvimento vertical e precipitação intensa localizada.",
+        "A convecção atmosférica envolve movimentos verticais associados a diferenças de densidade e flutuabilidade. O aquecimento da superfície pode favorecer ascensão de parcelas de ar quando o ambiente apresenta condições de instabilidade. Durante a subida, o resfriamento pode levar à saturação e formação de nuvens com desenvolvimento vertical. A intensidade da precipitação depende de umidade, estrutura atmosférica e evolução das nuvens. Sistemas convectivos também podem organizar-se por mecanismos além do aquecimento local da superfície."
       ],
       "worked": [
-        "Aquecimento diurno de superfície úmida pode favorecer pancadas de chuva à tarde."
+        "Aquecimento diurno de superfície úmida pode favorecer pancadas de chuva à tarde.",
+        "Imagine uma tarde quente em uma região fictícia com disponibilidade de umidade. Desenvolvem-se nuvens verticais e uma chuva localizada dura trinta minutos. Se o pluviômetro registra 20 mm, a intensidade média durante o intervalo é 40 mm por hora, supondo que o total seja distribuído ao longo de meia hora. Isso não significa que a intensidade permaneceu constante, nem que choveu em toda a cidade. Para analisar a distribuição, compare estações e imagens meteorológicas, considerando a escala espacial do sistema. A mesma precipitação total pode produzir respostas diferentes no escoamento quando concentrada em pouco tempo ou distribuída ao longo do dia. O exemplo distingue volume acumulado, intensidade e extensão espacial e explica por que chuvas convectivas exigem atenção à variabilidade local."
       ],
       "warnings": [
         "Calor isolado não basta para garantir chuva: umidade e instabilidade também importam."
@@ -2626,10 +2656,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "El Niño e La Niña": {
       "theory": [
-        "El Niño e La Niña são fases do fenômeno ENOS, que envolve interações entre oceano e atmosfera no Pacífico equatorial. Alterações de temperatura superficial e circulação influenciam padrões climáticos distantes."
+        "El Niño e La Niña são fases do fenômeno ENOS, que envolve interações entre oceano e atmosfera no Pacífico equatorial. Alterações de temperatura superficial e circulação influenciam padrões climáticos distantes.",
+        "O ENOS, El Niño–Oscilação Sul, envolve interação entre temperatura superficial do Pacífico equatorial e circulação atmosférica. El Niño associa-se a aquecimento anômalo em setores do Pacífico tropical, enquanto La Niña apresenta resfriamento anômalo nesses setores, acompanhado de respostas atmosféricas. A fase neutra corresponde a condições sem configuração consolidada dessas fases conforme critérios de monitoramento. Mudanças nos ventos, convecção e circulação podem influenciar precipitação e temperatura em regiões distantes. Os efeitos variam por estação, localização e características de cada episódio."
       ],
       "worked": [
-        "No Brasil, impactos sobre precipitação variam por região, estação e intensidade do evento."
+        "No Brasil, impactos sobre precipitação variam por região, estação e intensidade do evento.",
+        "Imagine uma análise didática em que temperaturas superficiais de uma região de referência do Pacífico apresentam anomalia positiva persistente. Isso fornece indício relevante, mas a identificação de El Niño exige considerar duração, distribuição espacial e acoplamento atmosférico segundo critérios utilizados. Se uma região apresenta maior probabilidade de chuva em determinada estação associada historicamente a uma fase, não significa que todos os dias serão chuvosos ou que todo episódio terá o mesmo efeito. Compare séries de precipitação local com registros do fenômeno e outros condicionantes climáticos. Evite atribuir qualquer enchente ou seca exclusivamente ao ENOS sem investigação. O exercício demonstra como anomalias oceânicas e circulação atmosférica podem produzir conexões climáticas de longa distância, com resultados probabilísticos."
       ],
       "warnings": [
         "Não atribua a esses fenômenos efeitos idênticos em todas as localidades."
@@ -2640,10 +2672,12 @@ export const geographyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Mudanças climáticas": {
       "theory": [
-        "Mudanças climáticas são alterações persistentes nas propriedades estatísticas do clima. O aquecimento recente decorre principalmente das emissões humanas de gases de efeito estufa; impactos incluem alterações de extremos e nível do mar."
+        "Mudanças climáticas são alterações persistentes nas propriedades estatísticas do clima. O aquecimento recente decorre principalmente das emissões humanas de gases de efeito estufa; impactos incluem alterações de extremos e nível do mar.",
+        "Mudanças climáticas envolvem alterações persistentes em médias, distribuição e extremos de variáveis atmosféricas e oceânicas. As emissões humanas de gases de efeito estufa são a causa dominante do aquecimento global recente. A resposta do sistema inclui alterações na distribuição de calor, ciclos de água e componentes da criosfera. A variabilidade natural continua existindo sobre tendências de longo prazo. Impactos dependem também de exposição, vulnerabilidade e decisões de uso do território. Mitigação e adaptação atuam sobre dimensões complementares do problema."
       ],
       "worked": [
-        "Séries longas de temperatura e observações independentes permitem avaliar tendências, diferentemente de um dia excepcionalmente frio."
+        "Séries longas de temperatura e observações independentes permitem avaliar tendências, diferentemente de um dia excepcionalmente frio.",
+        "Imagine uma série fictícia em que um índice de dias muito quentes passa de média de dez dias anuais em um período para dezoito em outro, usando o mesmo limiar. O aumento é de oito dias, ou 80% em relação à média inicial. Para avaliar se existe tendência robusta, examine qualidade dos dados, duração, variabilidade e mudanças locais nas condições de medição. Uma cidade pode combinar redução de emissões com ampliação de sombra e planejamento de serviços para períodos de calor. A primeira medida atua principalmente na mitigação; as demais podem reduzir exposição e vulnerabilidade. Os números do exercício são ilustrativos, não uma estimativa observacional. O exemplo demonstra por que a análise climática exige séries consistentes e por que identificar mudança física não basta para estimar seus efeitos sociais."
       ],
       "warnings": [
         "Variabilidade natural não exclui influência antropogênica."
