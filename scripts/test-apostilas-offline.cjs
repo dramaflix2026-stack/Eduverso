@@ -184,10 +184,11 @@ async function main(){
    assert.equal(tested.document.sections.filter(s=>s.kind==="answer").length,format==="com-atividades"?limit:0);
   }
  }
- for(const topic of ["Fundamentos do Inglês","Pronúncia e Fonética","Tempos Verbais","Verbos Modais","Leitura e Interpretação","Escrita em Inglês","Compreensão Oral","Inglês no Dia a Dia","Phrasal Verbs e Expressões","Inglês para Viagens","Inglês Profissional","Cultura e Literatura","Inglês para o ENEM"]){
+ for(const topic of ["Fundamentos do Inglês","Pronúncia e Fonética","Tempos Verbais","Verbos Modais","Leitura e Interpretação","Escrita em Inglês","Compreensão Oral","Inglês no Dia a Dia","Phrasal Verbs e Expressões","Inglês para Viagens","Inglês Profissional","Cultura e Literatura","Inglês para o ENEM","Vocabulário","Conversação","Gramática"]){
   const lessons=getLessons("Inglês",topic).map(l=>({...l,body:l.explain}));
-  assert.equal(lessons.length,10,topic+": quantidade inesperada de capítulos");
-  for(const limit of [5,10])for(const format of ["teoria","com-atividades"]){
+  const expected=["Vocabulário","Conversação","Gramática"].includes(topic)?20:10;
+  assert.equal(lessons.length,expected,topic+": quantidade inesperada de capítulos");
+  for(const limit of (expected===20?[5,10,15,20]:[5,10]))for(const format of ["teoria","com-atividades"]){
    const tested=createOfflineBooklet({subject:"Inglês",topic,limit,lessons,format});
    assert.ok(tested.document,topic+": "+tested.reason+" "+tested.missing.join(", "));
    assert.equal(tested.reviewed,limit);
