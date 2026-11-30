@@ -7651,6 +7651,178 @@ const portugueseEditorial:Record<string,Record<string,DeepChapter>>={
         "Analise 'rainha'. Resposta: ra-i-nha, hiato A-I, dígrafo NH e palavra paroxítona."
       ]
     }
+  },
+  "Formação de palavras": {
+    "Radical, prefixo e sufixo": {
+      "theory": [
+        "O radical concentra a base lexical compartilhada por palavras de uma família, como pedra, pedreiro e pedregulho. A identificação exige observar relações de forma e significado.",
+        "Prefixos antecedem a base e modificam seu sentido; sufixos aparecem depois dela e podem modificar o sentido ou a classe gramatical. Nem toda sequência inicial ou final constitui um afixo.",
+        "A análise morfológica distingue afixos derivacionais de marcas flexionais. Em infelizmente, in- expressa negação e -mente forma advérbio; em meninas, -s marca plural."
+      ],
+      "worked": [
+        "Em desleal, des- acrescenta negação à base leal.",
+        "Em livraria, a base livr- recebe o sufixo -aria."
+      ],
+      "warnings": [
+        "Não confunda desinência de plural com sufixo derivacional."
+      ],
+      "check": [
+        "Identifique os afixos de infelizmente. Resposta: in- e -mente."
+      ]
+    },
+    "Derivação prefixal": {
+      "theory": [
+        "A derivação prefixal forma palavras pela adição de um prefixo a uma base existente. O prefixo pode indicar negação, repetição, anterioridade ou outras relações.",
+        "Em geral, a prefixação preserva a classe gramatical da base, embora modifique seu significado. Refazer continua sendo verbo; desleal continua sendo adjetivo.",
+        "O significado do prefixo depende do contexto e da palavra formada. A análise deve verificar se a base é reconhecível e se existe relação semântica entre as formas."
+      ],
+      "worked": [
+        "Re + fazer produz refazer, fazer novamente.",
+        "In + capaz produz incapaz, ausência de capacidade."
+      ],
+      "warnings": [
+        "Não identifique prefixos apenas pela coincidência de letras iniciais."
+      ],
+      "check": [
+        "Classifique desorganizar. Resposta: derivação prefixal de organizar com des-."
+      ]
+    },
+    "Derivação sufixal": {
+      "theory": [
+        "A derivação sufixal acrescenta um sufixo à base lexical, criando uma nova palavra. O processo pode alterar a classe gramatical ou acrescentar significado.",
+        "Sufixos como -mente formam advérbios a partir de adjetivos; -dade pode formar substantivos abstratos; -eiro pode indicar profissão ou relação com uma atividade.",
+        "A produtividade dos sufixos não significa que toda combinação seja aceita. A forma resultante deve respeitar padrões morfológicos e usos estabelecidos."
+      ],
+      "worked": [
+        "Feliz + -mente produz felizmente, advérbio.",
+        "Leal + -dade produz lealdade, substantivo abstrato."
+      ],
+      "warnings": [
+        "Não confunda formação de palavra com flexão de gênero ou número."
+      ],
+      "check": [
+        "Classifique jardinagem. Resposta: derivação sufixal de jardim."
+      ]
+    },
+    "Derivação parassintética": {
+      "theory": [
+        "Na derivação parassintética, prefixo e sufixo participam conjuntamente da formação da palavra, como em anoitecer, a partir de noite.",
+        "O teste escolar consiste em retirar um afixo de cada vez e verificar se as formas intermediárias existem com o sentido pertinente. A ausência dessas etapas independentes indica parassíntese.",
+        "A simples presença de dois afixos não basta: infelizmente permite reconhecer infeliz e felizmente, por isso não constitui o mesmo processo."
+      ],
+      "worked": [
+        "A + noite + ecer forma anoitecer.",
+        "En + tarde + ecer forma entardecer."
+      ],
+      "warnings": [
+        "Não classifique toda palavra com prefixo e sufixo como parassintética."
+      ],
+      "check": [
+        "Compare anoitecer e infelizmente. Resposta: parassíntese no primeiro; prefixação e sufixação independentes no segundo."
+      ]
+    },
+    "Derivação regressiva": {
+      "theory": [
+        "A derivação regressiva forma uma palavra por redução da base, frequentemente um substantivo que designa ação ou resultado de um verbo.",
+        "Na análise escolar, substantivos como pesca e ataque relacionam-se a pescar e atacar. A redução formal acompanha a mudança de categoria gramatical.",
+        "A direção da formação não deve ser determinada apenas pelo tamanho da palavra. É necessário considerar a relação semântica e, quando necessário, a história lexical."
+      ],
+      "worked": [
+        "Pescar origina pesca, nome da atividade.",
+        "Atacar origina ataque, nome da ação."
+      ],
+      "warnings": [
+        "Não suponha que todo substantivo curto derive de um verbo semelhante."
+      ],
+      "check": [
+        "Classifique a formação de combate a partir de combater. Resposta: derivação regressiva."
+      ]
+    },
+    "Derivação imprópria": {
+      "theory": [
+        "A derivação imprópria, também chamada conversão, ocorre quando uma palavra passa a desempenhar função de outra classe gramatical sem alteração formal.",
+        "Artigos e outros determinantes podem substantivar adjetivos, verbos ou advérbios. A mudança é reconhecida pela função sintática no enunciado.",
+        "O contexto é indispensável: uma forma pode pertencer a classes diferentes conforme seu emprego, sem que seja necessário acrescentar afixos."
+      ],
+      "worked": [
+        "Em 'O jantar está pronto', jantar funciona como substantivo.",
+        "Em 'O belo merece atenção', belo está substantivado."
+      ],
+      "warnings": [
+        "Não classifique a palavra isoladamente sem observar sua função."
+      ],
+      "check": [
+        "Analise 'O não foi definitivo'. Resposta: não foi substantivado por conversão."
+      ]
+    },
+    "Composição por justaposição": {
+      "theory": [
+        "A composição reúne duas ou mais bases lexicais para formar uma unidade com significado próprio.",
+        "Na justaposição, as bases conservam sua integridade sonora essencial. O emprego de hífen depende das regras ortográficas e não define sozinho o processo.",
+        "O significado do composto pode ser previsível ou convencional. Guarda-chuva designa um objeto específico, não qualquer combinação livre de guardar e chuva."
+      ],
+      "worked": [
+        "Passatempo reúne passa e tempo sem perda de segmentos.",
+        "Beija-flor reúne beija e flor e designa uma ave."
+      ],
+      "warnings": [
+        "Não confunda ausência de hífen com aglutinação."
+      ],
+      "check": [
+        "Classifique couve-flor. Resposta: composição por justaposição."
+      ]
+    },
+    "Composição por aglutinação": {
+      "theory": [
+        "A aglutinação reúne bases lexicais com alteração ou perda de segmentos na forma resultante.",
+        "O composto passa a constituir uma unidade lexical cuja estrutura original pode ficar menos transparente. Planalto, por exemplo, resulta da união de plano e alto.",
+        "A identificação deve comparar as bases com a palavra formada, observando alterações fonológicas e não apenas a ausência de espaço ou hífen."
+      ],
+      "worked": [
+        "Plano + alto resulta em planalto.",
+        "Água + ardente resulta em aguardente, com fusão das bases."
+      ],
+      "warnings": [
+        "Não classifique todo composto escrito sem hífen como aglutinação."
+      ],
+      "check": [
+        "Classifique passatempo e planalto. Resposta: justaposição e aglutinação, respectivamente."
+      ]
+    },
+    "Siglas, acrônimos e abreviações": {
+      "theory": [
+        "Siglas representam expressões por letras ou segmentos iniciais, como CPF. Acrônimos são formas que podem ser pronunciadas como palavras, como Unesco.",
+        "Abreviações reduzem a representação escrita de uma palavra, como pág. para página. Reduções vocabulares, como foto de fotografia, podem funcionar como palavras autônomas.",
+        "A escolha entre forma completa e reduzida depende do gênero textual e do público. Em textos formais, apresentar a expressão completa na primeira ocorrência facilita a compreensão."
+      ],
+      "worked": [
+        "CPF representa Cadastro de Pessoas Físicas.",
+        "Foto é redução vocabular de fotografia; pág. é abreviatura gráfica."
+      ],
+      "warnings": [
+        "Não trate toda redução como sigla."
+      ],
+      "check": [
+        "Classifique ONU e pág. Resposta: sigla pronunciável como palavra e abreviatura gráfica."
+      ]
+    },
+    "Revisão de processos de formação": {
+      "theory": [
+        "A análise da formação de palavras distingue derivação, composição e outros mecanismos de ampliação lexical. Comece identificando as bases e os possíveis afixos.",
+        "Na derivação, observe a relação entre uma base e a palavra derivada. Na composição, identifique duas ou mais bases e verifique se sofreram alteração formal.",
+        "A classificação deve ser acompanhada de justificativa. Compare a estrutura e o significado das formas intermediárias para evitar confundir parassíntese, prefixação e sufixação."
+      ],
+      "worked": [
+        "Desleal exemplifica prefixação; lealdade exemplifica sufixação.",
+        "Guarda-chuva exemplifica justaposição; planalto exemplifica aglutinação."
+      ],
+      "warnings": [
+        "Não determine o processo apenas pela extensão ou pela grafia da palavra."
+      ],
+      "check": [
+        "Classifique refazer, felizmente e entardecer. Resposta: prefixal, sufixal e parassintética."
+      ]
+    }
   }
 };
 function norm(s:string){return s.toLocaleLowerCase("pt-BR").normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim();}
