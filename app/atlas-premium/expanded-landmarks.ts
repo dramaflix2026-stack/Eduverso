@@ -1681,5 +1681,444 @@ export const sceneOverrides:Record<number,Partial<ExpandedScene>&{blocked?:boole
     "description": "Imagem retida: A representação liga diretamente uma estrutura semelhante à hipófise aos vasos renais, sem correspondência anatômica; requer nova ilustração.",
     "blocked": true,
     "mapped": false
+  },
+  "117": {
+    "label": "Região hipotalâmica no encéfalo",
+    "description": "Vista didática: Corte sagital esquemático; limites e núcleos hipotalâmicos não individualizados.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Região hipotalâmica aproximada",
+        "x": 42,
+        "y": 48,
+        "description": "Localiza-se inferiormente ao tálamo e participa da regulação neuroendócrina."
+      },
+      {
+        "name": "Tálamo representado",
+        "x": 49,
+        "y": 43,
+        "description": "Estrutura diencefálica superior ao hipotálamo, envolvida na integração de informações."
+      },
+      {
+        "name": "Corpo caloso",
+        "x": 48,
+        "y": 31,
+        "description": "Comissura que interliga os hemisférios cerebrais."
+      }
+    ]
+  },
+  "118": {
+    "label": "Hipotálamo e terceiro ventrículo",
+    "description": "Imagem retida: A forma lobulada isolada e a cavidade envolvente não permitem reconhecer as relações diencefálicas.",
+    "blocked": true,
+    "mapped": false
+  },
+  "119": {
+    "label": "Eixo hipotálamo-hipófise esquemático",
+    "description": "Vista didática: Modelo conceitual isolado, sem escala real ou orientação dos lobos; não representa a forma encefálica do hipotálamo.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Região hipotalâmica simbolizada",
+        "x": 51,
+        "y": 18,
+        "description": "Produz fatores que regulam a adeno-hipófise e sintetiza vasopressina e ocitocina."
+      },
+      {
+        "name": "Haste hipofisária representada",
+        "x": 50,
+        "y": 44,
+        "description": "Conecta a hipófise à base do hipotálamo."
+      },
+      {
+        "name": "Hipófise representada",
+        "x": 47,
+        "y": 76,
+        "description": "Glândula que participa do controle de múltiplos eixos hormonais."
+      }
+    ]
+  },
+  "120": {
+    "label": "Sistema porta hipofisário",
+    "description": "Imagem retida: Os vasos não apresentam dois plexos capilares conectados por veias porta de modo reconhecível.",
+    "blocked": true,
+    "mapped": false
+  },
+  "121": {
+    "label": "Hipófise e sela túrcica",
+    "description": "Imagem retida: A glândula não se distingue da estrutura espiralada na região selar; a relação com o seio esfenoidal é imprecisa.",
+    "blocked": true,
+    "mapped": false
+  },
+  "122": {
+    "label": "Lobos hipofisários",
+    "description": "Imagem retida: Há inscrições incorporadas à imagem, com grafia incorreta; requer versão sem texto para o padrão interativo.",
+    "blocked": true,
+    "mapped": false
+  },
+  "123": {
+    "label": "Infundíbulo e vasos porta",
+    "description": "Imagem retida: A haste e os plexos capilares não são individualizáveis na rede vascular ilustrada.",
+    "blocked": true,
+    "mapped": false
+  },
+  "124": {
+    "label": "Quiasma óptico e seios cavernosos",
+    "description": "Imagem retida: As cavidades laterais e a configuração das vias ópticas não reproduzem relações anatômicas confiáveis.",
+    "blocked": true,
+    "mapped": false
+  },
+  "125": {
+    "label": "Tireoide isolada",
+    "description": "Vista didática: Representação anterior esquemática, com superfície lobulada estilizada.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Lobo direito representado",
+        "x": 29,
+        "y": 46,
+        "description": "Em vista anterior, corresponde ao lado direito do corpo, à esquerda da imagem."
+      },
+      {
+        "name": "Istmo tireoidiano",
+        "x": 50,
+        "y": 53,
+        "description": "Une os lobos e geralmente cruza anteriormente a traqueia."
+      },
+      {
+        "name": "Lobo esquerdo representado",
+        "x": 71,
+        "y": 49,
+        "description": "Porção lateral da glândula que contém tecido produtor de hormônios tireoidianos."
+      }
+    ]
+  },
+  "126": {
+    "label": "Tireoide e vias aéreas",
+    "description": "Vista didática: Vista anterior; cartilagens laríngeas estilizadas.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Laringe representada",
+        "x": 50,
+        "y": 28,
+        "description": "Estrutura cervical superior à traqueia, associada à fonação e proteção da via aérea."
+      },
+      {
+        "name": "Istmo da tireoide",
+        "x": 50,
+        "y": 57,
+        "description": "Porção glandular que une os lobos anteriormente à traqueia."
+      },
+      {
+        "name": "Traqueia",
+        "x": 50,
+        "y": 85,
+        "description": "Via aérea sustentada por anéis cartilaginosos."
+      }
+    ]
+  },
+  "127": {
+    "label": "Folículos tireoidianos esquemáticos",
+    "description": "Vista didática: Ampliação conceitual incorporada ao contorno macroscópico; não equivale a corte histológico nem demonstra células individuais.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Folículo representado",
+        "x": 39,
+        "y": 50,
+        "description": "Unidade funcional constituída por epitélio folicular e lúmen."
+      },
+      {
+        "name": "Coloide simbolizado",
+        "x": 55,
+        "y": 53,
+        "description": "Material luminal rico em tireoglobulina, precursor dos hormônios tireoidianos."
+      },
+      {
+        "name": "Limite folicular representado",
+        "x": 39,
+        "y": 57,
+        "description": "O epitélio folicular circunda o coloide; células individuais não são distinguíveis."
+      }
+    ]
+  },
+  "128": {
+    "label": "Tireoide em contexto vascular",
+    "description": "Vista didática: Vasos estilizados; não permite nomear ramos tireoidianos específicos.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Tireoide",
+        "x": 39,
+        "y": 58,
+        "description": "Produz principalmente tiroxina e triiodotironina."
+      },
+      {
+        "name": "Rede venosa representada",
+        "x": 59,
+        "y": 57,
+        "description": "A drenagem tireoidiana ocorre por veias que desembocam no sistema venoso cervical."
+      },
+      {
+        "name": "Traqueia",
+        "x": 50,
+        "y": 85,
+        "description": "Situa-se posteriormente ao istmo tireoidiano."
+      }
+    ]
+  },
+  "129": {
+    "label": "Paratireoides em vista posterior",
+    "description": "Vista didática: Quatro glândulas típicas representadas em tamanho ampliado; posição real variável.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Paratireoide superior representada",
+        "x": 31,
+        "y": 39,
+        "description": "Produz PTH, que participa da regulação da concentração de cálcio."
+      },
+      {
+        "name": "Paratireoide inferior representada",
+        "x": 68,
+        "y": 64,
+        "description": "Produz PTH e apresenta maior variabilidade topográfica."
+      },
+      {
+        "name": "Tireoide",
+        "x": 50,
+        "y": 53,
+        "description": "Glândula que serve de referência topográfica para as paratireoides."
+      }
+    ]
+  },
+  "130": {
+    "label": "Paratireoide superior",
+    "description": "Imagem retida: A estrutura amarela ocupa a região central anterior do istmo, sem demonstrar a localização posterior típica.",
+    "blocked": true,
+    "mapped": false
+  },
+  "131": {
+    "label": "Paratireoide inferior",
+    "description": "Imagem retida: A estrutura lobulada não oferece referência confiável de posição ou tamanho em relação à tireoide.",
+    "blocked": true,
+    "mapped": false
+  },
+  "132": {
+    "label": "Parênquima paratireoidiano",
+    "description": "Imagem retida: O corte macroscópico não demonstra células principais, oxífilas ou organização histológica identificável.",
+    "blocked": true,
+    "mapped": false
+  },
+  "133": {
+    "label": "Suprarrenais sobre os rins",
+    "description": "Vista didática: Vista bilateral esquemática, sem escala real; não diferencia com segurança a morfologia direita da esquerda.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Suprarrenal à esquerda da imagem",
+        "x": 33,
+        "y": 23,
+        "description": "Glândula endócrina cujo córtex produz esteroides e cuja medula secreta catecolaminas."
+      },
+      {
+        "name": "Suprarrenal à direita da imagem",
+        "x": 68,
+        "y": 24,
+        "description": "Localiza-se superior e medialmente ao rim correspondente."
+      },
+      {
+        "name": "Polo superior renal",
+        "x": 77,
+        "y": 32,
+        "description": "Região do rim adjacente à glândula suprarrenal."
+      }
+    ]
+  },
+  "134": {
+    "label": "Relação suprarrenal-renal",
+    "description": "Vista didática: Glândulas desproporcionalmente ampliadas para destaque; vasos e lateralidade não individualizados.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Suprarrenal representada",
+        "x": 30,
+        "y": 28,
+        "description": "Participa da regulação do metabolismo e da resposta ao estresse."
+      },
+      {
+        "name": "Suprarrenal contralateral representada",
+        "x": 67,
+        "y": 29,
+        "description": "Produz hormônios esteroides e catecolaminas em compartimentos distintos."
+      },
+      {
+        "name": "Rim representado",
+        "x": 75,
+        "y": 66,
+        "description": "Órgão adjacente à suprarrenal, responsável pela filtração e homeostase."
+      }
+    ]
+  },
+  "135": {
+    "label": "Corte da suprarrenal",
+    "description": "Vista didática: Modelo de camadas simplificado; não distingue as três zonas corticais com segurança.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Cápsula representada",
+        "x": 61,
+        "y": 12,
+        "description": "Revestimento conjuntivo da glândula."
+      },
+      {
+        "name": "Córtex representado",
+        "x": 65,
+        "y": 30,
+        "description": "Produz mineralocorticoides, glicocorticoides e andrógenos."
+      },
+      {
+        "name": "Medula representada",
+        "x": 53,
+        "y": 51,
+        "description": "Produz principalmente adrenalina e noradrenalina."
+      }
+    ]
+  },
+  "136": {
+    "label": "Suprarrenal em contexto renal",
+    "description": "Vista didática: Relações vasculares estilizadas; não identifica especificamente artérias ou veias suprarrenais.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Suprarrenal",
+        "x": 39,
+        "y": 16,
+        "description": "Glândula endócrina superior ao rim."
+      },
+      {
+        "name": "Rim",
+        "x": 28,
+        "y": 50,
+        "description": "Órgão retroperitoneal que participa do equilíbrio hidroeletrolítico."
+      },
+      {
+        "name": "Vaso venoso principal representado",
+        "x": 62,
+        "y": 70,
+        "description": "Integra o contexto de drenagem venosa regional, sem identificação específica."
+      }
+    ]
+  },
+  "137": {
+    "label": "Pâncreas com destaque endócrino",
+    "description": "Vista didática: Ilhota simbolizada em roxo e fora de escala; não representa a distribuição microscópica real.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Ilhota pancreática simbolizada",
+        "x": 47,
+        "y": 47,
+        "description": "Agrupamento endócrino que contém células produtoras de insulina, glucagon e outros hormônios."
+      },
+      {
+        "name": "Tecido exócrino representado",
+        "x": 23,
+        "y": 66,
+        "description": "Secreta enzimas digestivas por meio de ácinos e ductos."
+      },
+      {
+        "name": "Cauda pancreática representada",
+        "x": 83,
+        "y": 30,
+        "description": "Extremidade do pâncreas próxima ao baço."
+      }
+    ]
+  },
+  "138": {
+    "label": "Ilhota pancreática e capilares",
+    "description": "Imagem retida: A massa lobulada com grandes vasos não demonstra a rede capilar intra-ilhota nem a organização microscópica.",
+    "blocked": true,
+    "mapped": false
+  },
+  "139": {
+    "label": "Ácinos e ilhota pancreática",
+    "description": "Imagem retida: O trajeto tubular aparenta conectar-se à ilhota, sugerindo indevidamente secreção endócrina por ductos.",
+    "blocked": true,
+    "mapped": false
+  },
+  "140": {
+    "label": "Populações celulares das ilhotas",
+    "description": "Imagem retida: As massas coloridas macroscópicas não permitem distinguir tipos celulares; cores sem legenda não identificam células alfa ou beta.",
+    "blocked": true,
+    "mapped": false
+  },
+  "141": {
+    "label": "Pineal em corte sagital",
+    "description": "Imagem retida: A glândula pineal não está individualizada posteriormente ao tálamo.",
+    "blocked": true,
+    "mapped": false
+  },
+  "142": {
+    "label": "Pineal e terceiro ventrículo",
+    "description": "Imagem retida: A massa central não apresenta relação reconhecível com o teto posterior do terceiro ventrículo.",
+    "blocked": true,
+    "mapped": false
+  },
+  "143": {
+    "label": "Tecido pineal",
+    "description": "Imagem retida: O corte lobulado não demonstra pinealócitos, glia ou outros elementos histológicos reconhecíveis.",
+    "blocked": true,
+    "mapped": false
+  },
+  "144": {
+    "label": "Pineal e colículos superiores",
+    "description": "Imagem retida: A forma das estruturas encefálicas e a posição da massa central não permitem localizar a pineal com segurança.",
+    "blocked": true,
+    "mapped": false
+  },
+  "145": {
+    "label": "Ovários e útero",
+    "description": "Vista didática: Vista frontal esquemática; proporções e superfície ovariana estilizadas.",
+    "mapped": true,
+    "points": [
+      {
+        "name": "Ovário à esquerda da imagem",
+        "x": 20,
+        "y": 44,
+        "description": "Produz oócitos e hormônios como estradiol e progesterona."
+      },
+      {
+        "name": "Ovário à direita da imagem",
+        "x": 80,
+        "y": 44,
+        "description": "Contém folículos ovarianos em diferentes estágios ao longo da vida reprodutiva."
+      },
+      {
+        "name": "Útero",
+        "x": 50,
+        "y": 39,
+        "description": "Órgão cuja mucosa responde aos hormônios ovarianos."
+      }
+    ]
+  },
+  "146": {
+    "label": "Testículos e vias espermáticas",
+    "description": "Imagem retida: Os trajetos tubulares superiores parecem confluir em uma estrutura comum sem correspondência anatômica normal.",
+    "blocked": true,
+    "mapped": false
+  },
+  "147": {
+    "label": "Folículo ovariano em corte",
+    "description": "Imagem retida: O oócito aparece livre em uma cavidade ampla, sem relações confiáveis com zona pelúcida, corona radiata e cúmulo.",
+    "blocked": true,
+    "mapped": false
+  },
+  "148": {
+    "label": "Túbulos seminíferos e interstício",
+    "description": "Imagem retida: Os compartimentos lobulados não demonstram organização tubular, epitélio germinativo ou células de Leydig distinguíveis.",
+    "blocked": true,
+    "mapped": false
   }
 };
