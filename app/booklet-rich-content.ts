@@ -9371,6 +9371,178 @@ const portugueseEditorial:Record<string,Record<string,DeepChapter>>={
         "Corrija 'As alunas estavam meias cansadas e enviaram bastante respostas'. Resposta: As alunas estavam meio cansadas e enviaram bastantes respostas."
       ]
     }
+  },
+  "Regência verbal e nominal": {
+    "O que é regência": {
+      "theory": [
+        "Regência é a relação de dependência entre um termo regente e seu complemento. A regência verbal envolve verbos; a nominal envolve substantivos, adjetivos e advérbios.",
+        "A preposição pode ser exigida pela construção, como em gostar de música, ou introduzir uma circunstância independente, como em estudar de manhã. A distinção depende da estrutura sintática.",
+        "Para revisar, identifique a acepção do regente, localize o complemento e verifique a preposição correspondente. Preserve essa preposição também diante de pronomes relativos."
+      ],
+      "worked": [
+        "Necessito de apoio: regência verbal com de.",
+        "Tenho necessidade de apoio: regência nominal com de."
+      ],
+      "warnings": [
+        "Não considere toda expressão preposicionada um complemento obrigatório."
+      ],
+      "check": [
+        "Identifique a regência em 'Confio em você'. Resposta: verbal, com a preposição em."
+      ]
+    },
+    "Assistir: ver e prestar assistência": {
+      "theory": [
+        "Na norma-padrão tradicional, assistir no sentido de presenciar ou ver seleciona complemento introduzido por a. No português brasileiro cotidiano, também é frequente o emprego direto.",
+        "No sentido de prestar assistência, assistir admite construção transitiva direta, como assistir o paciente. Há também registros de construção indireta nessa acepção.",
+        "A escolha deve considerar o significado e o registro. Em exercícios escolares sobre regência, a distinção tradicional costuma orientar a resposta."
+      ],
+      "worked": [
+        "Assistimos ao filme: presenciamos a exibição.",
+        "A equipe assistiu os feridos: prestou assistência."
+      ],
+      "warnings": [
+        "Não confunda a regência tradicional de assistir a um espetáculo com a de auxiliar alguém."
+      ],
+      "check": [
+        "Complete na norma-padrão tradicional: 'Assistimos ___ peça'. Resposta: à."
+      ]
+    },
+    "Aspirar: respirar e desejar": {
+      "theory": [
+        "Aspirar no sentido de inalar ou sugar é transitivo direto. Seu complemento designa aquilo que é aspirado.",
+        "No sentido de desejar ou almejar, a regência tradicional exige a preposição a. A mudança de acepção altera a relação sintática.",
+        "Diante de substantivo feminino determinado, a preposição a pode fundir-se com o artigo a. A análise deve preceder a aplicação da crase."
+      ],
+      "worked": [
+        "Aspirou o ar puro: objeto direto.",
+        "Aspira à promoção: objeto indireto com crase."
+      ],
+      "warnings": [
+        "Não use a mesma regência para todas as acepções sem considerar o contexto."
+      ],
+      "check": [
+        "Complete 'Ela aspira ___ cargo de diretora'. Resposta: ao."
+      ]
+    },
+    "Preferir e comparação": {
+      "theory": [
+        "Na construção comparativa tradicional, preferir seleciona objeto direto e complemento introduzido pela preposição a. A estrutura estabelece uma escolha entre alternativas.",
+        "Expressões como mais e do que são dispensáveis nessa construção normativa, pois o próprio verbo já contém valor comparativo.",
+        "Quando a segunda alternativa contém artigo feminino, ocorre crase se houver fusão entre a preposição e o artigo. Mantenha o paralelismo entre os termos comparados."
+      ],
+      "worked": [
+        "Prefiro café a chá: comparação sem artigos.",
+        "Prefiro a leitura à televisão: comparação com artigos."
+      ],
+      "warnings": [
+        "Evite 'prefiro mais café do que chá' em exercícios de norma-padrão."
+      ],
+      "check": [
+        "Corrija 'Prefiro estudar do que sair'. Resposta: Prefiro estudar a sair."
+      ]
+    },
+    "Obedecer e desobedecer": {
+      "theory": [
+        "Obedecer e desobedecer selecionam tradicionalmente complementos introduzidos pela preposição a. O complemento indica pessoa, regra ou autoridade.",
+        "A preposição permanece quando o complemento é retomado por pronome relativo. Com artigos femininos, pode ocorrer crase.",
+        "Embora construções diretas ocorram na fala, exercícios de regência normativa geralmente exigem a construção indireta."
+      ],
+      "worked": [
+        "Obedeceu ao regulamento: a mais o.",
+        "Desobedeceu às instruções: a mais as."
+      ],
+      "warnings": [
+        "Não omita a preposição exigida na escrita formal."
+      ],
+      "check": [
+        "Corrija 'Obedeceu as orientações'. Resposta: Obedeceu às orientações."
+      ]
+    },
+    "Chegar e ir": {
+      "theory": [
+        "Na norma-padrão tradicional, chegar com indicação de destino emprega a preposição a. Ir pode empregar a ou para, conforme a construção e o sentido.",
+        "A preposição de pode indicar origem, enquanto por pode indicar percurso. A escolha depende da relação espacial expressa.",
+        "O uso de chegar em é frequente no português brasileiro. Em atividades de regência formal, observe a convenção solicitada e a possibilidade de crase diante de artigo feminino."
+      ],
+      "worked": [
+        "Chegou à escola: destino com a mais a.",
+        "Foi para Recife: destino introduzido por para."
+      ],
+      "warnings": [
+        "Não aplique crase antes de para nem automaticamente antes de todo nome de cidade."
+      ],
+      "check": [
+        "Reescreva na norma tradicional 'Chegou na estação'. Resposta: Chegou à estação."
+      ]
+    },
+    "Lembrar e esquecer": {
+      "theory": [
+        "Na construção tradicional não pronominal, lembrar e esquecer podem selecionar objeto direto: lembrar o compromisso, esquecer a senha.",
+        "Nas construções pronominais lembrar-se e esquecer-se, o complemento é normalmente introduzido por de.",
+        "Outras construções são registradas no uso brasileiro, mas a distinção tradicional é importante em exercícios de regência. Observe também a preposição antes do relativo."
+      ],
+      "worked": [
+        "Lembrei o endereço: objeto direto.",
+        "Lembrei-me do endereço: construção pronominal com de."
+      ],
+      "warnings": [
+        "Não misture mecanicamente os dois padrões em exercícios normativos."
+      ],
+      "check": [
+        "Reescreva 'Esqueci a data' usando esquecer-se. Resposta: Esqueci-me da data."
+      ]
+    },
+    "Regência de nomes": {
+      "theory": [
+        "Substantivos, adjetivos e advérbios podem selecionar complementos preposicionados. A relação é denominada regência nominal.",
+        "A preposição depende do nome e de sua acepção. Exemplos incluem necessidade de, favorável a, compatível com e longe de.",
+        "Alguns nomes admitem mais de uma preposição conforme o significado. A revisão deve considerar a construção completa e consultar referências normativas quando necessário."
+      ],
+      "worked": [
+        "Favorável à mudança: adjetivo regente com a.",
+        "Compatível com o sistema: adjetivo regente com com."
+      ],
+      "warnings": [
+        "Não suponha que nomes derivados de verbos sempre preservem a mesma regência."
+      ],
+      "check": [
+        "Complete 'Ela tem aversão ___ injustiça', com artigo definido. Resposta: à."
+      ]
+    },
+    "Regência e crase": {
+      "theory": [
+        "A crase marcada pelo acento grave pode resultar da fusão da preposição a exigida pelo regente com o artigo feminino a ou as.",
+        "O teste de substituição por um substantivo masculino comparável ajuda: se surgir ao, há indício de crase na construção feminina correspondente.",
+        "A presença de palavra feminina não basta. É preciso verificar a exigência da preposição e a presença do artigo ou de outro elemento compatível com a fusão."
+      ],
+      "worked": [
+        "Referiu-se à proposta: referir-se a mais a proposta.",
+        "Conheceu a proposta: conhecer seleciona objeto direto, sem preposição a."
+      ],
+      "warnings": [
+        "Não coloque acento grave apenas porque o substantivo é feminino."
+      ],
+      "check": [
+        "Compare 'Visitou a escola' e 'Foi à escola'. Resposta: somente a segunda apresenta preposição a fundida com artigo."
+      ]
+    },
+    "Revisão de regência": {
+      "theory": [
+        "A revisão integrada começa pela identificação dos termos regentes e de suas acepções. Em seguida, determine os complementos e as preposições selecionadas.",
+        "Verifique construções com relativos, pronomes oblíquos e crase. Uma alteração na regência pode exigir mudanças em outros elementos do período.",
+        "Diferencie convenções da norma-padrão e usos correntes, especialmente em atividades escolares. Justifique a correção pela estrutura e pelo significado."
+      ],
+      "worked": [
+        "O filme a que assisti: preposição exigida na acepção de ver.",
+        "A proposta de que gostei: preposição selecionada por gostar."
+      ],
+      "warnings": [
+        "Não elimine a preposição diante de pronome relativo quando ela é exigida."
+      ],
+      "check": [
+        "Corrija 'O cargo que aspiro exige experiência'. Resposta: O cargo a que aspiro exige experiência."
+      ]
+    }
   }
 };
 function norm(s:string){return s.toLocaleLowerCase("pt-BR").normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim();}
