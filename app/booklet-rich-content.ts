@@ -13449,6 +13449,293 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
         "Se 240 de 800 unidades são renováveis, a participação é 30%."
       ]
     }
+  },
+  "Óptica": {
+    "Propagação da luz": {
+      "theory": [
+        "A luz é radiação eletromagnética. No vácuo propaga-se com velocidade c≈3×10⁸ m/s; em um meio transparente homogêneo, sua velocidade de fase é v=c/n.",
+        "A óptica geométrica aproxima a propagação por raios quando as dimensões relevantes são muito maiores que o comprimento de onda."
+      ],
+      "worked": [
+        "Em vidro com n=1,5, v=3×10⁸/1,5=2×10⁸ m/s. Para percorrer 0,20 m nesse meio, a luz leva 1 ns."
+      ],
+      "warnings": [
+        "A velocidade da luz no material não é necessariamente c."
+      ],
+      "check": [
+        "Em um meio com n=2, v=1,5×10⁸ m/s."
+      ]
+    },
+    "Reflexão": {
+      "theory": [
+        "Na reflexão especular, o raio incidente, a normal e o raio refletido pertencem ao mesmo plano. O ângulo de reflexão é igual ao de incidência.",
+        "Superfícies rugosas produzem reflexão difusa porque as normais locais variam; cada interação local respeita a lei da reflexão."
+      ],
+      "worked": [
+        "Um raio forma 35° com a superfície de um espelho. O ângulo com a normal é 55°, e o raio refletido também forma 55° com a normal."
+      ],
+      "warnings": [
+        "Meça os ângulos a partir da normal, não da superfície."
+      ],
+      "check": [
+        "Incidência normal corresponde a 0° de incidência e reflexão."
+      ]
+    },
+    "Refração": {
+      "theory": [
+        "Na passagem entre meios transparentes, a frequência da luz permanece constante, mas velocidade e comprimento de onda podem mudar. A lei de Snell é n₁ senθ₁=n₂ senθ₂.",
+        "Quando a luz passa para um meio de maior índice, em incidência oblíqua, aproxima-se da normal. Na incidência normal não há desvio angular."
+      ],
+      "worked": [
+        "Do ar (n=1) para vidro (n=1,5), com θ₁=30°, senθ₂=0,5/1,5=1/3; θ₂≈19,5°."
+      ],
+      "warnings": [
+        "Refração não exige mudança de direção em incidência normal."
+      ],
+      "check": [
+        "Na passagem do vidro para o ar, um raio oblíquo transmitido afasta-se da normal."
+      ]
+    },
+    "Espelhos e lentes": {
+      "theory": [
+        "Espelhos formam imagens por reflexão; lentes comuns formam imagens por refração. Em modelos paraxiais de elementos esféricos ou lentes delgadas, aplica-se 1/f=1/p+1/q com convenção de sinais consistente.",
+        "Para um elemento convergente, um objeto real além do foco produz imagem real; entre elemento e foco, produz imagem virtual e direita."
+      ],
+      "worked": [
+        "Uma lente convergente de f=10 cm recebe objeto a p=30 cm. Então 1/q=1/10−1/30=1/15, q=15 cm; aumento m=−q/p=−0,5."
+      ],
+      "warnings": [
+        "Não use as equações paraxiais sem indicar a convenção de sinais."
+      ],
+      "check": [
+        "Com p=2f em um elemento convergente ideal, q=2f e a imagem é invertida de mesmo tamanho."
+      ]
+    },
+    "Propagação retilínea": {
+      "theory": [
+        "Em meio homogêneo e isotrópico, no regime da óptica geométrica, os raios luminosos propagam-se em linha reta.",
+        "Sombras, eclipses e câmaras escuras podem ser analisados com semelhança de triângulos. A difração limita a aproximação de raios quando aberturas são muito pequenas."
+      ],
+      "worked": [
+        "Uma haste de 1,5 m projeta sombra de 2 m; no mesmo terreno e instante, uma árvore projeta 8 m. Pela proporção, sua altura é 1,5×8/2=6 m."
+      ],
+      "warnings": [
+        "A trajetória retilínea não é uma regra universal em meios com índice variável."
+      ],
+      "check": [
+        "Aumentar a altura de um objeto mantendo a inclinação solar aumenta proporcionalmente sua sombra."
+      ]
+    },
+    "Fontes luminosas": {
+      "theory": [
+        "Fontes primárias emitem luz própria, como o Sol e um LED ligado. Objetos iluminados, chamados fontes secundárias na classificação escolar, tornam-se visíveis ao espalhar ou refletir luz.",
+        "Uma fonte pode ser tratada como pontual quando suas dimensões são desprezíveis em comparação às distâncias do problema; fontes extensas podem produzir penumbra."
+      ],
+      "worked": [
+        "Uma lâmpada extensa atrás de um objeto opaco cria regiões que não recebem luz direta de nenhuma parte da fonte e regiões que recebem luz de apenas parte dela."
+      ],
+      "warnings": [
+        "A Lua não produz a luz visível predominante que observamos: reflete luz solar."
+      ],
+      "check": [
+        "Uma fonte extensa pode gerar umbra e penumbra."
+      ]
+    },
+    "Meios transparentes": {
+      "theory": [
+        "Um meio transparente transmite luz preservando suficientemente a informação espacial para permitir observar objetos através dele. Um meio translúcido transmite com espalhamento significativo; um opaco impede a transmissão apreciável na faixa considerada.",
+        "A classificação depende do comprimento de onda, da espessura e do estado do material. Transmissão, reflexão e absorção podem ocorrer simultaneamente."
+      ],
+      "worked": [
+        "Vidro limpo permite observar detalhes de um objeto; vidro fosco deixa passar luz, mas espalha os raios, dificultando a identificação de detalhes."
+      ],
+      "warnings": [
+        "Transparência à luz visível não implica transparência a toda radiação eletromagnética."
+      ],
+      "check": [
+        "Papel vegetal é tipicamente translúcido à luz visível."
+      ]
+    },
+    "Reflexão da luz": {
+      "theory": [
+        "A lei da reflexão relaciona os raios à normal local: θr=θi. Em reflexão especular, a organização dos raios permite formar imagens nítidas.",
+        "A reversibilidade dos raios em meios ópticos usuais permite reconstruir a trajetória invertendo o sentido de propagação."
+      ],
+      "worked": [
+        "Se um espelho plano gira 10° em torno de um eixo perpendicular ao plano de incidência, mantendo fixo o raio incidente, o raio refletido gira 20°."
+      ],
+      "warnings": [
+        "Não confunda rotação do espelho com rotação do raio refletido."
+      ],
+      "check": [
+        "Para incidência de 40° em relação à normal, reflexão também vale 40°."
+      ]
+    },
+    "Espelho plano": {
+      "theory": [
+        "A imagem de um objeto em espelho plano é virtual, direita, de mesmo tamanho e simétrica em relação ao plano do espelho.",
+        "Os prolongamentos dos raios refletidos encontram-se atrás do espelho à mesma distância perpendicular do objeto."
+      ],
+      "worked": [
+        "Uma pessoa está a 2 m de um espelho. Sua imagem aparece 2 m atrás dele, de modo que a distância pessoa–imagem é 4 m."
+      ],
+      "warnings": [
+        "Uma imagem virtual não pode ser projetada diretamente em uma tela na posição aparente."
+      ],
+      "check": [
+        "Se o objeto se aproxima 0,5 m do espelho, a distância objeto–imagem diminui 1 m."
+      ]
+    },
+    "Espelhos côncavos": {
+      "theory": [
+        "Um espelho esférico côncavo converge raios paraxiais paralelos ao eixo principal. Seu foco tem distância aproximada f=R/2, sendo R o raio de curvatura.",
+        "Para objetos reais além do foco, a imagem é real e invertida; entre o foco e o vértice, é virtual, direita e ampliada."
+      ],
+      "worked": [
+        "Com f=20 cm e p=60 cm, 1/q=1/20−1/60=1/30; q=30 cm e m=−0,5."
+      ],
+      "warnings": [
+        "Não suponha que toda imagem de espelho côncavo seja ampliada."
+      ],
+      "check": [
+        "Objeto no centro de curvatura gera imagem real de mesmo tamanho no modelo paraxial."
+      ]
+    },
+    "Espelhos convexos": {
+      "theory": [
+        "O espelho convexo diverge raios incidentes paralelos; o foco é virtual. Para objetos reais, produz imagens virtuais, direitas e reduzidas no modelo paraxial.",
+        "Em convenção gaussiana usual, f é negativo e a imagem virtual possui q negativo. O campo visual amplo favorece aplicações de observação."
+      ],
+      "worked": [
+        "Com f=−20 cm e p=60 cm, 1/q=−1/20−1/60=−1/15; q=−15 cm, m=0,25."
+      ],
+      "warnings": [
+        "O campo visual ampliado não significa imagem ampliada."
+      ],
+      "check": [
+        "Um objeto real observado em espelho convexo ideal apresenta imagem reduzida."
+      ]
+    },
+    "Índice de refração": {
+      "theory": [
+        "O índice absoluto de refração é n=c/v, em que v é a velocidade de fase da luz no meio. Em meios transparentes comuns na faixa visível, n normalmente é maior que 1.",
+        "O índice pode variar com o comprimento de onda, fenômeno associado à dispersão. A frequência permanece constante na passagem por uma interface estacionária."
+      ],
+      "worked": [
+        "Se a velocidade da luz em um líquido é 2,25×10⁸ m/s, n=3×10⁸/(2,25×10⁸)≈1,33."
+      ],
+      "warnings": [
+        "Índice de refração é adimensional; não o expresse em m/s."
+      ],
+      "check": [
+        "Quanto maior n, menor a velocidade de fase para a frequência considerada."
+      ]
+    },
+    "Lentes convergentes": {
+      "theory": [
+        "Uma lente convergente em condições usuais possui f positivo e reúne raios paraxiais paralelos no foco imagem. A vergência é D=1/f, com f em metros.",
+        "Para objeto real além do foco, forma imagem real invertida. Dentro da distância focal, forma imagem virtual direita e ampliada."
+      ],
+      "worked": [
+        "Uma lente de f=0,25 m tem vergência +4 dioptrias. Para p=0,50 m, q=0,50 m e m=−1."
+      ],
+      "warnings": [
+        "Uma lente convergente não gera sempre uma imagem real."
+      ],
+      "check": [
+        "Na aproximação de lente delgada, objeto no foco produz raios emergentes paralelos."
+      ]
+    },
+    "Lentes divergentes": {
+      "theory": [
+        "Uma lente divergente em condições usuais possui distância focal negativa; raios incidentes paralelos emergem como se partissem de um foco virtual.",
+        "Para objetos reais, a imagem é virtual, direita e reduzida no modelo de lente delgada. Sua vergência é negativa."
+      ],
+      "worked": [
+        "Com f=−10 cm e p=30 cm, 1/q=−1/10−1/30=−2/15; q=−7,5 cm e m=0,25."
+      ],
+      "warnings": [
+        "Não confunda imagem virtual com ausência de imagem visível."
+      ],
+      "check": [
+        "Uma lente de f=−0,50 m tem vergência −2 dioptrias."
+      ]
+    },
+    "Formação de imagens": {
+      "theory": [
+        "Uma imagem real é formada pela convergência efetiva dos raios; uma imagem virtual é localizada pela interseção de seus prolongamentos.",
+        "Em diagramas paraxiais, use pelo menos dois raios notáveis. A equação 1/f=1/p+1/q e o aumento m=−q/p complementam a construção gráfica."
+      ],
+      "worked": [
+        "Para lente convergente com f=12 cm e objeto a 18 cm, 1/q=1/12−1/18=1/36. Logo q=36 cm e m=−2: imagem real, invertida, duas vezes maior."
+      ],
+      "warnings": [
+        "O sinal do aumento informa orientação; o módulo informa a razão entre tamanhos."
+      ],
+      "check": [
+        "m=−3 indica imagem invertida com triplo da altura do objeto."
+      ]
+    },
+    "Dispersão da luz": {
+      "theory": [
+        "Dispersão ocorre porque o índice de refração depende da frequência ou do comprimento de onda. Em vidro comum na faixa visível, o violeta geralmente apresenta índice maior que o vermelho.",
+        "Em um prisma, diferentes componentes da luz branca sofrem desvios distintos, podendo formar um espectro. A frequência de cada componente não é alterada pela interface estacionária."
+      ],
+      "worked": [
+        "Um prisma de vidro separa luz branca em várias cores: a componente violeta costuma sofrer maior desvio que a vermelha, sob a mesma geometria."
+      ],
+      "warnings": [
+        "O prisma não cria novas frequências na dispersão óptica usual."
+      ],
+      "check": [
+        "Um feixe monocromático sofre refração, mas não se separa em um espectro de cores por dispersão."
+      ]
+    },
+    "Cores e reflexão": {
+      "theory": [
+        "A cor percebida depende do espectro incidente, da resposta espectral do objeto e da sensibilidade visual. Um objeto pigmentado pode refletir algumas faixas e absorver outras.",
+        "Mistura aditiva combina luzes; mistura subtrativa envolve absorção seletiva por pigmentos ou filtros. Branco e preto dependem da iluminação e das propriedades ópticas."
+      ],
+      "worked": [
+        "Um objeto ideal que reflete apenas luz vermelha, iluminado somente por luz azul, aparece escuro porque praticamente não devolve luz visível ao observador."
+      ],
+      "warnings": [
+        "Não atribua uma cor fixa a um objeto independentemente da iluminação."
+      ],
+      "check": [
+        "Luzes vermelha e verde adequadamente combinadas podem produzir sensação de amarelo."
+      ]
+    },
+    "Olho humano": {
+      "theory": [
+        "Córnea e cristalino contribuem para focalizar a luz na retina; a acomodação altera a potência óptica do cristalino para diferentes distâncias.",
+        "Na miopia, raios de objetos distantes tendem a focalizar antes da retina sem correção; lentes divergentes podem corrigir. Na hipermetropia, lentes convergentes podem compensar potência insuficiente."
+      ],
+      "worked": [
+        "Uma lente corretiva de −2 dioptrias possui distância focal de −0,50 m. O sinal negativo indica lente divergente."
+      ],
+      "warnings": [
+        "A escolha clínica de lentes depende de exame; não use um exemplo de física como prescrição."
+      ],
+      "check": [
+        "Na acomodação para objetos próximos, o olho aumenta sua potência óptica."
+      ]
+    },
+    "Instrumentos ópticos": {
+      "theory": [
+        "Lupas, microscópios, telescópios e câmeras utilizam elementos ópticos para controlar a formação de imagens. A lupa usa uma lente convergente com objeto dentro do foco para produzir imagem virtual ampliada.",
+        "O microscópio composto utiliza uma objetiva e uma ocular; telescópios afocais idealizados ampliam o ângulo aparente de objetos distantes. Câmeras focalizam imagens reais no sensor."
+      ],
+      "worked": [
+        "Em um telescópio refrator afocal ideal com objetiva de 100 cm e ocular de 5 cm, o módulo do aumento angular é 100/5=20."
+      ],
+      "warnings": [
+        "Aumento angular não é o mesmo que resolução; difração e qualidade óptica limitam detalhes."
+      ],
+      "check": [
+        "Uma câmera convencional precisa de imagem real sobre o sensor."
+      ]
+    }
   }
 };
 function norm(s:string){return s.toLocaleLowerCase("pt-BR").normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim();}
