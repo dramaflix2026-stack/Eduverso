@@ -1,0 +1,26 @@
+[
+  {
+    "id": 184,
+    "source": "https://commons.wikimedia.org/wiki/File:Female_vulva.svg",
+    "asset": "https://upload.wikimedia.org/wikipedia/commons/8/82/Female_vulva.svg",
+    "author": "T. Kebert (Nefronus)",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "note": "Desenho anatômico esquemático, não fotografia."
+  },
+  {
+    "id": 198,
+    "source": "https://commons.wikimedia.org/wiki/File:Testicle_Unlabeled.jpg",
+    "asset": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Testicle_Unlabeled.jpg",
+    "author": "Andrewmeyerson, a partir de KDS444",
+    "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "note": "Corte anatômico sem legendas."
+  },
+  {
+    "id": 259,
+    "source": "https://commons.wikimedia.org/wiki/File:Diagram_of_the_visual_pathway.png",
+    "asset": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Diagram_of_the_visual_pathway.png",
+    "author": "Firoz, M. et al., Bioengineering 2026, 13, 509",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "note": "Diagrama científico com legendas; alternativa temporária, não acabamento 3D."
+  }
+]
