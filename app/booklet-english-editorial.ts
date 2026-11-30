@@ -2399,6 +2399,54 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
       "check": [
         "Traduza She eventually found a job: Por fim, ela encontrou um emprego."
       ]
+    },
+    "Family relationships and possessives": {
+      "theory": [
+        "Possessivos e a construção com apóstrofo indicam relações familiares.",
+        "Termos de parentesco permitem descrever vínculos sem pressupor uma composição familiar única. A construção com apóstrofo seguido de s associa um referente a outro: my brother's daughter significa a filha do meu irmão. Quando o substantivo plural regular termina em s, o apóstrofo pode aparecer depois dele, como my parents' house. Pronomes e determinantes possessivos evitam repetir o nome do possuidor. Her son identifica o filho da pessoa referida por her, enquanto their son pode indicar relação com mais de uma pessoa ou com um referente singular expresso por they."
+      ],
+      "worked": [
+        "My aunt's son is my cousin.",
+        "Considere uma família fictícia. Leo has a sister named Maya. Maya has a daughter named Nina. Leo is Nina's uncle, and Nina is Leo's niece. O texto permite identificar a relação entre Leo e Nina sem fornecer outras informações familiares. Compare Maya's daughter com her daughter: a segunda construção exige que o referente de her esteja claro. Em The twins' grandmother lives nearby, o apóstrofo após twins marca uma relação com os dois irmãos. Desenhe uma árvore familiar inventada e escreva cinco frases com relações diferentes. Em seguida, substitua dois grupos possessivos por my, her ou their, mantendo a referência correta. Confira se a frase informa quem está relacionado a quem."
+      ],
+      "warnings": [
+        "Parents significa pais, não parentes em geral. Relatives corresponde à categoria mais ampla."
+      ],
+      "check": [
+        "Explique a diferença entre my sister's children e my sisters' children."
+      ]
+    },
+    "Calendar dates and appointments": {
+      "theory": [
+        "Datas e compromissos exigem distinguir dia, mês e horário.",
+        "Os meses e dias da semana recebem iniciais maiúsculas em inglês. Para indicar mês sem dia específico, utiliza-se frequentemente in; para datas e dias, on; para horários, at. Ordinais como first, second e twenty-third aparecem na leitura de datas, embora a escrita possa utilizar números cardinais. A ordem de dia e mês varia entre convenções regionais, tornando ambíguas algumas datas exclusivamente numéricas. Expressões como appointment, deadline e schedule descrevem tipos diferentes de organização temporal. A confirmação deve incluir as informações necessárias para evitar desencontros."
+      ],
+      "worked": [
+        "Our appointment is on 12 June at ten.",
+        "Leia o aviso fictício: The interview is on 12 June at 10 a.m. Please arrive fifteen minutes early. O compromisso ocorre em 12 de junho às dez da manhã, e a chegada solicitada é às 9h45. Compare The course starts in June, que não informa o dia, com The course starts on 12 June, que fornece uma data específica. Uma anotação 06/12 pode receber interpretações diferentes conforme a convenção de escrita. Pergunte Could you confirm the date using the month name? Pratique redigir três lembretes fictícios, um mensal, um diário e um com horário preciso. Identifique quais informações permitem determinar uma data e quais ainda dependem do contexto."
+      ],
+      "warnings": [
+        "Não use in Monday nem on ten o'clock nas construções temporais usuais apresentadas."
+      ],
+      "check": [
+        "Escreva em inglês um compromisso fictício para 18 de setembro às 14h30 e uma solicitação de confirmação."
+      ]
+    },
+    "Food packaging and portions": {
+      "theory": [
+        "Unidades e recipientes permitem quantificar alimentos e bebidas.",
+        "Alimentos tratados como incontáveis podem ser quantificados com unidades, medidas ou recipientes. A slice of bread designa uma fatia de pão; a carton of milk, uma embalagem de leite; a jar of jam, um pote de geleia. O substantivo que representa a unidade recebe a marca de plural quando necessário: two slices, three cartons e four jars. Algumas palavras podem ser usadas de modo contável em situações específicas, como two coffees para duas porções de café. A escolha depende da forma como o produto é apresentado e não apenas de sua tradução."
+      ],
+      "worked": [
+        "A carton of milk and two slices of bread.",
+        "Imagine uma lista de compras: two bottles of water, a packet of biscuits, three apples and half a kilo of rice. A primeira expressão conta recipientes; a segunda identifica um pacote; a terceira conta frutas individuais; a última expressa massa. Se uma garrafa contém 500 ml, duas garrafas representam um litro de água, mas a quantidade de recipientes continua sendo dois. Em How much rice do we need?, a pergunta solicita uma quantidade da substância. Em How many packets do we need?, pergunta o número de embalagens. Pratique organizar uma lista fictícia para preparar uma refeição e indique as unidades correspondentes. Compare a quantidade comprada e a quantidade utilizada."
+      ],
+      "warnings": [
+        "Não acrescente s indiscriminadamente a substantivos incontáveis. Identifique a unidade que deve ser contada."
+      ],
+      "check": [
+        "Formule perguntas distintas sobre a quantidade de leite e o número de embalagens."
+      ]
     }
   },
   "Conversação": {
@@ -2689,6 +2737,38 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
       "check": [
         "Peça repetição de um horário e confirme sua interpretação."
       ]
+    },
+    "Negotiating and rescheduling plans": {
+      "theory": [
+        "Uma contraproposta permite ajustar compromissos sem confundir sugestão e confirmação.",
+        "Negociar um compromisso envolve apresentar disponibilidade, identificar conflitos e propor alternativas. Could we reschedule? solicita remarcação; How about Thursday instead? sugere outra data. That works for me aceita a proposta, enquanto I'll check and let you know deixa a confirmação pendente. A expressão make it pode indicar conseguir comparecer. Para evitar ambiguidades, repita data, horário e local depois que os participantes concordarem. Uma proposta de alteração não significa que o compromisso anterior já tenha sido cancelado. O registro escolhido deve adequar-se à relação entre os interlocutores."
+      ],
+      "worked": [
+        "Could we move our meeting to Friday?",
+        "Leia: Are we still meeting at two? — I'm afraid I can't make it at two. Could we meet at four instead? — I have another appointment then. How about tomorrow morning? — Nine works for me. Let's meet at the library. O horário inicial não atende ao primeiro interlocutor; quatro também não serve ao segundo. Ambos concordam em se encontrar às nove da manhã seguinte na biblioteca. Observe que then retoma o horário proposto de quatro horas. Em uma atividade, crie agendas fictícias de duas pessoas e negocie um intervalo comum, formulando uma recusa cortês e duas alternativas. Finalize repetindo os dados aceitos. Não registre horários que tenham sido apenas sugeridos."
+      ],
+      "warnings": [
+        "Maybe e I'll let you know não representam uma confirmação definitiva."
+      ],
+      "check": [
+        "Transforme uma proposta de reunião incompatível em uma contraproposta e uma confirmação completa."
+      ]
+    },
+    "Comparing daily habits and frequency": {
+      "theory": [
+        "Advérbios e expressões de frequência ajudam a comparar rotinas.",
+        "How often solicita informação sobre frequência, enquanto what time pergunta por um horário. Always, usually, often, sometimes e never descrevem recorrência com diferentes graus, sem representar necessariamente percentuais fixos. Expressões como twice a week e every other day fornecem intervalos mais específicos. Advérbios de frequência normalmente aparecem antes de verbos lexicais, mas depois de be. Na comparação de hábitos, observe a concordância de terceira pessoa e os auxiliares empregados nas perguntas. Rotinas também podem sofrer alterações temporárias, expressas por outras construções verbais."
+      ],
+      "worked": [
+        "I study twice a week, but she studies every day.",
+        "Leia: How often do you exercise? — Three times a week. My brother usually exercises every morning, but this week he's resting. O primeiro interlocutor informa três sessões semanais; o irmão apresenta hábito diário e uma mudança temporária. Não se pode determinar a duração das sessões a partir dessas informações. Compare She is usually at home at six com She usually studies at six: usually ocupa posições diferentes em relação a be e ao verbo lexical. Pratique entrevistar dois personagens fictícios sobre estudo, leitura e transporte. Registre frequência e horário em colunas separadas e apresente as diferenças usando both, but e whereas. Revise os verbos na terceira pessoa e confirme se a comparação utiliza informações efetivamente fornecidas."
+      ],
+      "warnings": [
+        "Não confunda frequência com duração. Twice a week não informa quantos minutos dura cada atividade."
+      ],
+      "check": [
+        "Formule duas perguntas sobre hábitos e explique a diferença entre how often e how long."
+      ]
     }
   },
   "Gramática": {
@@ -2978,6 +3058,38 @@ export const englishEditorial: Record<string, Record<string, DeepChapter>> = {
       ],
       "check": [
         "Transforme They can help em pergunta e negativa: Can they help? They can't help."
+      ]
+    },
+    "Object pronouns": {
+      "theory": [
+        "Pronomes objetos substituem grupos nominais que recebem a ação ou complementam preposições.",
+        "Os pronomes objetos do inglês são me, you, him, her, it, us e them. Eles podem funcionar como complemento de verbos ou preposições: She called me e This is for them. Diferem dos pronomes sujeitos, como I, he e we, que ocupam a função de sujeito. Algumas formas são iguais nas duas categorias, como you e it, de modo que a função depende da construção. A posição também varia em estruturas com verbos frasais separáveis, nas quais o pronome frequentemente aparece entre verbo e partícula."
+      ],
+      "worked": [
+        "The teacher helped us. We thanked her.",
+        "Leia: Maya bought two books. She gave them to Leo, and he thanked her. She retoma Maya como sujeito; them retoma os livros como objeto; he retoma Leo; her retoma Maya como objeto do verbo thanked. Compare Maya called Leo e Maya called him: a substituição preserva a relação entre agente e destinatário da ação. Em The teacher spoke to us, us aparece depois da preposição to. Transforme I know Anna, They invited Peter and me e We found the keys em I know her, They invited us e We found them. Depois identifique o referente de cada pronome. Em Turn the light off, a substituição adequada é Turn it off, e não Turn off it. O exercício conecta referência, função sintática e ordem de palavras."
+      ],
+      "warnings": [
+        "Não use I como objeto direto em construções como She called me. Identifique o papel do pronome."
+      ],
+      "check": [
+        "Reescreva The students thanked the teacher utilizando pronomes sujeitos e objetos adequados."
+      ]
+    },
+    "Present continuous: questions and negatives": {
+      "theory": [
+        "Perguntas e negativas do presente contínuo utilizam o auxiliar be e a forma em ing.",
+        "O presente contínuo combina am, is ou are com a forma em ing do verbo lexical. A negação coloca not após o auxiliar, produzindo formas como is not e aren't. Perguntas polares invertem a posição do auxiliar e do sujeito: Are they working? Palavras interrogativas podem preceder essa estrutura: What are they doing? A forma verbal em ing permanece nas perguntas e negativas. Respostas breves utilizam o auxiliar correspondente. A interpretação temporal depende do contexto, pois a construção pode representar ação em curso, situação temporária ou compromisso combinado."
+      ],
+      "worked": [
+        "Are they studying? No, they aren't studying.",
+        "Considere a frase The students are preparing a presentation. A pergunta Are the students preparing a presentation? solicita confirmação, enquanto What are the students preparing? pergunta pelo objeto da ação. A negativa The students aren't preparing a presentation exclui essa atividade, mas não informa o que estão fazendo. Em Is Maya working today? — No, she isn't. She's attending a course, a resposta distingue duas atividades no contexto. Pratique transformar I am reading, Leo is writing e They are waiting em perguntas e negativas. Confira am, is e are conforme o sujeito. Compare Does Leo write every day? com Is Leo writing now?: a primeira pergunta sobre hábito e a segunda sobre atividade em andamento. Escolha a estrutura conforme a informação pretendida."
+      ],
+      "warnings": [
+        "Não use do ou does para formar perguntas comuns com o auxiliar be do presente contínuo."
+      ],
+      "check": [
+        "Escreva uma pergunta sobre atividade atual, uma resposta negativa breve e uma frase esclarecendo o que a pessoa está fazendo."
       ]
     }
   }
