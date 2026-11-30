@@ -341,7 +341,7 @@ export const mathDepthSupplement: Record<string, Record<string, Pick<DeepChapter
       ]
     }
   },
-"Álgebra": {
+  "Álgebra": {
     "Expressões algébricas": {
       "theory": [
         "Uma expressão pode modelar custo, comprimento ou quantidade sem especificar um único valor. Ao escrever C=12n+8, o coeficiente 12 representa um custo por unidade e o termo 8 representa uma parcela fixa. A letra n precisa respeitar o contexto: para uma contagem de produtos, somente inteiros não negativos fazem sentido. Expressões equivalentes não precisam ter a mesma aparência; a distributividade permite transformar a escrita mantendo o valor para cada entrada admissível."
@@ -649,7 +649,7 @@ export const mathDepthSupplement: Record<string, Record<string, Pick<DeepChapter
       ]
     }
   },
-"Geometria": {
+  "Geometria": {
     "Escala geométrica": {
       "theory": [
         "Escala linear é a razão entre uma distância representada e a distância correspondente no objeto real, expressas na mesma unidade. Uma escala 1:50 significa que cada unidade desenhada representa cinquenta unidades reais. Se duas figuras são semelhantes, multiplicar os comprimentos por k multiplica as áreas por k². A mesma regra espacial produz um fator k³ para volumes de sólidos semelhantes. Não se deve aplicar o fator linear diretamente à área ou ao volume."
@@ -818,6 +818,80 @@ export const mathDepthSupplement: Record<string, Record<string, Pick<DeepChapter
       ],
       "worked": [
         "Duas empresas cobram por impressão: A(x)=20+0,5x e B(x)=8+0,8x, para x inteiro não negativo. Igualando, obtemos 12=0,3x, portanto x=40. Ambas cobram R$ 40 nesse ponto. Para 20 impressões, A custa R$ 30 e B custa R$ 24; para 100, A custa R$ 70 e B custa R$ 88. O ponto de interseção permite dividir o domínio em faixas de escolha, respeitando a contagem inteira de impressões."
+      ]
+    }
+  },
+  "Conjuntos numéricos": {
+    "União e interseção em problemas de contagem": {
+      "theory": [
+        "Em uma pesquisa com respostas múltiplas, os participantes de cada categoria formam conjuntos que podem se sobrepor. A união reúne quem pertence a pelo menos uma categoria; a interseção reúne quem pertence simultaneamente às duas. Somar as quantidades de participantes dos dois conjuntos conta duas vezes aqueles que responderam positivamente às duas alternativas. Para conjuntos finitos, a identidade n(A∪B)=n(A)+n(B)−n(A∩B) corrige essa dupla contagem. O resultado nunca pode ser menor do que o tamanho do maior conjunto nem maior do que a soma das duas quantidades. Se o universo estiver delimitado, o complemento da união corresponde a quem não pertence a nenhuma categoria."
+      ],
+      "worked": [
+        "Uma escola consultou 40 estudantes. Dezoito estudam inglês, doze estudam espanhol e cinco estudam ambos. Separe o diagrama em três regiões disjuntas: somente inglês, 18−5=13; somente espanhol, 12−5=7; ambos, 5. Somando as três regiões, obtemos 25 estudantes. Restam 15 que não estudam nenhum desses idiomas. A soma direta 18+12=30 não representa pessoas distintas. Em outra turma, 16 preferem futebol, 10 vôlei e quatro praticam ambos. A união contém 16+10−4=22 participantes. A operação não pressupõe independência estatística, apenas a correta identificação da sobreposição. Se a pergunta solicitasse exatamente uma preferência, deveríamos excluir os quatro integrantes da interseção e obter 18."
+      ]
+    }
+  },
+  "Produtos notáveis e fatoração": {
+    "Quadrado da diferença com coeficientes": {
+      "theory": [
+        "Para desenvolver o quadrado de uma diferença, interprete a potência como o produto de dois fatores iguais. A distributividade produz quatro parcelas: a², −ab, −ab e b². Reunindo as parcelas semelhantes, obtemos a²−2ab+b². Quando a e b são expressões algébricas, todo o primeiro termo e todo o segundo termo devem ser elevados ao quadrado; os coeficientes numéricos não ficam fora da potência. O termo intermediário contém o produto dos dois termos originais multiplicado por −2. Essa identidade vale para quaisquer números reais. Ela é particularmente útil para calcular áreas, desenvolver polinômios e reconhecer trinômios quadrados perfeitos."
+      ],
+      "worked": [
+        "Considere (2x−3)². O quadrado de 2x é 4x²; o dobro do produto de 2x por 3 é 12x; o quadrado de 3 é 9. Portanto, o resultado é 4x²−12x+9. Para conferir, substitua x=2: a expressão original vale (4−3)²=1 e a desenvolvida vale 16−24+9=1. Se x=0, ambas retornam 9. No caso (x−2)², temos x²−4x+4. Um erro frequente é escrever x²−4, expressão que corresponde à diferença de quadrados, não ao quadrado da diferença. Também é incorreto calcular (2x)² como 2x². A conferência por multiplicação distributiva permite demonstrar a identidade para todas as entradas, enquanto a substituição numérica apenas verifica exemplos específicos."
+      ]
+    },
+    "Diferença de quadrados de monômios": {
+      "theory": [
+        "A fatoração por diferença de quadrados transforma uma subtração entre dois quadrados em um produto de fatores conjugados. Antes de aplicar a identidade A²−B²=(A−B)(A+B), identifique expressões A e B cujos quadrados reproduzam integralmente os termos originais. Em um monômio, um coeficiente positivo que seja quadrado perfeito pode ter sua raiz extraída exatamente; expoentes pares permitem dividir os expoentes por dois para obter o monômio correspondente. O reconhecimento não depende de as expressões serem apenas números: pode envolver variáveis e expressões mais complexas. O sinal entre os quadrados deve ser de subtração; a soma não admite a mesma identidade."
+      ],
+      "worked": [
+        "Em 9x²−16, reconheça 9x²=(3x)² e 16=4². Logo a forma fatorada é (3x−4)(3x+4). Expandindo, obtemos 9x²+12x−12x−16=9x²−16, confirmando a igualdade. Em 25a⁴−49b², os termos correspondem a (5a²)² e (7b)²; a fatoração é (5a²−7b)(5a²+7b). Se 9x²−16=0, a propriedade do produto nulo fornece as raízes 4/3 e −4/3. Quando existir fator comum, retire-o primeiro: 12x²−75=3(4x²−25)=3(2x−5)(2x+5). Observe que nenhum fator foi descartado. Isso evita confundir o processo de fatoração com a resolução de uma equação: somente quando a expressão está igualada a zero podemos aplicar diretamente a propriedade do produto nulo."
+      ]
+    },
+    "Fator comum numérico e literal": {
+      "theory": [
+        "Colocar um fator comum em evidência é aplicar a distributividade no sentido inverso. Para monômios com coeficientes inteiros, o máximo divisor comum dos valores absolutos dos coeficientes fornece o maior fator numérico positivo compartilhado. Para cada variável presente em todos os termos, escolha o menor expoente observado. O produto desses fatores divide todos os monômios da expressão. Depois, divida cada termo pelo fator escolhido para determinar os termos internos dos parênteses. Uma variável ausente de algum termo não pode integrar o fator comum. Também é possível extrair fatores menores, mas a fatoração pelo maior fator costuma facilitar etapas posteriores."
+      ],
+      "worked": [
+        "Em 12x³+18x², o máximo divisor comum de 12 e 18 é 6, e a menor potência de x é x². Portanto, 12x³+18x²=6x²(2x+3). A divisão de cada parcela por 6x² fornece respectivamente 2x e 3; a expansão confirma o resultado. Para 8x+12, o fator numérico comum é 4, e não há fator literal comum porque o segundo termo não contém x. Logo a expressão é 4(2x+3). Em −15a²b+10ab², podemos extrair 5ab, obtendo 5ab(−3a+2b). Se a expressão formar uma equação igual a zero, cada fator pode fornecer soluções. Dividir diretamente por ab poderia eliminar casos em que a ou b seja zero; a forma fatorada preserva esses casos."
+      ]
+    }
+  },
+  "Função afim": {
+    "Sinal da inclinação e comportamento da reta": {
+      "theory": [
+        "Uma função afim f(x)=ax+b possui taxa de variação constante igual a a. Para duas entradas x₁<x₂, a diferença entre as saídas é f(x₂)−f(x₁)=a(x₂−x₁). Como a diferença entre as entradas é positiva, o sinal da diferença entre as saídas coincide com o sinal de a. Assim, quando a>0, a função é estritamente crescente; quando a<0, é estritamente decrescente; quando a=0, é constante. O coeficiente b desloca verticalmente a reta sem alterar sua inclinação. O comportamento de crescimento não depende de a saída ser positiva ou negativa, e a inclinação geométrica aparente depende da escala dos eixos."
+      ],
+      "worked": [
+        "Para f(x)=4x−1, as saídas em x=−1, 0, 1 são −5, −1 e 3. Embora os dois primeiros valores sejam negativos, a função é crescente porque aumenta quatro unidades a cada avanço unitário da entrada. Em g(x)=−3x+7, as saídas em 0, 1, 2 são 7, 4 e 1; a função decresce mesmo com todas as saídas observadas positivas. A função h(x)=−8 permanece constante. Uma tarifa que diminui R$ 2 por unidade de desconto pode ser representada por P(d)=50−2d para valores admissíveis de d. O coeficiente −2 significa reais por unidade de desconto, não uma porcentagem. A análise do sinal fornece o sentido da variação, enquanto o módulo do coeficiente informa sua intensidade."
+      ]
+    }
+  },
+  "Função quadrática": {
+    "Vértice e otimização em domínio restrito": {
+      "theory": [
+        "O vértice de f(x)=ax²+bx+c ocorre em xᵥ=−b/(2a). A ordenada correspondente é f(xᵥ). Para a>0, esse ponto é mínimo global no domínio real; para a<0, é máximo global. Entretanto, problemas de área, tempo ou produção frequentemente impõem um intervalo de entradas admissíveis. Nesse caso, o extremo global da parábola pode não ser viável. Em um intervalo fechado, avalie os dois extremos e também o vértice, caso ele pertença ao intervalo. Compare as saídas para identificar a maior e a menor. Se as entradas forem inteiras, examine os inteiros admissíveis mais próximos do vértice, além das extremidades quando necessário."
+      ],
+      "worked": [
+        "Considere A(x)=12x−x² com x entre zero e quatro. A parábola possui concavidade para baixo e vértice em x=6, onde a função irrestrita assume 36. Mas seis está fora do domínio estabelecido. As extremidades fornecem A(0)=0 e A(4)=32; como a função cresce até seis, o máximo admissível é 32. Em f(x)=x²−6x+2, a abscissa do vértice é 6/2=3 e a ordenada é −7. Se restringirmos x ao intervalo [4,7], o mínimo será f(4)=−6, não −7. O exemplo mostra por que obter a fórmula do vértice é apenas parte da solução. Antes de comunicar uma resposta, confira se ela satisfaz as restrições originais e informe a unidade adequada."
+      ]
+    },
+    "Raízes por fatoração com coeficiente não unitário": {
+      "theory": [
+        "Uma equação quadrática com coeficiente principal diferente de um pode ser resolvida por fatoração quando encontramos dois fatores lineares compatíveis com seus coeficientes. Ao expandir (px+q)(rx+s), obtemos prx²+(ps+qr)x+qs. Assim, o produto dos coeficientes de x deve reproduzir a, o produto das constantes deve reproduzir c e a soma dos produtos cruzados deve reproduzir b. Se os fatores forem encontrados, igualamos cada um a zero pela propriedade do produto nulo. A fatoração pode exigir tentativas organizadas, especialmente quando os coeficientes não são primos. Quando não há fatores simples reconhecíveis, a fórmula quadrática oferece um método geral para determinar as raízes reais, caso existam."
+      ],
+      "worked": [
+        "Para 3x²−7x+2=0, procure coeficientes 3 e 1 e constantes cujo produto seja 2. Escolhendo −1 e −2, temos (3x−1)(x−2). Os produtos cruzados fornecem −6x−x=−7x. Igualando os fatores a zero, encontramos x=1/3 e x=2. Substituindo x=2 na equação original, obtemos 12−14+2=0. Outro exemplo é 2x²−7x+3=(2x−1)(x−3), com raízes 1/2 e 3. Não descarte o coeficiente do fator linear: em 3x−1=0, a solução é 1/3, não 1. Para verificar a fatoração antes de resolver, reconstrua a expressão original pela distributividade. Se a igualdade não estiver igualada a zero, primeiro transfira os termos para um mesmo membro."
+      ]
+    }
+  },
+  "Funções exponenciais e logarítmicas": {
+    "Crescimento percentual por períodos sucessivos": {
+      "theory": [
+        "Quando uma quantidade sofre aumento proporcional ao valor atual a cada período, a variação é multiplicativa. Se a taxa constante é r em forma decimal, o fator de crescimento é 1+r e o modelo discreto é Qₙ=Q₀(1+r)ⁿ. Essa relação pressupõe a mesma taxa em todos os períodos e ausência de outros acréscimos ou retiradas não previstos. O crescimento acumulado é (1+r)ⁿ−1, que não coincide geralmente com n·r. Para taxas positivas, a diferença aparece porque cada incremento seguinte incide também sobre os aumentos anteriores. A unidade temporal da taxa deve coincidir com a unidade usada no expoente."
+      ],
+      "worked": [
+        "Uma população inicial de 200 indivíduos cresce dez por cento por período. Após o primeiro período, obtemos 200·1,10=220. Após o segundo, 220·1,10=242; após o terceiro, 242·1,10=266,2. O aumento acumulado após três períodos é 33,1%, não 30%. Em uma projeção populacional, o valor fracionário indica uma estimativa, não uma contagem física exata. Para comparar duas taxas diferentes, como 20% seguidos de 5%, multiplique os fatores: 1,20·1,05=1,26, o que corresponde a 26%. Se uma quantidade aumenta dez por cento e depois diminui dez por cento, o fator combinado é 1,10·0,90=0,99. A perda de um por cento ocorre porque o segundo percentual incide sobre uma base diferente."
       ]
     }
   }
