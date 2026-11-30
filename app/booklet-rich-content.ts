@@ -1681,6 +1681,108 @@ const functionsEditorial:Record<string,DeepChapter>={
     "check": [
       "O ponto (3,7) pertence a y=2x+1, pois 2×3+1=7."
     ]
+  },
+  "Função constante": {
+    "theory": [
+      "Uma função constante associa a mesma saída c a todas as entradas de seu domínio: f(x)=c. Seu gráfico, quando o domínio é o conjunto dos reais, é uma reta horizontal. Em domínios discretos, o gráfico consiste apenas nos pontos permitidos.",
+      "A imagem de uma função constante com domínio não vazio é o conjunto unitário {c}. Sua taxa de variação entre quaisquer entradas distintas é zero. Se c=0, todas as entradas são raízes; caso contrário, não existe raiz.",
+      "Modelos constantes descrevem valores independentes da variável analisada, como uma tarifa fixa sem cobrança por consumo. A adequação do modelo depende das condições do problema, pois uma grandeza constante em certo intervalo pode variar fora dele."
+    ],
+    "worked": [
+      "Uma assinatura custa R$ 35 por mês independentemente do número de acessos permitidos. A função do custo em relação aos acessos é C(n)=35.",
+      "Para f(x)=−4, temos f(−10)=f(0)=f(20)=−4. A imagem é {−4} e não há raiz."
+    ],
+    "warnings": [
+      "Não confunda saída constante com entrada constante. Uma função constante não é estritamente crescente nem estritamente decrescente."
+    ],
+    "check": [
+      "Determine a imagem de f(x)=8 para x real: {8}."
+    ]
+  },
+  "Função linear": {
+    "theory": [
+      "Na terminologia escolar brasileira, a função linear tem forma f(x)=ax, com a real. Quando a é diferente de zero, representa proporcionalidade direta entre entrada e saída. Seu gráfico no domínio real passa pela origem.",
+      "O coeficiente a representa a taxa de variação constante. Para x diferente de zero, f(x)/x=a. Se a é positivo, a função é estritamente crescente; se negativo, é estritamente decrescente; se zero, coincide com a função nula.",
+      "A propriedade f(kx)=kf(x) permite interpretar mudanças de escala. Em aplicações, as unidades do coeficiente correspondem à unidade da saída dividida pela unidade da entrada, como reais por quilograma."
+    ],
+    "worked": [
+      "Um produto custa R$ 12/kg. C(m)=12m, portanto 2,5 kg custam R$ 30.",
+      "Se f(4)=−12 e f é linear, a=−12/4=−3. Logo f(7)=−21."
+    ],
+    "warnings": [
+      "Uma cobrança inicial não nula impede que o modelo seja linear nesse sentido estrito."
+    ],
+    "check": [
+      "Se f(x)=5x, qual entrada produz 45? x=45/5=9."
+    ]
+  },
+  "Função afim": {
+    "theory": [
+      "A função afim possui expressão f(x)=ax+b, com coeficientes reais. O coeficiente a indica a taxa de variação e b indica a saída em x=0, quando zero pertence ao domínio. Para domínio real, o gráfico é uma reta.",
+      "Dados dois pontos com abscissas distintas, calculamos a pela razão entre diferenças de ordenadas e abscissas. Depois substituímos um dos pontos em y=ax+b para determinar b. Se a=0, a função é constante.",
+      "Modelos afins descrevem situações com valor inicial e acréscimo constante por unidade. A expressão deve ser interpretada dentro do domínio pertinente: uma quantidade vendida pode ser inteira e não negativa, mesmo quando a reta matemática se estende indefinidamente."
+    ],
+    "worked": [
+      "Uma corrida custa R$ 8 fixos mais R$ 2,50/km. C(d)=8+2,5d; para 6 km, C=23 reais.",
+      "A reta passa por (2,7) e (5,16). Temos a=(16−7)/(5−2)=3 e b=7−6=1, logo f(x)=3x+1."
+    ],
+    "warnings": [
+      "Não interprete b como taxa de variação. Verifique se a cobrança realmente cresce de modo constante."
+    ],
+    "check": [
+      "Para f(x)=−2x+9, calcule f(3): −6+9=3."
+    ]
+  },
+  "Coeficiente angular": {
+    "theory": [
+      "O coeficiente angular de uma reta não vertical é m=Δy/Δx, com Δx diferente de zero. Ele expressa a variação vertical por unidade de deslocamento horizontal e é constante ao longo da reta.",
+      "Em y=ax+b, o coeficiente angular é a. Se a é positivo, a reta sobe da esquerda para a direita; se negativo, desce; se zero, é horizontal. Em eixos ortonormais, a inclinação em relação ao sentido positivo de x satisfaz m=tan(θ), para retas não verticais.",
+      "Retas paralelas não verticais possuem coeficientes angulares iguais. Duas retas não verticais perpendiculares possuem produto dos coeficientes igual a −1. Uma reta vertical é perpendicular a uma horizontal, embora seu coeficiente angular não seja definido."
+    ],
+    "worked": [
+      "Entre (−1,2) e (3,10), m=(10−2)/(3−(−1))=8/4=2.",
+      "Uma reta perpendicular a y=4x+1 tem coeficiente −1/4. Se passa pela origem, sua equação é y=−x/4."
+    ],
+    "warnings": [
+      "Mantenha a mesma ordem na subtração das coordenadas. Não atribua coeficiente zero a uma reta vertical."
+    ],
+    "check": [
+      "Calcule a inclinação entre (2,5) e (6,−3): (−3−5)/(6−2)=−2."
+    ]
+  },
+  "Raiz da função afim": {
+    "theory": [
+      "A raiz ou zero de uma função é uma entrada do domínio cuja saída vale zero. Para f(x)=ax+b com a diferente de zero, resolvemos ax+b=0 e obtemos x=−b/a.",
+      "Graficamente, a raiz corresponde à abscissa da interseção com o eixo horizontal. A ordenada dessa interseção é zero. Se a=0 e b diferente de zero, não há raiz; se ambos são zero, todas as entradas são raízes.",
+      "Em modelos econômicos, a raiz pode representar o ponto de equilíbrio de uma função lucro. Em outros contextos, pode indicar o instante em que uma quantidade se anula. A solução algébrica precisa pertencer ao domínio para ter significado aplicado."
+    ],
+    "worked": [
+      "Para f(x)=3x−12, temos 3x=12 e x=4. A substituição confirma f(4)=0.",
+      "Uma empresa tem lucro L(q)=15q−300 reais. O equilíbrio ocorre em q=20 unidades; abaixo disso, o modelo prevê prejuízo."
+    ],
+    "warnings": [
+      "Não confunda a raiz com b. Não divida por a quando a=0."
+    ],
+    "check": [
+      "Determine a raiz de f(x)=−5x+20: x=4."
+    ]
+  },
+  "Crescimento e decrescimento": {
+    "theory": [
+      "Uma função é estritamente crescente em um intervalo quando x₁<x₂ implica f(x₁)<f(x₂). É estritamente decrescente quando x₁<x₂ implica f(x₁)>f(x₂). As definições não estritas admitem igualdade entre saídas.",
+      "Para f(x)=ax+b, a diferença f(x₂)−f(x₁)=a(x₂−x₁) determina a monotonicidade. Como x₂−x₁ é positivo, o sinal de a determina o sinal da diferença: positivo indica crescimento estrito e negativo indica decrescimento estrito.",
+      "Funções não afins podem apresentar diferentes comportamentos em intervalos distintos. Uma parábola com concavidade para cima decresce até seu vértice e cresce depois dele. O sinal da saída não determina se a função cresce ou decresce."
+    ],
+    "worked": [
+      "Para f(x)=−3x+8, aumentar x de 1 para 4 reduz a saída de 5 para −4, uma variação de −9.",
+      "A função g(x)=x² decresce em (−∞,0] e cresce em [0,+∞). Assim, g não é estritamente crescente em todo o domínio real."
+    ],
+    "warnings": [
+      "Uma função pode ser crescente mesmo com valores negativos. Uma função constante não é estritamente monótona."
+    ],
+    "check": [
+      "Classifique f(x)=7−2x: estritamente decrescente, pois a=−2."
+    ]
   }
 };
 function norm(s:string){return s.toLocaleLowerCase("pt-BR").normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim();}
