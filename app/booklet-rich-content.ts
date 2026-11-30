@@ -2606,6 +2606,176 @@ const highSchoolEditorial:Record<string,Record<string,DeepChapter>>={
       "check": [
         "Converta 0,1666...: 10x−x=1,5, logo x=1/6."
       ]
+    },
+    "Intervalos reais": {
+      "theory": [
+        "Intervalos representam subconjuntos contínuos da reta real.",
+        "Colchetes fechados incluem extremos; parênteses excluem extremos. Infinito nunca é incluído como extremo.",
+        "Interseções de intervalos correspondem aos pontos comuns; uniões reúnem todos os pontos."
+      ],
+      "worked": [
+        "[2,5) inclui 2 e exclui 5.",
+        "x>3 corresponde a (3,+∞)."
+      ],
+      "warnings": [
+        "Não use colchete fechado no infinito."
+      ],
+      "check": [
+        "−2≤x<4 corresponde a [−2,4)."
+      ]
+    },
+    "União e interseção": {
+      "theory": [
+        "A união A∪B contém elementos de pelo menos um conjunto.",
+        "A interseção A∩B contém somente elementos comuns. Conjuntos disjuntos têm interseção vazia.",
+        "Para conjuntos finitos, |A∪B|=|A|+|B|−|A∩B|, evitando dupla contagem."
+      ],
+      "worked": [
+        "{1,2}∪{2,3}={1,2,3}.",
+        "{1,2}∩{2,3}={2}."
+      ],
+      "warnings": [
+        "Não conte duas vezes elementos compartilhados."
+      ],
+      "check": [
+        "[0,4]∩[2,6]=[2,4]."
+      ]
+    },
+    "Números naturais e sucessores": {
+      "theory": [
+        "Os naturais representam contagens; neste material incluem zero.",
+        "O sucessor de n é n+1. Todo natural possui sucessor, mas zero não possui antecessor natural.",
+        "A ordem dos naturais permite comparar quantidades e construir sequências por incrementos inteiros."
+      ],
+      "worked": [
+        "O sucessor de 19 é 20.",
+        "O antecessor natural de 7 é 6."
+      ],
+      "warnings": [
+        "Não inclua −1 entre os naturais."
+      ],
+      "check": [
+        "Sucessor de 999: 1000."
+      ]
+    },
+    "Inteiros e reta numérica": {
+      "theory": [
+        "Os inteiros incluem naturais e seus opostos negativos.",
+        "Na reta numérica, números à direita são maiores. O zero separa positivos e negativos.",
+        "A diferença entre posições mede deslocamento orientado; seu módulo mede distância."
+      ],
+      "worked": [
+        "−7<−2.",
+        "De −3 a 5 há distância 8."
+      ],
+      "warnings": [
+        "Entre negativos, maior módulo significa menor número."
+      ],
+      "check": [
+        "Ordene −4,2,−1: −4,−1,2."
+      ]
+    },
+    "Módulo e oposto": {
+      "theory": [
+        "O módulo |x| mede a distância de x até zero e nunca é negativo.",
+        "O oposto de x é −x; ambos somam zero e possuem módulos iguais.",
+        "A distância entre a e b é |a−b|. A equação |x|=k tem duas soluções quando k>0."
+      ],
+      "worked": [
+        "|−8|=8.",
+        "O oposto de −6 é 6."
+      ],
+      "warnings": [
+        "Não confunda módulo com oposto."
+      ],
+      "check": [
+        "|x|=4 implica x=4 ou x=−4."
+      ]
+    },
+    "Frações equivalentes": {
+      "theory": [
+        "Frações equivalentes representam o mesmo racional, apesar de numeradores e denominadores diferentes.",
+        "Multiplicar ou dividir ambos os termos por um mesmo número não nulo preserva o valor.",
+        "Com denominadores não nulos, a/b=c/d se e somente se ad=bc."
+      ],
+      "worked": [
+        "2/3=8/12.",
+        "18/24=3/4."
+      ],
+      "warnings": [
+        "Não some o mesmo número ao numerador e denominador para obter equivalência."
+      ],
+      "check": [
+        "Simplifique 21/35: 3/5."
+      ]
+    },
+    "Dízimas periódicas": {
+      "theory": [
+        "Dízimas periódicas possuem um bloco de algarismos que se repete indefinidamente e representam números racionais.",
+        "Para obter a fração geratriz, multiplique por potências de dez e subtraia expressões alinhando as partes periódicas.",
+        "Quando existe anteperíodo, elimine a parte repetitiva usando duas potências adequadas."
+      ],
+      "worked": [
+        "x=0,333…: 10x−x=3, logo x=1/3.",
+        "x=0,1666…: 100x−10x=15, logo x=1/6."
+      ],
+      "warnings": [
+        "Não trate uma dízima infinita como decimal truncado."
+      ],
+      "check": [
+        "0,272727…=27/99=3/11."
+      ]
+    },
+    "Irracionais e raízes": {
+      "theory": [
+        "Irracionais são reais que não podem ser escritos como razão de inteiros com denominador não nulo.",
+        "Sua expansão decimal é infinita e não periódica. Raízes quadradas de inteiros positivos não quadrados perfeitos são irracionais.",
+        "Nem toda raiz é irracional: raízes exatas podem ser inteiras ou racionais."
+      ],
+      "worked": [
+        "√2 é irracional.",
+        "√49=7 é racional."
+      ],
+      "warnings": [
+        "Não classifique toda expressão com radical como irracional."
+      ],
+      "check": [
+        "√81 é racional; √10 é irracional."
+      ]
+    },
+    "Inclusão de conjuntos": {
+      "theory": [
+        "A cadeia N⊂Z⊂Q⊂R indica inclusão própria: cada conjunto está contido no seguinte, mas não coincide com ele. Os irracionais são os reais que não pertencem a Q.",
+        "O símbolo de pertinência relaciona elemento e conjunto; o de inclusão relaciona conjuntos. Assim, 3 pertence a N, enquanto N está contido em Z.",
+        "A classificação mais específica identifica o menor conjunto da cadeia que contém o número. A união de racionais e irracionais é R e sua interseção é vazia."
+      ],
+      "worked": [
+        "−5 pertence a Z, Q e R, mas não a N.",
+        "3/2 pertence a Q e R, mas não a Z."
+      ],
+      "warnings": [
+        "Não confunda pertinência de um número com inclusão entre conjuntos."
+      ],
+      "check": [
+        "Todo inteiro é racional? Sim, pois n=n/1."
+      ]
+    },
+    "Intervalos abertos e fechados": {
+      "theory": [
+        "Intervalos representam subconjuntos contínuos da reta real.",
+        "Colchetes fechados incluem extremos; parênteses excluem extremos. Infinito nunca é incluído como extremo.",
+        "Interseções de intervalos correspondem aos pontos comuns; uniões reúnem todos os pontos."
+      ],
+      "worked": [
+        "[2,5) inclui 2 e exclui 5.",
+        "x>3 corresponde a (3,+∞)."
+      ],
+      "warnings": [
+        "Não use colchete fechado no infinito."
+      ],
+      "check": [
+        "−2≤x<4 corresponde a [−2,4)."
+      ]
     }
   },
   "Potenciação e radiciação": {
@@ -2658,6 +2828,176 @@ const highSchoolEditorial:Record<string,Record<string,DeepChapter>>={
       ],
       "check": [
         "Simplifique √(16x²): 4|x|."
+      ]
+    },
+    "Expoente negativo": {
+      "theory": [
+        "Para base não nula, a⁻ⁿ=1/aⁿ.",
+        "O expoente negativo representa inversão multiplicativa, não mudança de sinal da base.",
+        "A regra decorre de aⁿa⁻ⁿ=a⁰=1 e vale também para bases fracionárias não nulas."
+      ],
+      "worked": [
+        "2⁻³=1/8.",
+        "(2/3)⁻²=9/4."
+      ],
+      "warnings": [
+        "Zero não admite expoente inteiro negativo."
+      ],
+      "check": [
+        "5⁻²=1/25."
+      ]
+    },
+    "Simplificação de radicais": {
+      "theory": [
+        "Simplificar um radical consiste em extrair fatores que sejam potências perfeitas do índice.",
+        "Para raízes quadradas reais, √(ab)=√a√b quando a,b≥0.",
+        "A identidade √(x²)=|x| exige módulo quando o sinal de x é desconhecido."
+      ],
+      "worked": [
+        "√72=6√2.",
+        "√50=5√2."
+      ],
+      "warnings": [
+        "Não distribua raiz sobre uma soma."
+      ],
+      "check": [
+        "√108=6√3."
+      ]
+    },
+    "Potências com expoente zero": {
+      "theory": [
+        "Toda base não nula elevada a zero resulta em um.",
+        "A regra decorre do quociente aⁿ/aⁿ=a⁰=1.",
+        "O caso 0⁰ não deve ser tratado como regra universal; seu significado depende do contexto matemático."
+      ],
+      "worked": [
+        "7⁰=1.",
+        "(−3)⁰=1."
+      ],
+      "warnings": [
+        "Não confunda a⁰ com zero."
+      ],
+      "check": [
+        "(2/5)⁰=1."
+      ]
+    },
+    "Quociente de potências": {
+      "theory": [
+        "Na divisão de potências de mesma base não nula, subtraia os expoentes.",
+        "A regra aᵐ/aⁿ=aᵐ⁻ⁿ decorre do cancelamento de fatores comuns.",
+        "Quando a diferença é negativa, escreva o resultado como recíproco de uma potência positiva."
+      ],
+      "worked": [
+        "3⁵/3²=27.",
+        "2²/2⁵=1/8."
+      ],
+      "warnings": [
+        "Não divida os expoentes."
+      ],
+      "check": [
+        "5⁷/5⁴=125."
+      ]
+    },
+    "Potência de potência": {
+      "theory": [
+        "Ao elevar uma potência a outra potência inteira, multiplique os expoentes.",
+        "A identidade (aᵐ)ⁿ=aᵐⁿ decorre da repetição de fatores.",
+        "Para expoentes negativos, a base deve ser não nula. Parênteses definem qual expressão recebe o expoente."
+      ],
+      "worked": [
+        "(2³)²=64.",
+        "(x²)³=x⁶."
+      ],
+      "warnings": [
+        "Não some expoentes em potência de potência."
+      ],
+      "check": [
+        "(3²)³=729."
+      ]
+    },
+    "Raiz cúbica e índices": {
+      "theory": [
+        "A raiz de índice n procura um número cuja potência n reproduza o radicando.",
+        "Índices ímpares admitem radicandos negativos nos reais. Índices pares exigem radicando não negativo para a raiz real principal.",
+        "A raiz principal de índice par é não negativa; a raiz de índice ímpar preserva o sinal do radicando."
+      ],
+      "worked": [
+        "∛(−27)=−3.",
+        "⁴√16=2."
+      ],
+      "warnings": [
+        "Não atribua dois valores à raiz principal."
+      ],
+      "check": [
+        "∛125=5."
+      ]
+    },
+    "Operações com radicais semelhantes": {
+      "theory": [
+        "Radicais semelhantes possuem o mesmo índice e radicando após simplificação.",
+        "Some ou subtraia seus coeficientes, mantendo a parte radical.",
+        "Radicais diferentes podem tornar-se semelhantes após extração de fatores perfeitos."
+      ],
+      "worked": [
+        "3√2+5√2=8√2.",
+        "√8+√18=2√2+3√2=5√2."
+      ],
+      "warnings": [
+        "√2+√3 não é √5."
+      ],
+      "check": [
+        "√12−√3=√3."
+      ]
+    },
+    "Racionalização simples": {
+      "theory": [
+        "Racionalizar um denominador consiste em obter uma expressão equivalente sem radical no denominador.",
+        "Para a/√b com b>0, multiplique numerador e denominador por √b.",
+        "Quando o denominador é uma soma de dois termos com radical, o conjugado pode eliminar o radical pelo produto da soma pela diferença."
+      ],
+      "worked": [
+        "3/√2=3√2/2.",
+        "1/(√3+1)=(√3−1)/2."
+      ],
+      "warnings": [
+        "Multiplique numerador e denominador pelo mesmo fator não nulo."
+      ],
+      "check": [
+        "2/√5=2√5/5."
+      ]
+    },
+    "Produto de potências da mesma base": {
+      "theory": [
+        "Para potências de mesma base positiva e expoentes reais, o produto é obtido somando os expoentes. Para expoentes inteiros, a propriedade também vale para bases negativas não nulas.",
+        "A divisão de potências de mesma base subtrai expoentes, desde que o denominador exista e seja não nulo. A potência de potência multiplica expoentes nas condições em que as expressões são definidas.",
+        "Quando as bases são diferentes, não se somam expoentes indiscriminadamente. Se os expoentes forem iguais e as operações estiverem definidas, podemos reunir os fatores em uma potência do produto."
+      ],
+      "worked": [
+        "2⁵×2⁻²=2³=8.",
+        "3⁴×2⁴=6⁴=1296."
+      ],
+      "warnings": [
+        "A soma a²+a³ não é igual a a⁵."
+      ],
+      "check": [
+        "Simplifique 5⁷÷5³: 5⁴=625."
+      ]
+    },
+    "Expoentes negativos": {
+      "theory": [
+        "Para base não nula, a⁻ⁿ=1/aⁿ.",
+        "O expoente negativo representa inversão multiplicativa, não mudança de sinal da base.",
+        "A regra decorre de aⁿa⁻ⁿ=a⁰=1 e vale também para bases fracionárias não nulas."
+      ],
+      "worked": [
+        "2⁻³=1/8.",
+        "(2/3)⁻²=9/4."
+      ],
+      "warnings": [
+        "Zero não admite expoente inteiro negativo."
+      ],
+      "check": [
+        "5⁻²=1/25."
       ]
     }
   },
