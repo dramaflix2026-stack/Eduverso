@@ -2059,6 +2059,126 @@ export const mathDepthSupplement: Record<string, Record<string, Pick<DeepChapter
       "worked": [
         "Um prisma de base com área 8 cm² e altura 4 cm possui volume 32 cm³. Se a base triangular tiver comprimento 4 cm e altura interna de 4 cm, sua área também será 8 cm². Para outro prisma com base de 12 cm² e altura de 5 cm, o volume é 60 cm³. Dobrar apenas a altura dobra o volume. Dobrar todas as dimensões lineares de um sólido semelhante quadruplica a área da base e multiplica seu volume por oito."
       ]
+    },
+    "Conceitos e fundamentos": {
+      "theory": [
+        "A geometria espacial estuda objetos tridimensionais, distinguindo suas dimensões lineares, superfícies e regiões interiores. O volume de um sólido mede o espaço ocupado e é expresso em unidades cúbicas. A área de sua superfície mede a extensão de suas faces e utiliza unidades quadradas. Para um paralelepípedo retângulo, imagine camadas de cubos unitários: cada camada possui uma quantidade de cubos proporcional ao produto do comprimento pela largura, e a altura determina quantas camadas existem. Essa construção fundamenta a fórmula do volume e ajuda a compreender por que multiplicar todas as dimensões por um fator k altera o volume por k³, e não apenas por k."
+      ],
+      "worked": [
+        "Um cubo de aresta três centímetros possui volume 3³=27 cm³. Cada face tem nove centímetros quadrados, e a superfície total mede 54 cm². Um recipiente retangular com dimensões internas de quatro, três e dois centímetros possui volume 24 cm³, embora seu perímetro de base seja 14 cm. Se todas as arestas do recipiente forem duplicadas, seu volume será 8·24=192 cm³, enquanto as áreas das faces serão quadruplicadas. Não confunda a unidade usada para medir uma aresta com a unidade do resultado: três centímetros descrevem comprimento, enquanto 27 centímetros cúbicos descrevem volume. Em um recipiente, utilize as dimensões internas quando a questão solicitar capacidade útil."
+      ]
+    },
+    "Volume de prismas": {
+      "theory": [
+        "Um prisma possui duas bases poligonais congruentes e paralelas. Seu volume é determinado pelo produto da área de uma base pela altura perpendicular entre os planos das bases. A justificativa pode ser entendida pelo empilhamento de secções paralelas de mesma área. Em um prisma oblíquo, uma aresta lateral inclinada não corresponde necessariamente à altura utilizada na fórmula. A base pode ter qualquer forma poligonal, portanto o primeiro passo é identificar a fórmula de área pertinente. Em uma base triangular, por exemplo, utiliza-se metade do produto entre um lado e a altura relativa a esse lado. A altura do triângulo da base e a altura do prisma são medidas diferentes."
+      ],
+      "worked": [
+        "Se a área da base é 12 cm² e a altura do prisma é 4 cm, seu volume vale 48 cm³. Considere um prisma triangular cuja base possui lado de seis centímetros e altura relativa de quatro centímetros. A área triangular é 6·4/2=12 cm². Se a distância entre as bases for dez centímetros, o volume será 120 cm³. Um prisma retangular com base de lados três e quatro centímetros e mesma altura de dez centímetros também possui volume 120 cm³, pois sua área de base coincide com a do exemplo anterior. Formas diferentes podem ter volumes iguais. Para calcular a quantidade de líquido em um prisma parcialmente preenchido, use a altura efetiva do líquido, desde que a secção horizontal permaneça constante."
+      ]
+    },
+    "Volume de cilindros": {
+      "theory": [
+        "O cilindro circular reto apresenta bases circulares paralelas e congruentes. A área de cada secção perpendicular ao eixo é πr², de modo que o volume corresponde ao produto dessa área pela altura. A medida r representa o raio, que é metade do diâmetro; confundir essas duas grandezas quadruplica o valor calculado. A altura é a distância entre os planos das bases, e não o comprimento de uma circunferência. Quando todas as dimensões são expressas em centímetros, o resultado deve ser informado em centímetros cúbicos. É possível conservar π no resultado exato e utilizar uma aproximação decimal somente quando solicitada."
+      ],
+      "worked": [
+        "Para raio três e altura dois, o volume é π·3²·2=18π unidades cúbicas. Se um reservatório cilíndrico possui diâmetro interno de 20 cm e altura interna de 30 cm, seu raio é dez centímetros e sua capacidade é 3000π cm³, aproximadamente 9,425 litros. Se estiver preenchido até metade da altura, o volume de líquido será metade da capacidade total, porque a área de cada secção horizontal é constante. Para duplicar a capacidade mantendo a altura, o raio deve ser multiplicado por √2, não por dois. A duplicação do raio produziria quatro vezes o volume. Essas relações permitem conferir a ordem de grandeza antes de realizar cálculos detalhados."
+      ]
+    },
+    "Volume de pirâmides": {
+      "theory": [
+        "Uma pirâmide tem base poligonal e faces triangulares que convergem para um vértice fora do plano da base. Seu volume é um terço do produto entre a área da base e a altura perpendicular. Esse fator decorre da redução progressiva das secções paralelas à base: a escala linear diminui em direção ao vértice, e suas áreas variam com o quadrado dessa escala. Não se deve substituir a altura perpendicular por uma aresta lateral ou pelo apótema de uma face. A fórmula vale para pirâmides retas e oblíquas, desde que a área da base e a altura sejam conhecidas."
+      ],
+      "worked": [
+        "Uma pirâmide com base de 12 cm² e altura nove centímetros possui volume 12·9/3=36 cm³. Um prisma com a mesma base e altura possui volume 108 cm³, três vezes maior. Para uma pirâmide regular de base quadrada com lado seis centímetros e altura quatro centímetros, a área da base vale 36 cm² e o volume vale 48 cm³. O apótema lateral dessa pirâmide mede √(4²+3²)=5 cm, mas substituí-lo na fórmula do volume produziria um resultado incorreto. Se a altura for duplicada mantendo a área de base, o volume também será duplicado. Se todas as dimensões forem duplicadas, o volume será multiplicado por oito."
+      ]
+    },
+    "Área total do cubo": {
+      "theory": [
+        "Um cubo é um poliedro regular formado por seis faces quadradas congruentes. Sua área total corresponde à soma das áreas dessas seis faces, resultando em 6a², onde a é o comprimento de uma aresta. A área lateral, quando se escolhem duas faces opostas como bases, corresponde às quatro faces restantes e vale 4a². Essa classificação depende da escolha das bases, mas a área total permanece a mesma. Uma planificação permite visualizar as seis faces sem confundir áreas compartilhadas com arestas. As arestas delimitam as faces e não devem ser adicionadas como se fossem superfícies. A espessura de um material de revestimento pode exigir informações adicionais em problemas reais."
+      ],
+      "worked": [
+        "Para um cubo de aresta três centímetros, a área de cada face vale nove centímetros quadrados. A área total é 6·9=54 cm², enquanto a área lateral é 36 cm². Se o cubo representar uma caixa aberta na parte superior, serão necessárias cinco faces de material, totalizando 45 cm², desconsiderando abas e sobreposições. Caso a aresta seja duplicada para seis centímetros, a área total passará a 216 cm², quatro vezes a anterior. O volume, por sua vez, passa de 27 para 216 cm³, multiplicado por oito. Apesar da coincidência numérica entre a área e o volume do cubo de aresta seis, as grandezas não são equivalentes: suas unidades e interpretações são diferentes. Confira sempre qual superfície a questão solicita revestir."
+      ]
+    },
+    "Volume do cone": {
+      "theory": [
+        "O volume de um cone circular é determinado pela área de sua base circular, multiplicada pela altura perpendicular e dividida por três. O fator um terço também aparece nas pirâmides, pois ambos os sólidos possuem secções paralelas à base que diminuem quadraticamente à medida que se aproximam do vértice. Em um cone reto, a geratriz liga o vértice a um ponto da circunferência da base. Ela é diferente da altura, que liga o vértice ao centro da base perpendicularmente. Quando o raio e a geratriz são conhecidos, o teorema de Pitágoras permite recuperar a altura antes de calcular o volume."
+      ],
+      "worked": [
+        "Para um cone de raio dois e altura seis, temos V=π·2²·6/3=8π unidades cúbicas. Um cilindro de mesma base e altura possui volume 24π, três vezes maior. Considere outro cone reto de raio três centímetros e geratriz cinco centímetros. A altura vale √(5²−3²)=4 cm e o volume é π·9·4/3=12π cm³. Se a questão informar diâmetro seis centímetros, o raio será três. Substituir o diâmetro diretamente elevaria o volume por um fator quatro. Em um recipiente cônico, o volume não é proporcional à altura do líquido como ocorre em um cilindro: quando a ponta fica para baixo, a área da secção aumenta à medida que o líquido sobe. Isso exige considerar a semelhança entre os cones formados."
+      ]
+    },
+    "Prismas e elementos": {
+      "theory": [
+        "Os prismas são caracterizados por duas bases poligonais congruentes situadas em planos paralelos. As faces laterais são paralelogramos; em prismas retos, são retângulos. Para um prisma cuja base tem n lados, existem 2n vértices, 3n arestas e n+2 faces. Essa contagem decorre de duas cópias da base e de n arestas laterais que ligam vértices correspondentes. A altura é a distância perpendicular entre os planos das bases. Uma aresta lateral mede essa altura somente quando o prisma é reto. É possível reconhecer o tipo de prisma pela forma de sua base, sem depender de sua orientação no desenho."
+      ],
+      "worked": [
+        "Um prisma triangular possui duas bases triangulares e três faces laterais, totalizando cinco faces. Como n=3, possui seis vértices e nove arestas. Verifique a relação de Euler: 6−9+5=2. Um prisma hexagonal possui duas bases hexagonais, seis faces laterais, doze vértices e dezoito arestas. Em um prisma reto de altura oito centímetros e base triangular de área cinco centímetros quadrados, o volume é 40 cm³. A superfície lateral, se o perímetro da base for doze centímetros, vale 12·8=96 cm². A área total acrescenta duas vezes a área da base, resultando em 106 cm². Identificar os elementos do sólido é importante porque a contagem de faces, o cálculo de volume e a área de superfície utilizam propriedades diferentes."
+      ]
+    },
+    "Pirâmides e volume": {
+      "theory": [
+        "A base de uma pirâmide pode apresentar diferentes formas poligonais, mas todas as faces laterais se encontram em um vértice comum. Para calcular o volume, utilize a área da base e a distância perpendicular desse vértice ao plano que contém a base. O fator um terço estabelece a comparação com um prisma de mesma área de base e altura. O vértice não precisa estar diretamente sobre o centro da base para que essa fórmula seja válida. Na determinação da área lateral de uma pirâmide regular, outras medidas, como o apótema lateral, podem ser necessárias. Portanto, identificar a grandeza solicitada evita misturar fórmulas de superfície e de volume."
+      ],
+      "worked": [
+        "Se uma pirâmide possui área de base 12 cm² e altura nove centímetros, o volume é 36 cm³. Para encontrar uma altura desconhecida, reorganize a fórmula como h=3V/Ab. Uma pirâmide de volume 60 cm³ e base de área 15 cm² possui altura 12 cm. Se duas pirâmides têm a mesma altura, mas a área de base da segunda é o dobro da primeira, seus volumes também apresentam razão dois. Para pirâmides semelhantes, entretanto, a duplicação de uma dimensão linear implica quadruplicar as áreas e multiplicar os volumes por oito. O volume de uma pirâmide não deve ser obtido multiplicando a área de suas faces triangulares pela altura: a fórmula utiliza exclusivamente a área de sua base poligonal."
+      ]
+    },
+    "Cilindros e volume": {
+      "theory": [
+        "Em um cilindro circular reto, todas as secções paralelas às bases possuem a mesma área. O produto πr²h determina o volume ocupado pelo sólido ou a capacidade de um recipiente quando suas dimensões internas são fornecidas. Para resolver problemas inversos, é possível isolar a altura dividindo o volume pela área de base, ou recuperar o raio extraindo a raiz quadrada da razão V/(πh). A dimensão encontrada deve ser positiva em uma aplicação física. Ao comparar cilindros, o volume depende linearmente da altura e quadraticamente do raio. Essa diferença explica por que alterações no diâmetro podem ter impacto maior na capacidade do que alterações iguais, em termos percentuais, na altura."
+      ],
+      "worked": [
+        "Um cilindro de raio três e altura dois possui volume 18π. Se outro cilindro tem volume 100π cm³ e raio cinco centímetros, sua altura é 100π/(25π)=4 cm. Em um recipiente de raio dez centímetros, o volume correspondente a uma altura de líquido de cinco centímetros é 500π cm³, aproximadamente 1,571 litro. Aumentar essa altura para dez centímetros dobra o volume. Se mantivermos a altura e aumentarmos o raio de dez para vinte centímetros, a capacidade será quadruplicada. Para um cilindro com parede espessa, o raio externo não representa necessariamente o espaço disponível para líquido. Identifique qual raio e qual altura são fornecidos antes de interpretar o volume como capacidade."
+      ]
+    },
+    "Cones e volume": {
+      "theory": [
+        "O cone apresenta uma base circular e um vértice. Sua capacidade geométrica é obtida pela fórmula V=πr²h/3, com raio e altura na mesma unidade. A relação com um cilindro de mesma base e altura permite uma comparação direta: o cone ocupa um terço de seu volume. Quando a altura ou o raio são desconhecidos, a expressão pode ser reorganizada sem alterar as condições geométricas. Para encontrar a altura, divida três vezes o volume por πr². Para encontrar o raio, extraia a raiz quadrada de 3V/(πh). Em problemas sobre recipientes cônicos, é importante verificar se o sólido está completo ou se foi truncado, pois um tronco de cone não possui a mesma fórmula simples."
+      ],
+      "worked": [
+        "Um cone com raio dois e altura seis possui volume 8π. Para um cone de volume 36π cm³ e raio três centímetros, a altura vale 3·36π/(9π)=12 cm. Suponha um reservatório cônico com a ponta para baixo, raio máximo quatro centímetros e altura total doze centímetros. Sua capacidade é 64π cm³. Se a água atingir metade da altura, o raio da superfície será dois centímetros, por semelhança, e o volume será π·2²·6/3=8π cm³, apenas um oitavo da capacidade. A metade da altura não corresponde à metade do volume nesse caso. Se a orientação do cone for invertida, a relação entre profundidade e volume também muda, exigindo analisar a geometria da região preenchida."
+      ]
+    },
+    "Esferas e volume": {
+      "theory": [
+        "A esfera sólida é a região tridimensional formada pelos pontos cuja distância ao centro não excede o raio. Sua superfície esférica contém somente os pontos situados exatamente a essa distância. O volume da esfera é V=4πr³/3, enquanto sua área superficial é A=4πr². O raio aparece elevado ao cubo na primeira expressão e ao quadrado na segunda, refletindo as dimensões das grandezas medidas. Se o diâmetro for informado, divida-o por dois antes de calcular. A semelhança entre esferas implica que multiplicar o raio por um fator k multiplica o volume por k³. Essa propriedade é útil para comparar capacidades sem precisar calcular valores aproximados de π."
+      ],
+      "worked": [
+        "Uma esfera de raio um possui volume 4π/3 unidades cúbicas. Uma esfera de raio três centímetros possui volume 4π·27/3=36π cm³. Se o raio dobrar para seis centímetros, o novo volume será 288π cm³, oito vezes maior. A área superficial da primeira esfera de raio três vale 36π cm², enquanto a da segunda vale 144π cm², quatro vezes maior. Para uma esfera oca com raio externo cinco centímetros e raio interno quatro centímetros, o volume do material é a diferença entre os volumes das duas esferas: 4π(125−64)/3=244π/3 cm³. Não utilize a diferença entre os raios como se a parede constituísse uma esfera maciça de raio um. A subtração deve ocorrer entre os volumes completos."
+      ]
+    },
+    "Área total de um cubo": {
+      "theory": [
+        "A superfície de um cubo é formada por seis quadrados de mesmo tamanho. A expressão 6a² calcula a área total quando todas as faces estão presentes. Se uma aplicação solicitar pintura, embalagem ou cobertura parcial, determine quais faces precisam ser incluídas antes de multiplicar a área individual pela quantidade correspondente. Uma planificação de cubo organiza seis quadrados no plano de forma que possam ser dobrados para reconstruir o sólido. A área não depende da configuração escolhida para a planificação, desde que não haja sobreposição e todas as faces estejam representadas. Em uma aplicação com material físico, abas, margens e perdas de corte não estão automaticamente incluídas na fórmula geométrica."
+      ],
+      "worked": [
+        "Um cubo de aresta três centímetros possui seis faces de área nove centímetros quadrados, totalizando 54 cm². Se apenas quatro faces laterais forem pintadas, a área será 36 cm². Para fabricar uma caixa cúbica sem tampa de aresta dez centímetros, o modelo ideal requer cinco quadrados de área 100 cm², ou 500 cm² de material. Se a questão fornecer a área total de um cubo fechado como 150 cm², divida por seis para encontrar a área de uma face, 25 cm². Sua aresta é √25=5 cm e seu volume é 125 cm³. Observe que recuperar a aresta a partir de uma área exige uma raiz quadrada, não uma divisão direta pela quantidade de faces."
+      ]
+    },
+    "Área lateral do cilindro": {
+      "theory": [
+        "Ao cortar e desenrolar a superfície lateral de um cilindro circular reto ao longo de uma geratriz, obtemos um retângulo. Seu comprimento coincide com a circunferência da base, 2πr, e sua altura coincide com a altura do cilindro. Portanto, a área lateral é 2πrh. A área total de um cilindro fechado acrescenta duas bases circulares, resultando em 2πrh+2πr². Um cilindro aberto em uma extremidade possui somente uma base a ser acrescentada. Essa distinção é essencial em problemas de fabricação de rótulos, latas, tubulações ou recipientes. Todas as dimensões devem ser expressas na mesma unidade antes da multiplicação."
+      ],
+      "worked": [
+        "Para raio três e altura quatro, a área lateral vale 2π·3·4=24π unidades quadradas. As duas bases possuem área total 18π, de modo que a área do cilindro fechado é 42π. Uma lata de raio cinco centímetros e altura doze centímetros requer um rótulo retangular de comprimento 10π cm e altura doze centímetros, com área 120π cm², desconsiderando sobreposição. Para uma lata sem tampa, a superfície total de material inclui a área lateral e apenas uma base de 25π cm², totalizando 145π cm². Se o rótulo precisar de uma aba de dois centímetros de largura, sua área adicional será 2·12=24 cm². A fórmula ideal e as exigências de fabricação precisam ser consideradas separadamente."
+      ]
+    },
+    "Relação de Euler": {
+      "theory": [
+        "A relação de Euler estabelece que V−A+F=2 para poliedros convexos, onde V indica o número de vértices, A o número de arestas e F o número de faces. Trata-se de uma relação de contagem combinatória, não de uma fórmula para área ou volume. Ela permite encontrar uma dessas quantidades quando as outras duas são conhecidas. Ao contar arestas por meio das faces, lembre-se de que cada aresta de um poliedro fechado pertence a duas faces. Portanto, a soma das quantidades de lados das faces deve ser dividida por dois. A relação não deve ser aplicada automaticamente a sólidos com furos ou a superfícies curvas que não sejam poliedros."
+      ],
+      "worked": [
+        "Um poliedro convexo possui oito vértices e seis faces. Substituindo na relação, 8−A+6=2, obtemos A=12. Esse resultado coincide com a contagem de um cubo, que apresenta seis faces quadradas. A soma dos lados dessas faces é 6·4=24; dividindo por dois, encontramos doze arestas. Um tetraedro possui quatro faces triangulares, quatro vértices e seis arestas, satisfazendo 4−6+4=2. Um prisma pentagonal possui dez vértices, quinze arestas e sete faces, também satisfazendo a relação. Se uma contagem resultar em valor incompatível, verifique se alguma aresta foi contada duas vezes ou se o sólido possui as características exigidas. Euler é uma ferramenta de verificação, mas não determina sozinho a forma do poliedro."
+      ]
+    },
+    "Conversão de volume e capacidade": {
+      "theory": [
+        "A conversão entre unidades cúbicas utiliza o cubo do fator de conversão linear. Como um decímetro corresponde a dez centímetros, um decímetro cúbico corresponde a 10³=1000 centímetros cúbicos. Um litro é definido como um decímetro cúbico, e um mililitro corresponde a um centímetro cúbico. Um metro cúbico equivale a mil litros porque contém mil decímetros cúbicos. Ao converter dimensões antes de calcular o volume, utilize o fator linear para cada dimensão; ao converter o volume já calculado, aplique diretamente o fator cúbico. Não se deve aplicar o mesmo fator duas vezes. A capacidade de um recipiente depende de suas dimensões internas e pode ser inferior ao volume externo."
+      ],
+      "worked": [
+        "O volume de 3500 cm³ corresponde a 3500/1000=3,5 litros. Um aquário de dimensões internas 50 cm, 30 cm e 40 cm possui volume 60000 cm³, ou 60 litros. Se for preenchido até 25 cm de altura, o líquido ocupará 50·30·25=37500 cm³, equivalentes a 37,5 litros. Um reservatório de 0,8 m³ possui capacidade de 800 litros. Para converter 250 mL em centímetros cúbicos, o valor numérico permanece 250. Se o mesmo volume for expresso em metros cúbicos, será 0,00025 m³. Confira a ordem de grandeza: um recipiente com dimensões de algumas dezenas de centímetros normalmente apresenta capacidade de alguns litros ou dezenas de litros, e não milhares de metros cúbicos."
+      ]
     }
   },
   "Geometria analítica": {
