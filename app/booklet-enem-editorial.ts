@@ -4,10 +4,13 @@ export const enemEditorial: Record<string, Record<string, DeepChapter>> = {
   "Redação ENEM": {
     "Entenda a proposta": {
       "theory": [
-        "Leia a frase temática, o gênero solicitado e os textos motivadores para identificar o problema e seus limites. Transforme o tema em uma pergunta que sua tese deverá responder; destaque os termos indispensáveis ao recorte."
+        "Leia a frase temática, o gênero solicitado e os textos motivadores para identificar o problema e seus limites. Transforme o tema em uma pergunta que sua tese deverá responder; destaque os termos indispensáveis ao recorte.",
+        "Antes de escolher o repertório, identifique o verbo ou substantivo que estabelece a tarefa: desafios, caminhos, impactos, valorização e combate, por exemplo, indicam enfoques distintos. A frase temática é a referência central; os textos motivadores apresentam perspectivas e informações para iniciar a reflexão, mas não determinam uma única tese possível. Observe se existe um grupo social, uma prática ou um contexto nacional explicitamente delimitado.",
+        "Separe em seu planejamento três componentes: o assunto amplo, o problema específico e a posição que você defenderá. Essa distinção evita que uma redação correta do ponto de vista gramatical discuta apenas uma questão próxima do tema. Quando utilizar uma informação dos textos motivadores, reelabore seu significado e explique como ela sustenta o raciocínio, sem transcrever trechos para ocupar linhas."
       ],
       "worked": [
-        "Tema hipotético: desafios para democratizar o acesso à cultura no Brasil. Discuta obstáculos ao acesso, não apenas benefícios da cultura."
+        "Tema hipotético: desafios para democratizar o acesso à cultura no Brasil. Discuta obstáculos ao acesso, não apenas benefícios da cultura.",
+        "Considere a proposta fictícia Desafios para a inclusão digital de pessoas idosas no Brasil. O assunto amplo é tecnologia; o recorte exige discutir inclusão digital, pessoas idosas e contexto brasileiro. Uma tese possível relaciona barreiras de acessibilidade e oportunidades insuficientes de aprendizagem. Um texto que discuta somente riscos do uso de celulares por adolescentes não atende ao recorte. Já um parágrafo sobre interfaces pouco acessíveis pode explicar como certas escolhas de design dificultam a autonomia de usuários idosos, mantendo o vínculo com o problema. O planejamento deve responder à pergunta temática, e não simplesmente mencionar as palavras que aparecem nela."
       ],
       "warnings": [
         "Não copie os textos motivadores nem substitua o recorte por um assunto mais amplo."
@@ -18,10 +21,13 @@ export const enemEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Texto dissertativo-argumentativo": {
       "theory": [
-        "O texto dissertativo-argumentativo apresenta uma posição sobre um problema e a sustenta por raciocínio articulado. Introdução, desenvolvimento e conclusão cumprem funções complementares; a divisão em parágrafos deve servir à progressão das ideias."
+        "O texto dissertativo-argumentativo apresenta uma posição sobre um problema e a sustenta por raciocínio articulado. Introdução, desenvolvimento e conclusão cumprem funções complementares; a divisão em parágrafos deve servir à progressão das ideias.",
+        "O gênero combina exposição de informações e defesa de uma posição. A exposição fornece conceitos e contexto; a argumentação estabelece relações entre essas informações e a conclusão defendida. Uma sequência de fatos, ainda que correta, não se transforma automaticamente em argumento: é necessário demonstrar por que cada informação é relevante para o problema e como ela contribui para sustentar a tese.",
+        "A estrutura em quatro parágrafos é uma estratégia possível, e não uma obrigação formal. A introdução delimita o problema e apresenta o posicionamento; o desenvolvimento aprofunda os eixos escolhidos; a conclusão encaminha uma resposta coerente ao problema. A unidade textual depende da progressão entre essas funções. Cada parágrafo deve acrescentar uma etapa ao raciocínio, sem contradizer inadvertidamente o posicionamento inicial."
       ],
       "worked": [
-        "Tese: a exclusão digital decorre de barreiras econômicas e educacionais. Cada eixo pode ser desenvolvido em um parágrafo próprio."
+        "Tese: a exclusão digital decorre de barreiras econômicas e educacionais. Cada eixo pode ser desenvolvido em um parágrafo próprio.",
+        "Imagine uma proposta sobre dificuldades de acesso à leitura. Um texto meramente expositivo poderia listar tipos de bibliotecas, formatos de livros e hábitos de leitura. Para construir argumentação, formule a tese de que a distribuição desigual de acervos e a ausência de mediação dificultam a formação de leitores. No desenvolvimento, explique primeiro como a distância dos equipamentos culturais limita o acesso; depois, como oportunidades de orientação podem favorecer a autonomia leitora. A conclusão pode propor iniciativas de circulação de acervos e formação de mediadores. Assim, as informações não aparecem isoladamente: elas desempenham funções na defesa do posicionamento."
       ],
       "warnings": [
         "Narrar uma experiência sem vinculá-la à tese não substitui argumentação."
@@ -32,10 +38,13 @@ export const enemEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Tese explícita": {
       "theory": [
-        "A tese é a posição central defendida pelo texto. Deve responder ao problema proposto e orientar argumentos específicos; não se resume a anunciar que o assunto é importante."
+        "A tese é a posição central defendida pelo texto. Deve responder ao problema proposto e orientar argumentos específicos; não se resume a anunciar que o assunto é importante.",
+        "Uma tese produtiva apresenta uma interpretação delimitada e defensável, não apenas uma declaração de importância. Expressões como o problema precisa ser resolvido podem indicar preocupação, mas não esclarecem o que o autor entende sobre suas causas, consequências ou possíveis obstáculos. Uma tese precisa orientar a seleção de evidências e permitir que o leitor antecipe o percurso argumentativo.",
+        "É possível anunciar dois eixos de desenvolvimento, mas o número de eixos não constitui uma fórmula obrigatória. Uma posição central também pode ser desenvolvida por mecanismos complementares ou por um contraste entre avanços e limitações. O essencial é que o desenvolvimento sustente o compromisso assumido na introdução. Se uma ideia anunciada não aparece depois, revise o planejamento ou reformule a tese."
       ],
       "worked": [
-        "Sobre acesso à leitura: A desigualdade de infraestrutura e a formação insuficiente de leitores dificultam a democratização do acesso aos livros."
+        "Sobre acesso à leitura: A desigualdade de infraestrutura e a formação insuficiente de leitores dificultam a democratização do acesso aos livros.",
+        "Para um tema hipotético sobre desperdício de alimentos, compare duas teses. A primeira afirma que o desperdício é um problema grave e deve acabar. A segunda sustenta que falhas de planejamento no consumo doméstico e obstáculos à redistribuição de excedentes contribuem para o desperdício. A segunda delimita mecanismos que podem ser explicados separadamente: compras incompatíveis com a demanda e dificuldades logísticas para aproveitar alimentos adequados ao consumo. A proposta de intervenção pode responder a esses eixos por educação sobre planejamento e aprimoramento de redes de redistribuição. Não é necessário afirmar que esses são os únicos fatores existentes; basta sustentar sua relevância no recorte adotado."
       ],
       "warnings": [
         "Não apresente uma tese tão genérica que possa ser usada em qualquer tema."
@@ -46,10 +55,13 @@ export const enemEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Recorte temático": {
       "theory": [
-        "Recorte temático determina quais dimensões, sujeitos, espaço ou circunstâncias compõem o problema. A seleção de argumentos deve permanecer vinculada a esses elementos ao longo do texto."
+        "Recorte temático determina quais dimensões, sujeitos, espaço ou circunstâncias compõem o problema. A seleção de argumentos deve permanecer vinculada a esses elementos ao longo do texto.",
+        "Delimitar o recorte significa observar as relações entre os termos da proposta. Um tema que menciona acesso, permanência ou reconhecimento exige discutir a dimensão correspondente, e não qualquer assunto relacionado ao mesmo grupo. A presença de uma circunstância temporal ou territorial também modifica quais exemplos são adequados. Use o recorte como critério para excluir informações que não contribuem diretamente para a questão.",
+        "Durante o planejamento, escreva uma pergunta que preserve todos os elementos essenciais. Depois teste cada argumento: ele explica um obstáculo, uma consequência ou uma condição pertinente à pergunta? Caso a resposta dependa de muitas etapas implícitas, explicite essas etapas ou substitua o argumento. A contextualização ampla é válida quando conduz rapidamente ao problema específico."
       ],
       "worked": [
-        "Em um tema sobre invisibilidade do trabalho de cuidado realizado por mulheres, discuta reconhecimento e divisão social desse trabalho, em vez de desigualdade de gênero de modo inespecífico."
+        "Em um tema sobre invisibilidade do trabalho de cuidado realizado por mulheres, discuta reconhecimento e divisão social desse trabalho, em vez de desigualdade de gênero de modo inespecífico.",
+        "Considere a proposta fictícia Obstáculos à permanência de estudantes trabalhadores no ensino superior brasileiro. Uma discussão sobre acesso inicial às universidades aborda uma questão próxima, mas não necessariamente explica a permanência. O conflito entre horários de trabalho e atividades acadêmicas é um eixo mais diretamente relacionado, pois pode dificultar a participação e a continuidade dos estudos. Outro eixo poderia abordar custos de deslocamento e condições de assistência estudantil. Ao desenvolver esses argumentos, mantenha a referência aos estudantes que trabalham. Uma redação sobre educação em geral, sem discutir sua relação com trabalho e permanência, perderia parte decisiva do recorte."
       ],
       "warnings": [
         "Tangenciar o tema não equivale a desenvolver integralmente o recorte."
@@ -60,10 +72,13 @@ export const enemEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Planejamento em tópicos": {
       "theory": [
-        "Antes de escrever, organize tese, argumentos, evidências e intervenção. A ordem deve permitir que cada parágrafo acrescente uma contribuição distinta, sem repetir a mesma explicação com outras palavras."
+        "Antes de escrever, organize tese, argumentos, evidências e intervenção. A ordem deve permitir que cada parágrafo acrescente uma contribuição distinta, sem repetir a mesma explicação com outras palavras.",
+        "Planejar é antecipar a função de cada unidade do texto, não redigir previamente todas as frases. Um roteiro eficiente pode registrar a posição central, a afirmação principal de cada desenvolvimento, uma evidência pertinente e a relação de cada argumento com a intervenção. Escrever palavras-chave e pequenas cadeias causais costuma ser suficiente para organizar a produção dentro do tempo disponível.",
+        "Verifique se os eixos são complementares. Dois parágrafos que atribuem o mesmo problema à falta de informação, usando expressões diferentes, podem apresentar pouca progressão. Em contrapartida, um eixo sobre acesso a recursos e outro sobre a formação necessária para utilizá-los permite explicar dimensões distintas. Reserve espaço para revisar tanto o conteúdo quanto os aspectos formais e a coerência da conclusão."
       ],
       "worked": [
-        "Plano: tese sobre exclusão digital; eixo 1, infraestrutura; eixo 2, formação; conclusão, ações relacionadas a ambos."
+        "Plano: tese sobre exclusão digital; eixo 1, infraestrutura; eixo 2, formação; conclusão, ações relacionadas a ambos.",
+        "Em um tema sobre acesso à atividade cultural, faça um plano com quatro funções. Introdução: apresentar o contraste entre a relevância social da cultura e barreiras de acesso. Desenvolvimento um: explicar como a concentração de equipamentos em determinadas regiões pode ampliar custos de deslocamento. Desenvolvimento dois: discutir como horários e formatos pouco acessíveis podem limitar a participação. Conclusão: propor programação descentralizada e horários adequados, indicando agentes e mecanismos plausíveis. Antes de redigir, examine se a intervenção responde aos fatores efetivamente discutidos. O plano pode ser ajustado durante a escrita se uma evidência melhor modificar o caminho argumentativo, desde que a tese e a conclusão permaneçam compatíveis."
       ],
       "warnings": [
         "Não gaste o tempo de produção escrevendo um rascunho excessivamente detalhado sem reservar revisão."
@@ -74,10 +89,13 @@ export const enemEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Introdução contextualizada": {
       "theory": [
-        "A introdução situa o tema e conduz à tese por uma relação lógica. Contextualizações históricas, sociais ou conceituais devem contribuir para delimitar o problema, não funcionar como enfeite."
+        "A introdução situa o tema e conduz à tese por uma relação lógica. Contextualizações históricas, sociais ou conceituais devem contribuir para delimitar o problema, não funcionar como enfeite.",
+        "Uma contextualização deve preparar o leitor para entender por que o tema constitui um problema. Pode começar por um conceito relevante, uma situação social, um contraste histórico ou uma observação sustentada. A transição para a tese precisa explicitar a conexão, evitando saltos entre assuntos. Não é obrigatório abrir com uma citação, um acontecimento histórico ou uma frase de efeito.",
+        "Uma introdução eficaz delimita o problema em poucas frases e sinaliza o percurso argumentativo. Evite apresentar toda a explicação dos mecanismos nessa etapa, pois o desenvolvimento precisa ter espaço para aprofundá-los. Também é importante distinguir informação verificável de interpretação do autor. Se não houver segurança sobre uma data ou atribuição, prefira uma contextualização que não dependa de inventar detalhes."
       ],
       "worked": [
-        "Uma introdução sobre mobilidade pode relacionar expansão urbana e distâncias entre moradia e trabalho, chegando à tese sobre transporte coletivo insuficiente."
+        "Uma introdução sobre mobilidade pode relacionar expansão urbana e distâncias entre moradia e trabalho, chegando à tese sobre transporte coletivo insuficiente.",
+        "Exemplo original: A organização dos espaços urbanos influencia as possibilidades de acesso ao trabalho, à educação e à cultura. Entretanto, quando a distribuição dos serviços não acompanha as necessidades de deslocamento da população, o direito de circular pela cidade pode ser limitado. Nesse contexto, a insuficiência do transporte coletivo e a desigualdade na localização dos equipamentos públicos dificultam a mobilidade. A primeira frase apresenta a relação entre espaço e oportunidades; a segunda delimita o problema; a terceira formula a tese. Cada frase prepara a seguinte, e os dois fatores anunciados podem orientar o desenvolvimento sem exigir uma referência decorativa."
       ],
       "warnings": [
         "Evite abertura decorada que não estabeleça relação concreta com a proposta."
@@ -88,10 +106,13 @@ export const enemEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Argumento causal": {
       "theory": [
-        "Argumentação causal explica mecanismos pelos quais determinado fator contribui para um problema. Uma boa explicação identifica as etapas intermediárias e evita confundir associação estatística com causalidade comprovada."
+        "Argumentação causal explica mecanismos pelos quais determinado fator contribui para um problema. Uma boa explicação identifica as etapas intermediárias e evita confundir associação estatística com causalidade comprovada.",
+        "Um argumento de causa precisa indicar como uma condição contribui para um resultado. Em fenômenos sociais, fatores podem interagir, produzir efeitos diferentes em contextos distintos e depender de condições intermediárias. A explicação deve reconhecer essas mediações, especialmente quando a relação não é universal. Expressões como pode contribuir para e tende a dificultar são úteis quando correspondem ao grau de certeza disponível.",
+        "Organize o raciocínio em uma sequência verificável: fator inicial, mecanismo de atuação e efeito relacionado à tese. Um exemplo ajuda a tornar o mecanismo concreto, mas não substitui a justificativa. Evite a falácia de assumir que um acontecimento posterior foi causado necessariamente pelo anterior; a ordem temporal é uma pista, não uma demonstração suficiente de causalidade."
       ],
       "worked": [
-        "Transporte público irregular aumenta incerteza no deslocamento; isso pode dificultar acesso a empregos distantes para quem depende desse serviço."
+        "Transporte público irregular aumenta incerteza no deslocamento; isso pode dificultar acesso a empregos distantes para quem depende desse serviço.",
+        "Em um tema sobre exclusão digital, o argumento de que preços elevados de equipamentos dificultam a inclusão pode ser aprofundado. Famílias com orçamento restrito precisam priorizar despesas essenciais; se dispositivos e conexão representam gastos adicionais significativos, o acesso doméstico pode se tornar intermitente ou inexistente. Isso limita oportunidades de utilizar serviços digitais, realizar atividades escolares ou buscar informações. A sequência explicita por que o custo interfere na participação. Ela não afirma que toda família de baixa renda está desconectada nem que o preço é a única causa do problema. Outros fatores, como infraestrutura regional e acessibilidade, podem ser examinados em argumentos complementares."
       ],
       "warnings": [
         "Não afirme que uma causa isolada explica todo fenômeno social complexo."
@@ -102,10 +123,13 @@ export const enemEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Argumento por consequência": {
       "theory": [
-        "Esse argumento evidencia efeitos de uma situação e explica por que o problema merece atenção. Os efeitos precisam ser plausíveis, específicos e ligados ao grupo ou contexto discutido."
+        "Esse argumento evidencia efeitos de uma situação e explica por que o problema merece atenção. Os efeitos precisam ser plausíveis, específicos e ligados ao grupo ou contexto discutido.",
+        "Argumentar por consequências significa demonstrar a relevância de um problema mediante seus efeitos. Diferencie consequências imediatas, como uma dificuldade concreta de acesso, de efeitos acumulados que podem aparecer ao longo do tempo. Essa distinção permite desenvolver cadeias explicativas sem apresentar cenários extremos como resultados inevitáveis.",
+        "Uma consequência deve ser ligada ao fator discutido e ao grupo afetado. Se o texto afirma que um problema prejudica a cidadania, explique quais formas de participação são comprometidas e por qual mecanismo. Também é possível reconhecer condições que reduzem ou ampliam o impacto. Quanto mais precisa for a explicação, menor a necessidade de adjetivos alarmistas para convencer o leitor."
       ],
       "worked": [
-        "Falta de saneamento pode elevar exposição a agentes infecciosos, gerar afastamentos escolares e comprometer oportunidades educacionais."
+        "Falta de saneamento pode elevar exposição a agentes infecciosos, gerar afastamentos escolares e comprometer oportunidades educacionais.",
+        "Em uma proposta sobre ausência de acessibilidade em espaços culturais, uma consequência imediata é a dificuldade de participação de pessoas que encontram barreiras físicas, sensoriais ou comunicacionais. Quando essas limitações persistem, podem reduzir oportunidades de convivência, aprendizagem e acesso a atividades culturais. O argumento pode conectar essa exclusão à desigualdade no exercício de direitos, explicitando que o problema não está nas características das pessoas, mas na interação entre suas necessidades e as barreiras do ambiente. Para sustentar o raciocínio, descreva um exemplo, como uma exposição que oferece informações somente em formato visual. A proposta de intervenção pode abordar justamente a diversificação de formatos."
       ],
       "warnings": [
         "Não apresente consequências alarmistas sem mecanismo ou evidência."
@@ -116,10 +140,13 @@ export const enemEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Repertório sociocultural pertinente": {
       "theory": [
-        "Repertório inclui conhecimentos históricos, científicos, filosóficos, artísticos e sociais mobilizados para interpretar o problema. Pertinência exige conexão com o tema; produtividade exige explicar como o conhecimento sustenta o argumento."
+        "Repertório inclui conhecimentos históricos, científicos, filosóficos, artísticos e sociais mobilizados para interpretar o problema. Pertinência exige conexão com o tema; produtividade exige explicar como o conhecimento sustenta o argumento.",
+        "O repertório deve funcionar como instrumento de interpretação. Uma obra artística pode ilustrar uma representação social; um conceito filosófico pode orientar a análise de uma questão ética; conhecimentos históricos podem explicar a formação de determinadas instituições. O valor argumentativo depende da relação estabelecida entre esse conhecimento e a afirmação defendida, não do prestígio do nome citado.",
+        "Antes de inserir uma referência, pergunte qual ideia será mobilizada e que parte do argumento ela ajuda a explicar. Se o parágrafo permanecer idêntico após a retirada da referência, talvez ela esteja exercendo apenas função ornamental. Não atribua frases a autores quando não conhece sua origem. É preferível apresentar corretamente um conceito e explicar sua pertinência do que inventar citações ou números para parecer erudito."
       ],
       "worked": [
-        "O conceito de direito à cidade pode apoiar discussão sobre mobilidade ao relacionar acesso desigual a serviços e participação urbana."
+        "O conceito de direito à cidade pode apoiar discussão sobre mobilidade ao relacionar acesso desigual a serviços e participação urbana.",
+        "Em um tema sobre democratização do acesso à cidade, o conceito de direito à cidade permite discutir a participação na vida urbana e o acesso a serviços e oportunidades. Ao relacionar esse conceito à concentração espacial de equipamentos públicos, o estudante pode explicar que a distância e o custo dos deslocamentos afetam a possibilidade concreta de utilizar esses espaços. A referência não encerra a análise: ela fornece um fundamento para interpretar a desigualdade. Compare com uma frase que apenas menciona um filósofo famoso e passa imediatamente para outro assunto. Nesse segundo caso, o repertório não estabelece relação demonstrável com a tese."
       ],
       "warnings": [
         "Não invente citações, estatísticas ou atribuições a autores; uma referência sem análise é insuficiente."
@@ -130,10 +157,13 @@ export const enemEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Uso de dados": {
       "theory": [
-        "Dados podem fortalecer argumentos quando apresentam unidade, contexto, fonte e interpretação coerentes. Compare grandezas equivalentes e explique o que o indicador permite concluir."
+        "Dados podem fortalecer argumentos quando apresentam unidade, contexto, fonte e interpretação coerentes. Compare grandezas equivalentes e explique o que o indicador permite concluir.",
+        "Um indicador deve ser interpretado à luz de sua definição. Uma taxa de acesso à internet pode considerar pessoas, domicílios ou estabelecimentos, e esses denominadores não são equivalentes. Observe a população de referência, o período da coleta, a unidade e o alcance geográfico. Dados provenientes de metodologias diferentes podem exigir cuidados adicionais antes de uma comparação.",
+        "Dados quantitativos sustentam afirmações proporcionais ao que medem. Uma diferença observada entre grupos pode mostrar desigualdade, mas não identificar sozinha sua causa. Quando não se conhece a informação com segurança, evite inventar um percentual ou atribuí-lo a uma instituição. É possível construir argumentos sólidos por meio de mecanismos explicativos e conhecimentos verificáveis sem utilizar números específicos."
       ],
       "worked": [
-        "Exemplo fictício: se 30 de 100 domicílios não têm conexão, a proporção é 30%; o dado indica ausência de acesso naquele grupo, não sua causa."
+        "Exemplo fictício: se 30 de 100 domicílios não têm conexão, a proporção é 30%; o dado indica ausência de acesso naquele grupo, não sua causa.",
+        "Exemplo didático fictício: em uma pesquisa com 200 domicílios da região A, 160 possuem conexão; em outra com 100 domicílios da região B, 60 possuem conexão. As taxas são 80% e 60%, diferença de 20 pontos percentuais. O total combinado é 220 de 300, aproximadamente 73,3%, e não a média simples de 70%. Esse cálculo revela diferenças nas amostras, mas não prova que a localização seja a causa. Para usar informações semelhantes em uma redação, seria necessário conhecer uma fonte real, sua metodologia e seu período. Depois, explique como a disparidade se relaciona à tese."
       ],
       "warnings": [
         "Não invente números na redação nem confunda percentual com pontos percentuais."
@@ -144,10 +174,13 @@ export const enemEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Parágrafo de desenvolvimento": {
       "theory": [
-        "Um parágrafo argumentativo costuma apresentar uma afirmação focal, explicá-la, mobilizar evidência ou exemplo e relacioná-la à tese. O fechamento deve consolidar a contribuição daquele eixo."
+        "Um parágrafo argumentativo costuma apresentar uma afirmação focal, explicá-la, mobilizar evidência ou exemplo e relacioná-la à tese. O fechamento deve consolidar a contribuição daquele eixo.",
+        "O tópico frasal apresenta a ideia que o parágrafo pretende demonstrar. A explicação deve desenvolver essa ideia por relações de causa, consequência, comparação, exemplificação ou outros procedimentos pertinentes. Uma evidência pode reforçar a afirmação, desde que seja interpretada. O encerramento consolida a contribuição do argumento para a tese, sem necessariamente repetir sua formulação literal.",
+        "Não existe uma quantidade fixa de frases que garanta um bom desenvolvimento. Um parágrafo precisa ter unidade, progressão e suficiente explicação para que o leitor compreenda o raciocínio. Quando dois assuntos independentes aparecem misturados, pode ser necessário separá-los. Quando várias frases repetem a mesma conclusão com sinônimos, substitua parte da repetição por análise dos mecanismos."
       ],
       "worked": [
-        "Tópico: infraestrutura insuficiente limita acesso digital. Explique custo e disponibilidade, exemplifique a barreira e relacione-a à desigualdade de oportunidades."
+        "Tópico: infraestrutura insuficiente limita acesso digital. Explique custo e disponibilidade, exemplifique a barreira e relacione-a à desigualdade de oportunidades.",
+        "Exemplo original: A concentração de bibliotecas em áreas centrais pode dificultar a formação de leitores em bairros distantes. Isso ocorre porque o deslocamento exige tempo e recursos, o que restringe a frequência de visitas de pessoas com menor disponibilidade. Além disso, quando a comunidade não dispõe de alternativas próximas, o acesso regular a acervos e atividades de mediação torna-se mais difícil. Assim, a distribuição territorial dos equipamentos culturais constitui uma dimensão da desigualdade de acesso à leitura. O tópico estabelece o fator analisado, as frases seguintes explicam seu funcionamento e o fechamento conecta a análise ao tema. Uma evidência empírica real poderia complementar o raciocínio."
       ],
       "warnings": [
         "Não acumule exemplos sem explicar sua relação com o argumento."
@@ -158,10 +191,13 @@ export const enemEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Coesão referencial": {
       "theory": [
-        "Coesão referencial estabelece continuidade por pronomes, demonstrativos, sinônimos contextuais e retomadas de ideias. O leitor deve identificar com clareza o referente de cada expressão."
+        "Coesão referencial estabelece continuidade por pronomes, demonstrativos, sinônimos contextuais e retomadas de ideias. O leitor deve identificar com clareza o referente de cada expressão.",
+        "Os mecanismos referenciais podem retomar uma entidade, uma expressão ou uma ideia inteira. Pronomes pessoais, demonstrativos e grupos nominais definidos permitem manter continuidade sem repetir todas as palavras. A escolha precisa preservar o sentido: substituir um termo por outro aparentemente equivalente pode modificar o conceito ou ampliar indevidamente o grupo mencionado.",
+        "A ambiguidade ocorre quando uma retomada admite mais de um referente plausível. Em frases com dois sujeitos ou várias entidades próximas, o leitor pode não saber a quem se referem ele, ela, isso ou seu. Para corrigir, repita seletivamente o substantivo ou use uma expressão que identifique claramente o elemento retomado. Repetição controlada é preferível a uma substituição imprecisa."
       ],
       "worked": [
-        "A falta de bibliotecas limita o acesso à leitura. Essa carência afeta especialmente comunidades sem alternativas próximas."
+        "A falta de bibliotecas limita o acesso à leitura. Essa carência afeta especialmente comunidades sem alternativas próximas.",
+        "Compare: A escola apresentou o projeto à associação comunitária, mas ela não conseguiu divulgar suas atividades. A expressão ela pode retomar escola ou associação, e suas pode remeter a entidades diferentes. Uma versão mais precisa seria: A escola apresentou o projeto à associação comunitária, mas a associação não conseguiu divulgar as atividades previstas. Em outra sequência, A ausência de internet dificulta o acesso a serviços públicos. Essa barreira pode comprometer a autonomia dos usuários, o demonstrativo retoma claramente a dificuldade anterior. Ao revisar, marque cada pronome e identifique seu referente. Se houver duas interpretações relevantes, reformule a frase sem modificar a informação pretendida."
       ],
       "warnings": [
         "Evite retomadas ambíguas quando há vários referentes possíveis."
@@ -172,10 +208,13 @@ export const enemEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Conectivos de oposição": {
       "theory": [
-        "Conectivos adversativos e concessivos estabelecem contraste entre proposições, como mas, porém, entretanto e embora. A seleção precisa corresponder à relação lógica e à sintaxe."
+        "Conectivos adversativos e concessivos estabelecem contraste entre proposições, como mas, porém, entretanto e embora. A seleção precisa corresponder à relação lógica e à sintaxe.",
+        "Conjunções adversativas coordenam estruturas, enquanto conjunções concessivas introduzem uma circunstância que não impede a realização do conteúdo principal. Embora, ainda que e mesmo que podem exigir construções verbais diferentes das utilizadas com mas e porém. A escolha deve respeitar tanto a relação semântica quanto a organização sintática do período.",
+        "A oposição argumentativa é útil para reconhecer uma condição favorável e demonstrar por que ela não resolve completamente o problema. Esse procedimento pode evitar afirmações absolutas e tornar a tese mais precisa. Porém, o contraste precisa ser real: não basta inserir um conectivo sofisticado entre duas ideias que apenas se complementam. A pontuação também depende da posição e da função da expressão utilizada."
       ],
       "worked": [
-        "Embora haja oferta de cursos, barreiras de transporte podem limitar a participação. A concessão reconhece uma condição sem eliminar a tese."
+        "Embora haja oferta de cursos, barreiras de transporte podem limitar a participação. A concessão reconhece uma condição sem eliminar a tese.",
+        "Compare as construções: Existem plataformas gratuitas de aprendizagem, mas parte da população enfrenta dificuldades de conexão. Embora existam plataformas gratuitas de aprendizagem, parte da população enfrenta dificuldades de conexão. As duas reconhecem uma oferta e apresentam uma limitação; na segunda, a concessão aparece subordinada à ideia principal. Em um desenvolvimento sobre exclusão digital, esse contraste permite mostrar que disponibilizar serviços não garante acesso efetivo. Já a frase Existem plataformas gratuitas; entretanto, elas oferecem cursos gratuitos apresenta redundância, não oposição significativa. Para revisar, substitua mentalmente o conectivo por uma explicação da relação. Se não houver expectativa contrariada ou contraste, utilize outro recurso de ligação."
       ],
       "warnings": [
         "Não use entretanto para acrescentar uma ideia sem oposição."
@@ -186,10 +225,13 @@ export const enemEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Conectivos de conclusão": {
       "theory": [
-        "Portanto, assim e desse modo podem sinalizar conclusão ou consequência inferida. Seu uso exige que a ideia seguinte decorra do raciocínio anterior, em vez de introduzir informação desconexa."
+        "Portanto, assim e desse modo podem sinalizar conclusão ou consequência inferida. Seu uso exige que a ideia seguinte decorra do raciocínio anterior, em vez de introduzir informação desconexa.",
+        "Conclusão e consequência são relações próximas, mas não idênticas em todos os contextos. Uma consequência descreve um efeito atribuído a uma condição; uma conclusão apresenta uma inferência sustentada pelo raciocínio anterior. Expressões como portanto e por conseguinte podem estabelecer essas relações, desde que o encadeamento seja compreensível para o leitor.",
+        "A coesão entre períodos não substitui coerência lógica. Uma conclusão precisa decorrer das premissas ou das evidências apresentadas, sem acrescentar uma afirmação muito mais ampla do que elas permitem. Na conclusão da redação, evite introduzir um eixo argumentativo inteiramente novo que não tenha sido desenvolvido. O fechamento deve encaminhar uma resposta ao problema a partir das análises anteriores."
       ],
       "worked": [
-        "O acesso depende de infraestrutura e formação. Portanto, políticas que abordem ambas as barreiras podem ampliar a participação."
+        "O acesso depende de infraestrutura e formação. Portanto, políticas que abordem ambas as barreiras podem ampliar a participação.",
+        "Considere: A concentração de serviços em regiões centrais exige deslocamentos mais longos para moradores de áreas periféricas. O custo e o tempo de transporte podem restringir a utilização desses serviços. Portanto, ampliar alternativas de atendimento territorialmente distribuídas pode reduzir parte das barreiras identificadas. A conclusão é compatível com o mecanismo explicado e não promete resolver todas as desigualdades. Compare com: Portanto, todos os problemas urbanos serão eliminados pela construção de bibliotecas. Essa afirmação extrapola as premissas. Ao revisar um conectivo conclusivo, pergunte quais informações sustentam a ideia seguinte e se elas são suficientes para justificar sua extensão."
       ],
       "warnings": [
         "Conectivo conclusivo não torna válido um raciocínio sem premissas suficientes."
@@ -200,10 +242,13 @@ export const enemEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Norma-padrão": {
       "theory": [
-        "A escrita formal exige atenção a concordância, regência, pontuação, ortografia e construção sintática. Revisar envolve identificar sujeito e verbo, relações entre termos e limites das orações."
+        "A escrita formal exige atenção a concordância, regência, pontuação, ortografia e construção sintática. Revisar envolve identificar sujeito e verbo, relações entre termos e limites das orações.",
+        "A revisão gramatical pode ser organizada por categorias. Na concordância verbal, encontre o núcleo do sujeito e verifique a flexão do verbo. Na concordância nominal, examine as relações entre substantivos, artigos e adjetivos. Na regência, verifique a preposição exigida pela construção. A pontuação deve refletir as relações sintáticas, e não simplesmente as pausas realizadas na leitura oral.",
+        "Períodos excessivamente longos podem dificultar a identificação das relações entre orações. Dividir uma frase em duas unidades bem articuladas pode melhorar a clareza sem empobrecer o argumento. Observe também a repetição de estruturas, o emprego de pronomes e a precisão vocabular. A escrita formal não exige palavras raras: exige escolhas adequadas, coerentes e compreensíveis."
       ],
       "worked": [
-        "Os problemas de infraestrutura dificultam o acesso. O núcleo plural problemas determina dificultam."
+        "Os problemas de infraestrutura dificultam o acesso. O núcleo plural problemas determina dificultam.",
+        "Examine a frase: A falta de investimentos e a distância dos serviços, dificulta o acesso da população à cultura. Há dois problemas: a vírgula separa o sujeito composto do verbo sem motivo sintático e o verbo deve concordar com os dois núcleos. A correção é: A falta de investimentos e a distância dos serviços dificultam o acesso da população à cultura. A crase em à cultura decorre da combinação da preposição a, exigida por acesso nesse contexto, com o artigo feminino a. Em uma revisão, trabalhe por etapas: primeiro estrutura e concordância, depois regência, pontuação e ortografia. Isso reduz a chance de corrigir um aspecto e deixar outro passar despercebido."
       ],
       "warnings": [
         "Evite separar sujeito e verbo por vírgula sem razão sintática."
@@ -214,10 +259,13 @@ export const enemEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Evite generalizações": {
       "theory": [
-        "Generalizações indevidas atribuem uma característica a todos os integrantes de um grupo sem evidência suficiente. Delimite sujeitos, contexto e grau de certeza com expressões precisas."
+        "Generalizações indevidas atribuem uma característica a todos os integrantes de um grupo sem evidência suficiente. Delimite sujeitos, contexto e grau de certeza com expressões precisas.",
+        "Uma afirmação generalizante é problemática quando atribui a uma população inteira um comportamento que não foi demonstrado. Grupos sociais apresentam diversidade interna, e condições de acesso a recursos, experiências e oportunidades variam. A precisão exige delimitar o contexto, indicar o mecanismo analisado e ajustar a intensidade da afirmação às evidências disponíveis.",
+        "Reconhecer diversidade não significa enfraquecer toda posição com expressões vagas. É possível formular uma tese firme sobre um problema estrutural sem afirmar que todos os indivíduos enfrentam exatamente as mesmas condições. Distinga tendências populacionais de características individuais e evite transformar correlações em explicações universais. Generalizações também podem produzir estereótipos que deslocam a análise de barreiras sociais para julgamentos sobre pessoas."
       ],
       "worked": [
-        "Em vez de 'todos os jovens abandonaram a leitura', escreva que determinadas barreiras podem reduzir o acesso à leitura entre grupos específicos, quando sustentado por evidências."
+        "Em vez de 'todos os jovens abandonaram a leitura', escreva que determinadas barreiras podem reduzir o acesso à leitura entre grupos específicos, quando sustentado por evidências.",
+        "Compare: Os idosos não conseguem utilizar a tecnologia porque não querem aprender. Essa frase atribui uma motivação uniforme a um grupo diverso e não apresenta evidência. Uma reformulação argumentativa seria: Interfaces pouco acessíveis e oportunidades limitadas de formação digital podem dificultar o uso autônomo de determinados serviços por parte de pessoas idosas. A segunda versão identifica fatores analisáveis e não presume incapacidade ou falta de interesse. O desenvolvimento pode explicar como tamanho de texto, navegação complexa e ausência de orientação interferem na experiência de alguns usuários. Assim, a intervenção se volta à acessibilidade e à formação, em vez de responsabilizar indistintamente um grupo pelo problema."
       ],
       "warnings": [
         "Não substitua precisão por expressões absolutas como sempre, nunca e todos."
@@ -228,10 +276,13 @@ export const enemEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Intervenção: agente": {
       "theory": [
-        "O agente identifica quem poderá executar a proposta de intervenção. Deve possuir competência ou capacidade plausível para realizar a ação; a especificidade melhora a compreensão."
+        "O agente identifica quem poderá executar a proposta de intervenção. Deve possuir competência ou capacidade plausível para realizar a ação; a especificidade melhora a compreensão.",
+        "A escolha do agente deve considerar a capacidade concreta de executar a medida proposta. Órgãos públicos podem atuar na formulação, coordenação e execução de políticas conforme suas competências; instituições educacionais podem organizar atividades pedagógicas; organizações da sociedade civil e empresas podem participar de ações compatíveis com seus recursos e responsabilidades. Não é necessário escolher sempre o mesmo tipo de agente.",
+        "Em propostas com vários participantes, explicite a função de cada um. A cooperação entre agentes pode ser útil quando uma medida exige competências complementares, mas não substitui a descrição da ação. Evite atribuições genéricas como o governo deve resolver o problema, sem explicar qual esfera ou estrutura poderia atuar. Ao mencionar uma instituição específica, não invente competências jurídicas ou obrigações que você desconhece."
       ],
       "worked": [
-        "Secretarias municipais de educação podem coordenar iniciativas de acesso a bibliotecas escolares em suas redes."
+        "Secretarias municipais de educação podem coordenar iniciativas de acesso a bibliotecas escolares em suas redes.",
+        "Para um tema sobre acesso à leitura nas escolas, uma proposta possível atribui à secretaria municipal de educação a coordenação de iniciativas na rede municipal, em colaboração com equipes escolares. A secretaria poderia organizar a distribuição de acervos e a formação de profissionais, enquanto as escolas promoveriam atividades de mediação compatíveis com seu contexto. O agente foi escolhido pela relação com o serviço analisado, e a divisão de funções esclarece a implementação. Se o problema fosse o acesso a bibliotecas comunitárias fora das escolas, outros agentes poderiam ser mais pertinentes. A adequação depende do recorte e da ação, não da mera presença de uma instituição conhecida."
       ],
       "warnings": [
         "Não atribua a uma instituição funções sem relação com suas competências."
@@ -242,10 +293,13 @@ export const enemEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Intervenção: ação e meio": {
       "theory": [
-        "A ação descreve o que será feito; o meio explica como a medida será executada. Ambos devem responder ao problema discutido e formar uma proposta concreta."
+        "A ação descreve o que será feito; o meio explica como a medida será executada. Ambos devem responder ao problema discutido e formar uma proposta concreta.",
+        "A ação estabelece o que será realizado, preferencialmente por meio de um verbo que indique uma medida identificável. O meio descreve o instrumento, procedimento ou estratégia pela qual essa medida poderá ocorrer. A distinção ajuda a transformar uma intenção abstrata em uma proposta que o leitor consegue compreender. Verbos como ampliar, oferecer, adaptar e fiscalizar devem receber complementos específicos.",
+        "A viabilidade argumentativa não exige elaborar um orçamento completo ou um projeto executivo. Exige, contudo, que a medida seja plausível e dialogue com os obstáculos discutidos. Se o desenvolvimento identificou barreiras de acessibilidade, uma campanha genérica de conscientização pode ser insuficiente. O meio deve atuar sobre o mecanismo do problema, considerando a população e os contextos mencionados."
       ],
       "worked": [
-        "Ação: ampliar acesso a materiais de leitura. Meio: disponibilizar acervos itinerantes em escolas e centros comunitários."
+        "Ação: ampliar acesso a materiais de leitura. Meio: disponibilizar acervos itinerantes em escolas e centros comunitários.",
+        "Em um tema sobre dificuldades de acesso a serviços digitais, uma proposta poderia estabelecer como ação a ampliação de oportunidades de formação e atendimento assistido. O meio consistiria na realização de oficinas presenciais em equipamentos comunitários e na disponibilização de orientações acessíveis para tarefas frequentes, como localizar informações e utilizar serviços públicos. A ação indica a mudança pretendida na oferta de apoio; o meio esclarece como essa oferta será concretizada. Se a tese também discutiu interfaces inacessíveis, uma medida complementar poderia abordar a revisão de formulários e canais de atendimento. A ligação entre diagnóstico e execução é mais relevante do que acumular medidas desconectadas."
       ],
       "warnings": [
         "Não apresente apenas 'conscientizar a sociedade' sem explicar a execução."
@@ -256,10 +310,13 @@ export const enemEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Intervenção: finalidade e detalhe": {
       "theory": [
-        "Finalidade explica o resultado pretendido; detalhamento acrescenta informação relevante sobre agente, ação, meio ou efeito. Uma proposta coerente permite entender o que se busca e como será desenvolvido."
+        "Finalidade explica o resultado pretendido; detalhamento acrescenta informação relevante sobre agente, ação, meio ou efeito. Uma proposta coerente permite entender o que se busca e como será desenvolvido.",
+        "A finalidade responde à pergunta para quê e deve se relacionar ao problema discutido. Ela não é necessariamente a garantia de um resultado, mas o objetivo que orienta a intervenção. Expressões como a fim de, com o objetivo de e de modo a podem introduzir essa dimensão, desde que a relação entre a ação e o efeito pretendido seja plausível.",
+        "O detalhamento acrescenta especificidade a algum componente da proposta. Pode explicar público prioritário, modo de execução, responsabilidade de um agente, condições de acesso ou acompanhamento. Não precisa aparecer como um elemento isolado ou seguir uma ordem rígida. O importante é que acrescente informação e torne a medida mais compreensível, em vez de apenas repetir o que já foi declarado."
       ],
       "worked": [
-        "Finalidade: reduzir barreiras de acesso à leitura. Detalhe: priorizar bairros sem biblioteca e oferecer horários compatíveis com a comunidade."
+        "Finalidade: reduzir barreiras de acesso à leitura. Detalhe: priorizar bairros sem biblioteca e oferecer horários compatíveis com a comunidade.",
+        "Considere uma intervenção para reduzir barreiras de acesso à cultura. Um agente municipal responsável por políticas culturais pode organizar atividades itinerantes por meio da utilização de equipamentos públicos próximos às comunidades, com a finalidade de ampliar oportunidades de participação. Como detalhe, a programação pode priorizar territórios com oferta reduzida e contemplar horários variados e recursos de acessibilidade. A finalidade explica por que a medida é proposta; o detalhamento esclarece como considerar diferentes necessidades de participação. O resultado não deve ser apresentado como certeza absoluta. A proposta pode indicar acompanhamento da frequência e consulta aos participantes para orientar ajustes, quando isso for pertinente ao desenvolvimento do texto."
       ],
       "warnings": [
         "Não confunda detalhamento com repetição da finalidade em outras palavras."
@@ -270,10 +327,13 @@ export const enemEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Revisão final e direitos humanos": {
       "theory": [
-        "A revisão final verifica aderência ao tema, consistência dos argumentos, coesão, norma-padrão e proposta de intervenção compatível com direitos humanos. A proposta deve combater o problema sem violar dignidade ou promover discriminação."
+        "A revisão final verifica aderência ao tema, consistência dos argumentos, coesão, norma-padrão e proposta de intervenção compatível com direitos humanos. A proposta deve combater o problema sem violar dignidade ou promover discriminação.",
+        "A revisão deve começar pelo conteúdo: releia a proposta, confira a tese, examine se os argumentos realmente a sustentam e verifique a relação entre desenvolvimento e intervenção. Depois revise coesão, concordância, pontuação e ortografia. Essa sequência evita gastar todo o tempo corrigindo detalhes linguísticos enquanto permanecem problemas centrais de interpretação ou argumentação.",
+        "O respeito aos direitos humanos exige que a proposta não promova violência, discriminação ou supressão arbitrária da dignidade das pessoas. Uma medida pode estabelecer regras e responsabilidades sem tratar grupos sociais como obstáculos a serem eliminados. Diferencie enfrentar um comportamento prejudicial de punir indiscriminadamente uma população. A intervenção deve considerar os sujeitos afetados e favorecer soluções coerentes com a proteção de direitos."
       ],
       "worked": [
-        "Em um tema de inclusão, proponha acessibilidade e formação de profissionais, não exclusão de pessoas que enfrentam barreiras."
+        "Em um tema de inclusão, proponha acessibilidade e formação de profissionais, não exclusão de pessoas que enfrentam barreiras.",
+        "Imagine uma redação sobre exclusão de pessoas com deficiência em atividades culturais. Uma conclusão que propõe impedir sua participação para evitar dificuldades não enfrenta as barreiras e reproduz a exclusão. Uma alternativa seria adaptar espaços e materiais, capacitar equipes e disponibilizar diferentes formas de comunicação, buscando ampliar a participação em condições de igualdade. Na revisão final, verifique se o agente pode coordenar a medida, se ação e meio estão identificáveis, se a finalidade responde à tese e se existe detalhamento pertinente. Depois confira se a proposta preserva dignidade e autonomia. Por fim, procure referências inventadas, afirmações absolutas e problemas de escrita que possam comprometer a clareza."
       ],
       "warnings": [
         "Não confunda respeito a direitos humanos com necessidade de inserir uma frase decorada."
