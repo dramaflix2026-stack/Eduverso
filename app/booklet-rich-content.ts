@@ -18564,11 +18564,816 @@ const biologyEditorial:Record<string,Record<string,DeepChapter>> = {
         "Anfioxos são cordados não vertebrados."
       ]
     }
+  },
+  "Células": {
+    "Membrana plasmática": {
+      "theory": [
+        "A bicamada fosfolipídica separa meios aquosos e incorpora proteínas responsáveis por transporte, sinalização e adesão. A assimetria dos folhetos e a composição lipídica influenciam suas propriedades."
+      ],
+      "worked": [
+        "O oxigênio atravessa a bicamada por difusão; a glicose depende frequentemente de transportadores. A seletividade decorre das características do soluto e da membrana."
+      ],
+      "warnings": [
+        "O mosaico fluido não significa distribuição completamente aleatória de todos os componentes."
+      ],
+      "check": [
+        "Íons geralmente necessitam de canais ou transportadores para atravessar a bicamada."
+      ]
+    },
+    "Citoplasma e organelas": {
+      "theory": [
+        "O citoplasma eucariótico compreende citosol, organelas e estruturas associadas, excluindo o núcleo na definição usual. A compartimentalização permite manter condições específicas para reações distintas."
+      ],
+      "worked": [
+        "Uma proteína destinada à secreção é traduzida por ribossomos associados ao retículo, processada no Golgi e transportada em vesículas à superfície celular."
+      ],
+      "warnings": [
+        "Citosol não é sinônimo de todo o citoplasma."
+      ],
+      "check": [
+        "A glicólise ocorre no citosol."
+      ]
+    },
+    "Núcleo e DNA": {
+      "theory": [
+        "O núcleo eucariótico abriga grande parte do DNA, organizado em cromatina. O envelope nuclear contém poros que regulam trocas; replicação e transcrição nucleares precedem outros processos de expressão gênica."
+      ],
+      "worked": [
+        "Um gene transcrito em pré-RNA mensageiro pode sofrer processamento e ser exportado ao citoplasma, onde ribossomos realizam tradução."
+      ],
+      "warnings": [
+        "Nem todo DNA eucariótico está no núcleo: mitocôndrias e plastídios podem possuir genomas."
+      ],
+      "check": [
+        "A tradução de RNA mensageiro nuclear ocorre predominantemente no citoplasma."
+      ]
+    },
+    "Células vegetais e animais": {
+      "theory": [
+        "Ambas possuem organização eucariótica, com membrana, núcleo e mitocôndrias típicas. Células vegetais apresentam parede de celulose, plastídios e vacúolos característicos; células animais possuem matriz extracelular distinta."
+      ],
+      "worked": [
+        "Uma célula vegetal em meio hipotônico pode ganhar água e tornar-se túrgida graças à resistência da parede; uma hemácia pode sofrer lise em condição semelhante."
+      ],
+      "warnings": [
+        "Células vegetais também respiram e nem todas contêm cloroplastos."
+      ],
+      "check": [
+        "Parede celular de celulose é característica de células vegetais típicas."
+      ]
+    },
+    "Teoria celular": {
+      "theory": [
+        "A célula é unidade básica da organização dos organismos celulares e novas células derivam de células anteriores. Continuidade genética e metabolismo são elementos fundamentais dessa organização."
+      ],
+      "worked": [
+        "Um epitélio lesionado pode ser renovado pela proliferação de células progenitoras, demonstrando origem celular a partir de células preexistentes."
+      ],
+      "warnings": [
+        "Vírus não constituem células e dependem de hospedeiros para replicação."
+      ],
+      "check": [
+        "Organismos unicelulares realizam funções vitais em uma célula."
+      ]
+    },
+    "Procariontes e eucariontes": {
+      "theory": [
+        "Bactérias e arqueias possuem organização procariótica sem núcleo membranoso; eucariontes possuem compartimentalização nuclear. Membranas, DNA e ribossomos são compartilhados pelos organismos celulares."
+      ],
+      "worked": [
+        "Em uma bactéria, transcrição e tradução podem estar acopladas espacialmente; em células eucarióticas, a transcrição nuclear e a tradução citoplasmática são separadas pelo envelope."
+      ],
+      "warnings": [
+        "A ausência de núcleo não implica ausência de organização interna ou DNA."
+      ],
+      "check": [
+        "Arqueias não são um subgrupo de bactérias."
+      ]
+    },
+    "Difusão simples": {
+      "theory": [
+        "Difusão resulta de movimentos térmicos e diferenças de potencial químico. Para transporte através de uma membrana, a permeabilidade e o gradiente influenciam o fluxo."
+      ],
+      "worked": [
+        "Se a concentração de O₂ é maior no exterior que no interior de uma célula consumidora de oxigênio, há tendência de entrada líquida de O₂ por difusão."
+      ],
+      "warnings": [
+        "Não confunda fluxo líquido com movimento individual de moléculas, que continua no equilíbrio."
+      ],
+      "check": [
+        "Difusão simples não exige um transportador específico."
+      ]
+    },
+    "Osmose": {
+      "theory": [
+        "Osmose corresponde ao fluxo líquido de água através de membrana seletiva em resposta a diferenças de potencial químico. Solutos efetivamente não permeantes influenciam a tonicidade."
+      ],
+      "worked": [
+        "Em solução hipertônica de solutos não permeantes, uma hemácia perde água e reduz seu volume; uma célula vegetal pode sofrer plasmólise."
+      ],
+      "warnings": [
+        "A direção do fluxo não depende apenas da contagem total de partículas se solutos atravessam a membrana."
+      ],
+      "check": [
+        "A parede vegetal limita expansão e permite desenvolvimento de turgor."
+      ]
+    },
+    "Transporte ativo": {
+      "theory": [
+        "O transporte ativo pode mover espécies contra gradientes eletroquímicos. O primário utiliza diretamente uma fonte energética; o secundário acopla o movimento a um gradiente previamente estabelecido."
+      ],
+      "worked": [
+        "A Na⁺/K⁺-ATPase exporta três Na⁺ e importa dois K⁺ por ATP hidrolisado em seu ciclo típico, sustentando gradientes úteis a outros transportadores."
+      ],
+      "warnings": [
+        "Canais passivos não se tornam bombas simplesmente por serem proteínas."
+      ],
+      "check": [
+        "Um cotransportador pode utilizar energia armazenada no gradiente de Na⁺."
+      ]
+    },
+    "Citoplasma e citoesqueleto": {
+      "theory": [
+        "O citoesqueleto inclui filamentos de actina, microtúbulos e filamentos intermediários em células animais típicas. Participa da forma, transporte intracelular, divisão e motilidade."
+      ],
+      "worked": [
+        "Proteínas motoras transportam vesículas ao longo de microtúbulos; actina e miosina participam do anel contrátil na citocinese animal."
+      ],
+      "warnings": [
+        "O citoesqueleto é dinâmico, não uma armação imóvel."
+      ],
+      "check": [
+        "Microtúbulos integram o fuso mitótico."
+      ]
+    },
+    "Ribossomos": {
+      "theory": [
+        "Ribossomos coordenam decodificação de códons e formação de ligações peptídicas. RNA ribossômico desempenha papel catalítico; RNAs transportadores entregam aminoácidos."
+      ],
+      "worked": [
+        "Em uma sequência de RNA mensageiro AUG-GCU-UAA, o código padrão determina início com metionina, alanina e término da tradução."
+      ],
+      "warnings": [
+        "Códons de parada não especificam aminoácido no código genético padrão."
+      ],
+      "check": [
+        "Ribossomos livres e ligados ao retículo possuem a mesma função básica de tradução."
+      ]
+    },
+    "Retículo endoplasmático": {
+      "theory": [
+        "Retículo rugoso recebe proteínas em síntese destinadas ao sistema endomembranar ou secreção; o liso participa de síntese lipídica e armazenamento de cálcio, entre outras funções."
+      ],
+      "worked": [
+        "A remoção ou falha de um sinal de endereçamento pode impedir a entrada de uma proteína secretória na via do retículo."
+      ],
+      "warnings": [
+        "A presença de ribossomos explica a aparência rugosa; o retículo não sintetiza proteínas sozinho."
+      ],
+      "check": [
+        "Proteínas de membrana frequentemente passam pelo retículo rugoso."
+      ]
+    },
+    "Complexo de Golgi": {
+      "theory": [
+        "Cisternas de Golgi modificam e classificam componentes da via secretória. O tráfego entre regiões cis, mediais e trans permite maturação e distribuição de produtos."
+      ],
+      "worked": [
+        "Hidrolases lisossômicas podem receber marcações de endereçamento durante o processamento e ser encaminhadas para compartimentos endossômicos."
+      ],
+      "warnings": [
+        "Golgi não é local principal de síntese de polipeptídeos."
+      ],
+      "check": [
+        "A rede trans-Golgi participa da triagem de produtos."
+      ]
+    },
+    "Lisossomos": {
+      "theory": [
+        "Lisossomos contêm enzimas hidrolíticas ativas em ambiente ácido e participam da degradação de materiais endocitados e componentes celulares. A reciclagem devolve produtos ao metabolismo."
+      ],
+      "worked": [
+        "Após endocitose, materiais podem chegar a compartimentos lisossômicos e ser degradados a unidades menores reutilizáveis."
+      ],
+      "warnings": [
+        "Lisossomos não se destinam exclusivamente à autodestruição celular."
+      ],
+      "check": [
+        "O pH ácido é mantido por transporte de prótons."
+      ]
+    },
+    "Mitocôndrias": {
+      "theory": [
+        "Mitocôndrias possuem membrana externa, interna e matriz. A fosforilação oxidativa acopla transferência de elétrons à geração de gradiente de prótons e síntese de ATP."
+      ],
+      "worked": [
+        "O NADH produzido em vias oxidativas fornece elétrons à cadeia respiratória; o O₂ recebe elétrons ao final da cadeia aeróbia."
+      ],
+      "warnings": [
+        "O ciclo de Krebs não ocorre nas cristas, mas predominantemente na matriz mitocondrial."
+      ],
+      "check": [
+        "ATP sintase utiliza a força próton-motriz."
+      ]
+    },
+    "Cloroplastos": {
+      "theory": [
+        "Cloroplastos possuem estroma e sistema de tilacoides. Fotossistemas e cadeia de transporte eletrônico produzem ATP e NADPH; a assimilação de carbono envolve enzimas do ciclo de Calvin."
+      ],
+      "worked": [
+        "A energia luminosa promove transferência eletrônica; água fornece elétrons na fotossíntese oxigênica, com liberação de O₂."
+      ],
+      "warnings": [
+        "O carbono da matéria orgânica produzida deriva principalmente do CO₂ assimilado, não da água."
+      ],
+      "check": [
+        "Tilacoides abrigam os complexos das reações luminosas."
+      ]
+    },
+    "Núcleo e cromatina": {
+      "theory": [
+        "Cromatina consiste em DNA associado a proteínas, incluindo histonas. Organização e modificações regulatórias influenciam acessibilidade e expressão gênica."
+      ],
+      "worked": [
+        "Nucleossomos organizam segmentos de DNA em torno de octâmeros de histonas; o grau de compactação varia entre regiões e estados celulares."
+      ],
+      "warnings": [
+        "Cromossomos existem também fora da mitose, embora estejam menos condensados em geral."
+      ],
+      "check": [
+        "Cromatina não é composta apenas de DNA."
+      ]
+    },
+    "Ciclo celular": {
+      "theory": [
+        "O ciclo proliferativo inclui crescimento, replicação de DNA e divisão. Complexos ciclina-CDK e checkpoints coordenam eventos e respondem a danos."
+      ],
+      "worked": [
+        "Uma célula 2n=6 e 2C de DNA em G1 apresenta 2n=6 e 4C após a replicação, antes da segregação mitótica."
+      ],
+      "warnings": [
+        "Duplicação da quantidade de DNA não altera automaticamente a ploidia."
+      ],
+      "check": [
+        "A fase S corresponde à replicação do DNA nuclear."
+      ]
+    },
+    "Mitose e citocinese": {
+      "theory": [
+        "Mitose segrega cromossomos duplicados em núcleos-filhos; citocinese divide o citoplasma. A sequência de fases promove distribuição organizada das cromátides."
+      ],
+      "worked": [
+        "Uma célula diploide 2n=8 produz, após mitose e citocinese normais, duas células com oito cromossomos cada; em plantas, forma-se placa celular."
+      ],
+      "warnings": [
+        "Citocinese não é necessariamente simultânea à separação nuclear."
+      ],
+      "check": [
+        "A separação das cromátides-irmãs ocorre na anáfase mitótica."
+      ]
+    }
+  },
+  "Genética": {
+    "Genes e cromossomos": {
+      "theory": [
+        "Genes são regiões genômicas cuja informação contribui para produtos funcionais e processos regulados de expressão. Cromossomos organizam moléculas de DNA e proteínas; um cromossomo contém muitos genes."
+      ],
+      "worked": [
+        "Em cromossomos homólogos, um locus pode conter variantes diferentes de um mesmo gene, herdadas de cada progenitor."
+      ],
+      "warnings": [
+        "Um gene não corresponde necessariamente a uma única característica determinada isoladamente."
+      ],
+      "check": [
+        "Locus é a posição de uma região genética no genoma."
+      ]
+    },
+    "Alelos e genótipos": {
+      "theory": [
+        "Alelos são variantes de uma região genética; genótipo descreve a constituição genética considerada. Em um locus autossômico diploide simples, AA e aa são homozigotos, Aa é heterozigoto."
+      ],
+      "worked": [
+        "Em cruzamento AA×aa, todos os descendentes previstos recebem um alelo A e um a, apresentando genótipo Aa."
+      ],
+      "warnings": [
+        "Letras maiúsculas e minúsculas são convenções, não propriedades físicas dos alelos."
+      ],
+      "check": [
+        "Em Aa, os alelos são diferentes."
+      ]
+    },
+    "Dominância e recessividade": {
+      "theory": [
+        "Dominância completa descreve relação fenotípica em que o heterozigoto se assemelha ao homozigoto dominante para o caráter avaliado. Recessividade é uma relação entre variantes no contexto especificado."
+      ],
+      "worked": [
+        "Se A determina fenótipo dominante sob condições dadas, AA e Aa apresentam esse fenótipo, enquanto aa apresenta o recessivo."
+      ],
+      "warnings": [
+        "Dominante não significa mais comum, saudável ou vantajoso."
+      ],
+      "check": [
+        "A frequência populacional de um alelo não é determinada apenas por sua dominância."
+      ]
+    },
+    "Cruzamento monohíbrido": {
+      "theory": [
+        "O cruzamento monohíbrido acompanha a segregação de um locus. Gametas recebem um dos alelos em condições mendelianas simples; probabilidades de fecundação combinam as contribuições parentais."
+      ],
+      "worked": [
+        "Aa×Aa gera proporção genotípica esperada 1 AA:2 Aa:1 aa. Sob dominância completa e penetrância total, a proporção fenotípica é 3:1."
+      ],
+      "warnings": [
+        "Proporções são probabilidades, não garantia para uma família pequena."
+      ],
+      "check": [
+        "Aa×aa fornece 50% de Aa e 50% de aa."
+      ]
+    },
+    "DNA e nucleotídeos": {
+      "theory": [
+        "DNA contém desoxirribonucleotídeos com bases A, T, G e C. Fitas antiparalelas complementares associam-se por pareamento de bases e outras interações."
+      ],
+      "worked": [
+        "Para a fita 5′-ATGC-3′, a complementar alinhada é 3′-TACG-5′; escrita de 5′ para 3′, resulta GCAT."
+      ],
+      "warnings": [
+        "Não escreva a fita complementar sem considerar a orientação."
+      ],
+      "check": [
+        "A e T pareiam no DNA de dupla fita convencional."
+      ]
+    },
+    "Genes e alelos": {
+      "theory": [
+        "Um locus pode apresentar múltiplas variantes em uma população, embora indivíduo diploide típico possua até dois alelos em locus autossômico de cópia única."
+      ],
+      "worked": [
+        "No sistema ABO, os alelos Iᴬ, Iᴮ e i ilustram três variantes comuns na população; um indivíduo pode ter Iᴬi, IᴬIᴮ ou outras combinações."
+      ],
+      "warnings": [
+        "Número de alelos populacionais não equivale ao número presente em um indivíduo diploide."
+      ],
+      "check": [
+        "Iᴬ e Iᴮ são codominantes no sistema ABO usual."
+      ]
+    },
+    "Cromossomos homólogos": {
+      "theory": [
+        "Cromossomos homólogos possuem regiões correspondentes e frequentemente um exemplar de origem materna e outro paterna. Pareiam e podem recombinar na meiose I."
+      ],
+      "worked": [
+        "Em organismo 2n=10, há cinco pares homólogos no modelo autossômico simplificado; gametas recebem cinco cromossomos após meiose normal."
+      ],
+      "warnings": [
+        "Homólogos não são cromátides-irmãs: podem conter alelos diferentes."
+      ],
+      "check": [
+        "Cromátides-irmãs resultam da replicação de um cromossomo."
+      ]
+    },
+    "Genótipo e fenótipo": {
+      "theory": [
+        "Fenótipo corresponde a características observáveis ou mensuráveis, resultantes da constituição genética e de condições ambientais e de desenvolvimento. Penetrância e expressividade podem variar."
+      ],
+      "worked": [
+        "Plantas de mesmo genótipo podem apresentar alturas diferentes sob disponibilidades distintas de água e nutrientes."
+      ],
+      "warnings": [
+        "Não suponha que todo fenótipo seja determinado exclusivamente por um gene."
+      ],
+      "check": [
+        "Ambiente pode alterar expressão fenotípica sem mudar a sequência de DNA."
+      ]
+    },
+    "Dominância": {
+      "theory": [
+        "Dominância é definida pela comparação do fenótipo heterozigoto com fenótipos homozigotos. Diferentes caracteres associados ao mesmo gene podem apresentar relações distintas."
+      ],
+      "worked": [
+        "Se AA e Aa possuem pigmentação semelhante e aa não, A é dominante para esse caráter naquelas condições."
+      ],
+      "warnings": [
+        "Dominância não significa que o alelo recessivo esteja fisicamente ausente ou sempre inativo."
+      ],
+      "check": [
+        "O heterozigoto carrega ambos os alelos."
+      ]
+    },
+    "Primeira lei de Mendel": {
+      "theory": [
+        "A segregação dos alelos durante formação de gametas explica proporções monohíbridas. Em um heterozigoto Aa, cada alelo é transmitido com probabilidade aproximada de 1/2 sob condições mendelianas."
+      ],
+      "worked": [
+        "No cruzamento Aa×Aa, a chance de aa é 1/2×1/2=1/4; de heterozigoto, 1/4+1/4=1/2."
+      ],
+      "warnings": [
+        "Segregação pressupõe condições sem distorções relevantes de transmissão."
+      ],
+      "check": [
+        "A proporção genotípica esperada é 1:2:1."
+      ]
+    },
+    "Quadrado de Punnett": {
+      "theory": [
+        "O quadro de Punnett combina gametas possíveis e suas probabilidades para representar genótipos de descendentes. Frequências dependem do cruzamento e do modelo de herança."
+      ],
+      "worked": [
+        "Em Bb×bb, organize gametas B,b e b: metade das combinações é Bb e metade bb."
+      ],
+      "warnings": [
+        "O quadro não prevê a ordem em que filhos ou descendentes nascerão."
+      ],
+      "check": [
+        "Em BB×bb, todos os descendentes previstos são Bb."
+      ]
+    },
+    "Segunda lei de Mendel": {
+      "theory": [
+        "Assortimento independente de alelos em loci não ligados, ou aproximadamente independentes, decorre da segregação cromossômica. Para AaBb, gametas AB, Ab, aB e ab podem ocorrer em iguais proporções."
+      ],
+      "worked": [
+        "Em AaBb×AaBb com loci independentes, P(aabb)=1/4×1/4=1/16. Sob dominância completa e ausência de epistasia, espera-se 9:3:3:1 fenotípico."
+      ],
+      "warnings": [
+        "Genes ligados no mesmo cromossomo podem desviar dessas proporções."
+      ],
+      "check": [
+        "Em AaBb independente, P(gameta Ab)=1/4."
+      ]
+    },
+    "Dominância incompleta": {
+      "theory": [
+        "Na dominância incompleta, o heterozigoto apresenta fenótipo distinto e frequentemente intermediário aos homozigotos. A segregação dos alelos continua ocorrendo."
+      ],
+      "worked": [
+        "Se RR produz flores vermelhas, rr brancas e Rr rosas, Rr×Rr gera proporção esperada 1 vermelha:2 rosas:1 branca."
+      ],
+      "warnings": [
+        "O fenótipo intermediário não representa fusão irreversível dos alelos."
+      ],
+      "check": [
+        "A proporção fenotípica F2 pode coincidir com 1:2:1."
+      ]
+    },
+    "Codominância": {
+      "theory": [
+        "Na codominância, os produtos ou características associados aos dois alelos são detectáveis no heterozigoto. Não se trata necessariamente de um fenótipo intermediário."
+      ],
+      "worked": [
+        "No sistema ABO, genótipo IᴬIᴮ expressa antígenos A e B na condição usual, produzindo fenótipo AB."
+      ],
+      "warnings": [
+        "Não confunda codominância com dominância incompleta."
+      ],
+      "check": [
+        "O indivíduo AB expressa ambos os antígenos usuais."
+      ]
+    },
+    "Herança ligada ao X": {
+      "theory": [
+        "Genes localizados no cromossomo X apresentam padrões de transmissão associados ao sistema cromossômico sexual. Em modelos recessivos ligados ao X, indivíduos XY podem manifestar uma variante com apenas uma cópia."
+      ],
+      "worked": [
+        "Para mãe XᴬXᵃ e pai XᴬY, metade dos filhos XY previstos recebe Xᵃ; as filhas XX recebem Xᴬ paterno, sob o modelo simples."
+      ],
+      "warnings": [
+        "Não extrapole exemplos de segregação para diagnóstico individual; penetrância e outros fatores podem modificar fenótipos."
+      ],
+      "check": [
+        "Um pai XY transmite seu cromossomo X às filhas XX, no modelo usual."
+      ]
+    },
+    "Mutação genética": {
+      "theory": [
+        "Mutação é alteração da sequência ou organização do material genético. Pode envolver substituições, inserções, deleções ou rearranjos e apresentar efeitos neutros, prejudiciais ou benéficos conforme o contexto."
+      ],
+      "worked": [
+        "Uma substituição em região codificadora pode gerar códon sinônimo, alterar aminoácido ou introduzir um sinal de parada, dependendo da sequência."
+      ],
+      "warnings": [
+        "Nem toda mutação somática é transmitida aos descendentes."
+      ],
+      "check": [
+        "Mutação é fonte de novas variantes genéticas."
+      ]
+    },
+    "Replicação do DNA": {
+      "theory": [
+        "Replicação é semiconservativa: cada dupla fita resultante contém uma fita parental e uma recém-sintetizada. DNA polimerases sintetizam no sentido 5′→3′ a partir de iniciadores."
+      ],
+      "worked": [
+        "Na forquilha, a fita líder pode ser sintetizada continuamente, enquanto a retardada é produzida em fragmentos de Okazaki posteriormente unidos."
+      ],
+      "warnings": [
+        "As duas novas fitas não são sintetizadas em direções químicas opostas; ambas crescem 5′→3′."
+      ],
+      "check": [
+        "Ligase participa da união de fragmentos de DNA."
+      ]
+    },
+    "Transcrição": {
+      "theory": [
+        "RNA polimerase utiliza uma fita de DNA como molde e sintetiza RNA no sentido 5′→3′. Em eucariontes, muitos transcritos passam por processamento, como splicing."
+      ],
+      "worked": [
+        "Para molde 3′-TAC GGA-5′, o RNA complementar é 5′-AUG CCU-3′, considerando a transcrição desse trecho."
+      ],
+      "warnings": [
+        "Transcrição produz RNA, não diretamente proteína."
+      ],
+      "check": [
+        "O RNA contém uracila em lugar de timina nas bases usuais."
+      ]
+    },
+    "Tradução": {
+      "theory": [
+        "Ribossomos leem códons do RNA mensageiro e utilizam aminoacil-tRNAs para sintetizar polipeptídeos. Início, elongação e término dependem de fatores moleculares."
+      ],
+      "worked": [
+        "No código padrão, AUG-UUU-GGC-UAA pode especificar Met–Phe–Gly, seguida de término, quando AUG é o códon de início."
+      ],
+      "warnings": [
+        "Códon de parada não adiciona aminoácido; a leitura depende do quadro correto."
+      ],
+      "check": [
+        "Um códon é uma sequência de três nucleotídeos."
+      ]
+    },
+    "Biotecnologia e PCR": {
+      "theory": [
+        "PCR amplifica uma região de DNA delimitada por iniciadores, por ciclos de desnaturação, anelamento e extensão. Aplicações incluem pesquisa, análise genética e diagnóstico com validação apropriada."
+      ],
+      "worked": [
+        "No modelo ideal de duplicação perfeita, uma molécula-alvo gera 2¹⁰=1024 cópias após dez ciclos. Reações reais apresentam eficiência variável e fases de saturação."
+      ],
+      "warnings": [
+        "Amplificação não garante especificidade ou validade diagnóstica; controles são necessários."
+      ],
+      "check": [
+        "Iniciadores determinam os limites aproximados do fragmento amplificado."
+      ]
+    }
+  },
+  "Ecologia": {
+    "Indivíduo, população e comunidade": {
+      "theory": [
+        "Indivíduo é um organismo; população reúne indivíduos de uma espécie em área e período definidos; comunidade reúne populações de espécies distintas que coexistem e interagem."
+      ],
+      "worked": [
+        "Todos os indivíduos de uma espécie de peixe em um lago constituem uma população; peixes, algas, plantas e outros organismos juntos integram a comunidade."
+      ],
+      "warnings": [
+        "Ecossistema inclui fatores abióticos, ao contrário da definição usual de comunidade."
+      ],
+      "check": [
+        "Uma população tem composição específica, não necessariamente todos os organismos de uma área."
+      ]
+    },
+    "Cadeias alimentares": {
+      "theory": [
+        "Cadeias alimentares representam transferências de matéria e energia por relações tróficas. Produtores assimilam energia; consumidores obtêm matéria orgânica de outros organismos; decompositores atuam sobre resíduos e organismos mortos."
+      ],
+      "worked": [
+        "Em capim→gafanhoto→sapo, o capim é produtor, o gafanhoto consumidor primário e o sapo consumidor secundário. As setas apontam para quem recebe energia e matéria."
+      ],
+      "warnings": [
+        "Organismos reais podem participar de diversas cadeias e níveis tróficos."
+      ],
+      "check": [
+        "Decompositores atuam sobre materiais de diferentes níveis."
+      ]
+    },
+    "Fluxo de energia": {
+      "theory": [
+        "Energia entra em muitos ecossistemas pela fotossíntese e flui pelas relações tróficas, sendo parcialmente dissipada como calor em processos metabólicos. Eficiência trófica é variável."
+      ],
+      "worked": [
+        "Com produção de 1000 kJ em um nível e transferência de 12% ao seguinte, este recebe 120 kJ. Uma nova transferência de 10% disponibiliza 12 kJ ao nível posterior."
+      ],
+      "warnings": [
+        "A regra de 10% é aproximação didática, não constante universal."
+      ],
+      "check": [
+        "Energia flui; elementos químicos podem ser reciclados."
+      ]
+    },
+    "Ciclos biogeoquímicos": {
+      "theory": [
+        "Ciclos biogeoquímicos descrevem circulação de elementos entre organismos e reservatórios ambientais por processos físicos, químicos e biológicos. Taxas e reservatórios variam entre elementos."
+      ],
+      "worked": [
+        "Carbono atmosférico é assimilado na fotossíntese e retorna por respiração, decomposição e combustão; parte permanece armazenada em sedimentos e outros reservatórios."
+      ],
+      "warnings": [
+        "Matéria circula, mas a energia disponível não é reciclada de modo equivalente."
+      ],
+      "check": [
+        "Microrganismos participam intensamente de ciclos de nutrientes."
+      ]
+    },
+    "Níveis de organização": {
+      "theory": [
+        "Ecologia analisa processos em escalas como organismo, população, comunidade, ecossistema, paisagem e biosfera. Cada escala permite formular perguntas e medir variáveis específicas."
+      ],
+      "worked": [
+        "Densidade de uma espécie pertence à análise populacional; produtividade primária e balanço de nutrientes são medidas frequentemente usadas em ecossistemas."
+      ],
+      "warnings": [
+        "Não extrapole diretamente resultados de uma escala para outra sem justificar o mecanismo."
+      ],
+      "check": [
+        "Biosfera engloba as regiões da Terra onde ocorre vida."
+      ]
+    },
+    "Habitat e nicho": {
+      "theory": [
+        "Habitat é o ambiente em que um organismo vive; nicho inclui condições, recursos e interações relacionados à persistência de uma população. Nicho realizado pode diferir do potencial por interações bióticas."
+      ],
+      "worked": [
+        "Duas aves podem viver na mesma floresta, mas explorar alimentos ou estratos diferentes, reduzindo sobreposição de nichos."
+      ],
+      "warnings": [
+        "Nicho não é simplesmente o endereço físico da espécie."
+      ],
+      "check": [
+        "Competição pode restringir o nicho realizado."
+      ]
+    },
+    "Fatores bióticos e abióticos": {
+      "theory": [
+        "Fatores bióticos resultam de organismos e suas interações; fatores abióticos incluem temperatura, água, luminosidade, salinidade e características físico-químicas do ambiente."
+      ],
+      "worked": [
+        "Crescimento de planta pode depender simultaneamente de luz disponível, um fator abiótico, e de herbivoria, uma interação biótica."
+      ],
+      "warnings": [
+        "Fatores ambientais frequentemente interagem; não atribua um efeito observado automaticamente a uma única variável."
+      ],
+      "check": [
+        "pH do solo é fator abiótico."
+      ]
+    },
+    "Produtores e consumidores": {
+      "theory": [
+        "Produtores autotróficos sintetizam matéria orgânica a partir de fontes inorgânicas de carbono, usando energia luminosa ou química. Consumidores obtêm matéria orgânica de outros organismos."
+      ],
+      "worked": [
+        "Em ecossistema aquático, fitoplâncton pode atuar como produtor; zooplâncton herbívoro como consumidor primário; peixes predadores em níveis superiores."
+      ],
+      "warnings": [
+        "Produtor não significa organismo que cria energia do nada."
+      ],
+      "check": [
+        "Quimioautotróficos também podem sustentar produção primária."
+      ]
+    },
+    "Teias alimentares": {
+      "theory": [
+        "Teias representam redes de relações alimentares, incluindo múltiplas presas e consumidores. Alterações em uma população podem produzir efeitos diretos e indiretos em outros níveis."
+      ],
+      "worked": [
+        "Se uma ave consome insetos herbívoros e sementes, ocupa posições tróficas diferentes conforme o alimento; a redução de predadores pode alterar a abundância de herbívoros."
+      ],
+      "warnings": [
+        "Uma teia não prevê automaticamente a intensidade de todos os efeitos ecológicos."
+      ],
+      "check": [
+        "Onívoros podem ocupar diferentes níveis tróficos."
+      ]
+    },
+    "Pirâmides ecológicas": {
+      "theory": [
+        "Pirâmides de número, biomassa e energia representam grandezas distintas por nível trófico. A pirâmide de energia, expressa por área e tempo comparáveis, mostra redução da energia transferida entre níveis."
+      ],
+      "worked": [
+        "Em ambiente aquático, biomassa instantânea de fitoplâncton pode ser menor que a de consumidores por sua renovação rápida, sem contrariar o fluxo de energia."
+      ],
+      "warnings": [
+        "Não confunda biomassa acumulada com produtividade por unidade de tempo."
+      ],
+      "check": [
+        "Pirâmides de números e biomassa podem apresentar inversões."
+      ]
+    },
+    "Ciclo da água": {
+      "theory": [
+        "Evaporação, transpiração, condensação, precipitação, infiltração e escoamento conectam reservatórios hídricos. Cobertura vegetal e ocupação do solo influenciam fluxos e armazenamento."
+      ],
+      "worked": [
+        "Uma bacia impermeabilizada tende a apresentar maior escoamento superficial e menor infiltração, dependendo de relevo, chuva e drenagem."
+      ],
+      "warnings": [
+        "Não suponha que a água permaneça o mesmo tempo em todos os reservatórios."
+      ],
+      "check": [
+        "Evapotranspiração inclui evaporação e transpiração."
+      ]
+    },
+    "Ciclo do carbono": {
+      "theory": [
+        "Carbono circula entre atmosfera, oceanos, biosfera e geosfera. Fotossíntese fixa carbono; respiração e decomposição liberam compostos carbonados; atividades humanas alteram fluxos entre reservatórios."
+      ],
+      "worked": [
+        "Queima de combustíveis fósseis transfere carbono de reservatórios geológicos à atmosfera, contribuindo para o aumento de CO₂ atmosférico."
+      ],
+      "warnings": [
+        "Fluxos naturais grandes não anulam automaticamente um fluxo antropogênico líquido adicional."
+      ],
+      "check": [
+        "Oceanos podem atuar como reservatórios de carbono."
+      ]
+    },
+    "Ciclo do nitrogênio": {
+      "theory": [
+        "Fixação converte N₂ em formas biologicamente acessíveis; amonificação libera nitrogênio de matéria orgânica; nitrificação oxida amônio a nitrito e nitrato; desnitrificação pode devolver nitrogênio à atmosfera."
+      ],
+      "worked": [
+        "Bactérias simbióticas em nódulos de leguminosas podem fixar N₂, favorecendo disponibilidade de nitrogênio no sistema."
+      ],
+      "warnings": [
+        "A maioria das plantas não fixa diretamente N₂ atmosférico por enzimas próprias."
+      ],
+      "check": [
+        "Nitrificação e desnitrificação são processos distintos."
+      ]
+    },
+    "Competição": {
+      "theory": [
+        "Competição ocorre quando indivíduos ou espécies compartilham recursos limitantes, reduzindo desempenho relativo de participantes. Pode ser intraespecífica ou interespecífica e ocorrer por exploração ou interferência."
+      ],
+      "worked": [
+        "Duas plantas crescendo próximas podem disputar luz, água e nutrientes; o efeito depende da disponibilidade de recursos e das características das espécies."
+      ],
+      "warnings": [
+        "Coexistência não exclui competição, e competição não leva necessariamente à exclusão em toda condição."
+      ],
+      "check": [
+        "Competição intraespecífica ocorre entre indivíduos da mesma espécie."
+      ]
+    },
+    "Predação e herbivoria": {
+      "theory": [
+        "Predação envolve consumo de presas por predadores; herbivoria envolve consumo de tecidos ou produtos vegetais. Essas interações influenciam abundância, comportamento e seleção natural."
+      ],
+      "worked": [
+        "A remoção de predadores pode favorecer aumento de herbívoros e redução de biomassa vegetal em certas teias, caracterizando possível cascata trófica."
+      ],
+      "warnings": [
+        "Herbivoria não implica morte da planta inteira."
+      ],
+      "check": [
+        "Efeitos de predadores podem ocorrer também por mudanças comportamentais das presas."
+      ]
+    },
+    "Mutualismo": {
+      "theory": [
+        "Mutualismo descreve interação em que ambos os parceiros recebem benefícios nas condições consideradas. Pode ser obrigatório ou facultativo, com efeitos dependentes do ambiente."
+      ],
+      "worked": [
+        "Micorrizas podem ampliar aquisição de nutrientes minerais pela planta enquanto o fungo recebe compostos carbonados derivados da fotossíntese."
+      ],
+      "warnings": [
+        "Benefícios não precisam ser iguais e a relação pode mudar conforme o contexto."
+      ],
+      "check": [
+        "Polinização animal pode beneficiar tanto planta quanto polinizador."
+      ]
+    },
+    "Sucessão ecológica": {
+      "theory": [
+        "Sucessão é mudança da composição e organização de comunidades ao longo do tempo após formação de habitat ou perturbação. Colonização, interações e disponibilidade de propágulos influenciam trajetórias."
+      ],
+      "worked": [
+        "Após incêndio que preserva solo, pode ocorrer sucessão secundária; em superfície rochosa recém-exposta sem solo desenvolvido, pode iniciar sucessão primária."
+      ],
+      "warnings": [
+        "Sucessão não segue necessariamente uma sequência única nem termina em estado imutável."
+      ],
+      "check": [
+        "Presença de solo desenvolvido distingue muitos casos de sucessão secundária."
+      ]
+    },
+    "Conservação da biodiversidade": {
+      "theory": [
+        "Conservação busca proteger diversidade genética, espécies, habitats e processos ecológicos. Estratégias incluem proteção in situ, restauração, conectividade e conservação ex situ quando apropriada."
+      ],
+      "worked": [
+        "Corredores ecológicos podem favorecer deslocamento e fluxo gênico entre fragmentos, mas sua efetividade depende das espécies e características da paisagem."
+      ],
+      "warnings": [
+        "Proteger apenas uma espécie emblemática não garante proteção de todas as funções ecológicas."
+      ],
+      "check": [
+        "Monitoramento permite avaliar resultados e ajustar estratégias de conservação."
+      ]
+    }
   }
 };
 function norm(s:string){return s.toLocaleLowerCase("pt-BR").normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim();}
 export function getDeepChapter(subject:string,topic:string,heading:string):DeepChapter|undefined{
  const key=norm(heading);
+ if(norm(subject)==="biologia"&&norm(topic)==="celulas"){const existing=Object.entries(cell).find(([label])=>norm(label)===key)?.[1];if(existing)return existing;}
  if(norm(subject)==="biologia"){const group=Object.entries(biologyEditorial).find(([label])=>norm(label)===norm(topic))?.[1];const entry=group&&Object.entries(group).find(([label])=>norm(label)===key);if(entry)return entry[1];}
  if(norm(subject)==="quimica"){const group=Object.entries(chemistryEditorial).find(([label])=>norm(label)===norm(topic))?.[1];const entry=group&&Object.entries(group).find(([label])=>norm(label)===key);if(entry)return entry[1];}
  if(norm(subject)==="fisica"){const group=Object.entries(physicsEditorial).find(([label])=>norm(label)===norm(topic))?.[1];const entry=group&&Object.entries(group).find(([label])=>norm(label)===key);if(entry)return entry[1];}
