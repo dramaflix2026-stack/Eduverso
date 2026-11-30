@@ -7479,6 +7479,178 @@ const portugueseEditorial:Record<string,Record<string,DeepChapter>>={
         "Justifique lâmpada, saúde e avó. Resposta: proparoxítona, hiato com u tônico e oxítona terminada em o."
       ]
     }
+  },
+  "Fonética e fonologia": {
+    "Fonema e letra": {
+      "theory": [
+        "Fonemas são unidades contrastivas do sistema sonoro. A troca de /p/ por /b/ distingue pato de bato, demonstrando que a oposição sonora pode alterar o significado.",
+        "Letras são unidades gráficas. A correspondência entre grafia e fonema não é biunívoca: CH representa um fonema, enquanto X pode representar dois em táxi.",
+        "Para analisar uma palavra, identifique sua pronúncia e compare os segmentos sonoros com a grafia, considerando as convenções da análise escolar e a variação regional."
+      ],
+      "worked": [
+        "Chave possui cinco letras e quatro fonemas na análise usual.",
+        "Táxi possui quatro letras e cinco fonemas, pois X representa /ks/."
+      ],
+      "warnings": [
+        "Não conte letras como se fossem necessariamente sons independentes."
+      ],
+      "check": [
+        "Quantas letras e fonemas há em massa? Resposta: cinco letras e quatro fonemas."
+      ]
+    },
+    "Dígrafos consonantais": {
+      "theory": [
+        "Dígrafo consonantal é a sequência de duas letras que representa um único fonema consonantal. CH, LH e NH são exemplos frequentes.",
+        "RR e SS também funcionam como dígrafos entre vogais. QU e GU são dígrafos quando o U não é pronunciado, como em queijo e guerra.",
+        "A análise depende da realização sonora, e não apenas da presença de duas letras consecutivas. Em palavras como água, o U é pronunciado."
+      ],
+      "worked": [
+        "Chuva contém CH; palha contém LH.",
+        "Queijo contém QU com U não pronunciado; quase não apresenta esse dígrafo."
+      ],
+      "warnings": [
+        "Não classifique todo QU ou GU como dígrafo."
+      ],
+      "check": [
+        "Identifique os dígrafos em 'guerra'. Resposta: GU e RR."
+      ]
+    },
+    "Encontros consonantais": {
+      "theory": [
+        "Encontro consonantal é a sequência de dois ou mais fonemas consonantais. Cada consoante conserva seu valor sonoro na análise.",
+        "Os encontros podem ocorrer na mesma sílaba, como PR em prato, ou em sílabas diferentes, como RT em carta.",
+        "A distinção entre encontro e dígrafo exige observar se há dois sons ou apenas um. A separação silábica também ajuda a compreender a estrutura."
+      ],
+      "worked": [
+        "Pra-to apresenta PR na mesma sílaba.",
+        "Car-ta apresenta R e T em sílabas distintas."
+      ],
+      "warnings": [
+        "Não confunda NH com encontro consonantal."
+      ],
+      "check": [
+        "Classifique BR em braço e CH em chão. Resposta: encontro consonantal e dígrafo."
+      ]
+    },
+    "Vogais e semivogais": {
+      "theory": [
+        "Vogais constituem o núcleo silábico. Semivogais acompanham uma vogal na mesma sílaba, com menor proeminência.",
+        "Os sons representados por I e U podem funcionar como vogais ou semivogais, dependendo da estrutura silábica. Outras letras também podem representar sons semivocálicos.",
+        "A identificação deve partir da pronúncia e da divisão silábica. Em pai, A é núcleo e I funciona como semivogal; em país, I é núcleo de outra sílaba."
+      ],
+      "worked": [
+        "Em mau, A é vogal e U é semivogal.",
+        "Em ba-ú, A e U são núcleos de sílabas diferentes."
+      ],
+      "warnings": [
+        "Não atribua função fixa às letras I e U."
+      ],
+      "check": [
+        "Identifique a semivogal em céu. Resposta: U."
+      ]
+    },
+    "Ditongo crescente e decrescente": {
+      "theory": [
+        "Ditongo é o encontro de uma vogal e uma semivogal na mesma sílaba. Pode ser oral ou nasal.",
+        "No ditongo decrescente, a vogal antecede a semivogal, como em pai. No crescente, a semivogal antecede a vogal, como na análise escolar de água.",
+        "Algumas sequências crescentes admitem variação de pronúncia e análise silábica. Em exercícios, observe a convenção adotada e a realização proposta."
+      ],
+      "worked": [
+        "Pai apresenta ditongo decrescente.",
+        "Água apresenta ditongo crescente na análise escolar usual."
+      ],
+      "warnings": [
+        "Não confunda sequência de letras vocálicas com ditongo obrigatório."
+      ],
+      "check": [
+        "Classifique o ditongo de céu. Resposta: decrescente."
+      ]
+    },
+    "Hiato": {
+      "theory": [
+        "Hiato é a sequência de sons vocálicos que pertencem a sílabas diferentes, cada qual com seu núcleo.",
+        "A divisão silábica distingue hiato de ditongo: saída possui sa-í-da, enquanto caixa possui cai-xa.",
+        "A acentuação de I e U tônicos em hiato depende de regras específicas e exceções. A presença de hiato não implica necessariamente acento gráfico."
+      ],
+      "worked": [
+        "Sa-ú-de apresenta hiato entre A e U.",
+        "Po-e-ta apresenta hiato sem acento gráfico."
+      ],
+      "warnings": [
+        "Não acentue todos os hiatos automaticamente."
+      ],
+      "check": [
+        "Separe 'país'. Resposta: pa-ís, com hiato."
+      ]
+    },
+    "Tritongo": {
+      "theory": [
+        "Tritongo é a sequência de semivogal, vogal e semivogal na mesma sílaba, segundo a classificação escolar.",
+        "O núcleo é a vogal central. O tritongo pode ser oral ou nasal, conforme a realização dos sons.",
+        "Três letras vocálicas consecutivas não garantem um tritongo: é necessário verificar se os três segmentos integram a mesma sílaba."
+      ],
+      "worked": [
+        "U-ru-guai apresenta tritongo oral em guai.",
+        "Em sa-guão, a última sílaba apresenta tritongo nasal na análise escolar."
+      ],
+      "warnings": [
+        "Não classifique quaisquer três vogais escritas como tritongo."
+      ],
+      "check": [
+        "Identifique o encontro em Paraguai. Resposta: tritongo oral em guai."
+      ]
+    },
+    "Divisão silábica": {
+      "theory": [
+        "A sílaba organiza os sons em torno de um núcleo vocálico. A divisão silábica segue convenções que refletem essa estrutura.",
+        "Dígrafos CH, LH e NH permanecem unidos; RR e SS são separados na divisão gráfica. Ditongos permanecem juntos, enquanto hiatos se separam.",
+        "Encontros consonantais podem permanecer unidos ou ser separados conforme sua estrutura. A análise deve respeitar a formação silábica da palavra."
+      ],
+      "worked": [
+        "Car-ro separa RR; ni-nho mantém NH.",
+        "Sa-í-da separa o hiato; cai-xa mantém o ditongo."
+      ],
+      "warnings": [
+        "Não aplique a mesma regra a todos os dígrafos."
+      ],
+      "check": [
+        "Separe 'passarinho'. Resposta: pas-sa-ri-nho."
+      ]
+    },
+    "Tonicidade e classificação": {
+      "theory": [
+        "A sílaba tônica é a sílaba de maior destaque prosódico na palavra. Sua posição determina a classificação das palavras polissilábicas.",
+        "Oxítonas têm tonicidade final, paroxítonas na penúltima sílaba e proparoxítonas na antepenúltima. A tonicidade existe independentemente de acento escrito.",
+        "Mudanças na posição tônica podem distinguir formas lexicais e gramaticais. A análise deve considerar a pronúncia e o contexto."
+      ],
+      "worked": [
+        "Papel é oxítona; mesa é paroxítona.",
+        "Médico é proparoxítona; medico, forma verbal, é paroxítona."
+      ],
+      "warnings": [
+        "Não confunda acento gráfico com tonicidade."
+      ],
+      "check": [
+        "Classifique abacaxi, janela e lâmpada. Resposta: oxítona, paroxítona e proparoxítona."
+      ]
+    },
+    "Desafio integrado de fonologia": {
+      "theory": [
+        "A análise fonológica integra a identificação de fonemas, letras, encontros vocálicos e consonantais, estrutura silábica e tonicidade.",
+        "Comece pela pronúncia, identifique os núcleos silábicos e examine as correspondências entre letras e sons. Depois classifique os encontros e a posição tônica.",
+        "Justifique cada conclusão separadamente, pois uma palavra pode apresentar simultaneamente dígrafo, encontro vocálico e determinada classificação tônica."
+      ],
+      "worked": [
+        "Queijo: QU é dígrafo, EI é ditongo e a palavra é paroxítona.",
+        "Chapéu: CH é dígrafo, ÉU é ditongo e a palavra é oxítona."
+      ],
+      "warnings": [
+        "Não use apenas a contagem de letras para classificar a estrutura sonora."
+      ],
+      "check": [
+        "Analise 'rainha'. Resposta: ra-i-nha, hiato A-I, dígrafo NH e palavra paroxítona."
+      ]
+    }
   }
 };
 function norm(s:string){return s.toLocaleLowerCase("pt-BR").normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim();}
