@@ -2142,6 +2142,108 @@ const operationsEditorial:Record<string,DeepChapter>={
     "check": [
       "Classifique 91: composto, pois 91=7×13."
     ]
+  },
+  "Frações e operações": {
+    "theory": [
+      "Uma fração a/b, com b diferente de zero, representa o quociente entre numerador e denominador. Frações equivalentes representam o mesmo número racional: multiplicar ou dividir ambos os termos pelo mesmo inteiro não nulo preserva seu valor.",
+      "Para adicionar ou subtrair frações, converta-as para um denominador comum, preferencialmente o MMC dos denominadores positivos. Na multiplicação, multiplique numeradores e denominadores; na divisão por fração não nula, multiplique pelo seu inverso.",
+      "A simplificação utiliza divisores comuns do numerador e denominador. Em problemas de partes de uma quantidade, multiplicar pela fração permite calcular a parcela, desde que a unidade de referência seja identificada."
+    ],
+    "worked": [
+      "2/3+3/4=8/12+9/12=17/12.",
+      "5/6÷10/9=5/6×9/10=45/60=3/4."
+    ],
+    "warnings": [
+      "Não some denominadores. Não inverta a primeira fração em uma divisão."
+    ],
+    "check": [
+      "Calcule 7/8−1/6: 21/24−4/24=17/24."
+    ]
+  },
+  "Decimais": {
+    "theory": [
+      "A representação decimal utiliza potências de dez: a primeira casa após a vírgula representa décimos, a segunda centésimos e a terceira milésimos. Zeros acrescentados ao final da parte decimal não alteram o valor.",
+      "Na adição e subtração, alinhe as vírgulas para combinar ordens equivalentes. Na multiplicação, multiplique como inteiros e recoloque a vírgula considerando a soma das casas decimais dos fatores.",
+      "Na divisão por decimal não nulo, multiplique dividendo e divisor pela mesma potência de dez até tornar o divisor inteiro. Decimais finitos podem ser escritos como frações com denominador potência de dez; dízimas periódicas também são racionais."
+    ],
+    "worked": [
+      "12,4−3,85=12,40−3,85=8,55.",
+      "2,4×0,35=0,84; 4,2÷0,06=420÷6=70."
+    ],
+    "warnings": [
+      "Não alinhe apenas os últimos algarismos na soma. Preserve a precisão até o arredondamento final."
+    ],
+    "check": [
+      "Calcule 3,75÷0,5: 37,5÷5=7,5."
+    ]
+  },
+  "Razão e proporção": {
+    "theory": [
+      "Razão é o quociente entre duas grandezas, com denominador não nulo. Quando possuem a mesma dimensão, converta-as para unidades compatíveis antes de comparar; grandezas diferentes podem produzir uma taxa, como quilômetros por hora.",
+      "Uma proporção é uma igualdade entre razões a/b=c/d, com b e d não nulos. Multiplicando por bd, obtemos ad=bc. Essa propriedade permite determinar termos desconhecidos sem alterar a igualdade.",
+      "Na proporcionalidade direta, y=kx e a razão y/x é constante para x não nulo. Na inversa, y=k/x e o produto xy é constante. Nem toda relação crescente ou decrescente é proporcional."
+    ],
+    "worked": [
+      "Uma mistura usa 2 partes de concentrado para 5 de água. Para 21 litros, cada parte vale 3 L: 6 L de concentrado e 15 L de água.",
+      "Se 4/7=x/21, então 7x=84 e x=12."
+    ],
+    "warnings": [
+      "Mantenha a ordem das grandezas nas razões. Não confunda razão parte-parte com parte-total."
+    ],
+    "check": [
+      "Divida R$ 240 na razão 3:5: cada parte vale 30 reais; as parcelas são R$ 90 e R$ 150."
+    ]
+  },
+  "Regra de três simples": {
+    "theory": [
+      "A regra de três simples determina um valor desconhecido a partir de três valores conhecidos de duas grandezas proporcionais. Antes de calcular, identifique as unidades e verifique se a proporcionalidade é direta ou inversa.",
+      "Na relação direta, multiplicar uma grandeza por um fator multiplica a outra pelo mesmo fator. Na inversa, multiplicar uma por um fator divide a outra por ele. A taxa unitária ou o produto constante permitem resolver sem decorar disposições de setas.",
+      "O método depende da validade das hipóteses: preço unitário constante, produtividade uniforme ou velocidade constante, por exemplo. Tarifas fixas, descontos progressivos e mudanças de produtividade podem invalidar a proporcionalidade."
+    ],
+    "worked": [
+      "Se 3 kg custam R$ 24 a preço constante, cada kg custa R$ 8; 5 kg custam R$ 40.",
+      "Se quatro máquinas idênticas realizam um serviço em seis horas, oito máquinas levam três horas, supondo produtividade constante e trabalho divisível: 4×6=8×3."
+    ],
+    "warnings": [
+      "Não aplique regra de três direta a uma relação inversa nem a uma tarifa com parcela fixa."
+    ],
+    "check": [
+      "Se 6 litros cobrem 48 m², 10 litros cobrem 80 m², mantendo o rendimento de 8 m²/L."
+    ]
+  },
+  "Expressões numéricas": {
+    "theory": [
+      "Uma expressão numérica combina números, operações e agrupamentos. Resolva agrupamentos internos primeiro, depois potências e raízes, multiplicações e divisões, e finalmente adições e subtrações. Operações de mesma prioridade são avaliadas da esquerda para a direita.",
+      "Barras de fração agrupam integralmente numerador e denominador. Sinais negativos podem representar números negativos ou operações de subtração; parênteses distinguem essas funções quando necessário.",
+      "A distributividade permite transformar expressões preservando seu valor, como a(b+c)=ab+ac. Para conferir resultados, estime a ordem de grandeza e refaça o cálculo por uma decomposição equivalente quando possível."
+    ],
+    "worked": [
+      "(18−6)÷3+2³=12÷3+8=12.",
+      "4[3−(2−5)]−6÷2=4(3+3)−3=21."
+    ],
+    "warnings": [
+      "Não distribua potência sobre soma. Não execute adição antes de multiplicação sem agrupamento."
+    ],
+    "check": [
+      "Calcule 30−2(4+3)²÷7: 30−98÷7=16."
+    ]
+  },
+  "Problemas do cotidiano": {
+    "theory": [
+      "A resolução de problemas começa pela identificação da pergunta, dos dados relevantes e das unidades. Diferencie quantidades iniciais, alterações e valores finais. Represente relações por desenhos, tabelas ou expressões antes de operar.",
+      "Escolha a operação pelo significado: adição reúne quantidades, subtração compara ou retira, multiplicação combina grupos iguais e divisão reparte ou determina quantos grupos cabem. Problemas de várias etapas exigem resultados intermediários identificados.",
+      "Verifique se a resposta é plausível, se respeita as unidades e se atende à pergunta. Em situações com objetos indivisíveis, interprete restos e arredondamentos conforme o contexto. Em cálculos monetários, mantenha precisão intermediária e arredonde ao centavo quando apropriado."
+    ],
+    "worked": [
+      "Uma compra de três produtos de R$ 18,50 e dois de R$ 7,25 custa 55,50+14,50=R$ 70. Pagando R$ 100, o troco é R$ 30.",
+      "Uma escola precisa acomodar 137 alunos em salas de 30 lugares. Como 137=30×4+17, são necessárias cinco salas."
+    ],
+    "warnings": [
+      "Não escolha operações apenas por palavras-chave. Confira se o arredondamento atende à restrição real."
+    ],
+    "check": [
+      "Cinco caixas com 24 unidades cada, menos 17 unidades usadas, deixam 5×24−17=103 unidades."
+    ]
   }
 };
 function norm(s:string){return s.toLocaleLowerCase("pt-BR").normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim();}
