@@ -39,6 +39,7 @@ const {createServer}=require('./server');
       await page.locator('.catalog-topics summary').first().click();assert.equal(await page.locator('.catalog-topics').first().getAttribute('open'),'');
       await page.locator('#prep-answers button').nth(1).click();assert.match(await page.locator('#prep-feedback').innerText(),/Correto/);
       await page.locator('#prep-search').fill('saude');assert.match(await page.locator('#prep-catalog').innerText(),/Saúde e Enfermagem/);
+      if(width<=760){await page.locator('#prep-filters button').first().click();await page.locator('#prep-more').waitFor();assert.equal(await page.locator('.prep-goal:visible').count(),4);await page.locator('#prep-more').click();assert.equal(await page.locator('.prep-goal:visible').count(),7);await page.locator('#prep-more').click();assert.equal(await page.locator('.prep-goal:visible').count(),4);await page.locator('#acad-more').waitFor();assert.equal(await page.locator('.acad-disc:visible').count(),4);await page.locator('#acad-more').click();assert.equal(await page.locator('.acad-disc:visible').count(),18);await page.locator('#acad-more').click();}
       await page.locator('#acad-tabs button').nth(1).click();assert.ok(await page.locator('.acad-disc').count()>0);
       await page.locator('#study-reveal').click();assert.match(await page.locator('#study-answer').innerText(),/Aorta/);
       await page.locator('.trust-faq details summary').first().click();assert.equal(await page.locator('.trust-faq details').first().getAttribute('open'),'');

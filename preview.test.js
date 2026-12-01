@@ -31,7 +31,12 @@ test('preview HTML, assets, cache, access controls and script syntax',async t=>{
   assert.ok(html.includes('id="preview-measure-disable"'));
   assert.ok(html.includes('Medição local desativada.'));
   assert.equal([...html.matchAll(/data-commercial-action="support_click"/g)].length,2);
-  assert.equal([...html.matchAll(/data-commercial-action="offer_click"/g)].length,5);
+  assert.equal([...html.matchAll(/data-commercial-action="offer_click"/g)].length,6);
+  assert.ok(html.includes('id="mobile-buy-bar"'));
+  assert.ok(html.includes('id="prep-more"'));
+  assert.ok(html.includes('id="acad-more"'));
+  assert.ok(html.includes('prefers-reduced-motion:reduce'));
+  assert.ok(html.includes('atlas-media-entering'));
   assert.equal([...html.matchAll(/href="https:\/\/pay\.kiwify\.com\.br\/[^"]+"/g)].length,1);
   assert.ok(html.includes('data-commercial-action="checkout_click" data-commercial-placement="offer" href="https://pay.kiwify.com.br/pE7Jcf1"'));
   assert.ok(html.includes('<small>R$</small> 49,90'));
