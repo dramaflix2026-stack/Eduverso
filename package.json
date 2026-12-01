@@ -1,29 +1,11 @@
 {
-  "name": "eduverso",
-  "version": "0.1.0",
+  "name": "eduverso-atlas-preview",
+  "version": "1.0.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
-    "lint": "eslint .",
-    "prebuild": "node scripts/test-apostilas-offline.cjs && npm run test:seo && npm run test:exercises",
-    "test:seo": "node scripts/test-seo-tools.cjs",
-    "test:exercises": "node scripts/test-exercise-bank.cjs"
+    "start": "node server.js"
   },
-  "dependencies": {
-    "next": "^16.1.6",
-    "react": "^19.2.4",
-    "react-dom": "^19.2.4",
-    "pdfjs-dist": "4.10.38",
-    "pdf-lib": "^1.17.1"
-  },
-  "devDependencies": {
-    "typescript": "~5.9.3",
-    "@types/node": "^22.15.30",
-    "@types/react": "^19.1.0",
-    "@types/react-dom": "^19.1.0",
-    "eslint": "^9.36.0",
-    "eslint-config-next": "^16.1.6"
+  "engines": {
+    "node": "22.x"
   }
 }
