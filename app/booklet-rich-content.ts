@@ -13495,6 +13495,36 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
       "check": [
         "Se 240 de 800 unidades são renováveis, a participação é 30%."
       ]
+    },
+    "Teorema da energia cinética": {
+      "theory": [
+        "O teorema da energia cinética estabelece que o trabalho total realizado pelas forças sobre uma partícula é igual à variação de sua energia cinética: Wresultante=ΔEc=mvf²/2−mvi²/2, para massa constante no modelo clássico. A relação vale mesmo quando as forças variam ao longo do percurso. Para uma força constante, o trabalho é W=Fd cosθ, sendo θ o ângulo entre a força e o deslocamento. Trabalhos positivos aumentam a energia cinética quando a soma é positiva; trabalhos negativos podem reduzi-la. Uma força perpendicular ao deslocamento instantâneo não realiza trabalho naquele instante.",
+        "O teorema utiliza a soma dos trabalhos de todas as forças relevantes, não apenas da força aplicada. Em um plano horizontal, peso e normal não realizam trabalho se não houver deslocamento vertical. O atrito cinético em um deslizamento sobre superfície fixa normalmente realiza trabalho negativo. A energia cinética depende do quadrado da rapidez; seu valor não informa o sentido do movimento. A unidade do trabalho é o joule, equivalente a N·m."
+      ],
+      "worked": [
+        "Problema: um bloco de 4 kg parte com rapidez de 3 m/s e percorre 5 m em uma superfície horizontal. Uma força de 18 N atua no sentido do deslocamento, enquanto o atrito cinético tem módulo de 6 N. O trabalho da força aplicada é 18×5=90 J e o do atrito é −6×5=−30 J. O trabalho resultante vale 60 J. A energia cinética inicial é 4×3²/2=18 J; a final é 18+60=78 J. Logo vf²=2×78/4=39 e vf≈6,24 m/s. Verifique pela cinemática: a=(18−6)/4=3 m/s² e vf²=9+2×3×5=39. Os métodos fornecem o mesmo módulo."
+      ],
+      "warnings": [
+        "Não iguale o trabalho de uma única força à variação de energia cinética quando outras forças realizam trabalho."
+      ],
+      "check": [
+        "Um corpo de 2 kg aumenta a rapidez de 4 para 6 m/s. Qual o trabalho resultante? Resposta: 2×(36−16)/2=20 J."
+      ]
+    },
+    "Trabalho da força gravitacional": {
+      "theory": [
+        "Próximo à superfície terrestre, com campo gravitacional aproximadamente uniforme, o trabalho da força peso depende apenas da variação de altura: WP=mg(hi−hf)=−ΔUg. Se um corpo desce, a força peso realiza trabalho positivo; se sobe, realiza trabalho negativo. A energia potencial gravitacional pode ser definida por Ug=mgh com uma referência arbitrária de altura. A escolha do zero altera os valores individuais de Ug, mas não suas diferenças nem o trabalho gravitacional. Em trajetórias curvas, o resultado permanece o mesmo quando as alturas inicial e final são iguais às de outra trajetória.",
+        "A força gravitacional é conservativa: seu trabalho ao longo de uma trajetória fechada é nulo no modelo considerado. Isso não significa que todas as forças realizem trabalho nulo em uma trajetória fechada. O atrito pode dissipar energia mecânica, e a transferência de energia por outras interações deve ser incluída quando necessário. A aproximação mgΔh é adequada para variações de altitude pequenas diante do raio do astro; em distâncias astronômicas, utiliza-se a expressão gravitacional apropriada."
+      ],
+      "worked": [
+        "Problema: uma carga de 6 kg sobe de uma plataforma a 2 m para outra a 7 m, adotando g=10 m/s². A variação de altura é 5 m. O trabalho do peso é −6×10×5=−300 J, enquanto a energia potencial gravitacional aumenta 300 J. Se a carga sobe com velocidade constante por uma rampa ideal sem atrito, o trabalho resultante é zero; a força que promove a subida realiza 300 J, supondo que seja a única outra força que realiza trabalho. Na descida entre as mesmas alturas, o peso realiza +300 J. Uma trajetória de 12 m ao longo da rampa não altera o trabalho do peso: o dado decisivo é a diferença vertical de 5 m."
+      ],
+      "warnings": [
+        "Não multiplique mg pelo comprimento de uma rampa para calcular diretamente o trabalho do peso."
+      ],
+      "check": [
+        "Um objeto de 3 kg desce 4 m verticalmente, com g=10 m/s². WP=+120 J e ΔUg=−120 J."
+      ]
     }
   },
   "Óptica": {
@@ -13782,6 +13812,21 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
       "check": [
         "Uma câmera convencional precisa de imagem real sobre o sensor."
       ]
+    },
+    "Reflexão total interna": {
+      "theory": [
+        "A reflexão total interna pode ocorrer quando a luz tenta passar de um meio de maior índice de refração n₁ para outro de menor índice n₂. A lei de Snell é n₁sen i=n₂sen r, com ângulos medidos em relação à normal da interface. Ao aumentar o ângulo de incidência i nessa passagem, o ângulo refratado cresce até atingir 90°. Essa condição define o ângulo crítico θc, tal que senθc=n₂/n₁. Para incidência superior a θc, não existe raio refratado propagante no segundo meio no modelo ideal e ocorre reflexão total interna.",
+        "É necessário satisfazer simultaneamente duas condições: propagação do meio de maior para o de menor índice e incidência acima do ângulo crítico. Um grande ângulo de incidência não garante reflexão total se a luz se propaga do menor para o maior índice. Em fibras ópticas, a diferença entre índices do núcleo e da casca permite guiar luz por mecanismos associados ao confinamento óptico. Modelos de raios ajudam a compreender o fenômeno, embora a descrição completa de fibras também envolva propriedades ondulatórias."
+      ],
+      "worked": [
+        "Problema: um raio passa de vidro com índice 1,50 para ar com índice aproximado 1,00. O seno do ângulo crítico é 1,00/1,50=0,667; portanto θc≈41,8°. Para incidência de 30°, sen r=1,50×sen30°=0,75, logo r≈48,6°; há refração. Para incidência de 50°, a aplicação direta de Snell exigiria sen r≈1,15, valor impossível para um ângulo real de raio propagante. Como 50° supera θc, ocorre reflexão total interna. Compare com o sentido inverso, do ar para o vidro: o ângulo refratado é menor que o incidente e não há ângulo crítico para reflexão total nesse sentido. Todos os ângulos devem ser medidos a partir da normal."
+      ],
+      "warnings": [
+        "Não calcule o ângulo crítico usando a razão invertida dos índices nem confunda ângulo com a superfície e ângulo com a normal."
+      ],
+      "check": [
+        "De um meio com n=2 para ar n=1, θc=arcsen(0,5)=30°. A 40°, ocorre reflexão total interna."
+      ]
     }
   },
   "Eletricidade": {
@@ -14053,6 +14098,36 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
       ],
       "check": [
         "Duplicar a taxa de variação do fluxo duplica o módulo da força eletromotriz induzida."
+      ]
+    },
+    "Diferença de potencial e energia": {
+      "theory": [
+        "A diferença de potencial elétrico entre dois pontos descreve a variação de energia potencial elétrica por unidade de carga. Definindo ΔV=Vf−Vi, obtém-se ΔU=qΔV e o trabalho da força elétrica eletrostática é We=−qΔV. A unidade volt corresponde a joule por coulomb. Cargas positivas livres tendem a acelerar no sentido de redução do potencial quando apenas o campo elétrico realiza trabalho; cargas negativas podem acelerar no sentido oposto. O potencial é escalar, enquanto o campo elétrico é vetorial. A escolha da referência de potencial não altera diferenças de potencial.",
+        "Em circuitos, uma fonte fornece energia ao sistema, e os componentes podem converter essa energia em calor, luz ou movimento. Para carga transferida com módulo Q através de uma diferença de potencial de módulo U, a energia transferida tem módulo QU nas condições apropriadas. Quando uma fonte mantém tensão constante, o produto UI representa potência elétrica para corrente constante. Tensão não é a quantidade de carga armazenada nem indica, isoladamente, quanta energia uma fonte consegue fornecer."
+      ],
+      "worked": [
+        "Problema: uma carga positiva de 3 C atravessa uma região do potencial de 12 V até um ponto de 4 V. A variação de potencial é ΔV=4−12=−8 V. A variação de energia potencial é ΔU=3×(−8)=−24 J; o campo elétrico realiza trabalho de +24 J. Se apenas essa força realizar trabalho, a energia cinética aumenta 24 J. Para uma carga negativa de −3 C deslocada entre os mesmos pontos, ΔU=+24 J e We=−24 J. Em outro exemplo, um componente submetido a 6 V recebe 5 C de carga em condições de transferência uniforme: o módulo da energia transferida é 30 J. Diferencie sinal da carga e módulo da energia transferida."
+      ],
+      "warnings": [
+        "Use a definição de ΔV escolhida e não confunda trabalho do campo com variação de energia potencial."
+      ],
+      "check": [
+        "Uma carga positiva de 2 C passa de 9 V para 3 V. ΔU=−12 J; trabalho elétrico=+12 J."
+      ]
+    },
+    "Efeito Joule": {
+      "theory": [
+        "O efeito Joule corresponde à conversão de energia elétrica em energia interna de um condutor resistivo. Em um resistor ôhmico com resistência R e corrente I constantes, a potência dissipada é P=I²R=U²/R=UI. Durante um intervalo Δt, a energia dissipada é E=PΔt, em joules se a potência estiver em watts e o tempo em segundos. O aquecimento efetivo também depende das trocas térmicas com o ambiente, da massa e da capacidade térmica do material. Portanto, a energia elétrica dissipada não determina sozinha a temperatura final.",
+        "A dependência da potência em relação à resistência precisa considerar a grandeza mantida constante. Com corrente fixa, aumentar R aumenta a potência; com tensão fixa, aumentar R diminui a potência. Em dispositivos reais, a resistência pode variar com a temperatura e a fonte pode não manter tensão ou corrente idealmente constantes. O modelo de resistor ôhmico constante é uma aproximação didática. A conversão em calor pode ser útil em aquecedores ou indesejada em circuitos que precisam limitar perdas e temperaturas."
+      ],
+      "worked": [
+        "Problema: um resistor ideal de 6 Ω recebe tensão constante de 12 V durante 30 s. Pela lei de Ohm, I=12/6=2 A. A potência dissipada é I²R=4×6=24 W, o mesmo valor obtido por UI=12×2. A energia dissipada no intervalo é 24×30=720 J. Se o resistor for substituído por outro de 12 Ω mantendo a fonte ideal de 12 V, a corrente cai para 1 A e a potência passa a 12 W. Já com fonte ideal de corrente fixa de 2 A, a resistência de 12 Ω dissiparia 48 W. Compare os dois cenários: a conclusão sobre aumentar a resistência depende da condição imposta pela fonte."
+      ],
+      "warnings": [
+        "Não use P=I²R para concluir que toda elevação de resistência aumenta a potência sem verificar se a corrente permanece fixa."
+      ],
+      "check": [
+        "Um resistor de 5 Ω é atravessado por 2 A durante 10 s. P=20 W e E=200 J."
       ]
     }
   }
