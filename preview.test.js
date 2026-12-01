@@ -17,6 +17,15 @@ test('preview HTML, assets, cache, access controls and script syntax',async t=>{
   const ids=[...html.matchAll(/\sid="([^"]+)"/g)].map(x=>x[1]);assert.equal(new Set(ids).size,ids.length);
   for(const [,id] of html.matchAll(/href="#([^"]+)"/g))assert.ok(ids.includes(id),'Missing anchor: '+id);
   for(const [,code] of html.matchAll(/<script>([\s\S]*?)<\/script>/g))new vm.Script(code);
+  assert.ok(html.includes('id="preview-measure-enable"'));
+  assert.ok(html.includes('id="preview-measure-disable"'));
+  assert.ok(html.includes('Medição local desativada.'));
+  assert.equal([...html.matchAll(/data-commercial-action="support_click"/g)].length,3);
+  assert.equal([...html.matchAll(/data-commercial-action="offer_click"/g)].length,5);
+  assert.ok(!/href="https:\/\/pay\.kiwify\.com\.br\//.test(html),'Unconfirmed checkout link');
+  assert.ok(!/<script[^>]+src="https?:\/\//.test(html),'External tracking script forbidden in preview');
+  assert.ok(!/fbq\(|gtag\(|clarity\(/.test(html),'Live tracking forbidden in preview');
+  assert.ok(html.includes('CNPJ: 65.879.205/0001-34'));
   const assets=[...new Set([...html.matchAll(/\/assets\/[a-zA-Z0-9_.-]+/g)].map(x=>x[0]))];
   for(const asset of assets){
     const response=await fetch(base+asset,{method:'HEAD'});

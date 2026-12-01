@@ -1,0 +1,11 @@
+# Atlas Premium — comercial e mensuração (prévia)
+A página permanece noindex, sem checkout e sem eventos externos. O suporte foi confirmado no app/page.tsx da branch main. O CNPJ foi copiado da mesma fonte. Os checkouts dos planos Estudante e Professor NÃO são checkout do Atlas. O controle do adicional está em app/api/atlas-premium/status/route.ts; a configuração efetiva de acesso da produção deve ser confirmada separadamente. Não foi alterado.
+## Checklist antes do lançamento
+- Confirmar preço, duração, modalidade, ID do produto e URL específica do checkout do Atlas; confirmar o que inclui e o fluxo de liberação após compra.
+- Confirmar procedimento de reembolso, documentos de termos e privacidade e validação/licenciamento do modelo 3D.
+- Migrar a página para a origem de produção aprovada e reutilizar o consentimento e a atribuição de app/commercial-attribution.ts; usar parâmetros de campanha permitidos somente após consentimento. Não enviar dados de conta, texto livre ou temas de estudo.
+- Integrar GA4/GTM e Meta às configurações confirmadas da produção; evitar duplicação entre tags; Clarity somente com as restrições e autorização explícita do app/clarity-tracking.tsx.
+- Conferir eventos em ambiente de teste e só ativar medição real no lançamento.
+## Contrato de eventos
+Eventos de teste em memória, opt-in e sem rede: page_view, offer_view (uma vez, título da oferta pelo menos 50% visível), offer_click, demo_click, demo_interaction, faq_open, support_click. Campos fixos: event, placement, product, environment. Nenhum identificador de visitante, texto de pesquisa, URL de campanha ou informação de saúde. A interface permite limpar os dados; recarregar a página apaga a sessão.
+Na produção, após consentimento e homologação: page_view para GA4/Meta PageView; offer_view para GA4 view_item e Meta ViewContent se produto confirmado; offer_click, demo_click, demo_interaction, faq_open e support_click são eventos customizados de intenção, não conversões de compra. CheckoutClick somente quando existir link confirmado e clique real; InitiateCheckout e Purchase são do checkout/integração de pagamento, como documentado em app/meta-pixel.tsx. Clique de WhatsApp não comprova lead ou venda. Não emitir Purchase no Atlas LP. Nenhum valor monetário fictício.
