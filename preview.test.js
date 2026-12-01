@@ -3,6 +3,7 @@ const test=require('node:test');
 const assert=require('node:assert/strict');
 const fs=require('node:fs');
 const vm=require('node:vm');
+const crypto=require('node:crypto');
 const {once}=require('node:events');
 const {createServer}=require('./server');
 test('preview HTML, assets, cache, access controls and script syntax',async t=>{
@@ -42,7 +43,8 @@ test('preview HTML, assets, cache, access controls and script syntax',async t=>{
   assert.equal([...html.matchAll(/catalog-status catalog-available/g)].length,12);
   assert.ok((html+css).includes('Final premium pass — continuous visual system'));
   assert.ok((html+css).includes('premium-metric-in'));
-  assert.ok((html+css).includes('premium-gallery-in'));
+  assert.ok(css.includes('Atlas motion and cutout final'));
+  assert.ok(css.includes('animation:premium-soft-scale'));
   assert.ok(html.includes('confirme a liberação do Atlas antes da compra.'));
   assert.equal([...html.matchAll(/href="https:\/\/pay\.kiwify\.com\.br\/[^"]+"/g)].length,1);
   assert.ok(html.includes('data-commercial-action="checkout_click" data-commercial-placement="offer" href="https://pay.kiwify.com.br/pE7Jcf1"'));
@@ -62,6 +64,14 @@ test('preview HTML, assets, cache, access controls and script syntax',async t=>{
   }
   for(const asset of ['/assets/muscular.webp','/assets/academic-physiology.webp','/assets/academic-histology.webp','/assets/academic-biochemistry.webp','/assets/brain-poster.webp']){
     const response=await fetch(base+asset);assert.equal(response.status,200,asset);assert.match(response.headers.get('content-type'),/^image\//);assert.ok((await response.arrayBuffer()).byteLength>0,asset);
+  }
+  for(const item of [{"name":"skull","sha":"26ad4d382d1d5667466e7d6defccd0dad470912d","size":100914,"w":677,"h":700},{"name":"alveoli","sha":"0d830834fd88dd1fa2b0b971e71818ccbb97a2f2","size":180960,"w":687,"h":700}]){
+    const asset='/assets/feature-'+item.name+'-transparent.webp';
+    const res=await fetch(base+asset+'?v='+item.sha.slice(0,8));assert.equal(res.status,200);assert.equal(res.headers.get('x-atlas-cutout'),'alpha');
+    const bytes=Buffer.from(await res.arrayBuffer());assert.equal(bytes.length,item.size,asset);
+    assert.equal(crypto.createHash('sha1').update('blob '+bytes.length+'\0').update(bytes).digest('hex'),item.sha,asset+' must match the inspected image');
+    assert.equal(bytes.toString('ascii',0,4),'RIFF');assert.equal(bytes.toString('ascii',8,12),'WEBP');assert.equal(bytes.toString('ascii',12,16),'VP8X');assert.ok(bytes[20]&16,'WebP alpha flag missing');assert.equal(bytes.readUIntLE(24,3)+1,item.w);assert.equal(bytes.readUIntLE(27,3)+1,item.h);assert.ok(bytes.includes(Buffer.from('ALPH')),'WebP alpha chunk missing');
+    console.log('Verified transparent art:',asset,bytes.length,'bytes');
   }
   assert.equal((await fetch(base+'/health')).status,200);
   assert.equal((await fetch(base+'/assets/not-real.webp')).status,404);

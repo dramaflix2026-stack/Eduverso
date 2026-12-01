@@ -27,8 +27,8 @@ register('/assets/model-viewer.min.js','node_modules/@google/model-viewer/dist/m
 // Originals remain intact; generated derivatives are preferred only when they exist.
 for(const name of ["muscular","heart","visual-skull","visual-skeleton","visual-nervous","catalog-respiratorio","catalog-digestorio","catalog-urinario","catalog-endocrino","catalog-linfatico","catalog-reprodutor","catalog-tegumentar","catalog-sentidos"]){const optimized=routes.get('/assets/'+name+'-optimized.webp');if(optimized)routes.set('/assets/'+name+'.webp',optimized);}
 if(!routes.has('/assets/brain-poster.webp'))routes.set('/assets/brain-poster.webp',routes.get('/assets/brain.png'));
-// Use transparent feature illustrations when committed. Keep original art as a safe fallback until asset upload.
-for(const [target,original] of [['feature-skull-transparent.webp','visual-skull.webp'],['feature-alveoli-transparent.webp','alveoli.webp']]){if(!routes.has('/assets/'+target))routes.set('/assets/'+target,routes.get('/assets/'+original));}
+// Require verified transparent art; never serve the purple-backed originals in its place.
+for(const name of ['feature-skull-transparent.webp','feature-alveoli-transparent.webp'])if(!routes.has('/assets/'+name))throw Error('Required transparent art missing: '+name);
 function createServer(){
   return http.createServer((req,res)=>{
     res.setHeader('X-Robots-Tag','noindex, nofollow');
