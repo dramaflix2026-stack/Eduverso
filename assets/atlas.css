@@ -887,3 +887,27 @@ main{background:var(--premium-bg)}
  .ending-center strong{font-size:40px}
 }
 @media(prefers-reduced-motion:reduce){.atlas-ending .ending-art-v5 img{animation:none!important}}
+
+/* Mobile offer containment 2026-12-01: device cards cannot extend beyond their own composition. */
+.atlas-offer .offer-product{position:relative;isolation:isolate;overflow:hidden;contain:paint;padding-bottom:35px}
+.atlas-offer .offer-tablet,.atlas-offer .offer-phone{position:absolute;top:auto;height:auto;min-height:0;max-height:235px;overflow:hidden;align-self:auto}
+.atlas-offer .offer-device-screen{display:grid;grid-template-rows:auto minmax(0,1fr) auto;height:auto;min-height:0;max-height:222px;overflow:hidden}
+.atlas-offer .offer-device-screen img{display:block;width:100%;height:auto;min-height:0;max-height:175px;object-fit:contain;aspect-ratio:auto}
+.atlas-offer .offer-phone .offer-device-screen img{max-height:140px;aspect-ratio:auto}
+.atlas-offer .offer-screen-inner{min-width:0;overflow:hidden}
+.atlas-offer .offer-screen-art img{height:auto;max-height:285px;object-fit:contain}
+@media(max-width:760px){
+  .atlas-offer .offer-product{width:100%;max-width:520px;padding:8px 0 13px;margin:0 auto;filter:none;overflow:hidden}
+  .atlas-offer .offer-tablet,.atlas-offer .offer-phone{display:none!important}
+  .atlas-offer .offer-desktop{width:94%;margin:0 auto}
+  .atlas-offer .offer-base{width:100%}
+  .atlas-offer .offer-screen-inner{min-height:0;grid-template-columns:minmax(0,1.18fr) minmax(0,.82fr)}
+  .atlas-offer .offer-screen-art img{height:auto;max-height:200px;padding:6px}
+  .atlas-offer .offer-screen-info{padding:10px 7px;min-width:0}
+  .atlas-offer .offer-screen-info strong{overflow-wrap:anywhere}
+  .atlas-offer .offer-screen-info span{overflow-wrap:anywhere}
+  .hero .brain-stage{height:clamp(225px,74vw,400px);min-height:0;margin:0;overflow:hidden}
+  .hero .brain-stage .brain-poster,.hero .brain-stage.ready .brain-poster,.hero .brain-stage.failed .brain-poster{display:block!important;visibility:visible!important;opacity:1!important;inset:4% 6%;width:88%;height:92%;object-fit:contain;filter:drop-shadow(0 12px 20px #0006);mask-image:radial-gradient(ellipse 58% 57% at 50% 50%,#000 65%,transparent 99%)}
+  .hero .brain-stage model-viewer,.hero .brain-stage .brain-motion{display:none!important}
+  .hero .brain-stage .brain-aura{inset:8% 5%;opacity:.65}
+}

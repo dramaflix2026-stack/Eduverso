@@ -51,7 +51,10 @@ test('preview HTML, assets, cache, access controls and script syntax',async t=>{
   assert.ok(css.includes('Final mobile finish'));
   assert.equal([...html.matchAll(/class="acad-art"/g)].length,4);
   assert.ok(html.includes('nearControls'));
-  assert.ok(html.includes('p.setRoughnessFactor(.95)'));
+  assert.ok(html.includes('p.setRoughnessFactor(.98)'));
+  assert.ok(html.includes('id="brain-model" data-src="/assets/brain.glb"'));
+  assert.ok(css.includes('Mobile offer containment 2026-12-01'));
+  assert.ok(css.includes('.atlas-offer .offer-tablet,.atlas-offer .offer-phone{display:none!important}'));
   assert.ok(!html.includes('src="/assets/academic-physiology.webp"'));
   assert.ok(css.includes('animation:premium-soft-scale'));
   assert.ok(html.includes('O Atlas está disponível para usuários autenticados na configuração atual.'));

@@ -24,6 +24,9 @@ const {createServer}=require('./server');
       assert.equal(await page.locator('.acad-art').count(),4);
       assert.equal(await page.locator('.lab-art').count(),4);
       assert.match(await page.locator('link[rel=stylesheet]').first().getAttribute('href'),/atlas\.css\?v=[a-f0-9]{16}/);
+      await page.locator('.offer-product').scrollIntoViewIfNeeded();
+      assert.ok(await page.locator('.offer-product').evaluate(el=>{const r=el.getBoundingClientRect();return [...el.querySelectorAll('.offer-tablet,.offer-phone')].every(card=>{if(getComputedStyle(card).display==='none')return true;const b=card.getBoundingClientRect();return b.top>=r.top-2&&b.bottom<=r.bottom+2&&b.height<270})}),'decorative offer cards must stay within offer composition');
+      if(width<=760){assert.equal(await page.locator('.offer-tablet').isVisible(),false);assert.equal(await page.locator('.offer-phone').isVisible(),false);assert.equal(await page.locator('#brain-model').getAttribute('src'),null);assert.equal(await page.locator('#brain-model').isVisible(),false);await page.locator('.brain-poster').evaluate(el=>el.decode());assert.ok(await page.locator('.brain-poster').isVisible());}
       await page.locator('.ending-art-v5').scrollIntoViewIfNeeded();
       for(const im of await page.locator('.ending-art-v5 img').all())await im.evaluate(el=>el.decode());
       assert.ok(await page.locator('.ending-art-v5').evaluate(el=>{const r=el.getBoundingClientRect();return el.scrollWidth<=el.clientWidth+2&&r.left>=-2&&r.right<=innerWidth+2&&[...el.children].every(x=>{const a=x.getBoundingClientRect();return a.width>0&&a.left>=r.left-2&&a.right<=r.right+2})}),'closing composition stays inside grid');
