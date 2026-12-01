@@ -3,9 +3,10 @@
 import { useEffect, useRef, useState, type MouseEvent } from "react";
 import "./meta-pixel.css";
 import IntelligenceTracking from "./intelligence-tracking";
+import {MARKETING_KEY,CONSENT_EVENT,readChoice,saveChoice} from "./commercial-attribution";
 
 const PIXEL_ID = "1714519746738518";
-const CONSENT_KEY = "eduverso-marketing-consent-v1";
+const CONSENT_KEY = MARKETING_KEY;
 
 type Preference = "loading" | "enabled" | "disabled";
 type FacebookPixel = ((...args: unknown[]) => void) & {
@@ -68,13 +69,8 @@ export function trackEduversoCheckout(
     num_items: 1,
   });
 
-  // Give the browser a brief opportunity to dispatch the event before leaving
-  // for the Kiwify checkout. Respect open-in-new-tab and modified clicks.
-  if (event.defaultPrevented || event.button !== 0 ||
-      event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
-
-  event.preventDefault();
-  window.setTimeout(() => window.location.assign(details.checkoutUrl), 180);
+  // Native anchor navigation preserves campaign parameters and Google linker decoration.
+  void event;
 }
 
 /** Public landing only: operational load count and Meta events. Preserve explicit opt-outs. */
@@ -85,14 +81,15 @@ export default function MetaPixelTracking() {
   const loadCountSent = useRef(false);
 
   useEffect(() => {
-    try {
-      const saved = window.localStorage.getItem(CONSENT_KEY);
-      marketingAllowed = saved !== "declined";
+    function sync() {
+      marketingAllowed = readChoice(CONSENT_KEY) === "accepted";
+      if (!marketingAllowed) window.fbq?.("consent", "revoke");
       setPreference(marketingAllowed ? "enabled" : "disabled");
-    } catch {
-      marketingAllowed = true;
-      setPreference("enabled");
     }
+    sync();
+    window.addEventListener(CONSENT_EVENT, sync);
+    window.addEventListener("storage", sync);
+    return () => { window.removeEventListener(CONSENT_EVENT, sync); window.removeEventListener("storage", sync); };
   }, []);
 
   // A visible, hydrated landing page is counted once per mount.
@@ -155,11 +152,7 @@ export default function MetaPixelTracking() {
   function decide(next: "accepted" | "declined") {
     marketingAllowed = next === "accepted";
     if (!marketingAllowed) window.fbq?.("consent", "revoke");
-    try {
-      window.localStorage.setItem(CONSENT_KEY, next);
-    } catch {
-      // If storage is disabled, keep the user's choice for this page view.
-    }
+    saveChoice(CONSENT_KEY, next);
     setPreference(marketingAllowed ? "enabled" : "disabled");
   }
 
