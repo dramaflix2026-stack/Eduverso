@@ -2110,7 +2110,9 @@ export const historyEditorial: Record<string, Record<string, DeepChapter>> = {
   "História antiga": {
     "Civilizações fluviais": {
       "theory": [
-        "As primeiras sociedades estatais desenvolveram-se em diferentes ambientes fluviais, como os vales do Nilo, Tigre e Eufrates, Indo e Huang He. Rios favoreceram agricultura e circulação, mas instituições resultaram também de escolhas políticas, trabalho e relações sociais."
+        "As primeiras sociedades estatais desenvolveram-se em diferentes ambientes fluviais, como os vales do Nilo, Tigre e Eufrates, Indo e Huang He. Rios favoreceram agricultura e circulação, mas instituições resultaram também de escolhas políticas, trabalho e relações sociais.",
+        "A proximidade de rios favoreceu abastecimento de água, produção agrícola e circulação de mercadorias em diferentes sociedades antigas. No Egito, a relação entre o Nilo e as áreas cultiváveis assumiu características diferentes das observadas na Mesopotâmia, onde os rios Tigre e Eufrates atravessavam regiões com condições ambientais próprias. A construção e manutenção de canais, reservatórios e outras estruturas dependiam de conhecimentos técnicos e organização coletiva. Essas atividades podiam envolver autoridades locais, instituições religiosas e poderes estatais, mas não produziram necessariamente a mesma forma de governo.",
+        "Em uma atividade comparativa, identifique a função econômica de um sistema de irrigação e a função política de uma instituição responsável por organizar sua manutenção. O primeiro amplia possibilidades de cultivo; a segunda distribui tarefas, recursos e responsabilidades. A existência de excedentes agrícolas pode sustentar trabalhadores especializados, mas não comprova, isoladamente, a formação de um Estado centralizado. A análise de registros administrativos, assentamentos e estruturas hidráulicas permite compreender relações entre ambiente e organização social. Não explique o surgimento das cidades apenas pela presença de rios: escolhas políticas, redes comerciais e experiências históricas também influenciaram esses processos."
       ],
       "worked": [
         "No Egito, cheias do Nilo influenciaram calendário agrícola; na Mesopotâmia, canais contribuíram para gestão da água em condições ambientais distintas."
@@ -2124,7 +2126,9 @@ export const historyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Grécia antiga": {
       "theory": [
-        "O mundo grego antigo compreendia comunidades politicamente diversas conectadas por língua, práticas religiosas e redes comerciais. Pólis, colonização mediterrânea, conflitos e intercâmbios marcaram sua trajetória."
+        "O mundo grego antigo compreendia comunidades politicamente diversas conectadas por língua, práticas religiosas e redes comerciais. Pólis, colonização mediterrânea, conflitos e intercâmbios marcaram sua trajetória.",
+        "As comunidades gregas desenvolveram-se em territórios da península Balcânica, ilhas do Egeu, costa da Ásia Menor e outras áreas do Mediterrâneo. A formação das pólis durante o período arcaico produziu unidades políticas com instituições próprias, sem constituir um Estado grego unificado. A circulação marítima favoreceu intercâmbios comerciais, estabelecimento de assentamentos e contato com outras sociedades. Práticas religiosas, festivais e formas de expressão literária conectavam comunidades, embora diferenças políticas e econômicas permanecessem significativas.",
+        "O período clássico foi marcado por conflitos com o Império Persa, disputas entre cidades gregas e transformações culturais. Atenas e Esparta apresentaram formas distintas de organização política e social. A expansão macedônica posterior modificou as relações de poder na região. Em uma atividade, compare a participação política dos cidadãos atenienses com a organização das instituições espartanas. A existência de uma língua compartilhada não implica igualdade de governo. Investigue também a presença de pessoas escravizadas e de grupos excluídos da cidadania. A história grega deve ser compreendida em suas conexões mediterrâneas e em sua diversidade interna, evitando tratar Atenas como representante de todas as comunidades gregas."
       ],
       "worked": [
         "Atenas desenvolveu instituições democráticas restritas a cidadãos, enquanto Esparta organizou instituições distintas relacionadas ao domínio sobre populações dependentes."
@@ -2138,7 +2142,9 @@ export const historyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Roma antiga": {
       "theory": [
-        "Roma passou por fases convencionalmente denominadas monarquia, república e império. Expansão territorial, cidadania, escravização e disputas sociais transformaram suas instituições ao longo de séculos."
+        "Roma passou por fases convencionalmente denominadas monarquia, república e império. Expansão territorial, cidadania, escravização e disputas sociais transformaram suas instituições ao longo de séculos.",
+        "A cidade de Roma desenvolveu-se na península Itálica e ampliou progressivamente sua influência sobre comunidades vizinhas. As tradições sobre sua fundação e monarquia devem ser avaliadas em conjunto com pesquisas arqueológicas. Na fase republicana, magistraturas, Senado e assembleias integraram uma estrutura de governo marcada por disputas entre grupos sociais. A expansão territorial trouxe recursos e pessoas escravizadas, alterando relações de propriedade, organização militar e equilíbrio político. Guerras civis e conflitos internos contribuíram para a concentração de poder no final da República.",
+        "O Principado de Augusto preservou instituições republicanas em uma configuração de crescente autoridade imperial. Estradas, cidades e redes administrativas facilitaram a circulação de pessoas, bens e informações por territórios extensos. A cidadania romana passou por ampliações, incluindo a concessão generalizada a habitantes livres do império em 212. Em uma atividade, compare a expansão territorial com a ampliação de direitos políticos: conquistar uma região não significa integrar automaticamente seus habitantes em condições iguais. A divisão administrativa e as transformações do Império ocorreram ao longo de séculos, com continuidade do poder romano no Oriente. Evite reduzir Roma a uma cronologia de imperadores ou conquistas militares."
       ],
       "worked": [
         "A expansão republicana no Mediterrâneo ampliou recursos e poder, mas também intensificou conflitos políticos. Augusto estabeleceu o Principado a partir de 27 a.C."
@@ -2152,7 +2158,9 @@ export const historyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Legados da Antiguidade": {
       "theory": [
-        "Legados antigos incluem tradições jurídicas, técnicas, filosóficas, linguísticas e políticas, transmitidas e reinterpretadas por sociedades posteriores. A transmissão ocorreu por redes diversas, e não por continuidade linear."
+        "Legados antigos incluem tradições jurídicas, técnicas, filosóficas, linguísticas e políticas, transmitidas e reinterpretadas por sociedades posteriores. A transmissão ocorreu por redes diversas, e não por continuidade linear.",
+        "A transmissão de conhecimentos antigos ocorreu por meio de manuscritos, instituições educacionais, traduções, práticas jurídicas, intercâmbios comerciais e preservação material. Textos filosóficos gregos circularam em tradições bizantinas, islâmicas e latinas, sendo interpretados conforme novos problemas. A compilação de normas jurídicas romanas influenciou tradições posteriores, mas não foi incorporada sem modificações. Sistemas de escrita, técnicas de construção e conhecimentos matemáticos também se desenvolveram por processos de transmissão e inovação entre sociedades diferentes.",
+        "Uma atividade de análise consiste em comparar o conceito antigo de cidadania ateniense com a cidadania constitucional contemporânea. A existência de vocabulário comum não elimina diferenças de participação, igualdade jurídica e inclusão. Da mesma forma, um edifício moderno que utiliza colunas inspiradas na arquitetura clássica reinterpreta formas antigas em outro contexto político e funcional. É importante reconhecer contribuições de sociedades africanas, asiáticas e americanas, sem restringir a história dos conhecimentos à tradição greco-romana. A noção de legado não implica que instituições atuais sejam cópias de modelos antigos nem que todas as sociedades tenham seguido uma mesma trajetória. O estudo exige identificar intermediários, rupturas e apropriações."
       ],
       "worked": [
         "Textos jurídicos romanos foram compilados sob Justiniano e posteriormente estudados em contextos europeus medievais e modernos, com adaptações."
@@ -2198,7 +2206,9 @@ export const historyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Mesopotâmia": {
       "theory": [
-        "Mesopotâmia designa região associada aos rios Tigre e Eufrates e abrigou diferentes sociedades, como sumérios, acádios, babilônios e assírios. Cidades, agricultura, escrita, instituições palacianas e religiosas integraram sua história."
+        "Mesopotâmia designa região associada aos rios Tigre e Eufrates e abrigou diferentes sociedades, como sumérios, acádios, babilônios e assírios. Cidades, agricultura, escrita, instituições palacianas e religiosas integraram sua história.",
+        "A região mesopotâmica abrigou diversas cidades e poderes políticos ao longo de milênios. No sul, comunidades urbanas sumérias desenvolveram sistemas de registro, instituições religiosas e administração de recursos agrícolas. A expansão acadiana articulou territórios sob uma autoridade mais ampla; posteriormente, poderes babilônicos e assírios estabeleceram configurações políticas distintas. A presença de rios favoreceu agricultura irrigada, mas exigiu formas de organização adequadas às condições de cada região. Cidades funcionavam como centros de produção, comércio, culto e autoridade, conectados a comunidades rurais.",
+        "Templos e palácios participaram da administração de terras, estoques e atividades de trabalho. Tabuletas de argila registravam transações, obrigações, contratos e práticas intelectuais. Em uma atividade, compare uma lista de distribuição de cereais com uma inscrição que celebra a autoridade de um rei. O primeiro documento ajuda a investigar administração econômica; o segundo, estratégias de legitimação política. A circulação de técnicas e conhecimentos entre cidades não significa que todos os seus habitantes compartilhassem a mesma língua ou estrutura de governo. Mesopotâmia designa uma região histórica, não uma civilização única e imutável. Seu estudo deve distinguir os povos, as cronologias e as instituições que a constituíram."
       ],
       "worked": [
         "Ur e Uruk constituíram centros urbanos importantes; o poder político alternou entre cidades-Estado e formações territoriais mais amplas."
@@ -2212,7 +2222,9 @@ export const historyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Escrita cuneiforme": {
       "theory": [
-        "A escrita cuneiforme desenvolveu-se na Mesopotâmia a partir de sistemas antigos de registro e utilizou sinais frequentemente impressos em argila. Foi adaptada a diferentes línguas e empregada em registros administrativos, jurídicos e literários."
+        "A escrita cuneiforme desenvolveu-se na Mesopotâmia a partir de sistemas antigos de registro e utilizou sinais frequentemente impressos em argila. Foi adaptada a diferentes línguas e empregada em registros administrativos, jurídicos e literários.",
+        "Os primeiros registros proto-cuneiformes conhecidos estão relacionados a práticas administrativas e contábeis de centros urbanos do sul mesopotâmico. Ao longo do tempo, o sistema desenvolveu combinações de sinais com funções logográficas e silábicas, permitindo registrar conteúdos mais complexos. A argila era um suporte amplamente utilizado, e a pressão de instrumentos sobre a superfície produzia marcas características. A escrita foi adaptada a línguas como o sumério e o acádio, demonstrando que um sistema gráfico não corresponde necessariamente a uma única língua.",
+        "Escribas recebiam formação especializada para registrar contratos, listas, textos literários, cálculos e correspondências. A preservação de tabuletas depende de condições materiais, e os conjuntos conhecidos não representam igualmente todas as práticas de escrita antigas. Em uma atividade, compare uma tabuleta que registra entregas de grãos com um trecho de uma composição literária. Ambas utilizam escrita, mas possuem finalidades e públicos distintos. A interpretação de sinais exige conhecimentos linguísticos e comparação documental. Não confunda a invenção de sistemas de escrita com o início da história humana: sociedades sem escrita também produziam conhecimentos, instituições e formas de memória. O desenvolvimento da escrita ampliou possibilidades de administração e transmissão de informações."
       ],
       "worked": [
         "Tabuletas com inventários documentam gestão de bens; textos literários, como versões da epopeia de Gilgamesh, demonstram usos além da contabilidade."
@@ -2226,7 +2238,9 @@ export const historyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Código de Hamurábi": {
       "theory": [
-        "A coleção de leis associada ao rei babilônico Hamurábi, no século XVIII a.C., reúne disposições sobre propriedade, família, trabalho, danos e outros assuntos, expressando hierarquias e concepções de justiça do período."
+        "A coleção de leis associada ao rei babilônico Hamurábi, no século XVIII a.C., reúne disposições sobre propriedade, família, trabalho, danos e outros assuntos, expressando hierarquias e concepções de justiça do período.",
+        "Hamurábi governou a Babilônia no século XVIII a.C. e sua coleção de disposições jurídicas foi registrada em uma estela que associa a autoridade real à legitimação religiosa. Os textos apresentam situações relacionadas a propriedade, dívidas, família, contratos e responsabilidade por danos. Muitas disposições possuem estrutura condicional, descrevendo uma situação e a consequência prevista. As respostas jurídicas variavam segundo condição social e outros fatores, evidenciando hierarquias próprias daquele contexto. A ideia de proporcionalidade associada à chamada lei de talião não se aplicava de maneira uniforme a todos os casos.",
+        "Em uma análise documental, observe a diferença entre uma disposição que estabelece compensação econômica e outra que prevê punição corporal. A comparação ajuda a investigar como a sociedade organizava responsabilidades e distinguia posições jurídicas. Não se deve presumir que todas as normas fossem aplicadas literalmente ou que a coleção representasse um código moderno completo e sistemático. Registros de contratos e julgamentos permitem confrontar prescrições com práticas. Também existiam coleções jurídicas mesopotâmicas anteriores a Hamurábi. Seu estudo esclarece relações entre escrita, autoridade política, justiça e desigualdade social, sem projetar conceitos contemporâneos de igualdade perante a lei sobre instituições antigas."
       ],
       "worked": [
         "Penalidades por determinados danos variavam conforme a posição social das partes, evidenciando tratamento jurídico desigual."
@@ -2256,7 +2270,9 @@ export const historyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Poder dos faraós": {
       "theory": [
-        "A realeza faraônica articulava autoridade política, administração, religião e concepções de ordem cósmica. O alcance efetivo do poder variava com dinastias, instituições e condições regionais."
+        "A realeza faraônica articulava autoridade política, administração, religião e concepções de ordem cósmica. O alcance efetivo do poder variava com dinastias, instituições e condições regionais.",
+        "A monarquia egípcia associava a figura do faraó à manutenção da ordem política e religiosa, frequentemente expressa pelo conceito de maat. A autoridade real apoiava-se em funcionários, escribas, instituições templárias e administradores de diferentes regiões. A arrecadação de tributos e a organização de atividades coletivas permitiam mobilizar recursos para construções, campanhas e manutenção institucional. Entretanto, a capacidade de exercer autoridade sobre o território variou ao longo dos períodos de centralização e fragmentação. Famílias aristocráticas e autoridades locais também desempenhavam funções relevantes.",
+        "As representações monumentais do faraó exprimiam ideais de poder e continuidade, não descrições neutras de sua atuação cotidiana. Em uma atividade, compare uma imagem oficial que apresenta o rei como garantidor da ordem com documentos administrativos sobre distribuição de alimentos e trabalho. A primeira revela legitimação simbólica; os segundos ajudam a compreender os mecanismos materiais do governo. O exercício do poder não dependia apenas da crença religiosa, mas de recursos, redes administrativas e relações sociais. A história faraônica inclui numerosas dinastias e reorganizações políticas, o que impede atribuir a todos os reinados uma estrutura invariável de autoridade. Distinga o ideal de realeza de sua prática histórica."
       ],
       "worked": [
         "Templos e administrações locais mobilizavam recursos e trabalho; períodos de fragmentação demonstram que o controle central podia enfraquecer."
@@ -2270,7 +2286,9 @@ export const historyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Religião egípcia": {
       "theory": [
-        "Religiões egípcias antigas incluíam cultos a numerosas divindades, práticas funerárias, templos e concepções de continuidade após a morte. Crenças e ritos transformaram-se ao longo de milênios."
+        "Religiões egípcias antigas incluíam cultos a numerosas divindades, práticas funerárias, templos e concepções de continuidade após a morte. Crenças e ritos transformaram-se ao longo de milênios.",
+        "Os cultos egípcios relacionavam divindades a fenômenos naturais, cidades, atividades sociais e concepções sobre a ordem do mundo. A importância de diferentes deuses variou conforme a região e o período histórico. Templos mantinham práticas rituais, propriedades e redes de trabalhadores, articulando dimensões religiosas e econômicas. A crença na continuidade da existência após a morte influenciou determinados ritos funerários, incluindo preservação do corpo e deposição de objetos. Essas práticas não eram acessíveis da mesma maneira a todas as pessoas.",
+        "Textos funerários, como aqueles conhecidos sob a denominação Livro dos Mortos, apresentam fórmulas e representações relacionadas à passagem para o além. As reformas religiosas promovidas por Akhenaton no Reino Novo exemplificam mudanças nas relações entre culto e autoridade real, sem representar a totalidade da história religiosa egípcia. Em uma atividade, compare objetos de uma sepultura com inscrições de um templo. Os primeiros ajudam a investigar expectativas funerárias e diferenças sociais; as inscrições podem registrar atividades cultuais e legitimação política. Evite apresentar todas as crenças como um sistema fixo e homogêneo. A religião egípcia deve ser examinada em relação à diversidade local, às mudanças históricas e à organização material das instituições."
       ],
       "worked": [
         "Textos funerários e práticas de mumificação revelam concepções sobre preservação, identidade e destino após a morte; acesso a rituais variou socialmente."
@@ -2284,7 +2302,9 @@ export const historyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Fenícios e comércio": {
       "theory": [
-        "Cidades fenícias como Tiro, Sídon e Biblos integraram redes marítimas mediterrâneas, conectando produção, comércio e assentamentos. Sua organização política foi predominantemente urbana e regionalmente diversificada."
+        "Cidades fenícias como Tiro, Sídon e Biblos integraram redes marítimas mediterrâneas, conectando produção, comércio e assentamentos. Sua organização política foi predominantemente urbana e regionalmente diversificada.",
+        "Os centros fenícios desenvolveram-se na costa oriental do Mediterrâneo e mantiveram relações com territórios interiores e outras regiões marítimas. Cidades como Tiro, Sídon e Biblos possuíam autoridades e interesses próprios. A circulação de madeira, tecidos, corantes, objetos manufaturados e outros bens contribuiu para estabelecer redes comerciais. Navegação e conhecimento de rotas favoreciam o contato entre diferentes portos. A fundação de assentamentos no Mediterrâneo, entre eles Cartago, envolveu processos de intercâmbio e reorganização de relações locais.",
+        "A atividade mercantil conectava produtores, transportadores, intermediários e consumidores, não se restringindo aos navegadores. Em uma questão, compare a organização política de cidades fenícias com a de um império territorial centralizado. As primeiras mantinham considerável autonomia em diferentes momentos, embora sofressem pressões de poderes regionais. A presença de um objeto fenício em um porto distante indica circulação de bens, mas não comprova, isoladamente, domínio político sobre a região. Evidências arqueológicas, inscrições e registros de outros povos ajudam a reconstruir essas conexões. Não trate o comércio mediterrâneo como atividade exclusiva dos fenícios. Sua importância decorre da participação em redes amplas, nas quais sociedades diferentes contribuíram para a troca de técnicas, mercadorias e conhecimentos."
       ],
       "worked": [
         "Cartago, tradicionalmente associada à fundação por colonos de Tiro, tornou-se um centro próprio de poder e comércio no Mediterrâneo ocidental."
@@ -2298,7 +2318,9 @@ export const historyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Alfabeto fenício": {
       "theory": [
-        "O sistema alfabético fenício empregava sinais predominantemente consonantais e foi difundido por redes de circulação mediterrâneas. Sua adaptação por outras sociedades contribuiu para tradições alfabéticas posteriores."
+        "O sistema alfabético fenício empregava sinais predominantemente consonantais e foi difundido por redes de circulação mediterrâneas. Sua adaptação por outras sociedades contribuiu para tradições alfabéticas posteriores.",
+        "O sistema de escrita fenício utilizava um repertório relativamente reduzido de sinais associados principalmente a sons consonantais. Essa característica distinguia sua organização de sistemas que combinavam numerosos sinais logográficos e silábicos. A escrita podia ser utilizada em inscrições, dedicatórias e registros relacionados à circulação comercial, embora a preservação das fontes varie conforme os suportes. A difusão de sistemas alfabéticos pelo Mediterrâneo relacionou-se ao contato entre comunidades e à adaptação dos sinais a diferentes línguas.",
+        "Os gregos adaptaram formas de escrita de tradição fenícia, incluindo representação sistemática de vogais. Outras tradições alfabéticas desenvolveram-se por caminhos históricos relacionados, com transformações de sinais, direção de escrita e convenções ortográficas. Em uma atividade, compare um sistema em que cada sinal representa principalmente um som com outro em que determinados sinais representam palavras ou sílabas. A diferença ajuda a entender mecanismos de codificação linguística, sem estabelecer uma hierarquia cultural entre os sistemas. A existência de um repertório menor de sinais não garante alfabetização universal, pois o acesso à aprendizagem depende de instituições e condições sociais. Não afirme que os fenícios inventaram toda a escrita: sistemas escritos e tradições alfabéticas anteriores já existiam."
       ],
       "worked": [
         "Gregos adaptaram sinais fenícios e empregaram alguns para representar vogais, transformando o sistema conforme necessidades linguísticas."
@@ -2312,7 +2334,9 @@ export const historyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Pérsia aquemênida": {
       "theory": [
-        "O Império Aquemênida, consolidado por Ciro II e sucessores a partir do século VI a.C., integrou territórios extensos por administrações provinciais, tributos e redes de comunicação. Práticas locais coexistiam com autoridade imperial."
+        "O Império Aquemênida, consolidado por Ciro II e sucessores a partir do século VI a.C., integrou territórios extensos por administrações provinciais, tributos e redes de comunicação. Práticas locais coexistiam com autoridade imperial.",
+        "O Império Aquemênida ampliou-se a partir das conquistas de Ciro II e de seus sucessores, integrando regiões da Ásia ocidental, Egito e partes da Ásia central. A administração utilizava províncias frequentemente denominadas satrapias, com autoridades responsáveis por funções fiscais e governamentais. Redes de estradas e centros administrativos favoreciam comunicação e circulação de recursos. Diferentes línguas e tradições religiosas coexistiam sob autoridade imperial, embora a autonomia local fosse condicionada por obrigações políticas e tributárias.",
+        "Inscrições reais, registros administrativos e fontes gregas oferecem perspectivas diferentes sobre o império. O chamado Cilindro de Ciro deve ser compreendido em seu contexto de legitimação monárquica e não equiparado diretamente a uma declaração contemporânea de direitos humanos. Em uma atividade, compare uma autoridade provincial que administra assuntos locais com o poder imperial que exige tributos e fidelidade. A distribuição de funções permite governar territórios extensos sem eliminar necessariamente instituições regionais. Os conflitos com cidades gregas constituem apenas uma parte da trajetória aquemênida. A análise deve considerar a diversidade das populações incorporadas e a capacidade administrativa do império, evitando interpretar sua história exclusivamente a partir de narrativas produzidas por adversários."
       ],
       "worked": [
         "Satrapias organizavam a administração regional; estradas e mensageiros favoreciam comunicação entre centros imperiais."
@@ -2326,7 +2350,9 @@ export const historyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Pólis gregas": {
       "theory": [
-        "Pólis era comunidade política composta por núcleo urbano e território associado, com instituições e formas de cidadania próprias. Sua autonomia coexistia com alianças, conflitos e conexões culturais."
+        "Pólis era comunidade política composta por núcleo urbano e território associado, com instituições e formas de cidadania próprias. Sua autonomia coexistia com alianças, conflitos e conexões culturais.",
+        "A pólis articulava uma comunidade política, espaços urbanos e áreas rurais associadas. Instituições de governo, cultos públicos, regras de cidadania e relações de propriedade distinguiam uma cidade de outra. A praça pública, conhecida como ágora, podia exercer funções de comércio e sociabilidade, enquanto espaços religiosos integravam práticas coletivas. O território rural fornecia recursos fundamentais à vida urbana. A formação das pólis ocorreu por processos variados, relacionados a transformações sociais e políticas do mundo grego arcaico.",
+        "As cidades podiam estabelecer alianças, desenvolver assentamentos no exterior e entrar em conflito, sem perder necessariamente suas identidades políticas. Algumas adotaram formas oligárquicas, outras conheceram experiências de tirania ou democracia. Em uma atividade, compare a autonomia política de uma pólis com a participação de seus habitantes nas decisões públicas. Uma cidade independente pode excluir grande parte da população da cidadania. Por isso, autonomia coletiva não equivale a direitos políticos universais. A análise de instituições deve considerar as funções de assembleias, magistraturas e conselhos, assim como as condições de mulheres, estrangeiros e pessoas escravizadas. Não confunda pólis com uma cidade moderna administrada como município dentro de um Estado nacional."
       ],
       "worked": [
         "Atenas, Corinto e Esparta constituíram pólis distintas, com diferentes relações econômicas e políticas."
@@ -2340,7 +2366,9 @@ export const historyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Democracia ateniense": {
       "theory": [
-        "A democracia ateniense clássica baseava-se em participação direta de cidadãos em instituições como assembleia, conselhos e tribunais. Cidadania política excluía mulheres, pessoas escravizadas e estrangeiros residentes, entre outros grupos."
+        "A democracia ateniense clássica baseava-se em participação direta de cidadãos em instituições como assembleia, conselhos e tribunais. Cidadania política excluía mulheres, pessoas escravizadas e estrangeiros residentes, entre outros grupos.",
+        "A democracia de Atenas desenvolveu-se por reformas políticas realizadas em diferentes momentos, incluindo as associadas a Sólon e Clístenes. No período clássico, a Eclésia permitia aos cidadãos deliberar sobre assuntos públicos, enquanto a Bulé preparava atividades administrativas e propostas. Tribunais populares integravam a organização política. O sorteio era utilizado para preencher determinadas funções, enquanto outras exigiam eleição. A participação direta diferenciava essa experiência de sistemas representativos contemporâneos, mas dependia de uma definição restrita de cidadania.",
+        "Mulheres, estrangeiros residentes e pessoas escravizadas não possuíam os mesmos direitos políticos dos homens cidadãos. A expansão da influência ateniense sobre outras cidades também revela que participação democrática interna podia coexistir com relações externas de dominação. Em uma atividade, compare a decisão tomada diretamente em uma assembleia de cidadãos com a escolha de representantes para deliberar em seu nome. Essa distinção identifica mecanismos de democracia direta e representativa. Em seguida, examine quem está autorizado a participar em cada contexto. Não confunda participação direta com participação universal. A experiência ateniense constitui referência histórica importante, mas suas instituições devem ser compreendidas em relação às condições sociais e econômicas que sustentavam sua organização."
       ],
       "worked": [
         "A assembleia deliberava sobre questões públicas e muitos cargos eram preenchidos por sorteio, enquanto certas funções, como a de estratego, eram eletivas."
@@ -2354,7 +2382,9 @@ export const historyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Esparta": {
       "theory": [
-        "Esparta organizou instituições políticas e sociais próprias, com dois reis, conselho de anciãos, éforos e assembleia de cidadãos. A exploração de populações hilotas sustentava parte importante da estrutura econômica e social."
+        "Esparta organizou instituições políticas e sociais próprias, com dois reis, conselho de anciãos, éforos e assembleia de cidadãos. A exploração de populações hilotas sustentava parte importante da estrutura econômica e social.",
+        "A sociedade espartana organizava-se em grupos com posições políticas e jurídicas distintas. Os esparciatas formavam o corpo de cidadãos, enquanto os periecos participavam de atividades econômicas sem os mesmos direitos políticos. Os hilotas eram populações submetidas a relações coercivas de trabalho, fundamentais para a sustentação da estrutura social. A educação dos cidadãos homens, conhecida como agogê, relacionava-se à formação coletiva e às exigências militares da comunidade. As fontes disponíveis foram frequentemente produzidas por observadores externos ou em períodos posteriores, exigindo cautela.",
+        "A coexistência de dois reis, gerúsia, éforos e assembleia distribuía funções entre instituições distintas. Em uma atividade, compare a organização política espartana com a ateniense: ambas eram pólis com regras de cidadania próprias, mas não utilizavam os mesmos mecanismos de participação. As diferenças também se estendiam à educação, propriedade e organização do trabalho. Não interprete a disciplina militar como característica natural de todos os habitantes de Esparta. Ela integrava instituições sustentadas por desigualdades e pela exploração de grupos subordinados. As mulheres espartanas possuíam condições sociais particulares em comparação com outras comunidades gregas, mas isso não equivale à igualdade política moderna."
       ],
       "worked": [
         "A educação coletiva dos cidadãos masculinos, conhecida como agogê, relacionava-se a objetivos de disciplina e integração cívico-militar."
@@ -2368,7 +2398,9 @@ export const historyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Alexandre e o helenismo": {
       "theory": [
-        "Alexandre da Macedônia expandiu seu domínio pelo antigo Império Persa e outras regiões no século IV a.C. Após sua morte, reinos sucessores articularam tradições gregas, macedônicas e locais em processos culturais e políticos diversos."
+        "Alexandre da Macedônia expandiu seu domínio pelo antigo Império Persa e outras regiões no século IV a.C. Após sua morte, reinos sucessores articularam tradições gregas, macedônicas e locais em processos culturais e políticos diversos.",
+        "A expansão macedônica ocorreu após a consolidação de poder promovida por Filipe II e a afirmação de autoridade sobre grande parte das cidades gregas. Alexandre derrotou o poder aquemênida e estabeleceu domínio sobre territórios extensos, conectando regiões anteriormente governadas por diferentes instituições. A administração desses espaços exigiu relações com elites locais, utilização de centros existentes e criação de novas cidades. Após sua morte em 323 a.C., disputas sucessórias deram origem a reinos governados por diferentes dinastias.",
+        "O período helenístico caracterizou-se pela ampliação de redes comerciais, circulação de pessoas e intercâmbio intelectual em centros como Alexandria. A língua grega comum tornou-se importante instrumento de comunicação em determinadas regiões, coexistindo com línguas e tradições locais. Em uma atividade, compare uma instituição que utiliza práticas administrativas gregas com um culto religioso que incorpora elementos de tradições diferentes. Os exemplos mostram que intercâmbio cultural pode ocorrer por adaptação, seleção e conflito, não apenas por substituição. Evite tratar o helenismo como difusão unilateral de uma cultura superior. As sociedades do Egito, da Ásia e de outras áreas contribuíram ativamente para as formas políticas e culturais estabelecidas nesse período."
       ],
       "worked": [
         "Alexandria no Egito tornou-se importante centro intelectual e comercial durante o período helenístico, conectado a redes mediterrâneas e regionais."
@@ -2382,7 +2414,9 @@ export const historyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Roma: República e Império": {
       "theory": [
-        "A República romana articulava magistraturas, Senado e assembleias, com disputas de poder e desigualdades sociais. Crises republicanas e guerras civis antecederam a concentração de autoridade no Principado de Augusto."
+        "A República romana articulava magistraturas, Senado e assembleias, com disputas de poder e desigualdades sociais. Crises republicanas e guerras civis antecederam a concentração de autoridade no Principado de Augusto.",
+        "Na República romana, os cônsules e outros magistrados exerciam funções por períodos definidos, enquanto o Senado possuía influência importante sobre finanças e política externa. Assembleias populares participavam de eleições e decisões em estruturas que distribuíam poder de forma desigual. Conflitos entre patrícios e plebeus contribuíram para mudanças jurídicas e institucionais, como o reconhecimento de magistraturas plebeias. A expansão mediterrânea trouxe novas riquezas, escravização e disputas sobre distribuição de terras, intensificando tensões sociais e políticas.",
+        "As guerras civis do último século republicano enfraqueceram mecanismos tradicionais de governo. Augusto estabeleceu o Principado, concentrando competências relevantes enquanto preservava formas institucionais republicanas. Em uma atividade, compare a eleição temporária de um magistrado com a acumulação duradoura de poderes pelo príncipe. A existência continuada do Senado não significa que sua posição permanecesse igual à da República. A organização imperial também mudou ao longo dos séculos e não se resume ao modelo de Augusto. A transição deve ser examinada como transformação da distribuição efetiva de autoridade, relacionada à expansão territorial, às disputas entre elites e às condições sociais. Não confunda a criação do Império político com o início da expansão romana."
       ],
       "worked": [
         "A transição para o Principado preservou formalmente instituições republicanas, mas reorganizou o poder em torno do imperador."
