@@ -671,8 +671,7 @@ async function main(){
   const bytes=new Uint8Array(await generated.arrayBuffer());
   const parsed=await ExtendedPDF.load(bytes);
   const pageCount=parsed.getPageCount();
-  const tocCount=Math.ceil(caseData.total/18);
-  assert.ok(pageCount>tocCount+1,label+": sem páginas de conteúdo");
+  assert.ok(pageCount>Math.ceil(caseData.total/18)+1,label+": sem páginas de conteúdo");
   const reader=await pdfjsExtended.getDocument({data:new Uint8Array(bytes),useSystemFonts:true,disableFontFace:true}).promise;
   try{
    assert.equal(reader.numPages,pageCount);
@@ -691,13 +690,17 @@ async function main(){
     page.cleanup();
    }
    assert.ok(pages[0].includes(String(caseData.total).padStart(2,"0")+" CAPÍTULOS"),label+": contagem incorreta na capa");
+   let tocCount=0;
+   while(tocCount+1<pages.length&&/Sumário(?: - continuação)?/.test(pages[tocCount+1]))tocCount++;
+   assert.ok(tocCount>=Math.ceil(caseData.total/18),label+": paginação insuficiente do sumário");
    const toc=pages.slice(1,tocCount+1).join(" ");
    assert.ok(toc.includes("Sumário"),label+": sumário ausente");
    const body=pages.slice(tocCount+1).join(" ");
-   for(const heading of [caseData.headings[0],caseData.headings.at(-1)]){
+   for(const heading of caseData.headings){
     const needle=normalizedPdfText(heading);
-    assert.ok(toc.includes(needle),label+": capítulo ausente no sumário: "+needle);
-    assert.ok(body.includes(needle),label+": capítulo ausente no corpo: "+needle);
+    const bodyPage=pages.findIndex((text,i)=>i>tocCount&&text.includes(needle));
+    assert.ok(bodyPage>=0,label+": capítulo ausente no corpo: "+needle);
+    assert.ok(toc.includes(needle+" "+(bodyPage+1)),label+": título ou página incorreta no sumário: "+needle);
    }
    assert.ok(!body.includes("Índice geral"),label+": índice redundante no corpo");
    if(caseData.format==="com-atividades"){
