@@ -11985,11 +11985,13 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Gravitação universal": {
       "theory": [
         "A interação gravitacional entre massas puntiformes é atrativa e tem intensidade F=Gm₁m₂/r².",
-        "A distância r é medida entre centros para corpos esféricos externamente. A força diminui com o quadrado da distância."
+        "A distância r é medida entre centros para corpos esféricos externamente. A força diminui com o quadrado da distância.",
+        "A interação entre duas massas puntiformes tem direção da reta que as une. Cada corpo experimenta uma força de mesmo módulo, mas as acelerações dependem de suas próprias massas. Para corpos esféricos sem sobreposição, a distância relevante é aquela entre os centros. A comparação de forças pode ser feita por razões: se as massas forem multiplicadas por fatores a e b e a distância por c, a nova força vale ab/c² vezes a anterior. A expressão newtoniana descreve uma interação atrativa; para várias fontes, as forças devem ser somadas vetorialmente, respeitando o sentido de cada contribuição."
       ],
       "worked": [
         "Triplicar r reduz F a F/9.",
-        "Dobrar ambas as massas quadruplica F para r fixo."
+        "Dobrar ambas as massas quadruplica F para r fixo.",
+        "Problema: dois corpos hipotéticos de massas 4×10⁵ kg e 2×10⁵ kg têm centros separados por 10 m. Adotando G=6,67×10⁻¹¹ N·m²/kg², temos F=6,67×10⁻¹¹×8×10¹⁰/100≈0,0534 N. Ao duplicar a distância, a força passa a 0,0133 N. Na condição inicial, as acelerações produzidas exclusivamente por essa interação têm módulos 0,0534/(4×10⁵)≈1,33×10⁻⁷ m/s² e 0,0534/(2×10⁵)≈2,67×10⁻⁷ m/s². Os vetores apontam em sentidos opostos, para o outro corpo. A massa menor apresenta aceleração maior, embora a força tenha o mesmo módulo. Se ambas as massas duplicassem simultaneamente com a distância, a força permaneceria igual à inicial. Confira as unidades e diferencie intensidade de direção."
       ],
       "warnings": [
         "Não use distância entre superfícies no lugar da distância entre centros."
@@ -12001,11 +12003,13 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Constante gravitacional": {
       "theory": [
         "G≈6,674×10⁻¹¹ N·m²/kg² é a constante universal da gravitação.",
-        "A análise dimensional de Gm₁m₂/r² fornece newtons. G não é a aceleração local g."
+        "A análise dimensional de Gm₁m₂/r² fornece newtons. G não é a aceleração local g.",
+        "A constante G estabelece a escala da interação gravitacional na teoria newtoniana. Sua dimensão pode ser obtida isolando G na expressão da força: G=Fr²/(m₁m₂), cuja unidade é N·m²/kg², equivalente a m³/(kg·s²). G não é o campo gravitacional g, que varia conforme a fonte e a posição e possui unidade de aceleração. A pequena magnitude de G em unidades SI ajuda a entender por que a atração entre objetos comuns é muito menor que forças de contato usuais. Para cálculos escolares, utilize a precisão indicada e arredonde somente o resultado final."
       ],
       "worked": [
         "Duas massas de 1 kg separadas por 1 m atraem-se com aproximadamente 6,674×10⁻¹¹ N.",
-        "Para massas de 2 e 3 kg a 1 m, F≈4,00×10⁻¹⁰ N."
+        "Para massas de 2 e 3 kg a 1 m, F≈4,00×10⁻¹⁰ N.",
+        "Em um exercício idealizado, massas de 20 kg e 30 kg estão separadas por 0,5 m entre centros. A força é 6,674×10⁻¹¹×600/0,25≈1,60×10⁻⁷ N. Invertendo a relação, uma força medida de 1,60×10⁻⁷ N nas mesmas condições forneceria G≈1,60×10⁻⁷×0,25/600≈6,67×10⁻¹¹ N·m²/kg². Medir uma força tão pequena experimentalmente exige controle de perturbações e não se resume à substituição numérica. Compare com o peso de 20 kg sob g=9,8 m/s², igual a 196 N. A diferença não indica variação de G: resulta das massas e distâncias envolvidas. Se o afastamento aumentar para 1 m, a força inicial será dividida por quatro. Explique a diferença entre constante universal, força e aceleração local."
       ],
       "warnings": [
         "Não substitua G por 9,8 m/s²."
@@ -12017,11 +12021,13 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Campo gravitacional": {
       "theory": [
         "O campo de uma massa esférica M, externamente, tem intensidade g=GM/r² e aponta para seu centro.",
-        "A força sobre uma massa de teste é P=mg. Campos de várias fontes somam-se vetorialmente."
+        "A força sobre uma massa de teste é P=mg. Campos de várias fontes somam-se vetorialmente.",
+        "O campo gravitacional descreve a força por unidade de massa de teste em cada ponto. Fora de uma fonte esférica, seu módulo é GM/r², e a direção aponta para o centro. A unidade N/kg equivale a m/s². O campo independe da massa de teste quando esta não altera significativamente a distribuição das fontes. Com várias fontes, a superposição deve considerar a direção de cada vetor. Pode existir um ponto em que o campo resultante seja zero mesmo quando as contribuições individuais não são nulas. Campo é vetorial; potencial gravitacional é escalar e não precisa anular-se no mesmo ponto."
       ],
       "worked": [
         "Se g=8 N/kg, uma massa de 5 kg recebe força de 40 N.",
-        "A uma distância de dois raios do centro terrestre, g vale aproximadamente um quarto do valor superficial."
+        "A uma distância de dois raios do centro terrestre, g vale aproximadamente um quarto do valor superficial.",
+        "Duas fontes hipotéticas de massas M e 4M estão separadas por 9 m. Entre elas, os campos apontam em sentidos opostos. Seja x a distância à fonte menor. Igualando os módulos, GM/x²=4GM/(9−x)². Cancelando GM e usando distâncias positivas, 9−x=2x, logo x=3 m. O ponto fica a 6 m da fonte maior, e não no meio do segmento. Uma massa de teste de 2 kg nesse ponto sofre força gravitacional resultante nula no modelo adotado. Isso não garante estabilidade após deslocamento. Fora do segmento que une as fontes, sobre a mesma reta, os dois campos apontam no mesmo sentido e não se cancelam. Verifique a direção antes de igualar módulos e explique por que a massa de teste não aparece na solução."
       ],
       "warnings": [
         "Não confunda altitude com distância ao centro."
@@ -12033,11 +12039,13 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Peso em outros astros": {
       "theory": [
         "A massa permanece constante quando o corpo muda de astro, mas o peso depende do campo gravitacional local.",
-        "Para um astro esférico, g superficial depende de M/R²; peso aparente também depende da aceleração do apoio."
+        "Para um astro esférico, g superficial depende de M/R²; peso aparente também depende da aceleração do apoio.",
+        "O campo na superfície de um astro esférico é proporcional à massa do astro e inversamente proporcional ao quadrado de seu raio. Assim, massa maior não significa necessariamente gravidade superficial maior. Uma comparação direta usa g₂/g₁=(M₂/M₁)/(R₂/R₁)². O peso gravitacional é mg, enquanto a massa do objeto não muda no modelo clássico. A relação ignora irregularidades locais e efeitos de rotação. Em altitude, a distância ao centro inclui o raio do astro e a altura acima da superfície. Uma balança de apoio pode medir força diferente do peso quando o conjunto apresenta aceleração."
       ],
       "worked": [
         "Uma massa de 50 kg pesa 80 N na Lua para g=1,6 m/s².",
-        "Na Terra, adotando g=10, a mesma massa pesa 500 N."
+        "Na Terra, adotando g=10, a mesma massa pesa 500 N.",
+        "Imagine um planeta de massa igual a quatro massas terrestres e raio igual a dois raios terrestres. Seu campo superficial vale 4/2²=1 vez o terrestre. Uma pessoa de 60 kg, adotando g terrestre de 10 m/s², pesa 600 N na superfície dos dois astros. A uma altitude igual ao raio do planeta hipotético, a distância ao centro dobra e o campo diminui para 2,5 m/s²; o peso passa a 150 N. A massa continua 60 kg. Compare com outro planeta de massa terrestre e raio igual à metade do terrestre, cujo campo superficial seria 40 m/s² no mesmo modelo. O peso seria 2400 N. Não interprete esses valores como leitura obrigatória de balança em veículo acelerado. Identifique o raio e a altitude em cada situação."
       ],
       "warnings": [
         "Não expresse peso em kg."
@@ -12049,11 +12057,13 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Órbitas e gravidade": {
       "theory": [
         "Um satélite em órbita ideal está em queda livre contínua sob a atração gravitacional.",
-        "Em órbita circular, GMm/r²=mv²/r. A aceleração aponta para o centro, enquanto a velocidade é tangente."
+        "Em órbita circular, GMm/r²=mv²/r. A aceleração aponta para o centro, enquanto a velocidade é tangente.",
+        "Uma órbita circular ideal ocorre quando a gravidade fornece exatamente a aceleração radial necessária à trajetória. A velocidade é tangente, e a aceleração aponta para o centro. Como a força gravitacional é perpendicular à velocidade nessa situação, não realiza trabalho instantâneo e a rapidez não varia. Em uma órbita elíptica, a gravidade pode modificar também a rapidez. A ausência aparente de peso dentro de uma nave decorre da queda livre compartilhada entre ocupantes e estrutura, e não da ausência de gravidade. O modelo despreza resistência do meio e outras perturbações; o raio orbital é medido a partir do centro."
       ],
       "worked": [
         "Um satélite em órbita circular não necessita de propulsão contínua no modelo sem resistência.",
-        "Astronautas em órbita experimentam ausência aparente de peso por compartilharem a queda livre da nave."
+        "Astronautas em órbita experimentam ausência aparente de peso por compartilharem a queda livre da nave.",
+        "Em uma órbita circular hipotética de raio 7,0×10⁶ m, o campo local vale 8 m/s². Igualando v²/r=g, resulta v=√(8×7,0×10⁶)≈7483 m/s, ou 7,48 km/s. O período é T=2πr/v≈5878 s, aproximadamente 98 minutos. Um satélite de 500 kg recebe força gravitacional de 4000 N. Um instrumento solto dentro da nave acompanha praticamente a mesma aceleração, por isso não necessita de força de apoio para seguir o movimento. Uma balança ideal em queda livre indicaria aproximadamente zero. Se o instrumento tiver massa de 2 kg, a força gravitacional que atua nele continuará próxima de 16 N. Distinga a força real da leitura aparente e observe que a aceleração não é nula em órbita circular."
       ],
       "warnings": [
         "Não atribua a flutuação à ausência de gravidade."
@@ -12065,11 +12075,13 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Velocidade orbital": {
       "theory": [
         "Para órbita circular em torno de massa dominante M, v=√(GM/r).",
-        "O período é T=2πr/v. Aumentar o raio diminui a rapidez orbital e aumenta o período."
+        "O período é T=2πr/v. Aumentar o raio diminui a rapidez orbital e aumenta o período.",
+        "A velocidade circular em torno de uma massa dominante M é v=√(GM/r), obtida igualando força gravitacional e resultante centrípeta. A massa do satélite cancela sob a aproximação de massa central dominante. O período orbital é T=2πr/v, ou 2π√(r³/GM). Assim, órbitas circulares maiores têm menor rapidez e maior período. Essas expressões não fornecem diretamente a rapidez em qualquer ponto de uma elipse, pois nela a velocidade varia. A velocidade de escape corresponde a uma condição de energia diferente da circular. Use unidades coerentes e mantenha a massa central fixa ao comparar raios."
       ],
       "worked": [
         "Quadruplicar r reduz v à metade.",
-        "Se v=4 km/s e r=8000 km, T=4000π s, aproximadamente 3,49 h."
+        "Se v=4 km/s e r=8000 km, T=4000π s, aproximadamente 3,49 h.",
+        "Duas órbitas circulares hipotéticas têm raios r e 9r em torno do mesmo astro. Se a primeira rapidez é 9 km/s, a segunda vale 9/√9=3 km/s. A circunferência aumenta nove vezes e a rapidez diminui três vezes, de modo que o período cresce 27 vezes. Para período inicial de 2 h, o segundo será 54 h. O campo gravitacional cai para 1/81 do valor inicial. Confira pela aceleração v²/r: o quadrado da rapidez diminui por nove e o raio cresce por nove. Se a massa central fosse quatro vezes maior, mantendo o mesmo raio, a rapidez circular seria duas vezes maior e o período seria metade do anterior. Declare quais grandezas permanecem fixas em cada comparação."
       ],
       "warnings": [
         "Não aplique a fórmula circular diretamente a qualquer ponto de uma órbita elíptica."
@@ -12081,11 +12093,13 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Primeira lei de Kepler": {
       "theory": [
         "A órbita planetária ideal é uma elipse com o Sol em um dos focos.",
-        "O semieixo maior a caracteriza o tamanho da elipse; a excentricidade caracteriza seu afastamento da forma circular."
+        "O semieixo maior a caracteriza o tamanho da elipse; a excentricidade caracteriza seu afastamento da forma circular.",
+        "A elipse é caracterizada pelo semieixo maior a, semieixo menor b e distância focal c, ligados por c²=a²−b². A excentricidade e=c/a indica o afastamento da forma circular. Quando e=0, os focos coincidem com o centro; para 0<e<1, a órbita é uma elipse não circular. Na descrição planetária ideal, o Sol ocupa um foco, e não necessariamente o centro. As distâncias extremas ao foco ocupado são rp=a(1−e) e ra=a(1+e). A geometria determina essas distâncias, mas não indica sozinha o tempo gasto em cada região da órbita."
       ],
       "worked": [
         "Uma órbita com a=10 unidades e excentricidade 0,2 tem periélio a(1−e)=8.",
-        "O afélio dessa órbita é a(1+e)=12 unidades."
+        "O afélio dessa órbita é a(1+e)=12 unidades.",
+        "Considere uma órbita hipotética com periélio de 2 UA e afélio de 6 UA. O semieixo maior é a=(2+6)/2=4 UA. A distância focal é c=(6−2)/2=2 UA, e a excentricidade vale 2/4=0,5. O semieixo menor é b=√(16−4)=√12≈3,46 UA. Confira pelas expressões rp=4(1−0,5)=2 UA e ra=4(1+0,5)=6 UA. Em um desenho, coloque os focos simetricamente a 2 UA do centro e a massa central em um deles. A distância máxima e mínima são medidas em relação a esse mesmo foco. Para uma órbita circular de semieixo maior 4 UA, a excentricidade seria zero e as duas distâncias seriam iguais a 4 UA. Compare as formas."
       ],
       "warnings": [
         "Não coloque o Sol obrigatoriamente no centro geométrico."
@@ -12097,11 +12111,13 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Segunda lei de Kepler": {
       "theory": [
         "O segmento que liga o Sol ao planeta varre áreas iguais em intervalos iguais.",
-        "A lei decorre da conservação do momento angular sob força central. No periélio e afélio, rv tem o mesmo valor."
+        "A lei decorre da conservação do momento angular sob força central. No periélio e afélio, rv tem o mesmo valor.",
+        "O segmento que une o planeta à massa central varre áreas iguais em intervalos iguais. A velocidade areolar é proporcional ao momento angular por unidade de massa e permanece constante sob força central. No periélio e afélio, a velocidade é perpendicular ao raio, permitindo escrever rpvp=rava. Em outros pontos da elipse, utiliza-se a componente transversal da velocidade para determinar a taxa de varredura. A lei não estabelece igualdade de arcos percorridos em tempos iguais. Próximo ao periélio, a rapidez é maior do que próximo ao afélio; a distância ao foco também é diferente."
       ],
       "worked": [
         "Se o afélio tem o dobro da distância do periélio, a rapidez no periélio é o dobro da rapidez no afélio.",
-        "Em tempos iguais, o arco próximo ao periélio tende a ser mais longo."
+        "Em tempos iguais, o arco próximo ao periélio tende a ser mais longo.",
+        "Uma órbita hipotética apresenta periélio de 3 UA e afélio de 5 UA. Se a rapidez no periélio é 20 km/s, a conservação do momento angular fornece 3×20=5×va, logo va=12 km/s. As unidades de distância cancelam na razão. Compare dois intervalos iguais suficientemente curtos, um centrado em cada ponto extremo: as áreas varridas são iguais, porém o arco percorrido próximo ao periélio é maior. A rapidez não permanece necessariamente constante durante um intervalo extenso, mesmo próximo desses pontos. Em órbita circular, o raio permanece constante e a igualdade de áreas implica também igualdade de arcos para tempos iguais. Explique por que a segunda lei não deve ser aplicada como igualdade de rapidez orbital em uma elipse."
       ],
       "warnings": [
         "Não confunda áreas iguais com distâncias iguais."
@@ -12113,11 +12129,13 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Terceira lei de Kepler": {
       "theory": [
         "Para corpos de massa desprezível orbitando a mesma massa central, T²/a³=4π²/(GM).",
-        "A razão entre períodos é (a₂/a₁)^(3/2), desde que a massa central seja a mesma."
+        "A razão entre períodos é (a₂/a₁)^(3/2), desde que a massa central seja a mesma.",
+        "Para corpos de massa desprezível comparada à fonte central, T²/a³=4π²/(GM). A relação utiliza o semieixo maior da órbita elíptica e permite comparar períodos no mesmo sistema por T₂/T₁=(a₂/a₁)^(3/2). Em torno do Sol, a expressão aproximada T²=a³ é conveniente quando T está em anos terrestres e a em unidades astronômicas. Para outra massa central, a constante muda. Quando ambas as massas são relevantes, a formulação newtoniana de dois corpos envolve a soma das massas. Não substitua o semieixo maior pela distância instantânea ao foco."
       ],
       "worked": [
         "Se o semieixo maior quadruplica, o período aumenta oito vezes.",
-        "Uma órbita solar de 4 UA tem período aproximado de 8 anos terrestres."
+        "Uma órbita solar de 4 UA tem período aproximado de 8 anos terrestres.",
+        "Em um sistema hipotético com massa central solar, uma órbita de semieixo maior 9 UA tem T²=9³=729, logo período de 27 anos. Outro objeto com período de 8 anos possui a³=64 e a=4 UA. A razão dos períodos é 27/8, consistente com (9/4)^(3/2). Se a massa central aumentar quatro vezes, conservando o mesmo semieixo maior, o período será reduzido à metade, pois T∝1/√M. Para um raio orbital circular três vezes maior, com massa central fixa, o período aumenta por 3√3≈5,20. Assim, a dependência não é linear. Identifique a unidade e a massa de referência antes de utilizar a versão numérica da lei; a constante solar não vale universalmente para outros sistemas."
       ],
       "warnings": [
         "Não compare diretamente constantes de órbitas em torno de astros de massas diferentes."
@@ -12129,11 +12147,13 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Energia gravitacional": {
       "theory": [
         "Para massas puntiformes, U=−GMm/r, escolhendo energia potencial nula no infinito.",
-        "Perto da superfície, ΔU≈mgΔh. Em órbita circular ideal, a energia mecânica total é −GMm/(2r)."
+        "Perto da superfície, ΔU≈mgΔh. Em órbita circular ideal, a energia mecânica total é −GMm/(2r).",
+        "Com energia potencial nula no infinito, duas massas puntiformes possuem U=−GMm/r. A energia torna-se menos negativa quando a distância aumenta. O trabalho da força gravitacional é −ΔU. A energia mecânica total soma cinética e potencial; em órbita circular ideal, Ec=GMm/(2r) e E=−GMm/(2r). O sinal negativo indica uma configuração ligada gravitacionalmente nessa referência. A aproximação ΔU≈mgΔh funciona perto da superfície, quando g varia pouco. Para alturas comparáveis ao raio do astro, deve-se utilizar a expressão em função da distância ao centro. Energia é escalar, diferente da força gravitacional."
       ],
       "worked": [
         "Elevar 4 kg por 5 m com g=10 aumenta U em 200 J.",
-        "Um objeto em queda ideal perde energia potencial e ganha energia cinética na mesma quantidade."
+        "Um objeto em queda ideal perde energia potencial e ganha energia cinética na mesma quantidade.",
+        "Adote GM=4×10¹⁴ m³/s², satélite de 200 kg e raio circular de 8×10⁶ m. A energia potencial é −4×10¹⁴×200/(8×10⁶)=−1,0×10¹⁰ J. A cinética vale +5,0×10⁹ J e a total −5,0×10⁹ J. Em uma órbita circular de raio duplo, a energia total é −2,5×10⁹ J. A diferença é positiva, +2,5×10⁹ J, embora a rapidez circular diminua. A energia potencial aumenta mais do que a cinética diminui. Essa diferença entre estados orbitais não determina por si só consumo real de um veículo. Confira a relação Ec=−U/2 em cada estado e explique por que energia negativa não significa ausência de movimento nem força repulsiva."
       ],
       "warnings": [
         "Não use mgh para grandes variações de distância ao centro do astro."
@@ -12146,10 +12166,12 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
   "Hidrostática": {
     "Densidade": {
       "theory": [
-        "A densidade média ρ=m/V relaciona massa e volume; em materiais homogêneos é uma propriedade intensiva. 1 g/cm³ equivale a 1000 kg/m³."
+        "A densidade média ρ=m/V relaciona massa e volume; em materiais homogêneos é uma propriedade intensiva. 1 g/cm³ equivale a 1000 kg/m³.",
+        "A densidade média relaciona massa e volume por ρ=m/V. A unidade SI é kg/m³; 1 g/cm³ corresponde a 1000 kg/m³. Um corpo homogêneo pode ter densidade aproximadamente uniforme, mas objetos ocos e compostos possuem densidade média dependente do volume considerado. A densidade pode variar com temperatura e pressão, especialmente em gases. Para flutuação, compare a densidade média do corpo com a do fluido. Ao medir volume por deslocamento de líquido, é necessário assegurar imersão completa e ausência de bolhas ou absorção relevantes. Não confunda densidade com massa total: peças maiores da mesma substância podem ter massas maiores."
       ],
       "worked": [
-        "Uma amostra de 540 g ocupa 200 cm³: ρ=2,7 g/cm³=2700 kg/m³."
+        "Uma amostra de 540 g ocupa 200 cm³: ρ=2,7 g/cm³=2700 kg/m³.",
+        "Uma peça maciça de massa 810 g é mergulhada em recipiente graduado, cujo nível passa de 150 mL a 450 mL. O volume deslocado é 300 mL=300 cm³. Assim, ρ=810/300=2,7 g/cm³=2700 kg/m³. Uma estrutura oca da mesma substância, com massa de 810 g e volume externo de 1000 cm³, tem densidade média de 0,81 g/cm³. Se for estanque, poderá flutuar em água de densidade próxima de 1 g/cm³, embora o material maciço seja mais denso. Para flutuar em equilíbrio sem forças externas adicionais, deslocaria 810 cm³ de água. A fração submersa seria 81% do volume externo. Indique o volume apropriado em cada cálculo e explique por que a composição isolada não determina a flutuação de uma estrutura."
       ],
       "warnings": [
         "Não confunda densidade com peso específico, que vale ρg."
@@ -12160,10 +12182,12 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     },
     "Pressão": {
       "theory": [
-        "A pressão média de uma força normal distribuída é p=F/A. Em fluidos estáticos a pressão atua perpendicularmente às superfícies."
+        "A pressão média de uma força normal distribuída é p=F/A. Em fluidos estáticos a pressão atua perpendicularmente às superfícies.",
+        "A pressão média de contato é a razão entre força normal e área: p=F⊥/A. O pascal corresponde a N/m². Uma força oblíqua deve ser decomposta para identificar sua componente perpendicular à superfície. A pressão média não informa necessariamente a distribuição local quando o contato é irregular. Em um fluido em repouso, a pressão em um ponto é isotrópica, e a força de pressão sobre cada superfície atua perpendicularmente a ela. Converta áreas corretamente: 1 cm²=10⁻⁴ m². Uma força igual pode produzir pressões diferentes, e pressão igual em áreas distintas pode corresponder a forças totais diferentes."
       ],
       "worked": [
-        "Uma força de 600 N sobre 0,03 m² produz 20 000 Pa; dobrar a área reduz a pressão à metade."
+        "Uma força de 600 N sobre 0,03 m² produz 20 000 Pa; dobrar a área reduz a pressão à metade.",
+        "Uma caixa de peso 480 N pode apoiar-se em faces de 0,12 m² ou 0,04 m². Na primeira posição, p=480/0,12=4000 Pa. Na segunda, p=480/0,04=12000 Pa. A pressão triplica porque a área diminui a um terço. Agora considere uma superfície de 50 cm², ou 0,005 m², submetida a pressão uniforme de 20 kPa. A força normal é 20000×0,005=100 N. Se uma força de 200 N atuar a 60° em relação à normal da mesma superfície, a componente perpendicular será 200 cos60°=100 N, produzindo a mesma pressão média. O componente tangencial não entra diretamente no cálculo dessa pressão normal. Confira a referência do ângulo e diferencie força total, componente normal e pressão."
       ],
       "warnings": [
         "Converta cm² para m² multiplicando por 10⁻⁴."
@@ -12174,10 +12198,12 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     },
     "Pressão hidrostática": {
       "theory": [
-        "Para fluido homogêneo em repouso e gravidade uniforme, a diferença de pressão entre níveis é Δp=ρgh. Pontos na mesma altura de um líquido conectado têm a mesma pressão."
+        "Para fluido homogêneo em repouso e gravidade uniforme, a diferença de pressão entre níveis é Δp=ρgh. Pontos na mesma altura de um líquido conectado têm a mesma pressão.",
+        "Em um líquido homogêneo em repouso sob gravidade uniforme, a pressão aumenta com a profundidade conforme Δp=ρgΔh. A geometria do recipiente não modifica a pressão de pontos na mesma altura em um fluido conectado e em equilíbrio. A fórmula pressupõe densidade aproximadamente constante. Em gases com grande variação de densidade, o modelo simples pode não ser adequado. Quando existem camadas de líquidos diferentes, some as contribuições ρgh de cada uma. Se a superfície recebe pressão externa, ela também deve ser incluída para calcular pressão absoluta. A força sobre uma superfície depende da distribuição de pressão e de sua área."
       ],
       "worked": [
-        "Em água, a 5 m de profundidade, com g=10, Δp=1000×10×5=50 kPa."
+        "Em água, a 5 m de profundidade, com g=10, Δp=1000×10×5=50 kPa.",
+        "Um reservatório aberto contém 0,5 m de óleo de densidade 800 kg/m³ sobre 1,5 m de água de densidade 1000 kg/m³. Com g=10 m/s², na interface a pressão relativa à atmosfera é 800×10×0,5=4000 Pa. No fundo, acrescentam-se 1000×10×1,5=15000 Pa, totalizando 19000 Pa ou 19 kPa. Se a pressão atmosférica é 100 kPa, a absoluta no fundo é 119 kPa. Para fundo horizontal de 0,4 m², a força devida somente à pressão manométrica uniforme vale 19000×0,4=7600 N. Um recipiente com área diferente e as mesmas alturas mantém a pressão do fundo, mas não necessariamente a força. Não use a densidade da água multiplicada pela altura total, pois isso ignoraria a camada de óleo."
       ],
       "warnings": [
         "Use profundidade vertical, não o comprimento inclinado do recipiente."
@@ -12188,10 +12214,12 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     },
     "Pressão absoluta": {
       "theory": [
-        "A pressão absoluta é medida em relação ao vácuo; a manométrica é medida em relação à pressão ambiente. Em recipiente aberto, pabs=patm+ρgh."
+        "A pressão absoluta é medida em relação ao vácuo; a manométrica é medida em relação à pressão ambiente. Em recipiente aberto, pabs=patm+ρgh.",
+        "A pressão absoluta utiliza o vácuo ideal como referência, enquanto a manométrica utiliza a pressão ambiente. Assim, pabs=patm+pman. Uma leitura manométrica negativa informa pressão inferior à atmosférica, não pressão absoluta negativa. A atmosfera varia conforme altitude e condições ambientais; o valor padrão de aproximadamente 101,3 kPa é uma referência. Instrumentos podem medir uma ou outra grandeza, e é necessário identificar essa característica antes de utilizar dados em equações. A lei dos gases ideais exige pressão absoluta e temperatura em kelvin. Diferenças de pressão podem ser calculadas por leituras manométricas quando ambas compartilham a mesma referência."
       ],
       "worked": [
-        "Com patm=101 kPa e pressão manométrica de 40 kPa, pabs=141 kPa."
+        "Com patm=101 kPa e pressão manométrica de 40 kPa, pabs=141 kPa.",
+        "Em laboratório hipotético, a atmosfera está a 98 kPa. Um recipiente registra −25 kPa manométricos e outro +40 kPa. As pressões absolutas são, respectivamente, 73 kPa e 138 kPa. A diferença vale 138−73=65 kPa, também obtida por 40−(−25)=65 kPa. Se um gás fechado passa de pressão absoluta 73 kPa para 146 kPa a temperatura constante, pela lei de Boyle seu volume cai à metade. Usar diretamente −25 kPa na equação de Boyle produziria interpretação incorreta. Se um instrumento absoluto indicar 98 kPa nessas condições, a pressão manométrica correspondente é zero, não vácuo. Monte uma tabela com as duas referências e explique por que pressão zero em um manômetro não significa ausência de moléculas de gás."
       ],
       "warnings": [
         "Não some a pressão atmosférica duas vezes."
@@ -12202,10 +12230,12 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     },
     "Princípio de Pascal": {
       "theory": [
-        "Uma variação de pressão imposta a um fluido confinado em equilíbrio transmite-se integralmente pelo fluido. Isso não elimina diferenças hidrostáticas entre alturas."
+        "Uma variação de pressão imposta a um fluido confinado em equilíbrio transmite-se integralmente pelo fluido. Isso não elimina diferenças hidrostáticas entre alturas.",
+        "Uma variação de pressão aplicada a um fluido confinado em equilíbrio transmite-se idealmente aos demais pontos. As pressões absolutas podem diferir se os pontos estiverem em alturas distintas, pois existe contribuição hidrostática. A variação de força sobre um pistão é ΔF=Δp A, considerando pressão uniforme. Assim, pistões de áreas diferentes podem receber forças diferentes sob o mesmo incremento de pressão. Não há criação de energia: a conservação do volume de líquido aproximadamente incompressível relaciona os deslocamentos. Atrito, vazamentos e deformações podem introduzir perdas nos sistemas reais. É importante declarar as hipóteses de altura, equilíbrio e vedação."
       ],
       "worked": [
-        "Um acréscimo de 20 kPa sobre um pistão gera acréscimo de força de 200 N em outro pistão de 0,01 m²."
+        "Um acréscimo de 20 kPa sobre um pistão gera acréscimo de força de 200 N em outro pistão de 0,01 m².",
+        "Considere dois pistões na mesma altura com áreas de 4 cm² e 60 cm². Uma força adicional de 24 N no menor produz Δp=24/(4×10⁻⁴)=60000 Pa. O incremento de força no maior vale 60000×60×10⁻⁴=360 N. Se o pequeno deslocar 15 cm, deslocará volume de 60 cm³. O maior, de área 60 cm², avançará 1 cm. O trabalho adicional ideal de entrada é 24×0,15=3,6 J e o de saída 360×0,01=3,6 J. O ganho de força é quinze vezes, acompanhado de deslocamento quinze vezes menor. Compare as unidades de pressão e força e explique por que a igualdade de incremento de pressão não significa igualdade de forças em superfícies com áreas distintas."
       ],
       "warnings": [
         "O princípio transmite variações de pressão, não forças iguais."
@@ -12216,10 +12246,12 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     },
     "Prensa hidráulica": {
       "theory": [
-        "Em pistões ideais à mesma altura, F₁/A₁=F₂/A₂. A conservação de volume implica A₁d₁=A₂d₂, preservando o trabalho ideal."
+        "Em pistões ideais à mesma altura, F₁/A₁=F₂/A₂. A conservação de volume implica A₁d₁=A₂d₂, preservando o trabalho ideal.",
+        "Uma prensa hidráulica ideal relaciona forças em pistões conectados por um líquido. Para pistões na mesma altura, desprezando atrito, a relação de incrementos é F₁/A₁=F₂/A₂. Para líquido incompressível, A₁d₁=A₂d₂, de modo que o ganho de força exige deslocamento de entrada maior. Em pistões circulares, a área é πd²/4, portanto a razão de áreas é o quadrado da razão de diâmetros. Sistemas reais apresentam perdas e limites de resistência estrutural que não podem ser determinados pela relação ideal. O cálculo escolar esclarece o mecanismo, mas não define capacidade segura de um equipamento."
       ],
       "worked": [
-        "Com áreas de 5 e 100 cm², uma força de 50 N gera 1000 N; deslocar o pistão menor 20 cm eleva o maior 1 cm."
+        "Com áreas de 5 e 100 cm², uma força de 50 N gera 1000 N; deslocar o pistão menor 20 cm eleva o maior 1 cm.",
+        "Pistões circulares hipotéticos têm diâmetros de 2 cm e 10 cm. A razão de áreas é (10/2)²=25. Com força de entrada de 80 N, a força de saída ideal será 2000 N. Para elevar o pistão maior em 2 cm, o menor deverá avançar 50 cm. O trabalho de entrada é 80×0,50=40 J e o de saída ideal 2000×0,02=40 J. Se a eficiência energética for 80% e o trabalho de entrada permanecer 40 J, o trabalho útil será 32 J; não se pode manter simultaneamente todas as grandezas ideais sem ajustar as perdas. Se o diâmetro maior dobrar, a área e o ganho de força ideais quadruplicam. Identifique por que comparar apenas diâmetros produziria erro no resultado."
       ],
       "warnings": [
         "Multiplicar força não significa criar energia."
@@ -12230,10 +12262,12 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     },
     "Empuxo de Arquimedes": {
       "theory": [
-        "O empuxo resulta da diferença de pressão entre as regiões inferiores e superiores do corpo. Sua intensidade é E=ρfluido g Vdeslocado."
+        "O empuxo resulta da diferença de pressão entre as regiões inferiores e superiores do corpo. Sua intensidade é E=ρfluido g Vdeslocado.",
+        "O empuxo é a resultante das forças de pressão exercidas pelo fluido sobre a superfície de um corpo imerso. Em um fluido homogêneo em repouso, vale E=ρfluido gVdeslocado e aponta para cima. O volume deslocado corresponde à parte que exclui o fluido: em imersão parcial, somente o volume submerso entra na expressão. A massa do corpo não determina diretamente o empuxo; ela determina seu peso. Para estudar equilíbrio ou aceleração, é necessário considerar todas as forças verticais, incluindo apoio, tração e resistência quando pertinente. A leitura de um dinamômetro pode ser menor que o peso sem que a força gravitacional tenha mudado."
       ],
       "worked": [
-        "Um corpo totalmente imerso de 0,003 m³ em água recebe 30 N de empuxo; se pesa 50 N, seu peso aparente é 20 N quando sustentado."
+        "Um corpo totalmente imerso de 0,003 m³ em água recebe 30 N de empuxo; se pesa 50 N, seu peso aparente é 20 N quando sustentado.",
+        "Um bloco de massa 8 kg e volume de 0,005 m³ é mantido completamente imerso em água por dinamômetro, sem tocar o fundo. Adote ρ=1000 kg/m³ e g=10 m/s². O peso vale 80 N e o empuxo 1000×10×0,005=50 N. A tração ascendente de equilíbrio é 30 N, valor registrado pelo dinamômetro. Soltando o bloco, a resultante inicial aponta para baixo e vale 30 N; desprezando resistência e efeitos inerciais do fluido, a aceleração prevista é 30/8=3,75 m/s². A densidade média do corpo é 1600 kg/m³, maior que a da água. Se a densidade do líquido aumentar para 1600 kg/m³, o empuxo passará a igualar o peso. Explique a diferença entre peso real e aparente."
       ],
       "warnings": [
         "Use a densidade do fluido e o volume efetivamente deslocado."
@@ -12244,10 +12278,12 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     },
     "Flutuação": {
       "theory": [
-        "Sem outras forças verticais relevantes, um corpo flutuante em equilíbrio tem E=P. Para corpo homogêneo, Vsub/Vtotal=ρcorpo/ρfluido."
+        "Sem outras forças verticais relevantes, um corpo flutuante em equilíbrio tem E=P. Para corpo homogêneo, Vsub/Vtotal=ρcorpo/ρfluido.",
+        "Na flutuação em equilíbrio, sem outras forças verticais, o empuxo iguala o peso do conjunto. A relação Vsub/Vtotal=ρcorpo/ρfluido vale para corpo de densidade média definida e fluido homogêneo, desprezando efeitos superficiais. Densidade média maior que a do fluido impede equilíbrio por flutuação parcial nessas hipóteses. Uma estrutura oca pode flutuar mesmo sendo feita de material denso, desde que sua massa total seja suficientemente pequena em relação ao volume que exclui líquido. A estabilidade contra tombamento exige análise adicional de distribuição de massas e geometria. O limite de imersão total não equivale a uma capacidade operacional segura."
       ],
       "worked": [
-        "Um bloco de densidade 600 kg/m³ flutua em água com 60% do volume submerso; em fluido de 800 kg/m³, a fração é 75%."
+        "Um bloco de densidade 600 kg/m³ flutua em água com 60% do volume submerso; em fluido de 800 kg/m³, a fração é 75%.",
+        "Uma plataforma estanque de volume externo 0,8 m³ e massa 200 kg flutua em água de densidade 1000 kg/m³. Sem carga, Vsub=200/1000=0,20 m³, ou 25% do volume. Com carga de 300 kg, a massa conjunta vale 500 kg e o volume imerso passa a 0,50 m³, ou 62,5%. O limite matemático de imersão completa corresponde a massa total de 800 kg, mas esse valor não constitui capacidade segura, pois estabilidade e margem de flutuação não foram avaliadas. Em um fluido de 1250 kg/m³, a mesma massa de 500 kg deslocaria 0,40 m³ e teria 50% do volume submerso. Compare os volumes e explique por que a densidade maior do líquido permite menor imersão para o mesmo peso."
       ],
       "warnings": [
         "A fração submersa é uma razão de volumes, não necessariamente de alturas."
@@ -12258,10 +12294,12 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     },
     "Vasos comunicantes": {
       "theory": [
-        "Em vasos conectados contendo o mesmo líquido em repouso, superfícies livres sob igual pressão externa atingem a mesma altura. Com líquidos imiscíveis, compare pressões em um nível comum."
+        "Em vasos conectados contendo o mesmo líquido em repouso, superfícies livres sob igual pressão externa atingem a mesma altura. Com líquidos imiscíveis, compare pressões em um nível comum.",
+        "Em vasos comunicantes com o mesmo líquido, superfícies livres sob igual pressão externa alcançam a mesma altura em equilíbrio, desprezando capilaridade. A largura dos ramos não altera essa condição. Quando líquidos imiscíveis de densidades diferentes ocupam os ramos, iguale as pressões em um mesmo nível do fluido contínuo. Se as superfícies estiverem sob pressões externas iguais, as alturas das colunas acima desse nível são inversamente proporcionais às densidades. Quando as pressões externas diferem, devem ser incluídas na igualdade. Não compare alturas medidas a partir de referências incompatíveis nem presuma que líquidos diferentes terão superfícies no mesmo nível."
       ],
       "worked": [
-        "Uma coluna de óleo de 10 cm e densidade 800 kg/m³ equilibra uma coluna de água de 8 cm acima do mesmo nível de referência."
+        "Uma coluna de óleo de 10 cm e densidade 800 kg/m³ equilibra uma coluna de água de 8 cm acima do mesmo nível de referência.",
+        "Um tubo em U aberto contém água e uma coluna de óleo de 18 cm de altura em um ramo, com densidade de 800 kg/m³. A água tem densidade de 1000 kg/m³. Escolha a interface óleo-água como referência. Nesse nível, a pressão do ramo de óleo é patm+800g×0,18; no ramo de água, patm+1000g h. Igualando, h=800×0,18/1000=0,144 m, ou 14,4 cm. A superfície do óleo fica 3,6 cm acima da superfície da água. Essa diferença é compatível com equilíbrio porque as densidades diferem. Se a coluna de óleo tiver 25 cm, a coluna equivalente de água terá 20 cm. Esboce os níveis, identifique a interface e explique por que a igualdade necessária é de pressão no nível de referência, não de alturas das superfícies."
       ],
       "warnings": [
         "Despreze capilaridade apenas quando as dimensões permitirem."
@@ -12272,10 +12310,12 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     },
     "Tensão superficial": {
       "theory": [
-        "A tensão superficial γ mede energia por área ou força por comprimento e decorre das interações moleculares. A força depende da geometria e da orientação da linha de contato."
+        "A tensão superficial γ mede energia por área ou força por comprimento e decorre das interações moleculares. A força depende da geometria e da orientação da linha de contato.",
+        "A tensão superficial representa energia necessária para ampliar a área de uma interface líquida e também pode ser expressa como força por comprimento. N/m equivale a J/m². Em película de sabão com duas interfaces, a força sobre uma barra móvel de comprimento L pode ser 2γL, dependendo da geometria. O fator dois não se aplica automaticamente a uma única interface. A tensão superficial depende da temperatura e composição, e substâncias tensoativas podem reduzi-la. Gotas e capilaridade envolvem também geometria e interação com superfícies sólidas. A descrição energética pressupõe condições definidas de temperatura e composição."
       ],
       "worked": [
-        "Em uma película de duas interfaces, um fio móvel de 0,05 m sujeito a γ=0,03 N/m recebe força 2γL=0,003 N."
+        "Em uma película de duas interfaces, um fio móvel de 0,05 m sujeito a γ=0,03 N/m recebe força 2γL=0,003 N.",
+        "Uma película ideal possui γ=0,025 N/m e barra móvel de comprimento 0,12 m. Considerando duas interfaces, a força contra a expansão vale 2×0,025×0,12=0,006 N. Se a barra avançar 0,04 m, a área total aumenta 2×0,12×0,04=0,0096 m². O trabalho necessário é γΔA=0,025×0,0096=0,00024 J, igual ao produto Fd. Para uma única interface, nas mesmas condições geométricas, a força seria 0,003 N e o trabalho metade do anterior. Se γ for reduzida à metade pela composição do líquido, a força também cai à metade para comprimento constante. Identifique a origem geométrica do fator dois, confira as unidades de força e energia e explique por que o número de interfaces precisa ser especificado."
       ],
       "warnings": [
         "Não confunda tensão superficial, em N/m, com pressão, em Pa."
