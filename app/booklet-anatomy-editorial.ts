@@ -2238,7 +2238,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
   "Sistema muscular": {
     "Tipos de tecido muscular": {
       "theory": [
-        "Músculo esquelético, cardíaco e liso diferem em organização, controle e acoplamento contrátil. Esquelético e cardíaco possuem sarcômeros; liso apresenta filamentos contráteis sem estriação sarcomérica típica."
+        "Músculo esquelético, cardíaco e liso diferem em organização, controle e acoplamento contrátil. Esquelético e cardíaco possuem sarcômeros; liso apresenta filamentos contráteis sem estriação sarcomérica típica.",
+        "O músculo esquelético é formado por fibras alongadas, multinucleadas e estriadas que se organizam em fascículos e recebem inervação motora somática. O músculo cardíaco apresenta células estriadas conectadas por discos intercalares, formando redes adaptadas à atividade contrátil coordenada do coração. O músculo liso apresenta células geralmente fusiformes, com organização contrátil sem sarcômeros típicos, encontradas em paredes de vísceras e vasos. As três formas possuem proteínas contráteis e dependem de regulação intracelular do cálcio, embora utilizem mecanismos distintos.",
+        "Em uma atividade, compare uma secção de músculo esquelético com uma do miocárdio e outra da parede intestinal. Identifique estriações, disposição nuclear e conexões entre células. Relacione a contração esquelética à transmissão de forças, a cardíaca à ejeção de sangue e a lisa à modificação de calibre ou propulsão de conteúdo. A divisão entre voluntário e involuntário é útil, mas não descreve toda a regulação: músculos esqueléticos também participam de reflexos e atividades posturais automáticas. A contração cardíaca envolve automatismo e modulação autonômica, e a lisa pode responder a sinais locais, neurais e hormonais."
       ],
       "worked": [
         "O bíceps braquial é esquelético; miocárdio é cardíaco; a parede intestinal contém músculo liso que participa de movimentos viscerais."
@@ -2252,7 +2254,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Contração muscular": {
       "theory": [
-        "Contração envolve produção de força pela interação entre filamentos de actina e miosina, regulada por sinais intracelulares. Pode ocorrer com encurtamento, alongamento sob tensão ou comprimento aproximadamente constante."
+        "Contração envolve produção de força pela interação entre filamentos de actina e miosina, regulada por sinais intracelulares. Pode ocorrer com encurtamento, alongamento sob tensão ou comprimento aproximadamente constante.",
+        "A produção de tensão muscular depende da interação regulada entre proteínas contráteis, da disponibilidade energética e das condições mecânicas. No músculo esquelético, a excitação elétrica da fibra promove liberação de cálcio intracelular e possibilita ciclos de ligação entre actina e miosina. A tensão gerada é transmitida por componentes estruturais e conjuntivos ao tendão. A relação entre força, comprimento muscular e velocidade de mudança de comprimento influencia o resultado da atividade. O músculo pode produzir tensão mesmo quando a força externa impede seu encurtamento.",
+        "Em uma atividade, compare elevar um objeto, mantê-lo imóvel e abaixá-lo de forma controlada utilizando o mesmo grupo muscular. Na elevação, o músculo ativo pode encurtar; na sustentação, seu comprimento global permanece aproximadamente constante; na descida controlada, pode alongar-se sob tensão. Esses padrões são descritos como ações concêntrica, isométrica e excêntrica, respectivamente. A palavra contração indica geração de força, não necessariamente encurtamento. Tendões e outros componentes elásticos podem alterar seu comprimento, de modo que comportamento de fascículos e movimento articular nem sempre correspondem exatamente. A análise da ação muscular deve considerar as forças internas e externas."
       ],
       "worked": [
         "Ao sustentar uma carga sem mover o cotovelo, músculos podem produzir tensão isométrica. Ao baixar lentamente a carga, músculos flexores podem atuar de modo excêntrico."
@@ -2266,7 +2270,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Tendões e movimento": {
       "theory": [
-        "Tendões transmitem força de músculos a estruturas de inserção, geralmente ossos, por tecido conjuntivo rico em colágeno. O torque articular depende da força e de seu braço de momento."
+        "Tendões transmitem força de músculos a estruturas de inserção, geralmente ossos, por tecido conjuntivo rico em colágeno. O torque articular depende da força e de seu braço de momento.",
+        "A estrutura tendínea apresenta fascículos de fibras colágenas orientados predominantemente de acordo com as solicitações de tração. Tenócitos situam-se entre componentes da matriz extracelular e participam de sua manutenção. Envoltórios conjuntivos organizam os fascículos e permitem passagem de vasos e nervos, com distribuição variável. A transição entre músculo e tendão estabelece uma interface especializada de transmissão de força, enquanto a região de inserção óssea é denominada entese. Algumas enteses apresentam transições fibrocartilaginosas que contribuem para distribuir tensões.",
+        "Em uma atividade, acompanhe a transmissão de força desde as fibras de um músculo até sua inserção óssea. Identifique a contribuição das camadas conjuntivas musculares e do tendão. Compare um tendão longo, que pode apresentar armazenamento e retorno de energia elástica, com uma expansão tendínea achatada denominada aponeurose. A rigidez tendínea e suas propriedades dependem da composição, organização e condições de carregamento. O tendão não é uma estrutura contrátil equivalente ao músculo nem um ligamento que conecta predominantemente elementos ósseos entre si. A vascularização e a renovação da matriz são variáveis, influenciando as características do tecido e sua resposta a solicitações mecânicas."
       ],
       "worked": [
         "Se a força perpendicular efetiva é 200 N e o braço de momento 0,04 m, o torque ideal é 8 N·m."
@@ -2280,7 +2286,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Músculos antagonistas": {
       "theory": [
-        "Antagonistas produzem ações opostas em uma articulação para o movimento considerado. Coativação pode aumentar estabilidade e permitir controle fino, dependendo da tarefa."
+        "Antagonistas produzem ações opostas em uma articulação para o movimento considerado. Coativação pode aumentar estabilidade e permitir controle fino, dependendo da tarefa.",
+        "A função de um músculo depende de sua linha de ação em relação aos eixos articulares e das condições da tarefa. Um agonista contribui para o movimento ou torque analisado; um antagonista pode gerar torque em sentido oposto. Sinergistas auxiliam a ação desejada, enquanto estabilizadores contribuem para manter determinadas posições. Esses papéis não são propriedades fixas e exclusivas de cada músculo: podem mudar conforme postura, carga e movimento. A ativação de músculos que produzem ações opostas pode ocorrer simultaneamente.",
+        "Em uma atividade, compare a flexão do cotovelo ao elevar um objeto com sua extensão e com a descida controlada sob ação da gravidade. Identifique que os flexores podem permanecer ativos durante uma descida, gerando tensão enquanto alongam. Assim, o sentido do movimento observado não determina isoladamente qual músculo está ativo. A coativação de grupos opostos pode contribuir para estabilidade articular, embora também modifique as cargas internas. Músculos multiarticulares podem produzir efeitos diferentes em articulações distintas. A análise deve considerar a posição inicial, as forças externas e a tarefa, evitando classificar um músculo como antagonista em todas as circunstâncias. A coordenação neuromuscular ajusta padrões de ativação conforme o objetivo funcional."
       ],
       "worked": [
         "Bíceps e tríceps participam de ações opostas de flexão e extensão do cotovelo; ambos podem ser ativados simultaneamente para estabilizá-lo."
@@ -2294,7 +2302,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Músculo esquelético": {
       "theory": [
-        "Fibras esqueléticas são células alongadas, estriadas e geralmente multinucleadas, organizadas em fascículos por tecidos conjuntivos. Recebem inervação de neurônios motores somáticos."
+        "Fibras esqueléticas são células alongadas, estriadas e geralmente multinucleadas, organizadas em fascículos por tecidos conjuntivos. Recebem inervação de neurônios motores somáticos.",
+        "O tecido muscular esquelético apresenta organização hierárquica: fibras são reunidas em fascículos, e fascículos compõem músculos. O endomísio envolve fibras individualmente, o perimísio organiza fascículos e o epimísio relaciona-se à superfície muscular. Esses componentes conjuntivos estabelecem continuidade com tendões e aponeuroses. Vasos fornecem nutrientes e oxigênio, e axônios de neurônios motores formam junções neuromusculares com fibras específicas. No interior das fibras, túbulos transversos e retículo sarcoplasmático participam da coordenação entre excitação elétrica e liberação de cálcio.",
+        "Em uma atividade, identifique em um esquema a diferença entre músculo completo, fascículo, fibra e miofibrila. Relacione cada nível estrutural à transmissão de força. A disposição dos fascículos pode variar, incluindo arranjos paralelos e penados, que influenciam a relação entre comprimento, área fisiológica de secção e capacidade de força. Células satélites associadas às fibras participam de processos de manutenção e reparação em condições específicas. Embora o sistema motor somático controle esse tecido, diversas atividades musculares são reflexas ou automaticamente coordenadas. A estrutura esquelética não deve ser confundida com a organização ramificada dos cardiomiócitos ou com células fusiformes do músculo liso."
       ],
       "worked": [
         "Epimísio envolve o músculo, perimísio envolve fascículos e endomísio associa-se a fibras individuais, contribuindo para transmissão de forças."
@@ -2308,7 +2318,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Músculo liso": {
       "theory": [
-        "Células musculares lisas são geralmente fusiformes e uninucleadas, com filamentos associados a corpos densos. Contração é regulada por cálcio, calmodulina e quinase da cadeia leve da miosina, entre outros mecanismos."
+        "Células musculares lisas são geralmente fusiformes e uninucleadas, com filamentos associados a corpos densos. Contração é regulada por cálcio, calmodulina e quinase da cadeia leve da miosina, entre outros mecanismos.",
+        "O músculo liso é encontrado em paredes de órgãos como intestino, bexiga e vasos sanguíneos, com organização adaptada a diferentes funções. Suas células possuem filamentos finos e grossos associados a corpos densos e estruturas de membrana que transmitem forças. A ausência de sarcômeros alinhados explica a falta de estriações transversais típicas. O aumento de cálcio citosólico pode ativar calmodulina e mecanismos de fosforilação da miosina, permitindo interação contrátil. Sinais autonômicos, hormônios, distensão e condições locais podem influenciar a atividade de diferentes tecidos lisos.",
+        "Em uma atividade, compare a contração da musculatura circular intestinal com a alteração de calibre de uma arteríola. Na primeira situação, mudanças no diâmetro participam da mistura e propulsão de conteúdo; na segunda, a contração influencia a resistência vascular. A organização em camadas e a comunicação entre células variam conforme o órgão. Determinados tecidos apresentam atividade espontânea e comunicação por junções, enquanto outros possuem controle mais individualizado. A capacidade de sustentar tensão pode envolver mecanismos energeticamente eficientes. Não confunda ausência de estriações com ausência de actina e miosina. A musculatura lisa é contrátil e integra respostas reguladas, embora seu mecanismo de ativação difira do músculo esquelético."
       ],
       "worked": [
         "Na parede de arteríolas, contração de músculo liso pode reduzir calibre vascular; no intestino, padrões coordenados contribuem para trânsito de conteúdo."
@@ -2322,7 +2334,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Músculo cardíaco": {
       "theory": [
-        "Cardiomiócitos são estriados, geralmente com um núcleo central e conectados por discos intercalares. Junções mecânicas e comunicantes auxiliam transmissão de força e propagação elétrica."
+        "Cardiomiócitos são estriados, geralmente com um núcleo central e conectados por discos intercalares. Junções mecânicas e comunicantes auxiliam transmissão de força e propagação elétrica.",
+        "Cardiomiócitos apresentam sarcômeros, mitocôndrias e especializações de membrana relacionadas à atividade elétrica e contrátil repetitiva. As células frequentemente se ramificam e comunicam-se por discos intercalares. Nesses discos, junções de adesão e desmossomos contribuem para transmissão de forças, enquanto junções comunicantes permitem passagem de sinais elétricos entre células. O cálcio proveniente do meio extracelular e o liberado do retículo sarcoplasmático participam do acoplamento excitação-contração cardíaco. A organização celular e vascular sustenta a atividade contínua do miocárdio.",
+        "Em uma atividade, compare uma fibra muscular esquelética com um cardiomiócito. Ambos apresentam sarcômeros, mas diferem em número e posição nuclear, conexões intercelulares e padrões de ativação. A atividade espontânea de células especializadas do sistema de condução organiza a frequência cardíaca habitual, enquanto sinais autonômicos modulam propriedades elétricas e contráteis. A contração coordenada permite desenvolver pressão e promover fluxo sanguíneo conforme as condições das câmaras e valvas. O período refratário cardíaco contribui para impedir contração tetânica sustentada em condições fisiológicas usuais. Não atribua automatismo idêntico a todos os cardiomiócitos: células de condução e células contráteis apresentam especializações distintas."
       ],
       "worked": [
         "A entrada de Ca²⁺ por canais de membrana pode desencadear liberação adicional de Ca²⁺ pelo retículo sarcoplasmático, promovendo contração cardíaca."
@@ -2336,7 +2350,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Tendões": {
       "theory": [
-        "Tendões são estruturas conjuntivas organizadas predominantemente em feixes de colágeno tipo I, com células como tenócitos. Sua arquitetura permite transmitir tensão e, em alguns casos, armazenar energia."
+        "Tendões são estruturas conjuntivas organizadas predominantemente em feixes de colágeno tipo I, com células como tenócitos. Sua arquitetura permite transmitir tensão e, em alguns casos, armazenar energia.",
+        "A estrutura tendínea apresenta fascículos de fibras colágenas orientados predominantemente de acordo com as solicitações de tração. Tenócitos situam-se entre componentes da matriz extracelular e participam de sua manutenção. Envoltórios conjuntivos organizam os fascículos e permitem passagem de vasos e nervos, com distribuição variável. A transição entre músculo e tendão estabelece uma interface especializada de transmissão de força, enquanto a região de inserção óssea é denominada entese. Algumas enteses apresentam transições fibrocartilaginosas que contribuem para distribuir tensões.",
+        "Em uma atividade, acompanhe a transmissão de força desde as fibras de um músculo até sua inserção óssea. Identifique a contribuição das camadas conjuntivas musculares e do tendão. Compare um tendão longo, que pode apresentar armazenamento e retorno de energia elástica, com uma expansão tendínea achatada denominada aponeurose. A rigidez tendínea e suas propriedades dependem da composição, organização e condições de carregamento. O tendão não é uma estrutura contrátil equivalente ao músculo nem um ligamento que conecta predominantemente elementos ósseos entre si. A vascularização e a renovação da matriz são variáveis, influenciando as características do tecido e sua resposta a solicitações mecânicas."
       ],
       "worked": [
         "O tendão calcâneo transmite força de músculos da panturrilha ao calcâneo, contribuindo para flexão plantar e armazenamento elástico durante locomoção."
@@ -2350,7 +2366,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Ligamentos e estabilidade": {
       "theory": [
-        "Ligamentos são estruturas conjuntivas que estabilizam articulações e orientam ou limitam movimentos. A estabilidade também depende de geometria óssea, cápsula, músculos e controle neuromuscular."
+        "Ligamentos são estruturas conjuntivas que estabilizam articulações e orientam ou limitam movimentos. A estabilidade também depende de geometria óssea, cápsula, músculos e controle neuromuscular.",
+        "Os ligamentos contêm tecido conjuntivo rico em fibras de colágeno, organizadas de modo a resistir a solicitações de tração. Alguns integram a cápsula articular, enquanto outros apresentam trajetos extracapsulares ou intra-articulares com relações específicas. Sua contribuição à estabilidade depende da orientação das fibras, das inserções e das posições relativas das superfícies articulares. Receptores e terminações nervosas associados a estruturas ligamentares também fornecem informações relacionadas à posição e tensão, contribuindo para mecanismos de controle neuromuscular.",
+        "Em uma atividade, compare o papel de um ligamento do joelho com o de um músculo que atravessa a mesma articulação. O ligamento limita determinados deslocamentos e oferece estabilidade passiva, enquanto o músculo pode modificar ativamente sua tensão. A geometria das superfícies ósseas, meniscos e cápsula também influenciam o comportamento articular. Não atribua toda a estabilidade a um único tecido. Diferencie ainda a função de um tendão, que transmite força muscular, da função de um ligamento, que frequentemente conecta elementos ósseos e orienta movimentos. Ambos apresentam matriz conjuntiva, mas suas relações anatômicas e exigências mecânicas são diferentes. A estabilidade resulta da integração entre componentes passivos, musculares e neurais."
       ],
       "worked": [
         "Ligamento cruzado anterior contribui para restringir translação anterior da tíbia em relação ao fêmur e participa de controle de movimentos complexos do joelho."
@@ -2364,7 +2382,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Fibras musculares": {
       "theory": [
-        "Fibras esqueléticas diferem em propriedades contráteis e metabólicas. Tipos I, IIa e IIx na classificação humana usual apresentam tendências distintas de velocidade, capacidade oxidativa e resistência à fadiga."
+        "Fibras esqueléticas diferem em propriedades contráteis e metabólicas. Tipos I, IIa e IIx na classificação humana usual apresentam tendências distintas de velocidade, capacidade oxidativa e resistência à fadiga.",
+        "As fibras musculares esqueléticas são células alongadas com numerosas miofibrilas e núcleos geralmente periféricos. A composição de proteínas contráteis, conteúdo mitocondrial, vascularização e capacidade metabólica varia entre populações de fibras. Fibras tipo I apresentam tendência a contrações mais lentas e elevada capacidade oxidativa. Fibras tipo IIa combinam propriedades de velocidade e metabolismo oxidativo e glicolítico, enquanto fibras IIx apresentam características associadas a contrações rápidas e maior dependência relativa de vias glicolíticas em determinadas condições. Essas classificações representam tendências, não categorias funcionalmente invariáveis.",
+        "Em uma atividade, compare a manutenção de uma postura por período prolongado com uma ação breve de elevada potência. Identifique por que propriedades contráteis e metabólicas diferentes podem contribuir para cada tarefa. Um músculo geralmente contém mistura de tipos de fibras, e o recrutamento de unidades motoras depende da demanda neural. A composição pode sofrer adaptações com atividade, desuso e outras condições fisiológicas. Não confunda uma fibra muscular, que constitui uma célula, com uma miofibrila, estrutura intracelular organizada em sarcômeros. A produção de força depende também da área de secção, arquitetura muscular, comprimento e ativação, não exclusivamente do tipo de fibra."
       ],
       "worked": [
         "Fibras tipo I geralmente têm elevada capacidade oxidativa e são recrutadas em muitas atividades sustentadas de baixa força; fibras rápidas contribuem para demandas de força e velocidade maiores."
@@ -2378,7 +2398,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Miofibrilas": {
       "theory": [
-        "Miofibrilas são estruturas intracelulares compostas por sarcômeros em série, com filamentos finos e grossos organizados. Linhas Z delimitam sarcômeros; bandas A e I refletem arranjos filamentosos."
+        "Miofibrilas são estruturas intracelulares compostas por sarcômeros em série, com filamentos finos e grossos organizados. Linhas Z delimitam sarcômeros; bandas A e I refletem arranjos filamentosos.",
+        "Cada miofibrila contém unidades contráteis repetidas denominadas sarcômeros, delimitadas por discos Z. Filamentos finos associam-se aos discos Z e estendem-se em direção à região central, enquanto filamentos grossos ocupam a região central do sarcômero. A banda A corresponde à extensão dos filamentos grossos, e a banda I inclui regiões onde predominam filamentos finos sem sobreposição com os grossos. A zona H situa-se na parte central da banda A e contém regiões sem sobreposição com filamentos finos em determinadas condições. A linha M relaciona-se à organização dos filamentos grossos.",
+        "Em uma atividade, compare um sarcômero em comprimento relativamente elevado com outro encurtado. Identifique a aproximação dos discos Z e a redução das regiões de menor sobreposição, sem redução relevante do comprimento da banda A no modelo clássico. Proteínas estruturais, como titina, contribuem para alinhamento e propriedades elásticas. Miofibrilas alinhadas geram o padrão de estriações das fibras esqueléticas e cardíacas. Não confunda miofibrila com miofilamento: a primeira é uma estrutura organizada em sarcômeros, e os segundos são seus componentes proteicos. A integração de inúmeras unidades permite que mudanças microscópicas contribuam para forças e movimentos macroscópicos."
       ],
       "worked": [
         "Em corte longitudinal, a repetição organizada de sarcômeros produz padrão estriado. A soma do encurtamento de sarcômeros contribui para encurtamento da fibra."
@@ -2392,7 +2414,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Actina e miosina": {
       "theory": [
-        "Actina integra os filamentos finos, enquanto miosina II compõe os grossos em sarcômeros. Cabeças de miosina interagem com actina e utilizam ATP para ciclos de ligação e deslocamento."
+        "Actina integra os filamentos finos, enquanto miosina II compõe os grossos em sarcômeros. Cabeças de miosina interagem com actina e utilizam ATP para ciclos de ligação e deslocamento.",
+        "Os filamentos finos incluem actina filamentosa e proteínas reguladoras, entre elas tropomiosina e troponina nos músculos estriados. Os filamentos grossos são constituídos principalmente por moléculas de miosina organizadas com cabeças capazes de interagir com actina. A disponibilidade de cálcio modifica a acessibilidade de regiões de ligação nos filamentos finos, permitindo ciclos de pontes cruzadas. A hidrólise de ATP altera o estado energético da cabeça de miosina, e a ligação de novo ATP contribui para o desprendimento da actina. A produção de força depende da repetição coordenada de numerosos ciclos.",
+        "Em uma atividade, represente uma cabeça de miosina em diferentes estados de ligação com a actina e identifique a participação do ATP. Diferencie o papel mecânico da miosina do papel regulatório das proteínas associadas aos filamentos finos. O cálcio não fornece diretamente a energia do movimento; ele regula a possibilidade de interação entre componentes contráteis. A tensão global depende da quantidade de pontes cruzadas ativas e das condições de comprimento e velocidade. No músculo liso, actina e miosina também participam da contração, mas a regulação molecular e a organização espacial não correspondem exatamente ao modelo sarcomérico."
       ],
       "worked": [
         "Quando a regulação por cálcio permite interação, a cabeça de miosina pode ligar-se à actina, realizar movimento associado à liberação de produtos e desligar-se após ligação de novo ATP."
@@ -2406,7 +2430,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Teoria dos filamentos deslizantes": {
       "theory": [
-        "O encurtamento sarcomérico ocorre principalmente pelo deslizamento de filamentos finos sobre grossos, aumentando sua sobreposição. Os filamentos não encurtam de forma relevante no modelo clássico."
+        "O encurtamento sarcomérico ocorre principalmente pelo deslizamento de filamentos finos sobre grossos, aumentando sua sobreposição. Os filamentos não encurtam de forma relevante no modelo clássico.",
+        "O modelo dos filamentos deslizantes explica como a interação entre actina e miosina modifica a sobreposição entre filamentos finos e grossos. Quando um sarcômero encurta, seus discos Z aproximam-se e a zona H e as bandas I tendem a diminuir. A banda A permanece aproximadamente constante porque corresponde ao comprimento dos filamentos grossos. O modelo não pressupõe redução equivalente do comprimento individual dos filamentos. Proteínas estruturais auxiliam na manutenção do alinhamento e contribuem para propriedades elásticas do sarcômero.",
+        "Em uma atividade, desenhe dois sarcômeros utilizando filamentos de mesmo comprimento e varie apenas sua sobreposição. Marque os discos Z, banda A e banda I nos dois desenhos. Compare o resultado com a hipótese incorreta de que os filamentos encolhem durante a contração. A capacidade de produzir força relaciona-se à possibilidade de interação entre pontes cruzadas e depende do comprimento inicial, entre outros fatores. Quando um músculo gera tensão sem encurtamento global, os componentes contráteis ainda podem atuar contra forças externas e elementos elásticos. Portanto, a teoria explica a base microscópica da produção de força, mas o movimento observado também depende da arquitetura do músculo e das condições mecânicas."
       ],
       "worked": [
         "Durante encurtamento, linhas Z aproximam-se, banda I e zona H diminuem e comprimento da banda A permanece aproximadamente constante."
@@ -2420,7 +2446,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Cálcio na contração": {
       "theory": [
-        "No músculo esquelético, Ca²⁺ liberado do retículo sarcoplasmático liga-se à troponina C, modificando a posição da tropomiosina e permitindo interação actina-miosina. Bombas ajudam a remover Ca²⁺ do citosol durante relaxamento."
+        "No músculo esquelético, Ca²⁺ liberado do retículo sarcoplasmático liga-se à troponina C, modificando a posição da tropomiosina e permitindo interação actina-miosina. Bombas ajudam a remover Ca²⁺ do citosol durante relaxamento.",
+        "Na fibra muscular esquelética, o potencial de ação propaga-se pelo sarcolema e pelos túbulos transversos. Sensores de voltagem relacionam-se a canais do retículo sarcoplasmático, promovendo liberação de cálcio para o citosol. O cálcio liga-se à troponina C e modifica a organização do complexo regulador associado à actina, permitindo interação com cabeças de miosina. Após redução do estímulo, bombas dependentes de ATP transportam cálcio de volta ao retículo, contribuindo para diminuição da concentração citosólica e relaxamento.",
+        "Em uma atividade, represente três compartimentos: membrana da fibra, retículo sarcoplasmático e miofibrilas. Identifique a sequência entre despolarização, liberação de cálcio, exposição de sítios de interação e produção de força. Compare esse mecanismo com o do músculo liso, no qual a regulação envolve calmodulina e fosforilação da miosina, em vez de depender do mesmo complexo troponina. O cálcio funciona como sinal regulatório e não substitui a necessidade de ATP para os ciclos contráteis. A duração do aumento de cálcio influencia a resposta muscular. Diferencie ainda o sinal elétrico inicial da resposta mecânica que ocorre posteriormente; ambos são relacionados por mecanismos de acoplamento."
       ],
       "worked": [
         "Despolarização da membrana e dos túbulos T ativa mecanismos de liberação de cálcio do retículo; sua recaptação favorece o encerramento da contração."
@@ -2434,7 +2462,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "ATP e movimento": {
       "theory": [
-        "ATP participa do ciclo de pontes cruzadas, da recaptação de Ca²⁺ e do funcionamento de bombas iônicas. Fosfocreatina, glicólise e metabolismo oxidativo contribuem para regeneração de ATP em proporções dependentes da tarefa."
+        "ATP participa do ciclo de pontes cruzadas, da recaptação de Ca²⁺ e do funcionamento de bombas iônicas. Fosfocreatina, glicólise e metabolismo oxidativo contribuem para regeneração de ATP em proporções dependentes da tarefa.",
+        "A concentração de ATP disponível nas fibras precisa ser mantida durante atividade contrátil, pois a molécula participa do ciclo actina-miosina e do transporte ativo de íons. A fosfocreatina fornece uma reserva de transferência rápida de grupos fosfato para regeneração de ATP. A glicólise e a fosforilação oxidativa também contribuem, utilizando substratos e condições metabólicas diferentes. A participação relativa de cada via varia com intensidade, duração, disponibilidade de oxigênio e características das fibras. Esses mecanismos atuam simultaneamente, não como sistemas que se alternam de forma absolutamente exclusiva.",
+        "Em uma atividade, compare uma contração breve de elevada potência com uma atividade sustentada de intensidade moderada. Identifique por que a demanda de regeneração rápida de ATP e a capacidade oxidativa assumem importâncias relativas diferentes. Além da atividade das pontes cruzadas, o relaxamento requer energia para recaptação de cálcio e manutenção de gradientes iônicos. A redução de desempenho durante esforço não significa obrigatoriamente esgotamento completo de ATP. Alterações de metabólitos, controle neural e propriedades contráteis também influenciam a fadiga. Diferencie fonte imediata de energia celular dos combustíveis e reservas utilizados para regenerá-la. A disponibilidade energética integra sistemas muscular, cardiovascular, respiratório e metabólico."
       ],
       "worked": [
         "Em esforço breve e intenso, fosfocreatina pode ajudar a regenerar ATP rapidamente; em atividade prolongada, o metabolismo oxidativo contribui de modo importante."
@@ -2448,7 +2478,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Junção neuromuscular": {
       "theory": [
-        "Junção neuromuscular conecta terminal de neurônio motor à fibra muscular esquelética. Acetilcolina liberada na fenda ativa receptores nicotínicos da placa motora, podendo desencadear potencial de ação muscular."
+        "Junção neuromuscular conecta terminal de neurônio motor à fibra muscular esquelética. Acetilcolina liberada na fenda ativa receptores nicotínicos da placa motora, podendo desencadear potencial de ação muscular.",
+        "A junção neuromuscular esquelética possui terminal pré-sináptico de um axônio motor, fenda sináptica e região pós-sináptica especializada denominada placa motora. A chegada do potencial de ação ao terminal favorece entrada de cálcio e liberação vesicular de acetilcolina. A ligação aos receptores nicotínicos modifica a permeabilidade da membrana muscular e produz um potencial de placa. Quando a despolarização atinge condições adequadas, desencadeia potencial de ação que se propaga pela fibra. A acetilcolinesterase contribui para encerrar o sinal ao hidrolisar acetilcolina.",
+        "Em uma atividade, identifique as estruturas pré e pós-sinápticas e ordene os eventos desde o impulso motor até a excitação da fibra. Diferencie liberação de acetilcolina na fenda da liberação de cálcio pelo retículo sarcoplasmático no interior da célula muscular. São etapas relacionadas, mas ocorrem em compartimentos diferentes. O potencial de ação muscular inicia processos de acoplamento excitação-contração, enquanto a transmissão neuromuscular estabelece a comunicação entre nervo e músculo. Um neurônio motor pode inervar várias fibras, embora cada fibra esquelética extrafusal adulta possua normalmente uma junção principal. Não confunda placa motora com a unidade motora inteira."
       ],
       "worked": [
         "Entrada de Ca²⁺ no terminal pré-sináptico favorece liberação de acetilcolina; a acetilcolinesterase contribui para terminar seu sinal."
@@ -2462,7 +2494,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Unidade motora": {
       "theory": [
-        "Unidade motora reúne um neurônio motor alfa e as fibras esqueléticas por ele inervadas. Recrutamento e frequência de disparos contribuem para graduar força muscular."
+        "Unidade motora reúne um neurônio motor alfa e as fibras esqueléticas por ele inervadas. Recrutamento e frequência de disparos contribuem para graduar força muscular.",
+        "Uma unidade motora inclui o corpo celular de um neurônio motor alfa, seu axônio ramificado e as fibras musculares extrafusais que recebem sua inervação. Unidades motoras apresentam diferentes números de fibras e características contráteis. Músculos que exigem controle fino frequentemente possuem unidades com relativamente poucas fibras, enquanto outros apresentam unidades maiores, capazes de contribuir com quantidades mais elevadas de força. A distribuição de fibras de uma unidade pode intercalar-se com fibras pertencentes a outras unidades no mesmo músculo.",
+        "A graduação de força depende tanto do recrutamento de unidades quanto da frequência de atividade dos neurônios motores. Em uma atividade, compare a movimentação delicada de um dedo com a sustentação de uma carga maior. Identifique por que a coordenação de diferentes unidades permite ajustar a força ao objetivo. O princípio do tamanho descreve uma tendência de recrutamento de unidades menores antes das maiores em muitas tarefas, mas o padrão depende também do tipo de atividade e do controle neural. Não confunda unidade motora com fascículo anatômico: um fascículo é agrupado por tecido conjuntivo, enquanto uma unidade reúne fibras segundo sua inervação. A força de todo o músculo resulta da atividade combinada de múltiplas unidades."
       ],
       "worked": [
         "Músculos associados a movimentos finos podem possuir unidades motoras com poucas fibras, permitindo controle mais preciso; unidades maiores podem gerar mais força."
@@ -2476,7 +2510,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Agonistas e antagonistas": {
       "theory": [
-        "Agonista contribui predominantemente para a ação analisada; antagonista produz ação oposta, enquanto sinergistas e estabilizadores participam da coordenação. Papéis dependem da postura e da tarefa."
+        "Agonista contribui predominantemente para a ação analisada; antagonista produz ação oposta, enquanto sinergistas e estabilizadores participam da coordenação. Papéis dependem da postura e da tarefa.",
+        "A função de um músculo depende de sua linha de ação em relação aos eixos articulares e das condições da tarefa. Um agonista contribui para o movimento ou torque analisado; um antagonista pode gerar torque em sentido oposto. Sinergistas auxiliam a ação desejada, enquanto estabilizadores contribuem para manter determinadas posições. Esses papéis não são propriedades fixas e exclusivas de cada músculo: podem mudar conforme postura, carga e movimento. A ativação de músculos que produzem ações opostas pode ocorrer simultaneamente.",
+        "Em uma atividade, compare a flexão do cotovelo ao elevar um objeto com sua extensão e com a descida controlada sob ação da gravidade. Identifique que os flexores podem permanecer ativos durante uma descida, gerando tensão enquanto alongam. Assim, o sentido do movimento observado não determina isoladamente qual músculo está ativo. A coativação de grupos opostos pode contribuir para estabilidade articular, embora também modifique as cargas internas. Músculos multiarticulares podem produzir efeitos diferentes em articulações distintas. A análise deve considerar a posição inicial, as forças externas e a tarefa, evitando classificar um músculo como antagonista em todas as circunstâncias. A coordenação neuromuscular ajusta padrões de ativação conforme o objetivo funcional."
       ],
       "worked": [
         "Na flexão do cotovelo, braquial e bíceps contribuem para o movimento; tríceps pode controlar ou limitar a ação por coativação."
@@ -2490,7 +2526,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Fadiga e recuperação": {
       "theory": [
-        "Fadiga muscular é redução reversível da capacidade de produzir força ou potência durante ou após atividade. Pode envolver mecanismos centrais e periféricos, alterações iônicas, metabolismo e acoplamento excitação-contração."
+        "Fadiga muscular é redução reversível da capacidade de produzir força ou potência durante ou após atividade. Pode envolver mecanismos centrais e periféricos, alterações iônicas, metabolismo e acoplamento excitação-contração.",
+        "A fadiga durante atividade muscular pode decorrer de alterações em diferentes níveis, desde o comando neural até mecanismos intramusculares de excitação e produção de força. Modificações na disponibilidade de substratos, concentração de metabólitos, equilíbrio iônico e liberação ou ação do cálcio podem contribuir em proporções variáveis. O tipo de atividade, sua duração e a intensidade influenciam quais mecanismos predominam. Fadiga central descreve redução da capacidade de ativação neural; fadiga periférica relaciona-se a alterações em estruturas distais ao comando central, incluindo fibras musculares.",
+        "Em uma atividade, compare uma tarefa de potência máxima repetida com uma contração sustentada de intensidade moderada. Considere por que a evolução da força pode apresentar padrões diferentes. Durante a recuperação, processos como restauração de gradientes iônicos e regeneração de reservas energéticas ocorrem em escalas temporais distintas. A presença de lactato não constitui explicação única para fadiga nem para desconforto muscular tardio. Diferencie queda reversível de desempenho durante uma tarefa de dano estrutural, que representa processo distinto e pode coexistir com fadiga. O desempenho depende da integração entre músculo, sistema nervoso e suporte metabólico. Este capítulo descreve mecanismos gerais, sem estabelecer prescrição de treino ou avaliação clínica individual."
       ],
       "worked": [
         "Após esforço intenso, recuperação de fosfocreatina e restabelecimento de condições iônicas contribuem para recuperação funcional; sono e disponibilidade energética influenciam adaptação."
