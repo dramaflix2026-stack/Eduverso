@@ -15,6 +15,7 @@ jobs:
         with:
           node-version: '22'
       - run: npm install
-      - run: npm install --no-save --ignore-scripts playwright@1.56.1
+      - run: npm install --no-save --ignore-scripts playwright@1.56.1 jsdom@26.1.0
+      - run: npm run test:interactions
       - run: npx playwright install --with-deps chromium webkit
       - run: npm run test:browser

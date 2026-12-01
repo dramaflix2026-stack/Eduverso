@@ -8,3 +8,6 @@ Railway: deploy do bloco 04 SUCCESS, uma réplica online, zero alertas e falhas 
 - browser.test.js: Chromium e WebKit em 320, 375, 390, 768, 1024 e 1440 px; imagens decodificadas, overflow horizontal, controles, FAQ, navegação e erros JS; métricas básicas de laboratório. Usa instância local da mesma versão, ou ATLAS_TEST_URL explícito. Requer Playwright instalado. Não equivale a dispositivo físico ou Core Web Vitals de campo.
 ## Bloqueadores de publicação
 Confirmar a execução dos testes de navegador e inspecionar visualmente os resultados, especialmente renderização 3D, composição, precisão anatômica e legibilidade. Ver COMMERCIAL-READINESS.md para preço, checkout, acesso, garantia e mensuração real. Validar procedência e licença do GLB, conforme MODEL-LICENSE.md. Não remover noindex antes de autorização de produção.
+
+## Isolamento da execução
+O primeiro build da homologação falhou em BUILD_IMAGE, sem diagnóstico detalhado. O workflow do GitHub terminou com falha sem etapas ou logs disponíveis. Os testes de DOM e navegador foram separados do build Railway: `npm test` executa somente o smoke test HTTP; o workflow instala jsdom e Playwright e executa `npm run test:interactions` e `npm run test:browser`. Não considerar aprovadas as suítes sem resultado de execução.
