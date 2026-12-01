@@ -3,9 +3,13 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "start": "node server.js"
+    "start": "node server.js",
+    "postinstall": "node prepare-model.js"
   },
   "engines": {
     "node": "22.x"
+  },
+  "dependencies": {
+    "@google/model-viewer": "4.1.0"
   }
 }
