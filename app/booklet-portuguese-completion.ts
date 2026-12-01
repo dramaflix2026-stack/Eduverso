@@ -970,10 +970,12 @@ export const portugueseCompletionEditorial: Record<string, Record<string, DeepCh
   "Literatura": {
     "Texto literário": {
       "theory": [
-        "Texto literário explora recursos estéticos e construção de sentidos, frequentemente mobilizando ambiguidade, composição e trabalho expressivo com a linguagem. Literatura abrange gêneros e tradições diversos e se relaciona com contextos históricos."
+        "Texto literário explora recursos estéticos e construção de sentidos, frequentemente mobilizando ambiguidade, composição e trabalho expressivo com a linguagem. Literatura abrange gêneros e tradições diversos e se relaciona com contextos históricos.",
+        "O texto literário organiza a linguagem de modo a produzir experiências estéticas e interpretações que não se esgotam na transmissão direta de informações. Isso não significa ausência de conteúdo histórico ou social: uma obra pode investigar acontecimentos, relações humanas e valores por meio de construção ficcional, ritmo, imagens ou composição narrativa. O sentido depende da relação entre elementos formais e contexto de leitura. A linguagem figurada é frequente, mas não constitui critério exclusivo, pois textos não literários também a utilizam. A análise deve observar voz, gênero, organização e efeito expressivo. Interpretações diversas são possíveis, desde que encontrem sustentação na obra."
       ],
       "worked": [
-        "«A cidade acordou vestida de cinza» constrói imagem expressiva que pode sugerir atmosfera ou estado emocional conforme o contexto narrativo."
+        "«A cidade acordou vestida de cinza» constrói imagem expressiva que pode sugerir atmosfera ou estado emocional conforme o contexto narrativo.",
+        "Leia o fragmento original 'A chuva apagava lentamente as pegadas, como se a rua esquecesse os passos da manhã'. A descrição associa fenômeno físico à ideia de esquecimento e atribui à rua capacidade humana. Uma versão informativa, 'A chuva desfez as marcas deixadas no chão', preserva parte do acontecimento, mas reduz o efeito simbólico. O fragmento pode sugerir passagem do tempo ou desaparecimento de vestígios, conforme o contexto maior. Identifique comparação, personificação e ritmo da frase. Explique como esses elementos colaboram para a imagem, sem afirmar que uma interpretação isolada representa necessariamente a intenção do autor. Compare a função estética e a informativa."
       ],
       "warnings": [
         "Nem todo texto literário é ficcional; e linguagem figurada também ocorre fora da literatura."
@@ -984,10 +986,12 @@ export const portugueseCompletionEditorial: Record<string, Record<string, DeepCh
     },
     "Narrador e foco narrativo": {
       "theory": [
-        "Narrador é a instância textual que relata acontecimentos, distinta do autor empírico. Focalização descreve o acesso a informações e perspectivas, podendo variar ao longo da narrativa."
+        "Narrador é a instância textual que relata acontecimentos, distinta do autor empírico. Focalização descreve o acesso a informações e perspectivas, podendo variar ao longo da narrativa.",
+        "A voz narrativa organiza a apresentação de acontecimentos e seleciona o que o leitor conhece. Um narrador participante pode relatar experiências, lembranças e interpretações próprias, mas não possui necessariamente acesso à interioridade das demais personagens. A terceira pessoa pode adotar perspectiva limitada ou mais ampla, e uma obra pode alternar focalizações. Narrador e autor são instâncias distintas, mesmo em textos com características autobiográficas. A confiabilidade depende das informações apresentadas, das contradições e da composição, não simplesmente da pessoa gramatical. A análise precisa distinguir observação, relato alheio e conhecimento interno, identificando como os limites da perspectiva produzem suspense ou ambiguidade."
       ],
       "worked": [
-        "«Eu não sabia o que Ana pensava» apresenta narrador em primeira pessoa com acesso limitado à perspectiva alheia; narrador em terceira pessoa também pode ter foco limitado."
+        "«Eu não sabia o que Ana pensava» apresenta narrador em primeira pessoa com acesso limitado à perspectiva alheia; narrador em terceira pessoa também pode ter foco limitado.",
+        "Compare dois fragmentos originais: 'Vi Clara fechar a porta e imaginei que estivesse irritada' e 'Clara fechou a porta, aliviada por enfim ficar sozinha'. O primeiro narrador relata gesto observado e hipótese sobre sentimento; o segundo oferece acesso à interioridade de Clara naquele momento. Não é possível concluir, apenas por essa frase, que o narrador da segunda versão conhece todos os pensamentos de todas as personagens. Reescreva o acontecimento pela perspectiva de Clara, mantendo a ação e modificando o acesso às informações. Identifique o que cada versão afirma e o que apenas sugere. Explique como o foco altera a interpretação do mesmo gesto."
       ],
       "warnings": [
         "Primeira pessoa não garante autobiografia nem terceira pessoa garante onisciência."
@@ -998,10 +1002,12 @@ export const portugueseCompletionEditorial: Record<string, Record<string, DeepCh
     },
     "Personagem, tempo e espaço": {
       "theory": [
-        "Personagens participam da ação; tempo envolve ordem, duração e frequência dos eventos; espaço compreende ambientes físicos e dimensões sociais ou simbólicas. Esses elementos interagem na composição narrativa."
+        "Personagens participam da ação; tempo envolve ordem, duração e frequência dos eventos; espaço compreende ambientes físicos e dimensões sociais ou simbólicas. Esses elementos interagem na composição narrativa.",
+        "Personagens são construídas por ações, falas, descrições e relações com outras figuras narrativas. O tempo organiza sequência, duração, frequência e perspectiva sobre acontecimentos. O espaço pode funcionar como ambiente físico, social ou simbólico, condicionando possibilidades de ação e produzindo efeitos expressivos. Esses elementos não devem ser estudados como componentes isolados: uma mudança de cenário pode alterar relações entre personagens, e uma retrospectiva pode modificar a interpretação de uma decisão presente. A caracterização pode ser explícita ou inferida, e a reconstrução temporal deve distinguir fatos narrados de lembranças e expectativas. O leitor precisa localizar evidências para sustentar interpretações simbólicas."
       ],
       "worked": [
-        "Uma história ambientada em estação deserta durante uma tempestade pode usar espaço e tempo para intensificar isolamento, conforme ações e descrições."
+        "Uma história ambientada em estação deserta durante uma tempestade pode usar espaço e tempo para intensificar isolamento, conforme ações e descrições.",
+        "Leia o trecho fictício: 'Dez anos depois, Rui voltou à estação. O banco onde esperara a última vez estava vazio, e o relógio já não funcionava'. O retorno situa o presente narrativo em relação a uma experiência anterior. A estação conecta temporalidades e o banco vazio pode evocar ausência, dependendo da continuidade da história. Não se pode concluir quem Rui esperava ou por que deixou de voltar sem informações adicionais. Reescreva a cena em um local movimentado e observe como o ambiente pode modificar a impressão de isolamento. Identifique personagem, marca temporal, espaço e inferências sustentadas. Explique como cada elemento contribui para a composição."
       ],
       "warnings": [
         "Não trate cenário apenas como decoração; ele pode condicionar conflito e significação."
@@ -1012,10 +1018,12 @@ export const portugueseCompletionEditorial: Record<string, Record<string, DeepCh
     },
     "Gêneros literários": {
       "theory": [
-        "A tradição distingue gêneros lírico, narrativo ou épico e dramático, mas obras podem combinar procedimentos e desafiar fronteiras. Forma, voz e organização de ações ajudam a analisar cada caso."
+        "A tradição distingue gêneros lírico, narrativo ou épico e dramático, mas obras podem combinar procedimentos e desafiar fronteiras. Forma, voz e organização de ações ajudam a analisar cada caso.",
+        "As categorias lírica, narrativa e dramática descrevem tradições e modos de organização literária, mas não estabelecem fronteiras rígidas. A lírica frequentemente concentra uma voz expressiva e sua relação com imagens, ritmo e percepção. A narrativa organiza acontecimentos, personagens e perspectivas; a dramática apresenta ações e conflitos por falas, rubricas e outras convenções de representação. Obras podem combinar essas formas: um poema pode narrar episódios, um romance pode incorporar versos e uma peça pode apresentar monólogo de caráter lírico. A classificação deve considerar a composição predominante e a função dos recursos, sem identificar gênero exclusivamente pela extensão ou pela presença de diálogos."
       ],
       "worked": [
-        "Poema lírico pode organizar uma voz expressiva; romance desenvolve narrativa; peça teatral articula ações e falas para representação ou leitura."
+        "Poema lírico pode organizar uma voz expressiva; romance desenvolve narrativa; peça teatral articula ações e falas para representação ou leitura.",
+        "Compare três fragmentos originais: 'No silêncio da manhã, guardo o som da chuva'; 'Naquela manhã, Ana saiu antes que começasse a chuva'; 'ANA — Preciso sair agora. (Abre a janela.)'. O primeiro pode integrar uma composição lírica centrada em imagem e voz; o segundo organiza acontecimento narrativo; o terceiro apresenta fala e rubrica dramáticas. Os fragmentos isolados não permitem definir com certeza o gênero da obra completa. Transforme a segunda passagem em breve cena dramática e observe quais informações passam a ser representadas por gestos e falas. Identifique os recursos predominantes e explique como um mesmo tema pode assumir organizações literárias diferentes."
       ],
       "warnings": [
         "Verso não é critério suficiente de lirismo: existem narrativas e dramas em verso."
@@ -1026,10 +1034,12 @@ export const portugueseCompletionEditorial: Record<string, Record<string, DeepCh
     },
     "Figuras de linguagem": {
       "theory": [
-        "Figuras de linguagem produzem efeitos por relações semânticas, sintáticas e sonoras, como metáfora, metonímia, antítese, hipérbole e aliteração. A identificação deve explicar sua função no trecho."
+        "Figuras de linguagem produzem efeitos por relações semânticas, sintáticas e sonoras, como metáfora, metonímia, antítese, hipérbole e aliteração. A identificação deve explicar sua função no trecho.",
+        "Figuras de linguagem contribuem para construir relações semânticas, efeitos sonoros e formas expressivas. A metáfora aproxima domínios por associação de propriedades; a metonímia desloca referência entre elementos relacionados; a personificação atribui comportamento humano a entidades não humanas. Hipérbole, antítese e paradoxo podem intensificar ou tensionar sentidos. Recursos sonoros, como aliteração e assonância, atuam sobre repetições percebidas na pronúncia. Uma passagem pode reunir várias figuras, e a resposta deve explicar sua função na construção textual. A identificação de uma palavra figurada sem contexto não garante interpretação precisa; considere o referente, o efeito e a relação com o conjunto da obra."
       ],
       "worked": [
-        "«Li Machado de Assis» usa metonímia ao referir-se às obras pelo autor. «Gritei um oceano de lágrimas» pode combinar hipérbole e metáfora."
+        "«Li Machado de Assis» usa metonímia ao referir-se às obras pelo autor. «Gritei um oceano de lágrimas» pode combinar hipérbole e metáfora.",
+        "Leia o fragmento original 'A noite vestiu a cidade de silêncio, e as ruas pareciam rios vazios'. Vestiu atribui ação humana à noite e constrói imagem metafórica; pareciam rios vazios explicita comparação entre ruas e cursos de água. O conjunto pode sugerir ausência de movimento, mas não estabelece literalmente que as ruas estavam inundadas. Compare a reformulação 'A cidade estava silenciosa e as ruas tinham pouco movimento'. Identifique o que se mantém e o que se perde em efeito expressivo. Em outra frase, 'O silêncio gritava', examine a tensão paradoxal e a personificação. Justifique cada leitura com marcas do texto, admitindo sobreposição de figuras."
       ],
       "warnings": [
         "Classificar a figura sem explicar seu efeito oferece análise incompleta."
@@ -1040,10 +1050,12 @@ export const portugueseCompletionEditorial: Record<string, Record<string, DeepCh
     },
     "Leitura crítica": {
       "theory": [
-        "Leitura crítica investiga como escolhas formais, narrativas e históricas constroem sentidos, considerando ambiguidades, vozes e relações de poder. Interpretações precisam de sustentação textual."
+        "Leitura crítica investiga como escolhas formais, narrativas e históricas constroem sentidos, considerando ambiguidades, vozes e relações de poder. Interpretações precisam de sustentação textual.",
+        "A leitura crítica articula observação formal, interpretação e contextualização. Primeiro identifique gênero, voz, perspectiva e recursos expressivos; depois relacione esses elementos a temas e conflitos sustentados pela obra. A análise pode examinar representações sociais, relações de poder e valores históricos sem transformar personagens ou narradores em porta-vozes automáticos do autor. Uma interpretação precisa distinguir o que o texto afirma, o que sugere e o que permanece indeterminado. O contexto histórico amplia possibilidades de compreensão, mas não substitui evidência textual. Compare hipóteses de leitura e verifique quais explicam melhor as escolhas da composição, evitando julgamento baseado somente em preferências pessoais."
       ],
       "worked": [
-        "Ao analisar narrador que contradiz suas próprias declarações, compare trechos para avaliar sua confiabilidade e os efeitos de ironia, sem confundir suas opiniões com as do autor."
+        "Ao analisar narrador que contradiz suas próprias declarações, compare trechos para avaliar sua confiabilidade e os efeitos de ironia, sem confundir suas opiniões com as do autor.",
+        "Considere um narrador fictício que afirma ser generoso, mas descreve repetidamente ações motivadas por interesse próprio. A discrepância permite investigar possível ironia e confiabilidade narrativa. Não basta afirmar que a personagem mente: localize as ações e as declarações que entram em tensão. Em uma análise escrita, apresente a interpretação, descreva uma evidência textual e explique sua relação com o efeito produzido. Compare uma leitura que aceita a autoavaliação do narrador com outra que considera as contradições. Registre quais informações adicionais seriam necessárias para decidir entre interpretações. Explique por que a crítica literária não consiste apenas em avaliar se uma personagem possui conduta moralmente adequada."
       ],
       "warnings": [
         "Não reduza análise literária a gostar ou não gostar da obra."
@@ -1054,10 +1066,12 @@ export const portugueseCompletionEditorial: Record<string, Record<string, DeepCh
     },
     "Poesia e verso": {
       "theory": [
-        "Poesia mobiliza organização verbal expressiva e pode ocorrer em versos ou prosa poética. Verso é unidade gráfica e rítmica; estrofes agrupam versos, quando presentes. Métrica e rima são recursos possíveis."
+        "Poesia mobiliza organização verbal expressiva e pode ocorrer em versos ou prosa poética. Verso é unidade gráfica e rítmica; estrofes agrupam versos, quando presentes. Métrica e rima são recursos possíveis.",
+        "A poesia pode organizar a linguagem em versos, estrofes ou formas de prosa poética, explorando ritmo, imagens e relações entre palavras. Verso é unidade de composição que pode coincidir ou não com uma unidade sintática completa. O enjambement ocorre quando a frase ou unidade sintática prossegue além do limite do verso, produzindo continuidade, suspensão ou destaque. Métrica, rima e regularidade estrófica são recursos possíveis, não requisitos universais da poesia. Versos livres também apresentam organização rítmica e escolhas expressivas. A leitura deve considerar relação entre disposição gráfica, sintaxe e sonoridade, sem reduzir o poema à contagem mecânica de sílabas."
       ],
       "worked": [
-        "Em «No vidro, a chuva / desenha caminhos», a quebra de verso pode criar expectativa e destacar a imagem do segundo segmento."
+        "Em «No vidro, a chuva / desenha caminhos», a quebra de verso pode criar expectativa e destacar a imagem do segundo segmento.",
+        "Leia os versos originais 'Na janela, a tarde / deixa um fio de luz / sobre o livro fechado'. O primeiro limite separa sujeito e predicado, criando continuidade sintática; o segundo prolonga a imagem até sua localização. Compare a versão em prosa 'Na janela, a tarde deixa um fio de luz sobre o livro fechado'. As palavras permanecem, mas a disposição em versos orienta pausas, expectativas e destaque. Identifique as imagens e a relação entre luz e passagem temporal, sem afirmar simbolismo obrigatório. Experimente uma quebra diferente, após deixa, e observe a suspensão criada. Explique como composição gráfica e ritmo participam do sentido."
       ],
       "warnings": [
         "Poema não precisa ter rima ou métrica regular."
@@ -1068,10 +1082,12 @@ export const portugueseCompletionEditorial: Record<string, Record<string, DeepCh
     },
     "Ritmo e sonoridade": {
       "theory": [
-        "Ritmo literário decorre de acentos, pausas, repetições, extensão de segmentos e organização sintática. Aliteração repete sons consonantais; assonância, sons vocálicos. Esses recursos podem reforçar efeitos expressivos."
+        "Ritmo literário decorre de acentos, pausas, repetições, extensão de segmentos e organização sintática. Aliteração repete sons consonantais; assonância, sons vocálicos. Esses recursos podem reforçar efeitos expressivos.",
+        "O ritmo resulta da organização de acentos, pausas, durações, repetições e estruturas sintáticas. Em poesia, a métrica pode estabelecer padrões de extensão dos versos, enquanto a rima cria correspondências sonoras em posições específicas. Versos livres também podem construir ritmo por paralelismo, alternância e distribuição de palavras. A aliteração destaca recorrências consonantais e a assonância, vocálicas; a onomatopeia evoca sons por convenções linguísticas. A análise deve considerar a pronúncia e a leitura efetiva, pois repetição de letras não implica repetição de fonemas. O efeito sonoro depende do contexto e não comprova isoladamente intenção estilística."
       ],
       "worked": [
-        "«Vento varre vales» repete o som inicial de v, criando unidade sonora. O efeito depende da leitura e do contexto."
+        "«Vento varre vales» repete o som inicial de v, criando unidade sonora. O efeito depende da leitura e do contexto.",
+        "Leia a sequência original 'Vento varre vales; folhas fogem pela estrada'. A recorrência de v e f pode contribuir para continuidade sonora e associação ao movimento, conforme a leitura. Compare 'O vento movimenta as folhas', versão mais informativa e com organização rítmica diferente. Em 'Toc, toc, a porta respondeu', a onomatopeia evoca batidas e a porta recebe ação humana. Leia as frases em voz alta, observe acentos e pausas, e identifique padrões de repetição. Proponha uma versão com paralelismo sintático e explique o efeito. Não trate todo som recorrente como figura intencional se a composição não sustentar essa interpretação."
       ],
       "warnings": [
         "Não confunda repetição de letras com repetição efetiva de sons."
@@ -1082,10 +1098,12 @@ export const portugueseCompletionEditorial: Record<string, Record<string, DeepCh
     },
     "Conto": {
       "theory": [
-        "Conto é forma narrativa frequentemente breve, com concentração de ação, personagens e efeitos. Pode utilizar conflito, elipse, mudança de perspectiva ou finais abertos, sem depender de fórmula única."
+        "Conto é forma narrativa frequentemente breve, com concentração de ação, personagens e efeitos. Pode utilizar conflito, elipse, mudança de perspectiva ou finais abertos, sem depender de fórmula única.",
+        "O conto geralmente concentra a narrativa em um conjunto delimitado de situações, personagens e efeitos, embora possa apresentar estruturas experimentais e temporalidades complexas. Sua extensão frequentemente favorece seleção rigorosa de detalhes, elipses e mudanças significativas em intervalo reduzido. Um final pode resolver o conflito, produzir surpresa ou manter questões em aberto. Não existe obrigação de final inesperado ou de número fixo de personagens. A análise deve observar como o texto distribui informações, constrói expectativas e organiza o efeito global. Elementos omitidos podem ser inferidos quando existem pistas, mas não devem ser preenchidos arbitrariamente pelo leitor."
       ],
       "worked": [
-        "Um conto pode acompanhar uma única decisão durante uma tarde, sugerindo a história anterior por detalhes e omitindo explicações extensas."
+        "Um conto pode acompanhar uma única decisão durante uma tarde, sugerindo a história anterior por detalhes e omitindo explicações extensas.",
+        "Considere o enredo fictício: uma estudante encontra uma carta antiga ao organizar o quarto, reconhece um nome e decide telefonar para alguém. Um conto pode concentrar-se nesse intervalo e sugerir relações anteriores por objetos, lembranças e falas, sem narrar toda a história familiar. Compare um final em que a ligação é atendida com outro em que a narrativa termina antes da resposta. A segunda versão pode produzir abertura interpretativa sem informar o resultado. Identifique situação inicial, acontecimento desencadeador, decisão e efeito final. Escreva uma análise sobre como a seleção de detalhes constrói expectativa, evitando inventar o conteúdo da carta."
       ],
       "warnings": [
         "Brevidade não implica simplicidade temática nem exige desfecho surpreendente."
@@ -1096,10 +1114,12 @@ export const portugueseCompletionEditorial: Record<string, Record<string, DeepCh
     },
     "Romance": {
       "theory": [
-        "Romance é forma narrativa extensa e flexível, frequentemente capaz de desenvolver personagens, conflitos, temporalidades e ambientes diversos. Pode explorar perspectivas múltiplas e estruturas não lineares."
+        "Romance é forma narrativa extensa e flexível, frequentemente capaz de desenvolver personagens, conflitos, temporalidades e ambientes diversos. Pode explorar perspectivas múltiplas e estruturas não lineares.",
+        "O romance apresenta grande flexibilidade composicional e frequentemente desenvolve conflitos, personagens, espaços e temporalidades em maior extensão. Pode alternar narradores, incorporar documentos fictícios, organizar capítulos não cronológicos ou acompanhar transformações individuais relacionadas a contextos sociais. Nem todo romance possui múltiplas tramas ou estrutura linear; a extensão não constitui critério isolado para compreender a obra. A análise deve examinar o funcionamento dos capítulos, o desenvolvimento dos conflitos e as relações entre diferentes perspectivas. Um motivo recorrente pode conectar partes distantes e adquirir novo significado ao longo da narrativa. A interpretação precisa acompanhar a evolução das informações sem confundir hipóteses iniciais com fatos confirmados."
       ],
       "worked": [
-        "Um romance pode alternar capítulos entre gerações de uma família para relacionar experiências individuais a transformações sociais."
+        "Um romance pode alternar capítulos entre gerações de uma família para relacionar experiências individuais a transformações sociais.",
+        "Imagine um romance fictício que alterna capítulos entre uma avó e sua neta, apresentando experiências em épocas diferentes. Uma casa reaparece nas duas perspectivas e pode funcionar como ponto de ligação entre memória familiar e transformações sociais. Para analisar a composição, organize as linhas temporais e identifique informações que cada narradora conhece. Compare com um conto centrado em uma única visita à casa, sem presumir que um gênero seja superior ao outro. Observe como a extensão permite desenvolver relações e modificar a interpretação de acontecimentos anteriores. Explique o papel do motivo recorrente e das perspectivas, utilizando evidências da narrativa em vez de atribuir simbolismo automático."
       ],
       "warnings": [
         "Romance como gênero não significa necessariamente história amorosa."
@@ -1110,10 +1130,12 @@ export const portugueseCompletionEditorial: Record<string, Record<string, DeepCh
     },
     "Crônica": {
       "theory": [
-        "Crônica é gênero associado à observação do cotidiano e à circulação em meios como jornais e revistas, podendo combinar relato, humor, reflexão e elaboração literária."
+        "Crônica é gênero associado à observação do cotidiano e à circulação em meios como jornais e revistas, podendo combinar relato, humor, reflexão e elaboração literária.",
+        "A crônica frequentemente transforma acontecimentos cotidianos em reflexão, humor, crítica ou experiência estética. Sua associação histórica com jornais e outros meios de circulação favorece diálogo com situações reconhecíveis pelo público, mas não impede ficcionalização. O narrador seleciona detalhes, organiza perspectivas e pode combinar descrição, relato e comentário. Uma crônica não precisa apresentar moral explícita nem tratar exclusivamente de fatos reais. A brevidade e a linguagem próxima da experiência cotidiana são tendências, não regras absolutas. A análise deve identificar como um episódio aparentemente banal adquire sentido por escolhas expressivas, e distinguir a voz construída no texto da biografia do autor."
       ],
       "worked": [
-        "Uma crônica sobre espera no ônibus pode transformar episódio banal em reflexão sobre convivência urbana, por seleção de detalhes e voz narrativa."
+        "Uma crônica sobre espera no ônibus pode transformar episódio banal em reflexão sobre convivência urbana, por seleção de detalhes e voz narrativa.",
+        "Leia a abertura fictícia: 'Na fila do mercado, todos procuravam a carteira; uma criança procurava formas nas nuvens pela janela'. A oposição entre tarefas imediatas e observação imaginativa pode orientar uma reflexão sobre a rotina, se desenvolvida pelo texto. Uma notícia sobre tempo de espera exigiria dados e fontes; a crônica pode construir sentido pela seleção de gestos e pelo contraste. Proponha uma continuação que mantenha a situação cotidiana e revele nova perspectiva, sem transformar necessariamente a cena em discurso moralizante. Identifique narrador, detalhe significativo, contraste e possível tema. Explique por que a elaboração literária modifica a função do relato cotidiano."
       ],
       "warnings": [
         "Crônica não é obrigatoriamente notícia factual ou texto humorístico."
@@ -1124,10 +1146,12 @@ export const portugueseCompletionEditorial: Record<string, Record<string, DeepCh
     },
     "Teatro e rubricas": {
       "theory": [
-        "Texto dramático organiza ações e falas, frequentemente por diálogos e rubricas. Rubricas indicam elementos de encenação, gestos, espaço, iluminação ou tom, conforme a peça."
+        "Texto dramático organiza ações e falas, frequentemente por diálogos e rubricas. Rubricas indicam elementos de encenação, gestos, espaço, iluminação ou tom, conforme a peça.",
+        "O texto dramático organiza conflitos e ações por falas, silêncios, movimentos e indicações de encenação. Rubricas podem orientar espaço, iluminação, gestos, entradas, saídas ou modo de enunciar, conforme as convenções da peça. Elas se distinguem das falas das personagens e podem modificar sua interpretação. Um enunciado aparentemente afirmativo pode adquirir efeito irônico ou hesitante em determinada realização cênica. A leitura do texto permite imaginar possibilidades de representação, mas uma encenação concreta pode realizar escolhas diferentes dentro do projeto dramatúrgico. Nem toda peça exige narrador ou estrutura convencional em atos. A análise precisa relacionar linguagem verbal, ação e recursos cênicos."
       ],
       "worked": [
-        "«LIA — Não voltarei. (Fecha a porta lentamente.)» contém fala e rubrica; a ação indicada pode modificar a interpretação do enunciado."
+        "«LIA — Não voltarei. (Fecha a porta lentamente.)» contém fala e rubrica; a ação indicada pode modificar a interpretação do enunciado.",
+        "Leia a cena original: 'CLARA — Está tudo bem. (Dobra a carta e evita olhar para Rui.) RUI — Então por que você não respondeu?'. A fala de Clara apresenta tranquilidade, enquanto a rubrica pode sugerir desconforto ou reserva, sem determinar de forma absoluta seu sentimento. A pergunta de Rui estabelece conflito e revela uma informação ainda incompleta. Reescreva a rubrica como '(Sorri e entrega a carta a Rui.)' e observe como a interpretação da fala pode mudar. Identifique falas, ações e informações que permanecem indeterminadas. Explique como a organização cênica produz sentido sem exigir que todo gesto seja traduzido em explicação verbal."
       ],
       "warnings": [
         "Rubricas não são necessariamente falas pronunciadas pelos personagens."
@@ -1138,10 +1162,12 @@ export const portugueseCompletionEditorial: Record<string, Record<string, DeepCh
     },
     "Romantismo": {
       "theory": [
-        "Romantismo reúne tendências artísticas que valorizam subjetividade, imaginação, historicidade e, em muitos contextos, identidade nacional. No Brasil, poesia e prosa do século XIX desenvolveram vertentes indianistas, urbanas, regionalistas e sociais."
+        "Romantismo reúne tendências artísticas que valorizam subjetividade, imaginação, historicidade e, em muitos contextos, identidade nacional. No Brasil, poesia e prosa do século XIX desenvolveram vertentes indianistas, urbanas, regionalistas e sociais.",
+        "O Romantismo reúne tendências variadas de valorização da subjetividade, imaginação, liberdade criativa, história e identidade coletiva. No Brasil, parte da produção oitocentista participou da elaboração simbólica da nacionalidade, mobilizando paisagens e personagens idealizadas. O indianismo literário precisa ser distinguido das perspectivas e tradições próprias dos povos indígenas. Vertentes urbanas, regionalistas, ultrarromânticas e sociais exploram temas e procedimentos diferentes. A poesia de denúncia pode utilizar intensa elaboração retórica sem compartilhar todos os motivos da idealização amorosa. A classificação de uma obra exige combinar contexto histórico, gênero, perspectiva e recursos de composição, evitando reduzir o movimento a sentimentalismo genérico."
       ],
       "worked": [
-        "A idealização do indígena em parte do indianismo romântico participa da construção de imagens nacionais; deve ser analisada criticamente em relação ao contexto colonial e pós-independência."
+        "A idealização do indígena em parte do indianismo romântico participa da construção de imagens nacionais; deve ser analisada criticamente em relação ao contexto colonial e pós-independência.",
+        "Compare o projeto de representação nacional em Iracema, de José de Alencar, com a poesia abolicionista de Castro Alves. A primeira obra articula narrativa amorosa e imagens simbólicas de origem; a segunda mobiliza linguagem poética para denunciar a escravidão. Em um fragmento ultrarromântico, examine como a voz lírica constrói angústia ou desejo, sem identificar automaticamente o eu lírico com o autor. Organize uma comparação por tema, finalidade, tratamento da realidade e recurso formal. Explique por que a idealização indígena em certas obras não representa fielmente toda diversidade indígena e por que a crítica histórica não dispensa a análise literária."
       ],
       "warnings": [
         "Não reduza todo Romantismo a idealização amorosa ou a uma única geração."
@@ -1152,10 +1178,12 @@ export const portugueseCompletionEditorial: Record<string, Record<string, DeepCh
     },
     "Realismo": {
       "theory": [
-        "Realismo enfatiza observação crítica de relações sociais, motivações e convenções, frequentemente questionando idealizações românticas. No Brasil, Machado de Assis destaca-se por ironia, experimentação narrativa e análise das relações humanas."
+        "Realismo enfatiza observação crítica de relações sociais, motivações e convenções, frequentemente questionando idealizações românticas. No Brasil, Machado de Assis destaca-se por ironia, experimentação narrativa e análise das relações humanas.",
+        "O Realismo oitocentista problematiza idealizações e investiga relações sociais, convenções, interesses e motivações humanas por diferentes estratégias narrativas. No Brasil, a prosa de Machado de Assis frequentemente emprega ironia, reflexão sobre o ato de narrar e instabilidade de perspectiva. A representação crítica não equivale a descrição neutra ou reprodução fotográfica da realidade. Um narrador pode revelar contradições sociais ao tentar justificar seus próprios comportamentos. O Naturalismo compartilha parte dessa atenção, mas utiliza frequentemente pressupostos deterministas históricos e representações de condicionamentos sociais e ambientais. A leitura deve considerar as particularidades da obra e não tratar toda crítica social como característica exclusiva de uma escola."
       ],
       "worked": [
-        "Em Memórias Póstumas de Brás Cubas, publicado em livro em 1881, o narrador defunto e a ironia desestabilizam convenções narrativas e avaliações sociais."
+        "Em Memórias Póstumas de Brás Cubas, publicado em livro em 1881, o narrador defunto e a ironia desestabilizam convenções narrativas e avaliações sociais.",
+        "Em Memórias Póstumas de Brás Cubas, examine o efeito da condição ficcional de narrador defunto e da reconstrução retrospectiva de experiências. Ao encontrar uma justificativa de Brás Cubas, compare-a com suas ações para avaliar possíveis contradições ou ironia. Em Dom Casmurro, separe suspeitas de Bentinho de informações narrativas que possam sustentá-las; a perspectiva não constitui prova independente. Compare com O Cortiço, em que o espaço coletivo e as relações econômicas organizam parte significativa da narrativa. Identifique diferenças de focalização e procedimento, sem tomar como fatos científicos atuais os pressupostos históricos naturalistas. Fundamente a interpretação em elementos efetivamente presentes no trecho analisado."
       ],
       "warnings": [
         "Realismo não é simples reprodução neutra da realidade, nem se confunde integralmente com Naturalismo."
@@ -1166,10 +1194,12 @@ export const portugueseCompletionEditorial: Record<string, Record<string, DeepCh
     },
     "Modernismo brasileiro": {
       "theory": [
-        "Modernismo brasileiro reuniu projetos de renovação estética, experimentação formal, crítica cultural e discussão de identidade. A Semana de Arte Moderna de 1922 é marco importante, não origem isolada de toda inovação."
+        "Modernismo brasileiro reuniu projetos de renovação estética, experimentação formal, crítica cultural e discussão de identidade. A Semana de Arte Moderna de 1922 é marco importante, não origem isolada de toda inovação.",
+        "O Modernismo brasileiro compreende projetos heterogêneos de renovação estética, experimentação linguística e revisão crítica das tradições culturais. A Semana de Arte Moderna de 1922 funciona como marco convencional, mas a inovação não se limita ao evento nem se desenvolve de forma uniforme. Na primeira fase, recursos como paródia, oralidade e montagem podem questionar convenções acadêmicas. Nas décadas seguintes, romances sociais e investigações poéticas aprofundam diferentes conflitos e modos de expressão. A apropriação transformadora de influências culturais, presente em projetos antropofágicos, não equivale à rejeição absoluta de referências externas. A análise deve relacionar escolha formal e perspectiva histórica."
       ],
       "worked": [
-        "Macunaíma, de Mário de Andrade, publicado em 1928, combina registros linguísticos e referências culturais na construção de uma narrativa que problematiza identidade nacional."
+        "Macunaíma, de Mário de Andrade, publicado em 1928, combina registros linguísticos e referências culturais na construção de uma narrativa que problematiza identidade nacional.",
+        "Compare Macunaíma, de Mário de Andrade, com Vidas Secas, de Graciliano Ramos. A primeira obra reelabora repertórios culturais e registros linguísticos em narrativa experimental que problematiza identidade; a segunda aproxima o leitor de experiências de precariedade e relações de poder por outra organização narrativa. Observe que ambas discutem questões brasileiras, mas não utilizam procedimentos idênticos. Na poesia de Oswald de Andrade, investigue como concisão e paródia podem reelaborar materiais históricos. Identifique o recurso formal efetivamente empregado no fragmento e explique sua função. Evite classificar toda ruptura gráfica como modernista ou tratar o movimento como conjunto uniforme de temas e técnicas."
       ],
       "warnings": [
         "Modernismo possui fases, autores e propostas diversas; não significa ausência de técnica ou regras."
@@ -1180,10 +1210,12 @@ export const portugueseCompletionEditorial: Record<string, Record<string, DeepCh
     },
     "Barroco": {
       "theory": [
-        "Barroco literário frequentemente explora contrastes, paradoxos, tensão entre valores e elaboração retórica. No contexto colonial brasileiro, poesia de Gregório de Matos e sermões de Antônio Vieira exemplificam diferentes usos da linguagem."
+        "Barroco literário frequentemente explora contrastes, paradoxos, tensão entre valores e elaboração retórica. No contexto colonial brasileiro, poesia de Gregório de Matos e sermões de Antônio Vieira exemplificam diferentes usos da linguagem.",
+        "A literatura barroca explora frequentemente tensões entre desejo, valores religiosos, transitoriedade e reflexão sobre a condição humana. A elaboração retórica pode construir contrastes, paradoxos e metáforas, ou organizar argumentos complexos destinados a persuadir. Cultismo e conceptismo são categorias didáticas associadas ao trabalho expressivo e ao encadeamento de ideias, mas podem coexistir em uma mesma composição. No contexto colonial brasileiro, poemas satíricos, líricos e religiosos e sermões desenvolvem finalidades distintas. O contexto ajuda a compreender escolhas temáticas sem determinar mecanicamente cada interpretação. A análise precisa explicar como determinado recurso organiza o conflito ou a argumentação, em vez de apenas enumerar figuras."
       ],
       "worked": [
-        "Antíteses entre matéria e espírito ou transitoriedade e eternidade podem organizar conflitos de sentido em textos barrocos."
+        "Antíteses entre matéria e espírito ou transitoriedade e eternidade podem organizar conflitos de sentido em textos barrocos.",
+        "Considere o exemplo original 'A chama que ilumina o instante consome o próprio tempo'. A associação entre luz, consumo e transitoriedade pode sugerir tensão característica de certas composições barrocas, mas não comprova classificação por si só. Em um poema atribuído a Gregório de Matos, investigue o conflito específico articulado por antíteses e paradoxos. Compare com o Sermão da Sexagésima, de Vieira, observando como a estrutura argumentativa orienta uma reflexão sobre a pregação. Identifique a função de analogias, contrastes e raciocínios em cada gênero. Explique por que a presença de metáfora não é critério suficiente de pertencimento histórico a uma escola."
       ],
       "warnings": [
         "Não classifique qualquer antítese como evidência suficiente de pertencimento ao Barroco."
@@ -1194,10 +1226,12 @@ export const portugueseCompletionEditorial: Record<string, Record<string, DeepCh
     },
     "Arcadismo": {
       "theory": [
-        "Arcadismo ou Neoclassicismo valoriza referências clássicas, equilíbrio composicional e convenções pastoris, frequentemente associadas a ideais de simplicidade. No Brasil setecentista, autores como Tomás Antônio Gonzaga e Cláudio Manuel da Costa são referências."
+        "Arcadismo ou Neoclassicismo valoriza referências clássicas, equilíbrio composicional e convenções pastoris, frequentemente associadas a ideais de simplicidade. No Brasil setecentista, autores como Tomás Antônio Gonzaga e Cláudio Manuel da Costa são referências.",
+        "A estética árcade dialoga com referências clássicas, equilíbrio composicional e convenções pastorais. Motivos como locus amoenus e fugere urbem podem apresentar ambientes agradáveis e afastamento da agitação urbana. Essa simplicidade frequentemente resulta de elaboração formal e idealização, não de descrição documental do trabalho rural. No Brasil colonial, referências europeias convivem com circunstâncias e paisagens locais, incluindo o contexto minerador do século XVIII. Alguns autores estiveram ligados à Inconfidência Mineira, mas biografia e composição poética não devem ser confundidas. Uma voz pastoril constitui construção literária e pode expressar afetos e valores sem representar literalmente a vida do escritor."
       ],
       "worked": [
-        "A voz pastoril pode idealizar vida campestre e contrastá-la com pressões urbanas, mesmo quando o autor vive em contexto social complexo."
+        "A voz pastoril pode idealizar vida campestre e contrastá-la com pressões urbanas, mesmo quando o autor vive em contexto social complexo.",
+        "Imagine uma voz poética que convida a pessoa amada a compartilhar tranquilidade em um campo idealizado, contrastado com a agitação urbana. Identifique os motivos pastorais e a oposição de espaços. Compare com uma narrativa rural que descreve exploração econômica: a presença da natureza não implica o mesmo projeto estético. Na leitura de Marília de Dirceu, observe como a voz pastoril organiza expectativas afetivas; em Cláudio Manuel da Costa, investigue a relação entre paisagem local e convenções clássicas. Explique por que o contexto da Inconfidência pode enriquecer a leitura sem transformar todo poema árcade em documento político. Fundamente a interpretação na composição."
       ],
       "warnings": [
         "A paisagem idealizada não deve ser tomada como descrição documental da vida dos autores."
@@ -1208,10 +1242,12 @@ export const portugueseCompletionEditorial: Record<string, Record<string, DeepCh
     },
     "Simbolismo": {
       "theory": [
-        "Simbolismo explora sugestão, musicalidade, imagens sensoriais, subjetividade e dimensões não reduzíveis à descrição objetiva. No Brasil, Cruz e Sousa e Alphonsus de Guimaraens são referências."
+        "Simbolismo explora sugestão, musicalidade, imagens sensoriais, subjetividade e dimensões não reduzíveis à descrição objetiva. No Brasil, Cruz e Sousa e Alphonsus de Guimaraens são referências.",
+        "O Simbolismo privilegia frequentemente sugestão, musicalidade, associações sensoriais e experiências subjetivas ou espirituais. A linguagem pode produzir atmosferas por imagens que não se reduzem a descrição objetiva. Sinestesia aproxima modalidades sensoriais, como som e cor, enquanto recorrências sonoras podem contribuir para ritmo e efeito expressivo. A presença de rima ou métrica não distingue isoladamente o movimento, pois outros projetos poéticos também as utilizam. No Brasil, Cruz e Sousa e Alphonsus de Guimaraens constituem referências importantes, com particularidades próprias. A interpretação deve considerar como a organização de imagens e sons cria relações de sentido, sem atribuir significados simbólicos universais a cada palavra."
       ],
       "worked": [
-        "Sinestesias, como «som dourado», aproximam modalidades sensoriais e podem produzir atmosfera sugestiva em contexto poético."
+        "Sinestesias, como «som dourado», aproximam modalidades sensoriais e podem produzir atmosfera sugestiva em contexto poético.",
+        "Leia os versos originais 'Um som azul atravessa a névoa / e a noite recolhe suas vozes'. Som azul associa audição e visão, produzindo sinestesia; recolhe suas vozes atribui comportamento figurado à noite. As imagens podem construir atmosfera de suspensão, dependendo do poema, mas não determinam interpretação única. Compare uma descrição objetiva de neblina com a imagem sugestiva. Em um poema de Cruz e Sousa ou Alphonsus de Guimaraens, identifique recorrências sonoras, associações e perspectiva lírica a partir do trecho disponível. Explique a diferença entre descrever um objeto com contornos precisos e sugerir estados de percepção, sem afirmar que todo texto musical seja simbolista."
       ],
       "warnings": [
         "Não interprete símbolo literário como código com significado único e fixo."
@@ -1222,10 +1258,12 @@ export const portugueseCompletionEditorial: Record<string, Record<string, DeepCh
     },
     "Intertextualidade": {
       "theory": [
-        "Intertextualidade estabelece relações entre textos por citação, alusão, paródia, reescrita e outras formas. A relação pode modificar sentidos do texto anterior ou produzir novas perspectivas."
+        "Intertextualidade estabelece relações entre textos por citação, alusão, paródia, reescrita e outras formas. A relação pode modificar sentidos do texto anterior ou produzir novas perspectivas.",
+        "A intertextualidade envolve relações entre textos que podem ocorrer por citação, alusão, paródia, adaptação ou reescrita. O texto posterior pode recuperar uma estrutura conhecida, alterar sua perspectiva, contestar valores ou produzir humor pela transformação do modelo. A identificação depende de marcas textuais e conhecimentos pertinentes; mera coincidência de tema não prova relação direta. Uma citação explícita apresenta indicação reconhecível da fonte, enquanto uma alusão pode exigir inferência. Na paródia, a transformação pode produzir distanciamento crítico ou efeito cômico, conforme o contexto. A leitura deve considerar simultaneamente o texto retomado e o novo funcionamento da passagem, sem reduzir a obra a imitação."
       ],
       "worked": [
-        "Uma narrativa que reconta um mito pela perspectiva de personagem secundária dialoga com a tradição anterior e pode questionar seus valores."
+        "Uma narrativa que reconta um mito pela perspectiva de personagem secundária dialoga com a tradição anterior e pode questionar seus valores.",
+        "Imagine uma narrativa que reconta um conto tradicional pela perspectiva de uma personagem secundária. Ao alterar quem narra, a nova versão pode tornar visíveis motivações e conflitos antes pouco desenvolvidos. Compare com uma reprodução fiel do enredo e com uma paródia que modifica expectativas de final. Identifique elementos reconhecíveis do modelo e mudanças específicas, como voz, espaço ou desfecho. Se houver apenas semelhança temática, trate a relação como hipótese até encontrar evidência adicional. Explique como a transformação produz novo sentido e por que reconhecer a referência não basta: é necessário analisar o que o novo texto faz com o material retomado."
       ],
       "warnings": [
         "Semelhança temática isolada não prova relação intertextual específica."
@@ -1236,10 +1274,12 @@ export const portugueseCompletionEditorial: Record<string, Record<string, DeepCh
     },
     "Análise de personagem": {
       "theory": [
-        "Analisar personagem envolve investigar ações, falas, desejos, relações, transformações e modo como é apresentada pelo narrador ou por outras vozes. Distinga descrição explícita de caracterização inferida."
+        "Analisar personagem envolve investigar ações, falas, desejos, relações, transformações e modo como é apresentada pelo narrador ou por outras vozes. Distinga descrição explícita de caracterização inferida.",
+        "A caracterização de personagens decorre de informações explícitas e inferências sustentadas por ações, falas, relações, descrições e escolhas narrativas. Uma figura pode apresentar contradições, mudar ao longo da história ou ser avaliada de maneiras distintas por outras personagens. A perspectiva de quem narra influencia o acesso à sua interioridade e a confiabilidade das informações. Não se deve deduzir traços permanentes a partir de um único gesto sem considerar o contexto. Personagens podem desempenhar funções na organização do conflito, mas essa função não esgota sua complexidade. A análise deve relacionar evidências, transformação e posição na narrativa, preservando incertezas quando o texto não esclarece motivações."
       ],
       "worked": [
-        "Uma personagem que promete ajudar e repetidamente abandona compromissos pode ser caracterizada pela contradição entre fala e ação, se o texto sustentar a leitura."
+        "Uma personagem que promete ajudar e repetidamente abandona compromissos pode ser caracterizada pela contradição entre fala e ação, se o texto sustentar a leitura.",
+        "Leia o fragmento fictício: 'Rui prometeu ajudar Clara. No dia combinado, não apareceu. Na semana seguinte, deixou sobre a mesa um envelope com os documentos de que ela precisava'. Há contraste entre promessa, ausência e ação posterior. É possível interpretar comportamento ambivalente, mas o texto não informa a causa da ausência nem permite afirmar intenção de prejudicar Clara. Compare a caracterização feita por uma personagem que o considera irresponsável com a sequência de ações narradas. Identifique informações explícitas, inferências plausíveis e lacunas. Explique como novas informações poderiam modificar a avaliação inicial e por que uma análise literária precisa distinguir comportamento observado de julgamento sobre a personagem."
       ],
       "warnings": [
         "Evite diagnóstico psicológico ou julgamento absoluto baseado em um detalhe isolado."
