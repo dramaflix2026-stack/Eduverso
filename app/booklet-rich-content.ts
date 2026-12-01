@@ -16345,6 +16345,51 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
       "check": [
         "Após duas meias-vidas, resta em média 25%."
       ]
+    },
+    "Notação de nuclídeos": {
+      "theory": [
+        "Na notação nuclear, o símbolo X identifica o elemento, Z indica a quantidade de prótons e A indica a soma de prótons e nêutrons. O número de nêutrons é N=A−Z. Para espécies monoatômicas, a carga em unidades elementares corresponde ao número de prótons menos o número de elétrons. Assim, cátions têm menos elétrons que o átomo neutro correspondente, e ânions têm mais elétrons. A transformação química usual altera a organização eletrônica, não os números nucleares. A representação deve distinguir o índice de massa, o número atômico e a carga, pois cada informação responde a uma pergunta diferente.",
+        "A massa atômica indicada em uma tabela periódica não precisa ser inteira, pois normalmente representa média ponderada de massas isotópicas. Em contraste, o número de massa de um nuclídeo é uma contagem inteira de núcleons. Essa distinção evita arredondar a massa média de um elemento para inventar o número de nêutrons de qualquer átomo individual."
+      ],
+      "worked": [
+        "Compare ⁵⁶₂₆Fe e ⁵⁴₂₆Fe. Ambos têm 26 prótons, mas o primeiro contém 30 nêutrons e o segundo 28. Para ⁵⁶₂₆Fe²⁺, o número eletrônico é 26−2=24; para Fe³⁺ do mesmo nuclídeo, é 23. Considere agora 17 prótons, 18 nêutrons e 18 elétrons: Z=17, A=35 e a carga é −1, representada por ³⁵₁₇Cl⁻. Monte uma tabela com as populações das partículas e confira a carga algébrica de cada espécie. A retirada de um elétron não modifica A, pois essa contagem não inclui elétrons."
+      ],
+      "warnings": [
+        "Não inclua elétrons na soma A=Z+N."
+      ],
+      "check": [
+        "Quantos elétrons possui ²⁴₁₂Mg²⁺? Resposta: 12−2=10 elétrons."
+      ]
+    },
+    "Isóbaros e isótonos": {
+      "theory": [
+        "Isóbaros são nuclídeos de elementos distintos com mesmo número de massa A; isótonos possuem igual número de nêutrons N. Isótopos, por sua vez, possuem mesmo número atômico Z e diferentes números de massa. Em todos esses casos, a classificação depende do núcleo, e não da carga elétrica da espécie. Para resolver uma comparação, registre os valores de A e Z, calcule N=A−Z e verifique qual coluna permanece constante. A igualdade do número de massa não significa igualdade exata de massa física, devido às diferentes composições nucleares e energias de ligação.",
+        "Um par de nuclídeos diferentes não pode simultaneamente ter A e N iguais sem também ter Z igual, pois Z=A−N. Essa relação é útil para verificar alternativas contraditórias. Já a igualdade de elétrons pode coexistir com diferentes classificações nucleares, porque a quantidade eletrônica varia com o estado de ionização."
+      ],
+      "worked": [
+        "Compare ⁴⁰₁₈Ar e ⁴⁰₂₀Ca: ambos têm A=40, porém Z distintos. São isóbaros e possuem respectivamente 22 e 20 nêutrons. Compare ³⁹₁₉K e ⁴⁰₂₀Ca: ambos têm 20 nêutrons, sendo isótonos. Já ³⁵₁₇Cl e ³⁷₁₇Cl possuem igual Z e números de nêutrons 18 e 20, sendo isótopos. A espécie Ca²⁺ de número de massa 40 continua com 20 prótons e 20 nêutrons, embora possua 18 elétrons. Organize os quatro exemplos em uma tabela e explique por que a carga não altera as três classificações nucleares."
+      ],
+      "warnings": [
+        "Não confunda número de massa e número de nêutrons."
+      ],
+      "check": [
+        "Qual par possui o mesmo número de nêutrons? Resposta: 14−6=8 e 15−7=8."
+      ]
+    },
+    "Espécies isoeletrônicas": {
+      "theory": [
+        "Espécies isoeletrônicas têm o mesmo número total de elétrons. Para íons monoatômicos comuns de uma mesma série eletrônica, a configuração fundamental pode ser compartilhada apesar de diferentes cargas nucleares. O número eletrônico é calculado por Z menos a carga algébrica da espécie, expressa em unidades elementares. Em comparações entre íons com mesma configuração, maior número de prótons tende a contrair a distribuição eletrônica, pois aumenta a atração nuclear. Isso não torna iguais as propriedades químicas: elementos, cargas e ambientes de interação continuam diferentes. O conceito eletrônico é independente da classificação de isótopos, isóbaros e isótonos.",
+        "Para procurar outras espécies da série, fixe o número eletrônico e resolva a relação Z−q=10. Para alumínio, Z=13, logo q=+3. Isso permite identificar Al³⁺ como membro da série sem precisar memorizar uma lista de íons. O cálculo não prova, sozinho, estabilidade química de qualquer carga formal imaginada."
+      ],
+      "worked": [
+        "Considere O²⁻, F⁻, Ne, Na⁺ e Mg²⁺. Os números atômicos respectivos são 8, 9, 10, 11 e 12, de modo que todas as espécies têm dez elétrons. A configuração fundamental escolar é 1s² 2s² 2p⁶. Entre os íons da série, O²⁻ tende a ser maior que Mg²⁺ porque a atração nuclear sobre a mesma população eletrônica é menor. Já o sódio neutro tem onze elétrons e não integra essa série. O raio do neônio neutro pode ser obtido por uma convenção distinta dos raios iônicos, exigindo cuidado ao comparar números tabelados. Verifique os sinais das cargas antes de calcular a população eletrônica."
+      ],
+      "warnings": [
+        "Não confunda igualdade de elétrons com identidade de elemento."
+      ],
+      "check": [
+        "Qual espécie possui dez elétrons? Resposta: 13−3=10 elétrons."
+      ]
     }
   },
   "Tabela periódica": {
@@ -16613,6 +16658,21 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
       "check": [
         "Elementos do mesmo grupo frequentemente apresentam química semelhante."
       ]
+    },
+    "Blindagem eletrônica": {
+      "theory": [
+        "Elétrons internos reduzem parcialmente a atração nuclear percebida pelos elétrons mais externos, efeito denominado blindagem eletrônica. A carga nuclear efetiva é uma representação aproximada dessa atração, frequentemente escrita Zef=Z−S, sendo S um parâmetro de blindagem dependente do orbital e do modelo. Ao longo de um período, a carga nuclear aumenta, e o acréscimo de elétrons na mesma camada geralmente não compensa toda essa elevação. Por isso, o raio tende a diminuir e a energia de ionização tende a aumentar. Descendo um grupo, novas camadas e maior distância contribuem para modificar essas propriedades.",
+        "Orbitais de um mesmo nível podem apresentar diferentes graus de penetração em regiões internas. Por isso, tendências periódicas gerais admitem exceções quando se comparam subníveis ou configurações específicas. A análise combina número de camadas, ocupação eletrônica e atração efetiva, não uma regra mecânica baseada somente no número de prótons."
+      ],
+      "worked": [
+        "Compare sódio, [Ne]3s¹, e magnésio, [Ne]3s². Os dois possuem dez elétrons internos nessa representação, mas o magnésio tem um próton adicional. A atração efetiva sobre a camada externa tende a ser maior no magnésio. Em um modelo exclusivamente ilustrativo, Z=12 e S=10,5 fornecem Zef=1,5, enquanto Z=11 e S=10,2 fornecem Zef=0,8. Esses valores são hipóteses de cálculo e não medições. Compare agora sódio com potássio: a camada externa do segundo é n=4, e tanto a distância ao núcleo quanto a blindagem mudam. A simples ordem crescente de Z não basta para prever todos os raios."
+      ],
+      "warnings": [
+        "Não trate S como número universal exato de elétrons internos."
+      ],
+      "check": [
+        "Qual fenômeno reduz parcialmente a atração nuclear sobre elétrons externos? Resposta: A blindagem decorre da distribuição dos demais elétrons."
+      ]
     }
   },
   "Reações": {
@@ -16867,6 +16927,36 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
       "check": [
         "Catalisadores podem acelerar a aproximação ao equilíbrio."
       ]
+    },
+    "Equações iônicas líquidas": {
+      "theory": [
+        "Equações iônicas representam espécies dissolvidas quando sua dissociação é apropriada. Em equações completas, eletrólitos fortes solúveis aparecem na forma de íons; precipitados, líquidos puros e eletrólitos fracos permanecem em representação adequada à espécie. Íons espectadores aparecem inalterados nos dois membros e podem ser cancelados para obter a equação iônica líquida. A equação resultante deve conservar a quantidade de átomos de cada elemento e a carga total. Não se cancelam espécies diferentes apenas por conterem o mesmo elemento. Os símbolos de estado físico ajudam a identificar se uma substância está dissolvida, precipitada ou em outra condição.",
+        "Uma equação iônica líquida pode representar reações moleculares distintas que compartilham o mesmo processo químico efetivo. Trocar um íon espectador por outro compatível não muda necessariamente a transformação líquida. Entretanto, a solubilidade e as possíveis reações concorrentes devem ser consideradas antes de afirmar que determinada mistura produzirá um precipitado."
+      ],
+      "worked": [
+        "Analise a equação molecular AgNO₃(aq)+NaCl(aq)→AgCl(s)+NaNO₃(aq). A representação iônica completa é Ag⁺+NO₃⁻+Na⁺+Cl⁻→AgCl(s)+Na⁺+NO₃⁻. Cancelando os espectadores Na⁺ e NO₃⁻, obtém-se Ag⁺(aq)+Cl⁻(aq)→AgCl(s). A soma das cargas iniciais é zero, assim como a carga do produto. Em neutralização ideal de ácido forte e base forte, H⁺+OH⁻→H₂O representa a forma simplificada; usando hidrônio, H₃O⁺+OH⁻→2H₂O. Confira a contagem de hidrogênios e oxigênios nas duas expressões. O exemplo descreve a representação das transformações, não um procedimento de laboratório."
+      ],
+      "warnings": [
+        "Não dissocie o precipitado sólido em íons livres na equação final."
+      ],
+      "check": [
+        "Qual íon de NaCl é espectador na formação de AgCl a partir de AgNO₃? Resposta: Na⁺ permanece inalterado em solução."
+      ]
+    },
+    "Coeficientes e índices": {
+      "theory": [
+        "Os índices de uma fórmula química indicam a proporção de átomos ou grupos na espécie representada. Alterá-los modifica sua composição. Os coeficientes estequiométricos multiplicam a fórmula inteira e permitem ajustar quantidades relativas de reagentes e produtos sem modificar suas identidades químicas. Balancear uma equação significa conservar o número de átomos de cada elemento e, em equações iônicas, também a carga. Os coeficientes podem ser fracionários durante a resolução e depois transformados na menor razão inteira apropriada. Grupos entre parênteses exigem multiplicação de cada elemento interno pelo índice externo. A ausência de índice ou coeficiente significa valor um.",
+        "A razão molar não é uma razão direta entre massas em gramas. Para convertê-la em massas, multiplique a quantidade de matéria de cada substância por sua massa molar. Na equação balanceada, multiplicar todos os coeficientes por uma mesma constante preserva a proporção e a conservação, embora a representação inteira mínima seja normalmente preferida."
+      ],
+      "worked": [
+        "Na equação Al+O₂→Al₂O₃, o produto contém dois átomos de alumínio e três de oxigênio por unidade. O mínimo múltiplo comum de dois e três é seis; escolha 3O₂ e 2Al₂O₃. Há agora quatro átomos de alumínio à direita, exigindo 4Al à esquerda. A equação equilibrada é 4Al+3O₂→2Al₂O₃. A proporção molar é 4:3:2. Alterar o produto para Al₂O₂ não seria balancear a reação proposta. Em outra contagem, 2Ca(OH)₂ representa dois Ca, quatro O e quatro H. Faça uma tabela de átomos nos dois membros para confirmar a conservação."
+      ],
+      "warnings": [
+        "Não altere os índices das fórmulas durante o balanceamento."
+      ],
+      "check": [
+        "Quantos átomos de oxigênio são representados por 3Al₂O₃? Resposta: 3×3=9 átomos de oxigênio."
+      ]
     }
   },
   "Ligações": {
@@ -17106,6 +17196,51 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
       ],
       "check": [
         "Grafite e diamante são formas alotrópicas do carbono."
+      ]
+    },
+    "Energia de ligação e estabilidade": {
+      "theory": [
+        "Romper uma ligação química requer energia quando se comparam os estados correspondentes, enquanto formar essa ligação libera energia. Energias médias de ligação são estimativas que dependem do ambiente molecular e costumam referir-se a espécies gasosas. Para estimar a entalpia de uma reação, some as energias das ligações rompidas e subtraia a soma das energias das ligações formadas. A estabilidade depende da comparação entre estados, e não de uma ligação considerada isoladamente. A espontaneidade também envolve entropia e temperatura. Não confunda variação de entalpia com energia de ativação: uma reação exotérmica pode apresentar barreira energética significativa.",
+        "Valores médios são úteis em estimativas, mas não substituem entalpias de formação quando estados físicos, solvatação e interações adicionais são relevantes. A diferença entre uma estimativa e uma medição pode resultar justamente desses efeitos. Antes de comparar resultados, confira as condições e a unidade por mol adotada na tabela."
+      ],
+      "worked": [
+        "Considere o esquema abstrato A₂+B₂→2AB. As energias hipotéticas de ligação são D(A−A)=200, D(B−B)=160 e D(A−B)=230 kJ/mol. A ruptura exige 360 kJ por mol de reação escrita. A formação das duas ligações A−B libera 460 kJ, resultando em ΔH≈−100 kJ/mol. Se D(A−B) fosse 150 kJ/mol, a formação liberaria 300 kJ e o saldo seria +60 kJ/mol. Os números são didáticos, não dados de substâncias reais. Identifique as ligações rompidas e formadas e interprete os sinais. Observe que o coeficiente 2 do produto precisa multiplicar a energia da ligação correspondente."
+      ],
+      "warnings": [
+        "Não atribua liberação de energia à ruptura isolada de ligação."
+      ],
+      "check": [
+        "Romper ligações exige 500 kJ e formar libera 650 kJ. Qual o saldo? Resposta: 500−650=−150 kJ."
+      ]
+    },
+    "Ligação covalente coordenada": {
+      "theory": [
+        "Uma ligação covalente coordenada, também chamada dativa em materiais escolares, é descrita pela formação de um par compartilhado inicialmente fornecido por uma única espécie doadora. O receptor possui orbital apropriado para receber densidade eletrônica. Na linguagem de Lewis, o doador é uma base e o receptor é um ácido. Depois de formada a ligação, sua origem formal não exige que ela permaneça fisicamente distinguível de outras ligações equivalentes. As cargas formais devem ser calculadas na estrutura completa e não representam necessariamente cargas reais localizadas. Estruturas de Lewis são modelos úteis de contagem eletrônica.",
+        "Na contagem de carga formal, cada ligação covalente atribui metade de seus elétrons a cada átomo. Essa convenção difere da atribuição feita em números de oxidação. Uma ligação coordenada é covalente porque o par passa a ser compartilhado; não se trata de uma transferência integral permanente de dois elétrons."
+      ],
+      "worked": [
+        "Considere NH₃ e H⁺. A amônia possui três ligações N−H e um par não ligante no nitrogênio. O próton aceita densidade desse par, formando NH₄⁺. Na estrutura final, o nitrogênio possui quatro ligações simples e nenhum par isolado; a carga formal é 5−0−4=+1. As quatro ligações N−H são equivalentes na geometria ideal do amônio. Em outro exemplo conceitual, NH₃ pode doar um par eletrônico a BF₃, cuja representação simples apresenta deficiência eletrônica no boro. Identifique doador e receptor, confira a carga total e explique por que a definição de Lewis é mais ampla que a transferência de prótons."
+      ],
+      "warnings": [
+        "Não confunda origem formal do par com uma ligação necessariamente distinta após a formação."
+      ],
+      "check": [
+        "Em NH₃+H⁺→NH₄⁺, qual espécie doa o par eletrônico? Resposta: A amônia dispõe de um par não ligante no nitrogênio."
+      ]
+    },
+    "Retículos cristalinos": {
+      "theory": [
+        "Sólidos cristalinos apresentam organização espacial periódica de unidades estruturais. Em cristais iônicos, íons positivos e negativos organizam-se de modo que interações eletrostáticas contribuam para a estabilidade. Cristais metálicos apresentam centros atômicos e elétrons deslocalizados; cristais moleculares são sustentados por interações intermoleculares; redes covalentes possuem ligações estendidas. Uma célula unitária é um volume que, repetido por translações, representa a periodicidade da estrutura. Propriedades macroscópicas dependem tanto das interações quanto da geometria, dos defeitos e das condições. A fórmula de um sólido iônico expressa proporções entre espécies, não moléculas isoladas obrigatórias.",
+        "A contagem de partículas equivalentes por célula não é o número de vizinhos de uma partícula, que corresponde ao número de coordenação. A estrutura também não precisa ser cúbica. As células apresentadas são exemplos geométricos, não uma classificação completa dos materiais. Em aplicações de densidade, combine a massa contida na célula com seu volume."
+      ],
+      "worked": [
+        "Uma célula cúbica simples ideal possui oito partículas nos vértices, cada uma compartilhada por oito células. A contribuição total é 8×1/8=1 partícula. Na célula cúbica de corpo centrado, soma-se uma partícula interna, totalizando duas. Na célula cúbica de faces centradas, as seis faces contribuem com 1/2 cada: 1+6/2=4 partículas. Em um cristal com tipos diferentes de íons, a contagem deve ser feita separadamente para cada tipo. Compare os três modelos por desenho e explique por que uma partícula de uma face não pode ser contada integralmente em ambas as células adjacentes."
+      ],
+      "warnings": [
+        "Não confunda posições desenhadas com partículas equivalentes por célula."
+      ],
+      "check": [
+        "Quantas partículas equivalentes existem em uma célula cúbica de faces centradas? Resposta: 8×1/8+6×1/2=4."
       ]
     }
   }
