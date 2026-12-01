@@ -5544,5 +5544,581 @@ export const portugueseCompletionEditorial: Record<string, Record<string, DeepCh
         "Adapte 'A gente terminou o teste e deu tudo certo' a um relatório. Resposta possível: A equipe concluiu o teste, que apresentou resultados satisfatórios."
       ]
     }
+  },
+  "Argumentação e repertório": {
+    "Tese e recorte temático": {
+      "theory": [
+        "O tema delimita o assunto discutido, enquanto a tese expressa a posição central defendida pelo autor. O recorte seleciona os aspectos pertinentes à proposta de escrita.",
+        "Uma tese produtiva apresenta uma afirmação discutível e suficientemente específica para orientar o desenvolvimento. A simples reprodução do tema não constitui posicionamento.",
+        "Antes de escrever, identifique os limites da proposta, formule a posição e selecione argumentos diretamente relacionados. Em uma redação do ENEM, preserve todos os elementos do tema para evitar tangenciamento.",
+        "Uma tese delimita a posição que será sustentada e estabelece critérios para selecionar informações. Em uma proposta sobre desafios para ampliar o acesso à leitura, discutir apenas a importância genérica da educação pode deslocar o foco. Identifique os termos centrais do enunciado, o problema específico, os grupos envolvidos e as condições relevantes. Uma tese pode defender uma medida ou explicar fatores de um problema, desde que apresente direção argumentativa. Recortar não significa eliminar exigências do tema, mas escolher aspectos que permitam aprofundamento. O desenvolvimento deve retornar à tese e demonstrar como cada argumento contribui para sustentá-la."
+      ],
+      "worked": [
+        "Tema: inclusão digital. Tese: ampliar a conectividade escolar exige infraestrutura e formação docente.",
+        "Tema: desperdício alimentar. Recorte: perdas no comércio varejista; tese: planejamento de estoque pode reduzir essas perdas.",
+        "Tema hipotético: obstáculos ao acesso de estudantes a materiais digitais. Tese genérica: 'A tecnologia é importante'. Tese mais delimitada: 'O acesso a materiais digitais depende de conectividade e de condições adequadas de uso'. O primeiro parágrafo de desenvolvimento pode abordar infraestrutura; o segundo, formação e acessibilidade, conforme as evidências disponíveis. Evite desviar o texto para uma discussão exclusiva sobre redes sociais. Escreva uma tese alternativa que preserve o foco educacional e indique dois fatores distintos. Verifique se cada argumento responde ao problema e se a conclusão não promete resultados que o desenvolvimento não sustentou."
+      ],
+      "warnings": [
+        "Não substitua o recorte solicitado por uma discussão genérica."
+      ],
+      "check": [
+        "Formule uma tese sobre acesso à leitura. Resposta possível: ampliar bibliotecas públicas e horários de atendimento pode reduzir barreiras de acesso."
+      ]
+    },
+    "Argumentos e justificativas": {
+      "theory": [
+        "Argumentos são razões apresentadas para sustentar uma tese. Uma justificativa explicita por que determinada razão é pertinente à conclusão.",
+        "A construção argumentativa articula afirmação, evidência e explicação. Uma evidência isolada não demonstra necessariamente a posição defendida, pois é preciso explicitar a relação inferencial.",
+        "Organize argumentos complementares, evitando repetir a mesma ideia com palavras diferentes. Considere condições e limites para que a conclusão não ultrapasse o alcance das premissas.",
+        "Um argumento relaciona premissas a uma conclusão por meio de uma justificativa explícita. A razão indica por que uma tese merece consideração; a evidência sustenta a razão; a explicação mostra a conexão entre esses elementos. Uma afirmação repetida com palavras diferentes não constitui novo argumento. Em questões sociais, a sustentação pode combinar mecanismos plausíveis, observações verificáveis e análise de condições. A força do argumento depende da pertinência da evidência e da proporcionalidade da conclusão. É útil considerar alternativas explicativas antes de afirmar que um fator é determinante, e reconhecer limites quando a informação disponível não permite generalizar."
+      ],
+      "worked": [
+        "Tese: ampliar bibliotecas. Razão: reduzir barreiras econômicas à leitura; justificativa: o empréstimo gratuito dispensa a compra individual.",
+        "Defender ciclovias exige explicar como sua integração à rede de transporte pode favorecer deslocamentos seguros.",
+        "Defenda, em situação hipotética, a ampliação do empréstimo de livros. A razão é reduzir a necessidade de compra individual; a justificativa explica que o empréstimo permite acesso temporário a quem não possui a obra. Para avaliar a proposta, seriam pertinentes dados de demanda, disponibilidade e custo. Não conclua automaticamente que o desempenho escolar aumentará, pois outros fatores intervêm. Desenvolva um segundo argumento diferente, como flexibilidade de consulta fora da escola, explicitando o mecanismo. Depois identifique tese, razões, evidências disponíveis ou necessárias e conclusão. Elimine frases que apenas reiteram a importância da leitura sem acrescentar sustentação."
+      ],
+      "warnings": [
+        "Não use a própria tese como sua única justificativa."
+      ],
+      "check": [
+        "Justifique a ampliação de horários de bibliotecas. Resposta: horários alternativos podem atender estudantes e trabalhadores indisponíveis durante o expediente."
+      ]
+    },
+    "Dados e evidências": {
+      "theory": [
+        "Dados quantitativos e qualitativos podem fundamentar argumentos quando possuem origem identificável e relação clara com a tese.",
+        "Avalie a fonte, o período, a população estudada e o método de coleta. Percentuais precisam de denominadores e comparações devem utilizar medidas compatíveis.",
+        "A interpretação deve respeitar os limites dos dados. Uma associação estatística não estabelece automaticamente causalidade, e uma amostra restrita não representa necessariamente toda a população.",
+        "Dados precisam ser interpretados de acordo com aquilo que efetivamente medem. Uma porcentagem informa proporção em relação a uma base; uma diferença absoluta informa quantidade; uma variação relativa compara valores com determinada referência inicial. Comparar grupos exige verificar períodos, critérios e denominadores compatíveis. Dados qualitativos também podem oferecer evidências, por exemplo, relatos contextualizados sobre dificuldades, mas não representam automaticamente toda uma população. A fonte deve ser identificável e a interpretação deve respeitar o método de obtenção. Em redações, um número inventado não se torna confiável por ser preciso; quando não houver dados verificados, prefira uma explicação conceitual honesta."
+      ],
+      "worked": [
+        "Em uma turma hipotética de 40 alunos, 10 faltaram: a proporção de ausentes é 25%.",
+        "Uma pesquisa restrita a uma escola pode ilustrar um problema local, mas não demonstrar sua frequência nacional.",
+        "Considere duas turmas hipotéticas: na primeira, 10 de 40 estudantes faltaram; na segunda, 8 de 20 faltaram. As proporções são 25% e 40%, respectivamente. A primeira possui maior número absoluto de ausentes, mas a segunda possui maior proporção. Não conclua que a segunda turma recebe ensino pior, pois os dados não informam causas. Para investigar a diferença, seria necessário examinar datas, condições de transporte e outras variáveis pertinentes. Redija uma frase que compare corretamente os percentuais e outra que indique o limite da conclusão. Identifique a população observada e não extrapole os valores fictícios para outras escolas."
+      ],
+      "warnings": [
+        "Não invente estatísticas, pesquisas ou instituições."
+      ],
+      "check": [
+        "Em uma amostra de 200 pessoas, 50 responderam sim. Resposta: 25% da amostra, sem generalização automática."
+      ]
+    },
+    "Repertório sociocultural produtivo": {
+      "theory": [
+        "O repertório sociocultural reúne conhecimentos históricos, científicos, artísticos, filosóficos e sociais mobilizados na argumentação.",
+        "No ENEM, a produtividade do repertório depende de sua articulação com o tema e com a linha argumentativa. Mencionar uma obra ou conceito sem explicar sua relação com a tese pouco contribui para o raciocínio.",
+        "Selecione referências pertinentes e verificáveis, contextualize seu significado e explicite a conexão com o problema. Uma paráfrase correta pode ser mais útil do que uma citação literal decorada.",
+        "O repertório deve desempenhar função no raciocínio, como contextualizar historicamente um problema, explicar um conceito ou oferecer contraste relevante. Uma referência conhecida não é produtiva apenas por aparecer na introdução. É necessário indicar o que ela significa e como contribui para interpretar o tema. Obras literárias podem ilustrar conflitos sociais, mas não devem ser tratadas automaticamente como dados empíricos atuais. Referências legais estabelecem normas e direitos, sem demonstrar por si mesmas que estejam plenamente realizados. Evite citações decoradas cuja autoria ou redação não possa ser confirmada; uma paráfrase fiel e contextualizada pode sustentar melhor o argumento."
+      ],
+      "worked": [
+        "A Constituição brasileira reconhece a educação como direito social; essa referência pode fundamentar uma discussão sobre barreiras educacionais.",
+        "O conceito de exclusão digital pode explicar por que a falta de conectividade restringe determinadas oportunidades de estudo.",
+        "Em uma redação hipotética sobre acesso à educação, a referência ao reconhecimento constitucional da educação como direito social pode estabelecer contraste entre o princípio e barreiras efetivamente discutidas. Desenvolva a relação: a garantia normativa orienta a análise de condições que dificultam o exercício do direito, mas não informa a frequência dessas barreiras. Compare com uma simples menção a um escritor famoso sem vínculo explicado. Escolha um conceito pertinente, como exclusão digital, defina-o no contexto e mostre como se relaciona à dificuldade de acessar materiais. Revise a referência para verificar pertinência, fidelidade e contribuição à tese."
+      ],
+      "warnings": [
+        "Não atribua frases inventadas a autores nem utilize referências desconectadas do tema."
+      ],
+      "check": [
+        "Relacione o direito à educação à inclusão digital escolar. Resposta: a conectividade pode favorecer o acesso a recursos educacionais quando integrada a políticas de ensino."
+      ]
+    },
+    "Argumento de causa e consequência": {
+      "theory": [
+        "A argumentação causal procura explicar como determinadas condições contribuem para um fenômeno e quais efeitos podem decorrer dele.",
+        "Um mecanismo causal descreve as etapas que conectam causa e consequência. Fenômenos sociais geralmente possuem múltiplos fatores, de modo que explicações monocausais exigem cautela.",
+        "Diferencie condições necessárias, suficientes e fatores contribuintes. Utilize evidências pertinentes e linguagem proporcional ao grau de certeza disponível.",
+        "Uma explicação causal consistente descreve o mecanismo pelo qual uma condição pode contribuir para um resultado. É preciso distinguir fator de risco, causa suficiente, causa necessária e circunstância associada. A existência de uma associação ou sequência temporal não comprova causalidade isoladamente. Problemas sociais geralmente resultam de fatores combinados, cujos efeitos variam conforme contexto e recursos disponíveis. Uma formulação proporcional pode usar contribui para, pode dificultar ou tende a favorecer, quando a evidência não sustenta afirmação absoluta. O argumento deve indicar o resultado analisado e os passos intermediários, evitando saltos entre premissa e conclusão."
+      ],
+      "worked": [
+        "A falta de transporte pode dificultar a frequência escolar ao aumentar o tempo e o custo do deslocamento.",
+        "O descarte inadequado de resíduos pode obstruir sistemas de drenagem e agravar alagamentos, entre outros fatores.",
+        "Considere a dificuldade de frequentar atividades escolares em determinado contexto. A ausência de transporte acessível pode aumentar tempo e custo de deslocamento; esse aumento pode dificultar a presença regular. O mecanismo é plausível, mas a frequência também pode depender de trabalho, saúde e organização escolar. Reescreva 'A falta de transporte é a única causa das faltas' como 'A dificuldade de transporte pode contribuir para as faltas ao limitar o deslocamento'. Indique quais dados ajudariam a verificar a relação. Compare com uma situação em que transporte está disponível, mas o horário é incompatível. Explique por que uma proposta deve enfrentar fatores identificados, não apenas supostos."
+      ],
+      "warnings": [
+        "Não confunda coincidência temporal com demonstração causal."
+      ],
+      "check": [
+        "Explique como a falta de internet pode dificultar estudos remotos. Resposta: limita o acesso a materiais e interações disponíveis exclusivamente online."
+      ]
+    },
+    "Exemplificação e analogia": {
+      "theory": [
+        "A exemplificação apresenta casos concretos que esclarecem uma afirmação geral. Sua força depende da pertinência e da representatividade dos casos escolhidos.",
+        "A analogia estabelece uma comparação entre situações que compartilham propriedades relevantes. Pode facilitar a compreensão ou sustentar uma inferência limitada.",
+        "Exemplos isolados não demonstram automaticamente regras universais. Analogias precisam respeitar diferenças relevantes entre os elementos comparados.",
+        "Exemplos concretizam conceitos e mostram como uma proposta poderia funcionar em circunstâncias específicas. Um caso hipotético deve ser identificado como tal, e um caso real exige informação verificável. A força de um exemplo depende de sua relação com a afirmação, não de seu apelo emocional. Analogias comparam estruturas ou relações semelhantes, mas não autorizam transferir todas as propriedades de uma situação para outra. Uma boa analogia explicita o aspecto comparado e reconhece diferenças relevantes. A exemplificação pode esclarecer uma possibilidade, enquanto uma conclusão sobre frequência ou eficácia normalmente exige evidências mais amplas."
+      ],
+      "worked": [
+        "Uma biblioteca itinerante exemplifica uma estratégia de ampliação do acesso à leitura.",
+        "Comparar a revisão espaçada à manutenção periódica ajuda a ilustrar a importância da regularidade, sem equiparar os mecanismos.",
+        "Imagine uma biblioteca itinerante que leva livros a comunidades sem acervo próximo. O caso ilustra uma estratégia possível de redução de barreiras espaciais; não demonstra que qualquer programa semelhante produzirá os mesmos efeitos. Compare a organização de estudos à manutenção periódica: ambas envolvem regularidade, mas os processos de aprendizagem e funcionamento mecânico não são equivalentes. Escreva uma analogia para explicar a necessidade de revisar informações e indique seu limite. Depois transforme um exemplo isolado em ilustração claramente delimitada, evitando expressões como prova que todos. Identifique quais evidências adicionais seriam necessárias para avaliar a eficácia de uma medida."
+      ],
+      "warnings": [
+        "Não transforme um caso particular em prova universal."
+      ],
+      "check": [
+        "Apresente um exemplo de inclusão digital. Resposta possível: oferta de computadores e conexão gratuita em bibliotecas comunitárias."
+      ]
+    },
+    "Contra-argumentação": {
+      "theory": [
+        "A contra-argumentação considera uma objeção à tese e apresenta uma resposta fundamentada. Ela demonstra que a posição defendida foi examinada diante de alternativas.",
+        "Uma resposta consistente representa a objeção de maneira fiel, reconhece aspectos válidos e explica por que eles não invalidam necessariamente a tese.",
+        "Concessões podem delimitar o alcance da proposta. Refutar não exige negar todos os argumentos contrários, mas demonstrar seus limites ou oferecer soluções compatíveis.",
+        "A contra-argumentação fortalece a análise quando enfrenta uma objeção real e relevante à tese. Primeiro formule a posição alternativa de modo fiel, sem atribuir motivações não demonstradas. Depois identifique aspectos válidos, limites e condições que podem alterar a conclusão. Uma concessão reconhece determinada dificuldade, mas permite manter uma tese delimitada. A resposta pode propor adaptação, comparar alternativas ou mostrar que a objeção não se aplica a todas as situações. Não é necessário apresentar falsa equivalência entre posições sustentadas por evidências de qualidade diferente. O objetivo é demonstrar que a tese resiste à análise ou precisa ser ajustada."
+      ],
+      "worked": [
+        "Objeção: ampliar bibliotecas aumenta custos. Resposta: implantação gradual pode distribuir despesas e permitir avaliação dos resultados.",
+        "Embora recursos digitais sejam úteis, a falta de conectividade justifica preservar alternativas impressas.",
+        "Tese hipotética: ampliar o horário de uma biblioteca pode facilitar o acesso de estudantes que trabalham. Objeção: a ampliação exige recursos e pessoal. Resposta: a dificuldade é relevante; uma implantação piloto em dias de maior demanda permitiria avaliar utilização e custos antes de uma expansão. Essa resposta não garante viabilidade, mas enfrenta a objeção por meio de uma medida avaliável. Compare com 'Quem discorda não valoriza a educação', ataque que evita o argumento. Formule uma segunda objeção sobre segurança ou disponibilidade de acervo, sem inventar fatos locais. Desenvolva uma resposta que reconheça limites e preserve a proporcionalidade da proposta."
+      ],
+      "warnings": [
+        "Não distorça a posição contrária para facilitar sua refutação."
+      ],
+      "check": [
+        "Responda à objeção de que oficinas escolares exigem tempo adicional. Resposta possível: integrá-las ao planejamento curricular pode reduzir conflitos de horário."
+      ]
+    },
+    "Falácias argumentativas": {
+      "theory": [
+        "Falácias são padrões de raciocínio defeituosos que podem produzir conclusões aparentemente convincentes sem sustentação adequada.",
+        "O ataque pessoal desvia a discussão para características do interlocutor; a falsa dicotomia restringe artificialmente as alternativas; a generalização precipitada extrapola evidências insuficientes.",
+        "A avaliação deve examinar premissas, conclusão e conexão lógica. Identificar uma falácia em determinado argumento não demonstra automaticamente que sua conclusão seja falsa.",
+        "Uma falácia compromete a relação entre premissas e conclusão, ainda que a formulação seja persuasiva. Generalização precipitada extrapola evidências restritas; falsa dicotomia apresenta alternativas como exaustivas sem justificativa; ataque pessoal desloca o debate da ideia para características do interlocutor. Também podem ocorrer falsa causalidade e raciocínio circular. A identificação exige analisar o argumento concreto, pois mencionar uma característica de fonte pode ser pertinente quando se avalia sua credibilidade. Nem toda simplificação constitui falácia, e demonstrar um defeito argumentativo não prova automaticamente a falsidade da conclusão. Uma revisão deve corrigir o vínculo lógico ou reconhecer insuficiência de informação."
+      ],
+      "worked": [
+        "Um aluno faltou; portanto, todos os estudantes são irresponsáveis: generalização precipitada.",
+        "Ou aceitamos esta proposta integralmente ou abandonamos qualquer melhoria: falsa dicotomia.",
+        "Analise 'Uma ferramenta digital falhou durante a aula; portanto, toda tecnologia prejudica a aprendizagem'. A conclusão generaliza um caso isolado. Uma versão proporcional seria 'A falha mostra a necessidade de prever alternativas nesta atividade'. Em 'Ou usamos somente material impresso, ou abandonamos o ensino', a dicotomia ignora combinações possíveis. Em 'A proposta está errada porque seu autor é antipático', a crítica não examina o conteúdo. Identifique premissas, conclusão e defeito de ligação de cada argumento. Reescreva um deles oferecendo razões pertinentes e explique por que a conclusão original ainda poderia ser examinada com outras evidências."
+      ],
+      "warnings": [
+        "Não use nomes de falácias como substitutos da explicação do erro lógico."
+      ],
+      "check": [
+        "Classifique 'A proposta é falsa porque seu autor é antipático'. Resposta: ataque pessoal, pois a característica do autor não refuta a proposta."
+      ]
+    },
+    "Proposta de intervenção": {
+      "theory": [
+        "Na redação do ENEM, a proposta de intervenção deve relacionar-se ao problema discutido, respeitar os direitos humanos e apresentar uma ação coerente com a argumentação.",
+        "Uma proposta desenvolvida explicita ação, agente, meio ou modo, efeito ou finalidade e detalhamento. Esses elementos precisam formar uma medida compreensível e articulada.",
+        "A escolha do agente deve considerar suas atribuições e a viabilidade da medida. Evite soluções genéricas que não enfrentem os fatores analisados no desenvolvimento.",
+        "Uma proposta de intervenção deve transformar o diagnóstico discutido em medida concreta e compreensível. A ação indica o que será feito; o agente identifica responsável compatível com a medida; o meio descreve a execução; a finalidade esclarece o efeito pretendido; o detalhamento especifica um elemento relevante. A proposta deve respeitar direitos humanos e não prometer eliminação imediata de problema complexo. É importante verificar a relação entre os fatores analisados e a ação escolhida, pois uma solução genérica pode não enfrentar a dificuldade central. O efeito é uma finalidade, não uma garantia de resultado."
+      ],
+      "worked": [
+        "Secretarias municipais de educação podem promover oficinas de leitura em bibliotecas escolares, com mediadores capacitados, para ampliar o acesso a práticas leitoras.",
+        "Uma campanha de descarte correto pode indicar responsáveis, canais de divulgação e locais de coleta, tornando a ação mais concreta.",
+        "Problema hipotético: estudantes com dificuldade de consultar materiais fora da escola. A direção escolar, em articulação com a rede de ensino, poderia organizar empréstimo programado de livros, mediante cadastro simples e calendário de devolução, para ampliar oportunidades de consulta. O detalhamento pode prever orientação aos estudantes sobre funcionamento do serviço. A proposta identifica ação, agente, modo e finalidade, sem afirmar que todos terão melhora de notas. Se o problema discutido for ausência de conectividade, a medida precisará considerar recursos digitais ou alternativas acessíveis. Revise a compatibilidade entre diagnóstico e intervenção e explique como acompanhar a execução com indicadores pertinentes."
+      ],
+      "warnings": [
+        "Não apresente medidas que violem direitos humanos ou desconectadas da tese."
+      ],
+      "check": [
+        "Complete uma intervenção sobre exclusão digital. Resposta possível: secretarias de educação devem oferecer laboratórios conectados, com horários supervisionados, para ampliar o acesso estudantil a materiais digitais."
+      ]
+    },
+    "Revisão de parágrafo argumentativo": {
+      "theory": [
+        "A revisão começa pela identificação da ideia central do parágrafo e de sua contribuição para a tese. Cada frase deve desempenhar uma função reconhecível no desenvolvimento.",
+        "Verifique se as evidências são pertinentes e se a explicação conecta as premissas à conclusão. Revise conectivos, referências e possíveis generalizações indevidas.",
+        "Por fim, examine precisão vocabular, pontuação e concordância. A revisão deve melhorar simultaneamente a clareza e a consistência lógica, sem introduzir informações não verificadas.",
+        "A revisão deve identificar a função de cada frase: apresentação da ideia central, desenvolvimento da razão, evidência, explicação ou conclusão parcial. Um parágrafo pode conter mais de um elemento de sustentação, mas precisa manter unidade temática. Conectivos devem representar relações reais, e a escolha lexical precisa delimitar grupos e condições. Expressões absolutas como todos e nunca exigem sustentação adequada. Quando faltam dados, a revisão não deve preencher a lacuna com números inventados; pode indicar a necessidade de verificação ou formular hipótese proporcional. A qualidade argumentativa depende tanto da precisão lógica quanto da clareza linguística."
+      ],
+      "worked": [
+        "A leitura é importante constitui afirmação genérica; explicar como o acesso a textos diversificados amplia oportunidades de aprendizagem desenvolve o argumento.",
+        "Substituir todo estudante por estudantes sem acesso regular delimita uma afirmação quando essa é a população discutida.",
+        "Revise o parágrafo fictício: 'A leitura é muito importante. Todos os alunos que leem têm boas notas. Portanto, comprar livros resolve a aprendizagem'. A versão apresenta generalização e conclusão não demonstrada. Uma reformulação é 'Ampliar o acesso a livros pode favorecer a aprendizagem ao oferecer oportunidades de consulta e prática de leitura. Esse acesso precisa ser acompanhado de condições adequadas de uso'. Identifique o mecanismo explicado e o limite da conclusão. Acrescente uma evidência apenas se estiver disponível e for pertinente. Revise conectivos, referência e concordância sem substituir um argumento insuficiente por afirmações aparentemente mais sofisticadas, mas igualmente sem fundamento."
+      ],
+      "warnings": [
+        "Não confunda aumento do número de palavras com aprofundamento argumentativo."
+      ],
+      "check": [
+        "Revise 'A internet ajuda. Logo, todos aprendem melhor'. Resposta possível: o acesso à internet pode ampliar recursos de aprendizagem, desde que acompanhado de condições adequadas de uso."
+      ]
+    }
+  },
+  "Escolas literárias": {
+    "Panorama e contexto histórico": {
+      "theory": [
+        "Escolas literárias são categorias historiográficas que agrupam tendências estéticas e culturais, sem pressupor uniformidade entre autores.",
+        "A periodização relaciona formas literárias a condições de produção, circulação e recepção. As datas convencionais são referências didáticas, não fronteiras absolutas.",
+        "A análise deve combinar contexto histórico e leitura formal, observando gênero, linguagem, voz enunciativa e procedimentos composicionais.",
+        "A periodização literária organiza a leitura de tendências, mas obras concretas podem apresentar continuidades, rupturas e características que atravessam períodos. Para analisar uma escola, considere as condições históricas de produção, o público, os gêneros valorizados e as escolhas de linguagem. O contexto não determina mecanicamente o sentido de um texto; autores contemporâneos podem desenvolver projetos estéticos divergentes. Datas convencionais ajudam a organizar estudos, mas não tornam toda publicação posterior a um marco pertencente ao mesmo movimento. A interpretação deve partir de marcas textuais e estabelecer relações contextualizadas, evitando classificar apenas pela presença de um tema ou figura."
+      ],
+      "worked": [
+        "O soneto aparece em diferentes períodos e não identifica sozinho uma escola.",
+        "A industrialização ajuda a contextualizar temas sociais do século XIX, sem explicar mecanicamente toda obra.",
+        "Compare um soneto de tendência classicista e outro de tendência parnasiana: ambos podem apresentar forma regular, mas a organização temática, o tratamento da linguagem e os contextos de produção podem diferir. Se um exercício apresenta uma paisagem idealizada, investigue se ela integra convenção pastoril, construção nacional ou outro projeto literário. Monte uma ficha de leitura com período, gênero, voz enunciativa, procedimentos formais e efeitos de sentido. Registre hipóteses como hipóteses quando o fragmento não permite classificação segura. Explique por que conhecer a data auxilia a leitura, mas não substitui a análise do texto."
+      ],
+      "warnings": [
+        "Não reduza uma obra a uma lista de características de época."
+      ],
+      "check": [
+        "Por que escolas podem coexistir? Resposta: mudanças estéticas são graduais e autores adotam tendências distintas."
+      ]
+    },
+    "Trovadorismo": {
+      "theory": [
+        "O Trovadorismo galego-português floresceu na Idade Média, com poesia associada à música e à circulação cortesã.",
+        "Cantigas de amor apresentam convencionalmente um eu lírico masculino que manifesta serviço amoroso; cantigas de amigo apresentam voz feminina construída poeticamente.",
+        "Cantigas de escárnio e maldizer desenvolvem sátira, com distinções convencionais relativas à indireção e à explicitação da crítica.",
+        "A lírica trovadoresca galego-portuguesa articula poesia, música e convenções sociais medievais. Cantigas de amor frequentemente apresentam relação assimétrica entre o sujeito lírico e a dama, expressa por sofrimento ou serviço amoroso. Cantigas de amigo constroem voz feminina que pode dialogar com mãe, amigas ou elementos naturais, utilizando paralelismo e refrão. Nas cantigas satíricas, a crítica pode explorar indireção e ambiguidade ou formas explícitas de censura. As categorias são convenções de leitura, não descrições automáticas da vida pessoal de quem escreveu. A análise considera voz, destinatário, estrutura repetitiva e objetivo comunicativo."
+      ],
+      "worked": [
+        "Uma voz feminina que lamenta a ausência do amado exemplifica a convenção da cantiga de amigo.",
+        "Uma sátira indireta baseada em duplo sentido aproxima-se do escárnio.",
+        "Examine dois exemplos inventados para estudo: uma voz que lamenta a distância do amado diante das ondas e outra que declara devoção a uma dama inacessível. O primeiro aproxima-se da convenção da cantiga de amigo; o segundo, da cantiga de amor. Procure marcas de interlocução e repetição que reforcem a emoção. Compare com uma sátira que critica uma pessoa indiretamente por meio de duplo sentido, característica associada ao escárnio. Explique por que voz feminina não significa necessariamente autoria feminina e por que uma composição satírica deve ser interpretada considerando a forma da crítica, não apenas seu tom negativo."
+      ],
+      "warnings": [
+        "Não confunda voz lírica feminina com autoria feminina."
+      ],
+      "check": [
+        "Qual gênero apresenta convencionalmente a coita amorosa do trovador? Resposta: cantiga de amor."
+      ]
+    },
+    "Humanismo e Classicismo": {
+      "theory": [
+        "O Humanismo português marca uma transição cultural entre práticas medievais e renascentistas, incluindo a historiografia de Fernão Lopes e o teatro de Gil Vicente.",
+        "O Classicismo valoriza modelos greco-romanos, elaboração formal e reflexão sobre a condição humana, em diálogo com a expansão marítima portuguesa.",
+        "Camões articula tradição clássica, experiência histórica e tensões humanas tanto na épica quanto na lírica. A valorização da razão não elimina conflitos e sentimentos.",
+        "O Humanismo português reúne transformações culturais que ampliam a atenção às ações humanas, à história e à reflexão moral, sem eliminar tradições religiosas medievais. A historiografia e o teatro vicentino oferecem caminhos distintos de representação social. O Classicismo renascentista dialoga com modelos da Antiguidade, formas poéticas elaboradas e questões humanas, integrando experiências históricas de seu tempo. Em Camões, elementos mitológicos e referências históricas podem coexistir com reflexão crítica sobre poder, aventura e condição humana. A distinção entre períodos exige observar gênero, composição e projeto intelectual, não supor oposição absoluta entre religião e razão."
+      ],
+      "worked": [
+        "O Auto da Barca do Inferno emprega alegoria e sátira social.",
+        "Os Lusíadas combina narrativa da viagem marítima com elementos mitológicos.",
+        "Compare a estrutura alegórica do Auto da Barca do Inferno, de Gil Vicente, com a dimensão épica de Os Lusíadas, de Camões. No primeiro, personagens e situações permitem examinar condutas e hierarquias sociais por meio de julgamento dramatizado. No segundo, a viagem marítima é narrada em diálogo com a tradição épica e mitológica. Identifique como cada gênero organiza sua representação e quais questões morais ou históricas podem emergir. Em uma questão de prova, não classifique todo uso de mitologia como fuga da realidade: avalie sua função composicional. Explique diferenças e continuidades entre os dois projetos sem reduzir cada obra a um único traço."
+      ],
+      "warnings": [
+        "Não trate Humanismo e Classicismo como movimentos idênticos."
+      ],
+      "check": [
+        "Identifique a função da mitologia em Os Lusíadas. Resposta: integra modelos épicos clássicos à representação da viagem portuguesa."
+      ]
+    },
+    "Barroco": {
+      "theory": [
+        "O Barroco desenvolve-se em contextos de conflitos religiosos e transformações políticas, explorando tensões entre matéria e espírito, transitoriedade e eternidade.",
+        "Antíteses, paradoxos, metáforas e construções sintáticas elaboradas são recursos frequentes. Cultismo e conceptismo designam tendências de elaboração verbal e argumentativa.",
+        "A leitura deve examinar como esses recursos produzem sentidos específicos, sem supor que toda obra barroca apresente as mesmas características.",
+        "A estética barroca frequentemente explora tensões entre experiências terrenas, temporalidade, fé e conflito moral. A elaboração verbal pode produzir contrastes, ambiguidades e imagens complexas; a elaboração argumentativa pode organizar raciocínios, analogias e estratégias de persuasão. Cultismo e conceptismo são categorias didáticas úteis, mas não precisam ser considerados procedimentos mutuamente exclusivos. Contextos de disputa religiosa e organização colonial ajudam a interpretar certas obras, sem tornar a literatura simples reflexo histórico. A leitura precisa explicar como antíteses e paradoxos articulam o conflito específico e como a estrutura do texto orienta sua interpretação."
+      ],
+      "worked": [
+        "A oposição entre prazer terreno e salvação espiritual exemplifica uma tensão recorrente.",
+        "Nos sermões de Antônio Vieira, a argumentação organiza interpretações e persuade ouvintes.",
+        "Considere o exemplo original para estudo 'O brilho do instante anuncia sua própria sombra'. A imagem aproxima luminosidade e sombra e pode sugerir transitoriedade, mas a frase isolada não comprova pertencimento a uma escola. Em um poema barroco contextualizado, examine como o contraste se relaciona a desejo, passagem do tempo ou reflexão espiritual. Compare com a organização argumentativa de um sermão de Vieira, observando a relação entre premissas, analogias e finalidade persuasiva. Identifique recursos expressivos e explique seus efeitos antes de aplicar rótulos como cultismo ou conceptismo. Diferencie característica recorrente de critério suficiente de classificação."
+      ],
+      "warnings": [
+        "Não classifique qualquer texto com metáforas como barroco."
+      ],
+      "check": [
+        "Qual efeito pode produzir uma antítese entre vida e morte? Resposta: intensificar a reflexão sobre a transitoriedade."
+      ]
+    },
+    "Arcadismo": {
+      "theory": [
+        "O Arcadismo dialoga com ideais iluministas e modelos clássicos, valorizando convencionalmente simplicidade, equilíbrio e paisagem pastoril.",
+        "Expressões como fugere urbem e locus amoenus sintetizam motivos de afastamento da cidade e representação de ambientes agradáveis.",
+        "A idealização pastoril é uma construção literária, não necessariamente descrição fiel da vida rural. No Brasil, o movimento relaciona-se ao contexto colonial setecentista.",
+        "A convenção árcade apresenta frequentemente espaços campestres idealizados, vozes pastoris e referências clássicas associadas a equilíbrio e simplicidade. Essa simplicidade constitui projeto estético elaborado, não ausência de técnica. Motivos como locus amoenus e fugere urbem podem organizar representações de natureza agradável e afastamento da vida urbana. No contexto brasileiro colonial, paisagens e experiências locais podem dialogar com modelos europeus de maneira não uniforme. É importante distinguir a personagem pastoril do autor histórico e analisar a função da idealização. Referências a natureza não bastam para classificar uma obra como árcade, pois aparecem também em outros movimentos."
+      ],
+      "worked": [
+        "Pastores fictícios podem representar sujeitos letrados em cenário idealizado.",
+        "Marília de Dirceu articula convenções pastoris e experiências afetivas.",
+        "Imagine um poema em que uma voz pastoril convida a pessoa amada a desfrutar de um ambiente tranquilo distante da agitação urbana. Identifique o contraste entre campo idealizado e cidade e relacione-o a convenções árcades. Compare com uma descrição rural que expõe exploração do trabalho: embora ambas apresentem o campo, seus projetos podem ser diferentes. Na leitura de Marília de Dirceu, examine como a construção da voz pastoril articula afeto e expectativas de vida, sem tomar cada cena como relato biográfico literal. Justifique a classificação pela composição, motivos e contexto informado."
+      ],
+      "warnings": [
+        "Não confunda simplicidade estética com ausência de elaboração formal."
+      ],
+      "check": [
+        "O que significa fugere urbem? Resposta: afastar-se da cidade, motivo associado à idealização da vida campestre."
+      ]
+    },
+    "Romantismo": {
+      "theory": [
+        "O Romantismo valoriza frequentemente subjetividade, imaginação, historicidade e liberdade criativa, com manifestações variadas entre países e gêneros.",
+        "No Brasil oitocentista, projetos de identidade nacional aparecem em narrativas indianistas e paisagens idealizadas; outras vertentes exploram interioridade e questões sociais.",
+        "A poesia ultrarromântica e a poesia social apresentam diferenças temáticas importantes. A leitura deve reconhecer também os limites históricos das representações nacionais.",
+        "O Romantismo reúne projetos que valorizam imaginação, individualidade, sentimentos, história e liberdade de criação, com diversidade interna. Na literatura brasileira, a construção simbólica da nacionalidade dialoga com o contexto posterior à Independência, mas não representa de maneira uniforme as populações do país. A idealização de personagens indígenas em obras indianistas deve ser distinguida das perspectivas de autoria indígena. Outras vertentes românticas exploram interioridade, sofrimento, vida urbana e denúncia social. A classificação precisa observar o tratamento da subjetividade e da realidade histórica em cada obra, evitando definir todo texto romântico exclusivamente como narrativa amorosa."
+      ],
+      "worked": [
+        "O indianismo de José de Alencar participa da construção literária da nacionalidade.",
+        "Castro Alves desenvolve poesia de denúncia da escravidão.",
+        "Compare a função da paisagem nacional em uma narrativa indianista de José de Alencar com a denúncia da escravidão na poesia de Castro Alves. Ambas se inserem em projetos oitocentistas, mas a primeira pode mobilizar idealização simbólica da nacionalidade, enquanto a segunda confronta uma instituição social. Em uma passagem ultrarromântica, investigue como a voz lírica representa desejo, angústia ou evasão. Identifique procedimentos de idealização, intensificação emocional e representação histórica, quando presentes. Explique por que a diversidade dessas vertentes impede atribuir uma única temática a todo o movimento e por que o contexto crítico é necessário."
+      ],
+      "warnings": [
+        "Não reduza o Romantismo a histórias de amor."
+      ],
+      "check": [
+        "Diferencie indianismo e poesia social romântica. Resposta: o primeiro participa da representação nacional; a segunda pode enfatizar denúncias e conflitos coletivos."
+      ]
+    },
+    "Realismo e Naturalismo": {
+      "theory": [
+        "O Realismo oitocentista problematiza idealizações e examina relações sociais, interesses e contradições humanas.",
+        "O Naturalismo incorpora perspectivas cientificistas da época, frequentemente representando condicionamentos ambientais, sociais e hereditários. Essas concepções históricas não devem ser tomadas como verdades científicas atuais.",
+        "No Brasil, Machado de Assis explora ironia e instabilidade narrativa, enquanto Aluísio Azevedo desenvolve representações naturalistas de ambientes coletivos.",
+        "O Realismo problematiza convenções idealizadoras e examina contradições sociais, relações de interesse e formas de percepção. O Naturalismo compartilha parte dessa atenção, mas frequentemente mobiliza modelos deterministas e cientificistas do século XIX na construção de personagens e ambientes. Essas concepções precisam ser interpretadas historicamente e não validadas como explicações científicas contemporâneas. Em Machado de Assis, ironia e narradores instáveis podem revelar limites da própria versão dos fatos. Em Aluísio Azevedo, ambientes coletivos e relações econômicas desempenham papel importante. A análise distingue procedimentos literários, crítica social e pressupostos históricos."
+      ],
+      "worked": [
+        "Memórias Póstumas de Brás Cubas questiona convenções narrativas e valores sociais.",
+        "O Cortiço representa relações coletivas em um espaço urbano marcado por desigualdades.",
+        "Compare Memórias Póstumas de Brás Cubas e O Cortiço. Na primeira obra, a voz narrativa e sua maneira de justificar ações permitem investigar ironia e valores sociais. Na segunda, o espaço coletivo contribui para organizar relações de trabalho, exploração e convivência. Em um fragmento naturalista, examine como o narrador atribui efeitos ao ambiente, sem assumir que tais explicações sejam válidas fora da ficção. Em um fragmento machadiano, diferencie o que o narrador afirma da avaliação que a composição pode sugerir. Explique semelhanças na crítica às idealizações e diferenças nos procedimentos narrativos."
+      ],
+      "warnings": [
+        "Não confunda narrador realista com observador necessariamente imparcial."
+      ],
+      "check": [
+        "Qual diferença recorrente distingue Naturalismo e Realismo? Resposta: o Naturalismo enfatiza modelos de condicionamento associados ao cientificismo da época."
+      ]
+    },
+    "Parnasianismo e Simbolismo": {
+      "theory": [
+        "O Parnasianismo privilegia frequentemente elaboração formal, precisão descritiva e trabalho com formas poéticas regulares.",
+        "O Simbolismo explora sugestão, musicalidade, imagens sensoriais e dimensões subjetivas ou espirituais, evitando frequentemente a exposição direta.",
+        "Ambas as tendências coexistiram no final do século XIX e desenvolveram formas distintas de elaboração poética. Métrica e sonoridade podem ocorrer em ambas.",
+        "Parnasianismo e Simbolismo apresentam diferentes projetos de elaboração poética. A estética parnasiana frequentemente valoriza construção formal, precisão descritiva e imagens trabalhadas, enquanto a simbolista explora sugestão, musicalidade e associações sensoriais ou espirituais. Ambas podem utilizar métrica, rima e formas regulares; portanto, a presença desses recursos não resolve sozinha a classificação. O efeito de uma imagem depende do modo como é organizada: pode destacar contorno e matéria ou sugerir estados de percepção e relações menos diretas. A análise deve combinar sonoridade, escolha lexical, composição e contexto de circulação."
+      ],
+      "worked": [
+        "Olavo Bilac exemplifica a elaboração formal parnasiana.",
+        "Cruz e Sousa explora musicalidade e imagens sugestivas na poesia simbolista.",
+        "Compare dois trechos inventados: um descreve os contornos de uma escultura com detalhes de superfície e proporção; outro associa sons, neblina e impressões difíceis de nomear. O primeiro pode aproximar-se de uma tendência descritiva parnasiana; o segundo, de procedimentos sugestivos simbolistas. Identifique como vocabulário e imagens constroem cada efeito. Ao estudar Olavo Bilac e Cruz e Sousa, considere características efetivamente presentes nos poemas escolhidos, sem supor que todos sejam idênticos. Explique por que um poema com rimas não é necessariamente parnasiano e por que musicalidade não pertence exclusivamente ao Simbolismo."
+      ],
+      "warnings": [
+        "Não suponha que rigor métrico seja exclusivo do Parnasianismo."
+      ],
+      "check": [
+        "Qual tendência enfatiza sugestão e musicalidade? Resposta: Simbolismo."
+      ]
+    },
+    "Pré-Modernismo e Modernismo": {
+      "theory": [
+        "O Pré-Modernismo brasileiro é uma categoria de transição que reúne autores heterogêneos, frequentemente atentos a conflitos e desigualdades nacionais.",
+        "O Modernismo intensifica a experimentação formal e a revisão crítica das tradições culturais. A Semana de Arte Moderna de 1922 constitui um marco convencional, não o início absoluto de toda inovação.",
+        "As fases modernistas apresentam projetos diversos, incluindo ruptura estética, romance social e aprofundamento da pesquisa poética. A análise deve respeitar as particularidades de cada autor.",
+        "O Pré-Modernismo é uma categoria de organização historiográfica que reúne autores heterogêneos envolvidos com contradições sociais, políticas e culturais brasileiras. O Modernismo desenvolve projetos variados de experimentação formal, questionamento de convenções e reelaboração de tradições. A Semana de 1922 é referência didática, mas transformações estéticas não começam nem terminam de maneira abrupta em um evento. Nas décadas seguintes, narrativas sociais, investigações da linguagem e experiências poéticas ampliam a diversidade modernista. A leitura precisa relacionar recursos de composição e questões históricas, sem tratar todos os autores de transição como integrantes de um programa unificado."
+      ],
+      "worked": [
+        "Os Sertões articula interpretação histórica e representação do conflito de Canudos.",
+        "Macunaíma experimenta linguagem e problematiza representações da identidade brasileira.",
+        "Compare Os Sertões, de Euclides da Cunha, e Macunaíma, de Mário de Andrade. O primeiro articula descrição, interpretação histórica e representação de conflitos nacionais; o segundo reelabora repertórios culturais e linguagem em uma construção ficcional experimental. Ambos permitem questionar imagens simplificadas do país, mas utilizam gêneros e procedimentos distintos. Em um romance social posterior, examine como perspectiva narrativa e ambiente representam desigualdades. Organize uma comparação por contexto, gênero, voz e estratégia formal. Explique por que compartilhar tema nacional não significa pertencer à mesma escola nem desenvolver uma estética idêntica."
+      ],
+      "warnings": [
+        "Não trate todos os pré-modernistas como integrantes de uma escola homogênea."
+      ],
+      "check": [
+        "Qual a importância convencional de 1922? Resposta: a Semana tornou-se marco público da renovação modernista brasileira."
+      ]
+    },
+    "Revisão comparativa de escolas": {
+      "theory": [
+        "A comparação entre escolas deve considerar contexto, concepção de arte, temas, procedimentos formais e relações com tradições anteriores.",
+        "Características recorrentes não são critérios isolados suficientes: uma metáfora, um soneto ou uma paisagem podem ocorrer em diferentes movimentos.",
+        "Em questões de vestibular, relacione marcas concretas do fragmento ao contexto informado e justifique a classificação, reconhecendo possíveis continuidades e rupturas.",
+        "Comparar escolas literárias requer relacionar características textuais a projetos históricos e estéticos. Utilize critérios como concepção de arte, tratamento da natureza, subjetividade, relação com sociedade, composição e voz enunciativa. Uma mesma forma pode ser reelaborada em períodos diferentes. A análise de fragmentos deve partir de evidências, reconhecer traços de continuidade e evitar cronologias rígidas que excluam sobreposições. Um movimento pode retomar uma tradição anterior para transformá-la criticamente. É importante explicar não somente o que aparece no texto, mas a função de determinada escolha formal dentro do projeto de composição."
+      ],
+      "worked": [
+        "A idealização pastoril árcade distingue-se da exploração romântica da paisagem nacional em seus projetos predominantes.",
+        "A crítica social realista pode reaparecer no Modernismo sob procedimentos narrativos diferentes.",
+        "Compare três situações didáticas: paisagem pastoril idealizada, paisagem que participa de uma construção nacional e ambiente coletivo que organiza conflitos econômicos. Elas podem aproximar-se, respectivamente, de tendências árcades, românticas e naturalistas, mas a classificação depende de elementos adicionais. Em uma passagem poética, observe se a forma regular produz descrição minuciosa ou sugestão sensorial antes de distinguir Parnasianismo e Simbolismo. Monte uma tabela de traços recorrentes e exemplos, anotando que não são critérios exclusivos. Justifique cada comparação por recursos textuais e contexto, evitando identificar movimentos apenas pelo tema ou pela data."
+      ],
+      "warnings": [
+        "Não classifique uma passagem exclusivamente pela data ou por uma palavra isolada."
+      ],
+      "check": [
+        "Compare Parnasianismo e Simbolismo. Resposta: o primeiro privilegia frequentemente precisão formal e descritiva; o segundo, sugestão e musicalidade."
+      ]
+    }
+  },
+  "Literatura brasileira": {
+    "Literatura colonial e Quinhentismo": {
+      "theory": [
+        "Os registros portugueses do século XVI incluem cartas, relatos de viagem e textos missionários. A literatura de informação descreve territórios e populações segundo interesses da Coroa e dos viajantes.",
+        "A Carta de Caminha, de 1500, combina observação e avaliação das possibilidades da terra. Textos de catequese, como os de José de Anchieta, empregam recursos didáticos e religiosos.",
+        "A leitura crítica distingue a perspectiva colonial das experiências indígenas, cujas tradições orais não se reduzem aos registros europeus.",
+        "Os textos coloniais do século XVI devem ser lidos considerando sua finalidade, destinatário e posição enunciativa. Cartas e relatos de viagem descrevem territórios e pessoas a partir de interesses europeus e podem misturar observação, avaliação e expectativas econômicas ou religiosas. Textos missionários recorrem a estratégias didáticas e performáticas vinculadas à catequese. Esses registros não oferecem acesso neutro ou completo às sociedades indígenas. Suas tradições orais e modos próprios de produção cultural não devem ser confundidos com a representação feita por viajantes. A análise precisa distinguir documento histórico, construção discursiva e perspectivas ausentes ou mediadas."
+      ],
+      "worked": [
+        "Na carta de Caminha, a descrição da paisagem também comunica expectativas ao destinatário régio.",
+        "Um auto catequético pode combinar representação teatral e ensino religioso.",
+        "Ao estudar a Carta de Caminha, observe que a descrição da terra se dirige ao destinatário régio e seleciona informações consideradas relevantes para essa comunicação. Diferencie observação narrada de avaliação feita pelo enunciador. Em um texto catequético de Anchieta, examine como o gênero teatral pode apoiar uma finalidade religiosa e pedagógica. Compare a perspectiva colonial desses textos com a necessidade de reconhecer autoria e conhecimento próprios dos povos indígenas. Em uma questão interpretativa, fundamente a leitura em marcas do documento e não trate sua descrição como retrato integral de todas as comunidades existentes."
+      ],
+      "warnings": [
+        "Não trate a visão do colonizador como descrição neutra."
+      ],
+      "check": [
+        "Por que a Carta de Caminha é literatura de informação? Porque registra observações sobre a terra e seus habitantes para a Coroa."
+      ]
+    },
+    "Barroco no Brasil": {
+      "theory": [
+        "A produção barroca colonial articula conflitos religiosos, hierarquias sociais e elaboração retórica no século XVII.",
+        "Gregório de Matos explora poesia satírica, lírica e religiosa; antíteses e paradoxos podem expressar conflitos entre desejo e moral.",
+        "Antônio Vieira organiza sermões por meio de argumentos, analogias e interpretação bíblica, buscando persuadir públicos específicos.",
+        "A produção barroca colonial brasileira articula elaboração formal, conflitos morais e religiosos e representação de hierarquias sociais. Na poesia associada a Gregório de Matos, sátira, lírica e reflexão religiosa podem explorar estratégias diferentes, incluindo contraste, ironia e imagens de transitoriedade. Nos sermões de Vieira, a organização de argumentos, analogias e referências religiosas contribui para persuadir o público. As obras precisam ser contextualizadas em uma sociedade colonial marcada por desigualdades e relações de poder. Não se deve confundir a representação de uma conduta pelo texto com sua aprovação, nem atribuir a todos os escritos uma única posição moral."
+      ],
+      "worked": [
+        "Uma sátira de Gregório pode expor contradições da sociedade baiana.",
+        "No Sermão da Sexagésima, Vieira examina a eficácia da pregação.",
+        "Compare a construção de uma voz satírica que expõe contradições sociais com a estrutura de um sermão que desenvolve uma tese religiosa. Na primeira, ironia e contraste podem produzir crítica; na segunda, exemplos e raciocínios orientam a persuasão. Ao ler o Sermão da Sexagésima, investigue de que modo a reflexão sobre pregação organiza o argumento. Em um poema atribuído a Gregório de Matos, identifique a tensão específica expressa por antíteses ou paradoxos. Explique como os recursos se relacionam ao gênero e ao objetivo comunicativo, sem transformar os procedimentos barrocos em simples ornamento."
+      ],
+      "warnings": [
+        "Não reduza toda a poesia de Gregório à sátira."
+      ],
+      "check": [
+        "Como distinguir sátira e sermão? A sátira critica por recursos como ironia; o sermão organiza uma exposição persuasiva religiosa."
+      ]
+    },
+    "Arcadismo e Inconfidência": {
+      "theory": [
+        "O Arcadismo brasileiro do século XVIII dialoga com modelos clássicos e ideais de simplicidade pastoril.",
+        "Em Minas Gerais, a produção letrada relaciona-se à economia mineradora e às tensões políticas coloniais. Alguns autores participaram da Inconfidência Mineira de 1789.",
+        "Tomás Antônio Gonzaga e Cláudio Manuel da Costa empregam convenções pastoris que podem coexistir com experiências pessoais e referências locais.",
+        "A produção árcade brasileira dialoga com convenções pastorais e clássicas em um contexto colonial marcado pela mineração e por tensões políticas. A idealização de ambientes campestres pode conviver com referências a experiências pessoais e paisagens locais. A participação de alguns escritores na Inconfidência Mineira não permite interpretar toda composição árcade como documento direto de conspiração política. É necessário distinguir biografia, contexto histórico e construção da voz lírica. O uso de pseudônimos e personagens pastoris constitui procedimento estético. A leitura deve reconhecer a circulação de modelos europeus e as adaptações produzidas em circunstâncias coloniais específicas."
+      ],
+      "worked": [
+        "Marília de Dirceu constrói uma voz pastoril amorosa.",
+        "A paisagem montanhosa em Cláudio Manuel da Costa pode tensionar modelos europeus de natureza idealizada.",
+        "Na leitura de Marília de Dirceu, observe como a voz pastoril constrói expectativas afetivas e imagens de tranquilidade, sem confundir automaticamente Dirceu com o autor em cada enunciado. Em um poema de Cláudio Manuel da Costa, examine como referências à paisagem local podem dialogar ou tensionar motivos clássicos. Compare esse tratamento com uma fonte histórica sobre a Inconfidência: os gêneros oferecem informações e perspectivas distintas. Identifique o que pertence à convenção literária e o que pode ser contextualizado historicamente. Explique por que a proximidade biográfica com acontecimentos políticos não basta para determinar o sentido de um poema."
+      ],
+      "warnings": [
+        "Não identifique automaticamente todo poema árcade como manifesto político."
+      ],
+      "check": [
+        "Qual relação existe entre Arcadismo e Inconfidência? Alguns escritores árcades participaram da conspiração, mas suas obras não se limitam a ela."
+      ]
+    },
+    "Romantismo e identidade nacional": {
+      "theory": [
+        "Após a Independência, parte da literatura romântica brasileira participou da construção simbólica da nação.",
+        "O indianismo de Gonçalves Dias e José de Alencar idealiza personagens indígenas e paisagens, segundo projetos literários do século XIX.",
+        "A poesia social de Castro Alves e o romance urbano ampliam o repertório romântico, expondo conflitos que não se resumem à identidade nacional.",
+        "A literatura romântica brasileira participa de debates sobre identidade nacional no século XIX, construindo imagens de território, passado e personagens. O indianismo de certos autores apresenta figuras indígenas idealizadas em narrativas e poemas vinculados a projetos simbólicos da nacionalidade. Essas representações não devem ser tomadas como descrição fiel da diversidade dos povos indígenas. Outras vertentes abordam conflitos urbanos, desigualdade, subjetividade e escravidão. A literatura pode simultaneamente construir símbolos nacionais e revelar tensões sociais. A leitura crítica investiga quem enuncia, quais perspectivas são representadas e quais ficam limitadas ou ausentes."
+      ],
+      "worked": [
+        "Iracema associa narrativa amorosa e mito de origem nacional.",
+        "A poesia abolicionista de Castro Alves denuncia a escravidão.",
+        "Em Iracema, de José de Alencar, examine como narrativa amorosa e paisagem se articulam a uma representação simbólica de origem nacional. Compare com a poesia abolicionista de Castro Alves, que mobiliza recursos expressivos para denunciar a escravidão. As obras apresentam projetos distintos dentro de um contexto literário oitocentista. Ao analisar um trecho indianista, identifique marcas de idealização e evite equiparar a voz do narrador à experiência de populações indígenas reais. Em um poema social, explique como a intensificação retórica contribui para a denúncia. Justifique a comparação considerando gênero, finalidade e perspectiva."
+      ],
+      "warnings": [
+        "Não confunda personagens indianistas com retratos etnográficos."
+      ],
+      "check": [
+        "Como o indianismo contribui para a identidade nacional? Constrói imagens simbólicas de origem e pertencimento, frequentemente idealizadas."
+      ]
+    },
+    "Machado de Assis e Realismo": {
+      "theory": [
+        "Machado de Assis examina relações de poder, prestígio e interesse por meio de ironia e experimentação narrativa.",
+        "Em Memórias Póstumas de Brás Cubas, o narrador defunto rompe convenções autobiográficas e expõe contradições de sua classe.",
+        "Em Dom Casmurro, a perspectiva retrospectiva de Bentinho exige distinguir acontecimentos narrados de interpretações e suspeitas do narrador.",
+        "A narrativa machadiana frequentemente coloca em questão a confiabilidade das versões apresentadas e os interesses envolvidos nas relações sociais. Ironia, comentários metanarrativos, interrupções e escolhas de perspectiva permitem ao leitor perceber diferenças entre o que um narrador declara e o que a composição sugere. Em Memórias Póstumas de Brás Cubas, a condição ficcional de narrador defunto favorece experimentação autobiográfica. Em Dom Casmurro, a reconstrução retrospectiva de Bentinho exige atenção aos limites de sua perspectiva. Não é suficiente aceitar todas as avaliações de uma voz narrativa como julgamento final da obra ou evidência independente dos acontecimentos."
+      ],
+      "worked": [
+        "A autojustificação de Brás Cubas pode revelar egoísmo em vez de virtude.",
+        "A suspeita de Bentinho não constitui prova independente da conduta de Capitu.",
+        "Ao analisar uma passagem em que Brás Cubas procura justificar uma conduta, separe a justificativa oferecida dos elementos que podem revelar interesse próprio ou contradição. Em Dom Casmurro, diferencie ações narradas, lembranças e suspeitas de Bentinho; a narrativa não oferece necessariamente confirmação externa dessas suspeitas. Compare dois modos de contar um acontecimento, um com narrador participante e outro com perspectiva externa, observando como muda a informação acessível. Identifique marcas de ironia e limitação narrativa quando sustentadas pelo trecho. Explique por que uma interpretação crítica deve avaliar a construção da voz, e não simplesmente repetir suas conclusões."
+      ],
+      "warnings": [
+        "Não confunda opinião do narrador com posição do autor."
+      ],
+      "check": [
+        "Por que Bentinho é um narrador cuja confiabilidade deve ser examinada? Porque seleciona e interpreta os fatos segundo sua perspectiva interessada."
+      ]
+    },
+    "Naturalismo e crítica social": {
+      "theory": [
+        "O Naturalismo brasileiro incorpora modelos deterministas e cientificistas do século XIX à representação literária.",
+        "Em O Cortiço, Aluísio Azevedo organiza conflitos em torno da habitação coletiva, do trabalho e da exploração econômica.",
+        "A análise contemporânea deve reconhecer tanto a crítica às desigualdades quanto os preconceitos e reducionismos presentes em concepções históricas de raça e hereditariedade.",
+        "O Naturalismo brasileiro representa frequentemente conflitos sociais em ambientes coletivos, mobilizando pressupostos científicos e deterministas de seu período. A leitura contemporânea deve distinguir a eficácia literária de determinada representação da validade dos modelos explicativos utilizados. Em O Cortiço, relações de moradia, trabalho e exploração econômica contribuem para organizar conflitos entre personagens. O ambiente não funciona apenas como cenário, pois participa da estrutura da narrativa. Ao mesmo tempo, concepções historicamente racializadas e reducionistas precisam ser analisadas criticamente, sem reproduzi-las como explicações legítimas de comportamento humano. A obra pode expor desigualdades e carregar preconceitos de sua época."
+      ],
+      "worked": [
+        "A ascensão econômica de João Romão evidencia relações de exploração.",
+        "O espaço coletivo do cortiço condiciona relações entre personagens.",
+        "Ao estudar a ascensão econômica de João Romão em O Cortiço, examine as relações de trabalho e exploração que sustentam o percurso narrativo. Identifique como a habitação coletiva reúne personagens e condiciona possibilidades de interação. Compare essa construção com uma narrativa realista que enfatize a instabilidade de um narrador individual. Em uma questão sobre determinismo, descreva o pressuposto histórico mobilizado pela obra, mas esclareça que ele não constitui conclusão científica atual. Explique como espaço, economia e perspectiva narrativa contribuem para a representação social, evitando reduzir a complexidade das personagens a uma única causa."
+      ],
+      "warnings": [
+        "Não apresente o determinismo racial oitocentista como ciência válida."
+      ],
+      "check": [
+        "Como o ambiente atua em O Cortiço? Integra a construção dos conflitos sociais e das trajetórias das personagens."
+      ]
+    },
+    "Pré-Modernismo e Brasil profundo": {
+      "theory": [
+        "O Pré-Modernismo reúne autores de estilos distintos que problematizam desigualdades e contradições da República inicial.",
+        "Os Sertões, de Euclides da Cunha, articula descrição territorial, interpretação social e narrativa histórica de Canudos, com pressupostos científicos de sua época.",
+        "Lima Barreto critica burocracia, racismo e nacionalismo idealizado; sua prosa oferece outra perspectiva sobre a modernização brasileira.",
+        "A categoria Pré-Modernismo reúne projetos diversos que investigam contradições da República inicial e questionam representações simplificadas do país. Em Euclides da Cunha, descrição territorial, interpretação social e narrativa histórica articulam uma leitura complexa de Canudos, atravessada por concepções científicas de seu tempo. Em Lima Barreto, ironia e crítica institucional expõem desigualdades, racismo e limites de ideais nacionalistas. A diferença de gêneros e perspectivas impede tratar os autores como integrantes de estética homogênea. É importante distinguir as realidades históricas abordadas dos modos como a literatura seleciona, organiza e interpreta seus elementos."
+      ],
+      "worked": [
+        "Triste Fim de Policarpo Quaresma confronta ideal patriótico e instituições republicanas.",
+        "Os Sertões evidencia a distância entre interpretações oficiais e realidades sertanejas.",
+        "Compare Os Sertões e Triste Fim de Policarpo Quaresma. O primeiro articula investigação territorial e interpretação de um conflito histórico; o segundo constrói trajetória ficcional que confronta ideal patriótico e funcionamento das instituições. Identifique como cada obra problematiza imagens oficiais ou idealizadas da realidade brasileira. Em um fragmento de Lima Barreto, observe se a ironia revela distância entre intenção da personagem e resultado de suas ações. Em Euclides, examine a relação entre descrição e interpretação, sem validar automaticamente pressupostos cientificistas históricos. Explique por que as duas obras permitem leituras sociais distintas."
+      ],
+      "warnings": [
+        "Não trate o Pré-Modernismo como programa estético uniforme."
+      ],
+      "check": [
+        "O que aproxima Euclides da Cunha e Lima Barreto? A investigação crítica de contradições nacionais, embora por procedimentos diferentes."
+      ]
+    },
+    "Primeira fase modernista": {
+      "theory": [
+        "A primeira fase modernista, convencionalmente situada entre 1922 e 1930, intensifica a experimentação e a crítica às convenções acadêmicas.",
+        "Mário de Andrade explora registros linguísticos e repertórios culturais; Oswald de Andrade emprega concisão, paródia e reflexão sobre apropriação cultural.",
+        "A antropofagia cultural propõe reelaborar criticamente influências externas, não simplesmente rejeitá-las.",
+        "A primeira fase do Modernismo brasileiro intensifica experiências de linguagem, revisão de convenções acadêmicas e debate sobre relações entre produção nacional e influências culturais externas. A experimentação pode envolver paródia, montagem, oralidade, humor e reelaboração de repertórios. A antropofagia cultural, como proposta estética, sugere apropriação transformadora, e não isolamento cultural. Os diferentes autores não desenvolvem um programa idêntico, e a ruptura com certos modelos pode coexistir com retomadas críticas de tradições. A análise deve examinar como a forma do texto participa da problematização de identidades e valores, sem limitar a interpretação ao marco cronológico de 1922."
+      ],
+      "worked": [
+        "Macunaíma articula mitos, falares e deslocamentos para problematizar a identidade brasileira.",
+        "A poesia Pau-Brasil reelabora cenas históricas por montagem e humor.",
+        "Na leitura de Macunaíma, investigue como a combinação de repertórios narrativos e registros linguísticos questiona uma imagem única e estável de identidade brasileira. Compare com procedimentos de concisão, montagem e paródia na poesia Pau-Brasil de Oswald de Andrade. Identifique como a reorganização de materiais históricos pode produzir humor ou crítica. Em um fragmento experimental, avalie se a ruptura sintática ou gráfica contribui para o efeito de sentido, em vez de classificá-la automaticamente como falta de domínio formal. Explique a diferença entre rejeitar influências culturais e reelaborá-las criticamente dentro de um projeto estético."
+      ],
+      "warnings": [
+        "Não suponha que liberdade formal signifique ausência de elaboração."
+      ],
+      "check": [
+        "O que significa antropofagia cultural? Apropriação e transformação crítica de referências culturais."
+      ]
+    },
+    "Modernismo de 1930 e poesia moderna": {
+      "theory": [
+        "O romance de 1930 explora conflitos regionais, sociais e psicológicos, com estratégias narrativas diversas.",
+        "Em Vidas Secas, Graciliano Ramos combina linguagem econômica e aproximação da perspectiva das personagens para representar precariedade e opressão.",
+        "A poesia de Carlos Drummond de Andrade articula experiência individual, vida cotidiana e tensões históricas, sem se limitar a um único tema.",
+        "O romance brasileiro associado à década de 1930 apresenta projetos variados que exploram desigualdades regionais, relações de trabalho, conflitos psicológicos e transformações sociais. Em Vidas Secas, a organização narrativa aproxima o leitor de experiências de precariedade e limitações de expressão, sem reduzir personagens a tipos sociais simples. A poesia moderna de Drummond pode articular cotidiano, inquietações individuais e questões coletivas por meio de imagens, ironia e reflexão. Romance e poesia oferecem procedimentos distintos de investigação da experiência histórica. A análise deve observar perspectiva, ritmo, composição e escolha lexical, evitando tratar todo texto do período como denúncia social uniforme."
+      ],
+      "worked": [
+        "A dificuldade de expressão de Fabiano evidencia relações de poder e exclusão.",
+        "A poesia de Drummond pode transformar objetos cotidianos em problemas existenciais.",
+        "Em Vidas Secas, examine como a dificuldade de expressão de Fabiano participa da representação de relações desiguais de poder. Distinga essa construção literária de um julgamento sobre sua capacidade humana. Observe como a perspectiva narrativa permite representar experiências que a personagem nem sempre formula verbalmente. Em um poema de Drummond, investigue de que modo uma cena cotidiana pode adquirir dimensão reflexiva ou histórica, conforme o texto escolhido. Compare a organização narrativa de um romance com a concentração expressiva de um poema. Identifique procedimentos específicos e explique por que compartilhar contexto histórico não implica identidade de forma ou tema."
+      ],
+      "warnings": [
+        "Não reduza o romance de 1930 à descrição geográfica do Nordeste."
+      ],
+      "check": [
+        "Como a linguagem de Vidas Secas contribui para o sentido? A economia verbal e a focalização aproximam o leitor das limitações e experiências das personagens."
+      ]
+    },
+    "Literatura contemporânea e diversidade": {
+      "theory": [
+        "A literatura brasileira contemporânea reúne diferentes gêneros, territórios, experiências sociais e projetos estéticos, sem constituir escola homogênea.",
+        "Conceição Evaristo desenvolve a noção de escrevivência, articulando criação literária, memória e experiências coletivas, especialmente de mulheres negras.",
+        "Produções indígenas, periféricas e de outras tradições ampliam perspectivas de autoria e circulação; a análise deve considerar tanto contexto quanto escolhas formais.",
+        "A literatura brasileira contemporânea abrange projetos estéticos, territórios, gêneros e experiências sociais variados. Não constitui escola homogênea com conjunto único de características. A ampliação de espaços de autoria e circulação permite questionar representações anteriormente dominadas por perspectivas externas. O conceito de escrevivência, desenvolvido por Conceição Evaristo, articula criação literária e experiências individuais e coletivas, sem tornar toda narrativa simples transcrição autobiográfica. Obras de autoria indígena, periférica e de outras tradições mobilizam estratégias formais diversas. A leitura crítica deve reconhecer contextos de produção e desigualdades de circulação, preservando a complexidade estética das obras."
+      ],
+      "worked": [
+        "Ponciá Vicêncio articula memória familiar, deslocamento e desigualdade.",
+        "A literatura indígena de autoria própria pode contestar representações coloniais e afirmar perspectivas específicas.",
+        "Em Ponciá Vicêncio, examine como memória, deslocamento e relações familiares organizam a experiência narrativa e dialogam com desigualdades sociais. Diferencie acontecimentos da ficção de afirmações biográficas sobre sua autora. Ao ler uma obra indígena de autoria própria, identifique sua perspectiva específica e evite tratá-la como representante de todos os povos indígenas. Compare dois textos contemporâneos por voz, composição, temporalidade e questões abordadas, reconhecendo diferenças entre projetos. Explique por que contextualizar autoria não substitui a leitura literária e por que diversidade de perspectivas amplia possibilidades de interpretação sem exigir uniformidade temática ou formal."
+      ],
+      "warnings": [
+        "Não reduza uma obra à identidade social de seu autor."
+      ],
+      "check": [
+        "Por que diversidade de autoria importa? Amplia perspectivas e repertórios, sem dispensar a análise da construção literária."
+      ]
+    }
   }
 };
