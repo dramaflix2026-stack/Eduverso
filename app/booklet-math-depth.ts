@@ -2581,6 +2581,126 @@ export const mathDepthSupplement: Record<string, Record<string, Pick<DeepChapter
       "worked": [
         "Uma nota 5 tem peso 1 e uma nota 8 tem peso 3. A média é (5+24)/4=7,25, mais próxima de 8. Com pesos de 25% e 75%, obtemos o mesmo valor. Para uma nota 6 com peso 2 e uma nota 9 com peso 1, a média é (12+9)/3=7. Em turmas de 20 estudantes com média 6 e 30 estudantes com média 8, a média conjunta é (120+240)/50=7,2. A média simples das médias das turmas produziria 7, ignorando seus tamanhos diferentes."
       ]
+    },
+    "Conceitos e fundamentos": {
+      "theory": [
+        "As medidas de tendência central descrevem aspectos diferentes de um conjunto de observações. A média distribui igualmente o total observado, a mediana localiza a posição central dos dados ordenados e a moda identifica a ocorrência mais frequente. Nenhuma delas descreve sozinha toda a distribuição. Valores extremos podem deslocar a média, enquanto a mediana permanece relativamente resistente. A moda também pode ser utilizada para categorias sem significado numérico, como cores ou marcas."
+      ],
+      "worked": [
+        "Na série 1,3,7,9,11, a mediana é 7, a terceira observação ordenada. A média é 31/5=6,2 e não há moda pela convenção escolar de frequências iguais. Se a última observação mudar para 101, a mediana continua sete, mas a média passa a 121/5=24,2. Em uma pesquisa de salários, essa diferença pode indicar que poucas remunerações elevadas influenciam o valor médio. Antes de escolher uma medida, examine o tipo dos dados e o objetivo da análise. Relatar média e mediana conjuntamente pode revelar informações que uma única medida esconderia."
+      ]
+    },
+    "Média aritmética": {
+      "theory": [
+        "A média simples é o valor que cada observação teria se o total fosse redistribuído igualmente. O cálculo exige conhecer a quantidade de observações, incluindo repetições. A média conserva a unidade original e não precisa coincidir com nenhum valor registrado. Quando acrescentamos um dado, devemos atualizar tanto a soma quanto a quantidade de observações. Uma média de grupos com tamanhos diferentes exige ponderação pelas quantidades, e não apenas a média simples de seus resultados."
+      ],
+      "worked": [
+        "Para os valores 4,6,8, a soma é 18 e a média vale seis. Se acrescentarmos 22, a soma passa a 40 e a quantidade a quatro, produzindo média dez. Nenhuma observação inicial mudou, mas o extremo deslocou a medida. Para combinar uma turma de dez estudantes com média sete e outra de vinte com média oito, calcule (70+160)/30=23/3, aproximadamente 7,67. A média simples das duas médias seria 7,5 e não representaria corretamente os trinta estudantes."
+      ]
+    },
+    "Mediana e moda": {
+      "theory": [
+        "A mediana depende da posição das observações após ordenação. Em uma lista com n elementos, a posição central é (n+1)/2 quando n é ímpar. Para n par, usamos as posições n/2 e n/2+1 e calculamos sua média. A moda depende da frequência de cada valor e pode ser única ou múltipla. Para categorias sem ordem natural, a mediana não é uma medida apropriada, embora seja possível identificar a categoria modal."
+      ],
+      "worked": [
+        "Ordenando 2,4,6,10, os valores centrais são quatro e seis, portanto a mediana vale cinco. Nenhum dos quatro números se repete. Em 1,2,2,5,9, a mediana é dois e a moda também é dois, mas a média vale 19/5=3,8. Em 1,1,4,4,8, as modas são um e quatro e a mediana é quatro. Uma pesquisa com respostas azul, verde, azul e vermelho apresenta azul como categoria modal, sem exigir operações de média. Sempre ordene a série numérica antes de identificar suas posições centrais."
+      ]
+    },
+    "Amplitude e interpretação": {
+      "theory": [
+        "A amplitude total é uma medida de dispersão baseada exclusivamente nos extremos. Ela indica a distância entre o menor e o maior valor registrado, mantendo a unidade original dos dados. Entretanto, não descreve a quantidade de observações próximas aos extremos ou concentradas em torno de um centro. Um único valor atípico pode aumentar consideravelmente a amplitude. Para comparar distribuições, é útil complementá-la com medidas que consideram todas as observações, como o desvio padrão."
+      ],
+      "worked": [
+        "Para 4,7,11,15, a amplitude é 15−4=11. As séries 4,4,4,15 e 4,7,11,15 possuem a mesma amplitude, mas apresentam distribuições diferentes. Se acrescentarmos o valor 30 à segunda série, a amplitude passa a 26. Em cinco medições de comprimento, 10,1; 10,2; 10,0; 10,3; 10,1 cm, a amplitude é 0,3 cm. Esse resultado não permite concluir sozinho se o processo atende a uma tolerância, pois também precisamos conhecer o valor nominal e os limites especificados."
+      ]
+    },
+    "Média ponderada": {
+      "theory": [
+        "A média ponderada atribui pesos diferentes às observações. O numerador reúne os produtos entre valores e pesos, enquanto o denominador contém a soma dos pesos. Se os pesos forem positivos, o resultado permanecerá entre os extremos observados. Multiplicar todos os pesos pelo mesmo fator positivo não altera a média, porque o fator se cancela. A ponderação pode representar critérios de avaliação ou frequências de valores repetidos. O denominador não é simplesmente o número de valores distintos."
+      ],
+      "worked": [
+        "Uma nota cinco com peso um e uma nota oito com peso três produzem (5+24)/4=7,25. O resultado está mais próximo de oito porque essa nota recebe peso maior. Com pesos percentuais de 25% e 75%, obtemos 5·0,25+8·0,75=7,25. Em um conjunto com seis ocorrências do valor dois e quatro ocorrências do valor cinco, a média é (6·2+4·5)/10=3,2. A média simples entre dois e cinco seria 3,5, ignorando as frequências. Antes do cálculo, confira se os pesos representam realmente a participação de cada observação."
+      ]
+    },
+    "Frequência relativa": {
+      "theory": [
+        "A frequência relativa expressa a participação de uma categoria no conjunto observado. Dividir a contagem da categoria pelo total torna possível comparar grupos de tamanhos diferentes. A forma percentual multiplica essa fração por cem. Quando as categorias são mutuamente exclusivas e abrangem todas as observações, as frequências relativas somam um, salvo pequenas diferenças de arredondamento. Em pesquisas com múltiplas respostas permitidas, a soma dos percentuais por opção pode superar cem por cento, dependendo do denominador adotado."
+      ],
+      "worked": [
+        "Em quarenta respostas, dez escolheram B. A frequência relativa é 10/40=0,25, equivalente a 25%. Se outra turma apresentar vinte respostas B entre oitenta participantes, a frequência absoluta dobra, mas a relativa continua 25%. Para uma distribuição com contagens 12,18 e 10, o total é quarenta e as participações são 30%,45% e 25%. Em um gráfico de setores, B com 25% ocuparia 90 graus, pois uma volta completa possui 360 graus. A frequência descreve a amostra observada e não garante que a mesma proporção se repetirá em toda a população."
+      ]
+    },
+    "População e amostra": {
+      "theory": [
+        "A população estatística é definida pelo objetivo da investigação e pode incluir pessoas, peças produzidas, medições ou eventos. Uma amostra reúne apenas parte dessas unidades para permitir a coleta e a análise de dados. O tamanho da amostra não elimina automaticamente vieses de seleção: um conjunto grande escolhido apenas entre pessoas de um grupo específico pode representar mal a população. Métodos probabilísticos de seleção ajudam a reduzir esse problema. Também é necessário distinguir a população pretendida daquela que efetivamente pode ser alcançada pela coleta."
+      ],
+      "worked": [
+        "Em uma pesquisa sobre os eleitores de uma cidade, os duzentos entrevistados constituem a amostra, e todos os eleitores elegíveis constituem a população de interesse. Se os entrevistados forem selecionados somente em uma faculdade, suas características podem diferir das dos demais eleitores. Em uma fábrica com dez mil peças de um lote, inspecionar aleatoriamente cem peças produz uma amostra de cem unidades. Encontrar três defeitos significa frequência amostral de 3%, mas não prova que existam exatamente trezentas peças defeituosas no lote. A estimativa envolve incerteza amostral e depende do procedimento de seleção."
+      ]
+    },
+    "Variáveis qualitativas e quantitativas": {
+      "theory": [
+        "Variáveis qualitativas classificam observações em categorias. Podem ser nominais, quando não existe ordem natural, ou ordinais, quando as categorias possuem uma sequência significativa. Variáveis quantitativas expressam grandezas numéricas e podem ser discretas ou contínuas. Uma contagem de pessoas é discreta, enquanto uma medida de comprimento é conceitualmente contínua, mesmo que um instrumento registre valores arredondados. Códigos numéricos usados para identificar categorias não transformam automaticamente uma variável qualitativa em quantitativa."
+      ],
+      "worked": [
+        "Cor dos olhos é uma variável qualitativa nominal; nível de satisfação classificado como baixo, médio ou alto é qualitativo ordinal. O número de irmãos é quantitativo discreto, e a massa corporal medida em quilogramas é quantitativa contínua. Se uma pesquisa codificar azul como um e verde como dois, calcular a média desses códigos não produz uma cor intermediária com interpretação estatística útil. É mais adequado apresentar frequências ou a moda. Já para a massa de cinco peças, a média e o desvio padrão podem resumir a distribuição. Escolher o método de análise depende da natureza da variável, e não apenas de como ela foi registrada."
+      ]
+    },
+    "Frequência absoluta e relativa": {
+      "theory": [
+        "Uma tabela de frequências organiza os resultados em categorias ou valores distintos. A frequência absoluta registra quantas observações pertencem a cada grupo. A relativa divide essa quantidade pelo total da distribuição, e a frequência percentual representa a mesma participação em uma escala de zero a cem. Para categorias ordenadas, a frequência acumulada pode indicar a quantidade de observações até determinado limite. É necessário manter as categorias disjuntas quando se pretende somar as contagens e recuperar o total."
+      ],
+      "worked": [
+        "Suponha quarenta respostas distribuídas em A=14, B=10 e C=16. As frequências relativas são 14/40=35%,10/40=25% e 16/40=40%. A soma dos percentuais vale 100%. Se o total de respostas dobrar e a categoria B continuar com dez ocorrências, sua participação passa a 12,5%, embora sua frequência absoluta permaneça igual. Em uma tabela de notas ordenadas, as frequências acumuladas permitem localizar posições centrais sem listar cada observação individualmente. Confira se o denominador inclui todas as respostas válidas e identifique separadamente respostas ausentes quando houver."
+      ]
+    },
+    "Mediana": {
+      "theory": [
+        "A mediana divide uma série ordenada em duas regiões, de maneira que pelo menos metade das observações esteja em cada lado, contando as igualdades. Com quantidade ímpar de observações, escolhemos o valor da posição central. Com quantidade par, calculamos a média dos dois valores centrais. A mediana não é necessariamente a metade da soma dos extremos e pode permanecer inalterada diante de mudanças em valores distantes do centro. Para dados apresentados em uma tabela de frequência, as contagens acumuladas permitem encontrar as posições centrais."
+      ],
+      "worked": [
+        "Na sequência 1,3,5,7,9, a terceira posição é central e a mediana vale cinco. Se o último valor passar a 99, a mediana continua cinco. Para 10,2,8,4, ordene primeiro: 2,4,8,10. As posições centrais são quatro e oito, portanto a mediana é seis. Em uma série com três ocorrências de dois, quatro de cinco e duas de nove, existem nove observações; a quinta pertence ao grupo de valor cinco. Logo a mediana é cinco. Esses exemplos mostram que a posição na distribuição, e não a magnitude total da soma, determina a medida."
+      ]
+    },
+    "Moda": {
+      "theory": [
+        "A moda é a categoria ou o valor cuja frequência é máxima. Uma distribuição pode apresentar uma única moda ou várias modas quando dois ou mais valores compartilham a maior frequência. Na convenção escolar em que todos os valores ocorrem igualmente, costuma-se classificar a série como amodal. A moda pode ser utilizada tanto para dados numéricos quanto para categorias, mas não mede necessariamente uma posição central na escala. Em dados contínuos agrupados por intervalos, a classe modal identifica o intervalo mais frequente, não um valor exato sem informação adicional."
+      ],
+      "worked": [
+        "Na lista 1,2,2,4,4,4, as frequências são uma para um, duas para dois e três para quatro. A moda é quatro. Em 1,1,3,3,8, os valores um e três são ambos modais, formando uma distribuição bimodal. Em uma loja, os tamanhos de calçado mais vendidos podem orientar a composição do estoque. Se os tamanhos 39,40 e 41 foram vendidos em quantidades 12,25 e 18, o tamanho modal é 40. Isso não significa que todos os compradores usem tamanho 40. A frequência máxima identifica a opção mais observada, e deve ser interpretada juntamente com as demais frequências."
+      ]
+    },
+    "Amplitude total": {
+      "theory": [
+        "A amplitude total é calculada subtraindo o menor valor do maior, independentemente da ordem original da coleta. Seu valor é não negativo e será zero quando todas as observações coincidirem. A medida utiliza apenas dois pontos da distribuição, tornando-se sensível a erros de medição e valores extremos. Por essa razão, amplitudes iguais não demonstram que duas séries apresentam a mesma variabilidade interna. Em uma análise experimental, é útil registrar os extremos junto com medidas de dispersão baseadas em todas as observações."
+      ],
+      "worked": [
+        "Para a lista 4,6,10,15, a amplitude vale 15−4=11. Para temperaturas de −6,−2,3 e 5 graus Celsius, a amplitude é 5−(−6)=11 graus. Observe que a subtração de um valor negativo aumenta a diferença. Compare 0,0,10,10 com 0,5,5,10: ambas possuem amplitude dez e média cinco, mas as observações da segunda estão mais concentradas no centro. A amplitude não distingue essa característica. Se um instrumento registrar um valor claramente incompatível, investigue a origem da observação antes de excluí-la; a decisão de remoção não deve ser feita apenas para diminuir a dispersão."
+      ]
+    },
+    "Variância populacional": {
+      "theory": [
+        "A variância populacional calcula a média dos quadrados das diferenças entre cada observação e a média da população. Elevar os desvios ao quadrado impede que valores positivos e negativos se cancelem. O resultado é sempre não negativo e será zero exatamente quando todas as observações forem iguais. Sua unidade é o quadrado da unidade original, por exemplo centímetros quadrados para dados de comprimento. A variância populacional utiliza N no denominador; na estimação usual da variância de uma população a partir de amostra, emprega-se n−1 sob as hipóteses pertinentes. É importante identificar qual definição foi solicitada."
+      ],
+      "worked": [
+        "Para a população 2,2,2, a média é dois e todos os desvios são zero. Logo a variância vale zero. Em 2,4,6, a média é quatro. Os desvios são −2,0,2 e seus quadrados são 4,0,4. A variância populacional é 8/3, enquanto a variância amostral usual seria 8/2=4. Em 4,4,4, a média continua quatro, mas a variância é zero. Essas comparações demonstram que a média não informa por si só a dispersão. Somar os desvios sem elevá-los ao quadrado produziria zero em ambas as distribuições e não seria uma medida útil de variabilidade."
+      ]
+    },
+    "Desvio padrão": {
+      "theory": [
+        "O desvio padrão é a raiz quadrada da variância correspondente e expressa dispersão na mesma unidade dos dados originais. Ele resume o tamanho dos desvios quadráticos em torno da média e não deve ser interpretado automaticamente como a distância de cada observação ao centro. Um desvio padrão zero indica ausência de variação. Adicionar uma mesma constante a todos os valores desloca a média, mas mantém a dispersão; multiplicar todos por um fator k multiplica o desvio padrão por |k|. A interpretação depende também da forma da distribuição."
+      ],
+      "worked": [
+        "Se a variância populacional é 16, o desvio padrão é √16=4. Na população 2,4,6, a média é quatro e a variância vale 8/3, fornecendo desvio padrão √(8/3), aproximadamente 1,63. Se somarmos dez a cada valor, obtemos 12,14,16: a média passa a 14, mas os desvios continuam −2,0,2. Se duplicarmos os valores originais, a variância será quadruplicada e o desvio padrão dobrará. Em medições de massa, o desvio padrão é informado na mesma unidade da massa, ao contrário da variância. Não se deve presumir uma distribuição normal sem evidência apenas porque foi calculado um desvio padrão."
+      ]
+    },
+    "Leitura de gráficos": {
+      "theory": [
+        "Um gráfico estatístico deve ser interpretado considerando título, legenda, variável, unidade, escala e período de referência. Barras comparam categorias; linhas podem destacar evoluções temporais; setores representam participações de um total. A altura visual de uma barra depende da escala do eixo, e um eixo truncado pode exagerar diferenças relativas. Para gráficos de setores, as categorias precisam representar partes compatíveis de um mesmo total. Antes de concluir sobre tendências ou diferenças, verifique se os grupos possuem bases comparáveis e se os dados são absolutos ou percentuais."
+      ],
+      "worked": [
+        "Duas barras de valores 45 e 30 diferem em quinze unidades. A primeira é 50% maior que a segunda, pois 15/30=0,5. A segunda é aproximadamente 33,3% menor que a primeira, pois 15/45=1/3. Os percentuais são diferentes porque utilizam referências diferentes. Em um gráfico de linha com valores 100,120,110, há primeiro aumento de 20% e depois queda de aproximadamente 8,33%; o valor final ainda supera o inicial em 10%. Em um gráfico de setores, uma participação de 25% corresponde a um quarto do círculo. A interpretação exige ler os valores e as unidades, em vez de depender somente da impressão visual."
+      ]
     }
   },
   "Matemática financeira": {
