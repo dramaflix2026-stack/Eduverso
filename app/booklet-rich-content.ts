@@ -14892,10 +14892,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
   "Estequiometria": {
     "Quantidade de matéria": {
       "theory": [
-        "Quantidade de matéria n, em mol, mede o número de entidades especificadas. N=nNₐ, com Nₐ=6,02214076×10²³ mol⁻¹."
+        "Quantidade de matéria n, em mol, mede o número de entidades especificadas. N=nNₐ, com Nₐ=6,02214076×10²³ mol⁻¹.",
+        "O mol conecta a escala macroscópica à microscópica: é a unidade do SI para quantidade de matéria, definida por exatamente 6,02214076×10²³ entidades elementares especificadas. A entidade pode ser átomo, molécula, íon ou unidade de fórmula. A fórmula química permite converter a quantidade de moléculas na quantidade de átomos de cada elemento multiplicando pelos índices. Em sólidos iônicos, empregamos unidades de fórmula em vez de moléculas isoladas. A constante de Avogadro é exata, mas dados experimentais têm incerteza. Quantidade de matéria, massa e número de partículas são grandezas diferentes; o cálculo deve explicitar a entidade contada e preservar as unidades. Em misturas, a quantidade total pode ser obtida somando as quantidades de componentes definidos na mesma base."
       ],
       "worked": [
-        "0,5 mol de moléculas de H₂O corresponde a aproximadamente 3,011×10²³ moléculas e o dobro de átomos de H."
+        "0,5 mol de moléculas de H₂O corresponde a aproximadamente 3,011×10²³ moléculas e o dobro de átomos de H.",
+        "Uma amostra com 0,25 mol de CO₂ possui 0,25×6,02214076×10²³≈1,51×10²³ moléculas. Cada molécula contém um C e dois O: são 0,25 mol de átomos de carbono e 0,50 mol de átomos de oxigênio, somando 0,75 mol de átomos, ou 4,52×10²³ átomos. O total de átomos é três vezes a contagem de moléculas."
       ],
       "warnings": [
         "Especifique a entidade: átomos, moléculas ou íons."
@@ -14906,10 +14908,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Massa molar": {
       "theory": [
-        "Massa molar M=m/n, usualmente em g/mol, é obtida somando contribuições das massas atômicas na fórmula."
+        "Massa molar M=m/n, usualmente em g/mol, é obtida somando contribuições das massas atômicas na fórmula.",
+        "A massa molar é a razão entre massa e quantidade de matéria. Para calcular a massa molar de um composto, multiplique a massa atômica de cada elemento por sua multiplicidade na fórmula e some as parcelas. Índices após parênteses multiplicam todos os átomos internos. Em compostos hidratados, a água de hidratação integra o cálculo. Massas atômicas tabeladas para elementos naturais refletem a composição isotópica de referência, não a massa de um único isótopo. É usual utilizar aproximações inteiras em exercícios escolares, desde que a precisão seja compatível com o enunciado. A massa molecular em unidades de massa atômica caracteriza uma molécula; a massa molar em g/mol permite converter uma quantidade macroscópica em mol. Uma mistura requer composição conhecida para interpretar sua massa molar média."
       ],
       "worked": [
-        "Para CO₂, M≈12+2×16=44 g/mol; 0,25 mol tem massa 11 g."
+        "Para CO₂, M≈12+2×16=44 g/mol; 0,25 mol tem massa 11 g.",
+        "Com Ca=40, O=16 e H=1, M(Ca(OH)₂)=40+2×(16+1)=74 g/mol. Uma amostra pura de 18,5 g tem n=18,5/74=0,25 mol de unidades de fórmula. Como cada unidade contém dois grupos OH, a quantidade correspondente é 0,50 mol de grupos. Usar 57 g/mol por ignorar os parênteses forneceria conversão incorreta."
       ],
       "warnings": [
         "Não confunda massa molecular em u com massa da amostra em g."
@@ -14920,10 +14924,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Número de mols": {
       "theory": [
-        "A quantidade de matéria é n=m/M para uma amostra de composição conhecida. Em solução, n=cV; em gás ideal, n=PV/RT."
+        "A quantidade de matéria é n=m/M para uma amostra de composição conhecida. Em solução, n=cV; em gás ideal, n=PV/RT.",
+        "A quantidade de matéria pode ser determinada a partir da massa, da concentração de uma solução ou das variáveis de estado de um gás aproximadamente ideal. A escolha da expressão depende dos dados e das hipóteses do problema. Para n=m/M, a massa deve pertencer à espécie cuja massa molar está sendo usada. Para n=cV, o volume corresponde à solução, e a concentração deve usar unidade compatível. Para n=PV/RT, pressão e temperatura são absolutas. Em eletrólitos, concentração formal do composto e concentração efetiva de cada íon são grandezas distintas; a dissociação completa pode ser uma aproximação. Uma análise dimensional antes da substituição numérica evita erros de fatores mil e de temperatura. A quantidade total de uma mistura é a soma das quantidades dos constituintes."
       ],
       "worked": [
-        "36 g de H₂O correspondem a 36/18=2 mol; em 0,5 L de solução 0,2 M, n=0,1 mol."
+        "36 g de H₂O correspondem a 36/18=2 mol; em 0,5 L de solução 0,2 M, n=0,1 mol.",
+        "Uma solução de CaCl₂ com concentração formal de 0,15 mol/L ocupa 400 mL. Como V=0,400 L, n=0,15×0,400=0,060 mol. Admitindo dissociação completa, são 0,060 mol de Ca²⁺ e 0,120 mol de Cl⁻. Com M(CaCl₂)≈111 g/mol, a massa de sal correspondente é 6,66 g. A quantidade total de íons, nessa aproximação, é 0,180 mol."
       ],
       "warnings": [
         "Converta volume para unidade compatível com a concentração."
@@ -14934,10 +14940,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Balanceamento": {
       "theory": [
-        "Equações químicas conservam átomos de cada elemento e, quando iônicas, carga total. Ajuste coeficientes sem alterar fórmulas."
+        "Equações químicas conservam átomos de cada elemento e, quando iônicas, carga total. Ajuste coeficientes sem alterar fórmulas.",
+        "Balancear uma equação significa estabelecer coeficientes que conservem os átomos de cada elemento e, para equações iônicas, a carga total. As fórmulas químicas não são alteradas. Em combustões de hidrocarbonetos, costuma ser conveniente ajustar carbono, depois hidrogênio e por último oxigênio. Coeficientes fracionários são admissíveis durante o cálculo e podem ser transformados em inteiros pela multiplicação de toda a equação pelo denominador comum. Em sistemas mais complexos, as condições de conservação podem ser organizadas como equações algébricas. Uma equação global balanceada não descreve necessariamente o mecanismo de reação nem sua velocidade; informa a relação quantitativa entre as espécies. A conferência final deve ser feita elemento por elemento, com atenção a grupos entre parênteses e índices químicos."
       ],
       "worked": [
-        "Para combustão do metano: CH₄+2O₂→CO₂+2H₂O. Há um C, quatro H e quatro O de cada lado."
+        "Para combustão do metano: CH₄+2O₂→CO₂+2H₂O. Há um C, quatro H e quatro O de cada lado.",
+        "Na combustão de propano, C₃H₈+O₂→CO₂+H₂O, ajuste 3CO₂ para conservar C e 4H₂O para conservar H. Os produtos contêm 6+4=10 átomos de O, exigindo 5O₂. A equação final é C₃H₈+5O₂→3CO₂+4H₂O. Ambos os lados têm C=3, H=8 e O=10. Os coeficientes indicam uma proporção molar 1:5:3:4."
       ],
       "warnings": [
         "Alterar índices altera a identidade da espécie."
@@ -14948,10 +14956,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Proporções molares": {
       "theory": [
-        "Coeficientes estequiométricos indicam relações entre quantidades de matéria consumidas e produzidas na reação balanceada."
+        "Coeficientes estequiométricos indicam relações entre quantidades de matéria consumidas e produzidas na reação balanceada.",
+        "Coeficientes de uma equação balanceada relacionam as quantidades consumidas e formadas para uma mesma extensão da reação. O método geral consiste em converter o dado disponível para mol, aplicar a razão entre o coeficiente desejado e o conhecido, depois converter a quantidade calculada para a unidade solicitada. Coeficientes não representam diretamente proporções entre massas, pois as massas molares das espécies são distintas. Para gases aproximadamente ideais sob as mesmas condições de temperatura e pressão, proporções molares também correspondem a proporções volumétricas. Em uma reação com excesso, a quantidade disponível não é necessariamente a consumida; determine a extensão a partir do limitante. Os resultados são teóricos quando se presume conversão completa e ausência de reações concorrentes. Conservar a massa permite conferir o cálculo quando todas as espécies estão contabilizadas."
       ],
       "worked": [
-        "N₂+3H₂→2NH₃: 2 mol de N₂ exigem 6 mol de H₂ e podem formar 4 mol de NH₃."
+        "N₂+3H₂→2NH₃: 2 mol de N₂ exigem 6 mol de H₂ e podem formar 4 mol de NH₃.",
+        "Na reação 2CO+O₂→2CO₂, 14 g de CO correspondem a 14/28=0,50 mol. Com O₂ suficiente, formam-se 0,50 mol de CO₂, ou 22 g. O consumo de O₂ é 0,25 mol, correspondente a 8 g. A soma das massas consumidas, 14+8=22 g, coincide com a massa teórica de CO₂."
       ],
       "warnings": [
         "Coeficientes não representam diretamente proporções em gramas."
@@ -14962,10 +14972,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Reagente limitante": {
       "theory": [
-        "O reagente limitante é identificado pelo menor valor nᵢ/νᵢ entre reagentes, para uma reação completa ideal. Ele determina a extensão máxima."
+        "O reagente limitante é identificado pelo menor valor nᵢ/νᵢ entre reagentes, para uma reação completa ideal. Ele determina a extensão máxima.",
+        "O reagente limitante determina a extensão máxima de uma reação ideal completa quando os reagentes não estão presentes em proporções estequiométricas. Converta as quantidades iniciais para mol e divida cada quantidade pelo coeficiente da respectiva espécie. O menor quociente fornece a extensão máxima. Multiplique essa extensão pelos coeficientes para obter consumo e formação. A sobra de um reagente em excesso é a diferença entre quantidade inicial e consumida. Quando os quocientes são iguais, a mistura está em proporção estequiométrica. O cálculo pressupõe reação global única e conversão completa do limitante, condições nem sempre alcançadas experimentalmente devido a equilíbrios ou reações paralelas. Comparar apenas as massas ou as quantidades de mol iniciais, sem considerar coeficientes, pode levar à identificação incorreta do reagente limitante."
       ],
       "worked": [
-        "2H₂+O₂→2H₂O: com 3 mol de H₂ e 2 mol de O₂, 3/2=1,5 e 2/1=2; H₂ limita, formando 3 mol de água."
+        "2H₂+O₂→2H₂O: com 3 mol de H₂ e 2 mol de O₂, 3/2=1,5 e 2/1=2; H₂ limita, formando 3 mol de água.",
+        "Para 2H₂+O₂→2H₂O, disponha inicialmente de 5 mol de H₂ e 2 mol de O₂. Os quocientes são 5/2=2,5 e 2/1=2. O₂ limita a extensão a 2 mol de reação. Consomem-se 4 mol de H₂ e formam-se 4 mol de H₂O, ou 72 g. Resta 1 mol de H₂."
       ],
       "warnings": [
         "Não identifique limitante somente pela menor massa."
@@ -14976,10 +14988,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Rendimento teórico": {
       "theory": [
-        "Rendimento teórico é a quantidade máxima de produto prevista pela estequiometria, considerando reagente limitante, composição e conversão ideal."
+        "Rendimento teórico é a quantidade máxima de produto prevista pela estequiometria, considerando reagente limitante, composição e conversão ideal.",
+        "A quantidade teórica de produto resulta do balanço estequiométrico considerando as hipóteses adotadas, normalmente conversão completa do reagente limitante e formação exclusiva do produto desejado. Identifique a equação, converta a massa ativa do reagente em mol, determine o limitante quando necessário e aplique a relação molar até o produto. Converta o resultado à unidade solicitada. O rendimento teórico é uma referência quantitativa, não uma garantia de produção experimental. Equilíbrio químico, seletividade, isolamento e purificação podem reduzir a massa real obtida. Uma massa experimental superior à teórica para produto supostamente puro exige verificar umidade, contaminantes, pesagem e hipóteses. Em sequências de reações, o rendimento de cada etapa afeta a quantidade efetivamente disponível para a etapa seguinte; não se deve confundir produto teórico com produto isolado."
       ],
       "worked": [
-        "CaCO₃→CaO+CO₂: 100 g de CaCO₃ puro (≈1 mol) podem produzir 56 g de CaO."
+        "CaCO₃→CaO+CO₂: 100 g de CaCO₃ puro (≈1 mol) podem produzir 56 g de CaO.",
+        "Na decomposição CaCO₃→CaO+CO₂, 25 g de carbonato puro correspondem a 0,25 mol, usando M≈100 g/mol. Formam-se teoricamente 0,25 mol de CaO, ou 14 g, e 0,25 mol de CO₂, ou 11 g. Se a massa de CaO puro obtida for 11,2 g, a diferença para o teórico é 2,8 g e o rendimento é 80%."
       ],
       "warnings": [
         "Rendimento teórico não garante produção experimental."
@@ -14990,10 +15004,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Rendimento percentual": {
       "theory": [
-        "Rendimento percentual=produto real/produto teórico×100, usando unidades e pureza comparáveis."
+        "Rendimento percentual=produto real/produto teórico×100, usando unidades e pureza comparáveis.",
+        "O rendimento percentual compara a quantidade real de um produto com sua quantidade teórica: η=100×real/teórica. Numerador e denominador devem representar a mesma espécie, base e unidade. Rendimento não é pureza, conversão nem seletividade: um reagente pode ser consumido sem gerar exclusivamente o produto desejado. Em transformações sucessivas, rendimentos fracionários calculados em relação à quantidade disponível em cada etapa são multiplicados. Se a massa isolada contiver contaminantes ou solvente residual, deve-se corrigir a massa pelo teor do produto antes de interpretar o rendimento químico. Um resultado acima de 100% indica incompatibilidade com as hipóteses de produto puro e balanço correto. Em avaliações experimentais, descreva a espécie isolada e as perdas consideradas, distinguindo limitações químicas de perdas de recuperação."
       ],
       "worked": [
-        "Uma reação prevê 40 g de produto, mas fornece 30 g secos e puros. O rendimento é 30/40×100=75%."
+        "Uma reação prevê 40 g de produto, mas fornece 30 g secos e puros. O rendimento é 30/40×100=75%.",
+        "Uma sequência que produziria 50 g no cenário ideal tem rendimentos sucessivos de 80% e 75%. O fator global é 0,80×0,75=0,60, ou 60%; esperam-se 30 g. Se os 30 g isolados contiverem somente 90% do composto de interesse, a massa efetiva será 27 g e o rendimento corrigido será 27/50×100=54%."
       ],
       "warnings": [
         "Valor acima de 100% pode indicar impurezas, solvente residual ou erro de medição."
@@ -15004,10 +15020,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Pureza de reagentes": {
       "theory": [
-        "A fração de pureza representa a parcela mássica da espécie de interesse. Use m(puro)=m(amostra)×pureza/100 antes da estequiometria."
+        "A fração de pureza representa a parcela mássica da espécie de interesse. Use m(puro)=m(amostra)×pureza/100 antes da estequiometria.",
+        "A pureza mássica indica a proporção da substância de interesse na massa total de uma amostra. Para obter a massa efetiva, multiplique a massa bruta pela fração mássica de pureza. Em seguida utilize a massa molar da espécie ativa, e não da mistura. A hipótese de que as impurezas são inertes deve ser explícita; impurezas reativas podem demandar balanços independentes. A pureza pode ser expressa em diferentes bases, como fração molar, portanto verifique a unidade informada. Pureza caracteriza a composição do material inicial, enquanto rendimento caracteriza a obtenção do produto em relação à previsão teórica. É possível estimar a pureza por uma medida de produto quando a estequiometria e a conversão estão suficientemente estabelecidas. Não confunda a quantidade de material pesado com a quantidade de substância que reage."
       ],
       "worked": [
-        "Uma amostra de 125 g de CaCO₃ a 80% contém 100 g de CaCO₃, aproximadamente 1 mol."
+        "Uma amostra de 125 g de CaCO₃ a 80% contém 100 g de CaCO₃, aproximadamente 1 mol.",
+        "Uma amostra de 80 g de calcário contém 75% de CaCO₃ em massa e impurezas inertes. A massa efetiva é 60 g, ou 0,60 mol de CaCO₃. Pela relação 1:1 de CaCO₃→CaO+CO₂, prevê-se 0,60 mol de CO₂, correspondentes a 26,4 g. Com rendimento de obtenção de 90%, a massa real prevista é 23,76 g."
       ],
       "warnings": [
         "Pureza do reagente não é rendimento da reação."
@@ -15018,10 +15036,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Volume molar de gases": {
       "theory": [
-        "Para gás ideal, Vₘ=RT/P. O valor depende de pressão e temperatura; a 0 °C e 1 atm vale aproximadamente 22,4 L/mol."
+        "Para gás ideal, Vₘ=RT/P. O valor depende de pressão e temperatura; a 0 °C e 1 atm vale aproximadamente 22,4 L/mol.",
+        "Volume molar é o volume por quantidade de matéria, Vm=V/n. Para gases ideais, Vm=RT/P, variando com temperatura e pressão. O valor aproximado de 22,4 L/mol vale a 0 °C e 1 atm; a 0 °C e 1 bar, obtém-se aproximadamente 22,7 L/mol. A temperatura deve estar em kelvin e a pressão deve ser absoluta. A constante R precisa ter unidades coerentes com as demais grandezas. Proporções entre volumes de gases reacionais refletem proporções molares somente quando as condições de temperatura e pressão são iguais e a aproximação ideal é adequada. Gases reais desviam mais da idealidade a pressões elevadas e perto da condensação. Identifique as condições de referência do exercício antes de usar um volume molar tabelado."
       ],
       "worked": [
-        "A 0 °C e 1 atm, 0,5 mol de gás ideal ocupa cerca de 11,2 L."
+        "A 0 °C e 1 atm, 0,5 mol de gás ideal ocupa cerca de 11,2 L.",
+        "Para 0,50 mol de gás ideal a 300 K e 2,0 atm, use R=0,08206 L·atm·mol⁻¹·K⁻¹. V=nRT/P=0,50×0,08206×300/2,0≈6,15 L. A temperatura constante, reduzir a pressão para 1 atm dobra o volume para 12,31 L. Utilizar indiscriminadamente 22,4 L/mol daria 11,2 L e ignoraria as condições especificadas."
       ],
       "warnings": [
         "Não aplique 22,4 L/mol a qualquer condição."
