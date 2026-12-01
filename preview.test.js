@@ -37,6 +37,12 @@ test('preview HTML, assets, cache, access controls and script syntax',async t=>{
   assert.ok(html.includes('id="acad-more"'));
   assert.ok(html.includes('prefers-reduced-motion:reduce'));
   assert.ok(html.includes('atlas-media-entering'));
+  assert.equal([...html.matchAll(/class="hero-proof-item"/g)].length,4);
+  assert.equal([...html.matchAll(/catalog-status catalog-available/g)].length,12);
+  assert.ok(html.includes('Final premium pass — continuous visual system'));
+  assert.ok(html.includes('premium-metric-in'));
+  assert.ok(html.includes('premium-gallery-in'));
+  assert.ok(html.includes('confirme a liberação do Atlas antes da compra.'));
   assert.equal([...html.matchAll(/href="https:\/\/pay\.kiwify\.com\.br\/[^"]+"/g)].length,1);
   assert.ok(html.includes('data-commercial-action="checkout_click" data-commercial-placement="offer" href="https://pay.kiwify.com.br/pE7Jcf1"'));
   assert.ok(html.includes('<small>R$</small> 49,90'));
