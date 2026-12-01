@@ -4518,7 +4518,7 @@ export const sceneOverrides:Record<number,Partial<ExpandedScene>&{blocked?:boole
   },
   "199": {
     "label": "Próstata e vesícula seminal",
-    "description": "Esquema vetorial didático original, sem escala. Vista lateral esquemática, com anterior à esquerda. Uma vesícula seminal posterior à bexiga e um ducto deferente estão representados; as estruturas são pares.",
+    "description": "Esquema vetorial didático original, sem escala. Vista lateral esquemática, com anterior à esquerda. Uma vesícula seminal posterior à bexiga e um ducto deferente estão representados; as vesículas seminais e os ductos deferentes são pares.",
     "blocked": false,
     "mapped": true,
     "file": "05-anatomia-masculina-03-schematic.svg",
@@ -4866,7 +4866,7 @@ export const sceneOverrides:Record<number,Partial<ExpandedScene>&{blocked?:boole
   },
   "212": {
     "label": "Implantação inicial no endométrio",
-    "description": "Esquema vetorial didático original, sem escala. Modelo esquemático de blastocisto em adesão e início de invasão da mucosa uterina pelo polo embrionário. A progressão temporal não está representada em escala.",
+    "description": "Esquema vetorial didático original, sem escala. Blastocisto com polo embrionário orientado para a mucosa uterina; região trofoblástica em contato e início de invasão do endométrio. A progressão temporal não está em escala.",
     "blocked": false,
     "mapped": true,
     "file": "08-desenvolvimento-inicial-04-schematic.svg",
