@@ -7,6 +7,7 @@ const {pipeline}=require('node:stream');
 const root=__dirname;
 const mime=Object.freeze({'.webp':'image/webp','.png':'image/png','.svg':'image/svg+xml','.glb':'model/gltf-binary'});
 const html=fs.readFileSync(path.join(root,'index.html'));
+const gzipHtml=require('node:zlib').gzipSync(html,{level:6});
 const routes=new Map();
 function register(url,file,type){
   const full=path.join(root,file);
@@ -28,6 +29,10 @@ function createServer(){
   return http.createServer((req,res)=>{
     res.setHeader('X-Robots-Tag','noindex, nofollow');
     res.setHeader('X-Content-Type-Options','nosniff');
+    res.setHeader('X-Frame-Options','DENY');
+    res.setHeader('Referrer-Policy','no-referrer');
+    res.setHeader('Permissions-Policy','camera=(), microphone=(), geolocation=(), payment=()');
+    res.setHeader('Content-Security-Policy',"frame-ancestors 'none'; base-uri 'none'; object-src 'none'; form-action 'none'");
     res.setHeader('Cache-Control','no-store');
     if(req.method!=='GET'&&req.method!=='HEAD'){res.writeHead(405,{Allow:'GET, HEAD'});return res.end()}
     let pathname;try{pathname=new URL(req.url,'http://localhost').pathname}catch{res.writeHead(400);return res.end()}
@@ -47,8 +52,13 @@ function createServer(){
       return;
     }
     if(pathname!=='/'){res.writeHead(404,{'Content-Type':'text/plain'});return res.end(req.method==='HEAD'?undefined:'Not found')}
-    res.writeHead(200,{'Content-Type':'text/html; charset=utf-8','Content-Length':html.length});
-    res.end(req.method==='HEAD'?undefined:html);
+    const accept=String(req.headers['accept-encoding']||'').split(',').map(x=>x.trim());
+    const gzip=accept.some(x=>/^gzip(?:\s*;|$)/i.test(x)&&! /;\s*q\s*=\s*0(?:\.0*)?\s*$/i.test(x));
+    const body=gzip?gzipHtml:html;
+    res.setHeader('Vary','Accept-Encoding');
+    if(gzip)res.setHeader('Content-Encoding','gzip');
+    res.writeHead(200,{'Content-Type':'text/html; charset=utf-8','Content-Length':body.length});
+    res.end(req.method==='HEAD'?undefined:body);
   });
 }
 if(require.main===module)createServer().listen(Number(process.env.PORT)||3000,'0.0.0.0');

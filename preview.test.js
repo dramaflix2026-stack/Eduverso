@@ -11,6 +11,16 @@ test('preview HTML, assets, cache, access controls and script syntax',async t=>{
   const base='http://127.0.0.1:'+server.address().port;
   const page=await fetch(base+'/');assert.equal(page.status,200);assert.equal(page.headers.get('cache-control'),'no-store');assert.equal(page.headers.get('x-robots-tag'),'noindex, nofollow');
   const html=await page.text();
+  assert.equal(page.headers.get('x-frame-options'),'DENY');
+  assert.equal(page.headers.get('referrer-policy'),'no-referrer');
+  assert.match(page.headers.get('content-security-policy'),/frame-ancestors 'none'/);
+  assert.match(page.headers.get('permissions-policy'),/geolocation=\(\)/);
+  const identity=await fetch(base+'/',{headers:{'Accept-Encoding':'identity'}});
+  const gzip=await fetch(base+'/',{headers:{'Accept-Encoding':'gzip'}});
+  assert.equal(gzip.headers.get('content-encoding'),'gzip');
+  assert.ok(Number(gzip.headers.get('content-length'))<Number(identity.headers.get('content-length')));
+  assert.equal(await identity.text(),html);assert.equal(await gzip.text(),html);
+  console.log('HTML bytes raw/gzip:',Buffer.byteLength(html),gzip.headers.get('content-length'));
   assert.equal([...html.matchAll(/<section\b[^>]*>/g)].length,12);
   assert.equal([...html.matchAll(/data-atlas-system="[^"]+"/g)].length,12);
   assert.equal([...html.matchAll(/<li data-atlas-topic>/g)].length,96);

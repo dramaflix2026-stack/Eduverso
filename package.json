@@ -4,14 +4,16 @@
   "private": true,
   "scripts": {
     "start": "node server.js",
-    "postinstall": "node prepare-model.js && node optimize-images.js && node --test preview.test.js",
-    "test": "node --test preview.test.js"
+    "postinstall": "node prepare-model.js && node optimize-images.js && npm test",
+    "test": "node --test preview.test.js interactions.test.js",
+    "test:browser": "node browser.test.js"
   },
   "engines": {
     "node": "22.x"
   },
   "dependencies": {
-    "@google/model-viewer": "4.1.0"
+    "@google/model-viewer": "4.1.0",
+    "jsdom": "26.1.0"
   },
   "optionalDependencies": {
     "sharp": "0.34.5"
