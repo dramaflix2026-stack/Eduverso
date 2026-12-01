@@ -98,7 +98,9 @@ export async function downloadStudyPdf(request:PdfDocumentRequest):Promise<void>
    page.drawText(row,{x:LEFT,y:cy,size:12.2,font,color:rgb(.85,.79,.92)});cy-=20;
   }
   page.drawLine({start:{x:LEFT,y:244},end:{x:RIGHT,y:244},thickness:1,color:rgb(.43,.31,.62)});
-  page.drawText(request.sections.filter(s=>s.kind==="chapter"&&!/Referências|Gabarito|Atividades de fixação/.test(s.heading)).length.toString().padStart(2,"0")+"   CAPÍTULOS E SEÇÕES",{x:LEFT,y:209,size:11,font:bold,color:rgb(.91,.83,1)});
+  const numberedChapters=request.sections.filter(s=>s.kind==="chapter"&&/^\d{2,}\s{2}/.test(s.heading)).length;
+  const sectionCount=numberedChapters||request.sections.filter(s=>s.kind==="chapter"&&!/Referências|Gabarito|Atividades de fixação/.test(s.heading)).length;
+  page.drawText(sectionCount.toString().padStart(2,"0")+(numberedChapters?"   CAPÍTULOS":"   CAPÍTULOS E SEÇÕES"),{x:LEFT,y:209,size:11,font:bold,color:rgb(.91,.83,1)});
   page.drawText("TEORIA  /  EXEMPLOS  /  REVISÃO",{x:LEFT,y:179,size:9,font:bold,color:rgb(.71,.64,.85)});
   page.drawText("MATERIAL DIDÁTICO  -  EDUVERSO",{x:LEFT,y:66,size:8.5,font:bold,color:rgb(.70,.60,.82)});
   newPage();
@@ -154,6 +156,8 @@ export async function downloadStudyPdf(request:PdfDocumentRequest):Promise<void>
  }
  for(const section of request.sections){
   const kind=section.kind||"standard";
+  // The paginated contents already lists these exact chapters with page numbers.
+  if(tocPages.length&&kind==="summary"&&/^(Índice geral|O que você vai estudar)$/.test(section.heading))continue;
   if(section.pageBreakBefore&&y<720)newPage();
   const bodySize=kind==="answer"?10.3:kind==="question"?11:fontSize;
   const plainQuestion=!!request.examLayout&&kind==="question";
@@ -170,11 +174,15 @@ export async function downloadStudyPdf(request:PdfDocumentRequest):Promise<void>
   if(kind==="chapter"){
    // Capítulos curtos continuam na mesma página; mudanças ocorrem pelo espaço real.
    ensure(Math.min(totalHeight,155));
-   chapterNumber++;
-   if(bookletToc&&/^\d{2,}\s/.test(section.heading))chapterEntries.push({heading:section.heading,page:doc.getPageCount()});
-   page.drawRectangle({x:LEFT,y:y-6,width:42,height:21,color:purple});
-   page.drawText(String(chapterNumber).padStart(2,"0"),{x:LEFT+11,y:y,font:bold,size:10,color:white});
-   y-=34;
+   const explicitNumber=section.heading.match(/^(\d{2,})\s{2}/)?.[1];
+   if(bookletToc&&explicitNumber)chapterEntries.push({heading:section.heading,page:doc.getPageCount()});
+   // Introductory sections, theme dividers and answer keys must not advance chapter numbering.
+   if(!tocPages.length||explicitNumber){
+    const label=explicitNumber||String(++chapterNumber).padStart(2,"0");
+    page.drawRectangle({x:LEFT,y:y-6,width:42,height:21,color:purple});
+    page.drawText(label,{x:LEFT+11,y:y,font:bold,size:10,color:white});
+    y-=34;
+   }
    for(const row of headingLines){
     ensure(30);page.drawText(row,{x:LEFT,y,size:20,font:bold,color:navy});y-=27;
    }
