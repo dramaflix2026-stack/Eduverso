@@ -43,7 +43,8 @@ const {createServer}=require('./server');
       await page.locator('#study-reveal').click();assert.match(await page.locator('#study-answer').innerText(),/Aorta/);
       await page.locator('.trust-faq details summary').first().click();assert.equal(await page.locator('.trust-faq details').first().getAttribute('open'),'');
       if(width<=760){await page.locator('.mobile-menu summary').click();assert.ok(await page.locator('.mobile-menu nav').isVisible());await page.keyboard.press('Escape');assert.ok(!await page.locator('.mobile-menu nav').isVisible())}
-      assert.equal(await page.locator('a[data-commercial-action="support_click"]').count(),3);
+      assert.equal(await page.locator('a[data-commercial-action="support_click"]').count(),2);
+      assert.equal(await page.locator('a[data-commercial-action="checkout_click"]').getAttribute('href'),'https://pay.kiwify.com.br/pE7Jcf1');
       await page.locator('#preview-privacy summary').click();await page.locator('#preview-measure-enable').click();assert.match(await page.locator('#preview-measure-events').innerText(),/page_view/);
       await page.locator('#preview-measure-disable').click();assert.equal(await page.locator('#preview-measure-events').textContent(),'');
       assert.deepEqual(errors,[],'JavaScript page errors');

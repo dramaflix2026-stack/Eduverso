@@ -30,9 +30,11 @@ test('preview HTML, assets, cache, access controls and script syntax',async t=>{
   assert.ok(html.includes('id="preview-measure-enable"'));
   assert.ok(html.includes('id="preview-measure-disable"'));
   assert.ok(html.includes('Medição local desativada.'));
-  assert.equal([...html.matchAll(/data-commercial-action="support_click"/g)].length,3);
+  assert.equal([...html.matchAll(/data-commercial-action="support_click"/g)].length,2);
   assert.equal([...html.matchAll(/data-commercial-action="offer_click"/g)].length,5);
-  assert.ok(!/href="https:\/\/pay\.kiwify\.com\.br\//.test(html),'Unconfirmed checkout link');
+  assert.equal([...html.matchAll(/href="https:\/\/pay\.kiwify\.com\.br\/[^"]+"/g)].length,1);
+  assert.ok(html.includes('data-commercial-action="checkout_click" data-commercial-placement="offer" href="https://pay.kiwify.com.br/pE7Jcf1"'));
+  assert.ok(html.includes('<small>R$</small> 49,90'));
   assert.ok(!/<script[^>]+src="https?:\/\//.test(html),'External tracking script forbidden in preview');
   assert.ok(!/fbq\(|gtag\(|clarity\(/.test(html),'Live tracking forbidden in preview');
   assert.ok(html.includes('CNPJ: 65.879.205/0001-34'));

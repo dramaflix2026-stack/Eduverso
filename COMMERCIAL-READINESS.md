@@ -1,11 +1,8 @@
 # Atlas Premium — comercial e mensuração (prévia)
-A página permanece noindex, sem checkout e sem eventos externos. O suporte foi confirmado no app/page.tsx da branch main. O CNPJ foi copiado da mesma fonte. Os checkouts dos planos Estudante e Professor NÃO são checkout do Atlas. O controle do adicional está em app/api/atlas-premium/status/route.ts; a configuração efetiva de acesso da produção deve ser confirmada separadamente. Não foi alterado.
-## Checklist antes do lançamento
-- Confirmar preço, duração, modalidade, ID do produto e URL específica do checkout do Atlas; confirmar o que inclui e o fluxo de liberação após compra.
-- Confirmar procedimento de reembolso, documentos de termos e privacidade e validação/licenciamento do modelo 3D.
-- Migrar a página para a origem de produção aprovada e reutilizar o consentimento e a atribuição de app/commercial-attribution.ts; usar parâmetros de campanha permitidos somente após consentimento. Não enviar dados de conta, texto livre ou temas de estudo.
-- Integrar GA4/GTM e Meta às configurações confirmadas da produção; evitar duplicação entre tags; Clarity somente com as restrições e autorização explícita do app/clarity-tracking.tsx.
-- Conferir eventos em ambiente de teste e só ativar medição real no lançamento.
-## Contrato de eventos
-Eventos de teste em memória, opt-in e sem rede: page_view, offer_view (uma vez, título da oferta pelo menos 50% visível), offer_click, demo_click, demo_interaction, faq_open, support_click. Campos fixos: event, placement, product, environment. Nenhum identificador de visitante, texto de pesquisa, URL de campanha ou informação de saúde. A interface permite limpar os dados; recarregar a página apaga a sessão.
-Na produção, após consentimento e homologação: page_view para GA4/Meta PageView; offer_view para GA4 view_item e Meta ViewContent se produto confirmado; offer_click, demo_click, demo_interaction, faq_open e support_click são eventos customizados de intenção, não conversões de compra. CheckoutClick somente quando existir link confirmado e clique real; InitiateCheckout e Purchase são do checkout/integração de pagamento, como documentado em app/meta-pixel.tsx. Clique de WhatsApp não comprova lead ou venda. Não emitir Purchase no Atlas LP. Nenhum valor monetário fictício.
+A página permanece noindex e sem eventos externos. Por instrução expressa do proprietário, o card utiliza a oferta do plano Eduverso Estudante da LP principal (app/landing-pricing.tsx): R$ 49,90, pagamento único, sem mensalidades, checkout https://pay.kiwify.com.br/pE7Jcf1, ID 2ff451d0-e6c6-11f1-8587-35b29347523e. Não é um checkout separado do Atlas. O controle de acesso ao Atlas é independente (app/api/atlas-premium/status/route.ts); validar o acesso efetivo de compradores do plano antes da campanha. Não foi alterado. WhatsApp permanece apenas no suporte/rodapé.
+## Antes do lançamento
+- Validar o fluxo completo de compra e liberação do plano Estudante e a disponibilidade do Atlas para o comprador. Não executar compra de teste real sem autorização.
+- Confirmar documentos de termos e privacidade e licença do GLB. Garantia de 7 dias reproduz a oferta principal.
+- Integrar atribuição, GA4/GTM e Meta após consentimento, evitando duplicações. Clarity apenas com autorização explícita e as restrições do componente principal.
+## Eventos locais
+page_view, offer_view, offer_click, demo_click, demo_interaction, faq_open, support_click, checkout_click. Dados somente em memória após opt-in, sem rede. Checkout click não equivale a InitiateCheckout, Purchase ou venda. O checkout externo é responsável pelos eventos de pagamento. Nenhum pixel real ativado.

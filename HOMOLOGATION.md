@@ -11,3 +11,6 @@ Confirmar a execução dos testes de navegador e inspecionar visualmente os resu
 
 ## Isolamento da execução
 O primeiro build da homologação falhou em BUILD_IMAGE, sem diagnóstico detalhado. O workflow do GitHub terminou com falha sem etapas ou logs disponíveis. Os testes de DOM e navegador foram separados do build Railway: `npm test` executa somente o smoke test HTTP; o workflow instala jsdom e Playwright e executa `npm run test:interactions` e `npm run test:browser`. Não considerar aprovadas as suítes sem resultado de execução.
+
+## Atualização comercial posterior
+O usuário autorizou o checkout existente do plano Estudante (R$ 49,90). Smoke tests atualizados para aceitar somente esse endereço no card. A verificação de acesso ao Atlas após a compra, renderização real, licença e mensuração externa continuam pendentes.
