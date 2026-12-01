@@ -27,7 +27,7 @@ const systemIllustrations:Record<string,string>={
 };
 function SystemIllustration({id}:{id:string}){const [failed,setFailed]=useState(false);return <span className={styles.cardIllustration} aria-hidden="true">{systemIllustrations[id]&&!failed?<img src={systemIllustrations[id]} alt="" width={512} height={512} loading="lazy" decoding="async" onError={()=>setFailed(true)}/>:<span className={styles.cardIcon}><AtlasIcon id={id}/></span>}</span>}
 
-type Gate={authenticated:boolean;hasAccess:boolean;status:"guest"|"locked"|"active"|"unavailable"};
+type Gate={paidPlan?:"estudante"|"professor"|null;authenticated:boolean;hasAccess:boolean;status:"guest"|"locked"|"active"|"unavailable"};
 type View=typeof atlasViews[number]["id"];
 function SkullDiagram({view,select,active,unlocked}:{view:View;select:(id:string)=>void;active:string|null;unlocked:boolean}){
  const current=skullLandmarks.filter(item=>item.view===view);
@@ -79,6 +79,7 @@ export default function PremiumAtlasClient({mode="home",systemId="esqueletico"}:
    {mode!=="home"&&<div className={styles.returnLink}><Link href={mode==="lab"?"/atlas-premium/sistema/esqueletico":"/atlas-premium"}>← {mode==="lab"?"Sistema Esquelético":"Todos os sistemas"}</Link></div>}
 
    {mode==="home"&&<>
+    {gate.authenticated&&gate.paidPlan===null&&<section style={{padding:24,margin:"16px 0",border:"1px solid #7461a8",borderRadius:16}}><span className={styles.eyebrow}>SEU ACESSO GRATUITO</span><h2>Atlas liberado. Explore ainda mais com o Eduverso.</h2><p>Os demais recursos são exclusivos dos planos pagos.</p><div style={{display:"flex",flexWrap:"wrap",gap:12,margin:"16px 0"}}>{["Estudos escolares","ENEM e vestibulares","Medicina e simulados","Formações profissionais","Central de criação","Laboratório de redação"].map(label=><span key={label} style={{padding:10,border:"1px solid #7461a8",borderRadius:8}}>🔒 {label}</span>)}</div><Link className={styles.primary} href="/#planos">Conhecer os planos completos →</Link></section>}
     <section className={styles.hero+" "+styles.catalogHero}><div className={styles.heroCopy}><span className={styles.eyebrow}>ATLAS PREMIUM</span><h1>Anatomia em <em>cada detalhe.</em></h1><p>Explore estruturas, imagens interativas e desafios anatômicos.</p><a className={styles.primary} href="#catalog-title">Explorar sistemas <span aria-hidden="true">↓</span></a></div><div className={styles.heroPortrait} aria-hidden="true"><img src="/atlas-premium/nervoso/cerebro/lateral.png" alt="" width={1056} height={1408} decoding="async"/><span>ANATOMIA INTERATIVA</span></div><div className={styles.heroStats}><div><strong>{atlasAreas.length}</strong><small>Sistemas</small></div><div><strong>{atlasAreas.reduce((total,item)=>total+item.topics.length,0)}</strong><small>Áreas de estudo</small></div><div><strong>{16+Object.keys(nervosoLabs).length+Object.keys(cardiovascularLabs).length+Object.values(expandedLabs).reduce((n,labs)=>n+Object.keys(labs).length,0)}</strong><small>Laboratórios disponíveis</small></div></div></section>
     
     <section className={styles.catalog} aria-labelledby="catalog-title">
@@ -115,12 +116,12 @@ export default function PremiumAtlasClient({mode="home",systemId="esqueletico"}:
    {mode==="lab"&&<section className={styles.labPage}>
     <nav className={styles.crumb} aria-label="Caminho de navegação"><Link href="/atlas-premium">Atlas Premium</Link><span>›</span><Link href="/atlas-premium/sistema/esqueletico">Sistema Esquelético</Link><span>›</span><span>Crânio e face</span></nav>
     <div className={styles.sectionHead}><div><span className={styles.eyebrow}>LABORATÓRIO ANATÔMICO</span><h1>Crânio humano</h1><p>Quatro vistas em alta definição com marcadores e zoom. Imagens geradas por IA, pendentes de revisão anatômica. Modelo 3D real em preparação.</p></div><span className={styles.chip}>Demonstração</span></div>
-    <div className={styles.labGrid}><div className={styles.viewer}><div className={styles.tabs} role="group" aria-label="Selecionar vista">{atlasViews.map(item=><button key={item.id} type="button" className={view===item.id?styles.tabActive:""} onClick={()=>changeView(item.id)}>{item.label}</button>)}</div><SkullDiagram view={view} select={setActive} active={active} unlocked={gate.hasAccess}/><div className={styles.diagramNote}>Toque nos marcadores para identificar estruturas. A prévia é limitada até a compra do complemento.</div></div>
+    <div className={styles.labGrid}><div className={styles.viewer}><div className={styles.tabs} role="group" aria-label="Selecionar vista">{atlasViews.map(item=><button key={item.id} type="button" className={view===item.id?styles.tabActive:""} onClick={()=>changeView(item.id)}>{item.label}</button>)}</div><SkullDiagram view={view} select={setActive} active={active} unlocked={gate.hasAccess}/><div className={styles.diagramNote}>Toque nos marcadores para identificar estruturas. Entre na sua conta gratuita para liberar todos os marcadores.</div></div>
      <aside className={styles.details}><span className={styles.eyebrow}>ESTRUTURA SELECIONADA</span>{lessonDescription(selectedPoint,gate.hasAccess)}<div className={styles.divider}/><strong>Desafio rápido</strong><p>Qual osso participa da formação da testa?</p><div className={styles.quiz}>{["Frontal","Temporal","Occipital"].map(answer=><button type="button" key={answer} onClick={()=>setQuiz(answer)}>{answer}</button>)}</div>{quiz&&<div className={styles.answer} role="status">{quiz==="Frontal"?"✓ Correto! O frontal forma a região da testa.":"Ainda não. O osso frontal constitui a testa; tente novamente."}</div>}<div className={styles.divider}/><span className={styles.muted}>Material educativo, não diagnóstico. Imagens geradas por IA: detalhes e marcadores precisam de validação técnica.</span></aside></div>
     <div className={styles.returnLink}><Link href="/atlas-premium/sistema/esqueletico">← Voltar aos subitens do Sistema Esquelético</Link></div>
    </section>}
 
-   <footer className={styles.footer}>Atlas Premium Eduverso · <Link href="/plataforma">Voltar ao Eduverso</Link></footer>
+   <footer className={styles.footer}>Atlas Premium Eduverso · <Link href={gate.paidPlan?"/plataforma":"/#planos"}>{gate.paidPlan?"Voltar ao Eduverso":"Conhecer o Eduverso completo"}</Link></footer>
   </div>
  </div>;
 }
