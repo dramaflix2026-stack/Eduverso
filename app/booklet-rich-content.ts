@@ -20548,254 +20548,336 @@ const biologyEditorial:Record<string,Record<string,DeepChapter>> = {
   "Ecologia": {
     "Indivíduo, população e comunidade": {
       "theory": [
-        "Indivíduo é um organismo; população reúne indivíduos de uma espécie em área e período definidos; comunidade reúne populações de espécies distintas que coexistem e interagem."
+        "Indivíduo é um organismo; população reúne indivíduos de uma espécie em área e período definidos; comunidade reúne populações de espécies distintas que coexistem e interagem.",
+        "Um indivíduo é uma unidade organismal considerada em determinada análise. População reúne indivíduos da mesma espécie em área e intervalo definidos, permitindo investigar abundância, densidade, reprodução e sobrevivência. Comunidade abrange populações de diferentes espécies que coexistem e potencialmente interagem. A delimitação espacial depende da pergunta: organismos de uma lagoa podem ser estudados em conjunto ou em regiões específicas. A densidade populacional relaciona número de indivíduos e área ou volume, enquanto abundância é a quantidade total registrada. Comunidades podem ser descritas por riqueza, composição e distribuição das abundâncias. Interações entre populações incluem competição, predação e mutualismo. O ecossistema acrescenta componentes físicos e fluxos de matéria e energia. A identificação de níveis permite formular perguntas adequadas e evitar atribuir características coletivas a indivíduos isolados. Amostragens devem representar a escala escolhida."
       ],
       "worked": [
-        "Todos os indivíduos de uma espécie de peixe em um lago constituem uma população; peixes, algas, plantas e outros organismos juntos integram a comunidade."
+        "Todos os indivíduos de uma espécie de peixe em um lago constituem uma população; peixes, algas, plantas e outros organismos juntos integram a comunidade.",
+        "Em uma área de 200 m² são registrados 40 indivíduos de uma espécie vegetal e 20 de outra. As densidades observadas são 0,20 e 0,10 indivíduo por metro quadrado. Cada espécie integra uma população distinta na área, enquanto o conjunto das populações constitui parte da comunidade estudada. A densidade total não informa sozinha a composição."
       ],
       "warnings": [
         "Ecossistema inclui fatores abióticos, ao contrário da definição usual de comunidade."
       ],
       "check": [
-        "Uma população tem composição específica, não necessariamente todos os organismos de uma área."
+        "Uma população tem composição específica, não necessariamente todos os organismos de uma área.",
+        "Diferencie abundância de riqueza de espécies. Abundância conta indivíduos ou outras unidades definidas; riqueza corresponde ao número de espécies reconhecidas na amostragem."
       ]
     },
     "Cadeias alimentares": {
       "theory": [
-        "Cadeias alimentares representam transferências de matéria e energia por relações tróficas. Produtores assimilam energia; consumidores obtêm matéria orgânica de outros organismos; decompositores atuam sobre resíduos e organismos mortos."
+        "Cadeias alimentares representam transferências de matéria e energia por relações tróficas. Produtores assimilam energia; consumidores obtêm matéria orgânica de outros organismos; decompositores atuam sobre resíduos e organismos mortos.",
+        "Cadeias alimentares representam sequências simplificadas de relações de alimentação, com setas indicando a direção da transferência de matéria e energia do recurso para o consumidor. Produtores primários incorporam carbono inorgânico utilizando fontes de energia como luz ou reações químicas. Consumidores obtêm matéria orgânica de outros organismos, e podem ocupar posições tróficas diferentes conforme dieta. Decompositores processam matéria orgânica de diversos níveis, participando da transformação de nutrientes. Uma cadeia não descreve todas as relações de uma comunidade, pois organismos podem utilizar múltiplos recursos e sofrer predação por diferentes espécies. O nível trófico refere-se à função alimentar considerada, não a uma posição fixa universal da espécie. A transferência energética apresenta perdas associadas ao metabolismo e à matéria não assimilada. Mudanças em uma população podem afetar outros componentes da cadeia, mas o resultado depende das interações da teia completa."
       ],
       "worked": [
-        "Em capim→gafanhoto→sapo, o capim é produtor, o gafanhoto consumidor primário e o sapo consumidor secundário. As setas apontam para quem recebe energia e matéria."
+        "Em capim→gafanhoto→sapo, o capim é produtor, o gafanhoto consumidor primário e o sapo consumidor secundário. As setas apontam para quem recebe energia e matéria.",
+        "Considere capim → gafanhoto → sapo → serpente. O capim é produtor, o gafanhoto consumidor primário, o sapo secundário e a serpente terciária nesse exemplo. Se o sapo também consome uma presa predadora de herbívoros, sua posição trófica pode variar. As setas representam transferência alimentar, não direção de deslocamento dos animais."
       ],
       "warnings": [
         "Organismos reais podem participar de diversas cadeias e níveis tróficos."
       ],
       "check": [
-        "Decompositores atuam sobre materiais de diferentes níveis."
+        "Decompositores atuam sobre materiais de diferentes níveis.",
+        "Explique por que fungos decompositores não devem ser colocados apenas no último nível. Eles podem processar matéria orgânica originada em produtores e consumidores de diferentes posições."
       ]
     },
     "Fluxo de energia": {
       "theory": [
-        "Energia entra em muitos ecossistemas pela fotossíntese e flui pelas relações tróficas, sendo parcialmente dissipada como calor em processos metabólicos. Eficiência trófica é variável."
+        "Energia entra em muitos ecossistemas pela fotossíntese e flui pelas relações tróficas, sendo parcialmente dissipada como calor em processos metabólicos. Eficiência trófica é variável.",
+        "Energia entra em muitos ecossistemas principalmente pela fotossíntese, embora existam sistemas sustentados por produção quimiossintética. A produtividade primária bruta representa a energia incorporada por produtores em determinado intervalo; a produtividade líquida desconta a energia utilizada na respiração dos produtores. Parte da biomassa produzida é consumida, parte integra detritos e outra permanece acumulada. Consumidores utilizam energia para manutenção, atividade e crescimento, transferindo apenas parte da produção aos níveis seguintes. Energia não é reciclada de modo equivalente à matéria, pois transformações dissipam energia na forma de calor. Eficiências ecológicas variam com organismos, recursos e condições ambientais, de modo que a regra de dez por cento é aproximação didática, não lei universal. A comparação entre sistemas exige unidades de energia, área e tempo compatíveis. Biomassa instantânea e produtividade são grandezas distintas."
       ],
       "worked": [
-        "Com produção de 1000 kJ em um nível e transferência de 12% ao seguinte, este recebe 120 kJ. Uma nova transferência de 10% disponibiliza 12 kJ ao nível posterior."
+        "Com produção de 1000 kJ em um nível e transferência de 12% ao seguinte, este recebe 120 kJ. Uma nova transferência de 10% disponibiliza 12 kJ ao nível posterior.",
+        "Em um sistema hipotético, produtores apresentam produtividade líquida de 10.000 kJ por área e intervalo definidos. Se consumidores primários incorporam 12% dessa energia à sua produção, obtêm 1.200 kJ. Se consumidores secundários incorporam 15% dessa produção, obtêm 180 kJ. As eficiências diferentes ilustram por que transferências não seguem porcentagem fixa."
       ],
       "warnings": [
         "A regra de 10% é aproximação didática, não constante universal."
       ],
       "check": [
-        "Energia flui; elementos químicos podem ser reciclados."
+        "Energia flui; elementos químicos podem ser reciclados.",
+        "Diferencie fluxo de energia de ciclo da matéria. Elementos químicos podem retornar a reservatórios e ser reutilizados, enquanto energia útil é transformada e progressivamente dissipada."
       ]
     },
     "Ciclos biogeoquímicos": {
       "theory": [
-        "Ciclos biogeoquímicos descrevem circulação de elementos entre organismos e reservatórios ambientais por processos físicos, químicos e biológicos. Taxas e reservatórios variam entre elementos."
+        "Ciclos biogeoquímicos descrevem circulação de elementos entre organismos e reservatórios ambientais por processos físicos, químicos e biológicos. Taxas e reservatórios variam entre elementos.",
+        "Ciclos biogeoquímicos descrevem a movimentação de elementos e compostos entre organismos e compartimentos físicos, como atmosfera, água, solo e rochas. Reservatórios possuem quantidades e tempos de permanência diferentes, e fluxos representam transferências entre eles por unidade de tempo. Processos biológicos, químicos e físicos modificam a distribuição de nutrientes. Fotossíntese, respiração e decomposição participam do ciclo do carbono; transformações microbianas são importantes para o nitrogênio; intemperismo e sedimentação influenciam o fósforo. A matéria é conservada em um balanço adequado, mas sua forma química e disponibilidade podem mudar. Atividades humanas podem alterar velocidades de transferência e gerar desequilíbrios, mesmo sem criar novos átomos de um elemento. A avaliação de um ciclo depende da escala temporal e da fronteira escolhida. Ciclos não funcionam como sequências fechadas de etapas idênticas em todo ambiente, pois apresentam caminhos simultâneos e interações."
       ],
       "worked": [
-        "Carbono atmosférico é assimilado na fotossíntese e retorna por respiração, decomposição e combustão; parte permanece armazenada em sedimentos e outros reservatórios."
+        "Carbono atmosférico é assimilado na fotossíntese e retorna por respiração, decomposição e combustão; parte permanece armazenada em sedimentos e outros reservatórios.",
+        "Em um reservatório hipotético de carbono, entram 80 unidades em determinado intervalo e saem 65. Desconsiderando outros fluxos, a quantidade armazenada aumenta 15 unidades. O cálculo não identifica sozinho os processos responsáveis, mas permite verificar coerência de um modelo com as transferências medidas."
       ],
       "warnings": [
         "Matéria circula, mas a energia disponível não é reciclada de modo equivalente."
       ],
       "check": [
-        "Microrganismos participam intensamente de ciclos de nutrientes."
+        "Microrganismos participam intensamente de ciclos de nutrientes.",
+        "Diferencie estoque de fluxo: estoque representa quantidade acumulada em um compartimento; fluxo expressa quantidade transferida por unidade de tempo. Um reservatório grande pode ter fluxo pequeno."
       ]
     },
     "Níveis de organização": {
       "theory": [
-        "Ecologia analisa processos em escalas como organismo, população, comunidade, ecossistema, paisagem e biosfera. Cada escala permite formular perguntas e medir variáveis específicas."
+        "Ecologia analisa processos em escalas como organismo, população, comunidade, ecossistema, paisagem e biosfera. Cada escala permite formular perguntas e medir variáveis específicas.",
+        "Os níveis ecológicos organizam perguntas sobre relações entre organismos e ambiente em diferentes escalas. Indivíduos apresentam características e respostas fisiológicas; populações permitem analisar sobrevivência, reprodução, dispersão e frequência de variantes. Comunidades incluem populações de diferentes espécies e relações ecológicas. Ecossistemas incorporam componentes abióticos e processos como produtividade, decomposição e circulação de nutrientes. Paisagens reúnem áreas e ecossistemas conectados ou fragmentados; biomas abrangem grandes conjuntos associados a condições climáticas, vegetação e história ambiental. Biosfera corresponde ao conjunto de regiões terrestres onde ocorre vida. Limites ecológicos dependem do fenômeno investigado e não são necessariamente fronteiras rígidas. Propriedades de um nível emergem de interações entre componentes e podem exigir métodos específicos. Um processo medido em indivíduos não deve ser extrapolado automaticamente para comunidades. Escalas espaciais e temporais devem ser explicitadas na interpretação."
       ],
       "worked": [
-        "Densidade de uma espécie pertence à análise populacional; produtividade primária e balanço de nutrientes são medidas frequentemente usadas em ecossistemas."
+        "Densidade de uma espécie pertence à análise populacional; produtividade primária e balanço de nutrientes são medidas frequentemente usadas em ecossistemas.",
+        "Uma pesquisa mede crescimento de árvores individuais, estima densidade de uma espécie em um fragmento e registra riqueza de espécies arbóreas. Esses dados representam, respectivamente, aspectos de indivíduos, população e comunidade. Se incluir solo, água, luz e fluxos de carbono, amplia a análise para processos ecossistêmicos."
       ],
       "warnings": [
         "Não extrapole diretamente resultados de uma escala para outra sem justificar o mecanismo."
       ],
       "check": [
-        "Biosfera engloba as regiões da Terra onde ocorre vida."
+        "Biosfera engloba as regiões da Terra onde ocorre vida.",
+        "Classifique a análise de temperatura, nutrientes e organismos de uma lagoa como investigação de ecossistema. A comunidade inclui seus componentes biológicos, mas não abrange sozinha todo o sistema físico."
       ]
     },
     "Habitat e nicho": {
       "theory": [
-        "Habitat é o ambiente em que um organismo vive; nicho inclui condições, recursos e interações relacionados à persistência de uma população. Nicho realizado pode diferir do potencial por interações bióticas."
+        "Habitat é o ambiente em que um organismo vive; nicho inclui condições, recursos e interações relacionados à persistência de uma população. Nicho realizado pode diferir do potencial por interações bióticas.",
+        "Habitat descreve o ambiente onde um organismo vive, incluindo condições espaciais e características relevantes. Nicho ecológico abrange condições toleradas, recursos utilizados e relações que influenciam sobrevivência e reprodução. O nicho fundamental representa condições e recursos potencialmente utilizáveis em determinado modelo, enquanto o realizado incorpora restrições e efeitos das interações efetivas. Competição pode limitar a distribuição de uma espécie, e relações benéficas podem permitir sua ocorrência em condições adicionais. Espécies que compartilham habitat não necessariamente utilizam os mesmos recursos, horários ou regiões. A diferenciação de nichos pode contribuir para coexistência, mas não implica ausência de competição. O nicho não corresponde simplesmente ao endereço do organismo nem a uma função única. Sua investigação exige dados sobre tolerâncias, dieta, comportamento, reprodução e condições ambientais. Relações podem mudar com idade, estação e escala de observação."
       ],
       "worked": [
-        "Duas aves podem viver na mesma floresta, mas explorar alimentos ou estratos diferentes, reduzindo sobreposição de nichos."
+        "Duas aves podem viver na mesma floresta, mas explorar alimentos ou estratos diferentes, reduzindo sobreposição de nichos.",
+        "Duas espécies de aves vivem na mesma floresta. Uma captura insetos no dossel durante o dia; outra explora recursos próximos ao solo em horários diferentes. Elas compartilham habitat em escala ampla, mas utilizam dimensões distintas de nicho. A coexistência ainda depende de outras interações e disponibilidade de recursos."
       ],
       "warnings": [
         "Nicho não é simplesmente o endereço físico da espécie."
       ],
       "check": [
-        "Competição pode restringir o nicho realizado."
+        "Competição pode restringir o nicho realizado.",
+        "Diferencie habitat de nicho por meio de um exemplo. O habitat indica onde a espécie ocorre; o nicho descreve como utiliza condições e recursos e se relaciona com o ambiente."
       ]
     },
     "Fatores bióticos e abióticos": {
       "theory": [
-        "Fatores bióticos resultam de organismos e suas interações; fatores abióticos incluem temperatura, água, luminosidade, salinidade e características físico-químicas do ambiente."
+        "Fatores bióticos resultam de organismos e suas interações; fatores abióticos incluem temperatura, água, luminosidade, salinidade e características físico-químicas do ambiente.",
+        "Fatores abióticos são componentes físicos e químicos que influenciam organismos, como temperatura, luminosidade, água, pH e disponibilidade de nutrientes minerais. Fatores bióticos envolvem organismos e interações, incluindo competição, predação, parasitismo e mutualismo. Seus efeitos podem atuar de forma combinada: temperatura influencia metabolismo e também modifica atividade de consumidores e decompositores. A tolerância a uma condição depende da espécie, estágio de vida e interação com outros fatores. Um recurso limitante é aquele cuja disponibilidade restringe determinado processo nas condições consideradas. Alterar um fator pode deslocar a limitação para outro, portanto respostas não são necessariamente lineares. Organismos também modificam componentes abióticos, como ocorre quando vegetação altera sombreamento, umidade e características do solo. Estudos observacionais precisam distinguir associação de causalidade, e experimentos devem controlar variáveis relevantes. A classificação dos fatores facilita formular hipóteses, mas não implica independência entre eles."
       ],
       "worked": [
-        "Crescimento de planta pode depender simultaneamente de luz disponível, um fator abiótico, e de herbivoria, uma interação biótica."
+        "Crescimento de planta pode depender simultaneamente de luz disponível, um fator abiótico, e de herbivoria, uma interação biótica.",
+        "Em um lago, a disponibilidade de luz diminui com profundidade, enquanto herbívoros consomem algas. A biomassa algal resulta de produção e perdas, podendo ser influenciada simultaneamente por iluminação, nutrientes e alimentação dos consumidores. Uma redução observada não identifica isoladamente qual fator causou a mudança."
       ],
       "warnings": [
         "Fatores ambientais frequentemente interagem; não atribua um efeito observado automaticamente a uma única variável."
       ],
       "check": [
-        "pH do solo é fator abiótico."
+        "pH do solo é fator abiótico.",
+        "Classifique luminosidade como fator abiótico e consumo de algas por animais como interação biótica. Explique como ambos podem modificar a quantidade de produtores na mesma região."
       ]
     },
     "Produtores e consumidores": {
       "theory": [
-        "Produtores autotróficos sintetizam matéria orgânica a partir de fontes inorgânicas de carbono, usando energia luminosa ou química. Consumidores obtêm matéria orgânica de outros organismos."
+        "Produtores autotróficos sintetizam matéria orgânica a partir de fontes inorgânicas de carbono, usando energia luminosa ou química. Consumidores obtêm matéria orgânica de outros organismos.",
+        "Produtores primários sintetizam compostos orgânicos a partir de carbono inorgânico utilizando energia luminosa ou energia de transformações químicas. Plantas, algas e determinados microrganismos podem desempenhar essa função. Consumidores utilizam matéria orgânica produzida por outros organismos, incluindo herbívoros, carnívoros e onívoros. Essas categorias descrevem relações alimentares, não classificações taxonômicas rígidas. Organismos mixotróficos podem combinar estratégias nutricionais conforme condições. Decompositores e detritívoros participam do processamento de matéria orgânica morta por mecanismos distintos, contribuindo para ciclagem de nutrientes. A produtividade dos produtores oferece suporte energético para numerosos sistemas, mas consumidores podem depender também de recursos importados de outros ecossistemas. Uma espécie onívora pode ocupar mais de uma posição trófica. A identificação de produtores exige compreender a fonte de carbono e energia, e não apenas presença de pigmentos ou ausência de movimento."
       ],
       "worked": [
-        "Em ecossistema aquático, fitoplâncton pode atuar como produtor; zooplâncton herbívoro como consumidor primário; peixes predadores em níveis superiores."
+        "Em ecossistema aquático, fitoplâncton pode atuar como produtor; zooplâncton herbívoro como consumidor primário; peixes predadores em níveis superiores.",
+        "Em um ambiente hipotético, algas fixam carbono utilizando luz, pequenos animais ingerem algas e peixes consomem esses animais. As algas são produtoras, os pequenos animais consumidores primários e os peixes consumidores secundários nessa relação. Se um peixe também consome diretamente algas, sua posição muda conforme o recurso utilizado."
       ],
       "warnings": [
         "Produtor não significa organismo que cria energia do nada."
       ],
       "check": [
-        "Quimioautotróficos também podem sustentar produção primária."
+        "Quimioautotróficos também podem sustentar produção primária.",
+        "Explique por que produtor não significa organismo que cria energia. Produtores convertem energia de fontes disponíveis e incorporam matéria a compostos orgânicos, respeitando os balanços físicos."
       ]
     },
     "Teias alimentares": {
       "theory": [
-        "Teias representam redes de relações alimentares, incluindo múltiplas presas e consumidores. Alterações em uma população podem produzir efeitos diretos e indiretos em outros níveis."
+        "Teias representam redes de relações alimentares, incluindo múltiplas presas e consumidores. Alterações em uma população podem produzir efeitos diretos e indiretos em outros níveis.",
+        "Teias alimentares representam redes de relações tróficas que incluem múltiplas cadeias interligadas. Organismos podem consumir diferentes recursos e servir de alimento a vários consumidores, criando caminhos alternativos de transferência de matéria e energia. A intensidade de cada interação pode variar com disponibilidade, estação, idade e comportamento. Um diagrama qualitativo informa relações possíveis ou observadas, mas não expressa automaticamente a quantidade de energia transferida. Espécies onívoras podem ocupar diferentes posições tróficas. Alterações em uma população podem gerar efeitos indiretos em outras por mudanças de recursos, consumidores ou competidores. A complexidade da teia pode modificar estabilidade, mas não garante resistência a toda perturbação. Decompositores conectam matéria orgânica de diferentes origens a processos de transformação de nutrientes. A interpretação exige seguir a direção das setas e reconhecer o significado definido pelo diagrama. Redes reais podem incluir relações não alimentares adicionais."
       ],
       "worked": [
-        "Se uma ave consome insetos herbívoros e sementes, ocupa posições tróficas diferentes conforme o alimento; a redução de predadores pode alterar a abundância de herbívoros."
+        "Se uma ave consome insetos herbívoros e sementes, ocupa posições tróficas diferentes conforme o alimento; a redução de predadores pode alterar a abundância de herbívoros.",
+        "Imagine uma teia com sementes consumidas por roedores e aves, enquanto serpentes consomem roedores e aves de rapina consomem diferentes presas. A redução de uma presa pode modificar a dieta dos consumidores, dependendo da disponibilidade de alternativas. A cadeia isolada não permite prever completamente essa resposta."
       ],
       "warnings": [
         "Uma teia não prevê automaticamente a intensidade de todos os efeitos ecológicos."
       ],
       "check": [
-        "Onívoros podem ocupar diferentes níveis tróficos."
+        "Onívoros podem ocupar diferentes níveis tróficos.",
+        "Diferencie efeito direto de efeito indireto em uma teia. Uma serpente consome roedores diretamente; mudanças na abundância de sementes associadas à redução de roedores podem constituir efeitos indiretos."
       ]
     },
     "Pirâmides ecológicas": {
       "theory": [
-        "Pirâmides de número, biomassa e energia representam grandezas distintas por nível trófico. A pirâmide de energia, expressa por área e tempo comparáveis, mostra redução da energia transferida entre níveis."
+        "Pirâmides de número, biomassa e energia representam grandezas distintas por nível trófico. A pirâmide de energia, expressa por área e tempo comparáveis, mostra redução da energia transferida entre níveis.",
+        "Pirâmides ecológicas representam grandezas associadas aos níveis tróficos, como número de organismos, biomassa ou energia. A pirâmide de números utiliza contagem de indivíduos e pode apresentar inversão quando poucos organismos grandes sustentam muitos consumidores pequenos. A pirâmide de biomassa expressa massa de organismos em determinada área ou volume e momento, podendo apresentar inversão em sistemas com produtores de renovação rápida. A pirâmide de energia considera produção ou transferência por área e tempo, mostrando redução de energia disponível para níveis sucessivos quando comparadas grandezas coerentes. Não se deve confundir biomassa instantânea com produtividade. A definição das categorias e a unidade utilizada determinam a interpretação. Organismos onívoros e fluxos detritais podem exigir representações mais complexas que uma pirâmide simples. Valores dependem da fronteira do sistema e do intervalo de observação."
       ],
       "worked": [
-        "Em ambiente aquático, biomassa instantânea de fitoplâncton pode ser menor que a de consumidores por sua renovação rápida, sem contrariar o fluxo de energia."
+        "Em ambiente aquático, biomassa instantânea de fitoplâncton pode ser menor que a de consumidores por sua renovação rápida, sem contrariar o fluxo de energia.",
+        "Em uma área hipotética, produtores apresentam 2.000 kJ de produção líquida por mês e consumidores primários 240 kJ. A razão é 240/2.000=12%. Se consumidores possuem biomassa instantânea maior que a dos produtores, isso não contradiz necessariamente o fluxo energético: produtores podem apresentar renovação mais rápida."
       ],
       "warnings": [
         "Não confunda biomassa acumulada com produtividade por unidade de tempo."
       ],
       "check": [
-        "Pirâmides de números e biomassa podem apresentar inversões."
+        "Pirâmides de números e biomassa podem apresentar inversões.",
+        "Identifique qual pirâmide utiliza unidades de energia por área e tempo. Uma representação com quilogramas por hectare sem intervalo temporal corresponde a biomassa, não a produtividade energética."
       ]
     },
     "Ciclo da água": {
       "theory": [
-        "Evaporação, transpiração, condensação, precipitação, infiltração e escoamento conectam reservatórios hídricos. Cobertura vegetal e ocupação do solo influenciam fluxos e armazenamento."
+        "Evaporação, transpiração, condensação, precipitação, infiltração e escoamento conectam reservatórios hídricos. Cobertura vegetal e ocupação do solo influenciam fluxos e armazenamento.",
+        "O ciclo hidrológico descreve transferências de água entre atmosfera, oceanos, continentes, organismos e reservatórios subterrâneos. Evaporação e transpiração transferem água para atmosfera; condensação e precipitação participam de seu retorno. Infiltração alimenta água no solo e pode contribuir para recarga subterrânea, enquanto escoamento transporta água para rios e outros compartimentos. A distribuição depende de energia solar, gravidade, clima, vegetação e características do terreno. A evapotranspiração reúne perdas por evaporação e transpiração em balanços de superfície. Atividades humanas podem alterar os fluxos por impermeabilização, mudanças de cobertura vegetal, captação e armazenamento. A água transporta substâncias dissolvidas e partículas, de modo que o ciclo não garante eliminação automática de contaminantes. A disponibilidade para organismos depende da localização, qualidade e velocidade de renovação. Balanços hídricos devem especificar área, intervalo, entradas, saídas e variação de armazenamento."
       ],
       "worked": [
-        "Uma bacia impermeabilizada tende a apresentar maior escoamento superficial e menor infiltração, dependendo de relevo, chuva e drenagem."
+        "Uma bacia impermeabilizada tende a apresentar maior escoamento superficial e menor infiltração, dependendo de relevo, chuva e drenagem.",
+        "Uma bacia hipotética recebe 120 mm de precipitação em um mês. A evapotranspiração corresponde a 45 mm e o escoamento a 55 mm. Admitindo ausência de outros fluxos, a variação de armazenamento é 120−45−55=20 mm. O resultado representa água retida adicionalmente no sistema naquele intervalo."
       ],
       "warnings": [
         "Não suponha que a água permaneça o mesmo tempo em todos os reservatórios."
       ],
       "check": [
-        "Evapotranspiração inclui evaporação e transpiração."
+        "Evapotranspiração inclui evaporação e transpiração.",
+        "Diferencie infiltração de escoamento superficial. A primeira transfere água para o solo; o segundo desloca água pela superfície. A proporção depende das condições do terreno e da precipitação."
       ]
     },
     "Ciclo do carbono": {
       "theory": [
-        "Carbono circula entre atmosfera, oceanos, biosfera e geosfera. Fotossíntese fixa carbono; respiração e decomposição liberam compostos carbonados; atividades humanas alteram fluxos entre reservatórios."
+        "Carbono circula entre atmosfera, oceanos, biosfera e geosfera. Fotossíntese fixa carbono; respiração e decomposição liberam compostos carbonados; atividades humanas alteram fluxos entre reservatórios.",
+        "Carbono circula entre atmosfera, organismos, solos, oceanos e reservatórios geológicos em diferentes formas químicas. A fotossíntese incorpora carbono inorgânico em compostos orgânicos; respiração e decomposição podem devolver carbono como dióxido de carbono e outras formas, dependendo das condições. Oceanos trocam carbono com a atmosfera e armazenam carbono dissolvido e em materiais biológicos e sedimentares. Processos geológicos atuam em escalas temporais longas. A combustão de combustíveis fósseis transfere carbono de reservatórios geológicos para o sistema atmosférico e outros compartimentos. Mudanças de cobertura vegetal também podem alterar armazenamento e fluxos. Estoques de carbono e emissões devem ser distinguidos: um estoque pode diminuir quando saídas superam entradas. O balanço depende da fronteira escolhida e dos processos incluídos. A regulação climática relaciona-se a formas de carbono atmosférico e outros fatores, sem equivaler simplesmente à quantidade total de carbono terrestre."
       ],
       "worked": [
-        "Queima de combustíveis fósseis transfere carbono de reservatórios geológicos à atmosfera, contribuindo para o aumento de CO₂ atmosférico."
+        "Queima de combustíveis fósseis transfere carbono de reservatórios geológicos à atmosfera, contribuindo para o aumento de CO₂ atmosférico.",
+        "Uma área vegetal hipotética incorpora 100 unidades de carbono por fotossíntese em determinado intervalo e libera 70 por respiração e decomposição dentro da fronteira analisada. Se não houver outros fluxos, acumula 30 unidades. Uma perda adicional de 40 unidades por remoção de biomassa faria o balanço final ser negativo em dez unidades."
       ],
       "warnings": [
         "Fluxos naturais grandes não anulam automaticamente um fluxo antropogênico líquido adicional."
       ],
       "check": [
-        "Oceanos podem atuar como reservatórios de carbono."
+        "Oceanos podem atuar como reservatórios de carbono.",
+        "Explique por que uma floresta pode armazenar grande quantidade de carbono sem necessariamente apresentar alto aumento anual desse estoque. Estoque acumulado e taxa líquida de armazenamento são grandezas distintas."
       ]
     },
     "Ciclo do nitrogênio": {
       "theory": [
-        "Fixação converte N₂ em formas biologicamente acessíveis; amonificação libera nitrogênio de matéria orgânica; nitrificação oxida amônio a nitrito e nitrato; desnitrificação pode devolver nitrogênio à atmosfera."
+        "Fixação converte N₂ em formas biologicamente acessíveis; amonificação libera nitrogênio de matéria orgânica; nitrificação oxida amônio a nitrito e nitrato; desnitrificação pode devolver nitrogênio à atmosfera.",
+        "Nitrogênio integra aminoácidos, proteínas e ácidos nucleicos, mas grande parte dos organismos não utiliza diretamente o N₂ atmosférico como fonte nutritiva. Fixação biológica realizada por determinados microrganismos converte nitrogênio molecular em formas biologicamente disponíveis. Amonificação transforma nitrogênio orgânico em formas amoniacais; nitrificação envolve oxidação microbiana de compostos nitrogenados, podendo produzir nitrito e nitrato. Plantas e outros organismos assimilam formas disponíveis e incorporam nitrogênio a moléculas orgânicas. Desnitrificação pode devolver nitrogênio à atmosfera em condições apropriadas, e outros processos microbianos também participam do ciclo. A disponibilidade depende de condições do solo, oxigênio, água, composição química e comunidades microbianas. Fertilizantes e efluentes podem aumentar aportes de nutrientes e alterar sistemas aquáticos. Não se deve interpretar todas as transformações como uma sequência obrigatória em todo ambiente. O balanço distingue nitrogênio total de formas químicas específicas."
       ],
       "worked": [
-        "Bactérias simbióticas em nódulos de leguminosas podem fixar N₂, favorecendo disponibilidade de nitrogênio no sistema."
+        "Bactérias simbióticas em nódulos de leguminosas podem fixar N₂, favorecendo disponibilidade de nitrogênio no sistema.",
+        "Em um sistema agrícola fictício entram 100 unidades de nitrogênio disponível. São incorporadas 55 à biomassa colhida, 20 permanecem no solo e 25 saem por processos de perda considerados. A soma fecha o balanço de 100 unidades, mas a identificação de cada rota exige medições específicas."
       ],
       "warnings": [
         "A maioria das plantas não fixa diretamente N₂ atmosférico por enzimas próprias."
       ],
       "check": [
-        "Nitrificação e desnitrificação são processos distintos."
+        "Nitrificação e desnitrificação são processos distintos.",
+        "Diferencie fixação de nitrogênio e nitrificação. A fixação transforma N₂ em formas reativas; a nitrificação transforma compostos nitrogenados reduzidos por oxidação microbiana em condições adequadas."
       ]
     },
     "Competição": {
       "theory": [
-        "Competição ocorre quando indivíduos ou espécies compartilham recursos limitantes, reduzindo desempenho relativo de participantes. Pode ser intraespecífica ou interespecífica e ocorrer por exploração ou interferência."
+        "Competição ocorre quando indivíduos ou espécies compartilham recursos limitantes, reduzindo desempenho relativo de participantes. Pode ser intraespecífica ou interespecífica e ocorrer por exploração ou interferência.",
+        "Competição ecológica ocorre quando organismos utilizam recursos limitados de modo que a utilização por um reduz disponibilidade ou acesso para outros. Pode ocorrer dentro de uma espécie, competição intraespecífica, ou entre espécies, interespecífica. Recursos incluem alimento, luz, água, espaço e locais de reprodução. Na competição por exploração, organismos reduzem indiretamente recursos disponíveis; na interferência, interações diretas podem limitar acesso. A intensidade depende da abundância dos recursos, sobreposição de nichos e condições ambientais. Exclusão competitiva representa um resultado possível em modelos específicos, mas coexistência pode ocorrer por diferenciação de nicho, variação temporal e espacial ou outros mecanismos. Competição pode influenciar crescimento, sobrevivência e reprodução, sem exigir confronto físico. A associação entre duas espécies em uma área não demonstra competição automaticamente. Experimentos com diferentes densidades e disponibilidades de recursos ajudam a avaliar efeitos causais."
       ],
       "worked": [
-        "Duas plantas crescendo próximas podem disputar luz, água e nutrientes; o efeito depende da disponibilidade de recursos e das características das espécies."
+        "Duas plantas crescendo próximas podem disputar luz, água e nutrientes; o efeito depende da disponibilidade de recursos e das características das espécies.",
+        "Em um experimento hipotético, plantas da espécie A crescem isoladamente e junto à espécie B, mantendo condições comparáveis. Se A apresenta menor crescimento na presença de B, o resultado é compatível com competição, mas também pode envolver outros efeitos. Medidas de água, luz e nutrientes ajudam a investigar o mecanismo."
       ],
       "warnings": [
         "Coexistência não exclui competição, e competição não leva necessariamente à exclusão em toda condição."
       ],
       "check": [
-        "Competição intraespecífica ocorre entre indivíduos da mesma espécie."
+        "Competição intraespecífica ocorre entre indivíduos da mesma espécie.",
+        "Classifique disputa por luz entre indivíduos de uma mesma espécie como competição intraespecífica. Entre espécies distintas, a competição é interespecífica, mesmo sem interação física direta."
       ]
     },
     "Predação e herbivoria": {
       "theory": [
-        "Predação envolve consumo de presas por predadores; herbivoria envolve consumo de tecidos ou produtos vegetais. Essas interações influenciam abundância, comportamento e seleção natural."
+        "Predação envolve consumo de presas por predadores; herbivoria envolve consumo de tecidos ou produtos vegetais. Essas interações influenciam abundância, comportamento e seleção natural.",
+        "Predação envolve obtenção de alimento por um organismo que captura e consome outro organismo, enquanto herbivoria envolve consumo de tecidos ou partes de produtores, frequentemente sem morte imediata do organismo inteiro. Essas relações influenciam abundância, comportamento e distribuição de recursos e consumidores. Presas e plantas podem apresentar defesas físicas, químicas ou comportamentais, cuja evolução depende de efeitos sobre reprodução e sobrevivência. Predadores podem responder à disponibilidade de presas por alterações de consumo e abundância. A dinâmica não é necessariamente uma oscilação regular, pois depende de alternativas alimentares, refúgios, clima e outras interações. Herbivoria pode alterar crescimento vegetal e composição de comunidades. Cascatas tróficas descrevem efeitos indiretos que se propagam entre níveis alimentares. A intensidade da interação varia entre sistemas e não pode ser inferida apenas pela presença das espécies. A análise deve considerar quantidade consumida e consequências populacionais."
       ],
       "worked": [
-        "A remoção de predadores pode favorecer aumento de herbívoros e redução de biomassa vegetal em certas teias, caracterizando possível cascata trófica."
+        "A remoção de predadores pode favorecer aumento de herbívoros e redução de biomassa vegetal em certas teias, caracterizando possível cascata trófica.",
+        "Em uma teia hipotética, um predador reduz a abundância de herbívoros que consomem uma planta. Caso não existam outros fatores limitantes importantes, a biomassa vegetal pode aumentar. Essa é uma possível cascata trófica, mas não constitui previsão universal, pois herbívoros e plantas podem responder por caminhos alternativos."
       ],
       "warnings": [
         "Herbivoria não implica morte da planta inteira."
       ],
       "check": [
-        "Efeitos de predadores podem ocorrer também por mudanças comportamentais das presas."
+        "Efeitos de predadores podem ocorrer também por mudanças comportamentais das presas.",
+        "Diferencie defesa adquirida durante a vida de adaptação evolutiva hereditária. Alterações de comportamento diante de predadores não demonstram, isoladamente, mudança genética populacional."
       ]
     },
     "Mutualismo": {
       "theory": [
-        "Mutualismo descreve interação em que ambos os parceiros recebem benefícios nas condições consideradas. Pode ser obrigatório ou facultativo, com efeitos dependentes do ambiente."
+        "Mutualismo descreve interação em que ambos os parceiros recebem benefícios nas condições consideradas. Pode ser obrigatório ou facultativo, com efeitos dependentes do ambiente.",
+        "Mutualismo é uma interação em que os participantes apresentam benefícios líquidos em condições definidas. Pode envolver troca de recursos, proteção, transporte ou serviços ecológicos. Em associações obrigatórias, a dependência pode ser elevada para determinada função ou ciclo de vida; associações facultativas não exigem necessariamente participação constante. Micorrizas, polinização e determinadas simbioses microbianas exemplificam interações potencialmente mutualísticas. Os benefícios não precisam ser iguais para ambos os parceiros e podem variar com disponibilidade de recursos, condições ambientais e alternativas. Uma associação pode tornar-se menos vantajosa ou apresentar custos em contextos diferentes. Mutualismo não equivale a comensalismo, no qual um participante se beneficia sem efeito líquido detectável sobre o outro, nem significa ausência de conflitos. A avaliação ecológica exige comparar desempenho dos participantes na presença e ausência da interação, considerando múltiplas dimensões de aptidão. Coexistência espacial não demonstra benefício mútuo por si só."
       ],
       "worked": [
-        "Micorrizas podem ampliar aquisição de nutrientes minerais pela planta enquanto o fungo recebe compostos carbonados derivados da fotossíntese."
+        "Micorrizas podem ampliar aquisição de nutrientes minerais pela planta enquanto o fungo recebe compostos carbonados derivados da fotossíntese.",
+        "Uma planta fornece compostos orgânicos a um fungo micorrízico e pode receber acesso ampliado a nutrientes do solo. Em solo pobre em determinado nutriente, essa troca pode favorecer crescimento. Se as condições mudarem, os custos e benefícios relativos podem mudar também. A interpretação depende de dados do sistema específico."
       ],
       "warnings": [
         "Benefícios não precisam ser iguais e a relação pode mudar conforme o contexto."
       ],
       "check": [
-        "Polinização animal pode beneficiar tanto planta quanto polinizador."
+        "Polinização animal pode beneficiar tanto planta quanto polinizador.",
+        "Identifique a diferença entre mutualismo e parasitismo pelo efeito líquido sobre participantes. No mutualismo ambos se beneficiam no contexto observado; no parasitismo um se beneficia com prejuízo ao hospedeiro."
       ]
     },
     "Sucessão ecológica": {
       "theory": [
-        "Sucessão é mudança da composição e organização de comunidades ao longo do tempo após formação de habitat ou perturbação. Colonização, interações e disponibilidade de propágulos influenciam trajetórias."
+        "Sucessão é mudança da composição e organização de comunidades ao longo do tempo após formação de habitat ou perturbação. Colonização, interações e disponibilidade de propágulos influenciam trajetórias.",
+        "Sucessão ecológica descreve mudanças na composição e organização de comunidades ao longo do tempo, associadas a colonização, crescimento, interações e condições ambientais. Sucessão primária ocorre em superfícies onde o solo desenvolvido e comunidades anteriores estão ausentes ou muito limitados; sucessão secundária ocorre após perturbações que preservam componentes importantes do sistema, como solo e propágulos. Espécies colonizadoras podem modificar o ambiente, favorecendo ou dificultando estabelecimento de outras. A trajetória depende de disponibilidade de espécies, histórico de perturbações, clima e interações. Não existe uma sequência universal que termine obrigatoriamente em uma comunidade fixa e imutável. Perturbações podem gerar mosaicos em diferentes estágios e influenciar diversidade. Mudanças de biomassa, riqueza e composição não precisam ocorrer na mesma velocidade. Monitoramento temporal permite investigar processos, mas diferenças entre locais não demonstram automaticamente uma sequência histórica comum. A escala de tempo e o tipo de ambiente determinam a interpretação."
       ],
       "worked": [
-        "Após incêndio que preserva solo, pode ocorrer sucessão secundária; em superfície rochosa recém-exposta sem solo desenvolvido, pode iniciar sucessão primária."
+        "Após incêndio que preserva solo, pode ocorrer sucessão secundária; em superfície rochosa recém-exposta sem solo desenvolvido, pode iniciar sucessão primária.",
+        "Após abandono de uma área agrícola com solo preservado, plantas herbáceas podem estabelecer-se e, posteriormente, arbustos ou árvores podem aumentar sua participação conforme condições e chegada de propágulos. Trata-se de um exemplo potencial de sucessão secundária. Em uma superfície rochosa recém-exposta, a ausência de solo desenvolvido caracteriza outro contexto."
       ],
       "warnings": [
         "Sucessão não segue necessariamente uma sequência única nem termina em estado imutável."
       ],
       "check": [
-        "Presença de solo desenvolvido distingue muitos casos de sucessão secundária."
+        "Presença de solo desenvolvido distingue muitos casos de sucessão secundária.",
+        "Explique por que a ideia de comunidade clímax não deve ser entendida como estabilidade absoluta. Comunidades continuam sujeitas a dinâmica populacional, alterações ambientais e perturbações."
       ]
     },
     "Conservação da biodiversidade": {
       "theory": [
-        "Conservação busca proteger diversidade genética, espécies, habitats e processos ecológicos. Estratégias incluem proteção in situ, restauração, conectividade e conservação ex situ quando apropriada."
+        "Conservação busca proteger diversidade genética, espécies, habitats e processos ecológicos. Estratégias incluem proteção in situ, restauração, conectividade e conservação ex situ quando apropriada.",
+        "Conservação da biodiversidade envolve proteção de diversidade genética, espécies, habitats e processos ecológicos. Perda e fragmentação de ambientes podem reduzir tamanho de populações e conectividade, modificando fluxo gênico e acesso a recursos. Espécies invasoras, exploração excessiva, poluição e mudanças ambientais também podem afetar comunidades. Estratégias in situ protegem organismos e relações em seus ambientes; estratégias ex situ incluem manutenção de recursos biológicos em condições externas, com funções complementares. Corredores ecológicos podem favorecer deslocamento e conectividade quando adequados às espécies e à paisagem. Restauração busca recuperar atributos e funções, mas seus resultados dependem do histórico, das condições e dos objetivos definidos. Monitoramento deve considerar indicadores como composição, abundância, diversidade genética e processos, e não apenas área protegida. A conservação exige priorização baseada em evidências, participação social e avaliação de efeitos ao longo do tempo. Proteger uma única espécie não substitui necessariamente proteção ecossistêmica."
       ],
       "worked": [
-        "Corredores ecológicos podem favorecer deslocamento e fluxo gênico entre fragmentos, mas sua efetividade depende das espécies e características da paisagem."
+        "Corredores ecológicos podem favorecer deslocamento e fluxo gênico entre fragmentos, mas sua efetividade depende das espécies e características da paisagem.",
+        "Em uma paisagem hipotética, duas áreas de habitat encontram-se separadas por uma região inadequada ao deslocamento de determinada espécie. A restauração de uma conexão pode ampliar possibilidades de movimento. Para verificar eficácia, seria necessário avaliar uso efetivo, sobrevivência e contribuição reprodutiva, em vez de apenas medir extensão do corredor."
       ],
       "warnings": [
         "Proteger apenas uma espécie emblemática não garante proteção de todas as funções ecológicas."
       ],
       "check": [
-        "Monitoramento permite avaliar resultados e ajustar estratégias de conservação."
+        "Monitoramento permite avaliar resultados e ajustar estratégias de conservação.",
+        "Diferencie riqueza de espécies e integridade ecológica. Um local pode manter número semelhante de espécies enquanto perde espécies nativas, relações funcionais ou características importantes do habitat."
+      ]
+    },
+    "Dinâmica das populações": {
+      "theory": [
+        "A dinâmica populacional estuda alterações no número e na composição dos indivíduos ao longo do tempo. Em um balanço demográfico, nascimentos e imigração acrescentam indivíduos, enquanto mortes e emigração reduzem a população. A densidade relaciona abundância a área ou volume e pode influenciar disponibilidade de recursos e frequência de interações. O modelo exponencial descreve crescimento proporcional ao tamanho populacional sob hipóteses de condições constantes. O modelo logístico incorpora limitação associada à capacidade de suporte, um parâmetro que representa condições ambientais específicas e pode variar no tempo. Populações reais apresentam flutuações, atrasos de resposta, mudanças de estrutura etária e efeitos de perturbações. Fatores dependentes da densidade, como competição por recursos, podem modificar taxas demográficas; outros fatores podem atuar sem relação simples com densidade. A análise exige distinguir tamanho absoluto, taxa de crescimento e variação percentual. Estimativas de população dependem de detectabilidade, amostragem e fronteiras definidas. Nenhum modelo descreve perfeitamente todas as populações."
+      ],
+      "worked": [
+        "Uma população fictícia começa o mês com 200 indivíduos. Ocorrem 30 nascimentos, 12 mortes, cinco imigrações e oito emigrações. O tamanho final estimado é 200+30−12+5−8=215. A variação é de 15 indivíduos, equivalente a 7,5% do tamanho inicial. O resultado representa um balanço demográfico, não uma previsão de crescimento indefinido. Alterações nas taxas podem modificar o mês seguinte."
+      ],
+      "warnings": [
+        "Não extrapole o crescimento observado sem considerar mudanças nas taxas e nos recursos."
+      ],
+      "check": [
+        "Explique por que a capacidade de suporte não é uma constante universal da espécie. Ela depende de recursos, condições ambientais e interações e pode variar entre regiões e períodos."
+      ]
+    },
+    "Bioacumulação e biomagnificação": {
+      "theory": [
+        "Bioacumulação descreve a concentração de determinada substância em um organismo ao longo do tempo quando sua entrada e retenção superam processos de eliminação ou transformação. A exposição pode ocorrer por água, alimento e outras vias, dependendo da substância e do organismo. Biomagnificação corresponde ao aumento de concentração ao longo de relações tróficas em situações específicas, particularmente quando substâncias persistentes são transferidas e retidas pelos consumidores. Nem toda substância que se bioacumula apresenta biomagnificação, e nem toda substância ambiental mantém comportamento semelhante entre espécies. Propriedades químicas, metabolismo, tempo de exposição, dieta e crescimento influenciam concentrações. Comparações devem utilizar unidades equivalentes e bases de massa compatíveis, como massa úmida ou seca. Concentração não é sinônimo de quantidade total de substância, pois organismos apresentam massas diferentes. Avaliar risco ambiental exige dados sobre exposição, toxicidade e efeitos, não apenas a presença do contaminante. Monitoramento de diferentes níveis tróficos pode ajudar a identificar padrões de transferência."
+      ],
+      "worked": [
+        "Em uma cadeia didática fictícia, concentrações de uma substância são 0,2 mg/kg em organismos de base, 0,6 mg/kg em consumidores primários e 1,8 mg/kg em consumidores secundários, na mesma base de massa. A razão entre níveis consecutivos é três e entre os extremos é nove. O padrão é compatível com biomagnificação nesse cenário, mas dados reais exigiriam avaliar dietas e outras fontes de exposição."
+      ],
+      "warnings": [
+        "Não confunda concentração em um tecido com a quantidade total no organismo."
+      ],
+      "check": [
+        "Diferencie bioacumulação em um indivíduo de biomagnificação entre níveis tróficos. A primeira descreve retenção ao longo da exposição; a segunda compara concentrações associadas à transferência alimentar."
       ]
     }
   }
