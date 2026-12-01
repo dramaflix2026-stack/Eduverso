@@ -2233,6 +2233,38 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
       "check": [
         "Remodelação reorganiza tecido ósseo após formação inicial do reparo."
       ]
+    },
+    "Ossificação intramembranosa": {
+      "theory": [
+        "Na ossificação intramembranosa, células mesenquimais diferenciam-se em células osteogênicas e formam matriz óssea sem um molde cartilaginoso prévio.",
+        "Durante o desenvolvimento, condensações mesenquimais organizam regiões nas quais células se diferenciam em osteoblastos. A deposição de osteoide precede a mineralização da matriz. À medida que regiões de tecido ósseo se formam e se unem, vasos e espaços conjuntivos estabelecem relações com a arquitetura em desenvolvimento. O osso inicialmente formado pode apresentar organização imatura, sendo posteriormente substituído ou reorganizado por processos de remodelação. Superfícies externas e internas podem desenvolver revestimentos e componentes corticais ou trabeculares conforme as necessidades estruturais.",
+        "Em uma atividade, compare duas sequências: formação direta de tecido ósseo em mesênquima e formação de um modelo cartilaginoso que será substituído por osso. Identifique qual corresponde à ossificação intramembranosa. A ausência de um molde cartilaginoso não significa ausência de etapas celulares, vascularização ou deposição de matriz orgânica. Muitos componentes da calvária e parte de outros ossos desenvolvem-se por esse mecanismo, mas um mesmo osso pode envolver processos diferentes em suas regiões. A ossificação deve ser distinguida da mineralização: a formação de tecido ósseo inclui organização celular e matricial, enquanto a mineralização descreve deposição da fase mineral. A remodelação posterior contribui para estabelecer a forma definitiva."
+      ],
+      "worked": [
+        "Muitos ossos da calvária desenvolvem-se predominantemente por ossificação intramembranosa."
+      ],
+      "warnings": [
+        "Não confunda ossificação intramembranosa com mineralização isolada de um tecido."
+      ],
+      "check": [
+        "Osteoblastos produzem osteoide antes da mineralização da matriz."
+      ]
+    },
+    "Ossificação endocondral": {
+      "theory": [
+        "Na ossificação endocondral, um modelo cartilaginoso é progressivamente substituído por tecido ósseo. Esse processo participa da formação e do crescimento longitudinal de muitos ossos.",
+        "O modelo de cartilagem hialina estabelece a forma inicial de numerosos ossos. Durante o desenvolvimento, alterações na região central incluem hipertrofia dos condrócitos, mineralização de componentes da matriz e invasão vascular associada a células osteogênicas. Osteoblastos depositam matriz óssea sobre superfícies disponíveis, e a remodelação modifica progressivamente a arquitetura. Centros de ossificação primários e secundários desenvolvem-se em regiões distintas, com cronologia dependente do osso e da fase de desenvolvimento. Cartilagem articular permanece em superfícies específicas.",
+        "Em uma atividade, identifique em uma figura de osso longo em crescimento a diáfise, as epífises e a placa epifisária. Na placa, regiões de repouso, proliferação e hipertrofia relacionam-se à produção e transformação da cartilagem, enquanto a deposição de tecido ósseo ocorre do lado metafisário. O aumento longitudinal depende do equilíbrio entre esses processos. Após o encerramento do crescimento, a placa pode ser substituída por tecido ósseo. Diferencie crescimento longitudinal de aumento em espessura, que envolve deposição e remodelação de superfícies. A cartilagem não se transforma simplesmente em osso por endurecimento de todos os seus condrócitos; a substituição envolve múltiplas populações celulares e reorganização tecidual."
+      ],
+      "worked": [
+        "Na placa epifisária, proliferação e hipertrofia de condrócitos antecedem a substituição de regiões cartilaginosas por osso."
+      ],
+      "warnings": [
+        "A placa epifisária não é a mesma estrutura que a cartilagem articular."
+      ],
+      "check": [
+        "A ossificação endocondral envolve um modelo cartilaginoso e formação de matriz óssea."
+      ]
     }
   },
   "Sistema muscular": {
@@ -2539,6 +2571,22 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
       "check": [
         "Fadiga depende da tarefa, intensidade, duração e estado fisiológico."
       ]
+    },
+    "Arquitetura muscular": {
+      "theory": [
+        "A arquitetura do músculo esquelético descreve a disposição de fibras e fascículos em relação à linha de ação e às estruturas tendíneas.",
+        "Os fascículos podem apresentar arranjos paralelos, fusiformes, convergentes, circulares ou penados, conforme a configuração do músculo. Nos arranjos penados, fibras orientam-se obliquamente em relação a uma estrutura tendínea, podendo formar padrões uni, bi ou multipenados. A área fisiológica de secção transversal relaciona-se à quantidade de fibras dispostas em paralelo e à capacidade de produzir força. O comprimento das fibras influencia a extensão potencial de encurtamento e outras propriedades, enquanto o ângulo de penação modifica a relação entre força das fibras e força transmitida ao tendão.",
+        "Em uma atividade, compare um músculo fusiforme com um músculo penado, mantendo hipoteticamente o mesmo volume. Identifique por que distribuições diferentes de comprimento e quantidade de fibras podem produzir características mecânicas distintas. Observe que o ângulo dos fascículos pode mudar durante a contração e que componentes tendíneos apresentam propriedades elásticas. Não é possível deduzir a força real de um músculo apenas por sua aparência externa. Ativação neural, comprimento, velocidade de contração, composição das fibras e condições de carga também influenciam o resultado. A arquitetura relaciona a anatomia macroscópica às propriedades biomecânicas e ajuda a interpretar diferenças funcionais entre músculos."
+      ],
+      "worked": [
+        "Músculos penados podem acomodar muitas fibras em determinada região, enquanto arranjos paralelos favorecem outras relações entre comprimento e deslocamento."
+      ],
+      "warnings": [
+        "Fascículo não é sinônimo de fibra individual ou miofibrila."
+      ],
+      "check": [
+        "A disposição das fibras modifica as relações entre força, comprimento e deslocamento."
+      ]
     }
   },
   "Sistema nervoso": {
@@ -2828,6 +2876,38 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
       ],
       "check": [
         "Acetilcolina é transmissor típico de neurônios pré-ganglionares de ambos os sistemas."
+      ]
+    },
+    "Meninges e líquido cerebrospinal": {
+      "theory": [
+        "Dura-máter, aracnoide e pia-máter revestem o sistema nervoso central. O líquido cerebrospinal circula em compartimentos ventriculares e no espaço subaracnóideo.",
+        "A dura-máter é o revestimento conjuntivo mais externo e apresenta relações distintas no crânio e no canal vertebral. A aracnoide relaciona-se a trabéculas que atravessam o espaço subaracnóideo, enquanto a pia-máter acompanha de perto as superfícies neurais. No crânio, seios venosos relacionam-se a especializações durais. O líquido cerebrospinal é produzido principalmente pelos plexos coroides e circula pelos ventrículos laterais, terceiro ventrículo, aqueduto cerebral e quarto ventrículo, alcançando espaços subaracnóideos por aberturas. Mecanismos de drenagem incluem vias relacionadas a estruturas venosas e linfáticas.",
+        "Em uma atividade, desenhe um corte sagital e represente o percurso entre as cavidades ventriculares e o espaço que circunda encéfalo e medula. Diferencie a cavidade ventricular da camada meníngea que reveste a superfície neural. O líquido contribui para sustentação mecânica e manutenção do ambiente do sistema nervoso, mas não substitui o suprimento vascular. O espaço epidural espinal é anatomicamente distinto do espaço subaracnóideo e possui componentes como gordura e plexos venosos. As relações dos revestimentos variam entre crânio e coluna. Não confunda líquido cerebrospinal com sangue presente nos vasos, pois circulam por compartimentos e mecanismos diferentes."
+      ],
+      "worked": [
+        "O líquido produzido principalmente pelos plexos coroides passa pelos ventrículos e alcança o espaço subaracnóideo."
+      ],
+      "warnings": [
+        "A pia-máter está relacionada à superfície neural; o líquido circula no espaço subaracnóideo e nas cavidades apropriadas."
+      ],
+      "check": [
+        "Dura-máter, aracnoide e pia-máter são revestimentos diferentes do sistema nervoso central."
+      ]
+    },
+    "Nervos cranianos": {
+      "theory": [
+        "Os doze pares de nervos cranianos apresentam componentes sensitivos, motores ou mistos, com origens e relações anatômicas específicas.",
+        "A nomenclatura convencional identifica os nervos cranianos de I a XII: olfatório, óptico, oculomotor, troclear, trigêmeo, abducente, facial, vestibulococlear, glossofaríngeo, vago, acessório e hipoglosso. Suas fibras relacionam-se a diferentes modalidades, incluindo sensibilidade especial, sensibilidade somática, controle muscular e componentes parassimpáticos. Muitos emergem do tronco encefálico ou se relacionam a núcleos dessa região; os nervos olfatório e óptico apresentam conexões e características particulares. Os trajetos cranianos utilizam aberturas e canais ósseos específicos antes de alcançar seus territórios.",
+        "Em uma atividade, agrupe o olfatório, o óptico e o vestibulococlear pelas modalidades sensoriais que conduzem e compare com nervos relacionados à movimentação ocular, como o oculomotor, troclear e abducente. O facial participa de movimentos da expressão facial e de outras funções, enquanto o hipoglosso relaciona-se principalmente à musculatura da língua. O vago alcança estruturas cervicais, torácicas e abdominais. A classificação de um nervo como misto indica presença de modalidades distintas, não que cada fibra desempenhe todas elas. Identifique a diferença entre núcleo central e trajeto periférico. O estudo dos nervos cranianos exige relacionar origem, percurso e território funcional, sem supor que todos pertençam à mesma região encefálica."
+      ],
+      "worked": [
+        "O nervo trigêmeo participa de sensibilidade facial e controle de músculos da mastigação; o vago possui funções viscerais extensas."
+      ],
+      "warnings": [
+        "Não confunda os nervos cranianos com os nervos espinais, nem a função de um nervo inteiro com a função de cada fibra."
+      ],
+      "check": [
+        "O trigêmeo é o quinto nervo craniano e apresenta componentes sensitivos e motores."
       ]
     }
   },
@@ -3134,6 +3214,22 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
       ],
       "check": [
         "Pressão de pulso é a diferença entre pressão sistólica e diastólica."
+      ]
+    },
+    "Circulação coronária": {
+      "theory": [
+        "As artérias coronárias originam-se habitualmente dos seios aórticos e fornecem sangue ao miocárdio. Grande parte da drenagem venosa cardíaca converge para o seio coronário.",
+        "A artéria coronária direita e a esquerda originam-se habitualmente na região inicial da aorta, em relação aos seios aórticos correspondentes. A coronária esquerda frequentemente divide-se em ramo interventricular anterior e ramo circunflexo, enquanto a direita percorre regiões do sulco atrioventricular e apresenta ramos de distribuição variável. A dominância coronária relaciona-se principalmente à origem do ramo interventricular posterior, e existem diferenças anatômicas individuais. Veias cardíacas recolhem sangue do miocárdio, e muitas convergem para o seio coronário, que desemboca no átrio direito. Algumas drenagens seguem por trajetos diferentes.",
+        "Em uma atividade, localize a raiz aórtica e diferencie o sangue que segue pela aorta sistêmica daquele que entra nos ramos coronários para irrigar o próprio coração. A perfusão miocárdica depende de gradientes de pressão e resistência vascular e sofre influência da contração muscular; no ventrículo esquerdo, grande parte do fluxo coronário ocorre durante a diástole. Compare esse fenômeno com a ejeção ventricular, que ocorre durante a sístole. O sangue presente nas câmaras não fornece diretamente todo o oxigênio necessário às paredes cardíacas. A circulação coronária integra suprimento metabólico, estrutura vascular e atividade mecânica do coração."
+      ],
+      "worked": [
+        "Ramos coronários percorrem sulcos da superfície cardíaca e irrigam regiões do miocárdio segundo padrões anatômicos variáveis."
+      ],
+      "warnings": [
+        "A origem de ramos coronários apresenta variações; o esquema clássico não estabelece a anatomia de todas as pessoas."
+      ],
+      "check": [
+        "O seio coronário desemboca no átrio direito e recebe grande parte da drenagem venosa miocárdica."
       ]
     }
   }
