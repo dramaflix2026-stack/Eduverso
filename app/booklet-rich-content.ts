@@ -15864,10 +15864,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
   "Química Orgânica": {
     "Carbono e tetravalência": {
       "theory": [
-        "O carbono forma usualmente quatro ligações covalentes em estruturas orgânicas neutras. Pode estabelecer ligações simples, duplas e triplas e formar cadeias."
+        "O carbono forma usualmente quatro ligações covalentes em estruturas orgânicas neutras. Pode estabelecer ligações simples, duplas e triplas e formar cadeias.",
+        "A diversidade dos compostos orgânicos decorre da capacidade do carbono de estabelecer ligações covalentes estáveis consigo mesmo e com elementos como hidrogênio, oxigênio e nitrogênio. Em estruturas neutras usuais, a soma das ordens de ligação ao carbono é quatro. Uma ligação dupla corresponde a uma ligação sigma e uma pi; uma tripla, a uma sigma e duas pi. A hibridização sp³ está associada à geometria tetraédrica, sp² à trigonal plana e sp à linear, em modelos locais simples. Esses modelos descrevem a orientação das ligações e ajudam a explicar a reatividade e a isomeria. A tetravalência não exige quatro átomos vizinhos, pois ligações múltiplas também contribuem para a valência. A capacidade de formar cadeias, anéis e ramificações recebe o nome de catenação. Existem exceções às estruturas neutras de valência quatro, como radicais e carbocátions. A representação de Lewis deve respeitar os elétrons disponíveis e as cargas formais."
       ],
       "worked": [
-        "Em CH₄, o carbono estabelece quatro ligações simples; em CO₂, duas ligações duplas completam a valência quatro."
+        "Em CH₄, o carbono estabelece quatro ligações simples; em CO₂, duas ligações duplas completam a valência quatro.",
+        "Compare CH₄, C₂H₄ e C₂H₂. No metano, o carbono possui quatro ligações sigma e geometria tetraédrica. No eteno, cada carbono possui três ligações sigma e participa de uma ligação pi, com geometria local trigonal plana. No etino, cada carbono possui duas ligações sigma e participa de duas ligações pi, com geometria linear. A ordem total de ligação de cada carbono é quatro nos três casos."
       ],
       "warnings": [
         "Nem todo composto que contém carbono é classificado como orgânico."
@@ -15878,10 +15880,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Cadeias carbônicas": {
       "theory": [
-        "Cadeias podem ser abertas ou fechadas, normais ou ramificadas, saturadas ou insaturadas, homogêneas ou heterogêneas segundo critérios estruturais."
+        "Cadeias podem ser abertas ou fechadas, normais ou ramificadas, saturadas ou insaturadas, homogêneas ou heterogêneas segundo critérios estruturais.",
+        "A classificação de cadeias parte da conectividade entre os átomos, não apenas da aparência do desenho. Cadeias abertas não apresentam ciclo; cadeias fechadas possuem pelo menos um anel; estruturas mistas combinam regiões cíclicas e acíclicas. Uma cadeia é ramificada quando apresenta substituintes carbônicos em relação à cadeia escolhida para descrição. Saturação, no sentido escolar, refere-se à ausência de ligações múltiplas entre carbonos; uma carbonila C=O não torna por si só a cadeia carbônica insaturada. A cadeia é heterogênea quando um heteroátomo integra sua sequência estrutural, como o oxigênio entre dois carbonos de um éter. Um grupo OH terminal não satisfaz esse critério. Aromaticidade requer análise própria da conjugação e da estrutura eletrônica. A seleção da cadeia principal na nomenclatura também considera grupos funcionais e insaturações, não exclusivamente comprimento. Diferentes classificações podem coexistir na mesma molécula e devem ser justificadas independentemente."
       ],
       "worked": [
-        "CH₃–CH(CH₃)–CH₃ é aberta, ramificada, saturada e homogênea. CH₃–O–CH₃ apresenta heteroátomo entre carbonos."
+        "CH₃–CH(CH₃)–CH₃ é aberta, ramificada, saturada e homogênea. CH₃–O–CH₃ apresenta heteroátomo entre carbonos.",
+        "Analise CH₃–CH(CH₃)–CH₂–OH. Existem quatro carbonos no total e uma cadeia principal de três carbonos contendo a hidroxila. A cadeia é aberta, ramificada, saturada e homogênea, pois o oxigênio não está entre carbonos. Sua nomenclatura é 2-metilpropan-1-ol. Em CH₃–O–CH₂–CH₃, o oxigênio ocupa posição entre carbonos, caracterizando cadeia heterogênea segundo o critério escolar."
       ],
       "warnings": [
         "Um heteroátomo fora da sequência da cadeia não torna automaticamente a cadeia heterogênea."
@@ -15892,10 +15896,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Alcanos": {
       "theory": [
-        "Alcanos acíclicos saturados possuem fórmula geral CₙH₂ₙ₊₂. As ligações C–C são simples e os carbonos apresentam geometria aproximadamente tetraédrica."
+        "Alcanos acíclicos saturados possuem fórmula geral CₙH₂ₙ₊₂. As ligações C–C são simples e os carbonos apresentam geometria aproximadamente tetraédrica.",
+        "Alcanos são hidrocarbonetos acíclicos saturados com ligações simples entre carbonos. A fórmula CₙH₂ₙ₊₂ resulta da tetravalência e da ausência de ciclos ou ligações múltiplas. Em uma cadeia com n carbonos, há n−1 ligações C–C; os demais pontos de valência são preenchidos por hidrogênios. A nomenclatura identifica a cadeia principal e os substituintes, empregando numeração que respeite as regras de prioridade. Alcanos são predominantemente apolares e suas interações intermoleculares são dominadas por forças de dispersão. Em uma série homóloga, o aumento da massa molar geralmente eleva a temperatura de ebulição; entre isômeros, maior ramificação costuma reduzi-la, mas não constitui regra universal para todas as propriedades. A combustão completa ideal produz dióxido de carbono e água. Na ausência de oxigênio suficiente, podem surgir produtos de oxidação incompleta. A relativa baixa reatividade em muitas condições não significa ausência de transformações químicas."
       ],
       "worked": [
-        "Para n=5, a fórmula é C₅H₁₂. A combustão completa ideal é C₅H₁₂+8O₂→5CO₂+6H₂O."
+        "Para n=5, a fórmula é C₅H₁₂. A combustão completa ideal é C₅H₁₂+8O₂→5CO₂+6H₂O.",
+        "Para um alcano acíclico com seis carbonos, H=2×6+2=14, obtendo C₆H₁₄. A combustão completa ideal pode ser balanceada como 2C₆H₁₄+19O₂→12CO₂+14H₂O. Com M(C₆H₁₄)≈86 g/mol, uma massa de 8,6 g corresponde a 0,10 mol; a relação estequiométrica prevê 0,60 mol de CO₂, ou 26,4 g, em conversão completa."
       ],
       "warnings": [
         "Cicloalcanos não seguem a mesma fórmula dos alcanos acíclicos."
@@ -15906,10 +15912,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Alcenos e alcinos": {
       "theory": [
-        "Alcenos apresentam ligação C=C e alcinos apresentam C≡C. Para uma única insaturação desse tipo em cadeia acíclica, as fórmulas são CₙH₂ₙ e CₙH₂ₙ₋₂, respectivamente."
+        "Alcenos apresentam ligação C=C e alcinos apresentam C≡C. Para uma única insaturação desse tipo em cadeia acíclica, as fórmulas são CₙH₂ₙ e CₙH₂ₙ₋₂, respectivamente.",
+        "Alcenos e alcinos são hidrocarbonetos que possuem, respectivamente, ligação dupla ou tripla entre carbonos. Uma dupla incorpora uma ligação pi além da sigma, restringindo a rotação em torno do eixo de ligação; uma tripla incorpora duas ligações pi. Essas estruturas afetam geometria e comportamento químico. Para uma cadeia acíclica com uma única dupla, a fórmula é CₙH₂ₙ; uma única tripla conduz a CₙH₂ₙ₋₂. Cada anel ou dupla adicional reduz em dois a contagem de hidrogênios em relação ao alcano correspondente, enquanto uma tripla equivale a dois graus de insaturação. A posição da ligação múltipla deve ser indicada na nomenclatura quando necessário. Uma fórmula molecular isolada não permite distinguir um alceno de um cicloalcano com mesma composição. A isomeria geométrica em alcenos exige substituintes distintos em cada carbono da dupla. A reatividade depende da estrutura e do ambiente químico, e não apenas do número de insaturações."
       ],
       "worked": [
-        "Com quatro carbonos, um alceno acíclico com uma dupla tem C₄H₈; um alcino acíclico com uma tripla tem C₄H₆."
+        "Com quatro carbonos, um alceno acíclico com uma dupla tem C₄H₈; um alcino acíclico com uma tripla tem C₄H₆.",
+        "A fórmula C₅H₈ apresenta índice de deficiência de hidrogênio (2×5+2−8)/2=2. Pode representar um alcino acíclico com uma tripla, um dieno acíclico com duas duplas ou uma estrutura com um anel e uma dupla. Pent-1-ino e pent-2-ino têm essa mesma fórmula, mas diferem na posição da ligação tripla. A estrutura é necessária para identificar a classe."
       ],
       "warnings": [
         "As fórmulas pressupõem ausência de outras insaturações ou ciclos."
@@ -15920,10 +15928,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Aromáticos": {
       "theory": [
-        "Aromaticidade envolve sistemas cíclicos conjugados aproximadamente planos com deslocalização eletrônica. Para sistemas monocíclicos usuais, a regra de Hückel prevê 4n+2 elétrons π."
+        "Aromaticidade envolve sistemas cíclicos conjugados aproximadamente planos com deslocalização eletrônica. Para sistemas monocíclicos usuais, a regra de Hückel prevê 4n+2 elétrons π.",
+        "Aromaticidade é uma propriedade eletrônica associada à estabilização por deslocalização em sistemas cíclicos conjugados. Para um anel simples aproximadamente plano, com conjugação contínua, a regra de Hückel associa aromaticidade a 4n+2 elétrons pi, com n inteiro não negativo. Sistemas planos e continuamente conjugados com 4n elétrons pi podem ser antiaromáticos; se a geometria ou a conjugação forem interrompidas, podem ser não aromáticos. O benzeno é descrito por estruturas de ressonância que representam a deslocalização, e não por alternância temporal entre dois desenhos. Suas ligações carbono-carbono apresentam equivalência aproximada. Heteroátomos podem participar de sistemas aromáticos, mas a contribuição de pares de elétrons depende do orbital e da estrutura. A contagem de elétrons pi deve ser realizada após verificar os requisitos geométricos e eletrônicos. Aromaticidade não depende do cheiro, e presença de anel ou de duplas isoladamente não basta para caracterizá-la."
       ],
       "worked": [
-        "Benzeno contém seis elétrons π deslocalizados, correspondendo a n=1 na regra de Hückel."
+        "Benzeno contém seis elétrons π deslocalizados, correspondendo a n=1 na regra de Hückel.",
+        "Compare benzeno, ciclobutadieno idealizado plano e ciclo-hexano. O benzeno possui seis elétrons pi, satisfazendo 4×1+2, com conjugação cíclica. O ciclobutadieno plano conjugado possui quatro elétrons pi, correspondendo a 4×1, e apresenta caráter antiaromático nesse modelo. O ciclo-hexano tem apenas ligações simples e não possui conjugação pi contínua; portanto é não aromático."
       ],
       "warnings": [
         "Aromaticidade não significa simplesmente presença de odor nem qualquer anel com duplas."
@@ -15934,10 +15944,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Álcoois": {
       "theory": [
-        "Álcoois possuem grupo hidroxila ligado a carbono saturado. Ligações de hidrogênio influenciam solubilidade e ebulição; a cadeia carbônica também afeta essas propriedades."
+        "Álcoois possuem grupo hidroxila ligado a carbono saturado. Ligações de hidrogênio influenciam solubilidade e ebulição; a cadeia carbônica também afeta essas propriedades.",
+        "A função álcool é identificada pela hidroxila ligada a carbono saturado, distinguindo-se de fenóis e enóis. A classificação em primário, secundário ou terciário depende do número de carbonos diretamente ligados ao carbono que porta OH; não depende do comprimento total da cadeia. A polaridade da ligação O–H e a capacidade de formar ligações de hidrogênio influenciam ebulição e interação com água. Conforme cresce a região hidrocarbonada, a contribuição hidrofóbica torna-se mais importante, embora ramificação e número de hidroxilas também afetem solubilidade. Álcoois com mais de uma hidroxila são classificados como dióis, trióis ou polióis. A nomenclatura utiliza o sufixo ol e localiza o grupo funcional conforme as prioridades da estrutura. Em transformações de oxidação usuais, álcoois primários e secundários podem gerar produtos carbonílicos diferentes; o comportamento depende das condições e da estrutura. A função química não determina sozinha toxicidade nem possibilidade de consumo humano."
       ],
       "worked": [
-        "Etanol CH₃CH₂OH forma ligações de hidrogênio com água. Um álcool com cadeia muito maior pode ter solubilidade aquosa menor."
+        "Etanol CH₃CH₂OH forma ligações de hidrogênio com água. Um álcool com cadeia muito maior pode ter solubilidade aquosa menor.",
+        "CH₃CH₂CH₂OH é propan-1-ol, álcool primário; CH₃CH(OH)CH₃ é propan-2-ol, secundário. Ambos têm fórmula C₃H₈O e massa molar aproximada de 60 g/mol, mas diferem na posição do grupo OH. Para uma amostra de 12 g de qualquer isômero puro, n=12/60=0,20 mol. A mesma quantidade de matéria não implica propriedades físicas idênticas."
       ],
       "warnings": [
         "Fenóis possuem OH ligado diretamente a carbono aromático e constituem função distinta."
@@ -15948,10 +15960,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Aldeídos e cetonas": {
       "theory": [
-        "Ambas as funções possuem carbonila C=O. Aldeídos apresentam carbonila ligada a pelo menos um H; cetonas têm carbonila entre dois grupos carbônicos."
+        "Ambas as funções possuem carbonila C=O. Aldeídos apresentam carbonila ligada a pelo menos um H; cetonas têm carbonila entre dois grupos carbônicos.",
+        "A carbonila consiste em uma ligação dupla polar entre carbono e oxigênio. Nos aldeídos, o carbono carbonílico está ligado a pelo menos um hidrogênio; nas cetonas, está ligado a dois grupos carbônicos. O carbono da carbonila apresenta geometria local aproximadamente trigonal plana, e a distribuição desigual de elétrons confere caráter eletrofílico a esse centro. A nomenclatura dos aldeídos emprega o sufixo al, enquanto cetonas empregam ona, com localização da carbonila quando necessária. As funções podem ser isômeras quando apresentam a mesma fórmula molecular e conectividades distintas. Ambas participam de interações dipolo-dipolo, mas não possuem grupo O–H próprio para doar ligação de hidrogênio. Em condições apropriadas, aldeídos geralmente são mais suscetíveis à oxidação para ácidos carboxílicos que cetonas simples. A identificação estrutural requer observar os substituintes diretamente ligados ao carbono carbonílico, não apenas a presença de oxigênio. Outras funções também contêm carbonila, incluindo ácidos e ésteres."
       ],
       "worked": [
-        "CH₃CHO é etanal, um aldeído; CH₃COCH₃ é propanona, uma cetona."
+        "CH₃CHO é etanal, um aldeído; CH₃COCH₃ é propanona, uma cetona.",
+        "O propanal, CH₃CH₂CHO, e a propanona, CH₃COCH₃, têm fórmula C₃H₆O. Sua massa molar aproximada é 3×12+6×1+16=58 g/mol. Uma amostra de 11,6 g representa 0,20 mol de qualquer isômero puro. No propanal, a carbonila terminal está ligada a H; na propanona, está entre dois grupos metila. Essa diferença estabelece isomeria constitucional de função."
       ],
       "warnings": [
         "Não confunda carbonila C=O com carboxila COOH."
@@ -15962,10 +15976,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Ácidos carboxílicos": {
       "theory": [
-        "Ácidos carboxílicos possuem grupo –COOH. A desprotonação produz carboxilato estabilizado por deslocalização eletrônica."
+        "Ácidos carboxílicos possuem grupo –COOH. A desprotonação produz carboxilato estabilizado por deslocalização eletrônica.",
+        "A carboxila reúne uma carbonila e uma hidroxila ligadas ao mesmo carbono. Quando ocorre transferência de próton ao solvente, forma-se o carboxilato, cuja carga negativa é deslocalizada entre os dois oxigênios. Essa estabilização ajuda a explicar por que ácidos carboxílicos são geralmente mais ácidos que álcoois simples. Substituintes que retiram densidade eletrônica podem aumentar a acidez por efeito indutivo, especialmente quando próximos da carboxila. Em água, muitos ácidos carboxílicos são fracos e apresentam equilíbrio de ionização. A concentração de ácido não equivale ao grau de dissociação. Compostos com duas carboxilas podem apresentar etapas sucessivas de ionização, cada uma caracterizada por sua constante. Ligações de hidrogênio e tamanho da cadeia influenciam propriedades físicas e solubilidade. Na nomenclatura, o carbono da carboxila integra a cadeia principal quando esse grupo tem prioridade. A estrutura da carboxila deve ser diferenciada das funções álcool, aldeído e cetona, mesmo compartilhando elementos ou grupos parciais."
       ],
       "worked": [
-        "CH₃COOH+H₂O⇌CH₃COO⁻+H₃O⁺. A espécie conjugada é o acetato."
+        "CH₃COOH+H₂O⇌CH₃COO⁻+H₃O⁺. A espécie conjugada é o acetato.",
+        "Uma solução hipotética de ácido etanoico apresenta concentração formal 0,10 mol/L e Ka=1,8×10⁻⁵. Desprezando a autoionização da água e adotando comportamento ideal, x≈√(0,10×1,8×10⁻⁵)=1,34×10⁻³ mol/L. O pH estimado é 2,87 e a fração ionizada é cerca de 1,34%, consistente com a aproximação de ionização pequena."
       ],
       "warnings": [
         "O grupo OH da carboxila não caracteriza a função álcool."
@@ -15976,10 +15992,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Ésteres": {
       "theory": [
-        "Ésteres carboxílicos possuem estrutura R–C(=O)–O–R'. Podem resultar de esterificação entre ácido carboxílico e álcool, uma transformação reversível."
+        "Ésteres carboxílicos possuem estrutura R–C(=O)–O–R'. Podem resultar de esterificação entre ácido carboxílico e álcool, uma transformação reversível.",
+        "Ésteres carboxílicos possuem um carbono carbonílico ligado a oxigênio que, por sua vez, se liga a outro grupo orgânico. A identificação exige a sequência C(=O)–O–C, distinguindo-a de um éter simples ou de uma carboxila. Na nomenclatura, a parte associada ao ácido termina normalmente em ato, seguida do nome do grupo ligado ao oxigênio. Ésteres aparecem em lipídios, fragrâncias e materiais poliméricos, embora suas propriedades variem amplamente. A esterificação entre ácido carboxílico e álcool pode estabelecer equilíbrio com éster e água; a composição final depende das atividades, temperatura e condições consideradas. A hidrólise representa transformação inversa em situações apropriadas, e em meio básico o balanço pode gerar carboxilato. A polaridade e a capacidade de aceitar ligações de hidrogênio influenciam propriedades físicas; ésteres simples não possuem hidroxila doadora. A massa do produto teórico deve ser calculada pela equação balanceada, e a presença de equilíbrio impede presumir conversão completa experimental."
       ],
       "worked": [
-        "Ácido etanoico e etanol podem formar etanoato de etila e água; o balanço mostra conservação de todos os átomos."
+        "Ácido etanoico e etanol podem formar etanoato de etila e água; o balanço mostra conservação de todos os átomos.",
+        "No balanço ideal CH₃COOH+C₂H₅OH⇌CH₃COOC₂H₅+H₂O, as proporções são 1:1:1:1. Partindo de 0,20 mol de cada reagente, o máximo teórico é 0,20 mol de etanoato de etila. Com massa molar de 88 g/mol, isso equivale a 17,6 g. Se forem isolados 13,2 g de produto puro, o rendimento relativo ao máximo é 75%."
       ],
       "warnings": [
         "Não confunda éster RCOOR' com éter ROR'."
@@ -15990,10 +16008,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Isomeria": {
       "theory": [
-        "Isômeros compartilham fórmula molecular, mas diferem na conectividade ou disposição espacial. Isomeria constitucional e estereoisomeria são classes distintas."
+        "Isômeros compartilham fórmula molecular, mas diferem na conectividade ou disposição espacial. Isomeria constitucional e estereoisomeria são classes distintas.",
+        "Isomeria descreve substâncias com a mesma fórmula molecular, mas conectividade ou arranjo espacial distintos. Isômeros constitucionais podem diferir na cadeia, posição de um grupo ou função química. Estereoisômeros mantêm a conectividade e apresentam diferenças espaciais. Em alcenos adequadamente substituídos, a restrição de rotação pode originar configurações E e Z, definidas pela prioridade dos substituintes em cada carbono. Enantiômeros são imagens especulares não sobreponíveis; diastereoisômeros não possuem essa relação. Um carbono tetraédrico ligado a quatro grupos diferentes é um caso frequente de centro estereogênico, embora a quiralidade também possa surgir por outras estruturas e nem toda molécula com centros estereogênicos seja quiral. Conformações decorrentes de rotação de ligações simples não devem ser automaticamente tratadas como configurações estáveis distintas. Fórmula molecular, conectividade e geometria devem ser analisadas em sequência. Isômeros podem apresentar propriedades físicas e biológicas diferentes, especialmente em ambientes quirais."
       ],
       "worked": [
-        "Etanol e dimetil éter têm fórmula C₂H₆O, porém conectividades e funções diferentes: CH₃CH₂OH e CH₃OCH₃."
+        "Etanol e dimetil éter têm fórmula C₂H₆O, porém conectividades e funções diferentes: CH₃CH₂OH e CH₃OCH₃.",
+        "Para C₄H₁₀, existem duas conectividades acíclicas saturadas: butano e 2-metilpropano. Para but-2-eno, cada carbono da dupla possui H e CH₃, permitindo duas configurações, E e Z. Ambas têm fórmula C₄H₈ e a mesma sequência de ligações, mas disposição espacial distinta. A dupla do but-1-eno tem um carbono com dois H, não permitindo esse tipo de isomeria E/Z."
       ],
       "warnings": [
         "Mesma fórmula molecular não garante propriedades iguais."
@@ -16006,10 +16026,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
   "Polímeros e Materiais": {
     "Monômeros e polímeros": {
       "theory": [
-        "Polímeros são macromoléculas constituídas por unidades estruturais repetidas. Monômeros são espécies capazes de participar da formação dessas cadeias ou redes."
+        "Polímeros são macromoléculas constituídas por unidades estruturais repetidas. Monômeros são espécies capazes de participar da formação dessas cadeias ou redes.",
+        "Macromoléculas poliméricas possuem elevado número de unidades estruturais ligadas covalentemente. O monômero é uma espécie utilizada na formação do polímero, enquanto a unidade repetitiva descreve o padrão estrutural que se repete na cadeia resultante. Elas podem ter composição diferente quando a formação da ligação elimina moléculas pequenas. O grau de polimerização representa a quantidade de unidades repetitivas de uma cadeia; amostras reais frequentemente apresentam distribuição de massas molares e comprimentos, e por isso utilizam médias distintas. Homopolímeros derivam de um tipo de monômero, enquanto copolímeros resultam de mais de um tipo. Sequência, ramificação, reticulação e regularidade estereoquímica influenciam as propriedades. O desempenho macroscópico também depende de aditivos, processamento e organização entre cadeias. Uma massa molar elevada não garante rigidez, transparência ou resistência específica. Para estimar massa molar a partir do grau de polimerização, considere a massa da unidade repetitiva e, quando relevantes, as extremidades da cadeia."
       ],
       "worked": [
-        "O eteno CH₂=CH₂ pode originar polietileno cuja unidade repetitiva é –CH₂–CH₂–."
+        "O eteno CH₂=CH₂ pode originar polietileno cuja unidade repetitiva é –CH₂–CH₂–.",
+        "Um polímero linear hipotético apresenta unidade repetitiva de 104 g/mol e grau de polimerização igual a 750. Desprezando as extremidades, a massa molar dessa cadeia é 104×750=78.000 g/mol. Outra cadeia de 1.500 unidades teria 156.000 g/mol. Uma amostra contendo ambas não possui necessariamente uma única massa molar; a média depende da distribuição e do método de cálculo."
       ],
       "warnings": [
         "Unidade repetitiva e monômero não são necessariamente idênticos em composição."
@@ -16020,10 +16042,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Polimerização por adição": {
       "theory": [
-        "Na classificação escolar, polimerização por adição incorpora monômeros sem eliminar molécula pequena a cada incorporação; muitos exemplos envolvem crescimento em cadeia de alcenos."
+        "Na classificação escolar, polimerização por adição incorpora monômeros sem eliminar molécula pequena a cada incorporação; muitos exemplos envolvem crescimento em cadeia de alcenos.",
+        "A classificação escolar de polímeros por adição enfatiza transformações em que a incorporação de monômeros não elimina uma molécula pequena a cada ligação. Muitos exemplos industriais envolvem crescimento em cadeia de monômeros com dupla ligação carbono-carbono. Em um mecanismo de crescimento em cadeia, centros ativos incorporam unidades sucessivamente, e processos de iniciação, propagação e terminação podem ser descritos conforme o mecanismo. A ligação pi do monômero é convertida em ligações que integram o esqueleto macromolecular. A composição da unidade repetitiva de um homopolímero vinílico conserva os átomos do monômero. A regularidade espacial e a ramificação resultantes influenciam cristalinidade e processamento. Nem toda polimerização sem eliminação de subproduto ocorre por crescimento em cadeia, e nem todo crescimento em cadeia envolve uma dupla C=C. Rendimento, conversão de monômero e distribuição de massa molar são métricas diferentes. A conservação de massa fornece uma referência teórica, mas a massa isolada pode ser menor devido a perdas ou conversão incompleta."
       ],
       "worked": [
-        "Eteno forma polietileno pela abertura da ligação π e formação de novas ligações C–C entre unidades."
+        "Eteno forma polietileno pela abertura da ligação π e formação de novas ligações C–C entre unidades.",
+        "Considere a incorporação idealizada de propeno, C₃H₆, a um homopolímero de unidade –CH₂–CH(CH₃)–. A massa molar da unidade é aproximadamente 42 g/mol. Com 210 g de monômero e conversão de 80%, até 168 g de monômero são incorporados, desprezando contribuições das extremidades e outras reações. Se houver perda de 5% do polímero formado na recuperação, a massa isolada será 159,6 g."
       ],
       "warnings": [
         "Nem todo polímero de crescimento em cadeia deriva de alceno, nem todo crescimento em etapas elimina moléculas pequenas."
@@ -16034,10 +16058,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Polimerização por condensação": {
       "theory": [
-        "Policondensação é crescimento em etapas com formação de moléculas pequenas em reações entre grupos funcionais. Monômeros multifuncionais podem formar redes."
+        "Policondensação é crescimento em etapas com formação de moléculas pequenas em reações entre grupos funcionais. Monômeros multifuncionais podem formar redes.",
+        "Na policondensação, grupos funcionais de moléculas reagem formando ligações e liberando subprodutos de baixa massa molar. O crescimento ocorre em etapas, de modo que monômeros, oligômeros e cadeias maiores podem reagir entre si. Moléculas bifuncionais adequadas podem originar cadeias lineares, enquanto funcionalidade superior a dois pode permitir ramificação e redes. Para atingir elevado grau de polimerização em um sistema bifuncional ideal, são importantes conversão elevada de grupos funcionais e equilíbrio estequiométrico entre eles. Na policondensação direta de um diácido e um diol, a formação de ligações éster libera água; outras rotas podem liberar espécies diferentes. A unidade repetitiva deve ser calculada considerando os grupos eliminados, sem somar automaticamente as massas dos monômeros. Nem todo crescimento em etapas é policondensação, pois poliadições podem ocorrer sem subproduto. A distribuição de massa molar e as extremidades devem ser consideradas em modelos mais precisos."
       ],
       "worked": [
-        "Diácidos e dióis podem formar poliésteres pela criação de ligações éster e eliminação de água em uma rota direta idealizada."
+        "Diácidos e dióis podem formar poliésteres pela criação de ligações éster e eliminação de água em uma rota direta idealizada.",
+        "Para uma cadeia linear ideal formada por dez moléculas bifuncionais conectadas em sequência, são necessárias nove ligações intermoleculares. Se cada ligação liberar uma molécula de água, surgem nove moléculas de H₂O por cadeia. Em um modelo de crescimento em etapas com grupos equimolares, sem ciclos e conversão p=0,98, o grau de polimerização numérico médio é aproximadamente 1/(1−0,98)=50. A conversão de 0,99 elevaria esse valor para 100."
       ],
       "warnings": [
         "Não classifique todo polímero de crescimento em etapas como policondensação."
@@ -16048,10 +16074,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Polietileno": {
       "theory": [
-        "Polietileno é polímero de eteno. Ramificações e organização das cadeias influenciam cristalinidade, densidade, rigidez e processamento."
+        "Polietileno é polímero de eteno. Ramificações e organização das cadeias influenciam cristalinidade, densidade, rigidez e processamento.",
+        "O polietileno possui esqueleto constituído principalmente por unidades –CH₂–CH₂– e apresenta diferentes famílias estruturais. PEAD, PEBD e PELBD diferem em distribuição de ramificações, massa molar e organização das cadeias, fatores que modificam densidade, comportamento mecânico e processamento. Cadeias mais lineares geralmente permitem empacotamento mais eficiente e maior fração cristalina; ramificações dificultam esse empacotamento em muitos graus comerciais. Regiões cristalinas e amorfas coexistem em materiais semicristalinos. A rigidez, resistência ao impacto e permeabilidade dependem também da temperatura, orientação e aditivos. Filmes flexíveis e recipientes rígidos podem exigir graus diferentes do mesmo polímero. O material é predominantemente apolar, o que influencia sua interação com água e adesão a outras superfícies. Identificação por aparência não é suficiente para estabelecer a composição ou propriedades de um artefato. Em aplicações de engenharia, consulte os dados do grau específico e condições de ensaio comparáveis."
       ],
       "worked": [
-        "PEAD tem cadeias geralmente menos ramificadas e maior cristalinidade que PEBD, o que ajuda a explicar maior rigidez típica."
+        "PEAD tem cadeias geralmente menos ramificadas e maior cristalinidade que PEBD, o que ajuda a explicar maior rigidez típica.",
+        "Uma peça hipotética de PEAD tem volume de 500 cm³ e densidade de 0,95 g/cm³; sua massa é 475 g. Outra peça de igual volume, produzida com um grau de PEBD de densidade 0,92 g/cm³, teria massa de 460 g. A diferença é 15 g, cerca de 3,2% da massa da primeira peça. Os valores são ilustrativos e não permitem inferir diretamente resistência mecânica."
       ],
       "warnings": [
         "Não trate todos os tipos de polietileno como tendo propriedades idênticas."
@@ -16062,10 +16090,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "PET": {
       "theory": [
-        "Polietileno tereftalato é poliéster com segmentos aromáticos e ligações éster. Orientação molecular e cristalinidade afetam resistência e transparência."
+        "Polietileno tereftalato é poliéster com segmentos aromáticos e ligações éster. Orientação molecular e cristalinidade afetam resistência e transparência.",
+        "O poli(tereftalato de etileno) é um poliéster formado por unidades que contêm anéis aromáticos e grupos éster. A estrutura combina segmentos relativamente rígidos com ligações que permitem mobilidade dependente da temperatura. A orientação das cadeias durante o processamento e a fração cristalina influenciam propriedades como rigidez, transparência e desempenho de barreira. Garrafas e fibras podem utilizar o mesmo tipo químico de polímero, mas com histórias térmicas e orientações distintas. A presença de ligações éster permite considerar rotas de transformação química e hidrólise em condições adequadas; a sensibilidade à umidade durante processamento depende das condições e do grau. Na reciclagem, contaminação, cor, degradação e compatibilidade com a aplicação final precisam ser avaliadas. PET não deve ser confundido com PE, pois contém oxigênio, grupos éster e anéis aromáticos ausentes na unidade do polietileno. A unidade repetitiva ideal possui composição C₁₀H₈O₄, e as extremidades modificam ligeiramente a massa de cadeias curtas."
       ],
       "worked": [
-        "Garrafas de PET usam propriedades de barreira e resistência mecânica; fibras de PET podem ser utilizadas em tecidos."
+        "Garrafas de PET usam propriedades de barreira e resistência mecânica; fibras de PET podem ser utilizadas em tecidos.",
+        "A unidade repetitiva C₁₀H₈O₄ tem massa molar aproximada de 10×12+8×1+4×16=192 g/mol. Para uma cadeia ideal com 500 unidades, desprezando extremidades, M≈96.000 g/mol. Em uma rota de condensação direta idealizada, ácido tereftálico (166 g/mol) e etilenoglicol (62 g/mol) correspondem a 228 g/mol de insumos por unidade; a diferença de 36 g/mol equivale a duas moléculas de água no limite de cadeia longa."
       ],
       "warnings": [
         "PET não é polietileno simples apesar da semelhança parcial do nome."
@@ -16076,10 +16106,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Termoplásticos": {
       "theory": [
-        "Termoplásticos amolecem ao aquecer e podem ser remodelados dentro de uma faixa adequada, pois não possuem rede covalente permanente altamente reticulada."
+        "Termoplásticos amolecem ao aquecer e podem ser remodelados dentro de uma faixa adequada, pois não possuem rede covalente permanente altamente reticulada.",
+        "Termoplásticos são materiais poliméricos cuja estrutura permite amolecimento ou fusão e reprocessamento térmico dentro de condições compatíveis com sua estabilidade. Cadeias lineares ou ramificadas interagem por forças intermoleculares e podem se reorganizar quando há mobilidade suficiente. Materiais amorfos apresentam transição vítrea, enquanto semicristalinos também apresentam fusão das regiões cristalinas. A temperatura de transição vítrea não é igual à temperatura de fusão. O processamento pode modificar orientação, cristalinidade e tensões residuais. Ciclos de aquecimento e deformação podem provocar degradação, cisão de cadeias ou alterações de aditivos, limitando a repetição indefinida. A reciclagem mecânica exige ainda identificação, limpeza e compatibilidade entre materiais. PE, PP e muitos graus de PET são exemplos de termoplásticos, mas não compartilham as mesmas temperaturas de processamento ou propriedades. A escolha do material deve considerar as condições de serviço, as solicitações mecânicas e os dados técnicos do grau comercial."
       ],
       "worked": [
-        "Polipropileno pode ser processado por fusão e moldagem; ciclos térmicos repetidos podem degradar suas propriedades."
+        "Polipropileno pode ser processado por fusão e moldagem; ciclos térmicos repetidos podem degradar suas propriedades.",
+        "Um lote hipotético contém 50 kg de termoplástico identificado e limpo. Se o reprocessamento apresenta recuperação mássica de 92%, obtêm-se 46 kg de material recuperado e 4 kg de perdas. Caso o material recuperado seja submetido a outro ciclo com a mesma recuperação, restarão 46×0,92=42,32 kg. O cálculo não garante que as propriedades mecânicas permaneçam iguais após os ciclos."
       ],
       "warnings": [
         "Remoldabilidade não garante reciclagem indefinida nem ausência de degradação."
@@ -16090,10 +16122,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Termofixos": {
       "theory": [
-        "Termofixos desenvolvem redes reticuladas durante cura. Após cura, não fundem e fluem como termoplásticos; aquecimento excessivo pode degradá-los."
+        "Termofixos desenvolvem redes reticuladas durante cura. Após cura, não fundem e fluem como termoplásticos; aquecimento excessivo pode degradá-los.",
+        "Termofixos desenvolvem uma rede de ligações covalentes permanentes durante a cura. A conectividade tridimensional limita o movimento independente das cadeias e impede o fluxo viscoso típico de termoplásticos fundidos. A densidade de reticulação influencia rigidez, estabilidade dimensional e resistência ao inchamento, embora uma rede mais densa possa reduzir tenacidade em certas formulações. Resinas epóxi curadas e muitos materiais fenólicos são exemplos. Antes da cura, formulações podem ser fluidas ou moldáveis; depois dela, não retornam simplesmente à condição inicial pelo aquecimento. Existe transição vítrea e pode ocorrer perda de rigidez com temperatura sem que a rede se desfaça por fusão. Aquecimento excessivo pode causar decomposição química. O desempenho depende da formulação, do grau de cura, de cargas e do histórico de processamento. A recuperação de materiais termofixos pode exigir rotas diferentes das aplicadas a termoplásticos. Não se deve presumir resistência ilimitada ao calor, aos solventes ou à fadiga apenas pela classe do polímero."
       ],
       "worked": [
-        "Uma resina epóxi curada mantém sua rede tridimensional; não volta ao estado líquido inicial por simples reaquecimento."
+        "Uma resina epóxi curada mantém sua rede tridimensional; não volta ao estado líquido inicial por simples reaquecimento.",
+        "Uma amostra hipotética de rede curada tem massa seca de 20 g e, após equilíbrio de inchamento em um líquido compatível, massa de 26 g sem perda de polímero. A massa absorvida é 6 g; o aumento relativo à massa seca é 6/20×100=30%. A rede permanece conectada no modelo, embora o material absorva líquido. Um único resultado de inchamento não determina, sem modelo e dados adicionais, a densidade de reticulação."
       ],
       "warnings": [
         "Termofixo não significa material imune ao calor."
@@ -16104,10 +16138,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Elastômeros": {
       "theory": [
-        "Elastômeros apresentam grandes deformações reversíveis em faixa adequada de temperatura. Mobilidade de cadeias e reticulação moderada ajudam na recuperação elástica."
+        "Elastômeros apresentam grandes deformações reversíveis em faixa adequada de temperatura. Mobilidade de cadeias e reticulação moderada ajudam na recuperação elástica.",
+        "Elastômeros apresentam capacidade de sofrer deformações relativamente grandes e recuperar sua forma em condições adequadas. Essa resposta resulta da mobilidade das cadeias e de mecanismos que limitam o deslizamento irreversível, como reticulações químicas ou domínios físicos. Sob tração, muitas cadeias se orientam; após retirada da carga, a tendência de recuperar configurações mais numerosas contribui para a elasticidade entrópica. O comportamento depende da temperatura em relação à transição vítrea, da velocidade de deformação e da estrutura. Viscoelasticidade implica resposta dependente do tempo, podendo produzir histerese, fluência e recuperação retardada. A vulcanização é um exemplo de formação de reticulações em determinadas borrachas. Elastômeros termoplásticos podem empregar domínios físicos reversíveis, distinguindo-se de redes químicas permanentes. A elasticidade não significa ausência de dano, deformação residual ou envelhecimento. Comparações devem utilizar condições de ensaio definidas, e propriedades como dureza, alongamento e resistência à ruptura não são intercambiáveis."
       ],
       "worked": [
-        "Em uma borracha vulcanizada, as cadeias se reorganizam sob tração e tendem a recuperar configurações após retirada da força."
+        "Em uma borracha vulcanizada, as cadeias se reorganizam sob tração e tendem a recuperar configurações após retirada da força.",
+        "Uma amostra de elastômero tem comprimento inicial de 50 mm e, sob carga, atinge 80 mm. A deformação de engenharia é (80−50)/50=0,60, ou 60%. Após retirar a carga e aguardar o intervalo especificado, mede-se 52 mm. A deformação residual é (52−50)/50=4%; recuperaram-se 28 dos 30 mm de alongamento, ou aproximadamente 93,3%."
       ],
       "warnings": [
         "Elasticidade depende da temperatura e da estrutura; deformações excessivas podem causar dano."
@@ -16118,10 +16154,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Biopolímeros": {
       "theory": [
-        "Biopolímeros incluem macromoléculas produzidas por organismos, como proteínas, celulose e polissacarídeos. Materiais de fonte biológica não são necessariamente biodegradáveis em qualquer ambiente."
+        "Biopolímeros incluem macromoléculas produzidas por organismos, como proteínas, celulose e polissacarídeos. Materiais de fonte biológica não são necessariamente biodegradáveis em qualquer ambiente.",
+        "Biopolímeros naturais incluem proteínas, ácidos nucleicos e polissacarídeos produzidos por organismos. O termo também é usado em contextos de materiais para polímeros de origem biológica, exigindo clareza sobre a definição adotada. A origem renovável do carbono e a capacidade de biodegradação são atributos diferentes. Um plástico de fonte renovável pode ter a mesma estrutura de um plástico convencional e apresentar persistência semelhante; um polímero biodegradável pode ser produzido de matérias-primas não renováveis. Biodegradação depende da estrutura, da presença de microrganismos, da temperatura, da umidade e do ambiente. Compostabilidade exige condições e critérios definidos, não sendo sinônimo de degradação rápida em qualquer local. A celulose possui unidades derivadas de glicose e ligações que favorecem estruturas fibrosas, enquanto o amido apresenta outras conectividades e organização. A avaliação ambiental deve considerar função, produção, durabilidade, descarte e infraestrutura. A designação bio não basta para estabelecer desempenho ou impacto ambiental reduzido."
       ],
       "worked": [
-        "Celulose é polímero natural de glicose; PLA pode ser obtido de matérias-primas renováveis, mas sua degradação depende das condições."
+        "Celulose é polímero natural de glicose; PLA pode ser obtido de matérias-primas renováveis, mas sua degradação depende das condições.",
+        "Em um modelo hipotético de balanço de materiais, um produto de 200 g contém 120 g de componente polimérico de origem renovável e 80 g de outros componentes. A fração mássica do componente renovável é 60%. Se um ensaio específico registra perda de massa de 40 g, ela representa 20% da massa inicial. Essa perda não comprova sozinha mineralização biológica, nem permite inferir compostabilidade."
       ],
       "warnings": [
         "Não confunda origem renovável, biodegradabilidade e compostabilidade certificada."
@@ -16132,10 +16170,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Reciclagem de polímeros": {
       "theory": [
-        "Reciclagem mecânica envolve triagem e reprocessamento; rotas químicas podem converter certos materiais em moléculas menores. A viabilidade depende de composição, contaminação e infraestrutura."
+        "Reciclagem mecânica envolve triagem e reprocessamento; rotas químicas podem converter certos materiais em moléculas menores. A viabilidade depende de composição, contaminação e infraestrutura.",
+        "A reciclagem de polímeros depende da composição, da qualidade do fluxo de entrada e da tecnologia disponível. Na rota mecânica, triagem, limpeza e reprocessamento buscam recuperar o material sem decompor intencionalmente suas cadeias em moléculas menores. Misturas de polímeros incompatíveis podem separar fases e reduzir desempenho, enquanto contaminantes e histórico térmico podem causar degradação. Rotas químicas incluem processos que transformam determinados materiais em moléculas menores ou matérias-primas, com resultados dependentes da tecnologia e dos balanços de energia e matéria. Recuperação energética não equivale à reciclagem material. Redução, reutilização e projeto para desmontagem podem evitar parte dos resíduos antes da etapa de reciclagem. O símbolo de identificação do polímero informa uma categoria de material, não a disponibilidade de coleta, a compatibilidade de todos os componentes ou a reciclagem efetiva. A qualidade do produto recuperado precisa ser compatível com sua próxima aplicação. Métricas devem distinguir massa coletada, massa efetivamente recuperada e material incorporado."
       ],
       "worked": [
-        "Misturas incompatíveis de plásticos podem prejudicar propriedades do reciclado; separar por tipo e aplicação melhora o controle de qualidade."
+        "Misturas incompatíveis de plásticos podem prejudicar propriedades do reciclado; separar por tipo e aplicação melhora o controle de qualidade.",
+        "Um fluxo hipotético de 1.000 kg de embalagens gera 800 kg após triagem. A limpeza e o processamento recuperam 85% dessa fração, produzindo 680 kg de material. A recuperação global é 680/1.000=68%. Se 90% do recuperado for efetivamente incorporado a novos produtos, a massa incorporada será 612 kg, ou 61,2% do fluxo inicial. As três taxas descrevem etapas diferentes."
       ],
       "warnings": [
         "Símbolo de identificação do polímero não garante reciclagem local."
@@ -16148,10 +16188,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
   "Química Ambiental": {
     "Ciclo da água": {
       "theory": [
-        "O ciclo hidrológico envolve evaporação, transpiração, condensação, precipitação, infiltração e escoamento. Energia solar e gravidade sustentam os fluxos naturais."
+        "O ciclo hidrológico envolve evaporação, transpiração, condensação, precipitação, infiltração e escoamento. Energia solar e gravidade sustentam os fluxos naturais.",
+        "O ciclo hidrológico distribui água entre atmosfera, oceanos, rios, solos, organismos e reservas subterrâneas por meio de fluxos físicos e biológicos. Evaporação e transpiração transferem água para a atmosfera; condensação e precipitação devolvem parte dela à superfície. Infiltração alimenta a água do solo e pode contribuir para a recarga de aquíferos; escoamento transporta água e substâncias dissolvidas ou particuladas. A água pode permanecer armazenada por tempos muito diferentes em cada compartimento. Em uma bacia, o balanço simplificado relaciona precipitação, evapotranspiração, escoamento e variação de armazenamento, respeitando o intervalo e as fronteiras adotados. Cobertura vegetal, impermeabilização e condições do solo alteram a distribuição dos fluxos. O ciclo não elimina automaticamente contaminantes: volatilização, dissolução, adsorção e transporte podem redistribuí-los. A qualidade da água depende de processos químicos, físicos e biológicos durante seu percurso. Quantidade disponível e adequação para determinado uso devem ser avaliadas separadamente."
       ],
       "worked": [
-        "Em solo impermeabilizado, menor infiltração e maior escoamento superficial podem elevar vazões de pico após chuva."
+        "Em solo impermeabilizado, menor infiltração e maior escoamento superficial podem elevar vazões de pico após chuva.",
+        "Uma bacia hipotética recebe 100 mm de precipitação em um mês, perde 35 mm por evapotranspiração e apresenta 40 mm de escoamento total de saída. Desprezando entradas laterais, a variação de armazenamento é 100−35−40=25 mm. Em uma área de 2 km², 25 mm correspondem a 0,025×2.000.000=50.000 m³ de água armazenada adicional, conforme as hipóteses."
       ],
       "warnings": [
         "A evaporação não garante ausência de todos os contaminantes voláteis na água condensada."
@@ -16162,10 +16204,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Tratamento de água": {
       "theory": [
-        "Tratamento de água potável combina processos adequados à qualidade da água bruta, como coagulação, floculação, sedimentação, filtração e desinfecção."
+        "Tratamento de água potável combina processos adequados à qualidade da água bruta, como coagulação, floculação, sedimentação, filtração e desinfecção.",
+        "O tratamento de água para abastecimento seleciona operações conforme a origem da água bruta e os contaminantes identificados. A coagulação reduz a estabilidade de partículas coloidais; a floculação promove agregação, facilitando separação posterior. Sedimentação, flotação e filtração podem remover partículas por mecanismos distintos. A desinfecção busca inativar microrganismos de interesse, e sua eficácia depende das condições do processo e da qualidade da água. Substâncias dissolvidas podem exigir tratamentos específicos, como adsorção ou processos de membrana, dependendo da composição. O controle operacional inclui parâmetros físicos, químicos e microbiológicos, pois aparência e odor não comprovam potabilidade. A escolha do tratamento deve considerar subprodutos, resíduos gerados, manutenção e distribuição. Turbidez é uma medida óptica relacionada a partículas, não uma concentração direta de todos os contaminantes. A água tratada precisa ser avaliada de acordo com critérios pertinentes ao uso e com análises representativas. Um cálculo de eficiência isolado não substitui essa avaliação."
       ],
       "worked": [
-        "Coagulação desestabiliza partículas finas; floculação favorece agregação; filtração retém partículas residuais; desinfecção reduz risco microbiológico."
+        "Coagulação desestabiliza partículas finas; floculação favorece agregação; filtração retém partículas residuais; desinfecção reduz risco microbiológico.",
+        "Em um modelo de tratamento com vazão constante, a concentração de um sólido suspenso cai de 60 mg/L para 6 mg/L. A remoção relativa é (60−6)/60×100=90%. Para 10.000 L, a massa correspondente à diferença é 54×10.000=540.000 mg, ou 540 g. A redução desse parâmetro não demonstra remoção de microrganismos ou de todas as substâncias dissolvidas."
       ],
       "warnings": [
         "Água visualmente límpida não é necessariamente potável; controle analítico é necessário."
@@ -16176,10 +16220,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Tratamento de esgoto": {
       "theory": [
-        "Tratamento de esgoto remove sólidos, matéria orgânica e, conforme o sistema, nutrientes e patógenos. Processos primários, biológicos e complementares possuem funções diferentes."
+        "Tratamento de esgoto remove sólidos, matéria orgânica e, conforme o sistema, nutrientes e patógenos. Processos primários, biológicos e complementares possuem funções diferentes.",
+        "Sistemas de tratamento de esgoto combinam etapas de separação física, transformação biológica e, quando necessário, processos complementares. O pré-tratamento retira materiais grosseiros e areia; a etapa primária pode remover sólidos sedimentáveis. Processos biológicos utilizam comunidades microbianas para transformar matéria orgânica e, em configurações apropriadas, compostos de nitrogênio ou fósforo. A separação de biomassa e o tratamento do lodo são partes importantes do sistema. A demanda bioquímica de oxigênio, DBO, estima a demanda associada à biodegradação sob condições padronizadas; a demanda química de oxigênio, DQO, utiliza outro princípio analítico e não é equivalente à DBO. Eficiência de remoção deve considerar concentrações e vazões, principalmente se houver diluição. Nutrientes, patógenos e contaminantes específicos podem exigir etapas e análises próprias. A qualidade do efluente precisa ser avaliada conforme o destino, e uma redução percentual elevada não garante adequação ao uso pretendido."
       ],
       "worked": [
-        "Se DBO de entrada é 200 mg/L e saída 40 mg/L, a remoção é (200−40)/200×100=80%, considerando vazões comparáveis."
+        "Se DBO de entrada é 200 mg/L e saída 40 mg/L, a remoção é (200−40)/200×100=80%, considerando vazões comparáveis.",
+        "Uma instalação hipotética recebe 100 m³/dia de esgoto com DBO de 250 mg/L e descarrega a mesma vazão com 35 mg/L. A carga de entrada é 250×100/1.000=25 kg/dia; a de saída é 3,5 kg/dia. A remoção é 21,5 kg/dia, ou 86%. Se a vazão de saída fosse diferente, seria necessário recalcular as cargas antes de avaliar a eficiência."
       ],
       "warnings": [
         "Redução de DBO não prova remoção completa de patógenos ou contaminantes específicos."
@@ -16190,10 +16236,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Poluição atmosférica": {
       "theory": [
-        "Poluentes atmosféricos incluem material particulado, CO, NOx, SO₂ e compostos orgânicos voláteis. Poluentes secundários formam-se por reações na atmosfera."
+        "Poluentes atmosféricos incluem material particulado, CO, NOx, SO₂ e compostos orgânicos voláteis. Poluentes secundários formam-se por reações na atmosfera.",
+        "A poluição atmosférica envolve espécies gasosas e partículas cuja presença e concentração podem afetar saúde, ecossistemas e materiais. Poluentes primários são emitidos diretamente; secundários resultam de transformações químicas na atmosfera. Óxidos de nitrogênio e compostos orgânicos voláteis participam de processos fotoquímicos que podem produzir ozônio troposférico. Partículas podem ser emitidas ou formadas por reações de precursores gasosos. A dispersão depende de ventos, estabilidade atmosférica, topografia e outras condições meteorológicas. Emissão corresponde à quantidade liberada por uma fonte em determinado intervalo, enquanto concentração descreve a quantidade presente por volume de ar ou outra base. Exposição incorpora duração e concentração no ambiente onde ocorre contato. Não se deve usar uma única dessas grandezas como substituta automática das demais. Medidas de controle podem atuar sobre fontes, combustíveis, processos e transporte; sua avaliação requer dados comparáveis. O ozônio na estratosfera desempenha papel distinto do ozônio próximo à superfície."
       ],
       "worked": [
-        "NOx e compostos orgânicos voláteis podem participar da formação fotoquímica de ozônio troposférico sob condições favoráveis."
+        "NOx e compostos orgânicos voláteis podem participar da formação fotoquímica de ozônio troposférico sob condições favoráveis.",
+        "Uma situação hipotética registra concentração de material particulado de 20 µg/m³ durante 6 horas e 50 µg/m³ durante 18 horas. A média temporal ponderada em 24 horas é (20×6+50×18)/24=42,5 µg/m³. Esse cálculo resume a concentração no local e intervalo, mas não representa automaticamente a exposição pessoal de alguém que circulou por diferentes ambientes."
       ],
       "warnings": [
         "Não confunda ozônio estratosférico protetor com ozônio troposférico poluente."
@@ -16204,10 +16252,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Chuva ácida": {
       "theory": [
-        "Deposição ácida intensificada decorre sobretudo de transformações atmosféricas de SO₂ e NOx que originam compostos ácidos. Inclui deposição úmida e seca."
+        "Deposição ácida intensificada decorre sobretudo de transformações atmosféricas de SO₂ e NOx que originam compostos ácidos. Inclui deposição úmida e seca.",
+        "A deposição ácida abrange a transferência de substâncias acidificantes da atmosfera por precipitação, neblina ou deposição seca. Dióxido de enxofre e óxidos de nitrogênio podem passar por reações atmosféricas que formam sulfatos, nitratos e espécies ácidas. A água de chuva não contaminada pode apresentar acidez natural devido ao dióxido de carbono dissolvido, de modo que acidez não implica automaticamente deposição antropogênica intensa. A escala de pH é logarítmica, e diferenças aparentemente pequenas representam fatores expressivos na atividade de íons hidrogênio. Os efeitos ambientais dependem da carga depositada, do tempo e da capacidade tamponante de solos e águas. Materiais carbonáticos podem neutralizar parte da acidez à custa de transformação química. A concentração de íons e a quantidade de precipitação são necessárias para estimar aportes por área. O pH sozinho não mede toda a acidez titulável nem identifica sua origem. Controle de emissões precursoras atua sobre as causas atmosféricas, enquanto medidas locais lidam com consequências específicas."
       ],
       "worked": [
-        "Comparando águas de pH 5 e pH 4, a segunda tem atividade de H₃O⁺ dez vezes maior."
+        "Comparando águas de pH 5 e pH 4, a segunda tem atividade de H₃O⁺ dez vezes maior.",
+        "Duas amostras ideais de chuva apresentam pH 4,2 e 5,2. A razão entre atividades de H₃O⁺ é 10⁻⁴·²/10⁻⁵·²=10. Se a primeira amostra corresponder a 10 L e a segunda a 100 L, o produto aproximado de concentração de H₃O⁺ pelo volume será igual nos dois casos. Isso ilustra por que pH e volume precisam ser considerados, sem confundir esse cálculo com acidez titulável total."
       ],
       "warnings": [
         "Chuva natural já pode ser levemente ácida devido ao CO₂; acidez intensificada possui causas adicionais."
@@ -16218,10 +16268,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Efeito estufa": {
       "theory": [
-        "Gases de efeito estufa absorvem e emitem radiação infravermelha, alterando o balanço energético terrestre. O efeito natural contribui para temperaturas habitáveis."
+        "Gases de efeito estufa absorvem e emitem radiação infravermelha, alterando o balanço energético terrestre. O efeito natural contribui para temperaturas habitáveis.",
+        "O efeito estufa decorre da interação de gases e nuvens com a radiação térmica emitida pela superfície e pela atmosfera. A energia solar recebida é parcialmente refletida e parcialmente absorvida, enquanto o sistema terrestre emite energia principalmente no infravermelho. Gases como dióxido de carbono, metano e vapor de água absorvem e emitem radiação em determinadas faixas espectrais. O aumento de gases de longa permanência pode modificar o fluxo radiativo e desencadear ajuste do sistema climático. O efeito estufa natural contribui para a temperatura do planeta; sua intensificação por alterações de composição atmosférica é um fenômeno distinto da destruição do ozônio estratosférico. Vapor de água participa de importantes realimentações, pois sua abundância depende também da temperatura. A análise climática exige considerar balanço energético, oceanos, nuvens, superfície e escalas de tempo. Um aumento de concentração não corresponde diretamente à mesma porcentagem de aumento de temperatura. Modelos simplificados ajudam a interpretar relações, mas não substituem a avaliação física completa."
       ],
       "worked": [
-        "Aumentar a concentração de CO₂ altera a transferência de radiação térmica, produzindo forçamento radiativo e resposta climática."
+        "Aumentar a concentração de CO₂ altera a transferência de radiação térmica, produzindo forçamento radiativo e resposta climática.",
+        "Em um modelo hipotético de balanço no topo da atmosfera, o sistema absorve em média 240 W/m² e emite 239 W/m². O desequilíbrio líquido é +1 W/m². Mantido por um dia, representa 1×86.400=86.400 J/m² de energia acumulada líquida. O cálculo não determina a temperatura final, porque a distribuição dessa energia e as respostas climáticas não foram especificadas."
       ],
       "warnings": [
         "Efeito estufa não é o mesmo que destruição da camada de ozônio."
@@ -16232,10 +16284,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Aquecimento global": {
       "theory": [
-        "Aquecimento global refere-se ao aumento de longo prazo da temperatura média do sistema climático. O aumento antropogênico de gases de efeito estufa é a principal causa do aquecimento contemporâneo."
+        "Aquecimento global refere-se ao aumento de longo prazo da temperatura média do sistema climático. O aumento antropogênico de gases de efeito estufa é a principal causa do aquecimento contemporâneo.",
+        "Aquecimento global descreve a tendência de longo prazo de aumento da temperatura média do sistema climático, distinguindo-se de oscilações meteorológicas locais e de curto prazo. O aumento antropogênico de gases de efeito estufa constitui a principal causa do aquecimento contemporâneo. A compreensão da tendência envolve séries de temperatura, conteúdo de calor oceânico e outras observações, combinadas com princípios físicos e estudos de atribuição. Variações naturais podem afetar anos individuais sem eliminar a tendência de longo prazo. Anomalias de temperatura são diferenças em relação a uma referência definida; ao comparar séries, é necessário verificar a mesma base temporal e cobertura. Mitigação busca reduzir emissões ou aumentar remoções, enquanto adaptação busca reduzir vulnerabilidade e impactos. Emissões são fluxos ao longo do tempo; concentrações atmosféricas refletem também remoções, permanência e processos naturais. A redução da taxa de emissão não significa necessariamente redução imediata da concentração. Cenários climáticos dependem de trajetórias futuras e não são previsões determinísticas de cada evento meteorológico."
       ],
       "worked": [
-        "Uma série de médias de várias décadas permite avaliar tendência climática mesmo quando um ano isolado é mais frio que o anterior."
+        "Uma série de médias de várias décadas permite avaliar tendência climática mesmo quando um ano isolado é mais frio que o anterior.",
+        "Em uma série didática fictícia, três médias decenais de anomalia em relação à mesma referência são +0,2 °C, +0,4 °C e +0,6 °C. Entre os centros da primeira e da terceira década, separados por 20 anos, a diferença é 0,4 °C, equivalente a uma tendência média de 0,2 °C por década nesse exemplo. Um ano isolado mais frio não invalida automaticamente a tendência; estes números não são dados climáticos observados."
       ],
       "warnings": [
         "Tempo meteorológico de um único dia não refuta uma tendência climática global."
@@ -16246,10 +16300,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Eutrofização": {
       "theory": [
-        "Excesso de nutrientes, especialmente fósforo e nitrogênio, pode estimular proliferação de algas e cianobactérias. Decomposição da biomassa pode reduzir oxigênio dissolvido."
+        "Excesso de nutrientes, especialmente fósforo e nitrogênio, pode estimular proliferação de algas e cianobactérias. Decomposição da biomassa pode reduzir oxigênio dissolvido.",
+        "Eutrofização é o enriquecimento de ambientes aquáticos por nutrientes, que pode aumentar a produção de biomassa e modificar a comunidade ecológica. Nitrogênio e fósforo frequentemente desempenham papéis importantes, mas o nutriente limitante depende das características do sistema. A proliferação de algas e cianobactérias pode reduzir transparência, alterar condições de luz e produzir mudanças no oxigênio dissolvido. A respiração e a decomposição de biomassa consomem oxigênio, podendo provocar hipóxia, especialmente quando a renovação da água é limitada. Algumas espécies de cianobactérias produzem toxinas, mas nem toda floração é tóxica. A entrada de nutrientes pode resultar de esgoto, perdas agrícolas e outras fontes, e sedimentos podem reciclar nutrientes previamente acumulados. Medidas de controle precisam considerar carga de nutrientes, tempo de residência e características do corpo hídrico. Concentração instantânea de um nutriente não descreve sozinha a carga anual nem o estado ecológico. A redução de aportes atua sobre causas importantes, mas a recuperação pode exigir tempo."
       ],
       "worked": [
-        "Em lago que recebe esgoto rico em nutrientes, a produção de biomassa aumenta; sua decomposição pode elevar demanda de oxigênio e provocar hipóxia."
+        "Em lago que recebe esgoto rico em nutrientes, a produção de biomassa aumenta; sua decomposição pode elevar demanda de oxigênio e provocar hipóxia.",
+        "Um afluente hipotético transporta 500 m³/dia de água com concentração de fósforo de 2 mg/L. A carga diária é 500.000×2=1.000.000 mg, ou 1 kg. Se uma intervenção reduz a concentração em 60% mantendo a vazão, a carga passa a 0,40 kg/dia. Em 30 dias, a redução de aporte será 18 kg. O efeito sobre a biomassa depende das demais condições ecológicas."
       ],
       "warnings": [
         "Nem toda floração é tóxica, mas algumas cianobactérias produzem toxinas."
@@ -16260,10 +16316,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Resíduos e logística reversa": {
       "theory": [
-        "Gestão de resíduos prioriza prevenção, redução, reutilização, reciclagem e destinação adequada. Logística reversa organiza o retorno de produtos ou materiais após uso."
+        "Gestão de resíduos prioriza prevenção, redução, reutilização, reciclagem e destinação adequada. Logística reversa organiza o retorno de produtos ou materiais após uso.",
+        "A gestão de resíduos considera todo o ciclo de vida dos materiais, buscando prevenir geração e recuperar recursos quando técnica e ambientalmente viável. Segregação na origem melhora a identificação e reduz contaminação entre fluxos. Reutilização mantém um produto ou componente em uso; reciclagem transforma materiais em insumos; tratamento pode reduzir riscos ou preparar resíduos para destinação. Logística reversa organiza fluxos de retorno após o uso, integrando coleta, transporte, triagem e encaminhamento adequado. Produtos com componentes perigosos ou específicos podem exigir sistemas especializados e não devem ser destinados com base apenas em sua aparência. A efetividade de um programa depende da adesão, da capacidade de processamento e da rastreabilidade. Taxas de coleta e recuperação precisam utilizar denominadores claramente definidos; uma massa coletada pode incluir frações não recuperáveis. O projeto de produtos, a durabilidade e o acesso à manutenção podem reduzir geração de resíduos. Avaliações de impacto devem considerar transportes, perdas e substituição efetiva de matérias-primas, sem presumir que toda rota tenha o mesmo benefício."
       ],
       "worked": [
-        "Pilhas usadas podem seguir fluxos específicos de coleta e tratamento, evitando mistura com resíduos comuns e recuperando materiais quando viável."
+        "Pilhas usadas podem seguir fluxos específicos de coleta e tratamento, evitando mistura com resíduos comuns e recuperando materiais quando viável.",
+        "Uma campanha hipotética estima 2.000 kg de produtos descartados em determinada área e recolhe 1.200 kg. A taxa de coleta é 60%. Após triagem, 900 kg seguem para uma rota de recuperação material, equivalente a 75% do coletado e 45% da geração estimada. Se o processamento recuperar efetivamente 720 kg, a recuperação final corresponde a 36% da geração. O exemplo distingue retorno, encaminhamento e recuperação."
       ],
       "warnings": [
         "Não suponha que qualquer resíduo perigoso possa ser reciclado em casa."
@@ -16274,10 +16332,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Química verde": {
       "theory": [
-        "Química verde busca prevenir resíduos e reduzir perigos por projeto de produtos e processos. Economia atômica, eficiência energética e seleção de insumos são critérios complementares."
+        "Química verde busca prevenir resíduos e reduzir perigos por projeto de produtos e processos. Economia atômica, eficiência energética e seleção de insumos são critérios complementares.",
+        "Química verde incorpora prevenção de resíduos e redução de perigos ao desenvolvimento de produtos e processos. A economia atômica avalia a fração da massa dos reagentes estequiométricos que integra o produto desejado, sendo calculada a partir da equação balanceada. Rendimento experimental compara o produto efetivamente obtido ao máximo teórico e não substitui a economia atômica. Métricas de intensidade de massa incluem materiais utilizados no processo conforme uma fronteira definida, podendo considerar solventes e auxiliares. Catálise, seleção de solventes, eficiência energética, segurança intrínseca e matérias-primas renováveis são dimensões complementares. Um processo com economia atômica alta pode ainda consumir muita energia, utilizar materiais perigosos ou apresentar baixa conversão. Comparações devem usar a mesma função do produto e limites de análise compatíveis. A redução de perigos busca atuar sobre características do processo, não apenas depender de tratamento de resíduos posterior. O melhor desempenho em uma métrica isolada não demonstra superioridade global; decisões exigem avaliar compensações e qualidade dos dados."
       ],
       "worked": [
-        "Uma reação que incorpora 80 g de átomos de reagentes ao produto desejado entre 100 g de reagentes estequiométricos possui economia atômica de 80%."
+        "Uma reação que incorpora 80 g de átomos de reagentes ao produto desejado entre 100 g de reagentes estequiométricos possui economia atômica de 80%.",
+        "Uma reação hipotética utiliza 120 g de reagentes estequiométricos para formar teoricamente 96 g de produto desejado e 24 g de coproduto. A economia atômica é 80%. Se o produto puro isolado for 72 g, o rendimento é 72/96=75%. Incluindo 180 g de solventes e auxiliares na fronteira de processo, a intensidade de massa simplificada é (120+180)/72≈4,17 kg de entrada por kg de produto."
       ],
       "warnings": [
         "Economia atômica não equivale a rendimento experimental nem garante baixa toxicidade."
