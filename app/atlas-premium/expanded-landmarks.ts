@@ -936,9 +936,31 @@ export const sceneOverrides:Record<number,Partial<ExpandedScene>&{blocked?:boole
     ]
   },
   "68": {
-    "label": "Lóbulo hepático",
-    "description": "Imagem retida: não demonstra de modo confiável a microarquitetura do lóbulo, sinusoides e tríades portais.",
-    "blocked": true
+    "label": "Fígado e arquitetura lobular esquemática",
+    "description": "Vista simplificada com ampliação conceitual do lóbulo, sem escala anatômica. Sinusoides e tríades portais não são individualizáveis.",
+    "blocked": false,
+    "points": [
+      {
+        "name": "Parênquima hepático",
+        "x": 20,
+        "y": 36,
+        "description": "Tecido hepático responsável por funções metabólicas e produção de bile."
+      },
+      {
+        "name": "Região lobular ilustrada",
+        "x": 36,
+        "y": 49,
+        "description": "Representação conceitual da organização lobular, não um corte histológico."
+      },
+      {
+        "name": "Rede vascular ilustrada",
+        "x": 48,
+        "y": 36,
+        "description": "A circulação hepática recebe sangue da veia porta e da artéria hepática; não é possível distinguir os vasos nesta figura."
+      }
+    ],
+    "mapped": true,
+    "ready": true
   },
   "69": {
     "label": "Vesícula e vias biliares",
@@ -1456,10 +1478,31 @@ export const sceneOverrides:Record<number,Partial<ExpandedScene>&{blocked?:boole
     "mapped": false
   },
   "95": {
-    "label": "Parede ureteral",
-    "description": "Imagem retida: O corte exibe cavidades e estruturas celulares exageradas, sem distinção confiável das camadas ureterais.",
-    "blocked": true,
-    "mapped": false
+    "label": "Parede ureteral — esquema",
+    "description": "Corte estilizado para reconhecimento de luz, revestimento e parede muscular; não discrimina estratos celulares do urotélio.",
+    "blocked": false,
+    "mapped": true,
+    "points": [
+      {
+        "name": "Luz ureteral",
+        "x": 55,
+        "y": 41,
+        "description": "Espaço de passagem da urina."
+      },
+      {
+        "name": "Revestimento interno",
+        "x": 65,
+        "y": 55,
+        "description": "Na anatomia normal, o urotélio reveste a luz do ureter."
+      },
+      {
+        "name": "Parede muscular",
+        "x": 55,
+        "y": 26,
+        "description": "A musculatura lisa promove o transporte da urina por peristaltismo."
+      }
+    ],
+    "ready": true
   },
   "96": {
     "label": "Junção ureterovesical",
@@ -1561,10 +1604,31 @@ export const sceneOverrides:Record<number,Partial<ExpandedScene>&{blocked?:boole
     "mapped": false
   },
   "103": {
-    "label": "Esfíncteres uretrais",
-    "description": "Imagem retida: O corte não diferencia com segurança o colo vesical e o esfíncter uretral externo.",
-    "blocked": true,
-    "mapped": false
+    "label": "Parede do canal urinário — esquema",
+    "description": "Esquema de luz e parede do canal urinário. O segmento uretral e os esfíncteres não são individualizáveis.",
+    "blocked": false,
+    "mapped": true,
+    "points": [
+      {
+        "name": "Luz do canal",
+        "x": 47,
+        "y": 40,
+        "description": "Espaço de passagem da urina."
+      },
+      {
+        "name": "Revestimento interno",
+        "x": 32,
+        "y": 40,
+        "description": "O epitélio uretral varia conforme o segmento."
+      },
+      {
+        "name": "Parede circundante",
+        "x": 68,
+        "y": 42,
+        "description": "Tecido de sustentação da luz; as camadas específicas não são separáveis na figura."
+      }
+    ],
+    "ready": true
   },
   "104": {
     "label": "Uretra prostática",
@@ -1739,22 +1803,85 @@ export const sceneOverrides:Record<number,Partial<ExpandedScene>&{blocked?:boole
     ]
   },
   "120": {
-    "label": "Sistema porta hipofisário",
-    "description": "Imagem retida: Os vasos não apresentam dois plexos capilares conectados por veias porta de modo reconhecível.",
-    "blocked": true,
-    "mapped": false
+    "label": "Eixo hipotálamo-hipófise — esquema",
+    "description": "Representação conceitual da conexão entre região hipotalâmica e hipófise. Rede vascular estilizada, sem individualização de vasos e plexos porta.",
+    "blocked": false,
+    "mapped": true,
+    "points": [
+      {
+        "name": "Região hipotalâmica representada",
+        "x": 47,
+        "y": 18,
+        "description": "O hipotálamo regula a secreção de hormônios hipofisários."
+      },
+      {
+        "name": "Haste hipofisária representada",
+        "x": 49,
+        "y": 38,
+        "description": "Conecta a hipófise à região hipotalâmica."
+      },
+      {
+        "name": "Região glandular hipofisária",
+        "x": 36,
+        "y": 70,
+        "description": "A hipófise participa da regulação endócrina; os lobos não estão separados nesta vista."
+      }
+    ],
+    "ready": true
   },
   "121": {
-    "label": "Hipófise e sela túrcica",
-    "description": "Imagem retida: A glândula não se distingue da estrutura espiralada na região selar; a relação com o seio esfenoidal é imprecisa.",
-    "blocked": true,
-    "mapped": false
+    "label": "Região selar em corte sagital",
+    "description": "Vista sagital de contexto craniano. Localiza a região selar, mas não individualiza os limites da hipófise ou do quiasma óptico.",
+    "blocked": false,
+    "mapped": true,
+    "points": [
+      {
+        "name": "Região selar",
+        "x": 44,
+        "y": 44,
+        "description": "A sela túrcica do esfenoide aloja a hipófise; a glândula não está delimitada."
+      },
+      {
+        "name": "Região do seio esfenoidal",
+        "x": 41,
+        "y": 48,
+        "description": "O seio esfenoidal situa-se inferiormente à região selar."
+      },
+      {
+        "name": "Tronco encefálico",
+        "x": 56,
+        "y": 59,
+        "description": "Referência anatômica posterior à região selar."
+      }
+    ],
+    "ready": true
   },
   "122": {
-    "label": "Lobos hipofisários",
-    "description": "Imagem retida: Há inscrições incorporadas à imagem, com grafia incorreta; requer versão sem texto para o padrão interativo.",
-    "blocked": true,
-    "mapped": false
+    "label": "Lobos da hipófise — esquema",
+    "description": "Vista esquemática dos dois lobos, sem detalhamento histológico. As inscrições originais omitem acentos; os termos corretos estão nos marcadores.",
+    "blocked": false,
+    "mapped": true,
+    "points": [
+      {
+        "name": "Adeno-hipófise",
+        "x": 30,
+        "y": 55,
+        "description": "Lobo anterior glandular que produz hormônios como GH e TSH."
+      },
+      {
+        "name": "Neuro-hipófise",
+        "x": 64,
+        "y": 65,
+        "description": "Lobo posterior que armazena e libera ADH e ocitocina produzidos no hipotálamo."
+      },
+      {
+        "name": "Haste hipofisária",
+        "x": 56,
+        "y": 29,
+        "description": "Conexão anatômica com a região hipotalâmica."
+      }
+    ],
+    "ready": true
   },
   "123": {
     "label": "Infundíbulo e vasos porta",
@@ -2043,10 +2170,31 @@ export const sceneOverrides:Record<number,Partial<ExpandedScene>&{blocked?:boole
     "mapped": false
   },
   "139": {
-    "label": "Ácinos e ilhota pancreática",
-    "description": "Imagem retida: O trajeto tubular aparenta conectar-se à ilhota, sugerindo indevidamente secreção endócrina por ductos.",
-    "blocked": true,
-    "mapped": false
+    "label": "Pâncreas endócrino e exócrino — esquema",
+    "description": "Contraste conceitual entre agrupamento endócrino e tecido exócrino em escala ampliada. A disposição ductal estilizada não representa comunicação entre ilhotas e ductos.",
+    "blocked": false,
+    "mapped": true,
+    "points": [
+      {
+        "name": "Ilhota endócrina representada",
+        "x": 67,
+        "y": 42,
+        "description": "Ilhotas liberam hormônios, como insulina e glucagon, na circulação sanguínea."
+      },
+      {
+        "name": "Tecido exócrino representado",
+        "x": 29,
+        "y": 47,
+        "description": "Ácinos pancreáticos produzem secreções digestivas."
+      },
+      {
+        "name": "Rede ductal ilustrada",
+        "x": 35,
+        "y": 56,
+        "description": "Ductos conduzem secreções exócrinas; ilhotas não secretam hormônios por ductos."
+      }
+    ],
+    "ready": true
   },
   "140": {
     "label": "Populações celulares das ilhotas",
@@ -2055,10 +2203,31 @@ export const sceneOverrides:Record<number,Partial<ExpandedScene>&{blocked?:boole
     "mapped": false
   },
   "141": {
-    "label": "Pineal em corte sagital",
-    "description": "Imagem retida: A glândula pineal não está individualizada posteriormente ao tálamo.",
-    "blocked": true,
-    "mapped": false
+    "label": "Contexto encefálico da região pineal",
+    "description": "Corte sagital esquemático do encéfalo. Permite estudar referências de localização da pineal, que não é individualizada na figura.",
+    "blocked": false,
+    "mapped": true,
+    "points": [
+      {
+        "name": "Região talâmica",
+        "x": 50,
+        "y": 40,
+        "description": "A pineal situa-se posteriormente ao tálamo, na região do epitálamo."
+      },
+      {
+        "name": "Corpo caloso",
+        "x": 50,
+        "y": 25,
+        "description": "Referência superior de orientação no corte sagital."
+      },
+      {
+        "name": "Cerebelo",
+        "x": 73,
+        "y": 61,
+        "description": "Referência posterior e inferior; a pineal não pertence ao cerebelo."
+      }
+    ],
+    "ready": true
   },
   "142": {
     "label": "Pineal e terceiro ventrículo",
@@ -2116,10 +2285,31 @@ export const sceneOverrides:Record<number,Partial<ExpandedScene>&{blocked?:boole
     "mapped": false
   },
   "148": {
-    "label": "Túbulos seminíferos e interstício",
-    "description": "Imagem retida: Os compartimentos lobulados não demonstram organização tubular, epitélio germinativo ou células de Leydig distinguíveis.",
-    "blocked": true,
-    "mapped": false
+    "label": "Organização tubular testicular — esquema",
+    "description": "Representação conceitual de túbulos e tecido intersticial; não permite distinguir estágios celulares específicos ou identificar células de Leydig isoladas.",
+    "blocked": false,
+    "mapped": true,
+    "points": [
+      {
+        "name": "Compartimento tubular",
+        "x": 36,
+        "y": 34,
+        "description": "Os túbulos seminíferos abrigam a espermatogênese."
+      },
+      {
+        "name": "Luz tubular representada",
+        "x": 52,
+        "y": 42,
+        "description": "A luz recebe células germinativas em estágios avançados da diferenciação."
+      },
+      {
+        "name": "Região intersticial",
+        "x": 72,
+        "y": 55,
+        "description": "O interstício normal contém vasos e células produtoras de testosterona; tipos celulares não são discrimináveis nesta figura."
+      }
+    ],
+    "ready": true
   },
   "149": {
     "label": "Rede linfática do tórax",

@@ -5,7 +5,7 @@
   "format": "webp",
   "width": 1024,
   "height": 1024,
-  "notes": "Briefs de geração, não validação anatômica. Priorizar as seis ausentes. Gerar uma cena por arquivo, conferir individualmente e não publicar automaticamente. Para IDs retidos, preservar original até revisão; enviar reposição com nome numérico exato. Coordenadas serão remapeadas após aprovação.",
+  "notes": "Briefs de geração, não validação anatômica. Priorizar as seis ausentes. Gerar uma cena por arquivo, conferir individualmente e não publicar automaticamente. Para IDs retidos, preservar original até revisão; enviar reposição com nome numérico exato. Coordenadas serão remapeadas após aprovação. Fila reduzida após segunda inspeção; não regenerar os IDs recuperados.",
   "jobs": [
     {
       "id": 7,
@@ -120,20 +120,6 @@
       }
     },
     {
-      "id": 68,
-      "filename": "068.webp",
-      "system": "digestorio",
-      "topic": "Fígado",
-      "scene": "Lóbulo hepático com sinusoides e tríades portais",
-      "priority": "P1",
-      "prompt": "Ilustração anatômica médica educacional quadrada 1024×1024, acabamento 3D de atlas premium, fundo roxo muito escuro uniforme, estrutura centralizada com margem, cores anatômicas naturais, iluminação suave, anatomia adulta normal quando aplicável. Priorizar exatidão topográfica e histológica sobre estética. Sem texto, números, setas, marcas, legendas ou logotipos; sem elementos decorativos. Lóbulo hepático clássico em corte esquemático microscópico, veia central, placas de hepatócitos, sinusoides radiais e tríades portais periféricas distintas.",
-      "review": {
-        "previous_issue": "Imagem retida: não demonstra de modo confiável a microarquitetura do lóbulo, sinusoides e tríades portais.",
-        "required": "Lóbulo hepático clássico em corte esquemático microscópico, veia central, placas de hepatócitos, sinusoides radiais e tríades portais periféricas distintas.",
-        "status": "awaiting_generation_and_review"
-      }
-    },
-    {
       "id": 78,
       "filename": "078.webp",
       "system": "digestorio",
@@ -232,20 +218,6 @@
       }
     },
     {
-      "id": 95,
-      "filename": "095.webp",
-      "system": "urinario",
-      "topic": "Ureteres",
-      "scene": "Corte da parede ureteral com urotélio",
-      "priority": "P1",
-      "prompt": "Ilustração anatômica médica educacional quadrada 1024×1024, acabamento 3D de atlas premium, fundo roxo muito escuro uniforme, estrutura centralizada com margem, cores anatômicas naturais, iluminação suave, anatomia adulta normal quando aplicável. Priorizar exatidão topográfica e histológica sobre estética. Sem texto, números, setas, marcas, legendas ou logotipos; sem elementos decorativos. Corte transversal do ureter com lúmen irregular estrelado, urotélio estratificado, lâmina própria, musculatura lisa e adventícia; sem células gigantes.",
-      "review": {
-        "previous_issue": "Imagem retida: O corte exibe cavidades e estruturas celulares exageradas, sem distinção confiável das camadas ureterais.",
-        "required": "Corte transversal do ureter com lúmen irregular estrelado, urotélio estratificado, lâmina própria, musculatura lisa e adventícia; sem células gigantes.",
-        "status": "awaiting_generation_and_review"
-      }
-    },
-    {
       "id": 96,
       "filename": "096.webp",
       "system": "urinario",
@@ -298,20 +270,6 @@
       "review": {
         "previous_issue": "Imagem retida: A topografia dos órgãos e o trajeto uretral aparecem deformados e não permitem delimitar os segmentos corretamente.",
         "required": "Corte mediano masculino adulto com bexiga, próstata abaixo do colo e trajeto uretral contínuo pelas porções prostática, membranosa e esponjosa.",
-        "status": "awaiting_generation_and_review"
-      }
-    },
-    {
-      "id": 103,
-      "filename": "103.webp",
-      "system": "urinario",
-      "topic": "Uretra",
-      "scene": "Corte transversal de parede uretral",
-      "priority": "P1",
-      "prompt": "Ilustração anatômica médica educacional quadrada 1024×1024, acabamento 3D de atlas premium, fundo roxo muito escuro uniforme, estrutura centralizada com margem, cores anatômicas naturais, iluminação suave, anatomia adulta normal quando aplicável. Priorizar exatidão topográfica e histológica sobre estética. Sem texto, números, setas, marcas, legendas ou logotipos; sem elementos decorativos. Corte transversal de um segmento uretral, luz única, mucosa e parede circundante; não representar colo vesical ou esfíncteres como se fossem camadas.",
-      "review": {
-        "previous_issue": "Imagem retida: O corte não diferencia com segurança o colo vesical e o esfíncter uretral externo.",
-        "required": "Corte transversal de um segmento uretral, luz única, mucosa e parede circundante; não representar colo vesical ou esfíncteres como se fossem camadas.",
         "status": "awaiting_generation_and_review"
       }
     },
@@ -484,48 +442,6 @@
       }
     },
     {
-      "id": 120,
-      "filename": "120.webp",
-      "system": "endocrino",
-      "topic": "Hipotálamo",
-      "scene": "Sistema porta hipofisário em contexto",
-      "priority": "P1",
-      "prompt": "Ilustração anatômica médica educacional quadrada 1024×1024, acabamento 3D de atlas premium, fundo roxo muito escuro uniforme, estrutura centralizada com margem, cores anatômicas naturais, iluminação suave, anatomia adulta normal quando aplicável. Priorizar exatidão topográfica e histológica sobre estética. Sem texto, números, setas, marcas, legendas ou logotipos; sem elementos decorativos. Ampliação da eminência mediana, plexo capilar primário, veias porta descendo pela haste e plexo secundário na adeno-hipófise.",
-      "review": {
-        "previous_issue": "Imagem retida: Os vasos não apresentam dois plexos capilares conectados por veias porta de modo reconhecível.",
-        "required": "Ampliação da eminência mediana, plexo capilar primário, veias porta descendo pela haste e plexo secundário na adeno-hipófise.",
-        "status": "awaiting_generation_and_review"
-      }
-    },
-    {
-      "id": 121,
-      "filename": "121.webp",
-      "system": "endocrino",
-      "topic": "Hipófise",
-      "scene": "Hipófise na sela túrcica em corte sagital",
-      "priority": "P1",
-      "prompt": "Ilustração anatômica médica educacional quadrada 1024×1024, acabamento 3D de atlas premium, fundo roxo muito escuro uniforme, estrutura centralizada com margem, cores anatômicas naturais, iluminação suave, anatomia adulta normal quando aplicável. Priorizar exatidão topográfica e histológica sobre estética. Sem texto, números, setas, marcas, legendas ou logotipos; sem elementos decorativos. Corte sagital com hipófise alojada na sela do esfenoide, seio esfenoidal inferior e quiasma óptico superior.",
-      "review": {
-        "previous_issue": "Imagem retida: A glândula não se distingue da estrutura espiralada na região selar; a relação com o seio esfenoidal é imprecisa.",
-        "required": "Corte sagital com hipófise alojada na sela do esfenoide, seio esfenoidal inferior e quiasma óptico superior.",
-        "status": "awaiting_generation_and_review"
-      }
-    },
-    {
-      "id": 122,
-      "filename": "122.webp",
-      "system": "endocrino",
-      "topic": "Hipófise",
-      "scene": "Adeno-hipófise e neuro-hipófise em corte",
-      "priority": "P1",
-      "prompt": "Ilustração anatômica médica educacional quadrada 1024×1024, acabamento 3D de atlas premium, fundo roxo muito escuro uniforme, estrutura centralizada com margem, cores anatômicas naturais, iluminação suave, anatomia adulta normal quando aplicável. Priorizar exatidão topográfica e histológica sobre estética. Sem texto, números, setas, marcas, legendas ou logotipos; sem elementos decorativos. Corte da hipófise com lobo anterior glandular e posterior neural contínuo à haste; sem inscrições.",
-      "review": {
-        "previous_issue": "Imagem retida: Há inscrições incorporadas à imagem, com grafia incorreta; requer versão sem texto para o padrão interativo.",
-        "required": "Corte da hipófise com lobo anterior glandular e posterior neural contínuo à haste; sem inscrições.",
-        "status": "awaiting_generation_and_review"
-      }
-    },
-    {
       "id": 123,
       "filename": "123.webp",
       "system": "endocrino",
@@ -610,20 +526,6 @@
       }
     },
     {
-      "id": 139,
-      "filename": "139.webp",
-      "system": "endocrino",
-      "topic": "Pâncreas",
-      "scene": "Corte com ácinos exócrinos e ilhotas",
-      "priority": "P1",
-      "prompt": "Ilustração anatômica médica educacional quadrada 1024×1024, acabamento 3D de atlas premium, fundo roxo muito escuro uniforme, estrutura centralizada com margem, cores anatômicas naturais, iluminação suave, anatomia adulta normal quando aplicável. Priorizar exatidão topográfica e histológica sobre estética. Sem texto, números, setas, marcas, legendas ou logotipos; sem elementos decorativos. Ácinos exócrinos com ductos pequenos e ilhotas endócrinas vascularizadas sem conexão ductal direta.",
-      "review": {
-        "previous_issue": "Imagem retida: O trajeto tubular aparenta conectar-se à ilhota, sugerindo indevidamente secreção endócrina por ductos.",
-        "required": "Ácinos exócrinos com ductos pequenos e ilhotas endócrinas vascularizadas sem conexão ductal direta.",
-        "status": "awaiting_generation_and_review"
-      }
-    },
-    {
       "id": 140,
       "filename": "140.webp",
       "system": "endocrino",
@@ -634,20 +536,6 @@
       "review": {
         "previous_issue": "Imagem retida: As massas coloridas macroscópicas não permitem distinguir tipos celulares; cores sem legenda não identificam células alfa ou beta.",
         "required": "Ilhota com células endócrinas intercaladas e rede capilar; cores apenas ilustrativas, sem sugerir identificação celular inequívoca.",
-        "status": "awaiting_generation_and_review"
-      }
-    },
-    {
-      "id": 141,
-      "filename": "141.webp",
-      "system": "endocrino",
-      "topic": "Pineal",
-      "scene": "Pineal em corte sagital do encéfalo",
-      "priority": "P1",
-      "prompt": "Ilustração anatômica médica educacional quadrada 1024×1024, acabamento 3D de atlas premium, fundo roxo muito escuro uniforme, estrutura centralizada com margem, cores anatômicas naturais, iluminação suave, anatomia adulta normal quando aplicável. Priorizar exatidão topográfica e histológica sobre estética. Sem texto, números, setas, marcas, legendas ou logotipos; sem elementos decorativos. Corte sagital mediano encefálico com pineal posterior ao tálamo e superior aos colículos.",
-      "review": {
-        "previous_issue": "Imagem retida: A glândula pineal não está individualizada posteriormente ao tálamo.",
-        "required": "Corte sagital mediano encefálico com pineal posterior ao tálamo e superior aos colículos.",
         "status": "awaiting_generation_and_review"
       }
     },
@@ -718,20 +606,6 @@
       "review": {
         "previous_issue": "Imagem retida: O oócito aparece livre em uma cavidade ampla, sem relações confiáveis com zona pelúcida, corona radiata e cúmulo.",
         "required": "Folículo antral em corte: oócito envolto por zona pelúcida e corona radiata, aderido ao cúmulo, antro e camadas da teca.",
-        "status": "awaiting_generation_and_review"
-      }
-    },
-    {
-      "id": 148,
-      "filename": "148.webp",
-      "system": "endocrino",
-      "topic": "Gônadas",
-      "scene": "Túbulos seminíferos e células intersticiais em corte",
-      "priority": "P1",
-      "prompt": "Ilustração anatômica médica educacional quadrada 1024×1024, acabamento 3D de atlas premium, fundo roxo muito escuro uniforme, estrutura centralizada com margem, cores anatômicas naturais, iluminação suave, anatomia adulta normal quando aplicável. Priorizar exatidão topográfica e histológica sobre estética. Sem texto, números, setas, marcas, legendas ou logotipos; sem elementos decorativos. Cortes de túbulos seminíferos com luz, epitélio germinativo estratificado e tecido intersticial com células de Leydig.",
-      "review": {
-        "previous_issue": "Imagem retida: Os compartimentos lobulados não demonstram organização tubular, epitélio germinativo ou células de Leydig distinguíveis.",
-        "required": "Cortes de túbulos seminíferos com luz, epitélio germinativo estratificado e tecido intersticial com células de Leydig.",
         "status": "awaiting_generation_and_review"
       }
     },

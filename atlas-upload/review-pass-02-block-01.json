@@ -1,0 +1,330 @@
+{
+  "scope": "Segunda inspeção visual, sem novas gerações",
+  "reviewed": 46,
+  "reused": 9,
+  "retained": 37,
+  "decisions": [
+    {
+      "id": 51,
+      "system": "respiratorio",
+      "decision": "keep_blocked",
+      "reason": "Imagem recebida, retida para substituição: contém inscrições incorretas e não distingue os três orifícios de forma confiável.",
+      "previous_issue": "Imagem recebida, retida para substituição: contém inscrições incorretas e não distingue os três orifícios de forma confiável."
+    },
+    {
+      "id": 58,
+      "system": "digestorio",
+      "decision": "keep_blocked",
+      "reason": "Imagem retida: estruturas tubulares parecem fundidas e não distinguem esôfago, traqueia e arco aórtico com segurança.",
+      "previous_issue": "Imagem retida: estruturas tubulares parecem fundidas e não distinguem esôfago, traqueia e arco aórtico com segurança."
+    },
+    {
+      "id": 68,
+      "system": "digestorio",
+      "decision": "reuse_with_limitations",
+      "reason": "Vista simplificada com ampliação conceitual do lóbulo, sem escala anatômica. Sinusoides e tríades portais não são individualizáveis.",
+      "previous_issue": "Imagem retida: não demonstra de modo confiável a microarquitetura do lóbulo, sinusoides e tríades portais."
+    },
+    {
+      "id": 78,
+      "system": "digestorio",
+      "decision": "keep_blocked",
+      "reason": "Imagem retida: a projeção esférica exagerada não representa a papila duodenal com segurança.",
+      "previous_issue": "Imagem retida: a projeção esférica exagerada não representa a papila duodenal com segurança."
+    },
+    {
+      "id": 80,
+      "system": "digestorio",
+      "decision": "keep_blocked",
+      "reason": "Imagem retida: projeções aparentam cavidades internas abertas; não distingue vilosidades e criptas histológicas corretamente.",
+      "previous_issue": "Imagem retida: projeções aparentam cavidades internas abertas; não distingue vilosidades e criptas histológicas corretamente."
+    },
+    {
+      "id": 89,
+      "system": "urinario",
+      "decision": "keep_blocked",
+      "reason": "Imagem retida: O desenho mistura o rim inteiro com estruturas tubulares sem corpúsculo renal identificável e sem continuidade confiável.",
+      "previous_issue": "Imagem retida: O desenho mistura o rim inteiro com estruturas tubulares sem corpúsculo renal identificável e sem continuidade confiável."
+    },
+    {
+      "id": 90,
+      "system": "urinario",
+      "decision": "keep_blocked",
+      "reason": "Imagem retida: Os vasos aparecem em polos opostos e um vaso ocupa o trajeto de saída do filtrado; revisar a separação entre polos vascular e urinário.",
+      "previous_issue": "Imagem retida: Os vasos aparecem em polos opostos e um vaso ocupa o trajeto de saída do filtrado; revisar a separação entre polos vascular e urinário."
+    },
+    {
+      "id": 91,
+      "system": "urinario",
+      "decision": "keep_blocked",
+      "reason": "Imagem retida: As extremidades tubulares não demonstram continuidade de um néfron nem conexão segura ao ducto coletor.",
+      "previous_issue": "Imagem retida: As extremidades tubulares não demonstram continuidade de um néfron nem conexão segura ao ducto coletor."
+    },
+    {
+      "id": 92,
+      "system": "urinario",
+      "decision": "keep_blocked",
+      "reason": "Imagem retida: O tubo isolado não apresenta relações suficientes para distinguir o segmento tubular previsto.",
+      "previous_issue": "Imagem retida: O tubo isolado não apresenta relações suficientes para distinguir o segmento tubular previsto."
+    },
+    {
+      "id": 94,
+      "system": "urinario",
+      "decision": "keep_blocked",
+      "reason": "Imagem retida: A pelve se divide em dois ramos descendentes de maneira incompatível com a junção normal.",
+      "previous_issue": "Imagem retida: A pelve se divide em dois ramos descendentes de maneira incompatível com a junção normal."
+    },
+    {
+      "id": 95,
+      "system": "urinario",
+      "decision": "reuse_with_limitations",
+      "reason": "Corte estilizado para reconhecimento de luz, revestimento e parede muscular; não discrimina estratos celulares do urotélio.",
+      "previous_issue": "Imagem retida: O corte exibe cavidades e estruturas celulares exageradas, sem distinção confiável das camadas ureterais."
+    },
+    {
+      "id": 96,
+      "system": "urinario",
+      "decision": "keep_blocked",
+      "reason": "Imagem retida: A inserção tubular superior não demonstra a entrada posterolateral oblíqua típica do ureter na bexiga.",
+      "previous_issue": "Imagem retida: A inserção tubular superior não demonstra a entrada posterolateral oblíqua típica do ureter na bexiga."
+    },
+    {
+      "id": 97,
+      "system": "urinario",
+      "decision": "keep_blocked",
+      "reason": "Imagem retida: Os ureteres aparecem inseridos superiormente na bexiga, incompatíveis com a topografia dos óstios do trígono.",
+      "previous_issue": "Imagem retida: Os ureteres aparecem inseridos superiormente na bexiga, incompatíveis com a topografia dos óstios do trígono."
+    },
+    {
+      "id": 101,
+      "system": "urinario",
+      "decision": "keep_blocked",
+      "reason": "Imagem retida: A estrutura volumosa posterior à bexiga e as relações prostáticas não correspondem de forma confiável à anatomia masculina normal.",
+      "previous_issue": "Imagem retida: A estrutura volumosa posterior à bexiga e as relações prostáticas não correspondem de forma confiável à anatomia masculina normal."
+    },
+    {
+      "id": 102,
+      "system": "urinario",
+      "decision": "keep_blocked",
+      "reason": "Imagem retida: A topografia dos órgãos e o trajeto uretral aparecem deformados e não permitem delimitar os segmentos corretamente.",
+      "previous_issue": "Imagem retida: A topografia dos órgãos e o trajeto uretral aparecem deformados e não permitem delimitar os segmentos corretamente."
+    },
+    {
+      "id": 103,
+      "system": "urinario",
+      "decision": "reuse_with_limitations",
+      "reason": "Esquema de luz e parede do canal urinário. O segmento uretral e os esfíncteres não são individualizáveis.",
+      "previous_issue": "Imagem retida: O corte não diferencia com segurança o colo vesical e o esfíncter uretral externo."
+    },
+    {
+      "id": 105,
+      "system": "urinario",
+      "decision": "keep_blocked",
+      "reason": "Imagem retida: A rede vascular inclui saída venosa diretamente do corpúsculo e múltiplas conexões que não demonstram a circulação glomerular normal.",
+      "previous_issue": "Imagem retida: A rede vascular inclui saída venosa diretamente do corpúsculo e múltiplas conexões que não demonstram a circulação glomerular normal."
+    },
+    {
+      "id": 106,
+      "system": "urinario",
+      "decision": "keep_blocked",
+      "reason": "Imagem retida: O desenho contém vaso atravessando a região oposta ao polo vascular, comprometendo a identificação do trajeto do filtrado.",
+      "previous_issue": "Imagem retida: O desenho contém vaso atravessando a região oposta ao polo vascular, comprometendo a identificação do trajeto do filtrado."
+    },
+    {
+      "id": 107,
+      "system": "urinario",
+      "decision": "keep_blocked",
+      "reason": "Imagem retida: As camadas e os prolongamentos celulares são ambíguos; não se distinguem com segurança endotélio fenestrado, membrana basal e fendas de filtração.",
+      "previous_issue": "Imagem retida: As camadas e os prolongamentos celulares são ambíguos; não se distinguem com segurança endotélio fenestrado, membrana basal e fendas de filtração."
+    },
+    {
+      "id": 108,
+      "system": "urinario",
+      "decision": "keep_blocked",
+      "reason": "Imagem retida: A estrutura representada se assemelha a um órgão macroscópico e não a um corpúsculo renal funcional.",
+      "previous_issue": "Imagem retida: A estrutura representada se assemelha a um órgão macroscópico e não a um corpúsculo renal funcional."
+    },
+    {
+      "id": 109,
+      "system": "urinario",
+      "decision": "keep_blocked",
+      "reason": "Imagem retida: A estrutura tubular espessada e a rede vascular não permitem reconhecer o segmento do néfron com segurança.",
+      "previous_issue": "Imagem retida: A estrutura tubular espessada e a rede vascular não permitem reconhecer o segmento do néfron com segurança."
+    },
+    {
+      "id": 111,
+      "system": "urinario",
+      "decision": "keep_blocked",
+      "reason": "Imagem retida: A estrutura tubular forma um circuito fechado sem continuidade com outros segmentos, o que contraria a organização do néfron.",
+      "previous_issue": "Imagem retida: A estrutura tubular forma um circuito fechado sem continuidade com outros segmentos, o que contraria a organização do néfron."
+    },
+    {
+      "id": 112,
+      "system": "urinario",
+      "decision": "keep_blocked",
+      "reason": "Imagem retida: Os tubos e vasos apresentam conexões e morfologia incompatíveis com uma representação inequívoca da rede peritubular.",
+      "previous_issue": "Imagem retida: Os tubos e vasos apresentam conexões e morfologia incompatíveis com uma representação inequívoca da rede peritubular."
+    },
+    {
+      "id": 113,
+      "system": "urinario",
+      "decision": "keep_blocked",
+      "reason": "Imagem retida: O néfron aparece fora do rim e conectado de forma enganosa aos vasos renais macroscópicos, sem distinção dos trajetos sanguíneo e urinário.",
+      "previous_issue": "Imagem retida: O néfron aparece fora do rim e conectado de forma enganosa aos vasos renais macroscópicos, sem distinção dos trajetos sanguíneo e urinário."
+    },
+    {
+      "id": 114,
+      "system": "urinario",
+      "decision": "keep_blocked",
+      "reason": "Imagem retida: O agrupamento celular não identifica glândula, receptor ou segmento tubular de forma confiável.",
+      "previous_issue": "Imagem retida: O agrupamento celular não identifica glândula, receptor ou segmento tubular de forma confiável."
+    },
+    {
+      "id": 115,
+      "system": "urinario",
+      "decision": "keep_blocked",
+      "reason": "Imagem retida: A ilustração apresenta conexões tubulares anômalas e tecido não identificável; não demonstra o mecanismo de regulação hídrica.",
+      "previous_issue": "Imagem retida: A ilustração apresenta conexões tubulares anômalas e tecido não identificável; não demonstra o mecanismo de regulação hídrica."
+    },
+    {
+      "id": 116,
+      "system": "urinario",
+      "decision": "keep_blocked",
+      "reason": "Imagem retida: A representação liga diretamente uma estrutura semelhante à hipófise aos vasos renais, sem correspondência anatômica; requer nova ilustração.",
+      "previous_issue": "Imagem retida: A representação liga diretamente uma estrutura semelhante à hipófise aos vasos renais, sem correspondência anatômica; requer nova ilustração."
+    },
+    {
+      "id": 118,
+      "system": "endocrino",
+      "decision": "keep_blocked",
+      "reason": "Imagem retida: A forma lobulada isolada e a cavidade envolvente não permitem reconhecer as relações diencefálicas.",
+      "previous_issue": "Imagem retida: A forma lobulada isolada e a cavidade envolvente não permitem reconhecer as relações diencefálicas."
+    },
+    {
+      "id": 120,
+      "system": "endocrino",
+      "decision": "reuse_with_limitations",
+      "reason": "Representação conceitual da conexão entre região hipotalâmica e hipófise. Rede vascular estilizada, sem individualização de vasos e plexos porta.",
+      "previous_issue": "Imagem retida: Os vasos não apresentam dois plexos capilares conectados por veias porta de modo reconhecível."
+    },
+    {
+      "id": 121,
+      "system": "endocrino",
+      "decision": "reuse_with_limitations",
+      "reason": "Vista sagital de contexto craniano. Localiza a região selar, mas não individualiza os limites da hipófise ou do quiasma óptico.",
+      "previous_issue": "Imagem retida: A glândula não se distingue da estrutura espiralada na região selar; a relação com o seio esfenoidal é imprecisa."
+    },
+    {
+      "id": 122,
+      "system": "endocrino",
+      "decision": "reuse_with_limitations",
+      "reason": "Vista esquemática dos dois lobos, sem detalhamento histológico. As inscrições originais omitem acentos; os termos corretos estão nos marcadores.",
+      "previous_issue": "Imagem retida: Há inscrições incorporadas à imagem, com grafia incorreta; requer versão sem texto para o padrão interativo."
+    },
+    {
+      "id": 123,
+      "system": "endocrino",
+      "decision": "keep_blocked",
+      "reason": "Imagem retida: A haste e os plexos capilares não são individualizáveis na rede vascular ilustrada.",
+      "previous_issue": "Imagem retida: A haste e os plexos capilares não são individualizáveis na rede vascular ilustrada."
+    },
+    {
+      "id": 124,
+      "system": "endocrino",
+      "decision": "keep_blocked",
+      "reason": "Imagem retida: As cavidades laterais e a configuração das vias ópticas não reproduzem relações anatômicas confiáveis.",
+      "previous_issue": "Imagem retida: As cavidades laterais e a configuração das vias ópticas não reproduzem relações anatômicas confiáveis."
+    },
+    {
+      "id": 130,
+      "system": "endocrino",
+      "decision": "keep_blocked",
+      "reason": "Imagem retida: A estrutura amarela ocupa a região central anterior do istmo, sem demonstrar a localização posterior típica.",
+      "previous_issue": "Imagem retida: A estrutura amarela ocupa a região central anterior do istmo, sem demonstrar a localização posterior típica."
+    },
+    {
+      "id": 131,
+      "system": "endocrino",
+      "decision": "keep_blocked",
+      "reason": "Imagem retida: A estrutura lobulada não oferece referência confiável de posição ou tamanho em relação à tireoide.",
+      "previous_issue": "Imagem retida: A estrutura lobulada não oferece referência confiável de posição ou tamanho em relação à tireoide."
+    },
+    {
+      "id": 132,
+      "system": "endocrino",
+      "decision": "keep_blocked",
+      "reason": "Imagem retida: O corte macroscópico não demonstra células principais, oxífilas ou organização histológica identificável.",
+      "previous_issue": "Imagem retida: O corte macroscópico não demonstra células principais, oxífilas ou organização histológica identificável."
+    },
+    {
+      "id": 138,
+      "system": "endocrino",
+      "decision": "keep_blocked",
+      "reason": "Imagem retida: A massa lobulada com grandes vasos não demonstra a rede capilar intra-ilhota nem a organização microscópica.",
+      "previous_issue": "Imagem retida: A massa lobulada com grandes vasos não demonstra a rede capilar intra-ilhota nem a organização microscópica."
+    },
+    {
+      "id": 139,
+      "system": "endocrino",
+      "decision": "reuse_with_limitations",
+      "reason": "Contraste conceitual entre agrupamento endócrino e tecido exócrino em escala ampliada. A disposição ductal estilizada não representa comunicação entre ilhotas e ductos.",
+      "previous_issue": "Imagem retida: O trajeto tubular aparenta conectar-se à ilhota, sugerindo indevidamente secreção endócrina por ductos."
+    },
+    {
+      "id": 140,
+      "system": "endocrino",
+      "decision": "keep_blocked",
+      "reason": "Imagem retida: As massas coloridas macroscópicas não permitem distinguir tipos celulares; cores sem legenda não identificam células alfa ou beta.",
+      "previous_issue": "Imagem retida: As massas coloridas macroscópicas não permitem distinguir tipos celulares; cores sem legenda não identificam células alfa ou beta."
+    },
+    {
+      "id": 141,
+      "system": "endocrino",
+      "decision": "reuse_with_limitations",
+      "reason": "Corte sagital esquemático do encéfalo. Permite estudar referências de localização da pineal, que não é individualizada na figura.",
+      "previous_issue": "Imagem retida: A glândula pineal não está individualizada posteriormente ao tálamo."
+    },
+    {
+      "id": 142,
+      "system": "endocrino",
+      "decision": "keep_blocked",
+      "reason": "Imagem retida: A massa central não apresenta relação reconhecível com o teto posterior do terceiro ventrículo.",
+      "previous_issue": "Imagem retida: A massa central não apresenta relação reconhecível com o teto posterior do terceiro ventrículo."
+    },
+    {
+      "id": 143,
+      "system": "endocrino",
+      "decision": "keep_blocked",
+      "reason": "Imagem retida: O corte lobulado não demonstra pinealócitos, glia ou outros elementos histológicos reconhecíveis.",
+      "previous_issue": "Imagem retida: O corte lobulado não demonstra pinealócitos, glia ou outros elementos histológicos reconhecíveis."
+    },
+    {
+      "id": 144,
+      "system": "endocrino",
+      "decision": "keep_blocked",
+      "reason": "Imagem retida: A forma das estruturas encefálicas e a posição da massa central não permitem localizar a pineal com segurança.",
+      "previous_issue": "Imagem retida: A forma das estruturas encefálicas e a posição da massa central não permitem localizar a pineal com segurança."
+    },
+    {
+      "id": 146,
+      "system": "endocrino",
+      "decision": "keep_blocked",
+      "reason": "Imagem retida: Os trajetos tubulares superiores parecem confluir em uma estrutura comum sem correspondência anatômica normal.",
+      "previous_issue": "Imagem retida: Os trajetos tubulares superiores parecem confluir em uma estrutura comum sem correspondência anatômica normal."
+    },
+    {
+      "id": 147,
+      "system": "endocrino",
+      "decision": "keep_blocked",
+      "reason": "Imagem retida: O oócito aparece livre em uma cavidade ampla, sem relações confiáveis com zona pelúcida, corona radiata e cúmulo.",
+      "previous_issue": "Imagem retida: O oócito aparece livre em uma cavidade ampla, sem relações confiáveis com zona pelúcida, corona radiata e cúmulo."
+    },
+    {
+      "id": 148,
+      "system": "endocrino",
+      "decision": "reuse_with_limitations",
+      "reason": "Representação conceitual de túbulos e tecido intersticial; não permite distinguir estágios celulares específicos ou identificar células de Leydig isoladas.",
+      "previous_issue": "Imagem retida: Os compartimentos lobulados não demonstram organização tubular, epitélio germinativo ou células de Leydig distinguíveis."
+    }
+  ]
+}

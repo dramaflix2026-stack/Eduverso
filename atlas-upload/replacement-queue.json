@@ -9,11 +9,11 @@
   "instructions": "Enviar uma versão por ID no diretório de entrada. Não sobrescrever imagens publicadas nem desbloquear cenas retidas antes de revisão. O arquivo é uma fila de produção, não aprovação anatômica.",
   "summary": {
     "total": 276,
-    "mapped": 166,
-    "blocked": 104,
+    "mapped": 175,
+    "blocked": 95,
     "missing": 6,
     "pending": 0,
-    "markers": 498
+    "markers": 525
   },
   "by_system": {
     "cardiovascular": {
@@ -34,27 +34,27 @@
     },
     "digestorio": {
       "total": 32,
-      "mapped": 28,
-      "blocked": 4,
+      "mapped": 29,
+      "blocked": 3,
       "missing": 0,
       "pending": 0,
-      "markers": 84
+      "markers": 87
     },
     "urinario": {
       "total": 32,
-      "mapped": 10,
-      "blocked": 22,
+      "mapped": 12,
+      "blocked": 20,
       "missing": 0,
       "pending": 0,
-      "markers": 30
+      "markers": 36
     },
     "endocrino": {
       "total": 32,
-      "mapped": 13,
-      "blocked": 19,
+      "mapped": 19,
+      "blocked": 13,
       "missing": 0,
       "pending": 0,
-      "markers": 39
+      "markers": 57
     },
     "linfatico": {
       "total": 32,
@@ -136,18 +136,6 @@
       "destination": "public/atlas-premium/digestorio/02-esofago-02.webp",
       "scene": "Relação com traqueia e arco aórtico",
       "reason": "Imagem retida: estruturas tubulares parecem fundidas e não distinguem esôfago, traqueia e arco aórtico com segurança.",
-      "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
-    },
-    {
-      "id": 68,
-      "system": "digestorio",
-      "topic": "Fígado",
-      "slug": "figado",
-      "status": "replacement_required",
-      "upload_name": "068.webp",
-      "destination": "public/atlas-premium/digestorio/04-figado-04.webp",
-      "scene": "Lóbulo hepático com sinusoides e tríades portais",
-      "reason": "Imagem retida: não demonstra de modo confiável a microarquitetura do lóbulo, sinusoides e tríades portais.",
       "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
     },
     {
@@ -235,18 +223,6 @@
       "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
     },
     {
-      "id": 95,
-      "system": "urinario",
-      "topic": "Ureteres",
-      "slug": "ureteres",
-      "status": "replacement_required",
-      "upload_name": "095.webp",
-      "destination": "public/atlas-premium/urinario/03-ureteres-03.webp",
-      "scene": "Corte da parede ureteral com urotélio",
-      "reason": "Imagem retida: O corte exibe cavidades e estruturas celulares exageradas, sem distinção confiável das camadas ureterais.",
-      "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
-    },
-    {
       "id": 96,
       "system": "urinario",
       "topic": "Ureteres",
@@ -292,18 +268,6 @@
       "destination": "public/atlas-premium/urinario/05-uretra-02.webp",
       "scene": "Uretra masculina e seus segmentos em corte sagital",
       "reason": "Imagem retida: A topografia dos órgãos e o trajeto uretral aparecem deformados e não permitem delimitar os segmentos corretamente.",
-      "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
-    },
-    {
-      "id": 103,
-      "system": "urinario",
-      "topic": "Uretra",
-      "slug": "uretra",
-      "status": "replacement_required",
-      "upload_name": "103.webp",
-      "destination": "public/atlas-premium/urinario/05-uretra-03.webp",
-      "scene": "Corte transversal de parede uretral",
-      "reason": "Imagem retida: O corte não diferencia com segurança o colo vesical e o esfíncter uretral externo.",
       "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
     },
     {
@@ -451,42 +415,6 @@
       "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
     },
     {
-      "id": 120,
-      "system": "endocrino",
-      "topic": "Hipotálamo",
-      "slug": "hipotalamo",
-      "status": "replacement_required",
-      "upload_name": "120.webp",
-      "destination": "public/atlas-premium/endocrino/01-hipotalamo-04.webp",
-      "scene": "Sistema porta hipofisário em contexto",
-      "reason": "Imagem retida: Os vasos não apresentam dois plexos capilares conectados por veias porta de modo reconhecível.",
-      "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
-    },
-    {
-      "id": 121,
-      "system": "endocrino",
-      "topic": "Hipófise",
-      "slug": "hipofise",
-      "status": "replacement_required",
-      "upload_name": "121.webp",
-      "destination": "public/atlas-premium/endocrino/02-hipofise-01.webp",
-      "scene": "Hipófise na sela túrcica em corte sagital",
-      "reason": "Imagem retida: A glândula não se distingue da estrutura espiralada na região selar; a relação com o seio esfenoidal é imprecisa.",
-      "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
-    },
-    {
-      "id": 122,
-      "system": "endocrino",
-      "topic": "Hipófise",
-      "slug": "hipofise",
-      "status": "replacement_required",
-      "upload_name": "122.webp",
-      "destination": "public/atlas-premium/endocrino/02-hipofise-02.webp",
-      "scene": "Adeno-hipófise e neuro-hipófise em corte",
-      "reason": "Imagem retida: Há inscrições incorporadas à imagem, com grafia incorreta; requer versão sem texto para o padrão interativo.",
-      "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
-    },
-    {
       "id": 123,
       "system": "endocrino",
       "topic": "Hipófise",
@@ -559,18 +487,6 @@
       "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
     },
     {
-      "id": 139,
-      "system": "endocrino",
-      "topic": "Pâncreas",
-      "slug": "pancreas",
-      "status": "replacement_required",
-      "upload_name": "139.webp",
-      "destination": "public/atlas-premium/endocrino/06-pancreas-03.webp",
-      "scene": "Corte com ácinos exócrinos e ilhotas",
-      "reason": "Imagem retida: O trajeto tubular aparenta conectar-se à ilhota, sugerindo indevidamente secreção endócrina por ductos.",
-      "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
-    },
-    {
       "id": 140,
       "system": "endocrino",
       "topic": "Pâncreas",
@@ -580,18 +496,6 @@
       "destination": "public/atlas-premium/endocrino/06-pancreas-04.webp",
       "scene": "Ilhota com populações celulares diferenciadas de modo ilustrativo",
       "reason": "Imagem retida: As massas coloridas macroscópicas não permitem distinguir tipos celulares; cores sem legenda não identificam células alfa ou beta.",
-      "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
-    },
-    {
-      "id": 141,
-      "system": "endocrino",
-      "topic": "Pineal",
-      "slug": "pineal",
-      "status": "replacement_required",
-      "upload_name": "141.webp",
-      "destination": "public/atlas-premium/endocrino/07-pineal-01.webp",
-      "scene": "Pineal em corte sagital do encéfalo",
-      "reason": "Imagem retida: A glândula pineal não está individualizada posteriormente ao tálamo.",
       "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
     },
     {
@@ -652,18 +556,6 @@
       "destination": "public/atlas-premium/endocrino/08-gonadas-03.webp",
       "scene": "Folículo ovariano em corte",
       "reason": "Imagem retida: O oócito aparece livre em uma cavidade ampla, sem relações confiáveis com zona pelúcida, corona radiata e cúmulo.",
-      "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
-    },
-    {
-      "id": 148,
-      "system": "endocrino",
-      "topic": "Gônadas",
-      "slug": "gonadas",
-      "status": "replacement_required",
-      "upload_name": "148.webp",
-      "destination": "public/atlas-premium/endocrino/08-gonadas-04.webp",
-      "scene": "Túbulos seminíferos e células intersticiais em corte",
-      "reason": "Imagem retida: Os compartimentos lobulados não demonstram organização tubular, epitélio germinativo ou células de Leydig distinguíveis.",
       "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
     },
     {
