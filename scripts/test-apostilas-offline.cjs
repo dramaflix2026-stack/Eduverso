@@ -533,6 +533,22 @@ async function main(){
    assert.equal(total.offlineActivities,340);
    console.log("PORTUGUÊS INTEGRAL: 340/340 capítulos, 30 assuntos, ambos formatos offline, zero duplicidades");
   }
+  if(subject==="Física"){
+   assert.equal(total.topics,12,"Física: catálogo de assuntos alterado");
+   assert.equal(total.chapters,160,"Física: quantidade de capítulos alterada");
+   assert.equal(total.unique,160,"Física: títulos repetidos no mesmo assunto");
+   assert.equal(total.linked,160,"Física: vínculos editoriais incompletos");
+   assert.equal(total.withoutEditorial,0);
+   assert.equal(total.duplicateSlots,0);
+   assert.equal(total.emptyTopics,0);
+   for(const row of topicReports){
+    assert.equal(row.offlineTheory,row.chapters,"Física / "+row.topic+": teoria incompleta");
+    assert.equal(row.offlineActivities,row.chapters,"Física / "+row.topic+": atividades incompletas");
+   }
+   assert.equal(total.offlineTheory,160);
+   assert.equal(total.offlineActivities,160);
+   console.log("FÍSICA INTEGRAL: 160/160 capítulos, 12 assuntos, ambos formatos offline, zero duplicidades");
+  }
   report.push({...total,details:topicReports});
  }
  fs.mkdirSync(path.join(__dirname,"../test-artifacts"),{recursive:true});
