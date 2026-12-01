@@ -12329,11 +12329,13 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Temperatura e equilíbrio": {
       "theory": [
         "A temperatura caracteriza o estado térmico e determina o sentido espontâneo da transferência de calor entre sistemas em contato.",
-        "A lei zero estabelece que, se A e B estão em equilíbrio térmico com C, estão em equilíbrio entre si; isso fundamenta a termometria."
+        "A lei zero estabelece que, se A e B estão em equilíbrio térmico com C, estão em equilíbrio entre si; isso fundamenta a termometria.",
+        "Temperatura caracteriza o estado térmico e determina o sentido espontâneo da transferência de energia por calor entre corpos em contato térmico. Na lei zero da termodinâmica, se A está em equilíbrio térmico com B e B com C, então A e C estão em equilíbrio térmico. Isso permite utilizar termômetros como sistemas de referência. Temperatura não é quantidade total de energia interna: corpos com massas ou materiais distintos podem estar à mesma temperatura e possuir energias internas diferentes. O termômetro precisa atingir equilíbrio com o objeto ou utilizar um modelo de medição calibrado. Em gases ideais, a temperatura absoluta relaciona-se à energia cinética média de translação das partículas."
       ],
       "worked": [
         "Um termômetro inicialmente a 20 °C em água a 40 °C recebe energia até estabilizar, supondo água suficientemente abundante.",
-        "Dois corpos a 30 °C podem ter massas e energias internas diferentes, mas não apresentam fluxo líquido de calor entre si."
+        "Dois corpos a 30 °C podem ter massas e energias internas diferentes, mas não apresentam fluxo líquido de calor entre si.",
+        "Problema: 200 g de água a 60 °C são misturados com 300 g de água a 20 °C em recipiente idealmente isolado, sem mudança de fase. Como o calor específico é o mesmo, a energia cedida pela porção quente iguala a recebida pela fria: 200(60−Tf)=300(Tf−20). Desenvolvendo, 12000−200Tf=300Tf−6000, portanto Tf=36 °C. O resultado fica entre as temperaturas iniciais e mais próximo de 20 °C porque a massa fria é maior. Adotando c=4,2 J/(g·K), a energia transferida vale 200×4,2×24=20160 J. Ao atingir 36 °C, a troca líquida de calor entre as porções cessa. Se o recipiente absorvesse energia, seria necessário incluí-lo no balanço."
       ],
       "warnings": [
         "Temperatura não é quantidade de calor armazenada."
@@ -12345,11 +12347,13 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Escalas Celsius e Kelvin": {
       "theory": [
         "A escala Kelvin usa o zero absoluto como origem; T=t+273,15, com t em °C e T em K.",
-        "Intervalos têm o mesmo tamanho nas duas escalas: ΔT em K é numericamente igual a Δt em °C."
+        "Intervalos têm o mesmo tamanho nas duas escalas: ΔT em K é numericamente igual a Δt em °C.",
+        "Celsius e kelvin possuem incrementos de mesmo tamanho, mas origens diferentes. A relação é T(K)=t(°C)+273,15; para converter no sentido inverso, subtraia 273,15. Uma variação de 1 °C corresponde numericamente a uma variação de 1 K. A escala kelvin começa no zero absoluto e deve ser empregada em relações que dependem de temperatura absoluta, como a equação dos gases ideais. Não se utiliza o símbolo de grau antes de K. Uma temperatura Celsius negativa não corresponde necessariamente a temperatura absoluta negativa. Fahrenheit tem tamanho de intervalo diferente, com tF=1,8tC+32."
       ],
       "worked": [
         "−20 °C equivalem a 253,15 K.",
-        "Aquecer de 10 a 35 °C corresponde a uma variação de 25 K."
+        "Aquecer de 10 a 35 °C corresponde a uma variação de 25 K.",
+        "Um gás ideal ocupa volume fixo e está inicialmente a 27 °C, sob pressão absoluta de 100 kPa. Adotando a aproximação escolar 273 para a conversão, sua temperatura é 300 K. Ao aquecer até 127 °C, ou 400 K, a pressão passa a 100×400/300≈133,3 kPa, pois P/T é constante nessa transformação. Seria incorreto calcular a razão 127/27. A variação é de 100 °C ou 100 K. Em outra conversão, 68 °F corresponde a (68−32)/1,8=20 °C, ou 293,15 K. A diferença entre 20 °C e 30 °C é de 10 K e de 18 °F. Diferencie conversão de temperaturas e conversão de intervalos."
       ],
       "warnings": [
         "Não some 273,15 a uma diferença de temperatura."
@@ -12361,11 +12365,13 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Calor e energia interna": {
       "theory": [
         "Calor é energia transferida por diferença de temperatura, não uma propriedade armazenada no corpo.",
-        "Energia interna inclui contribuições microscópicas cinéticas e potenciais; pode variar por calor ou trabalho."
+        "Energia interna inclui contribuições microscópicas cinéticas e potenciais; pode variar por calor ou trabalho.",
+        "Calor é energia transferida entre sistemas em virtude de diferença de temperatura; não é uma substância armazenada dentro de um corpo. Energia interna é uma propriedade do estado do sistema e inclui contribuições microscópicas cinéticas e de interação. Trabalho também pode transferir energia através da fronteira do sistema. Com a convenção W positivo para trabalho realizado pelo sistema, a primeira lei é ΔU=Q−W. Uma transformação pode alterar energia interna sem transferência de calor, como compressão adiabática. Em gás ideal, a energia interna depende da temperatura e da quantidade de matéria, mas essa propriedade não se generaliza sem ressalvas para todos os materiais."
       ],
       "worked": [
         "Uma compressão adiabática de gás pode aumentar sua energia interna sem receber calor.",
-        "Uma colher fria em contato com sopa quente recebe calor até aproximar-se do equilíbrio."
+        "Uma colher fria em contato com sopa quente recebe calor até aproximar-se do equilíbrio.",
+        "Considere um gás fechado que recebe 900 J de calor e realiza 350 J de trabalho ao expandir. Sua variação de energia interna é ΔU=900−350=550 J. Em uma segunda etapa, ele perde 200 J de calor enquanto recebe 100 J de trabalho externo durante compressão. Para a convenção adotada, Q=−200 J e W=−100 J, então ΔU=−200−(−100)=−100 J. Somando as etapas, a variação total é +450 J. Se o gás for ideal e a quantidade de matéria permanecer constante, a temperatura final será maior que a inicial. Os 450 J representam variação de energia interna, e não quantidade de calor armazenado. Organize os sinais antes de substituir os valores na equação."
       ],
       "warnings": [
         "Não confunda energia interna com temperatura ou calor."
@@ -12377,11 +12383,13 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Calor sensível": {
       "theory": [
         "Sem mudança de fase e com calor específico aproximadamente constante, Q=mcΔT.",
-        "A capacidade térmica C=mc expressa a energia necessária por unidade de variação térmica; em um sistema isolado, a soma das trocas de calor é zero."
+        "A capacidade térmica C=mc expressa a energia necessária por unidade de variação térmica; em um sistema isolado, a soma das trocas de calor é zero.",
+        "Quando uma substância recebe ou cede energia sem mudar de fase, uma aproximação comum é Q=mcΔT, supondo calor específico c constante no intervalo. O produto C=mc é a capacidade térmica do corpo, medida em J/K. Calor específico é propriedade intensiva associada ao material e às condições consideradas; capacidade térmica depende da quantidade de material. Se Q for positivo, há transferência de calor para o sistema; quando o corpo esfria nessas condições, ΔT e Q são negativos. Em misturas isoladas, a soma das trocas de calor é zero, desde que não haja trabalho relevante ou outras transferências. Use massas em unidades coerentes com c."
       ],
       "worked": [
         "500 g de água com c=4200 J/(kg·K), aquecidos 20 K, recebem 42 kJ.",
-        "Misturar massas iguais de água a 20 e 60 °C em recipiente ideal isolado produz 40 °C."
+        "Misturar massas iguais de água a 20 e 60 °C em recipiente ideal isolado produz 40 °C.",
+        "Uma peça de alumínio de 0,4 kg, com c=900 J/(kg·K), é aquecida de 20 °C até 70 °C. O calor recebido é Q=0,4×900×50=18000 J. Sua capacidade térmica é 360 J/K. Para fornecer essa energia com potência térmica útil constante de 120 W, o tempo ideal seria 18000/120=150 s. Se apenas 75% da potência elétrica de um aquecedor for efetivamente transferida à peça, uma potência elétrica de 160 W fornece os mesmos 120 W úteis. Uma massa igual de água, com c=4200 J/(kg·K), receberia 84000 J para o mesmo aumento de temperatura. Compare os resultados e explique por que corpos de mesma massa não precisam receber a mesma energia para sofrer a mesma variação térmica."
       ],
       "warnings": [
         "Compatibilize unidades de massa e calor específico."
@@ -12393,11 +12401,13 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Calor latente": {
       "theory": [
         "Durante uma transição de fase de substância pura à pressão constante, a temperatura pode permanecer constante enquanto energia é trocada.",
-        "Q=mL, sendo L o calor latente específico; fusão e vaporização absorvem energia, solidificação e condensação liberam energia."
+        "Q=mL, sendo L o calor latente específico; fusão e vaporização absorvem energia, solidificação e condensação liberam energia.",
+        "Uma mudança de fase pode ocorrer mediante transferência de energia sem mudança de temperatura durante a coexistência de fases de uma substância pura sob pressão fixa. O calor associado é Q=mL, em que L é o calor latente específico da transformação. Fusão e vaporização requerem absorção de energia; solidificação e condensação liberam energia nas condições inversas. O valor de L depende da substância e da pressão ou temperatura de transição. Em um processo com aquecimento e mudança de fase, divida o percurso em etapas e some os valores de Q. Misturas e processos fora do equilíbrio podem não apresentar patamar perfeitamente constante de temperatura."
       ],
       "worked": [
         "Fundir 0,25 kg de gelo a 0 °C requer 83,5 kJ se L=334 kJ/kg.",
-        "Para aquecer gelo abaixo de 0 °C e depois fundi-lo, some mcΔT e mL."
+        "Para aquecer gelo abaixo de 0 °C e depois fundi-lo, some mcΔT e mL.",
+        "Calcule a energia para transformar 0,2 kg de gelo inicialmente a −10 °C em água a 20 °C, sob pressão atmosférica padrão. Adote c do gelo=2100 J/(kg·K), Lf=334000 J/kg e c da água=4200 J/(kg·K). Primeiro aqueça o gelo até 0 °C: Q₁=0,2×2100×10=4200 J. Na fusão, Q₂=0,2×334000=66800 J. Depois aqueça a água: Q₃=0,2×4200×20=16800 J. A soma é 87800 J ou 87,8 kJ. A maior parcela corresponde à mudança de fase. Se a potência térmica útil for 200 W, o tempo ideal total será 439 s. Esboce uma curva temperatura versus energia fornecida e identifique os dois trechos inclinados e o patamar de fusão."
       ],
       "warnings": [
         "Não aplique mcΔT à etapa de mudança de fase isotérmica."
@@ -12409,11 +12419,13 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Dilatação linear": {
       "theory": [
         "Para pequenas variações de temperatura, ΔL=αL₀ΔT; α é o coeficiente de dilatação linear.",
-        "O comprimento final é L₀+ΔL; restrições mecânicas podem produzir tensões térmicas."
+        "O comprimento final é L₀+ΔL; restrições mecânicas podem produzir tensões térmicas.",
+        "A dilatação linear aproximada de um sólido homogêneo é ΔL=L₀αΔT, sendo α o coeficiente linear de expansão térmica. O comprimento final é L=L₀(1+αΔT). A relação vale para intervalos em que α pode ser tratado como constante e expansão livre, sem restrições mecânicas significativas. Se a temperatura cair e α for positivo, o comprimento diminui. O aumento absoluto de comprimento depende do tamanho inicial, embora a deformação relativa seja αΔT. Em estruturas impedidas de dilatar, podem surgir tensões térmicas; não se pode assumir que a fórmula de expansão livre descreva diretamente seu deslocamento real."
       ],
       "worked": [
         "Uma barra de 2 m com α=12×10⁻⁶ K⁻¹ aquecida 50 K alonga 1,2 mm.",
-        "Uma junta de expansão permite acomodar a variação de comprimento de uma ponte."
+        "Uma junta de expansão permite acomodar a variação de comprimento de uma ponte.",
+        "Uma barra de aço de 3 m possui α=12×10⁻⁶ K⁻¹ e sofre aumento uniforme de temperatura de 80 K. A expansão livre é ΔL=3×12×10⁻⁶×80=0,00288 m, ou 2,88 mm. O comprimento final é 3,00288 m. Outra barra do mesmo material com 6 m, sob a mesma variação, apresenta expansão de 5,76 mm. A deformação relativa permanece 0,00096, ou 0,096%, nas duas barras. Se a barra de 3 m esfriar 40 K a partir de seu comprimento inicial de referência, a variação aproximada será −1,44 mm. Esses valores ilustram o cálculo ideal e não determinam folgas seguras de instalações reais, que exigem análise de condições e restrições. Diferencie comprimento final e variação de comprimento."
       ],
       "warnings": [
         "Não use o comprimento final no lugar de L₀ na aproximação usual."
@@ -12425,11 +12437,13 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Dilatação volumétrica": {
       "theory": [
         "Para sólidos isotrópicos e pequenas deformações, β≈3α e ΔV=βV₀ΔT.",
-        "Em líquidos contidos, a dilatação aparente depende também da expansão do recipiente; aproximadamente βaparente=βlíquido−βrecipiente."
+        "Em líquidos contidos, a dilatação aparente depende também da expansão do recipiente; aproximadamente βaparente=βlíquido−βrecipiente.",
+        "A expansão volumétrica aproximada é ΔV=V₀βΔT, em que β caracteriza a variação relativa do volume por unidade de temperatura. Para sólidos isotrópicos e pequenas deformações, β≈3α, pois as três dimensões se expandem. Essa aproximação não vale indiscriminadamente para líquidos ou materiais anisotrópicos. Em um recipiente preenchido com líquido, tanto o líquido quanto o recipiente podem se dilatar. A expansão aparente do líquido é aproximadamente V₀(βlíquido−βrecipiente)ΔT, quando ambos partem do mesmo volume e sofrem igual variação térmica. O transbordamento depende também do espaço inicialmente livre. Conserve unidades de volume e verifique as hipóteses de expansão livre."
       ],
       "worked": [
         "Um sólido de 2 L com β=60×10⁻⁶ K⁻¹ aquecido 50 K aumenta 6 mL.",
-        "Um líquido de 1 L com β=800×10⁻⁶ K⁻¹ em recipiente com β=30×10⁻⁶ K⁻¹, aquecido 10 K, apresenta expansão aparente de 7,7 mL."
+        "Um líquido de 1 L com β=800×10⁻⁶ K⁻¹ em recipiente com β=30×10⁻⁶ K⁻¹, aquecido 10 K, apresenta expansão aparente de 7,7 mL.",
+        "Um recipiente de 1,5 L está completamente cheio de líquido. Adote coeficiente volumétrico do líquido de 8×10⁻⁴ K⁻¹ e do recipiente de 3×10⁻⁵ K⁻¹, com aumento de 40 K. A expansão livre do líquido seria 1,5×8×10⁻⁴×40=0,048 L, ou 48 mL. A capacidade do recipiente aumenta 1,5×3×10⁻⁵×40=0,0018 L, ou 1,8 mL. O excedente ideal é 46,2 mL, desprezando perdas e variações dos coeficientes. Se o recipiente estivesse inicialmente com espaço livre suficiente, não ocorreria necessariamente transbordamento. Em um sólido isotrópico com α=10⁻⁵ K⁻¹, a aproximação β=3×10⁻⁵ K⁻¹ permite estimar expansão volumétrica. Explique por que considerar apenas a dilatação do líquido superestima o excedente nesse exemplo."
       ],
       "warnings": [
         "A relação β≈3α não é universal para materiais anisotrópicos."
@@ -12441,11 +12455,13 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Condução térmica": {
       "theory": [
         "A condução transfere energia por interações microscópicas, sem transporte macroscópico de matéria.",
-        "Em uma parede plana homogênea em regime estacionário, a taxa de transferência é kAΔT/L, sendo k a condutividade térmica."
+        "Em uma parede plana homogênea em regime estacionário, a taxa de transferência é kAΔT/L, sendo k a condutividade térmica.",
+        "Condução é transferência de energia por interações microscópicas, sem transporte macroscópico necessário de matéria. Em uma placa homogênea plana, em regime estacionário e com temperaturas das faces fixas, a potência térmica em módulo é P=kAΔT/L, onde k é a condutividade térmica. A resistência térmica da placa é R=L/(kA), em K/W. Camadas em série atravessadas pelo mesmo fluxo possuem resistências somáveis, se outras resistências forem desprezadas. A fórmula não descreve diretamente o aquecimento transitório inicial. Metais geralmente apresentam condutividade maior que isolantes comuns, mas a taxa de transferência depende também de geometria e diferença de temperatura."
       ],
       "worked": [
         "Uma placa com k=0,5 W/(m·K), A=2 m², L=0,1 m e ΔT=10 K conduz 100 W.",
-        "Dobrar a espessura da placa reduz à metade a taxa, mantendo as demais condições."
+        "Dobrar a espessura da placa reduz à metade a taxa, mantendo as demais condições.",
+        "Uma parede ideal tem área de 4 m², espessura de 0,20 m, k=0,8 W/(m·K) e diferença de temperatura de 15 K. A potência conduzida é 0,8×4×15/0,20=240 W. Sua resistência é 0,20/(0,8×4)=0,0625 K/W. Adicionando camada isolante de espessura 0,04 m e k=0,04 W/(m·K), a resistência adicional vale 0,04/(0,04×4)=0,25 K/W. A resistência total torna-se 0,3125 K/W, e a potência passa a 15/0,3125=48 W. Em uma hora, as energias transferidas seriam 864 kJ e 172,8 kJ. O modelo ignora convecção superficial, pontes térmicas e variações de propriedades; não constitui dimensionamento de construção real. Identifique por que o material de menor condutividade reduz o fluxo."
       ],
       "warnings": [
         "Condutividade térmica não é calor específico."
@@ -12457,11 +12473,13 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Convecção térmica": {
       "theory": [
         "A convecção transporta energia pelo movimento de um fluido; pode ser natural, por diferenças de densidade sob gravidade, ou forçada, por ventiladores e bombas.",
-        "Uma camada de fluido junto a uma superfície troca calor e é renovada pelo escoamento."
+        "Uma camada de fluido junto a uma superfície troca calor e é renovada pelo escoamento.",
+        "Convecção envolve transferência de energia associada ao movimento de um fluido. Na convecção natural, diferenças de densidade relacionadas à temperatura podem gerar circulação sob gravidade. Na forçada, ventiladores ou bombas promovem movimento. Uma aproximação para troca entre superfície e fluido é P=hA(Ts−Tf), com h representando coeficiente convectivo dependente de geometria, escoamento e propriedades. O sinal indica o sentido da transferência segundo a convenção adotada. Convecção não ocorre no vácuo sem matéria em movimento; radiação pode transferir energia nesse ambiente. Em situações reais, condução, convecção e radiação frequentemente atuam ao mesmo tempo."
       ],
       "worked": [
         "Um ventilador aumenta a troca térmica entre a pele e o ar quando as condições favorecem a perda de calor.",
-        "Água aquecida por baixo pode estabelecer circulação devido ao empuxo sobre regiões menos densas."
+        "Água aquecida por baixo pode estabelecer circulação devido ao empuxo sobre regiões menos densas.",
+        "Considere uma superfície a 60 °C em contato com ar a 25 °C, com área de 0,5 m² e coeficiente convectivo hipotético de 8 W/(m²·K). A potência de calor cedida por convecção é 8×0,5×35=140 W. Se um ventilador elevar o coeficiente para 20 W/(m²·K), mantendo as mesmas temperaturas, a potência passa a 350 W. Em dez minutos seriam transferidos 210000 J nessa segunda condição. Na prática, se a superfície esfriar, a diferença de temperatura diminuirá e a potência não permanecerá constante. Se o ar estiver mais quente que a superfície, a convecção poderá transferir calor para ela. Explique por que ventilação intensifica a troca e não garante resfriamento em qualquer condição."
       ],
       "warnings": [
         "Convecção não ocorre por escoamento macroscópico em sólidos rígidos."
@@ -12473,11 +12491,13 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Radiação térmica": {
       "theory": [
         "A radiação térmica é transferência de energia por ondas eletromagnéticas e pode ocorrer no vácuo.",
-        "Para uma superfície cinzenta em ambiente isotérmico ideal, a potência líquida é εσA(T⁴−Tamb⁴), com temperaturas absolutas."
+        "Para uma superfície cinzenta em ambiente isotérmico ideal, a potência líquida é εσA(T⁴−Tamb⁴), com temperaturas absolutas.",
+        "Corpos emitem radiação eletromagnética em função de sua temperatura absoluta e de propriedades superficiais. Para corpo negro ideal, a potência emitida é P=σAT⁴, com σ≈5,67×10⁻⁸ W/(m²·K⁴). Superfícies reais podem ser aproximadas por emissividade ε, resultando em Pemitida=εσAT⁴. Em uma situação idealizada de troca com ambiente amplo e uniforme, a potência líquida é εσA(T⁴−Tamb⁴). Use kelvin, pois a dependência é da temperatura absoluta. Um corpo também absorve radiação incidente. Em equilíbrio térmico com seu entorno, a troca líquida pode ser nula mesmo com emissão e absorção contínuas."
       ],
       "worked": [
         "Um corpo negro a 600 K emite 16 vezes a potência por área de outro a 300 K.",
-        "Superfícies de baixa emissividade podem reduzir trocas radiativas em isolamento térmico."
+        "Superfícies de baixa emissividade podem reduzir trocas radiativas em isolamento térmico.",
+        "Uma superfície idealizada de área 1 m² e emissividade 0,8 está a 400 K em ambiente amplo a 300 K. A emissão é 0,8×5,67×10⁻⁸×400⁴≈1161 W. A contribuição correspondente à absorção do ambiente no modelo vale 0,8×5,67×10⁻⁸×300⁴≈367 W. A potência líquida cedida é aproximadamente 794 W. Se a superfície estiver a 300 K, a diferença das quartas potências é zero, embora a emissão permaneça diferente de zero. Para comparar corpos negros a 600 K e 300 K, a razão de emissão por área é (600/300)⁴=16. Não use 126,85 °C e 26,85 °C na razão. Distinga emissão total, absorção e troca líquida de energia."
       ],
       "warnings": [
         "Use kelvin nas relações de quarta potência; emissão e absorção ocorrem simultaneamente."
@@ -12491,11 +12511,13 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Sistema e vizinhança": {
       "theory": [
         "A fronteira delimita o sistema e pode ser fixa ou móvel. Um sistema aberto troca matéria e energia; um fechado troca energia, mas não matéria; um isolado não troca nenhuma delas.",
-        "A classificação depende da fronteira escolhida, não apenas do equipamento."
+        "A classificação depende da fronteira escolhida, não apenas do equipamento.",
+        "Sistema termodinâmico é a região ou quantidade de matéria escolhida para análise; a vizinhança corresponde ao restante do ambiente relevante. A fronteira pode ser fixa ou móvel, real ou idealizada. Sistema fechado permite transferência de energia, mas não de massa; sistema aberto permite ambas; sistema isolado ideal não troca massa nem energia. Essa classificação depende da fronteira escolhida, não apenas do equipamento observado. Estado termodinâmico pode ser descrito por propriedades como pressão, volume e temperatura em equilíbrio. Calor e trabalho são modos de transferência de energia durante processos, enquanto energia interna é propriedade de estado."
       ],
       "worked": [
         "Um gás em cilindro vedado com pistão móvel é fechado: pode realizar trabalho sem perder massa.",
-        "Uma turbina com fluxo contínuo de vapor é um sistema aberto."
+        "Uma turbina com fluxo contínuo de vapor é um sistema aberto.",
+        "Considere água aquecida em um recipiente fechado e rígido idealizado. Escolhendo toda a água e seu vapor como sistema, a massa é constante, embora energia possa entrar por calor. Como a fronteira externa do volume considerado é rígida, não há trabalho de expansão contra ela; se não houver outras transferências de trabalho, ΔU=Q. Se 5000 J entrarem por calor, a energia interna aumenta 5000 J. Em recipiente aberto com vapor escapando, a mesma escolha espacial pode permitir saída de massa e energia, exigindo balanço de sistema aberto. Um recipiente perfeitamente isolado e sem trocas de trabalho representaria sistema isolado ideal. Desenhe as fronteiras dos três casos e indique quais fluxos as atravessam. Não identifique automaticamente recipiente fechado com sistema adiabático."
       ],
       "warnings": [
         "Recipiente fechado não significa necessariamente isolamento térmico."
@@ -12507,11 +12529,13 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Pressão e volume de gases": {
       "theory": [
         "A pressão macroscópica decorre da transferência de momento nas colisões das moléculas com as paredes. O volume corresponde ao espaço disponível ao gás.",
-        "Em equilíbrio, pressão, volume e temperatura caracterizam o estado de uma quantidade fixa de gás simples."
+        "Em equilíbrio, pressão, volume e temperatura caracterizam o estado de uma quantidade fixa de gás simples.",
+        "A pressão de um gás decorre microscopicamente da transferência de quantidade de movimento das partículas às superfícies. Em equilíbrio, pode ser tratada como propriedade macroscópica, medida em pascal. O volume de um gás confinado é o volume disponível para suas partículas, e a pressão pode variar com quantidade de matéria, temperatura e volume. Em um pistão de área A, uma diferença de pressão produz força resultante ΔpA, além de possíveis forças externas. Para equações de estado, a pressão deve ser absoluta. O modelo de gás ideal aproxima melhor situações de baixa densidade e afastadas de condições de condensação."
       ],
       "worked": [
         "Uma pressão de 200 kPa sobre pistão de 0,01 m² produz força de 2000 N.",
-        "Um volume de 3 L corresponde a 0,003 m³."
+        "Um volume de 3 L corresponde a 0,003 m³.",
+        "Um cilindro hipotético possui pistão horizontal de área 0,008 m², com gás a 180 kPa absolutos e atmosfera externa a 100 kPa. A força do gás é 180000×0,008=1440 N, enquanto a atmosfera exerce 800 N em sentido contrário. A diferença é 640 N, desconsiderando outras forças. Para equilíbrio, uma força adicional de 640 N deverá atuar no sentido contrário à expansão no modelo adotado. Se o pistão se deslocar 0,05 m, a variação de volume será 0,008×0,05=0,0004 m³, ou 0,4 L. A pressão pode mudar durante esse deslocamento, dependendo da transformação. Explique por que utilizar apenas a pressão interna para calcular a força resultante ignoraria a influência da atmosfera."
       ],
       "warnings": [
         "Use pressão absoluta nas equações de estado."
@@ -12523,11 +12547,13 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Lei de Boyle": {
       "theory": [
         "Para quantidade fixa de gás ideal em processo isotérmico, p₁V₁=p₂V₂.",
-        "O gráfico p×V é uma hipérbole: pressão e volume são inversamente proporcionais."
+        "O gráfico p×V é uma hipérbole: pressão e volume são inversamente proporcionais.",
+        "Para quantidade fixa de gás ideal em temperatura absoluta constante, o produto PV permanece constante. A transformação é isotérmica, e a pressão é inversamente proporcional ao volume. Se o volume dobrar, a pressão absoluta cai à metade. No gráfico P versus V, a relação produz uma hipérbole, não uma reta. O modelo pressupõe estados de equilíbrio e comportamento aproximadamente ideal. Uma compressão rápida pode elevar a temperatura, deixando de satisfazer a hipótese isotérmica. Utilize pressões absolutas e unidades de volume consistentes. A energia interna de um gás ideal não varia em processo isotérmico, embora possa haver calor e trabalho."
       ],
       "worked": [
         "Um gás a 100 kPa ocupa 6 L. Comprimido isotermicamente até 2 L, atinge 300 kPa.",
-        "Uma expansão de 4 para 8 L reduz a pressão de 200 para 100 kPa."
+        "Uma expansão de 4 para 8 L reduz a pressão de 200 para 100 kPa.",
+        "Um gás ideal ocupa 5 L a 120 kPa absolutos. Ele é comprimido lentamente, mantendo temperatura constante, até 2 L. Pela lei de Boyle, P₂=120×5/2=300 kPa. Se a atmosfera local vale 100 kPa, a pressão manométrica passa de 20 kPa para 200 kPa. A razão entre pressões manométricas não é a mesma que a razão entre pressões absolutas, por isso não devem ser usadas diretamente nessa lei. Em expansão isotérmica posterior até 10 L, a pressão será 60 kPa absolutos. Para gás ideal, ΔU=0 em cada transformação isotérmica; na compressão, o calor líquido deve ser cedido em quantidade compatível com o trabalho recebido. Identifique quais condições experimentais precisariam ser controladas para manter a temperatura."
       ],
       "warnings": [
         "A relação exige temperatura e quantidade de matéria constantes."
@@ -12539,11 +12565,13 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Lei de Charles": {
       "theory": [
         "Para quantidade fixa de gás ideal sob pressão constante, V₁/T₁=V₂/T₂.",
-        "A proporcionalidade vale para temperatura absoluta em kelvin, não para valores em Celsius."
+        "A proporcionalidade vale para temperatura absoluta em kelvin, não para valores em Celsius.",
+        "Para quantidade fixa de gás ideal sob pressão constante, o volume é proporcional à temperatura absoluta: V/T=constante. Essa transformação é isobárica. A relação decorre da equação PV=nRT quando P e n permanecem fixos. Utilize temperatura em kelvin, nunca diretamente em graus Celsius em razões. Um gás aquecido sob pressão constante precisa ocupar volume maior, desde que a fronteira permita expansão. Se o recipiente for rígido, o volume não pode variar e a pressão será modificada, caracterizando transformação diferente. A extrapolação linear até zero kelvin não descreve necessariamente comportamento de gases reais, que podem mudar de fase antes disso."
       ],
       "worked": [
         "Um gás de 2 L a 300 K aquecido até 450 K ocupa 3 L.",
-        "Um gás de 4 L a 27 °C aquecido até 127 °C ocupa aproximadamente 5,33 L."
+        "Um gás de 4 L a 27 °C aquecido até 127 °C ocupa aproximadamente 5,33 L.",
+        "Um gás ideal ocupa 3 L a 27 °C sob pressão constante de 150 kPa. Usando T₁≈300 K, ao aquecer até 177 °C, T₂≈450 K, obtemos V₂=3×450/300=4,5 L. A expansão é de 1,5 L=0,0015 m³. O trabalho realizado pelo gás em expansão isobárica quase estática vale PΔV=150000×0,0015=225 J. Em um recipiente rígido, com a mesma quantidade de gás e o mesmo aquecimento, a pressão inicial de 150 kPa aumentaria para 225 kPa, em vez de ocorrer expansão. Compare as duas condições de fronteira e explique por que o mesmo aumento de temperatura não determina sozinho a mudança de volume ou pressão."
       ],
       "warnings": [
         "Não divida diretamente temperaturas em Celsius."
@@ -12555,11 +12583,13 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Equação dos gases ideais": {
       "theory": [
         "A equação pV=nRT descreve o modelo de gás ideal, com R≈8,314 J/(mol·K) no SI.",
-        "O modelo aproxima melhor gases pouco densos e longe da condensação; n=m/M relaciona massa e quantidade de matéria."
+        "O modelo aproxima melhor gases pouco densos e longe da condensação; n=m/M relaciona massa e quantidade de matéria.",
+        "A equação PV=nRT relaciona pressão absoluta P, volume V, quantidade de matéria n e temperatura absoluta T para um gás ideal. No SI, R≈8,314 J/(mol·K), com P em pascal e V em m³. Como 1 Pa·m³=1 J, as dimensões dos dois membros coincidem. A quantidade de matéria pode ser calculada por n=m/M, usando massa e massa molar em unidades compatíveis. Para quantidade fixa, P₁V₁/T₁=P₂V₂/T₂. O modelo descreve adequadamente muitas situações de baixa densidade, mas pode apresentar desvios em altas pressões ou proximidade de condensação. Verifique a unidade da constante antes de calcular."
       ],
       "worked": [
         "Um mol a 300 K em 0,025 m³ exerce aproximadamente 99,8 kPa.",
-        "Dois mols a 300 K e 100 kPa ocupam aproximadamente 0,0499 m³."
+        "Dois mols a 300 K e 100 kPa ocupam aproximadamente 0,0499 m³.",
+        "Um recipiente de 10 L contém 0,5 mol de gás ideal a 300 K. Convertendo o volume para 0,010 m³, P=0,5×8,314×300/0,010=124710 Pa, aproximadamente 124,7 kPa absolutos. Se a temperatura passar a 360 K e o volume aumentar para 15 L, mantendo a mesma quantidade de matéria, P₂=0,5×8,314×360/0,015≈99,8 kPa. Embora a temperatura tenha aumentado, a pressão diminuiu porque o volume cresceu proporcionalmente mais. Para gás de massa molar 28 g/mol, a amostra de 0,5 mol possui massa de 14 g. Confira as razões P₂/P₁=(360/300)/(15/10)=0,8. Explique o papel de cada variável e por que não se pode prever a pressão pela temperatura isoladamente."
       ],
       "warnings": [
         "Não misture litros com pascals ao usar R em unidades SI."
@@ -12571,11 +12601,13 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Trabalho de um gás": {
       "theory": [
         "Em expansão quase estática, W=∫p dV representa o trabalho de fronteira realizado pelo gás; a área sob a curva p×V fornece seu valor.",
-        "Na convenção adotada, expansão tem W positivo, compressão tem W negativo e processo isocórico tem W nulo."
+        "Na convenção adotada, expansão tem W positivo, compressão tem W negativo e processo isocórico tem W nulo.",
+        "O trabalho de expansão ou compressão depende da trajetória do processo, e não apenas dos estados inicial e final. Para expansão quase estática, W=∫P dV, com pressão de fronteira adequada e convenção positiva para trabalho realizado pelo gás. Em processo isobárico, W=PΔV. Em processo isocórico, não há trabalho de fronteira associado à variação de volume. No gráfico P versus V, a área sob o caminho representa o trabalho com sinal conforme o sentido do processo. Para processos não quase estáticos, é necessário considerar a pressão externa efetiva. A unidade Pa·m³ equivale a joule."
       ],
       "worked": [
         "A 150 kPa, expandir de 2 para 5 L produz W=450 J.",
-        "Comprimir 0,004 m³ sob pressão constante de 100 kPa resulta em W=−400 J."
+        "Comprimir 0,004 m³ sob pressão constante de 100 kPa resulta em W=−400 J.",
+        "Um gás expande de 2 L para 6 L a pressão constante de 200 kPa. Como ΔV=0,004 m³, W=200000×0,004=800 J. Em seguida, a pressão cai para 100 kPa a volume constante: o trabalho de fronteira é zero. Finalmente, o gás retorna a 2 L sob 100 kPa; W=100000×(−0,004)=−400 J. Uma etapa isocórica eleva a pressão ao valor inicial, fechando o ciclo. O trabalho líquido é +400 J, igual à área do retângulo no gráfico P×V: (200−100) kPa×4 L=400 J. A energia interna retorna ao valor inicial no ciclo, mas o trabalho líquido não é zero. Identifique os sentidos de expansão e compressão."
       ],
       "warnings": [
         "Não use pΔV com pressão variável sem justificar a pressão média adequada."
@@ -12587,11 +12619,13 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Primeira lei": {
       "theory": [
         "Para sistema fechado sem variações macroscópicas relevantes de energia cinética e potencial, ΔU=Q−W, com Q recebido e W realizado pelo sistema.",
-        "Energia interna é função de estado; calor e trabalho dependem do caminho. Para gás ideal, U depende da temperatura."
+        "Energia interna é função de estado; calor e trabalho dependem do caminho. Para gás ideal, U depende da temperatura.",
+        "A primeira lei expressa conservação de energia em processos termodinâmicos. Para sistema fechado, quando variações de energia cinética e potencial macroscópicas são desprezíveis, ΔU=Q−W na convenção em que Q é calor recebido e W é trabalho realizado pelo sistema. Um valor negativo de Q representa calor cedido; W negativo representa trabalho recebido. Energia interna é função de estado, portanto sua variação depende somente dos estados inicial e final. Calor e trabalho dependem do caminho. Em uma transformação cíclica, ΔU=0, então o calor líquido recebido iguala o trabalho líquido realizado, desde que sejam consideradas todas as transferências pertinentes."
       ],
       "worked": [
         "Receber 800 J e realizar 300 J aumenta U em 500 J.",
-        "Ceder 100 J enquanto recebe 250 J de trabalho produz ΔU=−100−(−250)=150 J."
+        "Ceder 100 J enquanto recebe 250 J de trabalho produz ΔU=−100−(−250)=150 J.",
+        "Um gás recebe 1200 J de calor e realiza 700 J de trabalho na primeira etapa. Logo ΔU₁=1200−700=500 J. Em uma segunda etapa, ele perde 300 J de calor e recebe 200 J de trabalho externo: Q₂=−300 J e W₂=−200 J, portanto ΔU₂=−100 J. A variação acumulada é +400 J. Para retornar ao estado inicial por uma terceira etapa adiabática, será necessário ΔU₃=−400 J; como Q₃=0, o gás deverá realizar 400 J de trabalho. Ao longo do ciclo completo, Qlíq=900 J e Wlíq=700−200+400=900 J. Confira a igualdade e observe que a conservação de energia não implica igualdade entre calor e trabalho em cada etapa separadamente."
       ],
       "warnings": [
         "Declare a convenção de sinais antes de substituir valores."
@@ -12603,11 +12637,13 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Transformação adiabática": {
       "theory": [
         "Em processo adiabático Q=0, portanto ΔU=−W na convenção adotada. Expansão com trabalho tende a resfriar um gás ideal.",
-        "Para gás ideal em processo adiabático reversível com capacidades térmicas constantes, pV^γ é constante, com γ=Cp/Cv."
+        "Para gás ideal em processo adiabático reversível com capacidades térmicas constantes, pV^γ é constante, com γ=Cp/Cv.",
+        "Uma transformação adiabática não envolve transferência de energia por calor através da fronteira: Q=0. Isso pode ser aproximado por isolamento térmico adequado ou processo suficientemente rápido diante do tempo de troca térmica. Pela primeira lei, ΔU=−W. Para gás ideal, expansão adiabática que realiza trabalho reduz sua energia interna e temperatura; compressão que recebe trabalho aumenta ambas. Uma expansão livre adiabática de gás ideal sem trabalho constitui situação diferente, com ΔU=0. Para transformação adiabática reversível de gás ideal com capacidades térmicas constantes, PV^γ=constante, sendo γ=Cp/Cv. Essa relação adicional não é válida para toda transformação adiabática irreversível."
       ],
       "worked": [
         "Um gás isolado recebe 350 J de trabalho durante compressão: ΔU=350 J.",
-        "Uma expansão adiabática que realiza 120 J reduz U em 120 J."
+        "Uma expansão adiabática que realiza 120 J reduz U em 120 J.",
+        "Um mol de gás ideal monoatômico recebe 600 J de trabalho durante compressão adiabática. Pela convenção W=−600 J, ΔU=+600 J. Com Cv=3R/2≈12,47 J/(mol·K), ΔT=600/12,47≈48,1 K. Se a temperatura inicial era 300 K, a final será aproximadamente 348 K. Em outra situação, considere expansão adiabática livre de gás ideal para uma região inicialmente evacuada dentro de recipiente isolado e rígido. Não há calor nem trabalho externo, logo ΔU=0 e a temperatura ideal não muda. Compare os dois processos: ambos são adiabáticos, mas produzem resultados diferentes porque o trabalho difere. Não confunda isolamento térmico com temperatura constante nem aplique automaticamente PV^γ a expansões irreversíveis."
       ],
       "warnings": [
         "Adiabático não significa isotérmico; processo rápido apenas aproxima isolamento quando a troca térmica é desprezível."
@@ -12619,11 +12655,13 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Segunda lei e entropia": {
       "theory": [
         "A entropia é função de estado; para transferência reversível infinitesimal, dS=δQrev/T.",
-        "Em sistema isolado, ΔStotal≥0: igualdade no limite reversível e aumento em processos irreversíveis."
+        "Em sistema isolado, ΔStotal≥0: igualdade no limite reversível e aumento em processos irreversíveis.",
+        "A segunda lei estabelece restrições à direção espontânea dos processos e à conversão de calor em trabalho. Para sistema isolado, a entropia total não diminui: permanece constante em processos reversíveis e aumenta em processos irreversíveis. A variação de entropia pode ser calculada pela integral de δQrev/T ao longo de um caminho reversível entre estados, mesmo quando o processo real é irreversível. Para reservatório térmico de temperatura constante, ΔS=Q/T, com sinal conforme calor recebido. Entropia é propriedade de estado, medida em J/K. Um sistema pode diminuir sua entropia ao transferir energia e entropia à vizinhança, desde que o balanço total respeite a segunda lei."
       ],
       "worked": [
         "Transferir 600 J de reservatório a 400 K para outro a 300 K gera ΔStotal=−600/400+600/300=0,5 J/K.",
-        "Uma expansão livre de gás ideal em recipiente isolado aumenta a entropia mesmo com Q=0."
+        "Uma expansão livre de gás ideal em recipiente isolado aumenta a entropia mesmo com Q=0.",
+        "Dois reservatórios térmicos, a 500 K e 300 K, trocam 1200 J de calor do mais quente para o mais frio. O quente perde energia e apresenta ΔSq=−1200/500=−2,4 J/K. O frio recebe energia e apresenta ΔSf=1200/300=4 J/K. A variação total é +1,6 J/K, compatível com transferência espontânea irreversível. A transferência inversa, mantendo todas as demais condições inalteradas e sem trabalho externo, produziria −1,6 J/K, contrariando a segunda lei para o conjunto isolado. Um refrigerador pode transferir calor do frio ao quente mediante consumo de trabalho e rejeição adicional de energia. Explique por que a conservação de energia, sozinha, não determina o sentido espontâneo do processo."
       ],
       "warnings": [
         "A entropia de um subsistema pode diminuir; a restrição vale para o conjunto isolado."
@@ -12635,11 +12673,13 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Máquinas térmicas": {
       "theory": [
         "Em um ciclo, ΔU=0 e Wlíquido=Qquente−Qfria, usando magnitudes positivas dos calores recebido e rejeitado.",
-        "O rendimento η=Wlíquido/Qquente é limitado pelo rendimento de Carnot, ηmáx=1−Tfria/Tquente, com temperaturas em kelvin."
+        "O rendimento η=Wlíquido/Qquente é limitado pelo rendimento de Carnot, ηmáx=1−Tfria/Tquente, com temperaturas em kelvin.",
+        "Uma máquina térmica cíclica recebe calor Qh de fonte quente, realiza trabalho líquido W e rejeita calor Qc à fonte fria, usando módulos positivos para as quantidades trocadas. Pela primeira lei no ciclo, W=Qh−Qc. O rendimento é η=W/Qh=1−Qc/Qh. Para uma máquina reversível operando entre reservatórios a Th e Tc em kelvin, o limite de Carnot é ηmáx=1−Tc/Th. Máquinas reais operando entre essas temperaturas apresentam rendimento menor devido a irreversibilidades. Não é possível converter integralmente em trabalho o calor recebido de uma única fonte em um ciclo cujo único efeito seja essa conversão. Diferencie rendimento de potência."
       ],
       "worked": [
         "Uma máquina recebe 2000 J e rejeita 1400 J: realiza 600 J e tem rendimento de 30%.",
-        "Entre 600 K e 300 K, o rendimento máximo teórico é 50%."
+        "Entre 600 K e 300 K, o rendimento máximo teórico é 50%.",
+        "Uma máquina hipotética recebe 3000 J por ciclo de fonte a 600 K e rejeita 1800 J a fonte a 300 K. O trabalho é 1200 J e o rendimento vale 1200/3000=0,40 ou 40%. O limite reversível entre as temperaturas é 1−300/600=0,50 ou 50%, portanto o rendimento informado está abaixo do máximo teórico. Se a máquina completar cinco ciclos por segundo, a potência útil média será 1200×5=6000 W. A potência térmica recebida será 15000 W e a rejeitada, 9000 W. Para reivindicar rendimento de 60% mantendo os mesmos reservatórios, seria necessário contrariar o limite da segunda lei. Confira o balanço energético e explique por que potência elevada não significa automaticamente rendimento elevado."
       ],
       "warnings": [
         "Não confunda rendimento de máquina térmica com coeficiente de desempenho de refrigerador."
