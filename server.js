@@ -1,1 +1,55 @@
-const http=require('node:http');const fs=require('node:fs');const path=require('node:path');const html=fs.readFileSync(path.join(__dirname,'index.html'));const assets={'/assets/heart-anterior.webp':['assets/heart-anterior.webp','image/webp'],'/assets/heart-cut.webp':['assets/heart-cut.webp','image/webp'],'/assets/kidney-bilateral.webp':['assets/kidney-bilateral.webp','image/webp'],'/assets/kidney-hilum.webp':['assets/kidney-hilum.webp','image/webp'],'/assets/trachea-front.webp':['assets/trachea-front.webp','image/webp'],'/assets/trachea-wall.webp':['assets/trachea-wall.webp','image/webp'],'/assets/alveoli.webp':['assets/alveoli.webp','image/webp'],'/assets/eduverso.svg':['assets/eduverso.svg','image/svg+xml'],'/assets/brain.png':['assets/brain.png','image/png'],'/assets/brain.glb':['assets/brain.glb','model/gltf-binary'],'/assets/model-viewer.min.js':['node_modules/@google/model-viewer/dist/model-viewer.min.js','text/javascript; charset=utf-8']};http.createServer((req,res)=>{const url=new URL(req.url,'http://localhost');res.setHeader('X-Robots-Tag','noindex, nofollow');res.setHeader('Cache-Control','no-store');res.setHeader('X-Content-Type-Options','nosniff');if(url.pathname==='/health'){res.writeHead(200,{'Content-Type':'text/plain'});return res.end('ok')}if(Object.hasOwn(assets,url.pathname)){const [file,type]=assets[url.pathname];const stream=fs.createReadStream(path.join(__dirname,file));stream.on('error',()=>{if(!res.headersSent)res.writeHead(404);res.end()});stream.on('open',()=>{res.writeHead(200,{'Content-Type':type});stream.pipe(res)});return}if(url.pathname!=='/'){res.writeHead(404);return res.end('Not found')}res.writeHead(200,{'Content-Type':'text/html; charset=utf-8'});res.end(html)}).listen(Number(process.env.PORT)||3000,'0.0.0.0');
+'use strict';
+const http=require('node:http');
+const fs=require('node:fs');
+const path=require('node:path');
+const crypto=require('node:crypto');
+const {pipeline}=require('node:stream');
+const root=__dirname;
+const mime=Object.freeze({'.webp':'image/webp','.png':'image/png','.svg':'image/svg+xml','.glb':'model/gltf-binary'});
+const html=fs.readFileSync(path.join(root,'index.html'));
+const routes=new Map();
+function register(url,file,type){
+  const full=path.join(root,file);
+  const stat=fs.statSync(full);
+  if(!stat.isFile())throw Error('Not a regular asset: '+file);
+  const etag='"'+crypto.createHash('sha256').update(fs.readFileSync(full)).digest('hex')+'"';
+  routes.set(url,{full,type,size:stat.size,etag});
+}
+for(const entry of fs.readdirSync(path.join(root,'assets'),{withFileTypes:true})){
+  const ext=path.extname(entry.name);
+  if(entry.isFile()&&/^[a-zA-Z0-9][a-zA-Z0-9_.-]*$/.test(entry.name)&&Object.hasOwn(mime,ext))
+    register('/assets/'+entry.name,'assets/'+entry.name,mime[ext]);
+}
+register('/assets/model-viewer.min.js','node_modules/@google/model-viewer/dist/model-viewer.min.js','text/javascript; charset=utf-8');
+// Originals remain intact; generated derivatives are preferred only when they exist.
+if(routes.has('/assets/muscular-optimized.webp'))routes.set('/assets/muscular.webp',routes.get('/assets/muscular-optimized.webp'));
+if(!routes.has('/assets/brain-poster.webp'))routes.set('/assets/brain-poster.webp',routes.get('/assets/brain.png'));
+function createServer(){
+  return http.createServer((req,res)=>{
+    res.setHeader('X-Robots-Tag','noindex, nofollow');
+    res.setHeader('X-Content-Type-Options','nosniff');
+    res.setHeader('Cache-Control','no-store');
+    if(req.method!=='GET'&&req.method!=='HEAD'){res.writeHead(405,{Allow:'GET, HEAD'});return res.end()}
+    let pathname;try{pathname=new URL(req.url,'http://localhost').pathname}catch{res.writeHead(400);return res.end()}
+    if(pathname==='/health'){res.writeHead(200,{'Content-Type':'text/plain','Content-Length':2});return res.end(req.method==='HEAD'?undefined:'ok')}
+    const asset=routes.get(pathname);
+    if(asset){
+      res.setHeader('Cache-Control','public, max-age=3600, must-revalidate');
+      res.setHeader('ETag',asset.etag);
+      res.setHeader('Content-Type',asset.type);
+      const tags=String(req.headers['if-none-match']||'').split(',').map(t=>t.trim().replace(/^W\//,''));
+      if(tags.includes(asset.etag)||tags.includes('*')){res.writeHead(304);return res.end()}
+      res.setHeader('Content-Length',asset.size);
+      if(req.method==='HEAD'){res.writeHead(200);return res.end()}
+      const stream=fs.createReadStream(asset.full);
+      stream.once('open',()=>{res.writeHead(200);pipeline(stream,res,err=>{if(err&&!res.destroyed)res.destroy(err)})});
+      stream.once('error',()=>{if(!res.headersSent){res.removeHeader('Content-Length');res.removeHeader('ETag');res.setHeader('Cache-Control','no-store');res.writeHead(404);res.end()}});
+      return;
+    }
+    if(pathname!=='/'){res.writeHead(404,{'Content-Type':'text/plain'});return res.end(req.method==='HEAD'?undefined:'Not found')}
+    res.writeHead(200,{'Content-Type':'text/html; charset=utf-8','Content-Length':html.length});
+    res.end(req.method==='HEAD'?undefined:html);
+  });
+}
+if(require.main===module)createServer().listen(Number(process.env.PORT)||3000,'0.0.0.0');
+module.exports={createServer};

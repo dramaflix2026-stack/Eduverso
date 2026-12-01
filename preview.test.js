@@ -1,0 +1,35 @@
+'use strict';
+const test=require('node:test');
+const assert=require('node:assert/strict');
+const fs=require('node:fs');
+const vm=require('node:vm');
+const {once}=require('node:events');
+const {createServer}=require('./server');
+test('preview HTML, assets, cache, access controls and script syntax',async t=>{
+  const server=createServer();server.listen(0,'127.0.0.1');await once(server,'listening');
+  t.after(()=>new Promise(resolve=>{server.close(resolve);server.closeAllConnections()}));
+  const base='http://127.0.0.1:'+server.address().port;
+  const page=await fetch(base+'/');assert.equal(page.status,200);assert.equal(page.headers.get('cache-control'),'no-store');assert.equal(page.headers.get('x-robots-tag'),'noindex, nofollow');
+  const html=await page.text();
+  assert.equal([...html.matchAll(/<section\b[^>]*>/g)].length,12);
+  const ids=[...html.matchAll(/\sid="([^"]+)"/g)].map(x=>x[1]);assert.equal(new Set(ids).size,ids.length);
+  for(const [,id] of html.matchAll(/href="#([^"]+)"/g))assert.ok(ids.includes(id),'Missing anchor: '+id);
+  for(const [,code] of html.matchAll(/<script>([\s\S]*?)<\/script>/g))new vm.Script(code);
+  const assets=[...new Set([...html.matchAll(/\/assets\/[a-zA-Z0-9_.-]+/g)].map(x=>x[0]))];
+  for(const asset of assets){
+    const response=await fetch(base+asset,{method:'HEAD'});
+    assert.equal(response.status,200,asset);assert.ok(Number(response.headers.get('content-length'))>0,asset);
+    assert.match(response.headers.get('cache-control'),/max-age=3600/);
+    const etag=response.headers.get('etag');assert.ok(etag,asset);
+    const fresh=await fetch(base+asset,{headers:{'If-None-Match':etag}});assert.equal(fresh.status,304,asset);await fresh.arrayBuffer();
+  }
+  for(const asset of ['/assets/muscular.webp','/assets/academic-physiology.webp','/assets/academic-histology.webp','/assets/academic-biochemistry.webp','/assets/brain-poster.webp']){
+    const response=await fetch(base+asset);assert.equal(response.status,200,asset);assert.match(response.headers.get('content-type'),/^image\//);assert.ok((await response.arrayBuffer()).byteLength>0,asset);
+  }
+  assert.equal((await fetch(base+'/health')).status,200);
+  assert.equal((await fetch(base+'/assets/not-real.webp')).status,404);
+  assert.equal((await fetch(base+'/server.js')).status,404);
+  assert.equal((await fetch(base+'/assets/%2e%2e/package.json')).status,404);
+  assert.equal((await fetch(base+'/',{method:'POST'})).status,405);
+  console.log('Verified asset routes:',assets.length,'; 12 sections; JS syntax; anchor integrity; caching and private file isolation.');
+});
