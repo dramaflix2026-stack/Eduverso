@@ -19351,426 +19351,516 @@ const biologyEditorial:Record<string,Record<string,DeepChapter>> = {
   "Microbiologia": {
     "Mundo microbiano": {
       "theory": [
-        "Microbiologia estuda organismos microscópicos e agentes infecciosos acelulares, abrangendo bactérias, arqueias, fungos microscópicos, protistas e vírus. Microrganismos têm funções ecológicas, industriais e clínicas."
+        "Microbiologia estuda organismos microscópicos e agentes infecciosos acelulares, abrangendo bactérias, arqueias, fungos microscópicos, protistas e vírus. Microrganismos têm funções ecológicas, industriais e clínicas.",
+        "O estudo dos microrganismos abrange organismos celulares de dimensões microscópicas e, em microbiologia, também entidades acelulares como vírus. Bactérias, arqueias, fungos e diversos eucariontes unicelulares apresentam estratégias metabólicas e relações ecológicas distintas. Muitos microrganismos participam da decomposição, transformação de nutrientes e associações com outros seres vivos. Comunidades microbianas podem formar biofilmes, nos quais células interagem com uma matriz extracelular e estabelecem microambientes. A presença de um microrganismo não significa necessariamente doença; colonização, interação benéfica e infecção são situações diferentes. Métodos de microscopia, cultivo e análise molecular fornecem informações complementares, pois nem toda espécie cresce em condições laboratoriais convencionais. A composição de uma comunidade depende de condições físicas, recursos e interações biológicas. A dimensão microscópica não define parentesco evolutivo nem um único modo de reprodução."
       ],
       "worked": [
-        "Bactérias decompositoras reciclam nutrientes; leveduras participam de fermentações; microbiota humana interage com o organismo hospedeiro."
+        "Bactérias decompositoras reciclam nutrientes; leveduras participam de fermentações; microbiota humana interage com o organismo hospedeiro.",
+        "Em um ambiente aquático hipotético, microalgas contribuem para produção primária, enquanto bactérias heterotróficas utilizam matéria orgânica e transformam nutrientes. A comunidade pode sustentar fluxos ecológicos mesmo sem organismos visíveis a olho nu. Uma contagem microscópica total não identifica automaticamente a função de cada população."
       ],
       "warnings": [
         "Microrganismo não é sinônimo de patógeno."
       ],
       "check": [
-        "Vírus são agentes acelulares dependentes de hospedeiro para replicação."
+        "Vírus são agentes acelulares dependentes de hospedeiro para replicação.",
+        "Diferencie colonização de doença infecciosa. A presença de microrganismos em determinado local não comprova dano; a interpretação depende do agente, das interações e das condições do hospedeiro."
       ]
     },
     "Estrutura bacteriana": {
       "theory": [
-        "Bactérias possuem membrana, citoplasma, ribossomos e material genético no nucleoide; muitas apresentam parede de peptidoglicano. Cápsulas, flagelos e plasmídeos variam entre espécies."
+        "Bactérias possuem membrana, citoplasma, ribossomos e material genético no nucleoide; muitas apresentam parede de peptidoglicano. Cápsulas, flagelos e plasmídeos variam entre espécies.",
+        "Bactérias são células procarióticas cuja organização inclui membrana plasmática, citoplasma, ribossomos e material genético associado ao nucleoide. Muitos grupos possuem parede celular com peptidoglicano, embora existam exceções. Em uma classificação introdutória, bactérias Gram-positivas apresentam geralmente camada espessa de peptidoglicano, enquanto Gram-negativas possuem camada mais fina associada a membrana externa. A coloração de Gram depende de características estruturais e procedimentos analíticos, e não representa uma divisão evolutiva completa. Algumas bactérias possuem cápsulas, flagelos, fímbrias ou plasmídeos, estruturas que contribuem para funções específicas sem serem universais. Ribossomos bacterianos realizam síntese proteica. O cromossomo principal é frequentemente circular, mas existem organizações genômicas diferentes. A membrana participa do transporte e de processos energéticos, pois bactérias não possuem mitocôndrias. A forma celular, como coco ou bacilo, ajuda na descrição, mas não estabelece identificação de espécie."
       ],
       "worked": [
-        "Bactérias Gram-positivas frequentemente apresentam camada espessa de peptidoglicano; Gram-negativas possuem membrana externa e camada mais fina."
+        "Bactérias Gram-positivas frequentemente apresentam camada espessa de peptidoglicano; Gram-negativas possuem membrana externa e camada mais fina.",
+        "Compare duas células bacterianas: uma possui flagelo funcional e outra não. A primeira pode apresentar motilidade mediada por essa estrutura, enquanto a segunda pode permanecer imóvel ou utilizar outro mecanismo. Ambas possuem organização procariótica. A presença de uma estrutura acessória não define isoladamente a classificação."
       ],
       "warnings": [
         "Nem toda bactéria possui parede celular ou flagelo."
       ],
       "check": [
-        "Plasmídeos são elementos genéticos que podem portar genes acessórios."
+        "Plasmídeos são elementos genéticos que podem portar genes acessórios.",
+        "Associe ribossomo à tradução e nucleoide à organização do material genético. Diferencie parede celular de membrana plasmática: são estruturas com composições e funções distintas."
       ]
     },
     "Reprodução bacteriana": {
       "theory": [
-        "Bactérias geralmente se multiplicam por fissão binária. Em condições favoráveis, crescimento populacional pode ser aproximadamente exponencial; transferência horizontal amplia variabilidade genética."
+        "Bactérias geralmente se multiplicam por fissão binária. Em condições favoráveis, crescimento populacional pode ser aproximadamente exponencial; transferência horizontal amplia variabilidade genética.",
+        "Muitas bactérias multiplicam-se por fissão binária, processo que envolve replicação do material genético, segregação e divisão celular. A reprodução gera descendentes geralmente semelhantes geneticamente, embora mutações possam ocorrer. Em condições favoráveis, o número de células pode aumentar exponencialmente durante parte do crescimento populacional. A disponibilidade de nutrientes e outras condições ambientais limitam a continuidade dessa tendência. A transferência horizontal de genes permite intercâmbio de material genético por mecanismos como transformação, transdução e conjugação, mas não equivale diretamente à reprodução sexual dos eucariontes. A formação de endósporos em determinados grupos constitui estratégia de sobrevivência e não uma multiplicação de indivíduos. Tempos de geração variam entre espécies e ambientes. A contagem de células e a medida de biomassa representam aspectos diferentes de crescimento. Modelos matemáticos de duplicação pressupõem condições constantes e não devem ser extrapolados indefinidamente."
       ],
       "worked": [
-        "Uma população ideal de 100 células que dobra a cada 30 min alcança 100×2⁴=1600 células após duas horas, sem limitações de recursos."
+        "Uma população ideal de 100 células que dobra a cada 30 min alcança 100×2⁴=1600 células após duas horas, sem limitações de recursos.",
+        "Em um modelo puramente matemático, 100 células que completam três divisões binárias sincrônicas originariam 100×2³=800 células, se todas se dividissem e nenhuma fosse perdida. Uma população real pode apresentar células em estados fisiológicos diferentes e limitação de recursos, razão pela qual o cálculo descreve um cenário ideal."
       ],
       "warnings": [
         "Conjugação bacteriana é transferência genética, não aumento direto do número de indivíduos."
       ],
       "check": [
-        "O crescimento exponencial não continua indefinidamente em ambiente limitado."
+        "O crescimento exponencial não continua indefinidamente em ambiente limitado.",
+        "Explique por que transferência de um plasmídeo não implica necessariamente aumento da quantidade de células. O evento pode modificar informação genética sem produzir uma nova célula."
       ]
     },
     "Vírus": {
       "theory": [
-        "Vírus contêm genoma de DNA ou RNA envolvido por capsídeo, com envelope lipídico em alguns grupos. Dependem de células hospedeiras para replicação de seus componentes."
+        "Vírus contêm genoma de DNA ou RNA envolvido por capsídeo, com envelope lipídico em alguns grupos. Dependem de células hospedeiras para replicação de seus componentes.",
+        "Vírus são entidades acelulares com genoma de DNA ou RNA associado a estruturas proteicas e, em alguns casos, envelope lipídico. A organização varia amplamente entre grupos. Não possuem ribossomos próprios nem metabolismo celular autônomo capaz de sustentar multiplicação independente. Dependem de células hospedeiras e de componentes celulares para produzir novas partículas. A especificidade de hospedeiro relaciona-se a reconhecimento molecular, disponibilidade de fatores celulares e outras condições. Vírus infectam diferentes grupos de organismos, incluindo bactérias, plantas e animais. Infecção não equivale necessariamente a manifestação clínica, pois resultados dependem do agente e do hospedeiro. Antibióticos que atuam sobre alvos bacterianos não tratam diretamente infecções virais. Vacinas e antivirais, quando disponíveis e indicados, atuam por mecanismos diferentes. A classificação viral considera características do genoma, organização e relações evolutivas. O pequeno tamanho não é suficiente para distinguir vírus de microrganismos celulares."
       ],
       "worked": [
-        "Um vírus de RNA pode utilizar enzimas próprias e maquinaria celular para produzir novas cópias genômicas e proteínas, conforme sua estratégia replicativa."
+        "Um vírus de RNA pode utilizar enzimas próprias e maquinaria celular para produzir novas cópias genômicas e proteínas, conforme sua estratégia replicativa.",
+        "Uma bactéria utiliza ribossomos próprios para síntese de proteínas. Uma partícula viral fora da célula não possui um sistema equivalente de tradução. Ao infectar uma célula compatível, o vírus pode utilizar componentes do hospedeiro para produzir proteínas virais. Essa diferença explica sua dependência celular."
       ],
       "warnings": [
         "Vírus não possuem metabolismo celular autônomo; antibióticos antibacterianos não tratam diretamente infecções virais."
       ],
       "check": [
-        "Capsídeo é estrutura proteica associada à proteção do genoma."
+        "Capsídeo é estrutura proteica associada à proteção do genoma.",
+        "Diferencie capsídeo e envelope. Capsídeo é uma estrutura proteica associada ao genoma; envelope, quando presente, inclui membrana lipídica e componentes associados."
       ]
     },
     "Ciclo viral": {
       "theory": [
-        "Replicação viral geralmente envolve reconhecimento e entrada na célula, disponibilidade do genoma, síntese de componentes, montagem e liberação. Estratégias variam entre grupos."
+        "Replicação viral geralmente envolve reconhecimento e entrada na célula, disponibilidade do genoma, síntese de componentes, montagem e liberação. Estratégias variam entre grupos.",
+        "A multiplicação viral envolve etapas de interação com uma célula hospedeira, disponibilização do genoma, produção de componentes virais, montagem e liberação, com diferenças importantes entre grupos. O reconhecimento de receptores contribui para especificidade celular, mas não garante multiplicação bem-sucedida, pois etapas posteriores dependem da compatibilidade intracelular. Genomas de DNA e RNA utilizam estratégias distintas de expressão e replicação. Alguns vírus produzem infecções persistentes ou latentes, enquanto outros estabelecem ciclos produtivos mais imediatos. Em bacteriófagos, modelos escolares distinguem ciclos lítico e lisogênico; no segundo, informação viral pode permanecer associada ao material genético do hospedeiro antes de eventual ativação. Nem todo vírus se enquadra integralmente nessa divisão. A liberação pode envolver ruptura celular ou outros mecanismos, dependendo do grupo. A multiplicação viral não é divisão binária de uma partícula, e a presença de material genético viral não comprova produção ativa de partículas infecciosas."
       ],
       "worked": [
-        "Em bacteriófagos temperados, o genoma viral pode permanecer associado à célula hospedeira em estado de lisogenia e posteriormente entrar em ciclo produtivo."
+        "Em bacteriófagos temperados, o genoma viral pode permanecer associado à célula hospedeira em estado de lisogenia e posteriormente entrar em ciclo produtivo.",
+        "Compare uma célula com expressão viral produtiva e outra em que material genético viral permanece sem produção detectável de novas partículas. A primeira apresenta atividade de multiplicação; a segunda pode representar uma condição de persistência ou latência, conforme o agente. A classificação exige considerar o contexto biológico."
       ],
       "warnings": [
         "Nem todo vírus rompe imediatamente a célula hospedeira."
       ],
       "check": [
-        "Receptores celulares influenciam tropismo viral."
+        "Receptores celulares influenciam tropismo viral.",
+        "Diferencie montagem de partículas virais e divisão celular. A montagem reúne componentes produzidos durante a infecção, enquanto a divisão celular origina novas unidades celulares a partir de uma célula preexistente."
       ]
     },
     "Fungos microscópicos": {
       "theory": [
-        "Leveduras e bolores são eucariontes com organização e metabolismo diversos. Leveduras podem fermentar açúcares; bolores frequentemente formam hifas e esporos."
+        "Leveduras e bolores são eucariontes com organização e metabolismo diversos. Leveduras podem fermentar açúcares; bolores frequentemente formam hifas e esporos.",
+        "Fungos microscópicos incluem leveduras e formas filamentosas que apresentam organização eucariótica. Leveduras podem reproduzir-se por brotamento ou outros mecanismos, dependendo da espécie. Fungos filamentosos produzem hifas que formam redes de crescimento e podem liberar estruturas de dispersão. A parede celular frequentemente contém quitina e glucanos, enquanto a membrana apresenta composição característica. A nutrição ocorre principalmente por absorção de compostos, muitas vezes após degradação extracelular de substratos. Algumas espécies participam de fermentação e produção de alimentos, outras de decomposição e relações simbióticas. Certos fungos podem provocar alterações em alimentos ou doenças, mas não se deve generalizar tais características para todo o grupo. A morfologia pode variar com condições ambientais e fases do ciclo. Identificação adequada exige combinar características celulares, moleculares e fisiológicas. Fungos não são bactérias e não respondem necessariamente aos mesmos tipos de tratamento."
       ],
       "worked": [
-        "Saccharomyces pode converter glicose em etanol e CO₂ em condições fermentativas; a liberação de CO₂ contribui para expansão de massas alimentares."
+        "Saccharomyces pode converter glicose em etanol e CO₂ em condições fermentativas; a liberação de CO₂ contribui para expansão de massas alimentares.",
+        "Uma levedura apresenta células individuais em brotamento, enquanto um fungo filamentoso apresenta estruturas alongadas interligadas. As duas organizações podem pertencer a fungos, embora sua arquitetura seja diferente. A observação de uma estrutura microscópica isolada não basta para concluir espécie nem determinar sua utilidade ou risco."
       ],
       "warnings": [
         "Nem todo fungo microscópico produz toxinas ou causa doença."
       ],
       "check": [
-        "Leveduras são predominantemente unicelulares."
+        "Leveduras são predominantemente unicelulares.",
+        "Diferencie hifa e micélio: a primeira é um filamento, e o segundo corresponde ao conjunto de hifas. A presença de esporos não significa que todos os fungos tenham o mesmo ciclo reprodutivo."
       ]
     },
     "Protozoários": {
       "theory": [
-        "Protozoários é termo tradicional para diversos protistas heterotróficos, geralmente unicelulares. Estratégias de alimentação, locomoção e ciclos de vida variam amplamente."
+        "Protozoários é termo tradicional para diversos protistas heterotróficos, geralmente unicelulares. Estratégias de alimentação, locomoção e ciclos de vida variam amplamente.",
+        "Protozoários é um termo tradicional aplicado a diversos eucariontes predominantemente unicelulares, muitas vezes heterotróficos. Esses organismos não constituem um único grupo filogenético exclusivo. Alguns apresentam cílios, flagelos ou pseudópodes relacionados à locomoção e alimentação. A presença de núcleo e compartimentos especializados distingue sua organização de células procarióticas. Estratégias nutricionais incluem ingestão de partículas, absorção e outras formas de obtenção de recursos. Vacúolos digestivos participam do processamento de materiais em determinadas espécies, e vacúolos contráteis podem contribuir para regulação osmótica em ambientes aquáticos específicos. Há formas de vida livre, simbiontes e parasitas. Certos ciclos de vida incluem diferentes estágios e hospedeiros, de modo que prevenção e transmissão dependem da espécie. A categoria não deve ser tratada como sinônimo de patógeno. Classificações modernas utilizam relações evolutivas que superam agrupamentos baseados exclusivamente em locomoção."
       ],
       "worked": [
-        "Amebas podem emitir pseudópodes e capturar partículas por fagocitose; outros protistas utilizam cílios ou flagelos."
+        "Amebas podem emitir pseudópodes e capturar partículas por fagocitose; outros protistas utilizam cílios ou flagelos.",
+        "Uma ameba pode envolver uma partícula alimentar com extensões celulares, formando uma estrutura interna de processamento. Um ciliado movimenta cílios coordenadamente, favorecendo locomoção ou correntes de água. As diferenças ilustram especializações de células eucarióticas unicelulares, não uma hierarquia de superioridade."
       ],
       "warnings": [
         "Protozoários não constituem necessariamente um grupo filogenético único."
       ],
       "check": [
-        "Algumas espécies são de vida livre; outras são parasitas."
+        "Algumas espécies são de vida livre; outras são parasitas.",
+        "Explique por que protozoários não podem ser classificados como bactérias apenas por serem microscópicos. A organização nuclear e as relações evolutivas distinguem essas linhagens."
       ]
     },
     "Antibióticos": {
       "theory": [
-        "Antibióticos antibacterianos atuam sobre alvos como síntese de parede, ribossomos e processos metabólicos ou genéticos. O espectro e os riscos variam com o medicamento e a espécie."
+        "Antibióticos antibacterianos atuam sobre alvos como síntese de parede, ribossomos e processos metabólicos ou genéticos. O espectro e os riscos variam com o medicamento e a espécie.",
+        "Antibióticos são substâncias utilizadas contra infecções bacterianas quando apropriadas, com mecanismos que podem interferir em processos essenciais das bactérias. Alguns atuam sobre síntese de parede, outros sobre tradução ou outras funções celulares. A seletividade depende de diferenças entre alvos bacterianos e estruturas do hospedeiro, mas não implica ausência de efeitos adversos. A suscetibilidade varia entre espécies e cepas, e a escolha terapêutica depende de avaliação clínica, identificação do agente e características do medicamento. Antibióticos não tratam diretamente vírus e não são indicados automaticamente para qualquer febre ou inflamação. A utilização inadequada pode favorecer seleção de variantes resistentes e comprometer tratamentos futuros. Resistência é uma propriedade de populações microbianas, não a transformação do corpo humano em resistente ao medicamento. A abordagem escolar explica mecanismos gerais, sem substituir orientação profissional ou oferecer esquemas de automedicação. Prevenção de infecções também reduz necessidade de tratamentos."
       ],
       "worked": [
-        "Beta-lactâmicos interferem na síntese de peptidoglicano em bactérias suscetíveis; vírus não possuem essa parede celular."
+        "Beta-lactâmicos interferem na síntese de peptidoglicano em bactérias suscetíveis; vírus não possuem essa parede celular.",
+        "Em um modelo conceitual, um antibiótico interfere em componente exclusivo ou característico de determinada estrutura bacteriana. Um vírus não possui essa estrutura e não é afetado diretamente por esse mecanismo. A identificação do agente é, portanto, relevante para decidir se a classe de tratamento faz sentido."
       ],
       "warnings": [
         "Não use antibióticos por conta própria nem para tratar viroses sem indicação clínica."
       ],
       "check": [
-        "A escolha de antibiótico depende de diagnóstico e suscetibilidade, entre outros fatores."
+        "A escolha de antibiótico depende de diagnóstico e suscetibilidade, entre outros fatores.",
+        "Diferencie antibiótico de antiviral. Ambos podem ser utilizados contra agentes infecciosos, mas seus alvos e indicações são distintos, e nenhum deles é tratamento universal para toda infecção."
       ]
     },
     "Resistência antimicrobiana": {
       "theory": [
-        "Resistência resulta de características intrínsecas ou adquiridas que reduzem suscetibilidade a antimicrobianos. Mutações e transferência horizontal podem gerar variantes selecionadas durante exposição."
+        "Resistência resulta de características intrínsecas ou adquiridas que reduzem suscetibilidade a antimicrobianos. Mutações e transferência horizontal podem gerar variantes selecionadas durante exposição.",
+        "Resistência antimicrobiana ocorre quando microrganismos apresentam características que reduzem a eficácia de substâncias destinadas a controlar seu crescimento ou sobrevivência. Variantes resistentes podem surgir por mutações ou aquisição de genes, e a pressão seletiva pode favorecer sua frequência em determinadas condições. Mecanismos incluem alterações de alvos, redução de entrada, aumento de remoção de compostos e inativação de substâncias, dependendo do organismo e do antimicrobiano. Resistência não significa necessariamente maior virulência, e microrganismos podem apresentar custos ou vantagens associados a essas características. A disseminação envolve reprodução e, em determinados grupos, transferência horizontal de informação genética. Uso responsável de antimicrobianos, prevenção de infecções e vigilância contribuem para enfrentar o problema. A seleção atua sobre populações e não porque cada microrganismo decide adaptar-se. A eficácia de um tratamento não pode ser inferida apenas de uma descrição geral do mecanismo."
       ],
       "worked": [
-        "Em uma população bacteriana variável, um antibiótico pode eliminar preferencialmente células suscetíveis e favorecer a sobrevivência relativa das resistentes."
+        "Em uma população bacteriana variável, um antibiótico pode eliminar preferencialmente células suscetíveis e favorecer a sobrevivência relativa das resistentes.",
+        "Uma população fictícia contém variantes suscetíveis e resistentes a um agente. Se uma condição reduz mais intensamente a contribuição reprodutiva das variantes suscetíveis, a proporção relativa das resistentes pode aumentar. A alteração populacional exemplifica seleção natural, sem pressupor surgimento direcionado de resistência em cada indivíduo."
       ],
       "warnings": [
         "O organismo humano não se torna resistente ao antibiótico; a resistência é característica do microrganismo."
       ],
       "check": [
-        "Uso responsável e medidas de controle de infecção ajudam a limitar disseminação."
+        "Uso responsável e medidas de controle de infecção ajudam a limitar disseminação.",
+        "Explique por que resistência não é sinônimo de tolerância individual do paciente. O conceito descreve características do agente microbiano em relação ao antimicrobiano, e não a capacidade humana de suportar efeitos de um medicamento."
       ]
     },
     "Vacinação e prevenção": {
       "theory": [
-        "Vacinas apresentam antígenos ou instruções para sua produção, induzindo respostas imunes e memória sem exigir a doença natural. Proteção individual e coletiva depende de características da vacina, cobertura e transmissão."
+        "Vacinas apresentam antígenos ou instruções para sua produção, induzindo respostas imunes e memória sem exigir a doença natural. Proteção individual e coletiva depende de características da vacina, cobertura e transmissão.",
+        "Vacinas apresentam antígenos ou instruções biológicas que favorecem o desenvolvimento de respostas imunes específicas, conforme a plataforma utilizada. A ativação de populações de linfócitos pode produzir anticorpos, células efetoras e memória imunológica. A resposta varia com o agente, o tipo de vacina, características individuais e tempo desde vacinação. Algumas vacinas reduzem principalmente doença grave, outras também contribuem significativamente para redução de infecção e transmissão. Proteção populacional depende da cobertura, da efetividade contra transmissão e das características epidemiológicas; não é garantida igualmente para todas as doenças. Vacinação é uma medida preventiva e não equivale a tratar diretamente uma infecção já estabelecida. Higiene, condições sanitárias e outras estratégias de prevenção podem complementar proteção imunológica. Informações sobre calendários e indicações específicas devem acompanhar orientações oficiais atualizadas, pois variam conforme contexto. A análise escolar deve distinguir imunidade, exposição e manifestação clínica."
       ],
       "worked": [
-        "Linfócitos de memória gerados após vacinação podem responder mais eficientemente a exposição subsequente ao antígeno correspondente."
+        "Linfócitos de memória gerados após vacinação podem responder mais eficientemente a exposição subsequente ao antígeno correspondente.",
+        "Imagine uma população exposta a um antígeno reconhecido previamente pelo sistema imune após vacinação. Células de memória podem contribuir para uma resposta específica mais rápida em nova exposição. Isso não significa que toda pessoa vacinada esteja completamente protegida de infecção, pois a intensidade e natureza da proteção variam."
       ],
       "warnings": [
         "Vacinas não oferecem necessariamente proteção absoluta contra toda infecção; medidas preventivas são complementares."
       ],
       "check": [
-        "Memória imunológica é uma base da proteção vacinal."
+        "Memória imunológica é uma base da proteção vacinal.",
+        "Diferencie vacinação de imunização passiva: a primeira busca estimular a resposta própria do organismo; a segunda fornece componentes imunológicos prontos, geralmente com duração e efeitos distintos."
       ]
     }
   },
   "Botânica": {
     "Célula vegetal": {
       "theory": [
-        "Células vegetais apresentam membrana plasmática, parede rica em celulose, vacúolos e plastídios. Cloroplastos estão presentes em células fotossintéticas; mitocôndrias participam da respiração."
+        "Células vegetais apresentam membrana plasmática, parede rica em celulose, vacúolos e plastídios. Cloroplastos estão presentes em células fotossintéticas; mitocôndrias participam da respiração.",
+        "Células vegetais típicas são eucarióticas e apresentam parede celular, membrana plasmática, núcleo e organelas especializadas. A parede primária rica em celulose contribui para forma e resistência mecânica, enquanto a membrana regula trocas. Vacúolos podem ocupar parcela expressiva do volume celular, participando do armazenamento, degradação e regulação de turgor. Plastídios desempenham funções diversas; cloroplastos realizam fotossíntese em tecidos apropriados, enquanto outros plastídios podem armazenar substâncias ou apresentar pigmentos distintos. Mitocôndrias participam da respiração celular. Plasmodesmos estabelecem comunicação entre células vegetais por conexões através de paredes. Nem toda célula vegetal madura possui cloroplastos, e determinadas células especializadas podem perder componentes durante diferenciação. A organização depende do tecido e do estágio de desenvolvimento. A distinção entre parede e membrana é fundamental para compreender transporte, sustentação e crescimento."
       ],
       "worked": [
-        "Em célula vegetal hidratada, entrada de água aumenta pressão de turgor contra a parede, contribuindo para sustentação de tecidos."
+        "Em célula vegetal hidratada, entrada de água aumenta pressão de turgor contra a parede, contribuindo para sustentação de tecidos.",
+        "Em uma célula foliar fotossintética, cloroplastos captam energia luminosa e mitocôndrias participam de processos respiratórios. Em uma célula típica de raiz subterrânea, plastídios podem desempenhar outras funções e cloroplastos podem estar ausentes. Ambas possuem organização vegetal, mostrando que a presença de cloroplastos não é universal em todos os tecidos."
       ],
       "warnings": [
         "Nem toda célula vegetal possui cloroplastos, como ocorre em muitos tecidos radiculares."
       ],
       "check": [
-        "Plasmodesmos possibilitam comunicação entre células adjacentes."
+        "Plasmodesmos possibilitam comunicação entre células adjacentes.",
+        "Identifique a parede como estrutura externa de suporte e a membrana como fronteira seletiva. A parede porosa não substitui as funções de transporte regulado da bicamada lipídica."
       ]
     },
     "Tecidos vegetais": {
       "theory": [
-        "Meristemas contêm células com capacidade proliferativa e originam tecidos diferenciados. Sistemas dérmico, fundamental e vascular desempenham proteção, metabolismo, sustentação e transporte."
+        "Meristemas contêm células com capacidade proliferativa e originam tecidos diferenciados. Sistemas dérmico, fundamental e vascular desempenham proteção, metabolismo, sustentação e transporte.",
+        "Tecidos vegetais organizam células com funções relacionadas a crescimento, revestimento, sustentação, metabolismo e transporte. Meristemas contêm populações proliferativas que contribuem para formação de tecidos. Meristemas apicais promovem crescimento longitudinal, enquanto meristemas laterais participam do aumento de espessura em plantas que apresentam crescimento secundário. A epiderme constitui revestimento em estruturas primárias e pode apresentar estômatos e outras especializações. Parênquimas desempenham funções como fotossíntese, armazenamento e preenchimento. Colênquima e esclerênquima contribuem para sustentação com diferenças de composição e organização da parede. Xilema e floema constituem tecidos vasculares associados ao transporte. Um órgão vegetal normalmente integra diferentes tecidos e não corresponde a uma única população celular. Células podem apresentar diferenciação intensa, inclusive perda de determinados componentes na maturidade. A classificação histológica considera estrutura, posição, desenvolvimento e função, não somente formato celular."
       ],
       "worked": [
-        "Meristema apical contribui para crescimento em comprimento; câmbio vascular participa do crescimento secundário em plantas que o apresentam."
+        "Meristema apical contribui para crescimento em comprimento; câmbio vascular participa do crescimento secundário em plantas que o apresentam.",
+        "Uma folha integra epiderme para revestimento, parênquima fotossintético e feixes vasculares para transporte. Em uma raiz jovem, o meristema apical fornece células que posteriormente se diferenciam em tecidos especializados. A comparação mostra como crescimento e funcionamento dependem da integração de populações celulares."
       ],
       "warnings": [
         "Nem todas as plantas apresentam crescimento secundário típico."
       ],
       "check": [
-        "Parênquima pode desempenhar fotossíntese e armazenamento."
+        "Parênquima pode desempenhar fotossíntese e armazenamento.",
+        "Diferencie tecido meristemático de tecido vascular. O primeiro está associado à produção de novas células; os tecidos vasculares participam principalmente do transporte a longas distâncias."
       ]
     },
     "Raiz": {
       "theory": [
-        "Raízes geralmente fixam plantas, absorvem água e minerais e podem armazenar reservas. A endoderme regula passagem de substâncias em direção ao cilindro vascular."
+        "Raízes geralmente fixam plantas, absorvem água e minerais e podem armazenar reservas. A endoderme regula passagem de substâncias em direção ao cilindro vascular.",
+        "Raízes participam da fixação da planta, absorção de água e nutrientes minerais e, em certas espécies, armazenamento. A região apical contém meristema protegido pela coifa, e zonas posteriores apresentam alongamento e diferenciação celular. Pelos absorventes podem aumentar a superfície de contato com o solo. A água e os solutos deslocam-se por diferentes trajetórias até os tecidos vasculares, com regulação associada a membranas e à endoderme. A faixa de Caspary restringe determinadas trajetórias na parede celular e contribui para controle da entrada no cilindro vascular. Sistemas radiculares apresentam arquiteturas variadas, relacionadas à espécie e às condições do substrato. Micorrizas podem ampliar interações com recursos do solo, e algumas associações microbianas participam da disponibilidade de nutrientes. Raiz não é necessariamente subterrânea, e estruturas de reserva subterrâneas podem pertencer ao caule. Identificação deve considerar origem, anatomia e características morfológicas."
       ],
       "worked": [
-        "Pelos radiculares aumentam área de contato com o solo; estrias de Caspary restringem fluxo apoplástico e favorecem controle seletivo na endoderme."
+        "Pelos radiculares aumentam área de contato com o solo; estrias de Caspary restringem fluxo apoplástico e favorecem controle seletivo na endoderme.",
+        "Em uma comparação didática, pelos radiculares ampliam a área de contato com uma solução contendo nutrientes. A absorção efetiva, porém, depende de gradientes, transportadores e disponibilidade dos solutos, não apenas da área. Posteriormente, parte da água e dos nutrientes é encaminhada aos tecidos vasculares."
       ],
       "warnings": [
         "Nem toda raiz é subterrânea nem todo órgão subterrâneo é raiz."
       ],
       "check": [
-        "Raízes não apresentam normalmente nós e entrenós típicos de caules."
+        "Raízes não apresentam normalmente nós e entrenós típicos de caules.",
+        "Diferencie raiz de caule subterrâneo. A posição abaixo do solo é insuficiente para classificação; presença de nós, gemas e organização dos tecidos ajuda a reconhecer estruturas caulinares."
       ]
     },
     "Caule": {
       "theory": [
-        "Caule sustenta folhas e estruturas reprodutivas, conecta tecidos vasculares e pode armazenar reservas. Nós, entrenós e gemas auxiliam sua identificação."
+        "Caule sustenta folhas e estruturas reprodutivas, conecta tecidos vasculares e pode armazenar reservas. Nós, entrenós e gemas auxiliam sua identificação.",
+        "O caule sustenta e posiciona órgãos vegetais e estabelece conexões vasculares entre raízes, folhas e estruturas reprodutivas. Nós correspondem a regiões associadas à inserção de folhas ou gemas, e entrenós são segmentos entre eles. Gemas podem originar ramos, folhas ou estruturas reprodutivas conforme desenvolvimento. Xilema e floema conduzem substâncias através da organização vascular do caule. Em plantas com crescimento secundário típico, câmbio vascular produz tecidos condutores secundários, contribuindo para aumento de espessura. Caules apresentam formas diversas, incluindo estruturas subterrâneas de armazenamento, caules trepadores e estruturas modificadas. A aparência externa não determina sozinha a identidade do órgão. Crescimento e orientação respondem a sinais hormonais e ambientais, incluindo luz e gravidade. A sustentação resulta da combinação de paredes celulares, tecidos especializados, turgor e arquitetura do órgão. O caule também pode realizar fotossíntese em determinadas espécies."
       ],
       "worked": [
-        "Batata-inglesa é tubérculo caulinar com gemas; mandioca apresenta raízes tuberosas de reserva."
+        "Batata-inglesa é tubérculo caulinar com gemas; mandioca apresenta raízes tuberosas de reserva.",
+        "Um tubérculo de batata apresenta gemas capazes de originar novos brotos e corresponde a uma modificação caulinar. Uma raiz de reserva apresenta outra origem e organização. Ambos podem armazenar nutrientes abaixo do solo, mas a função semelhante não significa que sejam o mesmo órgão botânico."
       ],
       "warnings": [
         "Localização subterrânea não basta para classificar órgão como raiz."
       ],
       "check": [
-        "Gemas caulinares podem originar novos ramos."
+        "Gemas caulinares podem originar novos ramos.",
+        "Identifique nós e entrenós em um ramo. A presença de gemas em posições características ajuda a reconhecer a organização do caule, mesmo quando sua forma é modificada."
       ]
     },
     "Folha": {
       "theory": [
-        "Folhas frequentemente realizam fotossíntese e trocas gasosas. Mesofilo contém células fotossintéticas; estômatos regulam trocas de gases e perda de água, enquanto cutícula reduz evaporação."
+        "Folhas frequentemente realizam fotossíntese e trocas gasosas. Mesofilo contém células fotossintéticas; estômatos regulam trocas de gases e perda de água, enquanto cutícula reduz evaporação.",
+        "Folhas são órgãos frequentemente especializados em captação de luz, trocas gasosas e fotossíntese, embora apresentem numerosas modificações funcionais. A epiderme e a cutícula contribuem para proteção e controle de perda de água. Estômatos são estruturas reguladas por células-guarda que modificam trocas entre tecidos internos e atmosfera. O mesófilo inclui células fotossintéticas, cuja organização varia conforme espécie e ambiente. Feixes vasculares fornecem água e nutrientes e transportam produtos orgânicos. A forma, espessura e disposição de folhas afetam interceptação de luz e relações hídricas. Algumas folhas desempenham funções de reserva, defesa ou reprodução vegetativa. A fotossíntese foliar depende de luz, disponibilidade de carbono inorgânico, água, condições térmicas e regulação metabólica. A abertura estomática pode favorecer entrada de CO₂, mas também aumentar perda de água. A anatomia foliar deve ser interpretada como integração entre captação de recursos e proteção."
       ],
       "worked": [
-        "Células-guarda modificam abertura estomática em resposta a sinais ambientais e fisiológicos, equilibrando entrada de CO₂ e conservação de água."
+        "Células-guarda modificam abertura estomática em resposta a sinais ambientais e fisiológicos, equilibrando entrada de CO₂ e conservação de água.",
+        "Em condições de disponibilidade hídrica adequada, estômatos de uma folha podem permanecer mais abertos, favorecendo trocas gasosas. Diante de redução de água, mecanismos regulatórios podem diminuir abertura e limitar transpiração. Essa resposta também pode reduzir entrada de CO₂, ilustrando um compromisso fisiológico entre aquisição de carbono e conservação de água."
       ],
       "warnings": [
         "Folhas modificadas podem desempenhar outras funções e nem todas são verdes."
       ],
       "check": [
-        "Estômatos participam da transpiração."
+        "Estômatos participam da transpiração.",
+        "Diferencie estômato de nervura. O primeiro regula trocas gasosas por meio de células-guarda; nervuras contêm tecidos vasculares e contribuem para transporte e sustentação."
       ]
     },
     "Fotossíntese": {
       "theory": [
-        "Fotossíntese oxigênica usa energia luminosa para impulsionar produção de ATP e NADPH e assimilação de CO₂. Reações luminosas ocorrem nos tilacoides; ciclo de Calvin no estroma."
+        "Fotossíntese oxigênica usa energia luminosa para impulsionar produção de ATP e NADPH e assimilação de CO₂. Reações luminosas ocorrem nos tilacoides; ciclo de Calvin no estroma.",
+        "A fotossíntese oxigênica transforma energia luminosa em energia química e permite incorporação de carbono inorgânico a moléculas orgânicas. Nas membranas dos tilacoides, pigmentos e complexos fotossintéticos participam de transferência de elétrons, formação de gradiente de prótons e produção de ATP e NADPH. A oxidação da água fornece elétrons e libera oxigênio. No estroma, o ciclo de Calvin utiliza ATP e poder redutor para fixação de carbono, originando intermediários utilizados em outras vias. A expressão fase escura não significa que essas reações ocorram necessariamente apenas à noite. A intensidade fotossintética depende de vários fatores, incluindo disponibilidade de luz, CO₂, temperatura e estado hídrico. Plantas realizam simultaneamente processos respiratórios, e produção líquida de biomassa depende do balanço entre aquisição e consumo de carbono. Fotossíntese não cria matéria a partir de luz; utiliza átomos provenientes de substâncias materiais."
       ],
       "worked": [
-        "O balanço simplificado associa CO₂ e água à formação de matéria orgânica e O₂; o oxigênio liberado deriva da água. O ciclo de Calvin produz intermediários de três carbonos."
+        "O balanço simplificado associa CO₂ e água à formação de matéria orgânica e O₂; o oxigênio liberado deriva da água. O ciclo de Calvin produz intermediários de três carbonos.",
+        "Em um modelo de balanço, uma folha incorpora dez unidades de carbono por fotossíntese e libera três unidades por respiração no mesmo intervalo. A incorporação líquida é sete unidades, desconsiderando outros fluxos. O cálculo distingue produção bruta e líquida e mostra por que plantas respiram mesmo quando recebem luz."
       ],
       "warnings": [
         "O ciclo de Calvin não depende diretamente de fótons, mas depende de produtos e regulação das reações luminosas."
       ],
       "check": [
-        "Plantas também realizam respiração celular."
+        "Plantas também realizam respiração celular.",
+        "Identifique a origem dos átomos de carbono incorporados: CO₂. O oxigênio liberado pela fotossíntese oxigênica deriva da água, e não da simples separação dos átomos do dióxido de carbono."
       ]
     },
     "Xilema e floema": {
       "theory": [
-        "Xilema transporta predominantemente água e minerais das raízes para partes aéreas, auxiliado pelo gradiente de potencial hídrico. Floema distribui compostos orgânicos entre fontes e drenos."
+        "Xilema transporta predominantemente água e minerais das raízes para partes aéreas, auxiliado pelo gradiente de potencial hídrico. Floema distribui compostos orgânicos entre fontes e drenos.",
+        "Xilema e floema são tecidos vasculares que integram transporte de substâncias nas plantas vasculares. O xilema conduz principalmente água e solutos minerais, em associação a gradientes de potencial hídrico e processos de transpiração. Muitos elementos condutores do xilema encontram-se mortos na maturidade funcional, com paredes especializadas. O floema transporta compostos orgânicos e outros solutos entre regiões fonte e dreno. Elementos crivados apresentam especializações que variam entre grupos; em angiospermas, células companheiras participam de seu funcionamento. O modelo de fluxo de pressão explica aspectos do transporte floemático mediante diferenças de pressão associadas à distribuição de solutos. Fontes e drenos variam conforme estação, desenvolvimento e demanda metabólica. O fluxo pelo floema não é obrigatoriamente descendente em toda a planta. A organização vascular também contribui para suporte e integração de órgãos. Os tecidos possuem composições e mecanismos distintos, mesmo quando localizados lado a lado."
       ],
       "worked": [
-        "Folha madura pode exportar sacarose pelo floema para raízes em crescimento ou frutos; fluxos em diferentes tubos podem ocorrer em sentidos distintos."
+        "Folha madura pode exportar sacarose pelo floema para raízes em crescimento ou frutos; fluxos em diferentes tubos podem ocorrer em sentidos distintos.",
+        "Uma folha madura pode atuar como fonte de açúcares, enquanto um fruto em crescimento funciona como dreno. O floema participa dessa transferência. Em outra etapa, um órgão de reserva pode mobilizar açúcares para brotos e tornar-se fonte. A direção depende da relação fonte–dreno, e não apenas da posição vertical."
       ],
       "warnings": [
         "Floema não transporta invariavelmente apenas para baixo."
       ],
       "check": [
-        "Elementos condutores maduros do xilema típico são frequentemente mortos."
+        "Elementos condutores maduros do xilema típico são frequentemente mortos.",
+        "Associe xilema ao transporte predominante de água e minerais e floema à distribuição de fotoassimilados. A expressão seiva elaborada não implica composição idêntica em toda espécie ou condição."
       ]
     },
     "Transpiração": {
       "theory": [
-        "Transpiração é perda de água na forma de vapor, principalmente por estômatos. Coesão entre moléculas de água e tensão no xilema contribuem para o transporte hídrico."
+        "Transpiração é perda de água na forma de vapor, principalmente por estômatos. Coesão entre moléculas de água e tensão no xilema contribuem para o transporte hídrico.",
+        "Transpiração vegetal corresponde à perda de água em forma de vapor, principalmente por superfícies foliares e, frequentemente, através de estômatos. A evaporação em regiões internas da folha e a difusão de vapor para a atmosfera contribuem para a demanda hídrica. Gradientes de potencial hídrico e a coesão da água permitem relacionar transpiração ao fluxo no xilema, segundo o modelo de coesão e tensão. A abertura estomática é regulada por sinais ambientais e fisiológicos, promovendo compromisso entre entrada de CO₂ e perda de água. Umidade, temperatura, vento e disponibilidade hídrica influenciam a transpiração. A cutícula também limita perdas, mas não é necessariamente impermeável. O processo pode contribuir para resfriamento e transporte de minerais, ao mesmo tempo que representa custo hídrico. Em condições de estresse, respostas variam conforme espécie e ambiente. Transpiração deve ser distinguida de gutação, que envolve saída de água líquida em estruturas apropriadas."
       ],
       "worked": [
-        "Em ar seco, o gradiente de vapor pode aumentar a perda de água; sinais de déficit hídrico podem induzir fechamento estomático e reduzir transpiração."
+        "Em ar seco, o gradiente de vapor pode aumentar a perda de água; sinais de déficit hídrico podem induzir fechamento estomático e reduzir transpiração.",
+        "Em um modelo experimental, duas plantas semelhantes perdem, respectivamente, 12 g e 5 g de água em um intervalo, após descontar evaporação direta do substrato. A primeira apresenta perda 7 g maior. Diferenças de abertura estomática, área foliar e condições ambientais devem ser investigadas antes de atribuir a causa."
       ],
       "warnings": [
         "Maior temperatura não assegura aumento de transpiração se estômatos fecharem."
       ],
       "check": [
-        "Fechamento estomático também pode limitar assimilação de CO₂."
+        "Fechamento estomático também pode limitar assimilação de CO₂.",
+        "Explique por que umidade atmosférica elevada pode reduzir a tendência de perda de vapor, mantidas outras condições. A transpiração depende do gradiente entre regiões internas úmidas e o ambiente externo."
       ]
     },
     "Reprodução das flores": {
       "theory": [
-        "Flores de angiospermas possuem estruturas reprodutivas relacionadas à produção e transferência de pólen e formação de gametófitos. Polinização precede o crescimento do tubo polínico e a dupla fecundação típica."
+        "Flores de angiospermas possuem estruturas reprodutivas relacionadas à produção e transferência de pólen e formação de gametófitos. Polinização precede o crescimento do tubo polínico e a dupla fecundação típica.",
+        "Flores são estruturas reprodutivas características das angiospermas e apresentam componentes cuja organização varia entre espécies. Estames contêm estruturas produtoras de pólen; carpelos incluem regiões associadas aos óvulos e à recepção do pólen. Polinização corresponde à transferência de pólen para uma superfície receptora apropriada, e não à fecundação propriamente dita. Após compatibilidade e germinação do pólen, o tubo polínico participa do transporte de células espermáticas até estruturas do óvulo. A dupla fecundação típica das angiospermas envolve formação do zigoto e de uma estrutura precursora do endosperma, com ploidias características em muitos grupos. O desenvolvimento posterior pode originar sementes e frutos. Flores podem apresentar sexos separados ou estruturas masculinas e femininas na mesma unidade, conforme a espécie. Vento, animais e outros agentes contribuem para polinização. Relações ecológicas e mecanismos de compatibilidade influenciam o sucesso reprodutivo."
       ],
       "worked": [
-        "Um gameta masculino funde-se à oosfera formando zigoto; outro contribui para formação do endosperma, geralmente triploide em angiospermas típicas."
+        "Um gameta masculino funde-se à oosfera formando zigoto; outro contribui para formação do endosperma, geralmente triploide em angiospermas típicas.",
+        "Uma abelha transfere pólen entre flores compatíveis. Esse evento é polinização. Se ocorrerem as etapas subsequentes de desenvolvimento do tubo polínico e união de gametas, haverá fecundação. Uma flor polinizada não necessariamente formará sementes, pois compatibilidade e condições de desenvolvimento também são relevantes."
       ],
       "warnings": [
         "Polinização não é sinônimo de fecundação."
       ],
       "check": [
-        "Pólen é o gametófito masculino ou estrutura que o contém, não simplesmente um espermatozoide."
+        "Pólen é o gametófito masculino ou estrutura que o contém, não simplesmente um espermatozoide.",
+        "Diferencie polinização, fecundação e desenvolvimento do fruto. São eventos relacionados, mas distintos; sua ordem e mecanismos precisam ser compreendidos para interpretar a reprodução das angiospermas."
       ]
     },
     "Sementes e frutos": {
       "theory": [
-        "Sementes desenvolvem-se de óvulos e contêm embrião, envoltórios e reservas ou acesso a tecidos nutritivos. Frutos de angiospermas desenvolvem-se geralmente do ovário, podendo incluir tecidos acessórios."
+        "Sementes desenvolvem-se de óvulos e contêm embrião, envoltórios e reservas ou acesso a tecidos nutritivos. Frutos de angiospermas desenvolvem-se geralmente do ovário, podendo incluir tecidos acessórios.",
+        "Sementes desenvolvem-se a partir de óvulos em plantas com sementes e incluem embrião, revestimentos e recursos ou estruturas associadas à nutrição inicial, com variações entre grupos. Dormência corresponde a condições que impedem germinação mesmo quando certos recursos parecem disponíveis, podendo depender de mecanismos internos e ambientais. Germinação envolve retomada de atividade metabólica, absorção de água e crescimento embrionário em condições apropriadas. Frutos das angiospermas desenvolvem-se geralmente a partir do ovário, podendo incluir tecidos acessórios de outras regiões florais. A função pode envolver proteção e dispersão de sementes. Frutos secos e carnosos apresentam diferentes estruturas e estratégias. Nem todo fruto contém sementes desenvolvidas, pois processos como partenocarpia podem ocorrer. A classificação botânica distingue conceitos de uso culinário. A dispersão pode ocorrer por água, vento, animais ou mecanismos próprios, modificando a distribuição de descendentes e suas interações ecológicas."
       ],
       "worked": [
-        "Na germinação, hidratação ativa processos metabólicos; condições de água, temperatura e oxigênio influenciam o sucesso, variando por espécie."
+        "Na germinação, hidratação ativa processos metabólicos; condições de água, temperatura e oxigênio influenciam o sucesso, variando por espécie.",
+        "Um fruto carnoso pode ser consumido por um animal que transporta ou elimina sementes em outro local. Já sementes ou frutos com estruturas aladas podem ser dispersos pelo vento. Os mecanismos diferem, mas ambos podem ampliar a distância entre descendentes e planta parental, dependendo de condições ecológicas."
       ],
       "warnings": [
         "Existem frutos sem sementes e frutos acessórios; não generalize a origem exclusivamente ovariana de toda parte carnosa."
       ],
       "check": [
-        "Dispersão de sementes pode ocorrer por vento, água ou animais."
+        "Dispersão de sementes pode ocorrer por vento, água ou animais.",
+        "Diferencie fruto de semente: a semente inclui o embrião e estruturas associadas; o fruto é uma estrutura desenvolvida de tecidos florais, geralmente relacionada ao ovário. Os dois podem participar da dispersão."
       ]
     }
   },
   "Zoologia": {
     "Características dos animais": {
       "theory": [
-        "Metazoários são organismos eucariontes multicelulares heterotróficos com desenvolvimento característico. Simetria, tecidos, cavidade corporal e estruturas embrionárias ajudam na comparação de grupos."
+        "Metazoários são organismos eucariontes multicelulares heterotróficos com desenvolvimento característico. Simetria, tecidos, cavidade corporal e estruturas embrionárias ajudam na comparação de grupos.",
+        "Animais constituem uma linhagem de eucariontes multicelulares heterotróficos com características de desenvolvimento próprias. Suas células não possuem parede rígida típica de plantas ou fungos e interagem por adesão, sinalização e matriz extracelular. A maioria apresenta tecidos especializados, mas esponjas possuem organização diferente de animais com tecidos verdadeiros típicos. A simetria corporal pode ser bilateral, radial ou pouco definida, dependendo do grupo e da fase de vida. Camadas germinativas, cavidades corporais e padrões de desenvolvimento fornecem informações comparativas. Sistemas de digestão, circulação, excreção e coordenação variam em organização e podem estar ausentes como estruturas especializadas em determinados grupos. A mobilidade não é universal em adultos, e muitos animais sésseis apresentam fases dispersivas. Classificações modernas buscam refletir relações evolutivas. A expressão invertebrados reúne muitos grupos sem coluna vertebral, não uma única linhagem natural exclusiva."
       ],
       "worked": [
-        "Cnidários apresentam organização radial ou birradial em muitas formas; numerosos bilatérios possuem simetria bilateral e diferenciação anteroposterior."
+        "Cnidários apresentam organização radial ou birradial em muitas formas; numerosos bilatérios possuem simetria bilateral e diferenciação anteroposterior.",
+        "Uma esponja adulta permanece fixada e filtra partículas da água, enquanto um artrópode pode deslocar-se e capturar alimento. As diferenças de mobilidade e organização não impedem que ambos sejam animais. A classificação depende da história evolutiva e de características celulares e de desenvolvimento."
       ],
       "warnings": [
         "Nem todos os animais possuem tecidos verdadeiros ou simetria bilateral."
       ],
       "check": [
-        "A ausência de locomoção adulta não exclui um organismo do reino Animalia."
+        "A ausência de locomoção adulta não exclui um organismo do reino Animalia.",
+        "Explique por que a ausência de locomoção em um adulto não exclui sua classificação como animal. Diversas linhagens possuem fases sésseis e mecanismos especializados de obtenção de alimento."
       ]
     },
     "Poríferos": {
       "theory": [
-        "Poríferos ou esponjas são animais predominantemente aquáticos com sistema de canais, poros e coanócitos envolvidos na circulação de água e captura de alimento. Possuem organização celular sem tecidos verdadeiros típicos dos eumetazoários."
+        "Poríferos ou esponjas são animais predominantemente aquáticos com sistema de canais, poros e coanócitos envolvidos na circulação de água e captura de alimento. Possuem organização celular sem tecidos verdadeiros típicos dos eumetazoários.",
+        "Poríferos, conhecidos como esponjas, são animais predominantemente aquáticos com organização corporal adaptada à circulação de água. Poros e canais permitem entrada e passagem de água, enquanto estruturas de saída completam o sistema aquífero. Coanócitos apresentam flagelos e colares associados à geração de fluxo e captura de partículas em muitas esponjas. Outras células participam da distribuição de nutrientes, produção de componentes estruturais e reprodução. Espículas minerais e fibras de espongina podem contribuir para sustentação, dependendo do grupo. Esponjas não apresentam órgãos e tecidos verdadeiros organizados da mesma maneira que a maioria dos demais animais. A digestão ocorre principalmente em nível celular. Reprodução sexuada e assexuada podem ocorrer, e formas larvais favorecem dispersão em determinados ciclos. O formato corporal varia e pode responder a condições ambientais. Poríferos participam de processos ecológicos aquáticos, incluindo filtração e interações com microrganismos."
       ],
       "worked": [
-        "Flagelos dos coanócitos contribuem para fluxo de água; partículas são capturadas e processadas por células."
+        "Flagelos dos coanócitos contribuem para fluxo de água; partículas são capturadas e processadas por células.",
+        "Em um esquema simplificado, a água entra pelos poros, percorre regiões internas associadas à captura de partículas e sai por aberturas maiores. A manutenção do fluxo permite obtenção de alimento e trocas com o ambiente. Não é necessário um sistema digestório tubular para realizar essas funções."
       ],
       "warnings": [
         "Esponjas não possuem sistema digestório com cavidade intestinal típica."
       ],
       "check": [
-        "Ósculo é abertura de saída de água em muitas esponjas."
+        "Ósculo é abertura de saída de água em muitas esponjas.",
+        "Associe coanócitos ao fluxo de água e captura de partículas. Diferencie sistema aquífero de sistema circulatório fechado: a água ambiental percorre canais, sem equivaler a sangue confinado em vasos."
       ]
     },
     "Cnidários": {
       "theory": [
-        "Cnidários possuem cnidócitos, células especializadas que contêm estruturas como nematocistos. Muitos apresentam formas pólipo e medusa e cavidade gastrovascular."
+        "Cnidários possuem cnidócitos, células especializadas que contêm estruturas como nematocistos. Muitos apresentam formas pólipo e medusa e cavidade gastrovascular.",
+        "Cnidários incluem grupos como hidrozoários, águas-vivas, anêmonas e corais. Apresentam cnidócitos, células especializadas que contêm estruturas capazes de participar de captura de presas e defesa. Muitos apresentam organização radial e cavidade gastrovascular, na qual ocorre parte da digestão e distribuição de nutrientes. A organização corporal frequentemente é descrita pelas formas pólipo e medusa, mas a presença e predominância dessas fases variam entre linhagens. A rede nervosa contribui para coordenação sem corresponder a um sistema nervoso centralizado como o de vertebrados. Corais podem construir estruturas que fornecem habitat a numerosas espécies, e muitos mantêm associações com organismos fotossintetizantes. Alterações ambientais podem afetar essas relações. Cnidários não são plantas, mesmo quando possuem forma fixa ou ramificada. A reprodução pode envolver etapas sexuadas e assexuadas, dependendo do ciclo. A identificação utiliza características celulares e desenvolvimento, além de morfologia."
       ],
       "worked": [
-        "Anêmonas são pólipos; águas-vivas apresentam forma medusa em muitos grupos. Cnidócitos participam da captura de presas e defesa."
+        "Anêmonas são pólipos; águas-vivas apresentam forma medusa em muitos grupos. Cnidócitos participam da captura de presas e defesa.",
+        "Uma anêmona apresenta forma de pólipo e utiliza tentáculos com cnidócitos para interagir com presas. Uma água-viva apresenta organização medusoide em sua fase típica. Ambas compartilham características de Cnidaria, mas isso não significa que todos os membros do filo alternem obrigatoriamente entre as duas formas."
       ],
       "warnings": [
         "Nem toda espécie apresenta ambas as formas no ciclo de vida."
       ],
       "check": [
-        "Corais pertencem a Cnidaria."
+        "Corais pertencem a Cnidaria.",
+        "Diferencie cnidócito de tentáculo: o primeiro é uma célula especializada, enquanto o segundo é uma estrutura corporal que pode reunir numerosas células com diferentes funções."
       ]
     },
     "Platelmintos": {
       "theory": [
-        "Platelmintos são bilatérios de corpo geralmente achatado, sem celoma verdadeiro na descrição escolar. Incluem formas de vida livre e parasitas; sistemas digestórios variam ou podem estar ausentes."
+        "Platelmintos são bilatérios de corpo geralmente achatado, sem celoma verdadeiro na descrição escolar. Incluem formas de vida livre e parasitas; sistemas digestórios variam ou podem estar ausentes.",
+        "Platelmintos são animais de simetria bilateral geralmente caracterizados por corpo achatado dorsoventralmente. A organização facilita trocas por difusão em muitas espécies, que não apresentam sistemas respiratório e circulatório especializados típicos de animais maiores. Há formas de vida livre e linhagens parasitas, com grande diversidade de ciclos. Sistemas digestórios podem apresentar cavidade ramificada com uma abertura em determinados grupos, enquanto cestódeos não possuem tubo digestório e obtêm nutrientes pela superfície corporal. Protonefrídios com células-flama participam de regulação e excreção em muitos platelmintos. Estruturas sensoriais e nervosas variam conforme modo de vida. Espécies parasitas podem possuir adaptações de fixação, proteção e reprodução. A transmissão de doenças depende do ciclo do agente e não pode ser generalizada para todo o filo. Planárias de vida livre constituem modelos de regeneração, mas capacidade regenerativa varia entre espécies. O corpo achatado não identifica sozinho parentesco."
       ],
       "worked": [
-        "Planárias possuem cavidade digestiva ramificada com abertura única; tênias absorvem nutrientes através do tegumento e não possuem tubo digestório."
+        "Planárias possuem cavidade digestiva ramificada com abertura única; tênias absorvem nutrientes através do tegumento e não possuem tubo digestório.",
+        "Compare uma planária de vida livre com uma tênia adulta. A planária captura alimento e utiliza estruturas digestórias; a tênia absorve nutrientes através da superfície e apresenta organização associada ao parasitismo. As diferenças funcionais coexistem com características compartilhadas de Platyhelminthes."
       ],
       "warnings": [
         "Nem todo platelminto é parasita."
       ],
       "check": [
-        "Taenia pertence ao grupo dos cestódeos."
+        "Taenia pertence ao grupo dos cestódeos.",
+        "Explique por que nem todo platelminto é parasita. A classificação é evolutiva e inclui espécies com diferentes estratégias nutricionais, habitats e estruturas corporais."
       ]
     },
     "Nematelmintos": {
       "theory": [
-        "Nematódeos possuem corpo cilíndrico não segmentado, cutícula e cavidade corporal pseudocelomática. A maioria apresenta tubo digestório completo e músculos longitudinais."
+        "Nematódeos possuem corpo cilíndrico não segmentado, cutícula e cavidade corporal pseudocelomática. A maioria apresenta tubo digestório completo e músculos longitudinais.",
+        "Nematódeos, tradicionalmente chamados nematelmintos em materiais escolares, apresentam corpo geralmente cilíndrico, não segmentado e revestido por cutícula. A cutícula é substituída durante o crescimento por processos de muda. A cavidade corporal típica contribui para distribuição de substâncias e funcionamento mecânico, e a musculatura longitudinal participa da locomoção. O tubo digestório completo apresenta boca e abertura posterior na maioria dos grupos. Nematódeos possuem ampla diversidade ecológica, incluindo formas de vida livre no solo e na água, além de parasitas de plantas e animais. Muitos participam de cadeias alimentares e processos de decomposição. Ciclos parasitários variam e exigem identificação específica para compreensão de transmissão e prevenção. A forma cilíndrica não implica presença de anéis segmentares. Nematódeos e anelídeos pertencem a linhagens diferentes, apesar da aparência alongada. O estudo comparativo deve considerar cutícula, organização muscular, desenvolvimento e anatomia interna."
       ],
       "worked": [
-        "Ascaris é nematódeo parasita; Caenorhabditis elegans é nematódeo de vida livre usado como modelo biológico."
+        "Ascaris é nematódeo parasita; Caenorhabditis elegans é nematódeo de vida livre usado como modelo biológico.",
+        "Compare um nematódeo de vida livre do solo e um anelídeo como uma minhoca. Ambos podem apresentar corpo alongado, mas a minhoca possui segmentação característica, enquanto o nematódeo apresenta corpo não segmentado e cutícula submetida a mudas. Semelhança superficial não estabelece identidade taxonômica."
       ],
       "warnings": [
         "Forma vermiforme não implica parentesco próximo entre nematódeos, anelídeos e platelmintos."
       ],
       "check": [
-        "Nematódeos realizam mudas da cutícula durante desenvolvimento."
+        "Nematódeos realizam mudas da cutícula durante desenvolvimento.",
+        "Identifique a muda como substituição da cutícula durante crescimento. Diferencie esse processo da divisão do organismo em segmentos corporais, que caracteriza outros padrões de organização."
       ]
     },
     "Anelídeos": {
       "theory": [
-        "Anelídeos apresentam segmentação corporal característica e celoma em muitos grupos. A organização de sistemas circulatório, locomotor e excretor varia entre linhagens."
+        "Anelídeos apresentam segmentação corporal característica e celoma em muitos grupos. A organização de sistemas circulatório, locomotor e excretor varia entre linhagens.",
+        "Anelídeos apresentam organização corporal tipicamente segmentada, com repetição de unidades ao longo do eixo do corpo. O celoma e a musculatura podem funcionar conjuntamente como sistema hidrostático em muitas espécies. Sistemas digestório, nervoso e excretor apresentam especializações que variam entre grupos. A circulação é fechada em muitos anelídeos, embora existam variações. Cerdas e outras estruturas podem participar da locomoção ou fixação. Minhocas, sanguessugas e numerosos anelídeos marinhos exemplificam diversidade de formas e modos de vida. Algumas espécies atuam na transformação de matéria orgânica e estruturação do solo, enquanto outras são predadoras, filtradoras ou parasitas. A segmentação contribui para coordenação mecânica, mas não exige que todos os segmentos sejam idênticos. O desenvolvimento e a organização dos apêndices variam conforme a linhagem. A classificação moderna utiliza relações filogenéticas, que podem modificar subdivisões tradicionais. Corpo vermiforme sozinho não define Annelida."
       ],
       "worked": [
-        "Minhocas movimentam-se pela ação coordenada de musculatura circular e longitudinal sobre compartimentos hidrostáticos, auxiliadas por cerdas."
+        "Minhocas movimentam-se pela ação coordenada de musculatura circular e longitudinal sobre compartimentos hidrostáticos, auxiliadas por cerdas.",
+        "Uma minhoca coordena contrações de musculatura circular e longitudinal em associação ao conteúdo líquido de compartimentos corporais e à fixação por cerdas. A alternância de alongamento e encurtamento permite deslocamento. A organização segmentada contribui para controlar movimentos em diferentes regiões do corpo."
       ],
       "warnings": [
         "Nem todo anelídeo é terrestre; muitos são marinhos."
       ],
       "check": [
-        "Segmentação permite coordenação regional do movimento."
+        "Segmentação permite coordenação regional do movimento.",
+        "Diferencie segmentação de simples presença de marcas superficiais. Segmentação biológica envolve organização repetida de unidades corporais, não apenas linhas externas que parecem dividir o organismo."
       ]
     },
     "Moluscos": {
       "theory": [
-        "Moluscos apresentam plano corporal que inclui manto, massa visceral e pé muscular em formas típicas. Concha, rádula e sistema circulatório variam entre classes."
+        "Moluscos apresentam plano corporal que inclui manto, massa visceral e pé muscular em formas típicas. Concha, rádula e sistema circulatório variam entre classes.",
+        "Moluscos apresentam grande diversidade de formas, mas muitos compartilham organização baseada em massa visceral, manto e pé muscular modificado conforme a linhagem. O manto pode secretar concha, embora diversas espécies apresentem conchas reduzidas, internas ou ausentes. A rádula participa da alimentação em muitos grupos, mas não ocorre nos bivalves típicos. Gastrópodes incluem formas aquáticas e terrestres; bivalves frequentemente apresentam duas valvas e estratégias filtradoras; cefalópodes possuem especializações locomotoras, sensoriais e de captura de alimento. Sistemas circulatórios variam, sendo abertos na maioria dos grupos e fechados nos cefalópodes. Respiração pode envolver brânquias ou outras estruturas conforme habitat. A diversidade funcional resulta de modificações de estruturas compartilhadas e histórias evolutivas distintas. Não se deve utilizar presença de concha como condição obrigatória de identificação. Moluscos exercem papéis ecológicos variados como consumidores, filtradores e predadores."
       ],
       "worked": [
-        "Bivalves filtram partículas e não possuem rádula; cefalópodes possuem pé modificado e circulação fechada, diferindo de muitos outros moluscos."
+        "Bivalves filtram partículas e não possuem rádula; cefalópodes possuem pé modificado e circulação fechada, diferindo de muitos outros moluscos.",
+        "Compare uma ostra e um polvo. A ostra possui concha bivalve e pode obter partículas por filtração; o polvo apresenta braços associados a modificações do pé e organização sensorial complexa. Ambos são moluscos, apesar da ausência de concha externa evidente no polvo. A comparação destaca modificações de um plano corporal compartilhado."
       ],
       "warnings": [
         "Concha externa não é obrigatória em todos os moluscos."
       ],
       "check": [
-        "Polvos pertencem aos cefalópodes."
+        "Polvos pertencem aos cefalópodes.",
+        "Identifique manto como estrutura associada à secreção da concha quando presente. Diferencie concha de exoesqueleto articulado típico dos artrópodes, pois correspondem a organizações evolutivas diferentes."
       ]
     },
     "Artrópodes": {
       "theory": [
-        "Artrópodes apresentam exoesqueleto, apêndices articulados e segmentação com especialização regional. O crescimento envolve muda; estruturas respiratórias variam."
+        "Artrópodes apresentam exoesqueleto, apêndices articulados e segmentação com especialização regional. O crescimento envolve muda; estruturas respiratórias variam.",
+        "Artrópodes apresentam exoesqueleto com quitina, corpo segmentado e apêndices articulados, com especializações em diferentes linhagens. O exoesqueleto oferece proteção e pontos de inserção muscular, mas seu caráter rígido exige substituição por ecdise durante crescimento. A organização dos segmentos em regiões funcionais varia, e apêndices podem participar de locomoção, alimentação, percepção e reprodução. Insetos, aracnídeos, crustáceos e miriápodes constituem exemplos de grupos diversos. Sistemas respiratórios incluem traqueias, brânquias e outras estruturas conforme linhagem e ambiente. A circulação é geralmente aberta. Muitos insetos apresentam metamorfose, mas seus padrões de desenvolvimento não são idênticos em todos os artrópodes. A diversidade ecológica inclui polinizadores, decompositores, predadores e espécies associadas a outros organismos. Classificação deve considerar caracteres estruturais e filogenia. O número de pernas de uma fase específica pode auxiliar identificação escolar, sem ser critério universal independente do desenvolvimento."
       ],
       "worked": [
-        "Insetos possuem três pares de pernas e geralmente sistema traqueal; aracnídeos apresentam quatro pares de pernas na fase adulta típica."
+        "Insetos possuem três pares de pernas e geralmente sistema traqueal; aracnídeos apresentam quatro pares de pernas na fase adulta típica.",
+        "Compare um inseto adulto típico, com três pares de pernas, e um aracnídeo adulto típico, com quatro pares. Ambos apresentam apêndices articulados e exoesqueleto, mas a organização das regiões corporais difere. As contagens auxiliam a distinção dos grupos, sem abranger toda a diversidade de formas imaturas ou modificadas."
       ],
       "warnings": [
         "Nem todo artrópode é inseto."
       ],
       "check": [
-        "Crustáceos e aracnídeos também pertencem a Arthropoda."
+        "Crustáceos e aracnídeos também pertencem a Arthropoda.",
+        "Explique por que artrópodes realizam ecdise. O crescimento exige renovação do revestimento externo rígido; a muda não equivale necessariamente à metamorfose completa."
       ]
     },
     "Equinodermos": {
       "theory": [
-        "Equinodermos são animais marinhos deuterostômios com endoesqueleto calcário e sistema ambulacrário. Adultos frequentemente exibem simetria pentarradial, enquanto larvas são bilateralmente simétricas."
+        "Equinodermos são animais marinhos deuterostômios com endoesqueleto calcário e sistema ambulacrário. Adultos frequentemente exibem simetria pentarradial, enquanto larvas são bilateralmente simétricas.",
+        "Equinodermos são animais exclusivamente marinhos que incluem estrelas-do-mar, ouriços, pepinos-do-mar e outros grupos. Adultos de muitos representantes apresentam organização radial pentâmera, enquanto larvas frequentemente exibem simetria bilateral. Essa diferença ajuda a compreender desenvolvimento e relações evolutivas. O endoesqueleto contém elementos calcários organizados nos tecidos. O sistema ambulacrário utiliza estruturas hidráulicas associadas a pés ambulacrais, que podem participar de locomoção, alimentação, fixação e trocas, conforme o grupo. A organização do sistema nervoso e de outras funções difere daquela de vertebrados. Regeneração pode ocorrer em determinadas espécies, mas a capacidade de originar novos indivíduos a partir de fragmentos depende da linhagem e das estruturas preservadas. Equinodermos pertencem aos deuterostômios juntamente com cordados em classificações usuais, embora suas formas adultas sejam muito diferentes. O estudo deve considerar larvas, desenvolvimento e anatomia, não apenas simetria aparente."
       ],
       "worked": [
-        "Estrelas-do-mar utilizam pés ambulacrais na locomoção e outras funções, por mecanismos hidráulicos do sistema vascular aquífero."
+        "Estrelas-do-mar utilizam pés ambulacrais na locomoção e outras funções, por mecanismos hidráulicos do sistema vascular aquífero.",
+        "Uma estrela-do-mar utiliza pés ambulacrais para interagir com o substrato e participar de seu deslocamento. Um ouriço apresenta organização corporal e estruturas locomotoras modificadas em comparação com a estrela. Ambos compartilham sistema ambulacrário e componentes calcários, demonstrando variação dentro do filo."
       ],
       "warnings": [
         "Simetria radial adulta não implica que equinodermos sejam próximos dos cnidários."
       ],
       "check": [
-        "Ouriços-do-mar e pepinos-do-mar pertencem a Echinodermata."
+        "Ouriços-do-mar e pepinos-do-mar pertencem a Echinodermata.",
+        "Explique por que a simetria bilateral de larvas é relevante para interpretar parentesco. Características do desenvolvimento podem fornecer evidências que não são evidentes pela observação exclusiva do adulto."
       ]
     },
     "Cordados e vertebrados": {
       "theory": [
-        "Cordados apresentam, em algum estágio, notocorda, tubo nervoso dorsal oco, fendas ou bolsas faríngeas, cauda pós-anal e endóstilo ou estrutura homóloga. Vertebrados constituem linhagem dentro de Chordata."
+        "Cordados apresentam, em algum estágio, notocorda, tubo nervoso dorsal oco, fendas ou bolsas faríngeas, cauda pós-anal e endóstilo ou estrutura homóloga. Vertebrados constituem linhagem dentro de Chordata.",
+        "Cordados apresentam características em alguma fase do desenvolvimento, incluindo notocorda, tubo nervoso dorsal, fendas ou bolsas faringianas e cauda pós-anal, entre outras estruturas associadas ao grupo. Vertebrados constituem uma linhagem de cordados com especializações cranianas, esqueléticas e nervosas; sua organização apresenta ampla diversidade. Nem todos os cordados são vertebrados, pois tunicados e cefalocordados também integram o filo. A notocorda contribui para organização e sustentação durante desenvolvimento, e sua relação com estruturas vertebrais varia entre grupos. Peixes, anfíbios, répteis, aves e mamíferos representam agrupamentos tradicionais; classificações filogenéticas reconhecem que aves pertencem à linhagem dos répteis. Modificações de respiração, circulação, reprodução e locomoção relacionam-se à história evolutiva de cada grupo. Adaptação ao meio aquático ou terrestre não determina sozinha parentesco. Características embrionárias podem persistir ou ser modificadas na fase adulta. A classificação deve reconhecer ancestralidade compartilhada e diversidade de linhagens atuais."
       ],
       "worked": [
-        "Tunicados larvais apresentam notocorda; vertebrados possuem crânio e estruturas vertebrais em graus variados, associadas ao desenvolvimento axial."
+        "Tunicados larvais apresentam notocorda; vertebrados possuem crânio e estruturas vertebrais em graus variados, associadas ao desenvolvimento axial.",
+        "Compare um cefalocordado e um mamífero. Ambos apresentam características de cordados em seu desenvolvimento, mas o cefalocordado não possui a organização vertebrada típica. No mamífero, estruturas embrionárias como a notocorda contribuem para desenvolvimento, ainda que não permaneçam integralmente na forma original no adulto."
       ],
       "warnings": [
         "Nem todo cordado é vertebrado."
       ],
       "check": [
-        "Anfioxos são cordados não vertebrados."
+        "Anfioxos são cordados não vertebrados.",
+        "Diferencie cordado de vertebrado: todo vertebrado pertence a Chordata, mas nem todo cordado pertence a Vertebrata. A inclusão depende de caracteres evolutivos, não simplesmente do tamanho ou da complexidade."
       ]
     }
   },
