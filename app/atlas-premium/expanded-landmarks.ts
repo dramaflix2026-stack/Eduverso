@@ -2373,9 +2373,31 @@ export const sceneOverrides:Record<number,Partial<ExpandedScene>&{blocked?:boole
   },
   "118": {
     "label": "Hipotálamo e terceiro ventrículo",
-    "description": "Imagem retida: A forma lobulada isolada e a cavidade envolvente não permitem reconhecer as relações diencefálicas.",
-    "blocked": true,
-    "mapped": false
+    "description": "Esquema vetorial didático original, sem escala. Corte sagital medial esquemático, anterior à esquerda. O terceiro ventrículo está representado pela cavidade azul no diencéfalo, entre regiões talâmicas e hipotalâmicas.",
+    "blocked": false,
+    "mapped": true,
+    "file": "01-hipotalamo-02-schematic.svg",
+    "ready": true,
+    "points": [
+      {
+        "name": "Terceiro ventrículo",
+        "x": 50,
+        "y": 36,
+        "description": "Cavidade mediana do diencéfalo que contém líquido cerebrospinal."
+      },
+      {
+        "name": "Hipotálamo",
+        "x": 43,
+        "y": 53,
+        "description": "Região inferior ao tálamo que participa da homeostase e do controle endócrino."
+      },
+      {
+        "name": "Infundíbulo",
+        "x": 46,
+        "y": 65,
+        "description": "Haste que conecta o hipotálamo à hipófise."
+      }
+    ]
   },
   "119": {
     "label": "Eixo hipotálamo-hipófise esquemático",
@@ -2484,16 +2506,60 @@ export const sceneOverrides:Record<number,Partial<ExpandedScene>&{blocked?:boole
     "ready": true
   },
   "123": {
-    "label": "Infundíbulo e vasos porta",
-    "description": "Imagem retida: A haste e os plexos capilares não são individualizáveis na rede vascular ilustrada.",
-    "blocked": true,
-    "mapped": false
+    "label": "Infundíbulo e sistema porta hipofisário",
+    "description": "Esquema vetorial didático original, sem escala. Esquema do eixo hipotálamo-hipófise. Os vasos em vermelho representam plexos capilares e vasos porta que chegam à adeno-hipófise; a via axonal posterior está separada.",
+    "blocked": false,
+    "mapped": true,
+    "file": "02-hipofise-03-schematic.svg",
+    "ready": true,
+    "points": [
+      {
+        "name": "Plexo capilar primário",
+        "x": 45,
+        "y": 27,
+        "description": "Recebe hormônios reguladores hipotalâmicos na eminência mediana."
+      },
+      {
+        "name": "Vasos porta hipofisários",
+        "x": 43,
+        "y": 49,
+        "description": "Conduzem sangue do plexo primário ao secundário na adeno-hipófise."
+      },
+      {
+        "name": "Plexo capilar secundário",
+        "x": 35,
+        "y": 79,
+        "description": "Distribui os hormônios reguladores às células da adeno-hipófise."
+      }
+    ]
   },
   "124": {
-    "label": "Quiasma óptico e seios cavernosos",
-    "description": "Imagem retida: As cavidades laterais e a configuração das vias ópticas não reproduzem relações anatômicas confiáveis.",
-    "blocked": true,
-    "mapped": false
+    "label": "Hipófise e relações selares",
+    "description": "Esquema vetorial didático original, sem escala. Corte coronal esquemático da região selar, com quiasma superior e seios cavernosos laterais. As carótidas internas estão representadas em vermelho no interior dos seios.",
+    "blocked": false,
+    "mapped": true,
+    "file": "02-hipofise-04-schematic.svg",
+    "ready": true,
+    "points": [
+      {
+        "name": "Quiasma óptico",
+        "x": 50,
+        "y": 30,
+        "description": "Estrutura situada superiormente à hipófise, onde ocorre cruzamento parcial de fibras ópticas."
+      },
+      {
+        "name": "Hipófise",
+        "x": 50,
+        "y": 60,
+        "description": "Glândula localizada na sela túrcica."
+      },
+      {
+        "name": "Seio cavernoso",
+        "x": 75,
+        "y": 68,
+        "description": "Seio venoso lateral à sela, relacionado à carótida interna e a nervos cranianos."
+      }
+    ]
   },
   "125": {
     "label": "Tireoide isolada",
@@ -2621,22 +2687,88 @@ export const sceneOverrides:Record<number,Partial<ExpandedScene>&{blocked?:boole
     ]
   },
   "130": {
-    "label": "Paratireoide superior",
-    "description": "Imagem retida: A estrutura amarela ocupa a região central anterior do istmo, sem demonstrar a localização posterior típica.",
-    "blocked": true,
-    "mapped": false
+    "label": "Paratireoides superiores",
+    "description": "Esquema vetorial didático original, sem escala. Vista posterior esquemática da tireoide, com quatro paratireoides em posição usual; a localização individual varia.",
+    "blocked": false,
+    "mapped": true,
+    "file": "04-paratireoides-02-schematic.svg",
+    "ready": true,
+    "points": [
+      {
+        "name": "Paratireoide superior esquerda da figura",
+        "x": 31,
+        "y": 30,
+        "description": "Usualmente localizada na face posterior do lobo tireoidiano, na região superior ou média."
+      },
+      {
+        "name": "Paratireoide superior direita da figura",
+        "x": 69,
+        "y": 30,
+        "description": "Integra o conjunto de glândulas que secretam PTH."
+      },
+      {
+        "name": "Lobo tireoidiano",
+        "x": 24,
+        "y": 47,
+        "description": "Referência anatômica para a localização posterior das paratireoides."
+      }
+    ]
   },
   "131": {
-    "label": "Paratireoide inferior",
-    "description": "Imagem retida: A estrutura lobulada não oferece referência confiável de posição ou tamanho em relação à tireoide.",
-    "blocked": true,
-    "mapped": false
+    "label": "Paratireoides inferiores",
+    "description": "Esquema vetorial didático original, sem escala. Vista posterior esquemática. As glândulas inferiores estão próximas aos polos inferiores na posição ilustrada; sua localização é variável.",
+    "blocked": false,
+    "mapped": true,
+    "file": "04-paratireoides-03-schematic.svg",
+    "ready": true,
+    "points": [
+      {
+        "name": "Paratireoide inferior esquerda da figura",
+        "x": 31,
+        "y": 64,
+        "description": "Frequentemente encontrada próxima ao polo inferior da tireoide; pode ter localização ectópica."
+      },
+      {
+        "name": "Paratireoide inferior direita da figura",
+        "x": 69,
+        "y": 64,
+        "description": "Secreta PTH, que participa da regulação do cálcio."
+      },
+      {
+        "name": "Polo inferior tireoidiano",
+        "x": 76,
+        "y": 69,
+        "description": "Referência para a posição usual, não invariável, da paratireoide inferior."
+      }
+    ]
   },
   "132": {
     "label": "Parênquima paratireoidiano",
-    "description": "Imagem retida: O corte macroscópico não demonstra células principais, oxífilas ou organização histológica identificável.",
-    "blocked": true,
-    "mapped": false
+    "description": "Esquema vetorial didático original, sem escala. Esquema microscópico conceitual de células principais, grupo de células oxífilas em laranja e capilares. Cores são convenções didáticas, não coloração histológica real.",
+    "blocked": false,
+    "mapped": true,
+    "file": "04-paratireoides-04-schematic.svg",
+    "ready": true,
+    "points": [
+      {
+        "name": "Células principais",
+        "x": 22,
+        "y": 27,
+        "description": "São as principais produtoras de hormônio paratireoidiano."
+      },
+      {
+        "name": "Células oxífilas",
+        "x": 55.3,
+        "y": 47,
+        "description": "População celular com citoplasma rico em mitocôndrias, aqui destacada por cor."
+      },
+      {
+        "name": "Capilar",
+        "x": 75,
+        "y": 46,
+        "description": "Permite a comunicação das células endócrinas com a circulação."
+      }
+    ]
   },
   "133": {
     "label": "Suprarrenais sobre os rins",
@@ -2765,9 +2897,31 @@ export const sceneOverrides:Record<number,Partial<ExpandedScene>&{blocked?:boole
   },
   "138": {
     "label": "Ilhota pancreática e capilares",
-    "description": "Imagem retida: A massa lobulada com grandes vasos não demonstra a rede capilar intra-ilhota nem a organização microscópica.",
-    "blocked": true,
-    "mapped": false
+    "description": "Esquema vetorial didático original, sem escala. Esquema ampliado da ilhota endócrina rodeada por ácinos exócrinos, com rede capilar no interior da ilhota.",
+    "blocked": false,
+    "mapped": true,
+    "file": "06-pancreas-02-schematic.svg",
+    "ready": true,
+    "points": [
+      {
+        "name": "Ilhota pancreática",
+        "x": 52,
+        "y": 53,
+        "description": "Agrupamento de células endócrinas que liberam hormônios na circulação."
+      },
+      {
+        "name": "Capilar intra-ilhota",
+        "x": 56,
+        "y": 42,
+        "description": "Permite o transporte dos hormônios produzidos na ilhota."
+      },
+      {
+        "name": "Ácinos exócrinos",
+        "x": 85,
+        "y": 50,
+        "description": "Produzem secreções digestivas, diferentemente das ilhotas endócrinas."
+      }
+    ]
   },
   "139": {
     "label": "Pâncreas endócrino e exócrino — esquema",
@@ -2798,9 +2952,31 @@ export const sceneOverrides:Record<number,Partial<ExpandedScene>&{blocked?:boole
   },
   "140": {
     "label": "Populações celulares das ilhotas",
-    "description": "Imagem retida: As massas coloridas macroscópicas não permitem distinguir tipos celulares; cores sem legenda não identificam células alfa ou beta.",
-    "blocked": true,
-    "mapped": false
+    "description": "Esquema vetorial didático original, sem escala. Modelo conceitual de células endócrinas intercaladas, sem reproduzir proporções reais. Roxo: beta; laranja: alfa; verde: delta. A distribuição humana é heterogênea.",
+    "blocked": false,
+    "mapped": true,
+    "file": "06-pancreas-04-schematic.svg",
+    "ready": true,
+    "points": [
+      {
+        "name": "Célula beta",
+        "x": 37.233970625422025,
+        "y": 55.27006565866384,
+        "description": "Produz insulina, importante na regulação da glicemia."
+      },
+      {
+        "name": "Célula alfa",
+        "x": 63.918354643022205,
+        "y": 61.729173955488974,
+        "description": "Produz glucagon, que favorece a elevação da glicemia."
+      },
+      {
+        "name": "Célula delta",
+        "x": 32.55371789673839,
+        "y": 62.14050850070814,
+        "description": "Produz somatostatina, que modula secreções das células vizinhas."
+      }
+    ]
   },
   "141": {
     "label": "Contexto encefálico da região pineal",
@@ -2830,22 +3006,88 @@ export const sceneOverrides:Record<number,Partial<ExpandedScene>&{blocked?:boole
     "ready": true
   },
   "142": {
-    "label": "Pineal e terceiro ventrículo",
-    "description": "Imagem retida: A massa central não apresenta relação reconhecível com o teto posterior do terceiro ventrículo.",
-    "blocked": true,
-    "mapped": false
+    "label": "Pineal e teto posterior do terceiro ventrículo",
+    "description": "Esquema vetorial didático original, sem escala. Corte sagital medial esquemático com anterior à esquerda. A pineal está junto à parede posterior do terceiro ventrículo, acima dos colículos.",
+    "blocked": false,
+    "mapped": true,
+    "file": "07-pineal-02-schematic.svg",
+    "ready": true,
+    "points": [
+      {
+        "name": "Glândula pineal",
+        "x": 74,
+        "y": 41,
+        "description": "Estrutura do epitálamo que secreta melatonina."
+      },
+      {
+        "name": "Terceiro ventrículo",
+        "x": 53,
+        "y": 38,
+        "description": "Cavidade do diencéfalo; seu recesso pineal estende-se na região da haste."
+      },
+      {
+        "name": "Recesso pineal",
+        "x": 63,
+        "y": 41,
+        "description": "Projeção da cavidade ventricular na região de implantação da pineal."
+      }
+    ]
   },
   "143": {
-    "label": "Tecido pineal",
-    "description": "Imagem retida: O corte lobulado não demonstra pinealócitos, glia ou outros elementos histológicos reconhecíveis.",
-    "blocked": true,
-    "mapped": false
+    "label": "Parênquima pineal",
+    "description": "Esquema vetorial didático original, sem escala. Esquema histológico conceitual com pinealócitos, células de suporte glial em lilás e concreção calcificada. A escala e as cores são ilustrativas.",
+    "blocked": false,
+    "mapped": true,
+    "file": "07-pineal-03-schematic.svg",
+    "ready": true,
+    "points": [
+      {
+        "name": "Pinealócitos",
+        "x": 38,
+        "y": 47,
+        "description": "Células secretoras predominantes da pineal, relacionadas à produção de melatonina."
+      },
+      {
+        "name": "Célula glial de suporte",
+        "x": 15.3,
+        "y": 67,
+        "description": "Componente de suporte do parênquima pineal; representação conceitual."
+      },
+      {
+        "name": "Corpora arenacea",
+        "x": 69,
+        "y": 65,
+        "description": "Concreções mineralizadas que podem ocorrer na glândula pineal."
+      }
+    ]
   },
   "144": {
-    "label": "Pineal e colículos superiores",
-    "description": "Imagem retida: A forma das estruturas encefálicas e a posição da massa central não permitem localizar a pineal com segurança.",
-    "blocked": true,
-    "mapped": false
+    "label": "Pineal, epitálamo e colículo superior",
+    "description": "Esquema vetorial didático original, sem escala. Vista sagital esquemática enfatizando relações da pineal com o diencéfalo posterior e o teto mesencefálico. Anterior à esquerda.",
+    "blocked": false,
+    "mapped": true,
+    "file": "07-pineal-04-schematic.svg",
+    "ready": true,
+    "points": [
+      {
+        "name": "Epitálamo",
+        "x": 62,
+        "y": 34,
+        "description": "Região dorsal posterior do diencéfalo da qual a pineal faz parte."
+      },
+      {
+        "name": "Pineal",
+        "x": 74,
+        "y": 41,
+        "description": "Projeta-se posteriormente junto ao terceiro ventrículo."
+      },
+      {
+        "name": "Colículo superior",
+        "x": 70,
+        "y": 54,
+        "description": "Estrutura do teto mesencefálico inferior à região pineal, relacionada a reflexos visuais."
+      }
+    ]
   },
   "145": {
     "label": "Ovários e útero",
@@ -2874,15 +3116,59 @@ export const sceneOverrides:Record<number,Partial<ExpandedScene>&{blocked?:boole
   },
   "146": {
     "label": "Testículos e vias espermáticas",
-    "description": "Imagem retida: Os trajetos tubulares superiores parecem confluir em uma estrutura comum sem correspondência anatômica normal.",
-    "blocked": true,
-    "mapped": false
+    "description": "Esquema vetorial didático original, sem escala. Vista bilateral esquemática das gônadas no escroto, com epidídimos e ductos deferentes separados. Não representa o trajeto pélvico completo.",
+    "blocked": false,
+    "mapped": true,
+    "file": "08-gonadas-02-schematic.svg",
+    "ready": true,
+    "points": [
+      {
+        "name": "Testículo",
+        "x": 30,
+        "y": 66,
+        "description": "Produz espermatozoides e hormônios, incluindo testosterona."
+      },
+      {
+        "name": "Epidídimo",
+        "x": 14,
+        "y": 64,
+        "description": "Ducto associado à maturação e armazenamento de espermatozoides."
+      },
+      {
+        "name": "Ducto deferente",
+        "x": 79,
+        "y": 29,
+        "description": "Conduz espermatozoides do epidídimo em direção à pelve."
+      }
+    ]
   },
   "147": {
-    "label": "Folículo ovariano em corte",
-    "description": "Imagem retida: O oócito aparece livre em uma cavidade ampla, sem relações confiáveis com zona pelúcida, corona radiata e cúmulo.",
-    "blocked": true,
-    "mapped": false
+    "label": "Folículo ovariano antral",
+    "description": "Esquema vetorial didático original, sem escala. Corte esquemático de folículo antral. O oócito está ligado à parede folicular pelo cúmulo oóforo, com zona pelúcida e corona radiata; o antro ocupa a cavidade azul.",
+    "blocked": false,
+    "mapped": true,
+    "file": "08-gonadas-03-schematic.svg",
+    "ready": true,
+    "points": [
+      {
+        "name": "Oócito",
+        "x": 36,
+        "y": 50,
+        "description": "Célula germinativa feminina em desenvolvimento."
+      },
+      {
+        "name": "Cúmulo oóforo",
+        "x": 26,
+        "y": 55,
+        "description": "Conjunto de células da granulosa que mantém o complexo do oócito ligado à parede folicular."
+      },
+      {
+        "name": "Antro folicular",
+        "x": 66,
+        "y": 50,
+        "description": "Cavidade preenchida por líquido folicular."
+      }
+    ]
   },
   "148": {
     "label": "Organização tubular testicular — esquema",
