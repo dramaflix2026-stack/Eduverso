@@ -9,11 +9,11 @@
   "instructions": "Enviar uma versão por ID no diretório de entrada. Não sobrescrever imagens publicadas nem desbloquear cenas retidas antes de revisão. O arquivo é uma fila de produção, não aprovação anatômica.",
   "summary": {
     "total": 276,
-    "mapped": 254,
-    "blocked": 22,
+    "mapped": 263,
+    "blocked": 13,
     "missing": 0,
     "pending": 0,
-    "markers": 765
+    "markers": 792
   },
   "by_system": {
     "cardiovascular": {
@@ -66,11 +66,11 @@
     },
     "reprodutor": {
       "total": 32,
-      "mapped": 23,
-      "blocked": 9,
+      "mapped": 32,
+      "blocked": 0,
       "missing": 0,
       "pending": 0,
-      "markers": 70
+      "markers": 97
     },
     "tegumentar": {
       "total": 32,
@@ -90,114 +90,6 @@
     }
   },
   "items": [
-    {
-      "id": 183,
-      "system": "reprodutor",
-      "topic": "Anatomia feminina",
-      "slug": "anatomia-feminina",
-      "status": "replacement_required",
-      "upload_name": "183.webp",
-      "destination": "public/atlas-premium/reprodutor/01-anatomia-feminina-03.webp",
-      "scene": "Relações de útero, bexiga e reto",
-      "reason": "Imagem retida: O útero é representado como alça tubular com abertura central, sem cavidade e colo coerentes.",
-      "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
-    },
-    {
-      "id": 192,
-      "system": "reprodutor",
-      "topic": "Tubas uterinas",
-      "slug": "tubas-uterinas",
-      "status": "replacement_required",
-      "upload_name": "192.webp",
-      "destination": "public/atlas-premium/reprodutor/03-tubas-uterinas-04.webp",
-      "scene": "Istmo e porção intramural em contexto",
-      "reason": "Imagem retida: A figura cria uma alça com ramificação e dilatações sem continuidade anatômica confiável dos segmentos tubários.",
-      "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
-    },
-    {
-      "id": 199,
-      "system": "reprodutor",
-      "topic": "Anatomia masculina",
-      "slug": "anatomia-masculina",
-      "status": "replacement_required",
-      "upload_name": "199.webp",
-      "destination": "public/atlas-premium/reprodutor/05-anatomia-masculina-03.webp",
-      "scene": "Próstata e vesículas seminais em contexto",
-      "reason": "Imagem retida: Massas laterais reniformes e ductos duplicados não demonstram relações confiáveis entre vesículas seminais, ductos deferentes e bexiga.",
-      "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
-    },
-    {
-      "id": 203,
-      "system": "reprodutor",
-      "topic": "Testículos",
-      "slug": "testiculos",
-      "status": "replacement_required",
-      "upload_name": "203.webp",
-      "destination": "public/atlas-premium/reprodutor/06-testiculos-03.webp",
-      "scene": "Túbulo seminífero e tecido intersticial",
-      "reason": "Imagem retida: A arquitetura radial de estruturas alongadas não individualiza epitélio germinativo, células de Sertoli ou estágios espermatogênicos.",
-      "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
-    },
-    {
-      "id": 204,
-      "system": "reprodutor",
-      "topic": "Testículos",
-      "slug": "testiculos",
-      "status": "replacement_required",
-      "upload_name": "204.webp",
-      "destination": "public/atlas-premium/reprodutor/06-testiculos-04.webp",
-      "scene": "Rede testicular e ductos eferentes",
-      "reason": "Imagem retida: Os trajetos tubulares expostos e interligados não permitem distinguir túbulos seminíferos, rede testicular e ductos eferentes.",
-      "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
-    },
-    {
-      "id": 208,
-      "system": "reprodutor",
-      "topic": "Próstata",
-      "slug": "prostata",
-      "status": "replacement_required",
-      "upload_name": "208.webp",
-      "destination": "public/atlas-premium/reprodutor/07-prostata-04.webp",
-      "scene": "Glândulas prostáticas em detalhe",
-      "reason": "Imagem retida: Uma massa vascular ocupa a cavidade de outro órgão e os limites prostáticos são ambíguos; não demonstra irrigação confiável.",
-      "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
-    },
-    {
-      "id": 210,
-      "system": "reprodutor",
-      "topic": "Desenvolvimento inicial",
-      "slug": "desenvolvimento-inicial",
-      "status": "replacement_required",
-      "upload_name": "210.webp",
-      "destination": "public/atlas-premium/reprodutor/08-desenvolvimento-inicial-02.webp",
-      "scene": "Embrião em estágio de clivagem",
-      "reason": "Imagem retida: A célula grande exterioriza-se através do envoltório, sem representação confiável da compactação ou da zona pelúcida.",
-      "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
-    },
-    {
-      "id": 211,
-      "system": "reprodutor",
-      "topic": "Desenvolvimento inicial",
-      "slug": "desenvolvimento-inicial",
-      "status": "replacement_required",
-      "upload_name": "211.webp",
-      "destination": "public/atlas-premium/reprodutor/08-desenvolvimento-inicial-03.webp",
-      "scene": "Blastocisto com massa celular interna e trofoblasto",
-      "reason": "Imagem retida: A massa celular interna aparece livre no centro da cavidade e não aderida ao polo embrionário do trofectoderma.",
-      "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
-    },
-    {
-      "id": 212,
-      "system": "reprodutor",
-      "topic": "Desenvolvimento inicial",
-      "slug": "desenvolvimento-inicial",
-      "status": "replacement_required",
-      "upload_name": "212.webp",
-      "destination": "public/atlas-premium/reprodutor/08-desenvolvimento-inicial-04.webp",
-      "scene": "Implantação inicial do blastocisto no endométrio",
-      "reason": "Imagem retida: A estrutura esférica aparece livre em uma cavidade com vasos superficiais; não demonstra adesão ao epitélio nem invasão trofoblástica.",
-      "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
-    },
     {
       "id": 252,
       "system": "sentidos",
@@ -912,6 +804,87 @@
       "schematic": "public/atlas-premium/linfatico/08-resposta-imune-04-schematic.svg",
       "previous_status": "replacement_required",
       "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-3-the-adaptive-immune-response-t-lymphocytes-and-their-functional-types",
+      "markers": 3
+    },
+    {
+      "id": 183,
+      "system": "reprodutor",
+      "original": "public/atlas-premium/reprodutor/01-anatomia-feminina-03.webp",
+      "schematic": "public/atlas-premium/reprodutor/01-anatomia-feminina-03-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-2-anatomy-and-physiology-of-the-female-reproductive-system",
+      "markers": 3
+    },
+    {
+      "id": 192,
+      "system": "reprodutor",
+      "original": "public/atlas-premium/reprodutor/03-tubas-uterinas-04.webp",
+      "schematic": "public/atlas-premium/reprodutor/03-tubas-uterinas-04-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-2-anatomy-and-physiology-of-the-female-reproductive-system",
+      "markers": 3
+    },
+    {
+      "id": 199,
+      "system": "reprodutor",
+      "original": "public/atlas-premium/reprodutor/05-anatomia-masculina-03.webp",
+      "schematic": "public/atlas-premium/reprodutor/05-anatomia-masculina-03-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-1-anatomy-and-physiology-of-the-male-reproductive-system",
+      "markers": 3
+    },
+    {
+      "id": 203,
+      "system": "reprodutor",
+      "original": "public/atlas-premium/reprodutor/06-testiculos-03.webp",
+      "schematic": "public/atlas-premium/reprodutor/06-testiculos-03-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-1-anatomy-and-physiology-of-the-male-reproductive-system",
+      "markers": 3
+    },
+    {
+      "id": 204,
+      "system": "reprodutor",
+      "original": "public/atlas-premium/reprodutor/06-testiculos-04.webp",
+      "schematic": "public/atlas-premium/reprodutor/06-testiculos-04-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-1-anatomy-and-physiology-of-the-male-reproductive-system",
+      "markers": 3
+    },
+    {
+      "id": 208,
+      "system": "reprodutor",
+      "original": "public/atlas-premium/reprodutor/07-prostata-04.webp",
+      "schematic": "public/atlas-premium/reprodutor/07-prostata-04-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-1-anatomy-and-physiology-of-the-male-reproductive-system",
+      "markers": 3
+    },
+    {
+      "id": 210,
+      "system": "reprodutor",
+      "original": "public/atlas-premium/reprodutor/08-desenvolvimento-inicial-02.webp",
+      "schematic": "public/atlas-premium/reprodutor/08-desenvolvimento-inicial-02-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/28-2-embryonic-development",
+      "markers": 3
+    },
+    {
+      "id": 211,
+      "system": "reprodutor",
+      "original": "public/atlas-premium/reprodutor/08-desenvolvimento-inicial-03.webp",
+      "schematic": "public/atlas-premium/reprodutor/08-desenvolvimento-inicial-03-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/28-2-embryonic-development",
+      "markers": 3
+    },
+    {
+      "id": 212,
+      "system": "reprodutor",
+      "original": "public/atlas-premium/reprodutor/08-desenvolvimento-inicial-04.webp",
+      "schematic": "public/atlas-premium/reprodutor/08-desenvolvimento-inicial-04-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/28-2-embryonic-development",
       "markers": 3
     }
   ]

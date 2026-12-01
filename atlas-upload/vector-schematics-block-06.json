@@ -1,0 +1,87 @@
+{
+  "scope": "Pranchas vetoriais originais — bloco 06 reprodutor",
+  "status": "revisão especializada e visual em navegador pendentes; referências bibliográficas indicadas, não certificação",
+  "items": [
+    {
+      "id": 183,
+      "system": "reprodutor",
+      "original": "public/atlas-premium/reprodutor/01-anatomia-feminina-03.webp",
+      "schematic": "public/atlas-premium/reprodutor/01-anatomia-feminina-03-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-2-anatomy-and-physiology-of-the-female-reproductive-system",
+      "markers": 3
+    },
+    {
+      "id": 192,
+      "system": "reprodutor",
+      "original": "public/atlas-premium/reprodutor/03-tubas-uterinas-04.webp",
+      "schematic": "public/atlas-premium/reprodutor/03-tubas-uterinas-04-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-2-anatomy-and-physiology-of-the-female-reproductive-system",
+      "markers": 3
+    },
+    {
+      "id": 199,
+      "system": "reprodutor",
+      "original": "public/atlas-premium/reprodutor/05-anatomia-masculina-03.webp",
+      "schematic": "public/atlas-premium/reprodutor/05-anatomia-masculina-03-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-1-anatomy-and-physiology-of-the-male-reproductive-system",
+      "markers": 3
+    },
+    {
+      "id": 203,
+      "system": "reprodutor",
+      "original": "public/atlas-premium/reprodutor/06-testiculos-03.webp",
+      "schematic": "public/atlas-premium/reprodutor/06-testiculos-03-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-1-anatomy-and-physiology-of-the-male-reproductive-system",
+      "markers": 3
+    },
+    {
+      "id": 204,
+      "system": "reprodutor",
+      "original": "public/atlas-premium/reprodutor/06-testiculos-04.webp",
+      "schematic": "public/atlas-premium/reprodutor/06-testiculos-04-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-1-anatomy-and-physiology-of-the-male-reproductive-system",
+      "markers": 3
+    },
+    {
+      "id": 208,
+      "system": "reprodutor",
+      "original": "public/atlas-premium/reprodutor/07-prostata-04.webp",
+      "schematic": "public/atlas-premium/reprodutor/07-prostata-04-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-1-anatomy-and-physiology-of-the-male-reproductive-system",
+      "markers": 3
+    },
+    {
+      "id": 210,
+      "system": "reprodutor",
+      "original": "public/atlas-premium/reprodutor/08-desenvolvimento-inicial-02.webp",
+      "schematic": "public/atlas-premium/reprodutor/08-desenvolvimento-inicial-02-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/28-2-embryonic-development",
+      "markers": 3
+    },
+    {
+      "id": 211,
+      "system": "reprodutor",
+      "original": "public/atlas-premium/reprodutor/08-desenvolvimento-inicial-03.webp",
+      "schematic": "public/atlas-premium/reprodutor/08-desenvolvimento-inicial-03-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/28-2-embryonic-development",
+      "markers": 3
+    },
+    {
+      "id": 212,
+      "system": "reprodutor",
+      "original": "public/atlas-premium/reprodutor/08-desenvolvimento-inicial-04.webp",
+      "schematic": "public/atlas-premium/reprodutor/08-desenvolvimento-inicial-04-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/28-2-embryonic-development",
+      "markers": 3
+    }
+  ]
+}

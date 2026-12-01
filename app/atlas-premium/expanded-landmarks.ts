@@ -4097,10 +4097,32 @@ export const sceneOverrides:Record<number,Partial<ExpandedScene>&{blocked?:boole
     ]
   },
   "183": {
-    "label": "Relações sagitais da pelve feminina",
-    "description": "Imagem retida: O útero é representado como alça tubular com abertura central, sem cavidade e colo coerentes.",
-    "blocked": true,
-    "mapped": false
+    "label": "Útero, bexiga e reto",
+    "description": "Esquema vetorial didático original, sem escala. Vista sagital esquemática da pelve feminina adulta, com anterior à esquerda; útero entre bexiga e reto. A orientação uterina é variável.",
+    "blocked": false,
+    "mapped": true,
+    "file": "01-anatomia-feminina-03-schematic.svg",
+    "ready": true,
+    "points": [
+      {
+        "name": "Bexiga urinária",
+        "x": 29,
+        "y": 43,
+        "description": "Reservatório urinário situado anteriormente ao útero."
+      },
+      {
+        "name": "Útero",
+        "x": 54,
+        "y": 28,
+        "description": "Órgão muscular situado entre a bexiga e o reto."
+      },
+      {
+        "name": "Reto",
+        "x": 74,
+        "y": 57,
+        "description": "Segmento distal do intestino grosso posterior ao útero e à vagina."
+      }
+    ]
   },
   "184": {
     "file": "01-anatomia-feminina-04-schematic.svg",
@@ -4314,10 +4336,32 @@ export const sceneOverrides:Record<number,Partial<ExpandedScene>&{blocked?:boole
     ]
   },
   "192": {
-    "label": "Segmentos da tuba uterina",
-    "description": "Imagem retida: A figura cria uma alça com ramificação e dilatações sem continuidade anatômica confiável dos segmentos tubários.",
-    "blocked": true,
-    "mapped": false
+    "label": "Istmo e porção intramural da tuba",
+    "description": "Esquema vetorial didático original, sem escala. Corte ampliado da junção uterotubária, mostrando continuidade da luz da tuba com a cavidade uterina. O istmo é mais estreito que a ampola.",
+    "blocked": false,
+    "mapped": true,
+    "file": "03-tubas-uterinas-04-schematic.svg",
+    "ready": true,
+    "points": [
+      {
+        "name": "Porção intramural",
+        "x": 43,
+        "y": 37,
+        "description": "Segmento que atravessa a parede muscular do útero."
+      },
+      {
+        "name": "Istmo tubário",
+        "x": 60,
+        "y": 30,
+        "description": "Porção relativamente estreita da tuba próxima ao útero."
+      },
+      {
+        "name": "Ampola",
+        "x": 80,
+        "y": 31,
+        "description": "Porção mais dilatada da tuba, onde frequentemente ocorre a fecundação."
+      }
+    ]
   },
   "193": {
     "label": "Ovários e relações pélvicas",
@@ -4473,10 +4517,32 @@ export const sceneOverrides:Record<number,Partial<ExpandedScene>&{blocked?:boole
     ]
   },
   "199": {
-    "label": "Relações das vias seminais",
-    "description": "Imagem retida: Massas laterais reniformes e ductos duplicados não demonstram relações confiáveis entre vesículas seminais, ductos deferentes e bexiga.",
-    "blocked": true,
-    "mapped": false
+    "label": "Próstata e vesícula seminal",
+    "description": "Esquema vetorial didático original, sem escala. Vista lateral esquemática, com anterior à esquerda. Uma vesícula seminal posterior à bexiga e um ducto deferente estão representados; as estruturas são pares.",
+    "blocked": false,
+    "mapped": true,
+    "file": "05-anatomia-masculina-03-schematic.svg",
+    "ready": true,
+    "points": [
+      {
+        "name": "Bexiga",
+        "x": 42,
+        "y": 36,
+        "description": "Situa-se superiormente à próstata."
+      },
+      {
+        "name": "Próstata",
+        "x": 32,
+        "y": 58,
+        "description": "Glândula que envolve a uretra prostática e contribui para o líquido seminal."
+      },
+      {
+        "name": "Vesícula seminal",
+        "x": 74,
+        "y": 38,
+        "description": "Glândula posterior à bexiga; seu ducto une-se ao deferente para formar o ducto ejaculatório."
+      }
+    ]
   },
   "200": {
     "file": "05-anatomia-masculina-04-schematic.svg",
@@ -4557,16 +4623,60 @@ export const sceneOverrides:Record<number,Partial<ExpandedScene>&{blocked?:boole
     ]
   },
   "203": {
-    "label": "Histologia do túbulo seminífero",
-    "description": "Imagem retida: A arquitetura radial de estruturas alongadas não individualiza epitélio germinativo, células de Sertoli ou estágios espermatogênicos.",
-    "blocked": true,
-    "mapped": false
+    "label": "Túbulo seminífero e interstício",
+    "description": "Esquema vetorial didático original, sem escala. Corte microscópico conceitual com epitélio germinativo estratificado, célula de Sertoli em azul e células intersticiais destacadas. Não é preparação histológica.",
+    "blocked": false,
+    "mapped": true,
+    "file": "06-testiculos-03-schematic.svg",
+    "ready": true,
+    "points": [
+      {
+        "name": "Epitélio germinativo",
+        "x": 24,
+        "y": 49,
+        "description": "Contém células germinativas em diferentes estágios da espermatogênese."
+      },
+      {
+        "name": "Célula de Sertoli",
+        "x": 37,
+        "y": 66,
+        "description": "Célula de suporte que participa da nutrição e do desenvolvimento das células germinativas."
+      },
+      {
+        "name": "Células de Leydig",
+        "x": 85,
+        "y": 54,
+        "description": "Células intersticiais produtoras de testosterona."
+      }
+    ]
   },
   "204": {
-    "label": "Rede dos túbulos testiculares",
-    "description": "Imagem retida: Os trajetos tubulares expostos e interligados não permitem distinguir túbulos seminíferos, rede testicular e ductos eferentes.",
-    "blocked": true,
-    "mapped": false
+    "label": "Rede testicular e ductos eferentes",
+    "description": "Esquema vetorial didático original, sem escala. Corte conceitual do testículo com túbulos seminíferos convergindo para a região mediastinal, rede testicular e ductos eferentes chegando à cabeça do epidídimo.",
+    "blocked": false,
+    "mapped": true,
+    "file": "06-testiculos-04-schematic.svg",
+    "ready": true,
+    "points": [
+      {
+        "name": "Túbulos seminíferos",
+        "x": 33,
+        "y": 54,
+        "description": "Locais da espermatogênese; drenam por túbulos retos em direção à rede testicular."
+      },
+      {
+        "name": "Rede testicular",
+        "x": 55,
+        "y": 49,
+        "description": "Rede de canais do mediastino testicular que recebe o conteúdo dos túbulos retos."
+      },
+      {
+        "name": "Ductos eferentes",
+        "x": 67,
+        "y": 32,
+        "description": "Conectam a rede testicular à cabeça do epidídimo."
+      }
+    ]
   },
   "205": {
     "label": "Próstata e colo vesical",
@@ -4646,10 +4756,32 @@ export const sceneOverrides:Record<number,Partial<ExpandedScene>&{blocked?:boole
     "ready": true
   },
   "208": {
-    "label": "Vascularização prostática",
-    "description": "Imagem retida: Uma massa vascular ocupa a cavidade de outro órgão e os limites prostáticos são ambíguos; não demonstra irrigação confiável.",
-    "blocked": true,
-    "mapped": false
+    "label": "Glândulas prostáticas e estroma",
+    "description": "Esquema vetorial didático original, sem escala. Modelo microscópico de glândulas túbulo-alveolares, luzes secretoras e ducto de drenagem imersos em estroma fibromuscular. Cores são ilustrativas.",
+    "blocked": false,
+    "mapped": true,
+    "file": "07-prostata-04-schematic.svg",
+    "ready": true,
+    "points": [
+      {
+        "name": "Epitélio glandular",
+        "x": 30,
+        "y": 20,
+        "description": "Células secretoras que produzem componentes do líquido prostático."
+      },
+      {
+        "name": "Luz glandular",
+        "x": 67,
+        "y": 29,
+        "description": "Compartimento que recebe secreções do epitélio glandular."
+      },
+      {
+        "name": "Estroma fibromuscular",
+        "x": 18,
+        "y": 51,
+        "description": "Tecido conjuntivo e músculo liso entre glândulas e ductos."
+      }
+    ]
   },
   "209": {
     "label": "Zigoto em estágio pronuclear",
@@ -4677,22 +4809,88 @@ export const sceneOverrides:Record<number,Partial<ExpandedScene>&{blocked?:boole
     ]
   },
   "210": {
-    "label": "Clivagem e mórula",
-    "description": "Imagem retida: A célula grande exterioriza-se através do envoltório, sem representação confiável da compactação ou da zona pelúcida.",
-    "blocked": true,
-    "mapped": false
+    "label": "Embrião em clivagem: quatro blastômeros",
+    "description": "Esquema vetorial didático original, sem escala. Esquema de estágio de quatro células dentro da zona pelúcida intacta; o desenvolvimento real apresenta variabilidade de forma e sincronia.",
+    "blocked": false,
+    "mapped": true,
+    "file": "08-desenvolvimento-inicial-02-schematic.svg",
+    "ready": true,
+    "points": [
+      {
+        "name": "Zona pelúcida",
+        "x": 50,
+        "y": 13,
+        "description": "Envoltório glicoproteico que circunda o embrião nos estágios iniciais."
+      },
+      {
+        "name": "Blastômero",
+        "x": 38,
+        "y": 38,
+        "description": "Célula originada por divisão mitótica do zigoto durante a clivagem."
+      },
+      {
+        "name": "Interface entre blastômeros",
+        "x": 50,
+        "y": 60,
+        "description": "Contato entre células embrionárias em um estágio inicial anterior à formação do blastocisto."
+      }
+    ]
   },
   "211": {
-    "label": "Blastocisto",
-    "description": "Imagem retida: A massa celular interna aparece livre no centro da cavidade e não aderida ao polo embrionário do trofectoderma.",
-    "blocked": true,
-    "mapped": false
+    "label": "Blastocisto e massa celular interna",
+    "description": "Esquema vetorial didático original, sem escala. Corte conceitual de blastocisto com trofectoderma periférico, cavidade blastocística e massa celular interna aderida ao polo embrionário.",
+    "blocked": false,
+    "mapped": true,
+    "file": "08-desenvolvimento-inicial-03-schematic.svg",
+    "ready": true,
+    "points": [
+      {
+        "name": "Massa celular interna",
+        "x": 50,
+        "y": 30,
+        "description": "Grupo celular que dá origem ao embrião propriamente dito e a algumas estruturas extraembrionárias."
+      },
+      {
+        "name": "Trofectoderma",
+        "x": 81,
+        "y": 50,
+        "description": "Camada celular externa que contribui para o componente fetal da placenta."
+      },
+      {
+        "name": "Cavidade blastocística",
+        "x": 50,
+        "y": 65,
+        "description": "Espaço preenchido por líquido no interior do blastocisto."
+      }
+    ]
   },
   "212": {
-    "label": "Implantação embrionária",
-    "description": "Imagem retida: A estrutura esférica aparece livre em uma cavidade com vasos superficiais; não demonstra adesão ao epitélio nem invasão trofoblástica.",
-    "blocked": true,
-    "mapped": false
+    "label": "Implantação inicial no endométrio",
+    "description": "Esquema vetorial didático original, sem escala. Modelo esquemático de blastocisto em adesão e início de invasão da mucosa uterina pelo polo embrionário. A progressão temporal não está representada em escala.",
+    "blocked": false,
+    "mapped": true,
+    "file": "08-desenvolvimento-inicial-04-schematic.svg",
+    "ready": true,
+    "points": [
+      {
+        "name": "Blastocisto",
+        "x": 50,
+        "y": 35,
+        "description": "Estágio embrionário que pode aderir ao endométrio após sair da zona pelúcida."
+      },
+      {
+        "name": "Região trofoblástica de implantação",
+        "x": 43,
+        "y": 60,
+        "description": "Tecido derivado do trofectoderma que participa da adesão e invasão inicial da mucosa."
+      },
+      {
+        "name": "Endométrio",
+        "x": 76,
+        "y": 74,
+        "description": "Mucosa uterina que recebe o embrião durante a implantação."
+      }
+    ]
   },
   "213": {
     "label": "Camadas da pele com pelo",
