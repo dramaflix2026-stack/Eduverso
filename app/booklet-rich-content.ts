@@ -16990,10 +16990,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
   "Reações": {
     "Reagentes e produtos": {
       "theory": [
-        "Reagentes são espécies consumidas e produtos são espécies formadas na transformação representada. Uma equação química identifica fórmulas, coeficientes e, quando relevantes, estados físicos."
+        "Reagentes são espécies consumidas e produtos são espécies formadas na transformação representada. Uma equação química identifica fórmulas, coeficientes e, quando relevantes, estados físicos.",
+        "Uma equação química descreve a transformação global de espécies identificadas por suas fórmulas. Reagentes aparecem à esquerda e produtos à direita da seta, enquanto uma seta dupla indica possibilidade de transformação em ambos os sentidos. Os coeficientes relacionam quantidades de matéria consumidas e formadas; os índices pertencem às fórmulas e não podem ser alterados para balancear. Os símbolos de estado físico distinguem sólidos, líquidos, gases e espécies dissolvidas. Informações sobre condições podem acompanhar a seta, mas não fazem necessariamente parte do balanço de matéria. Catalisadores participam do mecanismo e são regenerados no balanço ideal, razão pela qual não são consumidos como reagentes líquidos na equação global. Uma equação não informa automaticamente conversão, velocidade ou mecanismo molecular. Para prever a quantidade de produto, é necessário conhecer as quantidades disponíveis, a proporção estequiométrica e as hipóteses sobre conversão e reações concorrentes."
       ],
       "worked": [
-        "Em 2H₂+O₂→2H₂O, H₂ e O₂ são reagentes; H₂O é produto. A razão molar é 2:1:2."
+        "Em 2H₂+O₂→2H₂O, H₂ e O₂ são reagentes; H₂O é produto. A razão molar é 2:1:2.",
+        "Considere 2A+B→3C, em um modelo de espécies abstratas cuja composição satisfaz a equação. Uma extensão de 0,40 mol consome 0,80 mol de A e 0,40 mol de B, formando 1,20 mol de C. Se inicialmente existem 1,00 mol de A e 0,40 mol de B, restam 0,20 mol de A. A quantidade de moléculas pode variar, mas os átomos de cada elemento devem ser conservados."
       ],
       "warnings": [
         "Catalisador não é necessariamente consumido na reação global."
@@ -17004,10 +17006,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Conservação da massa": {
       "theory": [
-        "Em reações químicas usuais, a massa total de um sistema fechado permanece constante dentro da precisão química, pois átomos se reorganizam. Em sistemas abertos, gases podem sair ou entrar."
+        "Em reações químicas usuais, a massa total de um sistema fechado permanece constante dentro da precisão química, pois átomos se reorganizam. Em sistemas abertos, gases podem sair ou entrar.",
+        "A conservação da massa em reações químicas usuais resulta da conservação dos átomos de cada elemento, dentro da precisão empregada em balanços de laboratório. Uma reação modifica a organização e as ligações entre átomos, não cria nem destrói núcleos por processos químicos ordinários. Para verificar o balanço, a fronteira do sistema deve incluir todas as espécies relevantes, inclusive produtos gasosos e materiais que entram ou saem. Em um recipiente aberto, uma diminuição da massa medida pode decorrer de desprendimento de gás ou evaporação; aumento pode decorrer de incorporação de matéria do ambiente. A massa de um precipitado isolado não precisa coincidir com a massa inicial dos reagentes porque parte da matéria permanece na solução. Em processos com perdas físicas, a conservação aplica-se ao conjunto, e não somente ao produto recuperado. Os balanços quantitativos exigem dados consistentes sobre composição e unidades."
       ],
       "worked": [
-        "Se 10 g de reagente produzem 6 g de sólido e 4 g de gás, a massa total permanece 10 g quando ambos são contabilizados."
+        "Se 10 g de reagente produzem 6 g de sólido e 4 g de gás, a massa total permanece 10 g quando ambos são contabilizados.",
+        "Na reação ideal CaCO₃→CaO+CO₂, uma amostra pura de 50 g corresponde a 0,50 mol de carbonato. As massas teóricas são 0,50×56=28 g de CaO e 0,50×44=22 g de CO₂. A soma é 50 g. Se o gás sai do recipiente aberto, o sólido remanescente pesa 28 g; a diferença de 22 g corresponde à matéria transferida para o ambiente."
       ],
       "warnings": [
         "Perda de massa medida em recipiente aberto não demonstra violação da conservação."
@@ -17018,10 +17022,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Balanceamento": {
       "theory": [
-        "Balancear uma equação significa igualar a quantidade de átomos de cada elemento e a carga total, usando coeficientes estequiométricos."
+        "Balancear uma equação significa igualar a quantidade de átomos de cada elemento e a carga total, usando coeficientes estequiométricos.",
+        "O balanceamento preserva a quantidade de cada elemento e a carga elétrica em uma equação química. Identifique as fórmulas corretas antes de ajustar as proporções. Conte os átomos de cada lado multiplicando índices pelos coeficientes externos. Grupos poliatômicos que permanecem intactos podem ser contados como unidades durante o ajuste, desde que a conservação elementar seja conferida ao final. Em equações iônicas, também compare as cargas totais. O método de inspeção é eficiente para equações simples; sistemas mais complexos podem ser tratados por relações algébricas ou semirreações. Coeficientes fracionários intermediários são permitidos, e todos podem ser multiplicados para obter a menor razão inteira. Alterar um índice para igualar a contagem é incorreto porque modifica a identidade da espécie. A equação balanceada não indica que todos os reagentes presentes serão consumidos, mas estabelece as razões de consumo e formação para uma dada extensão."
       ],
       "worked": [
-        "Fe+O₂→Fe₂O₃ torna-se 4Fe+3O₂→2Fe₂O₃, com quatro Fe e seis O de cada lado."
+        "Fe+O₂→Fe₂O₃ torna-se 4Fe+3O₂→2Fe₂O₃, com quatro Fe e seis O de cada lado.",
+        "Ajuste Fe₂O₃+CO→Fe+CO₂. O ferro exige 2Fe nos produtos. Com 3CO, há seis átomos de oxigênio no lado esquerdo e, com 3CO₂, seis no direito. A equação Fe₂O₃+3CO→2Fe+3CO₂ conserva Fe=2, C=3 e O=6. Para 0,20 mol de Fe₂O₃, o balanço prevê 0,60 mol de CO consumido e 0,40 mol de Fe formado."
       ],
       "warnings": [
         "Não altere índices das fórmulas."
@@ -17032,10 +17038,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Tipos de reação": {
       "theory": [
-        "Síntese, decomposição, deslocamento, dupla troca, combustão e redox são classificações úteis, que podem se sobrepor. O mecanismo não é determinado apenas pelo formato da equação."
+        "Síntese, decomposição, deslocamento, dupla troca, combustão e redox são classificações úteis, que podem se sobrepor. O mecanismo não é determinado apenas pelo formato da equação.",
+        "Classificar uma reação auxilia a reconhecer padrões de transformação, mas diferentes critérios podem ser aplicados simultaneamente. Síntese ou combinação reúne espécies em produto principal; decomposição produz mais de uma espécie a partir de um precursor. Deslocamento simples descreve substituição de uma espécie em um composto, frequentemente envolvendo oxirredução. Dupla troca descreve rearranjo formal de parceiros iônicos, que pode ser favorecido pela formação de precipitado, gás ou espécie pouco ionizada. Combustão é um tipo de oxidação associado à liberação de energia em muitos casos. Reações ácido-base são identificadas por transferência de prótons ou interação entre doador e aceptor de par eletrônico, conforme o conceito empregado. Uma equação pode pertencer a mais de uma classe: formação de óxido metálico pode ser simultaneamente síntese e redox. A classificação formal não substitui avaliação de viabilidade termodinâmica, cinética ou condições químicas."
       ],
       "worked": [
-        "CaCO₃→CaO+CO₂ é decomposição; CH₄+2O₂→CO₂+2H₂O é combustão e também redox."
+        "CaCO₃→CaO+CO₂ é decomposição; CH₄+2O₂→CO₂+2H₂O é combustão e também redox.",
+        "Em 2Mg+O₂→2MgO, duas espécies originam um produto principal: síntese. Mg passa de NOX 0 a +2 e O de 0 a −2, caracterizando também redox. Em CaCO₃→CaO+CO₂, há decomposição e os estados de oxidação de Ca, C e O permanecem inalterados. Portanto uma decomposição não é necessariamente redox."
       ],
       "warnings": [
         "Uma reação pode pertencer a mais de uma categoria."
@@ -17046,10 +17054,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Evidências de reação": {
       "theory": [
-        "Mudanças de cor, formação de gás, precipitado ou variação térmica podem indicar reação, mas não são provas isoladas. Identificar novas espécies exige evidências apropriadas."
+        "Mudanças de cor, formação de gás, precipitado ou variação térmica podem indicar reação, mas não são provas isoladas. Identificar novas espécies exige evidências apropriadas.",
+        "Uma transformação química é caracterizada pela formação ou consumo de espécies químicas, distinguindo-se de mudanças físicas que preservam a identidade molecular ou estrutural relevante. Mudanças de cor, temperatura, formação de bolhas e aparecimento de sólidos são observações que podem motivar uma hipótese de reação, mas também podem ocorrer em processos físicos. Ebulição produz bolhas sem alterar a identidade química do líquido; cristalização pode produzir sólido sem reação. A interpretação científica utiliza controles, comparação de amostras e métodos analíticos adequados para identificar composição. A variação de temperatura depende tanto da energia da transformação quanto de trocas com o ambiente e capacidade térmica. O balanço de massa e a detecção de novas espécies ajudam a distinguir hipóteses concorrentes. Um único indicador pode ser suficiente em contextos bem conhecidos, mas não constitui uma prova universal. Registre condições de observação e separe descrição experimental de interpretação."
       ],
       "worked": [
-        "Mistura de soluções com Ag⁺ e Cl⁻ pode produzir AgCl(s), observado como precipitado; equação iônica: Ag⁺+Cl⁻→AgCl(s)."
+        "Mistura de soluções com Ag⁺ e Cl⁻ pode produzir AgCl(s), observado como precipitado; equação iônica: Ag⁺+Cl⁻→AgCl(s).",
+        "Em dois ensaios didáticos hipotéticos surgem bolhas. No primeiro, a água é aquecida e o vapor condensado continua sendo água: mudança física. No segundo, uma análise identifica CO₂ formado a partir de carbonato em meio ácido: evidência de mudança química. A aparência das bolhas é semelhante, mas a identificação das espécies e o balanço químico sustentam conclusões diferentes."
       ],
       "warnings": [
         "Ebulição produz bolhas sem necessariamente ocorrer reação química."
@@ -17060,10 +17070,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Balanceamento de equações": {
       "theory": [
-        "Um método sistemático consiste em contar átomos, ajustar coeficientes dos elementos menos repetidos e revisar conservação de massa e carga."
+        "Um método sistemático consiste em contar átomos, ajustar coeficientes dos elementos menos repetidos e revisar conservação de massa e carga.",
+        "O método algébrico trata os coeficientes estequiométricos como incógnitas sujeitas a equações de conservação. Para cada elemento, escreva uma igualdade entre o número de átomos nos reagentes e nos produtos. Em equações iônicas, acrescente uma igualdade de carga. Como multiplicar todos os coeficientes preserva a relação, escolha uma incógnita como referência e determine as demais. Converta frações para inteiros pelo denominador comum e simplifique pelo máximo divisor comum quando necessário. Se houver mais de uma solução independente, pode faltar informação sobre produtos ou caminhos de reação. O procedimento pressupõe fórmulas químicas e espécies corretamente identificadas. Em transformações redox, o método de semirreações explicita elétrons cedidos e recebidos e facilita a conservação de carga. O resultado deve ser conferido substituindo os coeficientes no balanço inicial, e a proporção obtida pode então ser empregada em cálculos de massa, mol e volume."
       ],
       "worked": [
-        "C₂H₆+O₂→CO₂+H₂O: balanceando C e H, depois O, obtém-se 2C₂H₆+7O₂→4CO₂+6H₂O."
+        "C₂H₆+O₂→CO₂+H₂O: balanceando C e H, depois O, obtém-se 2C₂H₆+7O₂→4CO₂+6H₂O.",
+        "Para a combustão completa de etanol, escreva aC₂H₆O+bO₂→cCO₂+dH₂O. Escolhendo a=1, carbono fornece c=2 e hidrogênio fornece d=3. Oxigênio exige 1+2b=2×2+3=7, portanto b=3. A equação C₂H₆O+3O₂→2CO₂+3H₂O está balanceada. Uma extensão de 0,25 mol requer 0,75 mol de O₂."
       ],
       "warnings": [
         "Fracione coeficientes intermediários se necessário, mas não índices químicos."
@@ -17074,10 +17086,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Síntese química": {
       "theory": [
-        "Síntese descreve formação de produtos a partir de precursores. No padrão escolar de combinação, dois ou mais reagentes formam um produto principal."
+        "Síntese descreve formação de produtos a partir de precursores. No padrão escolar de combinação, dois ou mais reagentes formam um produto principal.",
+        "Síntese química consiste na obtenção de determinada espécie por transformação de precursores. No padrão escolar de combinação, vários reagentes formam um produto principal, mas sínteses reais podem incluir etapas sucessivas, intermediários e coprodutos. A viabilidade depende de equilíbrio, mecanismo, seletividade e condições de transformação. A equação balanceada permite calcular o máximo teórico a partir do reagente limitante; a quantidade isolada também depende das perdas de recuperação e purificação. Conversão mede a fração de um reagente consumida, seletividade descreve a distribuição entre produtos e rendimento compara o produto obtido com a referência teórica. Essas grandezas não são equivalentes. O fato de uma equação ser balanceada não comprova que a transformação ocorra espontaneamente ou em velocidade útil. Em uma sequência de síntese, o produto disponível de cada etapa condiciona a seguinte. Uma avaliação completa inclui composição e qualidade do produto, além de sua massa."
       ],
       "worked": [
-        "N₂+3H₂→2NH₃: 1 mol de N₂ e 3 mol de H₂ formam teoricamente 2 mol de NH₃."
+        "N₂+3H₂→2NH₃: 1 mol de N₂ e 3 mol de H₂ formam teoricamente 2 mol de NH₃.",
+        "Em 2Mg+O₂→2MgO, com 0,30 mol de Mg e oxigênio suficiente, a quantidade teórica de MgO é 0,30 mol. Usando M(MgO)≈40 g/mol, a massa máxima é 12 g. Se a massa isolada de produto puro é 9,6 g, o rendimento é 9,6/12×100=80%. Não se pode determinar a conversão de Mg apenas com esse resultado se houver perdas de produto."
       ],
       "warnings": [
         "Uma equação balanceada não informa por si só condições de viabilidade ou rendimento."
@@ -17088,10 +17102,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Decomposição": {
       "theory": [
-        "Decomposição transforma uma espécie em duas ou mais espécies. Pode depender de energia, catalisadores ou condições químicas adequadas."
+        "Decomposição transforma uma espécie em duas ou mais espécies. Pode depender de energia, catalisadores ou condições químicas adequadas.",
+        "Uma reação de decomposição transforma uma espécie inicial em duas ou mais espécies. O padrão formal A→B+C é útil, mas as fórmulas reais e os coeficientes dependem do balanço de átomos e carga. Algumas decomposições são favorecidas pelo fornecimento de energia térmica, luminosa ou elétrica; outras podem ocorrer espontaneamente em determinadas condições. Catalisadores podem modificar a velocidade sem alterar a composição de equilíbrio. Decomposição química deve ser distinguida de separação física de uma mistura, em que seus componentes já existiam antes da operação. Quando um produto gasoso sai de um sistema aberto, a massa medida do resíduo diminui, mas o balanço global conserva matéria. A equação fornece uma previsão de quantidade de produtos se a transformação for completa e seletiva. Em decomposições reversíveis, a remoção de um produto ou mudanças de temperatura podem alterar o estado de equilíbrio. A natureza dos produtos exige identificação química."
       ],
       "worked": [
-        "CaCO₃→CaO+CO₂: 1 mol de carbonato produz teoricamente 1 mol de cada produto."
+        "CaCO₃→CaO+CO₂: 1 mol de carbonato produz teoricamente 1 mol de cada produto.",
+        "Considere a equação ideal 2NaHCO₃→Na₂CO₃+CO₂+H₂O. Para 16,8 g de bicarbonato puro, M≈84 g/mol e n=0,20 mol. O balanço prevê 0,10 mol de cada produto: 10,6 g de Na₂CO₃, 4,4 g de CO₂ e 1,8 g de H₂O. A soma das massas é 16,8 g, admitindo transformação completa e ausência de outras reações."
       ],
       "warnings": [
         "Decomposição não é necessariamente espontânea em temperatura ambiente."
@@ -17102,10 +17118,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Combustão": {
       "theory": [
-        "Combustão é reação de oxidação que geralmente libera energia. Combustão completa de hidrocarbonetos com oxigênio produz CO₂ e H₂O; deficiência de oxigênio pode gerar CO e partículas."
+        "Combustão é reação de oxidação que geralmente libera energia. Combustão completa de hidrocarbonetos com oxigênio produz CO₂ e H₂O; deficiência de oxigênio pode gerar CO e partículas.",
+        "Combustão é uma reação de oxidação que normalmente transfere energia ao ambiente. Na combustão completa ideal de hidrocarbonetos, todo carbono é convertido em CO₂ e todo hidrogênio em H₂O. Para substâncias que contêm oxigênio, os átomos já presentes no combustível devem ser incluídos no balanceamento. Em condições reais, mistura, disponibilidade de oxidante, temperatura e cinética influenciam a composição dos produtos, podendo ocorrer oxidação incompleta. O calor liberado depende da quantidade consumida, das espécies formadas e dos estados físicos. A energia útil depende ainda da eficiência de conversão. A estequiometria fornece limites teóricos, não instruções de operação de equipamentos ou garantia de segurança. Para comparar emissões de combustíveis, convém especificar a base, por exemplo massa de CO₂ por massa de combustível ou por unidade de energia útil. A ausência de fumaça visível não demonstra combustão completa nem ausência de poluentes."
       ],
       "worked": [
-        "C₃H₈+5O₂→3CO₂+4H₂O. Para 2 mol de propano, a proporção teórica de O₂ é 10 mol."
+        "C₃H₈+5O₂→3CO₂+4H₂O. Para 2 mol de propano, a proporção teórica de O₂ é 10 mol.",
+        "Na combustão completa ideal CH₄+2O₂→CO₂+2H₂O, 16 g de metano equivalem a 1 mol. A equação prevê 64 g de O₂ consumidos, 44 g de CO₂ e 36 g de água formados. A massa total de entrada e saída é 80 g. A razão teórica de emissão direta é 44/16=2,75 g de CO₂ por grama de metano completamente oxidado."
       ],
       "warnings": [
         "CO é tóxico; não use a aparência de chama como garantia de combustão segura."
@@ -17116,10 +17134,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Oxidação e redução": {
       "theory": [
-        "Oxidação aumenta o NOX; redução diminui o NOX. A transferência formal de elétrons permite balancear reações redox."
+        "Oxidação aumenta o NOX; redução diminui o NOX. A transferência formal de elétrons permite balancear reações redox.",
+        "Oxidação e redução são transformações complementares identificadas por alterações nos estados de oxidação. O aumento do NOX corresponde à oxidação e a diminuição à redução. A soma das perdas formais de elétrons deve igualar a soma dos ganhos. Para identificar a espécie transformada, compare o mesmo elemento nas estruturas inicial e final, considerando multiplicidades e coeficientes. A atribuição de NOX segue convenções que não representam necessariamente cargas físicas integrais em compostos covalentes. O método das semirreações separa formalmente os processos e permite verificar conservação de massa e carga. Algumas reações apresentam desproporcionamento, quando átomos de um mesmo elemento em um estado inicial são simultaneamente oxidados e reduzidos em produtos distintos. Reações de precipitação ou neutralização simples podem ocorrer sem mudança de NOX. A classificação redox não informa isoladamente a velocidade ou o potencial de reação em condições reais."
       ],
       "worked": [
-        "2Mg+O₂→2MgO: Mg passa de 0 a +2; O passa de 0 a −2. Dois Mg cedem formalmente quatro elétrons."
+        "2Mg+O₂→2MgO: Mg passa de 0 a +2; O passa de 0 a −2. Dois Mg cedem formalmente quatro elétrons.",
+        "Em 2Fe²⁺+Cl₂→2Fe³⁺+2Cl⁻, cada ferro aumenta de +2 para +3 e cede formalmente um elétron; cada cloro diminui de 0 para −1. Dois Fe²⁺ cedem dois elétrons e uma molécula Cl₂ recebe dois. A carga inicial é +4 e a final 2×(+3)+2×(−1)=+4, confirmando o balanço."
       ],
       "warnings": [
         "Oxidação e redução ocorrem de forma acoplada."
@@ -17130,10 +17150,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Agentes oxidante e redutor": {
       "theory": [
-        "O agente oxidante recebe elétrons e é reduzido; o redutor cede elétrons e é oxidado. Identifique os agentes comparando NOX inicial e final."
+        "O agente oxidante recebe elétrons e é reduzido; o redutor cede elétrons e é oxidado. Identifique os agentes comparando NOX inicial e final.",
+        "Um agente oxidante aceita elétrons no balanço formal e, consequentemente, sofre redução; um agente redutor fornece elétrons e sofre oxidação. A terminologia é definida pelo efeito sobre a espécie parceira, o que explica por que o oxidante não é a espécie oxidada. A identificação exige comparar os números de oxidação de cada elemento antes e depois da reação. Quando uma espécie contém mais de um elemento, especifique qual centro sofre alteração. A quantidade de elétrons trocada por mol depende da semirreação balanceada e pode variar com o produto e as condições. Potenciais eletroquímicos auxiliam a avaliar a tendência termodinâmica, mas não substituem informações sobre atividade, pH, complexação e cinética. Uma mesma espécie pode assumir papéis diferentes em reações distintas. Na análise de desproporcionamento, uma espécie inicial atua formalmente nos dois papéis. Evite inferir perigo ou rapidez simplesmente a partir da designação oxidante ou redutor."
       ],
       "worked": [
-        "Fe+Cu²⁺→Fe²⁺+Cu: Fe é redutor; Cu²⁺ é oxidante."
+        "Fe+Cu²⁺→Fe²⁺+Cu: Fe é redutor; Cu²⁺ é oxidante.",
+        "Na equação Zn+2Ag⁺→Zn²⁺+2Ag, o zinco passa de 0 a +2 e é o redutor. Ag⁺ passa de +1 a 0 e é o oxidante. Para 0,050 mol de Zn consumido, são cedidos 0,100 mol de elétrons e reduzidos 0,100 mol de Ag⁺. A carga em ambos os lados é +2 na equação unitária."
       ],
       "warnings": [
         "Não nomeie o agente pelo processo que ele sofre: o oxidante promove a oxidação da outra espécie."
@@ -17144,10 +17166,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Ácidos e bases": {
       "theory": [
-        "Pelo conceito de Brønsted–Lowry, ácido doa próton e base aceita próton. Os pares conjugados diferem por um H⁺."
+        "Pelo conceito de Brønsted–Lowry, ácido doa próton e base aceita próton. Os pares conjugados diferem por um H⁺.",
+        "Os conceitos de ácido e base descrevem diferentes aspectos das transformações químicas. Arrhenius enfatiza o aumento de H₃O⁺ ou OH⁻ em água; Brønsted–Lowry interpreta ácidos como doadores de prótons e bases como aceptores. Lewis amplia o conceito para espécies que aceitam ou doam pares eletrônicos. Um par conjugado de Brønsted–Lowry difere por um próton e pela carga correspondente. Espécies anfipróticas, como água em contextos apropriados, podem atuar como ácido ou base conforme o parceiro. A força de um ácido ou base é caracterizada pelo equilíbrio de transferência, não pela quantidade inicialmente dissolvida. Ácidos polipróticos podem apresentar constantes sucessivas diferentes. Uma reação ácido-base não exige necessariamente a formação de água, dependendo da definição e do meio. O balanço estequiométrico deve considerar quantos prótons são efetivamente transferidos na transformação representada. Para determinar o pH após reação, é necessário analisar a composição residual e os equilíbrios."
       ],
       "worked": [
-        "NH₃+H₂O⇌NH₄⁺+OH⁻: NH₃ aceita próton e atua como base; água atua como ácido nesse sentido."
+        "NH₃+H₂O⇌NH₄⁺+OH⁻: NH₃ aceita próton e atua como base; água atua como ácido nesse sentido.",
+        "Em NH₃+H₂O⇌NH₄⁺+OH⁻, NH₃ aceita um próton e atua como base; H₂O doa próton e atua como ácido. Os pares conjugados são NH₄⁺/NH₃ e H₂O/OH⁻. Se 0,10 mol de NH₃ sofresse protonação completa por quantidade suficiente de ácido, formaria 0,10 mol de NH₄⁺. Em água sem ácido adicional, a extensão é limitada pelo equilíbrio."
       ],
       "warnings": [
         "Água pode agir como ácido ou base conforme o parceiro."
@@ -17158,10 +17182,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Neutralização": {
       "theory": [
-        "Neutralização é uma reação ácido-base; para ácido forte e hidróxido forte, H₃O⁺+OH⁻→2H₂O. A quantidade necessária segue os coeficientes da reação."
+        "Neutralização é uma reação ácido-base; para ácido forte e hidróxido forte, H₃O⁺+OH⁻→2H₂O. A quantidade necessária segue os coeficientes da reação.",
+        "Uma neutralização consiste em transformação ácido-base na qual prótons são transferidos a uma base. Para ácido forte monoprótico e hidróxido forte em água, a equação iônica líquida usual é H₃O⁺+OH⁻→2H₂O. A razão molar pode ser diferente de um para um na equação molecular quando ácido ou base apresenta mais de um equivalente reativo. Determine primeiro as quantidades de matéria pela concentração e volume, depois compare os equivalentes estequiométricos. O ponto de equivalência corresponde à proporção de reação prevista, enquanto o ponto final de uma titulação é a indicação experimental empregada para estimá-lo. O pH no ponto de equivalência não é sempre sete, pois os produtos podem sofrer hidrólise e a temperatura influencia o equilíbrio da água. Quando há excesso de ácido ou base, calcule a quantidade remanescente e o volume final antes de estimar o pH. O cálculo pressupõe condições e reações claramente especificadas."
       ],
       "worked": [
-        "H₂SO₄+2NaOH→Na₂SO₄+2H₂O: para neutralização estequiométrica completa de 0,1 mol de ácido, são necessários 0,2 mol de NaOH."
+        "H₂SO₄+2NaOH→Na₂SO₄+2H₂O: para neutralização estequiométrica completa de 0,1 mol de ácido, são necessários 0,2 mol de NaOH.",
+        "Considere neutralização ideal de 25 mL de HCl 0,20 mol/L com NaOH 0,10 mol/L. O ácido fornece 0,025×0,20=0,005 mol. Como a proporção é 1:1, o volume equivalente de base é 0,005/0,10=0,050 L, ou 50 mL. Para ácido e base fortes, a solução ideal no ponto de equivalência tem pH aproximadamente 7 a 25 °C, desprezando efeitos de atividade."
       ],
       "warnings": [
         "A equivalência ácido-base não garante pH exatamente 7 em todos os sistemas."
@@ -17172,10 +17198,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Precipitação": {
       "theory": [
-        "Precipitação ocorre quando a formação de uma fase sólida é favorecida, por exemplo quando o produto de atividades iônicas supera Kps. A equação iônica líquida destaca as espécies participantes."
+        "Precipitação ocorre quando a formação de uma fase sólida é favorecida, por exemplo quando o produto de atividades iônicas supera Kps. A equação iônica líquida destaca as espécies participantes.",
+        "A precipitação consiste na formação de uma fase sólida a partir de espécies presentes em solução. A tendência termodinâmica pode ser avaliada comparando o produto de atividades iônicas Qps com a constante de solubilidade Kps. Se Qps supera Kps, a formação de sólido é favorecida, embora nucleação e crescimento possam introduzir atrasos cinéticos. Se Qps é inferior a Kps, uma fase sólida disponível pode dissolver-se até atingir equilíbrio ou ser totalmente consumida. Para escrever a equação iônica líquida, represente eletrólitos fortes solúveis como íons e mantenha o precipitado como sólido. Cancele somente íons espectadores presentes de forma idêntica em ambos os lados. Diluição após mistura, presença de íons comuns, pH e complexação podem alterar a previsão. A massa de precipitado calculada por estequiometria é um limite ideal quando a solubilidade residual é desprezível. Um precipitado visualmente semelhante a outro não garante a mesma composição."
       ],
       "worked": [
-        "Ba²⁺+SO₄²⁻→BaSO₄(s); íons espectadores podem ser omitidos da equação iônica líquida."
+        "Ba²⁺+SO₄²⁻→BaSO₄(s); íons espectadores podem ser omitidos da equação iônica líquida.",
+        "Em um modelo ideal Ag⁺+Cl⁻→AgCl(s), misturam-se 0,020 mol de Ag⁺ e 0,030 mol de Cl⁻. Admitindo precipitação praticamente completa, Ag⁺ é limitante e formam-se aproximadamente 0,020 mol de AgCl. Com M≈143,3 g/mol, a massa teórica é 2,87 g. Restam aproximadamente 0,010 mol de cloreto em excesso, além das pequenas quantidades dissolvidas determinadas pelo equilíbrio."
       ],
       "warnings": [
         "Nem toda mistura de sais produz precipitado."
@@ -17186,10 +17214,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Mol e quantidade de matéria": {
       "theory": [
-        "O mol é a unidade SI de quantidade de matéria e corresponde exatamente a 6,02214076×10²³ entidades especificadas. Os coeficientes químicos relacionam quantidades em mol."
+        "O mol é a unidade SI de quantidade de matéria e corresponde exatamente a 6,02214076×10²³ entidades especificadas. Os coeficientes químicos relacionam quantidades em mol.",
+        "O mol é a unidade de quantidade de matéria do Sistema Internacional e contém exatamente o número de Avogadro de entidades especificadas. Seu uso permite relacionar contagens microscópicas a medidas laboratoriais de massa, volume e concentração. A entidade deve ser indicada: moléculas, átomos, íons ou unidades de fórmula não representam a mesma contagem. Para uma substância pura de massa m e massa molar M, n=m/M. Para uma solução de concentração molar c, n=cV; para um gás ideal, n=PV/RT, empregando pressão e temperatura absolutas. Os coeficientes de uma equação balanceada relacionam quantidades consumidas e produzidas em mol, não massas diretamente. Quando há mais de um reagente, a extensão máxima depende do limitante. A análise dimensional ajuda a confirmar o resultado, especialmente quando volumes são fornecidos em mililitros ou massas em quilogramas. A quantidade de matéria não deve ser confundida com número de partículas, pois são grandezas diferentes."
       ],
       "worked": [
-        "Em 2H₂+O₂→2H₂O, 0,4 mol de H₂ reage com 0,2 mol de O₂ para formar 0,4 mol de água teoricamente."
+        "Em 2H₂+O₂→2H₂O, 0,4 mol de H₂ reage com 0,2 mol de O₂ para formar 0,4 mol de água teoricamente.",
+        "Em N₂+3H₂→2NH₃, uma quantidade de 0,50 mol de N₂ reage teoricamente com 1,50 mol de H₂, formando 1,00 mol de NH₃. Esse produto corresponde a aproximadamente 6,022×10²³ moléculas e contém 3 mol de átomos de hidrogênio. A massa teórica de NH₃ é aproximadamente 17 g."
       ],
       "warnings": [
         "Não confunda mol de moléculas com mol de átomos constituintes."
@@ -17200,10 +17230,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Massa molar": {
       "theory": [
-        "Massa molar permite converter massa em quantidade de matéria: n=m/M. Após a conversão, a proporção da equação balanceada determina massa teórica de produto."
+        "Massa molar permite converter massa em quantidade de matéria: n=m/M. Após a conversão, a proporção da equação balanceada determina massa teórica de produto.",
+        "Massa molar é a razão entre a massa de uma substância e sua quantidade de matéria, normalmente expressa em g/mol nos cálculos escolares. Para obtê-la a partir de uma fórmula, some as contribuições de cada elemento multiplicadas pelos respectivos índices. Parênteses e águas de hidratação exigem considerar toda a composição indicada. A massa molar converte uma massa medida em mol, permitindo aplicar as proporções de uma equação balanceada. Quando a amostra não é pura, a massa utilizada deve corresponder ao componente de interesse, e não à mistura inteira. Para obter massa teórica de produto, converta o reagente em mol, aplique a razão dos coeficientes e multiplique pela massa molar do produto. O resultado depende das hipóteses de conversão e seletividade. Diferencie massa molecular de uma única entidade em u e massa molar da substância em g/mol. Use valores atômicos e arredondamentos coerentes com a precisão dos dados."
       ],
       "worked": [
-        "Na reação CaCO₃→CaO+CO₂, 50 g de CaCO₃ (M≈100) correspondem a 0,5 mol, produzindo teoricamente 22 g de CO₂ (M≈44)."
+        "Na reação CaCO₃→CaO+CO₂, 50 g de CaCO₃ (M≈100) correspondem a 0,5 mol, produzindo teoricamente 22 g de CO₂ (M≈44).",
+        "Para 2NaHCO₃→Na₂CO₃+CO₂+H₂O, use M(NaHCO₃)=84 g/mol e M(CO₂)=44 g/mol. Uma amostra pura de 42 g contém 0,50 mol de NaHCO₃. A razão CO₂/NaHCO₃ é 1/2, portanto formam-se teoricamente 0,25 mol de CO₂, equivalentes a 11 g. A razão de massas não é igual ao coeficiente 1/2."
       ],
       "warnings": [
         "Coeficientes indicam proporções molares, não proporções diretas de massa."
@@ -17214,10 +17246,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Reagente limitante": {
       "theory": [
-        "O menor quociente nᵢ/νᵢ entre reagentes determina a extensão máxima de uma reação completa ideal. Reagentes em excesso podem permanecer após a transformação."
+        "O menor quociente nᵢ/νᵢ entre reagentes determina a extensão máxima de uma reação completa ideal. Reagentes em excesso podem permanecer após a transformação.",
+        "Em uma reação única ideal completa, o reagente limitante é aquele que se esgota primeiro segundo as proporções da equação balanceada. Para encontrá-lo, converta cada quantidade inicial em mol e divida pelo coeficiente estequiométrico positivo de consumo. O menor quociente fornece a extensão máxima da reação; quocientes iguais indicam proporção estequiométrica. A quantidade consumida de cada reagente é seu coeficiente multiplicado pela extensão, e a diferença para o valor inicial fornece a sobra. A quantidade de produto é calculada pela mesma extensão e pelo coeficiente de formação. Em amostras impuras ou soluções, determine primeiro a quantidade disponível da espécie ativa. A presença de excesso não garante maior rendimento se o outro reagente já limita a transformação. Reações reversíveis e concorrentes podem impedir o alcance do máximo ideal. A comparação deve ser baseada em quantidades de matéria normalizadas, não em massas ou volumes isolados sem conversão."
       ],
       "worked": [
-        "N₂+3H₂→2NH₃: com 2 mol de N₂ e 3 mol de H₂, os quocientes são 2 e 1. H₂ limita, formando até 2 mol de NH₃ e restando 1 mol de N₂."
+        "N₂+3H₂→2NH₃: com 2 mol de N₂ e 3 mol de H₂, os quocientes são 2 e 1. H₂ limita, formando até 2 mol de NH₃ e restando 1 mol de N₂.",
+        "Para 2Al+3Cl₂→2AlCl₃, considere 0,40 mol de Al e 0,45 mol de Cl₂. Os quocientes são 0,40/2=0,20 e 0,45/3=0,15 mol de reação. Cl₂ é limitante. Consomem-se 0,30 mol de Al e formam-se 0,30 mol de AlCl₃, restando 0,10 mol de Al. O máximo teórico não depende da quantidade de Al excedente."
       ],
       "warnings": [
         "Não escolha o limitante pela menor quantidade em mol sem normalizar os coeficientes."
@@ -17228,10 +17262,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Velocidade das reações": {
       "theory": [
-        "A velocidade depende do mecanismo, das concentrações, temperatura e outras condições. A velocidade média normalizada considera o coeficiente estequiométrico da espécie observada."
+        "A velocidade depende do mecanismo, das concentrações, temperatura e outras condições. A velocidade média normalizada considera o coeficiente estequiométrico da espécie observada.",
+        "A velocidade de uma transformação descreve a variação temporal de quantidades ou concentrações, sob condições definidas. Para aA→bB em volume constante, a velocidade normalizada é −(1/a)Δ[A]/Δt ou (1/b)Δ[B]/Δt em um intervalo. A velocidade instantânea corresponde ao limite dessa razão em intervalos muito pequenos. A concentração, temperatura, área interfacial e presença de catalisadores podem influenciar a rapidez, dependendo do mecanismo. A lei de velocidade é determinada experimentalmente; os expoentes da concentração não devem ser igualados automaticamente aos coeficientes da equação global. A energia de ativação está relacionada à dependência térmica da constante de velocidade, enquanto a diferença de energia entre produtos e reagentes é uma informação termodinâmica distinta. Um catalisador modifica o caminho reacional e acelera a aproximação ao equilíbrio, sem mudar sua constante. Em processos heterogêneos, transporte de matéria também pode limitar a velocidade observada."
       ],
       "worked": [
-        "Em A→2B, se [B] aumenta 0,6 mol/L em 30 s, a velocidade média de reação é 0,6/(2×30)=0,01 mol/(L·s)."
+        "Em A→2B, se [B] aumenta 0,6 mol/L em 30 s, a velocidade média de reação é 0,6/(2×30)=0,01 mol/(L·s).",
+        "Para 2A→B em volume constante, a concentração de A cai de 0,60 para 0,36 mol/L em 30 s. A velocidade média de consumo é 0,24/30=0,008 mol·L⁻¹·s⁻¹. A velocidade normalizada é 0,004 mol·L⁻¹·s⁻¹ e a concentração de B aumenta 0,12 mol/L. Esses valores descrevem a média do intervalo, não necessariamente a velocidade em cada instante."
       ],
       "warnings": [
         "Velocidade elevada não implica maior rendimento de equilíbrio."
@@ -17274,10 +17310,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
   "Ligações": {
     "Elétrons de valência": {
       "theory": [
-        "Elétrons de valência são os que participam mais diretamente da formação de ligações. Para elementos representativos, a configuração externa auxilia a construção de estruturas de Lewis."
+        "Elétrons de valência são os que participam mais diretamente da formação de ligações. Para elementos representativos, a configuração externa auxilia a construção de estruturas de Lewis.",
+        "Elétrons de valência são os elétrons envolvidos mais diretamente nas interações de ligação e na reatividade. Nos elementos representativos, a configuração externa ns e np normalmente permite contar esses elétrons. Elementos de transição podem utilizar também elétrons d, exigindo atenção ao contexto químico. Para construir estruturas de Lewis, some os elétrons de valência dos átomos, acrescente elétrons para cargas negativas e subtraia para cargas positivas. Distribua pares ligantes e não ligantes respeitando as restrições eletrônicas e as possibilidades estruturais. A regra do octeto orienta muitos elementos representativos, mas admite exceções. Elétrons de valência não são sinônimo de estado de oxidação, que é uma atribuição formal da distribuição de elétrons. A formação de ligações depende do balanço energético e da estrutura molecular; não basta contar elétrons para determinar estabilidade, geometria ou reatividade. A contagem de elétrons disponíveis deve ser conferida ao final de qualquer representação."
       ],
       "worked": [
-        "O oxigênio tem seis elétrons de valência; em H₂O forma duas ligações e apresenta dois pares não ligantes na estrutura de Lewis."
+        "O oxigênio tem seis elétrons de valência; em H₂O forma duas ligações e apresenta dois pares não ligantes na estrutura de Lewis.",
+        "Para NH₄⁺, nitrogênio contribui com cinco elétrons de valência, quatro hidrogênios contribuem com quatro e a carga +1 exige subtrair um. Total: oito elétrons. Quatro ligações N–H utilizam os oito, sem par não ligante no N. A carga formal do nitrogênio é 5−0−4=+1, e cada H apresenta carga formal zero."
       ],
       "warnings": [
         "Não trate todos os elétrons internos como igualmente disponíveis para ligações."
@@ -17288,10 +17326,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Ligação iônica": {
       "theory": [
-        "Ligação iônica descreve a atração eletrostática em estruturas formadas por cátions e ânions. A estabilidade do sólido resulta da interação coletiva entre íons e outros fatores energéticos."
+        "Ligação iônica descreve a atração eletrostática em estruturas formadas por cátions e ânions. A estabilidade do sólido resulta da interação coletiva entre íons e outros fatores energéticos.",
+        "A ligação iônica descreve interações predominantemente eletrostáticas entre íons de cargas opostas em uma estrutura. A estabilidade de um cristal resulta de atrações e repulsões entre muitas espécies, e não apenas de um par isolado. A formação de um sólido iônico envolve um balanço energético que inclui formação dos íons e organização da rede. A fórmula de um composto iônico informa a proporção mínima de íons necessária à neutralidade, não necessariamente uma molécula discreta. Em estado sólido, muitos materiais iônicos apresentam baixa condutividade elétrica porque os íons estão restritos à estrutura; quando fundidos ou dissolvidos de modo apropriado, a mobilidade iônica pode permitir condução. A solubilidade depende do balanço entre interações da rede, solvatação e entropia. O caráter de ligação pode incluir contribuição covalente, especialmente quando há polarização intensa. Não existe uma fronteira universal e rígida definida somente por diferença de eletronegatividade."
       ],
       "worked": [
-        "Mg²⁺ e O²⁻ formam MgO na proporção 1:1; no sólido, os íons integram uma rede cristalina."
+        "Mg²⁺ e O²⁻ formam MgO na proporção 1:1; no sólido, os íons integram uma rede cristalina.",
+        "Para combinar Mg²⁺ e PO₄³⁻ em uma fórmula neutra, o mínimo múltiplo comum de 2 e 3 é 6. São necessários três Mg²⁺ e dois PO₄³⁻, resultando em Mg₃(PO₄)₂. A soma das cargas é 3×(+2)+2×(−3)=0. Uma unidade de fórmula contém três magnésios, dois fósforos e oito oxigênios."
       ],
       "warnings": [
         "Um cristal iônico não é normalmente conjunto de moléculas isoladas MgO."
@@ -17302,10 +17342,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Ligação covalente": {
       "theory": [
-        "Ligações covalentes envolvem distribuição compartilhada de densidade eletrônica entre átomos. Podem apresentar polaridade, diferentes ordens de ligação e deslocalização."
+        "Ligações covalentes envolvem distribuição compartilhada de densidade eletrônica entre átomos. Podem apresentar polaridade, diferentes ordens de ligação e deslocalização.",
+        "Ligações covalentes envolvem densidade eletrônica compartilhada entre centros atômicos. No modelo localizado de Lewis, pares de elétrons são representados entre átomos; em descrições quânticas, orbitais moleculares podem se estender por vários centros. A sobreposição frontal de orbitais pode originar uma ligação sigma, enquanto sobreposição lateral pode contribuir para ligações pi. O compartilhamento não precisa ser igual: diferenças de eletronegatividade e ambiente molecular podem polarizar a densidade. Ligações simples, duplas e triplas apresentam ordens diferentes e, em séries comparáveis, podem ter comprimentos e energias distintos. Em sistemas conjugados, estruturas de ressonância representam deslocalização que não é adequadamente descrita por uma única fórmula localizada. Compostos covalentes podem formar moléculas discretas ou redes extensas, com propriedades macroscópicas muito diferentes. A covalência não implica automaticamente baixa temperatura de fusão ou ausência de condução. Avalie a estrutura completa e suas interações."
       ],
       "worked": [
-        "Em H₂, dois átomos compartilham densidade eletrônica em uma ligação; em HCl, a distribuição é assimétrica."
+        "Em H₂, dois átomos compartilham densidade eletrônica em uma ligação; em HCl, a distribuição é assimétrica.",
+        "Em O₂, a estrutura de Lewis usual apresenta O=O, com dois pares não ligantes em cada oxigênio. A contagem utiliza 12 elétrons de valência: quatro na dupla ligação e oito nos pares não ligantes. Em N₂, existem dez elétrons, dos quais seis na ligação tripla e quatro em pares não ligantes. Esses desenhos são úteis para contagem; propriedades magnéticas do O₂ exigem descrição mais completa por orbitais moleculares."
       ],
       "warnings": [
         "Compartilhamento não implica divisão exatamente igual da densidade eletrônica."
@@ -17316,10 +17358,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Ligação metálica": {
       "theory": [
-        "Nos metais, elétrons deslocalizados e estrutura de bandas contribuem para coesão, condução elétrica e propriedades mecânicas. A organização cristalina também é relevante."
+        "Nos metais, elétrons deslocalizados e estrutura de bandas contribuem para coesão, condução elétrica e propriedades mecânicas. A organização cristalina também é relevante.",
+        "A ligação metálica está relacionada à coesão de estruturas em que elétrons de valência podem ocupar estados deslocalizados ao longo do material. O modelo de centros positivos e elétrons móveis é uma aproximação introdutória; a teoria de bandas fornece uma descrição mais detalhada dos estados disponíveis e do transporte eletrônico. A mobilidade de portadores contribui para condutividade elétrica e térmica, mas esses valores dependem de temperatura, impurezas e defeitos. Maleabilidade e ductilidade relacionam-se à possibilidade de deformação da estrutura cristalina sem ruptura imediata, envolvendo movimento de discordâncias. Ligas metálicas podem apresentar propriedades distintas das dos elementos puros por alterações de composição e microestrutura. Nem todos os metais têm a mesma dureza, densidade ou resistência. A ligação metálica não implica ausência de organização cristalina, e materiais amorfos metálicos também podem existir. Para explicar uma propriedade macroscópica, considere tanto a estrutura eletrônica quanto o arranjo e histórico do material."
       ],
       "worked": [
-        "Uma diferença de potencial em cobre estabelece campo elétrico que produz movimento médio dos portadores de carga."
+        "Uma diferença de potencial em cobre estabelece campo elétrico que produz movimento médio dos portadores de carga.",
+        "Dois fios hipotéticos do mesmo comprimento e seção apresentam resistividades de 2,0×10⁻⁸ e 8,0×10⁻⁸ Ω·m. Pela relação R=ρL/A, o segundo tem resistência quatro vezes maior. Se o primeiro possui R=0,50 Ω, o segundo possui 2,0 Ω. A comparação ilustra diferenças de transporte mesmo entre materiais metálicos; não se deduz a resistividade apenas do número de elétrons de valência."
       ],
       "warnings": [
         "Não explique toda propriedade metálica apenas por um modelo literal de mar de elétrons."
@@ -17330,10 +17374,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Por que átomos se ligam": {
       "theory": [
-        "Uma ligação estável corresponde a configuração energeticamente favorável em relação aos fragmentos separados sob condições definidas. A atração e a repulsão determinam a distância de equilíbrio."
+        "Uma ligação estável corresponde a configuração energeticamente favorável em relação aos fragmentos separados sob condições definidas. A atração e a repulsão determinam a distância de equilíbrio.",
+        "A formação de uma ligação ocorre quando uma configuração de átomos e elétrons apresenta energia favorável em relação aos fragmentos separados, sob condições definidas. Interações atrativas entre elétrons e núcleos competem com repulsões entre cargas de mesmo sinal e efeitos quânticos associados à sobreposição eletrônica. A distância de equilíbrio corresponde a um mínimo da curva de energia potencial do modelo considerado. Em distâncias muito pequenas, contribuições repulsivas tornam a configuração desfavorável; em distâncias grandes, a interação diminui. A formação de uma ligação estável libera energia na comparação apropriada, e sua dissociação exige energia. A estabilidade de um processo químico completo depende também de entropia, temperatura, pressão e outras ligações ou interações. A regra do octeto é uma ferramenta de contagem, não a causa universal de todas as ligações. Átomos não possuem intenções; sua organização decorre das interações físicas e das condições do sistema."
       ],
       "worked": [
-        "Ao aproximar dois H, existe uma distância em que a energia da molécula é menor que a dos átomos separados; compressão adicional eleva repulsões."
+        "Ao aproximar dois H, existe uma distância em que a energia da molécula é menor que a dos átomos separados; compressão adicional eleva repulsões.",
+        "Em um perfil energético hipotético, dois átomos separados definem energia zero. A configuração ligada apresenta mínimo em −250 kJ/mol de pares. A dissociação ideal até os mesmos fragmentos requer 250 kJ/mol, enquanto a formação libera essa quantidade na comparação inversa. Uma configuração comprimida com energia +50 kJ/mol é desfavorável em relação aos fragmentos. O valor não determina a velocidade de formação da ligação."
       ],
       "warnings": [
         "Átomos não se ligam por intenção de completar camadas; estabilidade depende da energia do sistema."
@@ -17344,10 +17390,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Regra do octeto": {
       "theory": [
-        "O octeto é regra heurística para muitas estruturas de elementos representativos. Há exceções: dueto do H, espécies deficientes em elétrons, radicais e estruturas hipervalentes."
+        "O octeto é regra heurística para muitas estruturas de elementos representativos. Há exceções: dueto do H, espécies deficientes em elétrons, radicais e estruturas hipervalentes.",
+        "A regra do octeto é uma heurística de Lewis segundo a qual muitos átomos de elementos representativos apresentam estruturas com oito elétrons na camada de valência ao contar pares compartilhados e não ligantes. Hidrogênio é descrito pelo dueto. Espécies como BF₃ podem apresentar deficiência eletrônica no átomo central; radicais com número ímpar de elétrons não permitem octeto completo para todos os centros. Outras representações podem envolver mais de oito elétrons ao redor de elementos a partir do terceiro período, exigindo interpretação adequada de estruturas hipervalentes e deslocalização. Não se deve preencher octetos alterando arbitrariamente o total de elétrons. Cargas formais, conectividade e possíveis estruturas de ressonância orientam a seleção de representações. A regra não determina sozinha a geometria molecular nem a estabilidade de uma espécie. Em metais de transição, outras abordagens de contagem são frequentemente mais adequadas. O objetivo é utilizar o modelo dentro de seu domínio de validade."
       ],
       "worked": [
-        "CH₄ tem quatro ligações simples em torno do C, totalizando oito elétrons compartilhados na contagem de Lewis; H tem dois."
+        "CH₄ tem quatro ligações simples em torno do C, totalizando oito elétrons compartilhados na contagem de Lewis; H tem dois.",
+        "BF₃ possui três elétrons de valência do B e 3×7 dos F, totalizando 24. Três ligações simples usam seis elétrons; três pares não ligantes em cada F utilizam os 18 restantes. Cada F completa oito elétrons ao redor, mas o B fica com seis. A estrutura demonstra uma exceção legítima ao octeto sem violar a contagem total de elétrons."
       ],
       "warnings": [
         "Não force octeto em BF₃ ou NO sem considerar suas estruturas."
@@ -17358,10 +17406,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Estruturas de Lewis": {
       "theory": [
-        "Estruturas de Lewis representam elétrons de valência, pares de ligação, pares não ligantes e cargas formais. Carga formal=V−N−B/2, com V de valência, N não ligantes e B elétrons ligantes."
+        "Estruturas de Lewis representam elétrons de valência, pares de ligação, pares não ligantes e cargas formais. Carga formal=V−N−B/2, com V de valência, N não ligantes e B elétrons ligantes.",
+        "A representação de Lewis organiza elétrons de valência em pares ligantes e não ligantes. Comece pela soma de elétrons disponíveis e ajuste pela carga total. Defina a conectividade com base na estrutura conhecida ou em hipóteses químicas justificadas; hidrogênio normalmente ocupa posição terminal. Distribua ligações e pares livres, verificando dueto, octetos e exceções. Quando necessário, converta pares livres em ligações múltiplas sem modificar o total de elétrons. Calcule cargas formais pela expressão CF=V−N−B/2, em que V é a valência do átomo isolado, N os elétrons não ligantes e B os elétrons das ligações. A soma das cargas formais deve coincidir com a carga da espécie. Estruturas de ressonância mantêm a conectividade nuclear e diferem na distribuição eletrônica representada. A estrutura real não alterna temporalmente entre desenhos. A representação de Lewis não equivale a uma medida de carga real nem de geometria tridimensional."
       ],
       "worked": [
-        "CO₂ possui 16 elétrons de valência; O=C=O completa octetos, com dois pares não ligantes em cada oxigênio."
+        "CO₂ possui 16 elétrons de valência; O=C=O completa octetos, com dois pares não ligantes em cada oxigênio.",
+        "Para NO₃⁻, o total é 5+3×6+1=24 elétrons. Uma representação possui uma ligação N=O e duas N–O simples. O N tem carga formal +1; os dois O ligados por ligação simples têm −1 cada e o O da dupla tem zero. A soma é −1. Existem três representações equivalentes quanto à posição da dupla, indicando deslocalização eletrônica."
       ],
       "warnings": [
         "Estrutura de Lewis não mostra diretamente geometria tridimensional nem toda deslocalização."
@@ -17372,10 +17422,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Ligações simples, duplas e triplas": {
       "theory": [
-        "Ordens de ligação simples, dupla e tripla correspondem, em estruturas localizadas usuais, a uma, duas e três contribuições de pares ligantes. Duplas e triplas incluem ligações π além de σ."
+        "Ordens de ligação simples, dupla e tripla correspondem, em estruturas localizadas usuais, a uma, duas e três contribuições de pares ligantes. Duplas e triplas incluem ligações π além de σ.",
+        "No modelo covalente localizado, uma ligação simples corresponde a um par de elétrons compartilhado, uma dupla a dois pares e uma tripla a três. A primeira contribuição entre dois centros é geralmente sigma, associada à sobreposição ao longo do eixo internuclear; contribuições adicionais podem ser pi, associadas à sobreposição lateral. Em séries de ligações entre os mesmos elementos e ambientes comparáveis, maior ordem frequentemente se associa a menor comprimento e maior energia de dissociação. Essa relação não é universal entre ligações de elementos e contextos distintos. Ligações pi restringem a rotação relativa, contribuindo para estereoisomeria em alcenos. A ordem efetiva pode ser não inteira em sistemas deslocalizados ou em descrições por orbitais moleculares. Não se deve interpretar estruturas de ressonância como troca periódica de ligações simples e duplas. Contagem de ligações é útil para compreender geometria, fórmula e reatividade, mas o comportamento depende do sistema eletrônico completo."
       ],
       "worked": [
-        "Etano tem C–C simples, eteno C=C e etino C≡C; para esses exemplos o comprimento C–C geralmente diminui com a ordem."
+        "Etano tem C–C simples, eteno C=C e etino C≡C; para esses exemplos o comprimento C–C geralmente diminui com a ordem.",
+        "No etano, CH₃–CH₃, existem sete ligações sigma: seis C–H e uma C–C. No eteno, CH₂=CH₂, há cinco sigma e uma pi; no etino, HC≡CH, três sigma e duas pi. A soma de contribuições ligantes entre os carbonos é, respectivamente, um, dois e três. A diferença explica a restrição de rotação associada à dupla ligação do eteno."
       ],
       "warnings": [
         "Não confunda ordem de ligação com número de vizinhos do átomo."
@@ -17386,10 +17438,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Polaridade de ligação": {
       "theory": [
-        "Uma ligação polar possui distribuição assimétrica de densidade eletrônica, frequentemente relacionada à diferença de eletronegatividade. O momento de dipolo expressa separação efetiva de cargas."
+        "Uma ligação polar possui distribuição assimétrica de densidade eletrônica, frequentemente relacionada à diferença de eletronegatividade. O momento de dipolo expressa separação efetiva de cargas.",
+        "Uma ligação polar apresenta distribuição eletrônica assimétrica, produzindo separação parcial de cargas. A eletronegatividade relativa dos átomos oferece uma estimativa qualitativa de qual extremidade tende a concentrar densidade eletrônica, mas o ambiente químico pode modificar a distribuição. O momento de dipolo elétrico relaciona a separação de carga à distância entre centros de carga, sendo uma grandeza vetorial. Diferença de eletronegatividade elevada pode indicar caráter iônico mais acentuado, sem definir um limite universal de classificação. Em ligações entre átomos idênticos no mesmo ambiente simétrico, a polarização intrínseca pode ser nula. A carga parcial não deve ser confundida com carga formal ou número de oxidação, que utilizam convenções distintas. A polaridade de uma ligação influencia interações e reatividade, mas a polaridade molecular exige a combinação de todos os dipolos e da distribuição eletrônica. Uma molécula pode conter ligações polares e ter dipolo resultante nulo."
       ],
       "worked": [
-        "Em H–F, F atrai maior densidade eletrônica e apresenta carga parcial negativa; H apresenta carga parcial positiva."
+        "Em H–F, F atrai maior densidade eletrônica e apresenta carga parcial negativa; H apresenta carga parcial positiva.",
+        "Em um modelo de duas cargas parciais ±0,20e separadas por 100 pm, o módulo do dipolo é μ=q·d. Usando e=1,602×10⁻¹⁹ C e d=1,00×10⁻¹⁰ m, μ≈3,20×10⁻³⁰ C·m, ou cerca de 0,96 debye. O cálculo representa um dipolo idealizado, não uma determinação experimental das cargas parciais de uma molécula real."
       ],
       "warnings": [
         "Cargas parciais não são necessariamente íons completos."
@@ -17400,10 +17454,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Geometria molecular": {
       "theory": [
-        "O modelo VSEPR prevê geometria pela organização dos domínios eletrônicos em torno do átomo central. Pares não ligantes influenciam os ângulos e a geometria molecular."
+        "O modelo VSEPR prevê geometria pela organização dos domínios eletrônicos em torno do átomo central. Pares não ligantes influenciam os ângulos e a geometria molecular.",
+        "O modelo de repulsão dos pares eletrônicos da camada de valência, VSEPR, organiza domínios eletrônicos ao redor de um átomo central para prever geometria qualitativa. Ligações simples, duplas ou triplas contam cada uma como um domínio, embora sua distribuição eletrônica possa afetar ângulos. Pares não ligantes também ocupam domínios, mas não aparecem como átomos na descrição da geometria molecular. Dois domínios favorecem arranjo linear; três, trigonal plano; quatro, tetraédrico no modelo ideal. Com quatro domínios, a presença de um par livre pode resultar em geometria piramidal trigonal, enquanto dois pares livres podem produzir uma estrutura angular. Os ângulos reais dependem das interações, dos elementos e dos substituintes. A geometria eletrônica deve ser distinguida da geometria dos núcleos. VSEPR é particularmente útil para moléculas simples de elementos representativos e não descreve de modo universal complexos de metais de transição."
       ],
       "worked": [
-        "CH₄ possui quatro domínios ligantes e forma tetraedro, com ângulos próximos de 109,5°. NH₃ tem geometria piramidal trigonal."
+        "CH₄ possui quatro domínios ligantes e forma tetraedro, com ângulos próximos de 109,5°. NH₃ tem geometria piramidal trigonal.",
+        "Compare CO₂, NH₃ e H₂O. CO₂ tem dois domínios ao redor do C e geometria linear, com ângulo ideal de 180°. NH₃ possui quatro domínios no N, sendo um par livre, e geometria piramidal trigonal. H₂O tem quatro domínios no O, com dois pares livres, e geometria angular. Ambos os últimos têm arranjo eletrônico aproximadamente tetraédrico, mas geometrias moleculares diferentes."
       ],
       "warnings": [
         "Uma ligação múltipla conta como um domínio no modelo básico."
@@ -17414,10 +17470,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Polaridade molecular": {
       "theory": [
-        "A polaridade da molécula depende da soma vetorial dos momentos de dipolo e da distribuição eletrônica. Ligações polares podem produzir molécula apolar se seus efeitos se cancelarem."
+        "A polaridade da molécula depende da soma vetorial dos momentos de dipolo e da distribuição eletrônica. Ligações polares podem produzir molécula apolar se seus efeitos se cancelarem.",
+        "O dipolo molecular resulta da distribuição total de cargas e pode ser interpretado qualitativamente pela soma vetorial dos dipolos associados às ligações e às demais contribuições eletrônicas. Uma molécula com ligações polares pode apresentar dipolo resultante nulo quando a simetria produz cancelamento. Em moléculas com geometria assimétrica ou substituintes diferentes, esse cancelamento pode não ocorrer. A estrutura de Lewis ajuda a determinar conectividade e pares livres, enquanto modelos geométricos fornecem a orientação espacial necessária. A presença de um par não ligante pode alterar a geometria e a distribuição eletrônica, mas não constitui critério isolado de polaridade. Moléculas sem dipolo permanente ainda interagem por dispersão e podem ser polarizadas. A polaridade influencia propriedades como interação com solventes, mas não determina sozinha solubilidade ou temperatura de ebulição. A análise deve considerar a geometria real e a simetria, não apenas a diferença de eletronegatividade."
       ],
       "worked": [
-        "CO₂ possui ligações C=O polares, mas geometria linear simétrica leva ao cancelamento. H₂O possui geometria angular e momento resultante não nulo."
+        "CO₂ possui ligações C=O polares, mas geometria linear simétrica leva ao cancelamento. H₂O possui geometria angular e momento resultante não nulo.",
+        "Em CO₂ linear e simétrico, dois dipolos C=O equivalentes apontam em direções opostas e se cancelam. Em um modelo hipotético com dois dipolos iguais de 1,5 D formando ângulo de 104°, a resultante é 2×1,5×cos(52°)≈1,85 D. Esse cálculo ilustra a soma vetorial em uma estrutura angular, sem pretender reproduzir exatamente as contribuições eletrônicas de uma molécula específica."
       ],
       "warnings": [
         "Não determine polaridade molecular apenas pela presença de ligação polar."
@@ -17428,10 +17486,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Forças de London": {
       "theory": [
-        "Forças de dispersão de London surgem de correlações entre flutuações eletrônicas. Estão presentes em todas as espécies e tendem a crescer com polarizabilidade e contato efetivo."
+        "Forças de dispersão de London surgem de correlações entre flutuações eletrônicas. Estão presentes em todas as espécies e tendem a crescer com polarizabilidade e contato efetivo.",
+        "Forças de dispersão de London resultam da correlação de flutuações instantâneas da distribuição eletrônica entre espécies próximas. Mesmo átomos e moléculas sem dipolo permanente apresentam essas interações. Sua intensidade tende a crescer com polarizabilidade, que mede a facilidade de deformar a distribuição eletrônica. Espécies maiores e com mais elétrons frequentemente são mais polarizáveis, mas forma molecular e organização também influenciam o contato efetivo. Em uma série de hidrocarbonetos isômeros, ramificação pode reduzir área de contato e alterar temperaturas de ebulição. As forças de London coexistem com interações dipolo-dipolo e ligações de hidrogênio; não desaparecem em moléculas polares. A contribuição total à coesão depende de várias interações simultâneas, e forças individuais não devem ser somadas sem um modelo adequado. Em gases nobres e muitas moléculas apolares, a dispersão constitui contribuição dominante à condensação. Compare propriedades a pressões equivalentes e considere exceções estruturais."
       ],
       "worked": [
-        "I₂ apresenta nuvem eletrônica mais polarizável que F₂ e interações de dispersão geralmente mais intensas."
+        "I₂ apresenta nuvem eletrônica mais polarizável que F₂ e interações de dispersão geralmente mais intensas.",
+        "Considere um modelo simplificado em que a energia de dispersão entre duas espécies é proporcional a −1/r⁶. Se a separação aumenta de r para 2r, o módulo da energia torna-se 1/2⁶=1/64 do valor anterior. Isso ilustra a dependência acentuada da distância no regime do modelo. Não se conclui que a temperatura de ebulição de uma substância varie pelo mesmo fator."
       ],
       "warnings": [
         "Não restrinja London a moléculas apolares: também contribui em moléculas polares."
@@ -17442,10 +17502,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Dipolo-dipolo": {
       "theory": [
-        "Interações dipolo-dipolo ocorrem entre distribuições permanentes de carga assimétricas; a energia depende de distância e orientação. Coexistem com dispersão."
+        "Interações dipolo-dipolo ocorrem entre distribuições permanentes de carga assimétricas; a energia depende de distância e orientação. Coexistem com dispersão.",
+        "Interações dipolo-dipolo surgem entre espécies com distribuição permanente assimétrica de cargas. A energia depende da orientação relativa, da distância e dos módulos dos momentos de dipolo. Configurações com extremidades de cargas parciais opostas próximas podem ser atrativas, enquanto outras orientações podem produzir repulsão. Em líquidos, movimento térmico modifica continuamente as orientações e a interação efetiva resulta de um conjunto de configurações. Essas forças não substituem as de dispersão, que estão presentes também em moléculas polares. Interações íon-dipolo envolvem uma carga líquida e uma molécula polar e constituem categoria distinta, relevante na solvatação de íons. A ligação de hidrogênio apresenta características específicas e não deve ser reduzida a qualquer interação de dipolos. A magnitude do dipolo permanente não determina isoladamente a coesão de uma substância, pois massa, forma e outras interações também contribuem. Comparações devem usar espécies e condições adequadas."
       ],
       "worked": [
-        "Moléculas de propanona possuem grupo carbonila polar e podem interagir por alinhamento favorável de dipolos."
+        "Moléculas de propanona possuem grupo carbonila polar e podem interagir por alinhamento favorável de dipolos.",
+        "CH₃Cl possui dipolo molecular permanente, enquanto CCl₄ apresenta geometria tetraédrica simétrica e dipolo resultante nulo no modelo usual. Entre moléculas de CH₃Cl há interações dipolo-dipolo e dispersão; entre moléculas de CCl₄ predomina dispersão. Isso não implica automaticamente que CH₃Cl tenha maior temperatura de ebulição, pois CCl₄ possui maior massa e polarizabilidade."
       ],
       "warnings": [
         "Moléculas polares também apresentam forças de London."
@@ -17456,10 +17518,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Ligação de hidrogênio": {
       "theory": [
-        "Ligação de hidrogênio é interação atrativa envolvendo H ligado a grupo doador e um sítio aceptor adequado. Exemplos comuns incluem O–H···O e N–H···O."
+        "Ligação de hidrogênio é interação atrativa envolvendo H ligado a grupo doador e um sítio aceptor adequado. Exemplos comuns incluem O–H···O e N–H···O.",
+        "Uma ligação de hidrogênio envolve interação atrativa entre um hidrogênio associado a grupo doador e uma região aceptora adequada. Em exemplos introdutórios, doadores incluem ligações O–H ou N–H, e aceptores frequentemente possuem pares eletrônicos disponíveis em átomos eletronegativos. A existência e a intensidade da interação dependem da geometria, da distribuição eletrônica e do ambiente. Pode ocorrer entre moléculas distintas ou dentro de uma mesma molécula, influenciando propriedades e conformações. Em água, ligações de hidrogênio contribuem para a coesão do líquido e para a estrutura do gelo; em sistemas biológicos, participam de interações importantes em proteínas e ácidos nucleicos. Uma molécula pode aceitar ligação de hidrogênio sem possuir hidrogênio doador. A interação não equivale à ligação covalente O–H ou N–H que constitui o doador, embora descrições mais completas incluam diferentes contribuições eletrônicas. A contagem de possíveis sítios não fornece automaticamente o número real de interações simultâneas."
       ],
       "worked": [
-        "Água forma rede dinâmica dessas interações, contribuindo para seu ponto de ebulição elevado em comparação a hidretos semelhantes."
+        "Água forma rede dinâmica dessas interações, contribuindo para seu ponto de ebulição elevado em comparação a hidretos semelhantes.",
+        "Compare etanol e dimetil éter, isômeros de fórmula C₂H₆O. O etanol possui grupo O–H doador e oxigênio aceptor; o éter possui oxigênio aceptor, mas não grupo O–H doador. Entre moléculas puras de etanol, há possibilidade de ligações de hidrogênio do tipo O–H···O; entre moléculas puras de dimetil éter, falta esse doador convencional. Ambos podem interagir com água."
       ],
       "warnings": [
         "Não confunda ligação de hidrogênio intermolecular com ligação covalente O–H intramolecular."
@@ -17470,10 +17534,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Solubilidade e polaridade": {
       "theory": [
-        "A dissolução depende do balanço de energia livre, incluindo interações soluto-solvente e entropia. A regra semelhante dissolve semelhante é uma aproximação útil."
+        "A dissolução depende do balanço de energia livre, incluindo interações soluto-solvente e entropia. A regra semelhante dissolve semelhante é uma aproximação útil.",
+        "A solubilidade depende da variação de energia livre associada à mistura e ao equilíbrio entre fases. Interações soluto-soluto e solvente-solvente precisam ser reorganizadas, e novas interações soluto-solvente são estabelecidas. A entropia também contribui para a tendência de dissolução. A regra semelhante dissolve semelhante resume uma tendência qualitativa: solventes polares frequentemente estabilizam espécies polares ou iônicas, e solventes apolares podem favorecer certos solutos apolares. Entretanto, a energia de rede de um sólido iônico pode dificultar sua dissolução mesmo em água. Moléculas com regiões polares e apolares apresentam comportamento dependente do tamanho relativo dessas regiões. Temperatura, pressão em sistemas gasosos, pH e complexação podem alterar a solubilidade. Miscibilidade descreve a capacidade de líquidos formarem uma fase homogênea em uma faixa de proporções; não deve ser confundida com velocidade de dissolução. Uma previsão de solubilidade exige considerar condições e composição, não somente um rótulo de polaridade."
       ],
       "worked": [
-        "NaCl pode dissolver-se em água graças à solvatação dos íons e ao balanço entre energia de rede, hidratação e entropia; óleo apolar apresenta baixa miscibilidade com água."
+        "NaCl pode dissolver-se em água graças à solvatação dos íons e ao balanço entre energia de rede, hidratação e entropia; óleo apolar apresenta baixa miscibilidade com água.",
+        "Considere um soluto hipotético com solubilidade de 20 g por 100 g de solvente X e 5 g por 100 g de solvente Y à mesma temperatura. Em 150 g de cada solvente, os máximos de equilíbrio são 30 e 7,5 g. Se forem adicionados 25 g, tudo pode dissolver-se em X; em Y, 17,5 g ficam não dissolvidos. Os dados experimentais quantificam uma diferença que a polaridade isolada não estabelece."
       ],
       "warnings": [
         "Nem todo composto polar é muito solúvel, nem todo sal se dissolve facilmente."
@@ -17484,10 +17550,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Ponto de ebulição": {
       "theory": [
-        "Ebulição ocorre quando a pressão de vapor do líquido iguala a pressão externa. A intensidade das interações intermoleculares, forma molecular e pressão afetam a temperatura de ebulição."
+        "Ebulição ocorre quando a pressão de vapor do líquido iguala a pressão externa. A intensidade das interações intermoleculares, forma molecular e pressão afetam a temperatura de ebulição.",
+        "A ebulição de um líquido ocorre quando sua pressão de vapor iguala a pressão externa, permitindo formação sustentada de vapor no interior do líquido. A pressão de vapor aumenta com a temperatura; por isso, a temperatura de ebulição depende da pressão de referência. Interações intermoleculares mais intensas geralmente dificultam a passagem de moléculas para a fase gasosa, mas massa, forma, associação e composição também influenciam a propriedade. Durante a ebulição de uma substância pura em equilíbrio a pressão constante, energia adicional pode ser destinada à mudança de fase sem elevação da temperatura. A ebulição não exige ruptura das ligações covalentes internas em uma vaporização física usual. Misturas podem apresentar comportamento mais complexo, incluindo intervalos de temperatura e azeótropos. O ponto de ebulição deve ser distinguido do ponto de fusão e da temperatura de decomposição. Compare valores em condições de pressão equivalentes e com identificação adequada da substância."
       ],
       "worked": [
-        "Etanol apresenta ponto de ebulição superior ao do dimetil éter a mesma pressão, embora ambos tenham fórmula C₂H₆O, em parte pela capacidade de formar ligações de hidrogênio entre moléculas de etanol."
+        "Etanol apresenta ponto de ebulição superior ao do dimetil éter a mesma pressão, embora ambos tenham fórmula C₂H₆O, em parte pela capacidade de formar ligações de hidrogênio entre moléculas de etanol.",
+        "Para um líquido puro hipotético, a pressão de vapor é 70 kPa a 80 °C e 101 kPa a 95 °C. Sob pressão externa de 70 kPa, o ponto de ebulição é 80 °C; sob 101 kPa, é 95 °C. A diferença de 15 °C decorre da pressão externa. Não indica alteração da identidade molecular ou da energia de ligação covalente."
       ],
       "warnings": [
         "Não confunda romper interações intermoleculares com romper ligações covalentes durante ebulição."
@@ -17498,10 +17566,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Materiais e propriedades": {
       "theory": [
-        "Propriedades macroscópicas dependem de ligações, estrutura, defeitos e microestrutura. Sólidos iônicos, moleculares, metálicos e redes covalentes apresentam comportamentos característicos."
+        "Propriedades macroscópicas dependem de ligações, estrutura, defeitos e microestrutura. Sólidos iônicos, moleculares, metálicos e redes covalentes apresentam comportamentos característicos.",
+        "As propriedades macroscópicas resultam da combinação entre natureza das ligações, organização estrutural, defeitos e condições de uso. Sólidos iônicos apresentam interações eletrostáticas coletivas e frequentemente são rígidos e frágeis; a mobilidade iônica muda entre sólido, líquido e solução. Sólidos moleculares são sustentados por interações intermoleculares, cuja intensidade varia amplamente. Redes covalentes podem apresentar elevada rigidez, mas estruturas distintas do mesmo elemento geram propriedades diferentes, como grafite e diamante. Materiais metálicos apresentam transporte eletrônico e deformação relacionados à estrutura de bandas e à microestrutura. Polímeros podem ter cadeias lineares, ramificadas ou reticuladas, influenciando processamento e comportamento mecânico. Defeitos, tratamentos térmicos, orientação e composição modificam propriedades sem necessariamente mudar o tipo predominante de ligação. A seleção de materiais exige considerar a função pretendida, as condições ambientais e ensaios pertinentes. Não deduza resistência, condutividade ou durabilidade somente da classe química."
       ],
       "worked": [
-        "Diamante possui rede covalente tridimensional rígida; grafite apresenta camadas com elétrons deslocalizados e propriedades direcionais distintas."
+        "Diamante possui rede covalente tridimensional rígida; grafite apresenta camadas com elétrons deslocalizados e propriedades direcionais distintas.",
+        "Considere três materiais hipotéticos: A conduz em estado sólido e deforma plasticamente; B não conduz como sólido, mas conduz quando fundido; C apresenta elevada rigidez e baixa condutividade em condições usuais. Os comportamentos são compatíveis, respectivamente, com material metálico, sólido iônico e determinada rede covalente. São hipóteses de classificação, que devem ser verificadas por composição e estrutura; as propriedades isoladas não identificam unicamente o material."
       ],
       "warnings": [
         "Composição química idêntica não garante mesmas propriedades: a estrutura importa."
