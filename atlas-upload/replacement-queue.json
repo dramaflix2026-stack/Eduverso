@@ -9,11 +9,11 @@
   "instructions": "Enviar uma versão por ID no diretório de entrada. Não sobrescrever imagens publicadas nem desbloquear cenas retidas antes de revisão. O arquivo é uma fila de produção, não aprovação anatômica.",
   "summary": {
     "total": 276,
-    "mapped": 218,
-    "blocked": 58,
+    "mapped": 226,
+    "blocked": 50,
     "missing": 0,
     "pending": 0,
-    "markers": 657
+    "markers": 681
   },
   "by_system": {
     "cardiovascular": {
@@ -26,19 +26,19 @@
     },
     "respiratorio": {
       "total": 32,
-      "mapped": 31,
-      "blocked": 1,
+      "mapped": 32,
+      "blocked": 0,
       "missing": 0,
       "pending": 0,
-      "markers": 93
+      "markers": 96
     },
     "digestorio": {
       "total": 32,
-      "mapped": 29,
-      "blocked": 3,
+      "mapped": 32,
+      "blocked": 0,
       "missing": 0,
       "pending": 0,
-      "markers": 87
+      "markers": 96
     },
     "urinario": {
       "total": 32,
@@ -74,11 +74,11 @@
     },
     "tegumentar": {
       "total": 32,
-      "mapped": 28,
-      "blocked": 4,
+      "mapped": 32,
+      "blocked": 0,
       "missing": 0,
       "pending": 0,
-      "markers": 84
+      "markers": 96
     },
     "sentidos": {
       "total": 32,
@@ -90,54 +90,6 @@
     }
   },
   "items": [
-    {
-      "id": 51,
-      "system": "respiratorio",
-      "topic": "Diafragma",
-      "slug": "diafragma",
-      "status": "replacement_required",
-      "upload_name": "051.webp",
-      "destination": "public/atlas-premium/respiratorio/08-diafragma-03.webp",
-      "scene": "Hiatos aórtico, esofágico e forame da cava",
-      "reason": "Imagem recebida, retida para substituição: contém inscrições incorretas e não distingue os três orifícios de forma confiável.",
-      "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
-    },
-    {
-      "id": 58,
-      "system": "digestorio",
-      "topic": "Esôfago",
-      "slug": "esofago",
-      "status": "replacement_required",
-      "upload_name": "058.webp",
-      "destination": "public/atlas-premium/digestorio/02-esofago-02.webp",
-      "scene": "Relação com traqueia e arco aórtico",
-      "reason": "Imagem retida: estruturas tubulares parecem fundidas e não distinguem esôfago, traqueia e arco aórtico com segurança.",
-      "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
-    },
-    {
-      "id": 78,
-      "system": "digestorio",
-      "topic": "Intestino delgado",
-      "slug": "intestino-delgado",
-      "status": "replacement_required",
-      "upload_name": "078.webp",
-      "destination": "public/atlas-premium/digestorio/07-intestino-delgado-02.webp",
-      "scene": "Duodeno e papila maior",
-      "reason": "Imagem retida: a projeção esférica exagerada não representa a papila duodenal com segurança.",
-      "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
-    },
-    {
-      "id": 80,
-      "system": "digestorio",
-      "topic": "Intestino delgado",
-      "slug": "intestino-delgado",
-      "status": "replacement_required",
-      "upload_name": "080.webp",
-      "destination": "public/atlas-premium/digestorio/07-intestino-delgado-04.webp",
-      "scene": "Vilosidades e criptas intestinais em detalhe",
-      "reason": "Imagem retida: projeções aparentam cavidades internas abertas; não distingue vilosidades e criptas histológicas corretamente.",
-      "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
-    },
     {
       "id": 118,
       "system": "endocrino",
@@ -583,54 +535,6 @@
       "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
     },
     {
-      "id": 235,
-      "system": "tegumentar",
-      "topic": "Glândulas",
-      "slug": "glandulas",
-      "status": "replacement_required",
-      "upload_name": "235.webp",
-      "destination": "public/atlas-premium/tegumentar/06-glandulas-03.webp",
-      "scene": "Glândula apócrina associada ao folículo",
-      "reason": "Imagem retida: O tecido lobulado funde-se ao bulbo piloso sem delimitar glândula, ducto e folículo de modo confiável.",
-      "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
-    },
-    {
-      "id": 238,
-      "system": "tegumentar",
-      "topic": "Receptores",
-      "slug": "receptores",
-      "status": "replacement_required",
-      "upload_name": "238.webp",
-      "destination": "public/atlas-premium/tegumentar/07-receptores-02.webp",
-      "scene": "Corpúsculo de Meissner em papila dérmica",
-      "reason": "Imagem retida: Uma estrutura tubular sai do receptor e forma alça acima da epiderme, configuração incompatível com a inervação normal.",
-      "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
-    },
-    {
-      "id": 240,
-      "system": "tegumentar",
-      "topic": "Receptores",
-      "slug": "receptores",
-      "status": "replacement_required",
-      "upload_name": "240.webp",
-      "destination": "public/atlas-premium/tegumentar/07-receptores-04.webp",
-      "scene": "Complexo célula de Merkel e terminação nervosa",
-      "reason": "Imagem retida: A massa celular externa e o corpo nervoso ramificado não correspondem à organização de um complexo receptor cutâneo reconhecível.",
-      "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
-    },
-    {
-      "id": 241,
-      "system": "tegumentar",
-      "topic": "Cicatrização",
-      "slug": "cicatrizacao",
-      "status": "replacement_required",
-      "upload_name": "241.webp",
-      "destination": "public/atlas-premium/tegumentar/08-cicatrizacao-01.webp",
-      "scene": "Ferida superficial com coágulo inicial ilustrativo não gráfico",
-      "reason": "Imagem retida: A massa elevada não permite distinguir coágulo, crosta ou tecido de granulação; a arquitetura da ferida não é demonstrada.",
-      "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
-    },
-    {
       "id": 252,
       "system": "sentidos",
       "topic": "Retina",
@@ -1020,6 +924,78 @@
       "schematic": "public/atlas-premium/urinario/08-equilibrio-hidrico-04-schematic.svg",
       "previous_status": "replacement_required",
       "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-8-endocrine-regulation-of-kidney-function",
+      "markers": 3
+    },
+    {
+      "id": 51,
+      "system": "respiratorio",
+      "original": "public/atlas-premium/respiratorio/08-diafragma-03.webp",
+      "schematic": "public/atlas-premium/respiratorio/08-diafragma-03-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://teachmeanatomy.info/thorax/muscles/diaphragm/",
+      "markers": 3
+    },
+    {
+      "id": 58,
+      "system": "digestorio",
+      "original": "public/atlas-premium/digestorio/02-esofago-02.webp",
+      "schematic": "public/atlas-premium/digestorio/02-esofago-02-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-3-the-mouth-pharynx-and-esophagus",
+      "markers": 3
+    },
+    {
+      "id": 78,
+      "system": "digestorio",
+      "original": "public/atlas-premium/digestorio/07-intestino-delgado-02.webp",
+      "schematic": "public/atlas-premium/digestorio/07-intestino-delgado-02-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines",
+      "markers": 3
+    },
+    {
+      "id": 80,
+      "system": "digestorio",
+      "original": "public/atlas-premium/digestorio/07-intestino-delgado-04.webp",
+      "schematic": "public/atlas-premium/digestorio/07-intestino-delgado-04-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines",
+      "markers": 3
+    },
+    {
+      "id": 235,
+      "system": "tegumentar",
+      "original": "public/atlas-premium/tegumentar/06-glandulas-03.webp",
+      "schematic": "public/atlas-premium/tegumentar/06-glandulas-03-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-2-accessory-structures-of-the-skin",
+      "markers": 3
+    },
+    {
+      "id": 238,
+      "system": "tegumentar",
+      "original": "public/atlas-premium/tegumentar/07-receptores-02.webp",
+      "schematic": "public/atlas-premium/tegumentar/07-receptores-02-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology/pages/14-1-sensory-perception",
+      "markers": 3
+    },
+    {
+      "id": 240,
+      "system": "tegumentar",
+      "original": "public/atlas-premium/tegumentar/07-receptores-04.webp",
+      "schematic": "public/atlas-premium/tegumentar/07-receptores-04-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology/pages/14-1-sensory-perception",
+      "markers": 3
+    },
+    {
+      "id": 241,
+      "system": "tegumentar",
+      "original": "public/atlas-premium/tegumentar/08-cicatrizacao-01.webp",
+      "schematic": "public/atlas-premium/tegumentar/08-cicatrizacao-01-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/4-6-tissue-injury-and-aging",
       "markers": 3
     }
   ]

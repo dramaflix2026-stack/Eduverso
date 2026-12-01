@@ -607,9 +607,32 @@ export const sceneOverrides:Record<number,Partial<ExpandedScene>&{blocked?:boole
     ]
   },
   "51": {
-    "label": "Hiatos diafragmáticos",
-    "description": "Imagem recebida, retida para substituição: contém inscrições incorretas e não distingue os três orifícios de forma confiável.",
-    "blocked": true
+    "label": "Aberturas do diafragma",
+    "description": "Esquema vetorial didático original, sem escala. Vista esquemática orientada com a porção anterior acima e o lado direito do paciente à esquerda da figura. O hiato aórtico está posterior aos pilares; as posições são projeções em um plano.",
+    "blocked": false,
+    "file": "08-diafragma-03-schematic.svg",
+    "ready": true,
+    "mapped": true,
+    "points": [
+      {
+        "name": "Forame da veia cava",
+        "x": 37,
+        "y": 41,
+        "description": "Abertura no centro tendíneo direito, aproximadamente em T8."
+      },
+      {
+        "name": "Hiato esofágico",
+        "x": 55,
+        "y": 58,
+        "description": "Abertura muscular por onde passa o esôfago, aproximadamente em T10."
+      },
+      {
+        "name": "Hiato aórtico",
+        "x": 50,
+        "y": 80,
+        "description": "Passagem posterior ao diafragma entre os pilares, aproximadamente em T12."
+      }
+    ]
   },
   "52": {
     "label": "Relações toracoabdominais",
@@ -762,9 +785,32 @@ export const sceneOverrides:Record<number,Partial<ExpandedScene>&{blocked?:boole
     ]
   },
   "58": {
-    "label": "Relações mediastinais",
-    "description": "Imagem retida: estruturas tubulares parecem fundidas e não distinguem esôfago, traqueia e arco aórtico com segurança.",
-    "blocked": true
+    "label": "Esôfago e relações no mediastino",
+    "description": "Esquema vetorial didático original, sem escala. Esquema lateral simplificado: anterior à esquerda; traqueia anterior ao esôfago e arco aórtico projetado lateralmente. Os órgãos são separados para facilitar a identificação.",
+    "blocked": false,
+    "file": "02-esofago-02-schematic.svg",
+    "ready": true,
+    "mapped": true,
+    "points": [
+      {
+        "name": "Traqueia",
+        "x": 35,
+        "y": 36,
+        "description": "Via aérea situada à frente do esôfago na região cervical e no mediastino superior."
+      },
+      {
+        "name": "Esôfago",
+        "x": 67,
+        "y": 72,
+        "description": "Tubo muscular que conduz o alimento ao estômago."
+      },
+      {
+        "name": "Arco aórtico",
+        "x": 39,
+        "y": 23,
+        "description": "Curvatura da aorta torácica que mantém relação com o esôfago."
+      }
+    ]
   },
   "59": {
     "label": "Corte da parede esofágica",
@@ -1244,9 +1290,32 @@ export const sceneOverrides:Record<number,Partial<ExpandedScene>&{blocked?:boole
     ]
   },
   "78": {
-    "label": "Papila duodenal maior",
-    "description": "Imagem retida: a projeção esférica exagerada não representa a papila duodenal com segurança.",
-    "blocked": true
+    "label": "Duodeno e papila duodenal maior",
+    "description": "Esquema vetorial didático original, sem escala. Corte aberto simplificado da porção descendente, à direita da figura. Uma pequena papila assinala a região de abertura da ampola hepatopancreática, quando presente.",
+    "blocked": false,
+    "file": "07-intestino-delgado-02-schematic.svg",
+    "ready": true,
+    "mapped": true,
+    "points": [
+      {
+        "name": "Duodeno descendente",
+        "x": 79,
+        "y": 65,
+        "description": "Porção do intestino delgado que recebe secreções biliares e pancreáticas."
+      },
+      {
+        "name": "Papila duodenal maior",
+        "x": 70,
+        "y": 49,
+        "description": "Elevação discreta da mucosa onde habitualmente desemboca a ampola hepatopancreática."
+      },
+      {
+        "name": "Ducto colédoco",
+        "x": 25,
+        "y": 28,
+        "description": "Conduz bile em direção ao duodeno."
+      }
+    ]
   },
   "79": {
     "label": "Pregas circulares intestinais",
@@ -1274,9 +1343,32 @@ export const sceneOverrides:Record<number,Partial<ExpandedScene>&{blocked?:boole
     ]
   },
   "80": {
-    "label": "Vilosidades e criptas",
-    "description": "Imagem retida: projeções aparentam cavidades internas abertas; não distingue vilosidades e criptas histológicas corretamente.",
-    "blocked": true
+    "label": "Vilosidades e criptas intestinais",
+    "description": "Esquema vetorial didático original, sem escala. Corte ampliado conceitual da mucosa. As vilosidades projetam-se para a luz e as criptas são invaginações entre elas; o centro das vilosidades contém tecido conjuntivo e vasos.",
+    "blocked": false,
+    "file": "07-intestino-delgado-04-schematic.svg",
+    "ready": true,
+    "mapped": true,
+    "points": [
+      {
+        "name": "Vilosidade intestinal",
+        "x": 19,
+        "y": 22,
+        "description": "Projeção da mucosa que aumenta a superfície absortiva."
+      },
+      {
+        "name": "Cripta intestinal",
+        "x": 56,
+        "y": 66,
+        "description": "Invaginação epitelial entre vilosidades, com células secretoras e células-tronco."
+      },
+      {
+        "name": "Vaso quilífero central",
+        "x": 71,
+        "y": 43,
+        "description": "Capilar linfático que participa da absorção de lipídios."
+      }
+    ]
   },
   "81": {
     "label": "Intestino grosso",
@@ -4547,10 +4639,32 @@ export const sceneOverrides:Record<number,Partial<ExpandedScene>&{blocked?:boole
     "ready": true
   },
   "235": {
-    "label": "Glândula associada ao folículo",
-    "description": "Imagem retida: O tecido lobulado funde-se ao bulbo piloso sem delimitar glândula, ducto e folículo de modo confiável.",
-    "blocked": true,
-    "mapped": false
+    "label": "Glândula apócrina e folículo piloso",
+    "description": "Esquema vetorial didático original, sem escala. Corte da pele com glândula tubular enovelada na região profunda, ligada ao folículo por um ducto. A unidade não se confunde com a glândula sebácea.",
+    "blocked": false,
+    "mapped": true,
+    "file": "06-glandulas-03-schematic.svg",
+    "ready": true,
+    "points": [
+      {
+        "name": "Porção secretora apócrina",
+        "x": 74,
+        "y": 70,
+        "description": "Glândula sudorípara profunda, presente em regiões específicas do corpo."
+      },
+      {
+        "name": "Ducto apócrino",
+        "x": 61,
+        "y": 35,
+        "description": "Conduz a secreção até o folículo piloso."
+      },
+      {
+        "name": "Folículo piloso",
+        "x": 46,
+        "y": 53,
+        "description": "Estrutura que envolve a raiz do pelo."
+      }
+    ]
   },
   "236": {
     "label": "Unidade pilossebácea em modelo conceitual",
@@ -4603,10 +4717,32 @@ export const sceneOverrides:Record<number,Partial<ExpandedScene>&{blocked?:boole
     ]
   },
   "238": {
-    "label": "Corpúsculo sensorial cutâneo",
-    "description": "Imagem retida: Uma estrutura tubular sai do receptor e forma alça acima da epiderme, configuração incompatível com a inervação normal.",
-    "blocked": true,
-    "mapped": false
+    "label": "Corpúsculo de Meissner",
+    "description": "Esquema vetorial didático original, sem escala. Ampliação didática da papila dérmica, com receptor oval superficial abaixo da epiderme e fibra aferente que chega pela derme.",
+    "blocked": false,
+    "mapped": true,
+    "file": "07-receptores-02-schematic.svg",
+    "ready": true,
+    "points": [
+      {
+        "name": "Corpúsculo de Meissner",
+        "x": 37,
+        "y": 28,
+        "description": "Mecanorreceptor sensível ao toque leve e a vibrações de baixa frequência."
+      },
+      {
+        "name": "Papila dérmica",
+        "x": 37,
+        "y": 43,
+        "description": "Projeção do tecido conjuntivo da derme em direção à epiderme."
+      },
+      {
+        "name": "Fibra aferente",
+        "x": 47,
+        "y": 67,
+        "description": "Conduz sinais sensoriais em direção ao sistema nervoso."
+      }
+    ]
   },
   "239": {
     "label": "Corpúsculo de Pacini ampliado",
@@ -4636,16 +4772,60 @@ export const sceneOverrides:Record<number,Partial<ExpandedScene>&{blocked?:boole
     "ready": true
   },
   "240": {
-    "label": "Complexo sensorial cutâneo",
-    "description": "Imagem retida: A massa celular externa e o corpo nervoso ramificado não correspondem à organização de um complexo receptor cutâneo reconhecível.",
-    "blocked": true,
-    "mapped": false
+    "label": "Complexo célula de Merkel e terminação nervosa",
+    "description": "Esquema vetorial didático original, sem escala. Ampliação esquemática da junção dermoepidérmica. Uma célula especializada na camada basal faz contato com a terminação sensorial.",
+    "blocked": false,
+    "mapped": true,
+    "file": "07-receptores-04-schematic.svg",
+    "ready": true,
+    "points": [
+      {
+        "name": "Célula de Merkel",
+        "x": 45.5,
+        "y": 47,
+        "description": "Célula mecanossensível associada à percepção de pressão leve sustentada."
+      },
+      {
+        "name": "Disco sensorial",
+        "x": 45.5,
+        "y": 53.5,
+        "description": "Terminação nervosa que forma o complexo com a célula de Merkel."
+      },
+      {
+        "name": "Fibra aferente",
+        "x": 60,
+        "y": 70,
+        "description": "Transmite a informação tátil."
+      }
+    ]
   },
   "241": {
-    "label": "Hemostasia em ferida cutânea",
-    "description": "Imagem retida: A massa elevada não permite distinguir coágulo, crosta ou tecido de granulação; a arquitetura da ferida não é demonstrada.",
-    "blocked": true,
-    "mapped": false
+    "label": "Ferida superficial e hemostasia inicial",
+    "description": "Esquema vetorial didático original, sem escala. Corte didático não gráfico de lesão superficial que alcança a derme, com coágulo localizado no defeito e margens preservadas. Representa a fase inicial da cicatrização, sem escala temporal.",
+    "blocked": false,
+    "mapped": true,
+    "file": "08-cicatrizacao-01-schematic.svg",
+    "ready": true,
+    "points": [
+      {
+        "name": "Coágulo inicial",
+        "x": 50,
+        "y": 39,
+        "description": "Plaquetas e fibrina contribuem para a hemostasia e formam uma matriz provisória."
+      },
+      {
+        "name": "Margem epidérmica",
+        "x": 37,
+        "y": 23,
+        "description": "Epitélio adjacente à lesão, que participa da reepitelização."
+      },
+      {
+        "name": "Derme",
+        "x": 69,
+        "y": 54,
+        "description": "Tecido conjuntivo que participa da resposta inflamatória e do reparo."
+      }
+    ]
   },
   "242": {
     "label": "Inflamação em ferida cutânea",

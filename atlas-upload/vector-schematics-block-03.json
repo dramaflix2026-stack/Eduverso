@@ -1,0 +1,78 @@
+{
+  "scope": "Pranchas vetoriais originais — bloco 03 respiratório, digestório e tegumentar",
+  "status": "revisão especializada e visual em navegador pendentes",
+  "items": [
+    {
+      "id": 51,
+      "system": "respiratorio",
+      "original": "public/atlas-premium/respiratorio/08-diafragma-03.webp",
+      "schematic": "public/atlas-premium/respiratorio/08-diafragma-03-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://teachmeanatomy.info/thorax/muscles/diaphragm/",
+      "markers": 3
+    },
+    {
+      "id": 58,
+      "system": "digestorio",
+      "original": "public/atlas-premium/digestorio/02-esofago-02.webp",
+      "schematic": "public/atlas-premium/digestorio/02-esofago-02-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-3-the-mouth-pharynx-and-esophagus",
+      "markers": 3
+    },
+    {
+      "id": 78,
+      "system": "digestorio",
+      "original": "public/atlas-premium/digestorio/07-intestino-delgado-02.webp",
+      "schematic": "public/atlas-premium/digestorio/07-intestino-delgado-02-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines",
+      "markers": 3
+    },
+    {
+      "id": 80,
+      "system": "digestorio",
+      "original": "public/atlas-premium/digestorio/07-intestino-delgado-04.webp",
+      "schematic": "public/atlas-premium/digestorio/07-intestino-delgado-04-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines",
+      "markers": 3
+    },
+    {
+      "id": 235,
+      "system": "tegumentar",
+      "original": "public/atlas-premium/tegumentar/06-glandulas-03.webp",
+      "schematic": "public/atlas-premium/tegumentar/06-glandulas-03-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-2-accessory-structures-of-the-skin",
+      "markers": 3
+    },
+    {
+      "id": 238,
+      "system": "tegumentar",
+      "original": "public/atlas-premium/tegumentar/07-receptores-02.webp",
+      "schematic": "public/atlas-premium/tegumentar/07-receptores-02-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology/pages/14-1-sensory-perception",
+      "markers": 3
+    },
+    {
+      "id": 240,
+      "system": "tegumentar",
+      "original": "public/atlas-premium/tegumentar/07-receptores-04.webp",
+      "schematic": "public/atlas-premium/tegumentar/07-receptores-04-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology/pages/14-1-sensory-perception",
+      "markers": 3
+    },
+    {
+      "id": 241,
+      "system": "tegumentar",
+      "original": "public/atlas-premium/tegumentar/08-cicatrizacao-01.webp",
+      "schematic": "public/atlas-premium/tegumentar/08-cicatrizacao-01-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/4-6-tissue-injury-and-aging",
+      "markers": 3
+    }
+  ]
+}
