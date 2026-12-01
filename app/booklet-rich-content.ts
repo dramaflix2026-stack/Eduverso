@@ -20206,282 +20206,342 @@ const biologyEditorial:Record<string,Record<string,DeepChapter>> = {
   "Genética": {
     "Genes e cromossomos": {
       "theory": [
-        "Genes são regiões genômicas cuja informação contribui para produtos funcionais e processos regulados de expressão. Cromossomos organizam moléculas de DNA e proteínas; um cromossomo contém muitos genes."
+        "Genes são regiões genômicas cuja informação contribui para produtos funcionais e processos regulados de expressão. Cromossomos organizam moléculas de DNA e proteínas; um cromossomo contém muitos genes.",
+        "Genes são regiões de DNA relacionadas à produção de RNAs funcionais, incluindo mensageiros que orientam síntese de proteínas. Cromossomos organizam moléculas de DNA com proteínas associadas e contêm numerosos genes e regiões regulatórias. A posição de um gene é denominada locus. Em organismos diploides, cromossomos homólogos apresentam loci correspondentes, mas podem conter variantes diferentes. Cromátides irmãs são cópias produzidas durante replicação e não devem ser confundidas com cromossomos homólogos. A expressão de genes depende de mecanismos regulatórios e do contexto celular. Características complexas geralmente envolvem múltiplos genes e influências ambientais. Genes localizados no mesmo cromossomo podem apresentar ligação genética, embora recombinação possa alterar combinações herdadas. Cromossomos sexuais e autossomos apresentam particularidades na transmissão. A quantidade de genes não determina diretamente a complexidade de um organismo."
       ],
       "worked": [
-        "Em cromossomos homólogos, um locus pode conter variantes diferentes de um mesmo gene, herdadas de cada progenitor."
+        "Em cromossomos homólogos, um locus pode conter variantes diferentes de um mesmo gene, herdadas de cada progenitor.",
+        "Em um modelo diploide, um locus de pigmentação encontra-se em dois cromossomos homólogos. Um contém alelo A e outro a. O indivíduo possui genótipo Aa. Após replicação, cada cromossomo apresenta duas cromátides, mas o indivíduo continua heterozigoto, pois ainda possui as duas variantes hereditárias."
       ],
       "warnings": [
         "Um gene não corresponde necessariamente a uma única característica determinada isoladamente."
       ],
       "check": [
-        "Locus é a posição de uma região genética no genoma."
+        "Locus é a posição de uma região genética no genoma.",
+        "Distinga locus, alelo e cromossomo: locus é posição genômica, alelo é uma variante e cromossomo é uma unidade de organização do material genético."
       ]
     },
     "Alelos e genótipos": {
       "theory": [
-        "Alelos são variantes de uma região genética; genótipo descreve a constituição genética considerada. Em um locus autossômico diploide simples, AA e aa são homozigotos, Aa é heterozigoto."
+        "Alelos são variantes de uma região genética; genótipo descreve a constituição genética considerada. Em um locus autossômico diploide simples, AA e aa são homozigotos, Aa é heterozigoto.",
+        "Alelos são variantes de sequência associadas a um mesmo locus. Em um modelo diploide autossômico, o indivíduo recebe geralmente uma cópia de cada genitor. Genótipo homozigoto possui duas cópias iguais no locus considerado; heterozigoto possui cópias distintas. Uma população pode apresentar mais de dois alelos para determinado locus, embora um indivíduo diploide típico possua apenas duas cópias. A notação com letras maiúsculas e minúsculas representa convenções de modelos genéticos e não indica que um alelo seja mais comum ou benéfico. O fenótipo depende da relação funcional entre variantes, de outros genes e do ambiente. Herança pode envolver dominância completa, incompleta, codominância e outros padrões. A identificação do genótipo a partir do fenótipo nem sempre é possível, porque genótipos diferentes podem produzir características semelhantes. A probabilidade de transmissão depende do genótipo parental e do processo de segregação."
       ],
       "worked": [
-        "Em cruzamento AA×aa, todos os descendentes previstos recebem um alelo A e um a, apresentando genótipo Aa."
+        "Em cruzamento AA×aa, todos os descendentes previstos recebem um alelo A e um a, apresentando genótipo Aa.",
+        "Em um locus fictício com dominância completa, AA e Aa apresentam o fenótipo dominante, enquanto aa apresenta o recessivo. A observação do fenótipo dominante não permite distinguir diretamente AA de Aa. Um cruzamento informativo com aa pode ajudar a inferir o genótipo, mediante resultados dos descendentes e análise probabilística."
       ],
       "warnings": [
         "Letras maiúsculas e minúsculas são convenções, não propriedades físicas dos alelos."
       ],
       "check": [
-        "Em Aa, os alelos são diferentes."
+        "Em Aa, os alelos são diferentes.",
+        "Identifique heterozigose como presença de alelos diferentes em um locus diploide. A frequência de um alelo na população não define sua relação de dominância."
       ]
     },
     "Dominância e recessividade": {
       "theory": [
-        "Dominância completa descreve relação fenotípica em que o heterozigoto se assemelha ao homozigoto dominante para o caráter avaliado. Recessividade é uma relação entre variantes no contexto especificado."
+        "Dominância completa descreve relação fenotípica em que o heterozigoto se assemelha ao homozigoto dominante para o caráter avaliado. Recessividade é uma relação entre variantes no contexto especificado.",
+        "Dominância descreve a relação entre alelos quanto à expressão fenotípica em heterozigotos. Em dominância completa, o fenótipo de Aa corresponde ao de AA para a característica analisada, enquanto aa apresenta outro fenótipo. A recessividade não implica ausência física do alelo nem sua eliminação nas gerações seguintes. Um alelo recessivo pode ser transmitido por heterozigotos sem produzir o fenótipo considerado. Dominância depende do caráter observado, do contexto molecular e das condições; um alelo pode apresentar efeitos diferentes quando outras propriedades são avaliadas. A letra maiúscula é uma convenção didática, não uma medida de força ou frequência. Alelos dominantes não são necessariamente mais frequentes, saudáveis ou vantajosos. Em padrões não mendelianos simples, heterozigotos podem apresentar fenótipo intermediário ou expressão simultânea de características associadas aos dois alelos. A análise deve explicitar o modelo adotado."
       ],
       "worked": [
-        "Se A determina fenótipo dominante sob condições dadas, AA e Aa apresentam esse fenótipo, enquanto aa apresenta o recessivo."
+        "Se A determina fenótipo dominante sob condições dadas, AA e Aa apresentam esse fenótipo, enquanto aa apresenta o recessivo.",
+        "Em um cruzamento Aa × aa, o primeiro genitor fornece A ou a com probabilidade de metade, enquanto o segundo fornece a. Esperam-se 50% Aa e 50% aa, admitindo segregação regular. O heterozigoto pode transmitir a mesmo quando seu fenótipo é dominante, demonstrando que recessividade não significa desaparecimento da informação."
       ],
       "warnings": [
         "Dominante não significa mais comum, saudável ou vantajoso."
       ],
       "check": [
-        "A frequência populacional de um alelo não é determinada apenas por sua dominância."
+        "A frequência populacional de um alelo não é determinada apenas por sua dominância.",
+        "Explique por que um fenótipo dominante raro é possível. Dominância descreve expressão em heterozigotos; frequência populacional depende de processos evolutivos e históricos."
       ]
     },
     "Cruzamento monohíbrido": {
       "theory": [
-        "O cruzamento monohíbrido acompanha a segregação de um locus. Gametas recebem um dos alelos em condições mendelianas simples; probabilidades de fecundação combinam as contribuições parentais."
+        "O cruzamento monohíbrido acompanha a segregação de um locus. Gametas recebem um dos alelos em condições mendelianas simples; probabilidades de fecundação combinam as contribuições parentais.",
+        "Cruzamento monohíbrido analisa a transmissão de um locus ou característica sob hipóteses definidas. A segregação dos alelos durante formação de gametas permite determinar as probabilidades de combinações nos descendentes. Em um cruzamento entre heterozigotos Aa, cada genitor produz gametas A e a em proporções iguais no modelo mendeliano. A combinação independente de gametas fornece proporção genotípica esperada de 1 AA para 2 Aa e 1 aa. Com dominância completa, a proporção fenotípica é 3 para 1. Essas proporções são probabilidades e não exigem resultados exatos em famílias pequenas. Penetrância, viabilidade diferencial e mecanismos de transmissão podem alterar padrões observados. O cruzamento deve especificar se a característica depende de um locus, qual relação de dominância existe e quais genótipos parentais são considerados. O quadro de Punnett organiza possibilidades sem prever o resultado individual."
       ],
       "worked": [
-        "Aa×Aa gera proporção genotípica esperada 1 AA:2 Aa:1 aa. Sob dominância completa e penetrância total, a proporção fenotípica é 3:1."
+        "Aa×Aa gera proporção genotípica esperada 1 AA:2 Aa:1 aa. Sob dominância completa e penetrância total, a proporção fenotípica é 3:1.",
+        "Em quatro descendentes de Aa × Aa, espera-se em média um aa, mas podem nascer zero, um ou mais. A probabilidade de nenhum aa em quatro eventos independentes é (3/4)⁴, aproximadamente 31,6%. Isso demonstra que proporção esperada não corresponde a uma obrigação de ocorrência em cada grupo de quatro."
       ],
       "warnings": [
         "Proporções são probabilidades, não garantia para uma família pequena."
       ],
       "check": [
-        "Aa×aa fornece 50% de Aa e 50% de aa."
+        "Aa×aa fornece 50% de Aa e 50% de aa.",
+        "Diferencie proporção genotípica 1:2:1 de proporção fenotípica 3:1. A segunda exige dominância completa e outras hipóteses do modelo."
       ]
     },
     "DNA e nucleotídeos": {
       "theory": [
-        "DNA contém desoxirribonucleotídeos com bases A, T, G e C. Fitas antiparalelas complementares associam-se por pareamento de bases e outras interações."
+        "DNA contém desoxirribonucleotídeos com bases A, T, G e C. Fitas antiparalelas complementares associam-se por pareamento de bases e outras interações.",
+        "DNA é um polímero formado por desoxirribonucleotídeos, que contêm desoxirribose, fosfato e uma base nitrogenada. Ligações fosfodiéster estabelecem a continuidade covalente da cadeia e conferem direção 5′ para 3′. Duas cadeias complementares geralmente organizam-se de maneira antiparalela, com pareamento A–T e G–C em regiões típicas. Ligações de hidrogênio entre bases e interações de empilhamento contribuem para estabilidade estrutural. A sequência de bases constitui suporte para informação hereditária, mas regiões distintas possuem funções variadas. A complementaridade permite utilizar uma cadeia como molde para síntese de outra. A quantidade relativa de bases obedece a relações específicas em DNA de fita dupla com pareamento completo, sem necessariamente se aplicar a genomas de fita simples. DNA não é composto exclusivamente por genes codificadores de proteínas. A organização do material depende de proteínas e de processos celulares."
       ],
       "worked": [
-        "Para a fita 5′-ATGC-3′, a complementar alinhada é 3′-TACG-5′; escrita de 5′ para 3′, resulta GCAT."
+        "Para a fita 5′-ATGC-3′, a complementar alinhada é 3′-TACG-5′; escrita de 5′ para 3′, resulta GCAT.",
+        "Uma molécula ideal de DNA de fita dupla contém 30% de adenina entre todos os nucleotídeos. Pela complementaridade, timina também corresponde a 30%, restando 40% para guanina e citosina. Cada uma representa 20%. A relação depende de considerar as duas fitas conjuntamente e pareamento completo."
       ],
       "warnings": [
         "Não escreva a fita complementar sem considerar a orientação."
       ],
       "check": [
-        "A e T pareiam no DNA de dupla fita convencional."
+        "A e T pareiam no DNA de dupla fita convencional.",
+        "Escreva a cadeia complementar de 5′-AGTC-3′ como 3′-TCAG-5′. Observe que as cadeias têm orientações opostas e bases complementares, não sequências idênticas."
       ]
     },
     "Genes e alelos": {
       "theory": [
-        "Um locus pode apresentar múltiplas variantes em uma população, embora indivíduo diploide típico possua até dois alelos em locus autossômico de cópia única."
+        "Um locus pode apresentar múltiplas variantes em uma população, embora indivíduo diploide típico possua até dois alelos em locus autossômico de cópia única.",
+        "Um gene corresponde a uma região genômica relacionada à produção de um RNA funcional e a mecanismos associados de expressão. Alelos representam variantes hereditárias de um locus, podendo diferir em regiões codificadoras ou regulatórias. A mudança de sequência pode não produzir alteração detectável no fenótipo, ou pode modificar quantidade, estrutura ou função de produtos gênicos. Em organismos diploides, as cópias homólogas de um locus podem apresentar variantes iguais ou diferentes. Uma população pode conter múltiplas variantes e suas frequências mudam ao longo do tempo. Nem todo caráter é determinado por um único gene, pois interações entre loci e ambiente são frequentes. A identificação de um alelo não permite inferir seu efeito universal sem considerar contexto. A transmissão mendeliana descreve modelos de segregação, mas não implica que todos os genes sigam padrões fenotípicos simples."
       ],
       "worked": [
-        "No sistema ABO, os alelos Iᴬ, Iᴮ e i ilustram três variantes comuns na população; um indivíduo pode ter Iᴬi, IᴬIᴮ ou outras combinações."
+        "No sistema ABO, os alelos Iᴬ, Iᴮ e i ilustram três variantes comuns na população; um indivíduo pode ter Iᴬi, IᴬIᴮ ou outras combinações.",
+        "Um gene fictício codifica uma enzima e possui alelos E e e. Se E produz enzima funcional e e reduz sua produção, um heterozigoto pode apresentar atividade suficiente para o fenótipo usual. O efeito dependerá da quantidade necessária, mostrando que dominância pode resultar de relações bioquímicas específicas."
       ],
       "warnings": [
         "Número de alelos populacionais não equivale ao número presente em um indivíduo diploide."
       ],
       "check": [
-        "Iᴬ e Iᴮ são codominantes no sistema ABO usual."
+        "Iᴬ e Iᴮ são codominantes no sistema ABO usual.",
+        "Diferencie gene de característica: um gene é uma unidade de informação genômica; uma característica observável pode resultar da atividade combinada de muitos genes e condições ambientais."
       ]
     },
     "Cromossomos homólogos": {
       "theory": [
-        "Cromossomos homólogos possuem regiões correspondentes e frequentemente um exemplar de origem materna e outro paterna. Pareiam e podem recombinar na meiose I."
+        "Cromossomos homólogos possuem regiões correspondentes e frequentemente um exemplar de origem materna e outro paterna. Pareiam e podem recombinar na meiose I.",
+        "Cromossomos homólogos correspondem a cromossomos de um mesmo tipo que apresentam loci equivalentes em organismos diploides. Um geralmente deriva de cada genitor, embora existam variações biológicas e particularidades envolvendo cromossomos sexuais. Homólogos podem apresentar alelos diferentes, não sendo cópias necessariamente idênticas. Após replicação, cada cromossomo possui cromátides irmãs associadas. Durante prófase I da meiose, homólogos emparelham-se e recombinação pode ocorrer entre cromátides não irmãs. Na primeira divisão meiótica, homólogos são segregados, reduzindo o número de conjuntos cromossômicos. Na segunda divisão, cromátides irmãs separam-se. A distinção entre homólogos e cromátides evita confundir ploidia com quantidade de DNA. Alterações estruturais ou numéricas podem modificar o pareamento e a segregação. A identificação de pares homólogos pode utilizar organização cromossômica e marcadores genéticos."
       ],
       "worked": [
-        "Em organismo 2n=10, há cinco pares homólogos no modelo autossômico simplificado; gametas recebem cinco cromossomos após meiose normal."
+        "Em organismo 2n=10, há cinco pares homólogos no modelo autossômico simplificado; gametas recebem cinco cromossomos após meiose normal.",
+        "Uma célula 2n=4 possui dois pares de homólogos. Após fase S, há quatro cromossomos duplicados e oito cromátides. Na meiose I ideal, cada célula recebe dois cromossomos duplicados, um de cada par. Isso reduz a ploidia sem separar inicialmente todas as cromátides."
       ],
       "warnings": [
         "Homólogos não são cromátides-irmãs: podem conter alelos diferentes."
       ],
       "check": [
-        "Cromátides-irmãs resultam da replicação de um cromossomo."
+        "Cromátides-irmãs resultam da replicação de um cromossomo.",
+        "Identifique a origem da diversidade na recombinação entre cromátides não irmãs. Cromátides irmãs são produzidas pela duplicação de um cromossomo, enquanto homólogos possuem origens hereditárias distintas."
       ]
     },
     "Genótipo e fenótipo": {
       "theory": [
-        "Fenótipo corresponde a características observáveis ou mensuráveis, resultantes da constituição genética e de condições ambientais e de desenvolvimento. Penetrância e expressividade podem variar."
+        "Fenótipo corresponde a características observáveis ou mensuráveis, resultantes da constituição genética e de condições ambientais e de desenvolvimento. Penetrância e expressividade podem variar.",
+        "Genótipo descreve a constituição genética de um indivíduo em loci especificados ou, em sentido amplo, sua composição genômica. Fenótipo corresponde a características observáveis ou mensuráveis, resultantes da expressão genética e de fatores ambientais e de desenvolvimento. Um mesmo genótipo pode produzir diferenças fenotípicas em ambientes distintos, fenômeno associado à plasticidade fenotípica. Genótipos diferentes podem apresentar fenótipo semelhante em determinada condição. Penetrância descreve a proporção de indivíduos com um genótipo que apresentam uma característica definida; expressividade refere-se à variação de intensidade ou manifestação. Características quantitativas frequentemente dependem de múltiplos genes e influências ambientais. A distinção não separa fatores genéticos e ambientais como causas mutuamente exclusivas, pois podem interagir. A observação de uma diferença fenotípica não prova sua hereditariedade. Estudos controlados e dados familiares ou moleculares podem auxiliar a investigação da contribuição genética."
       ],
       "worked": [
-        "Plantas de mesmo genótipo podem apresentar alturas diferentes sob disponibilidades distintas de água e nutrientes."
+        "Plantas de mesmo genótipo podem apresentar alturas diferentes sob disponibilidades distintas de água e nutrientes.",
+        "Duas plantas geneticamente semelhantes são cultivadas em ambientes com disponibilidade de luz distinta e apresentam alturas diferentes. A diferença não exige mutação nem segregação de alelos. Por outro lado, plantas de genótipos diferentes podem ter altura semelhante em determinada condição. O fenótipo é resultado contextual, não leitura direta de uma sequência."
       ],
       "warnings": [
         "Não suponha que todo fenótipo seja determinado exclusivamente por um gene."
       ],
       "check": [
-        "Ambiente pode alterar expressão fenotípica sem mudar a sequência de DNA."
+        "Ambiente pode alterar expressão fenotípica sem mudar a sequência de DNA.",
+        "Explique por que medir altura não determina um genótipo individual. A característica pode depender de muitos loci, nutrição, condições de crescimento e outros fatores."
       ]
     },
     "Dominância": {
       "theory": [
-        "Dominância é definida pela comparação do fenótipo heterozigoto com fenótipos homozigotos. Diferentes caracteres associados ao mesmo gene podem apresentar relações distintas."
+        "Dominância é definida pela comparação do fenótipo heterozigoto com fenótipos homozigotos. Diferentes caracteres associados ao mesmo gene podem apresentar relações distintas.",
+        "Em um modelo de dominância completa, o heterozigoto apresenta o mesmo fenótipo definido para um dos homozigotos. A relação é específica para a característica analisada e não indica que uma variante suprima fisicamente a outra. Em certos casos, uma única cópia funcional fornece produto suficiente para determinada função; em outros, relações diferentes de expressão produzem fenótipos intermediários ou simultâneos. Dominância pode variar conforme contexto e escala de observação. A frequência de alelos em uma população não decorre diretamente de sua classificação como dominante ou recessivo. Seleção, deriva e história demográfica influenciam frequências. Um indivíduo com fenótipo dominante pode ser homozigoto ou heterozigoto em modelos simples, exigindo evidência adicional para identificação. O cálculo de probabilidades deve definir claramente a relação fenotípica dos genótipos, evitando interpretar a notação de letras como força biológica."
       ],
       "worked": [
-        "Se AA e Aa possuem pigmentação semelhante e aa não, A é dominante para esse caráter naquelas condições."
+        "Se AA e Aa possuem pigmentação semelhante e aa não, A é dominante para esse caráter naquelas condições.",
+        "Em um cruzamento AA × aa, todos os descendentes recebem A de um genitor e a do outro, resultando em Aa no modelo usual. Se A apresenta dominância completa, todos exibem o fenótipo dominante. O alelo a permanece presente e pode reaparecer em combinações recessivas na geração seguinte."
       ],
       "warnings": [
         "Dominância não significa que o alelo recessivo esteja fisicamente ausente ou sempre inativo."
       ],
       "check": [
-        "O heterozigoto carrega ambos os alelos."
+        "O heterozigoto carrega ambos os alelos.",
+        "Explique por que dois alelos dominantes de loci diferentes não competem necessariamente entre si. Dominância é uma relação entre variantes de um mesmo locus quanto a um caráter definido."
       ]
     },
     "Primeira lei de Mendel": {
       "theory": [
-        "A segregação dos alelos durante formação de gametas explica proporções monohíbridas. Em um heterozigoto Aa, cada alelo é transmitido com probabilidade aproximada de 1/2 sob condições mendelianas."
+        "A segregação dos alelos durante formação de gametas explica proporções monohíbridas. Em um heterozigoto Aa, cada alelo é transmitido com probabilidade aproximada de 1/2 sob condições mendelianas.",
+        "A primeira lei de Mendel, ou princípio da segregação, estabelece que as duas variantes de um locus diploide são distribuídas aos gametas durante a reprodução sexual em um modelo regular. Cada gameta recebe uma cópia do locus e a fecundação reúne contribuições parentais. A separação de cromossomos homólogos na meiose constitui base citológica importante desse padrão. Um heterozigoto Aa produz gametas A e a em proporções esperadas iguais quando não há distorção de segregação. O princípio não exige dominância completa, pois a segregação também pode ocorrer em loci com codominância ou dominância incompleta. As proporções de descendentes dependem das combinações parentais e da relação entre genótipo e fenótipo. Resultados observados em amostras finitas podem variar por acaso. A análise deve distinguir distribuição de alelos em gametas da frequência de fenótipos em descendentes."
       ],
       "worked": [
-        "No cruzamento Aa×Aa, a chance de aa é 1/2×1/2=1/4; de heterozigoto, 1/4+1/4=1/2."
+        "No cruzamento Aa×Aa, a chance de aa é 1/2×1/2=1/4; de heterozigoto, 1/4+1/4=1/2.",
+        "No cruzamento Aa × Aa, cada genitor fornece A ou a com probabilidade 1/2. A chance de AA é 1/4; a de aa, 1/4; e a de Aa é 1/4+1/4=1/2. A distribuição genotípica decorre da segregação e da combinação de contribuições parentais."
       ],
       "warnings": [
         "Segregação pressupõe condições sem distorções relevantes de transmissão."
       ],
       "check": [
-        "A proporção genotípica esperada é 1:2:1."
+        "A proporção genotípica esperada é 1:2:1.",
+        "Mostre que a segregação continua válida em dominância incompleta. Os gametas de Aa continuam contendo A ou a; muda a correspondência entre genótipo e fenótipo."
       ]
     },
     "Quadrado de Punnett": {
       "theory": [
-        "O quadro de Punnett combina gametas possíveis e suas probabilidades para representar genótipos de descendentes. Frequências dependem do cruzamento e do modelo de herança."
+        "O quadro de Punnett combina gametas possíveis e suas probabilidades para representar genótipos de descendentes. Frequências dependem do cruzamento e do modelo de herança.",
+        "O quadrado de Punnett organiza combinações possíveis de gametas a partir dos genótipos parentais. Escreva os tipos de gametas e suas probabilidades em linhas e colunas; cada célula representa uma combinação, cuja probabilidade corresponde ao produto das probabilidades parentais quando as contribuições são independentes. Em cruzamentos simples, linhas e colunas podem apresentar pesos iguais, mas isso não é obrigatório em modelos com ligação genética ou distorção de segregação. Após determinar genótipos, utilize a relação fenotípica adequada. O quadro é uma ferramenta de probabilidade, não uma previsão determinística da ordem dos descendentes. Para vários loci, a quantidade de combinações cresce e métodos de produto de probabilidades podem ser mais eficientes quando há segregação independente. Antes de calcular, identifique ploidia, loci envolvidos e genótipos parentais. A interpretação não deve extrapolar modelos escolares para riscos clínicos individuais sem evidências apropriadas."
       ],
       "worked": [
-        "Em Bb×bb, organize gametas B,b e b: metade das combinações é Bb e metade bb."
+        "Em Bb×bb, organize gametas B,b e b: metade das combinações é Bb e metade bb.",
+        "Para Aa × AA, organize gametas A e a do primeiro genitor e A do segundo. Os genótipos possíveis são AA e Aa, com probabilidade 1/2 cada. Não existe combinação aa nesse modelo. Com dominância completa, todos os descendentes apresentam fenótipo dominante apesar de dois genótipos possíveis."
       ],
       "warnings": [
         "O quadro não prevê a ordem em que filhos ou descendentes nascerão."
       ],
       "check": [
-        "Em BB×bb, todos os descendentes previstos são Bb."
+        "Em BB×bb, todos os descendentes previstos são Bb.",
+        "Verifique se as probabilidades das combinações somam um. Caso um gameta seja mais provável que outro, o tamanho visual das células do quadro não significa necessariamente probabilidade igual."
       ]
     },
     "Segunda lei de Mendel": {
       "theory": [
-        "Assortimento independente de alelos em loci não ligados, ou aproximadamente independentes, decorre da segregação cromossômica. Para AaBb, gametas AB, Ab, aB e ab podem ocorrer em iguais proporções."
+        "Assortimento independente de alelos em loci não ligados, ou aproximadamente independentes, decorre da segregação cromossômica. Para AaBb, gametas AB, Ab, aB e ab podem ocorrer em iguais proporções.",
+        "A segunda lei de Mendel descreve a segregação independente de alelos de loci distintos quando suas transmissões podem ser tratadas como independentes. A orientação dos pares de cromossomos homólogos na meiose I explica esse padrão para muitos loci localizados em cromossomos diferentes. Loci no mesmo cromossomo podem apresentar ligação genética e não obedecer integralmente à distribuição independente; recombinação pode modificar a associação. Para um indivíduo AaBb sob independência, gametas AB, Ab, aB e ab apresentam probabilidades iguais no modelo usual. Com dominância completa em ambos os loci e sem interação fenotípica, o cruzamento AaBb × AaBb produz proporção esperada 9:3:3:1. A proporção depende de hipóteses específicas e não é universal para quaisquer duas características. Epistasia pode modificar fenótipos sem necessariamente alterar a segregação genotípica. O produto de probabilidades simplifica cálculos de eventos independentes."
       ],
       "worked": [
-        "Em AaBb×AaBb com loci independentes, P(aabb)=1/4×1/4=1/16. Sob dominância completa e ausência de epistasia, espera-se 9:3:3:1 fenotípico."
+        "Em AaBb×AaBb com loci independentes, P(aabb)=1/4×1/4=1/16. Sob dominância completa e ausência de epistasia, espera-se 9:3:3:1 fenotípico.",
+        "Em AaBb × AaBb, a probabilidade de aa é 1/4 e a de bb também é 1/4. Com independência, a probabilidade de aabb é 1/4×1/4=1/16. A probabilidade de apresentar ambos os fenótipos dominantes, sob dominância completa, é 3/4×3/4=9/16."
       ],
       "warnings": [
         "Genes ligados no mesmo cromossomo podem desviar dessas proporções."
       ],
       "check": [
-        "Em AaBb independente, P(gameta Ab)=1/4."
+        "Em AaBb independente, P(gameta Ab)=1/4.",
+        "Explique por que loci ligados podem gerar desvios de 9:3:3:1. A transmissão de alelos em um cromossomo pode apresentar associações que invalidam a hipótese de independência."
       ]
     },
     "Dominância incompleta": {
       "theory": [
-        "Na dominância incompleta, o heterozigoto apresenta fenótipo distinto e frequentemente intermediário aos homozigotos. A segregação dos alelos continua ocorrendo."
+        "Na dominância incompleta, o heterozigoto apresenta fenótipo distinto e frequentemente intermediário aos homozigotos. A segregação dos alelos continua ocorrendo.",
+        "Dominância incompleta ocorre quando o heterozigoto apresenta fenótipo distinto dos dois homozigotos e frequentemente intermediário na característica analisada. O padrão não representa mistura irreversível dos alelos: cada variante permanece como informação hereditária e pode ser segregada aos gametas. A intensidade do fenótipo pode estar relacionada à quantidade ou atividade do produto gênico, mas mecanismos variam. Em um cruzamento entre heterozigotos, a proporção genotípica mendeliana de 1:2:1 pode corresponder diretamente à proporção fenotípica quando os três genótipos são distinguíveis. Dominância incompleta deve ser diferenciada de codominância, em que características associadas aos dois alelos são identificadas simultaneamente. Também não equivale a uma característica poligênica contínua, embora ambas possam produzir valores intermediários. A classificação depende da medição fenotípica e das condições. Não se deve assumir que o heterozigoto sempre apresenta valor aritmético exatamente intermediário."
       ],
       "worked": [
-        "Se RR produz flores vermelhas, rr brancas e Rr rosas, Rr×Rr gera proporção esperada 1 vermelha:2 rosas:1 branca."
+        "Se RR produz flores vermelhas, rr brancas e Rr rosas, Rr×Rr gera proporção esperada 1 vermelha:2 rosas:1 branca.",
+        "Em uma planta fictícia, VV produz flores vermelhas, BB produz flores brancas e VB produz flores rosas. Cruzando VB × VB, esperam-se 25% VV, 50% VB e 25% BB. O reaparecimento das flores brancas mostra que o alelo B não foi perdido nem permanentemente misturado com V."
       ],
       "warnings": [
         "O fenótipo intermediário não representa fusão irreversível dos alelos."
       ],
       "check": [
-        "A proporção fenotípica F2 pode coincidir com 1:2:1."
+        "A proporção fenotípica F2 pode coincidir com 1:2:1.",
+        "Diferencie dominância incompleta de dominância completa. No primeiro caso, os três genótipos podem ser fenotipicamente diferenciados; no segundo, os heterozigotos compartilham o fenótipo definido de um homozigoto."
       ]
     },
     "Codominância": {
       "theory": [
-        "Na codominância, os produtos ou características associados aos dois alelos são detectáveis no heterozigoto. Não se trata necessariamente de um fenótipo intermediário."
+        "Na codominância, os produtos ou características associados aos dois alelos são detectáveis no heterozigoto. Não se trata necessariamente de um fenótipo intermediário.",
+        "Codominância descreve situações em que produtos ou características associados aos dois alelos são identificáveis no heterozigoto. Um exemplo clássico é o sistema ABO humano, no qual os alelos Iᴬ e Iᴮ codificam atividades que permitem expressão de antígenos A e B, enquanto o alelo i usual não produz essas modificações funcionais. Iᴬ e Iᴮ são codominantes entre si e apresentam dominância sobre i no modelo escolar. A população possui múltiplos alelos, embora um indivíduo diploide típico possua duas cópias. A codominância não equivale necessariamente a um fenótipo intermediário, pois ambas as características podem ser reconhecidas. Fenótipo e genótipo nem sempre apresentam correspondência exclusiva, e variantes adicionais podem modificar a interpretação em situações reais. A análise de grupos sanguíneos para procedimentos clínicos depende de testes específicos, não apenas de cruzamentos teóricos."
       ],
       "worked": [
-        "No sistema ABO, genótipo IᴬIᴮ expressa antígenos A e B na condição usual, produzindo fenótipo AB."
+        "No sistema ABO, genótipo IᴬIᴮ expressa antígenos A e B na condição usual, produzindo fenótipo AB.",
+        "Em um cruzamento Iᴬi × Iᴮi, as combinações esperadas são IᴬIᴮ, Iᴬi, Iᴮi e ii, cada uma com probabilidade de 25%. No modelo ABO usual, correspondem aos fenótipos AB, A, B e O. O heterozigoto IᴬIᴮ expressa características associadas aos dois alelos."
       ],
       "warnings": [
         "Não confunda codominância com dominância incompleta."
       ],
       "check": [
-        "O indivíduo AB expressa ambos os antígenos usuais."
+        "O indivíduo AB expressa ambos os antígenos usuais.",
+        "Explique por que uma pessoa com fenótipo A pode apresentar IᴬIᴬ ou Iᴬi. Já no modelo usual, fenótipo AB corresponde à combinação codominante IᴬIᴮ."
       ]
     },
     "Herança ligada ao X": {
       "theory": [
-        "Genes localizados no cromossomo X apresentam padrões de transmissão associados ao sistema cromossômico sexual. Em modelos recessivos ligados ao X, indivíduos XY podem manifestar uma variante com apenas uma cópia."
+        "Genes localizados no cromossomo X apresentam padrões de transmissão associados ao sistema cromossômico sexual. Em modelos recessivos ligados ao X, indivíduos XY podem manifestar uma variante com apenas uma cópia.",
+        "Herança ligada ao X envolve loci localizados no cromossomo X. No modelo cromossômico humano XX/XY usual, indivíduos XY possuem uma única cópia de muitos loci do X fora das regiões pseudoautossômicas, condição denominada hemizigose. Por isso, determinadas variantes recessivas ligadas ao X podem expressar-se quando presentes nessa única cópia. Indivíduos XX possuem duas cópias e podem apresentar diferentes combinações, com efeitos influenciados pela inativação do X e outros mecanismos. Um pai XY transmite seu X às filhas XX no modelo usual e seu Y aos filhos XY. Uma mãe XX pode transmitir qualquer um de seus cromossomos X aos descendentes. As probabilidades dependem dos genótipos parentais, do padrão de expressão e das hipóteses adotadas. Herança ligada ao X não equivale a característica exclusiva de um sexo. Avaliação de condições reais exige informações clínicas e genéticas apropriadas."
       ],
       "worked": [
-        "Para mãe XᴬXᵃ e pai XᴬY, metade dos filhos XY previstos recebe Xᵃ; as filhas XX recebem Xᴬ paterno, sob o modelo simples."
+        "Para mãe XᴬXᵃ e pai XᴬY, metade dos filhos XY previstos recebe Xᵃ; as filhas XX recebem Xᴬ paterno, sob o modelo simples.",
+        "Considere XᴬXᵃ × XᴬY em modelo recessivo. Entre os descendentes XY, metade recebe Xᵃ da mãe; entre os XX, metade recebe Xᵃ e Xᴬ do pai. Assumindo proporção igual de XX e XY e expressão recessiva simples, a chance global de um descendente XᵃY é 1/4."
       ],
       "warnings": [
         "Não extrapole exemplos de segregação para diagnóstico individual; penetrância e outros fatores podem modificar fenótipos."
       ],
       "check": [
-        "Um pai XY transmite seu cromossomo X às filhas XX, no modelo usual."
+        "Um pai XY transmite seu cromossomo X às filhas XX, no modelo usual.",
+        "Diferencie probabilidade condicionada aos descendentes XY de probabilidade entre todos os descendentes. Os denominadores são diferentes, portanto 50% em um grupo não implica 50% no total."
       ]
     },
     "Mutação genética": {
       "theory": [
-        "Mutação é alteração da sequência ou organização do material genético. Pode envolver substituições, inserções, deleções ou rearranjos e apresentar efeitos neutros, prejudiciais ou benéficos conforme o contexto."
+        "Mutação é alteração da sequência ou organização do material genético. Pode envolver substituições, inserções, deleções ou rearranjos e apresentar efeitos neutros, prejudiciais ou benéficos conforme o contexto.",
+        "Mutação é uma alteração da sequência ou organização do material genético. Pode envolver substituição de bases, inserção, deleção ou alterações estruturais mais amplas. Em sequências codificadoras, uma substituição pode manter o aminoácido, alterar o aminoácido ou produzir um sinal de parada, conforme o códon. Inserções e deleções não múltiplas de três podem modificar a leitura de códons quando ocorrem em regiões codificadoras apropriadas. Alterações em regiões regulatórias podem influenciar a expressão gênica. Os efeitos variam de neutros a prejudiciais ou vantajosos conforme o ambiente e o contexto biológico. Mutações somáticas ocorrem em linhagens celulares do corpo e não são necessariamente transmitidas à descendência. Mutações em linhagens germinativas podem integrar material hereditário dos descendentes. Sistemas de reparo reduzem erros, mas não eliminam toda variação. Mutações fornecem matéria-prima para evolução, sem ocorrer obrigatoriamente de modo dirigido pela necessidade adaptativa."
       ],
       "worked": [
-        "Uma substituição em região codificadora pode gerar códon sinônimo, alterar aminoácido ou introduzir um sinal de parada, dependendo da sequência."
+        "Uma substituição em região codificadora pode gerar códon sinônimo, alterar aminoácido ou introduzir um sinal de parada, dependendo da sequência.",
+        "Em uma sequência hipotética, a substituição de uma base altera um códon que especificava um aminoácido para outro códon que especifica o mesmo aminoácido. Nesse caso, a alteração pode ser sinônima na proteína. Ainda assim, a sequência de DNA mudou, e outros efeitos dependem do contexto."
       ],
       "warnings": [
         "Nem toda mutação somática é transmitida aos descendentes."
       ],
       "check": [
-        "Mutação é fonte de novas variantes genéticas."
+        "Mutação é fonte de novas variantes genéticas.",
+        "Diferencie mutação de recombinação. A primeira modifica sequência ou organização genética; a segunda pode combinar variantes já presentes sem criar necessariamente novos alelos."
       ]
     },
     "Replicação do DNA": {
       "theory": [
-        "Replicação é semiconservativa: cada dupla fita resultante contém uma fita parental e uma recém-sintetizada. DNA polimerases sintetizam no sentido 5′→3′ a partir de iniciadores."
+        "Replicação é semiconservativa: cada dupla fita resultante contém uma fita parental e uma recém-sintetizada. DNA polimerases sintetizam no sentido 5′→3′ a partir de iniciadores.",
+        "A replicação do DNA copia a informação genômica antes de processos de divisão celular. O modelo semiconservativo estabelece que cada molécula resultante contém uma cadeia parental e uma cadeia recém-sintetizada. A separação local das fitas permite que sirvam de molde para síntese complementar. DNA polimerases sintetizam novas cadeias no sentido 5′ para 3′ e dependem de condições e componentes específicos. Devido à orientação antiparalela, uma cadeia pode ser sintetizada de forma mais contínua, enquanto a outra envolve fragmentos posteriormente unidos. Mecanismos de revisão e reparo contribuem para fidelidade. Em cromossomos eucarióticos, múltiplas origens permitem replicação coordenada de grandes moléculas. A replicação não corresponde à transcrição, que produz RNA. A duplicação do conteúdo de DNA antecede segregação cromossômica, mas não altera imediatamente o número de conjuntos homólogos. Erros que persistem podem produzir variantes hereditárias em linhagens celulares."
       ],
       "worked": [
-        "Na forquilha, a fita líder pode ser sintetizada continuamente, enquanto a retardada é produzida em fragmentos de Okazaki posteriormente unidos."
+        "Na forquilha, a fita líder pode ser sintetizada continuamente, enquanto a retardada é produzida em fragmentos de Okazaki posteriormente unidos.",
+        "Uma molécula inicial apresenta duas fitas parentais marcadas. Após uma rodada ideal de replicação em meio com componentes não marcados, cada molécula filha possui uma fita marcada e uma nova. Após outra rodada, das quatro moléculas resultantes, duas conservam uma fita originalmente marcada. O modelo demonstra conservação de fitas, não de moléculas inteiras."
       ],
       "warnings": [
         "As duas novas fitas não são sintetizadas em direções químicas opostas; ambas crescem 5′→3′."
       ],
       "check": [
-        "Ligase participa da união de fragmentos de DNA."
+        "Ligase participa da união de fragmentos de DNA.",
+        "Explique por que ambas as cadeias novas são sintetizadas no sentido 5′ para 3′ apesar da orientação antiparalela dos moldes. A organização das forquilhas permite estratégias diferentes de síntese."
       ]
     },
     "Transcrição": {
       "theory": [
-        "RNA polimerase utiliza uma fita de DNA como molde e sintetiza RNA no sentido 5′→3′. Em eucariontes, muitos transcritos passam por processamento, como splicing."
+        "RNA polimerase utiliza uma fita de DNA como molde e sintetiza RNA no sentido 5′→3′. Em eucariontes, muitos transcritos passam por processamento, como splicing.",
+        "Transcrição é a síntese de RNA a partir de uma sequência molde de DNA. RNA polimerases reconhecem regiões associadas à iniciação com auxílio de mecanismos regulatórios e produzem RNA no sentido 5′ para 3′. O RNA é complementar à cadeia molde e apresenta sequência correspondente à cadeia codificadora nas regiões consideradas, com uracila no lugar de timina. Em eucariontes, muitos RNAs mensageiros passam por processamento, incluindo modificações nas extremidades e remoção de íntrons em situações típicas. Splicing alternativo pode gerar diferentes produtos a partir de uma mesma região transcrita. Nem todo RNA é mensageiro: existem RNAs estruturais, regulatórios e catalíticos. A expressão gênica depende do controle da transcrição e de etapas posteriores. A transcrição não exige duplicar todo o genoma e não gera uma cadeia de aminoácidos. Em procariontes, sua organização espacial difere da encontrada em células nucleadas."
       ],
       "worked": [
-        "Para molde 3′-TAC GGA-5′, o RNA complementar é 5′-AUG CCU-3′, considerando a transcrição desse trecho."
+        "Para molde 3′-TAC GGA-5′, o RNA complementar é 5′-AUG CCU-3′, considerando a transcrição desse trecho.",
+        "Para a cadeia molde 3′-TACGGA-5′, o RNA complementar é 5′-AUGCCU-3′. A cadeia codificadora correspondente seria 5′-ATGCCT-3′. A comparação destaca a direção de síntese e a substituição de timina por uracila no RNA, sem confundir molde com cadeia codificadora."
       ],
       "warnings": [
         "Transcrição produz RNA, não diretamente proteína."
       ],
       "check": [
-        "O RNA contém uracila em lugar de timina nas bases usuais."
+        "O RNA contém uracila em lugar de timina nas bases usuais.",
+        "Identifique o produto direto da transcrição: RNA. A produção de proteína, quando aplicável, depende de tradução e pode exigir processamento prévio do RNA."
       ]
     },
     "Tradução": {
       "theory": [
-        "Ribossomos leem códons do RNA mensageiro e utilizam aminoacil-tRNAs para sintetizar polipeptídeos. Início, elongação e término dependem de fatores moleculares."
+        "Ribossomos leem códons do RNA mensageiro e utilizam aminoacil-tRNAs para sintetizar polipeptídeos. Início, elongação e término dependem de fatores moleculares.",
+        "Tradução converte a informação de RNA mensageiro em uma sequência de aminoácidos utilizando ribossomos, RNAs transportadores e fatores auxiliares. Códons são trincas de nucleotídeos lidas em uma fase definida. RNAs transportadores apresentam anticódons que reconhecem códons e carregam aminoácidos associados por sistemas específicos. O início da tradução estabelece a fase de leitura; a elongação incorpora aminoácidos e a terminação ocorre quando sinais de parada são reconhecidos. O código genético é degenerado porque vários códons podem especificar o mesmo aminoácido, mas um códon usual possui significado definido no contexto do código considerado. Existem variantes de código em determinados sistemas biológicos. Uma cadeia polipeptídica pode necessitar dobramento, associação e modificações para adquirir função. A tradução não ocorre diretamente sobre DNA em células típicas. Alterações na sequência mensageira podem modificar o produto conforme localização e natureza da mudança."
       ],
       "worked": [
-        "No código padrão, AUG-UUU-GGC-UAA pode especificar Met–Phe–Gly, seguida de término, quando AUG é o códon de início."
+        "No código padrão, AUG-UUU-GGC-UAA pode especificar Met–Phe–Gly, seguida de término, quando AUG é o códon de início.",
+        "Considere RNA 5′-AUG-GCU-UUU-UAA-3′. No código genético padrão, AUG especifica metionina, GCU alanina, UUU fenilalanina e UAA sinal de parada. O produto didático possui três aminoácidos antes da terminação. O códon de parada não representa um quarto aminoácido."
       ],
       "warnings": [
         "Códon de parada não adiciona aminoácido; a leitura depende do quadro correto."
       ],
       "check": [
-        "Um códon é uma sequência de três nucleotídeos."
+        "Um códon é uma sequência de três nucleotídeos.",
+        "Diferencie códon e anticódon. O códon integra o RNA mensageiro; o anticódon é uma região do RNA transportador que participa do reconhecimento complementar."
       ]
     },
     "Biotecnologia e PCR": {
       "theory": [
-        "PCR amplifica uma região de DNA delimitada por iniciadores, por ciclos de desnaturação, anelamento e extensão. Aplicações incluem pesquisa, análise genética e diagnóstico com validação apropriada."
+        "PCR amplifica uma região de DNA delimitada por iniciadores, por ciclos de desnaturação, anelamento e extensão. Aplicações incluem pesquisa, análise genética e diagnóstico com validação apropriada.",
+        "Biotecnologia utiliza organismos, componentes biológicos ou informação genética em processos de pesquisa e aplicações. A reação em cadeia da polimerase, PCR, permite amplificar uma região de DNA delimitada por sequências de reconhecimento, por meio de ciclos de síntese. A especificidade depende da correspondência com o alvo e das condições do ensaio. A análise conceitual distingue amplificação de detecção: identificar um produto exige métodos e critérios adequados. Controles positivos e negativos ajudam a avaliar funcionamento e contaminação, e um resultado precisa ser interpretado considerando limitações do método. A amplificação de DNA não equivale à multiplicação de organismos vivos. Aplicações incluem investigação genética, identificação de sequências e diagnósticos validados, com exigências próprias de qualidade e ética. A simples presença de uma sequência não informa automaticamente expressão gênica, viabilidade de um organismo ou condição clínica. Modelos de amplificação ideal não incorporam toda eficiência e variação experimental."
       ],
       "worked": [
-        "No modelo ideal de duplicação perfeita, uma molécula-alvo gera 2¹⁰=1024 cópias após dez ciclos. Reações reais apresentam eficiência variável e fases de saturação."
+        "No modelo ideal de duplicação perfeita, uma molécula-alvo gera 2¹⁰=1024 cópias após dez ciclos. Reações reais apresentam eficiência variável e fases de saturação.",
+        "Em um modelo matemático ideal, uma cópia de um fragmento duplica a cada ciclo. Após cinco ciclos, seriam 2⁵=32 cópias. Se a eficiência não for completa, o número real será menor e poderá variar. O exemplo descreve somente a relação exponencial teórica, não um protocolo de laboratório."
       ],
       "warnings": [
         "Amplificação não garante especificidade ou validade diagnóstica; controles são necessários."
       ],
       "check": [
-        "Iniciadores determinam os limites aproximados do fragmento amplificado."
+        "Iniciadores determinam os limites aproximados do fragmento amplificado.",
+        "Explique por que um resultado positivo para determinada sequência não comprova necessariamente atividade de um gene. Detecção de DNA e expressão de RNA ou proteína são medidas distintas."
       ]
     }
   },
