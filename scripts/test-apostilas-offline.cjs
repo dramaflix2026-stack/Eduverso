@@ -517,6 +517,22 @@ async function main(){
   }
   console.log("AUDITORIA INTEGRACAO "+JSON.stringify(total));
   if(subject==="Matemática"){assert.equal(total.chapters,413);assert.equal(total.duplicateSlots,0);assert.equal(total.withoutEditorial,0);assert.equal(total.offlineTheory,total.chapters,"Matemática: teoria incompleta");assert.equal(total.offlineActivities,total.chapters,"Matemática: atividades incompletas");console.log("MATEMÁTICA INTEGRAL: 413/413 capítulos, 26 assuntos, ambos formatos offline, zero duplicidades");}
+  if(subject==="Português"){
+   assert.equal(total.topics,30,"Português: catálogo de assuntos alterado");
+   assert.equal(total.chapters,340,"Português: quantidade de capítulos alterada");
+   assert.equal(total.unique,340,"Português: títulos repetidos no mesmo assunto");
+   assert.equal(total.linked,340,"Português: vínculos editoriais incompletos");
+   assert.equal(total.withoutEditorial,0);
+   assert.equal(total.duplicateSlots,0);
+   assert.equal(total.emptyTopics,0);
+   for(const row of topicReports){
+    assert.equal(row.offlineTheory,row.chapters,"Português / "+row.topic+": teoria incompleta");
+    assert.equal(row.offlineActivities,row.chapters,"Português / "+row.topic+": atividades incompletas");
+   }
+   assert.equal(total.offlineTheory,340);
+   assert.equal(total.offlineActivities,340);
+   console.log("PORTUGUÊS INTEGRAL: 340/340 capítulos, 30 assuntos, ambos formatos offline, zero duplicidades");
+  }
   report.push({...total,details:topicReports});
  }
  fs.mkdirSync(path.join(__dirname,"../test-artifacts"),{recursive:true});
