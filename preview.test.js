@@ -37,7 +37,8 @@ test('preview HTML, assets, cache, access controls and script syntax',async t=>{
   assert.ok(html.includes('id="preview-measure-disable"'));
   assert.ok(html.includes('Medição local desativada.'));
   assert.equal([...html.matchAll(/data-commercial-action="support_click"/g)].length,2);
-  assert.equal([...html.matchAll(/data-commercial-action="offer_click"/g)].length,6);
+  assert.equal([...html.matchAll(/data-commercial-action="offer_click"/g)].length,7);
+  for(const [tag] of html.matchAll(/<a\b[^>]*data-commercial-action="offer_click"[^>]*>/g))assert.ok(tag.includes('href="https://eduversoai.com.br/cadastro?origem=atlas_gratuito"'),tag);
   assert.ok(html.includes('id="mobile-buy-bar"'));
   assert.ok(html.includes('id="prep-more"'));
   assert.ok(html.includes('id="acad-more"'));
