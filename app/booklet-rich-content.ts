@@ -15378,10 +15378,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
   "Cinética Química": {
     "Velocidade de reação": {
       "theory": [
-        "A velocidade média de consumo de um reagente é −Δ[A]/Δt. Para comparar espécies com coeficientes diferentes, divide-se essa variação pelo coeficiente estequiométrico."
+        "A velocidade média de consumo de um reagente é −Δ[A]/Δt. Para comparar espécies com coeficientes diferentes, divide-se essa variação pelo coeficiente estequiométrico.",
+        "A cinética investiga a rapidez das transformações e os fatores que a modificam. Para uma reação aA+bB→cC+dD em volume constante, a velocidade normalizada é v=−(1/a)d[A]/dt=−(1/b)d[B]/dt=(1/c)d[C]/dt=(1/d)d[D]/dt, desde que se considere apenas essa transformação. A velocidade média é calculada em um intervalo finito; a instantânea corresponde à inclinação da tangente à curva de concentração em função do tempo. Os sinais negativos tornam positiva a velocidade de avanço quando reagentes são consumidos. A unidade usual é mol·L⁻¹·s⁻¹. A velocidade geralmente varia durante a reação porque as concentrações mudam. O coeficiente estequiométrico relaciona velocidades de espécies, mas não determina por si só a dependência da velocidade em relação à concentração. Em sistemas de volume variável, a extensão de reação é uma base mais apropriada que a simples derivada de concentração. A interpretação deve separar o intervalo observado das condições experimentais."
       ],
       "worked": [
-        "Para 2A→B, se [A] cai de 0,8 para 0,4 mol/L em 20 s, a velocidade média de reação é 0,4/(2×20)=0,01 mol/(L·s)."
+        "Para 2A→B, se [A] cai de 0,8 para 0,4 mol/L em 20 s, a velocidade média de reação é 0,4/(2×20)=0,01 mol/(L·s).",
+        "Em N₂+3H₂→2NH₃, a concentração de H₂ diminui de 0,90 para 0,60 mol/L em 50 s, em volume constante. A velocidade média de consumo de H₂ é 0,30/50=0,006 mol·L⁻¹·s⁻¹. Dividindo pelo coeficiente 3, v=0,002 mol·L⁻¹·s⁻¹. A formação média de NH₃ é 2v=0,004 mol·L⁻¹·s⁻¹, correspondendo a um aumento de 0,20 mol/L."
       ],
       "warnings": [
         "Não confunda velocidade de consumo de uma espécie com velocidade normalizada da reação."
@@ -15392,10 +15394,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Teoria das colisões": {
       "theory": [
-        "Colisões entre partículas podem produzir reação quando possuem energia suficiente e orientação apropriada. A frequência de colisões eficazes depende das condições do sistema."
+        "Colisões entre partículas podem produzir reação quando possuem energia suficiente e orientação apropriada. A frequência de colisões eficazes depende das condições do sistema.",
+        "A teoria das colisões interpreta reações em termos de encontros entre partículas. Nem toda colisão produz transformação: é necessário que a configuração geométrica e a energia sejam compatíveis com o caminho reacional. A frequência de colisões depende, entre outros fatores, da concentração, temperatura e mobilidade das espécies. A fração de colisões eficazes depende da barreira energética e das características moleculares. Aumentar a temperatura altera a distribuição de energias e pode elevar significativamente a fração de encontros que conseguem superar a barreira. O modelo é útil para compreender qualitativamente reações simples, mas mecanismos complexos podem envolver intermediários, solvatação, difusão e múltiplas etapas. Não se deve supor que uma reação global ocorre em uma única colisão envolvendo todos os reagentes indicados na equação. A velocidade observada reflete o mecanismo efetivo e pode ser limitada pelo transporte de matéria em sistemas heterogêneos. Uma colisão é condição de encontro, não garantia de reação."
       ],
       "worked": [
-        "Em uma mistura gasosa, aumentar a concentração dos reagentes tende a elevar a frequência de encontros entre partículas, se as demais condições forem mantidas."
+        "Em uma mistura gasosa, aumentar a concentração dos reagentes tende a elevar a frequência de encontros entre partículas, se as demais condições forem mantidas.",
+        "Em um modelo hipotético, ocorrem 2×10⁶ encontros por segundo em determinado volume, dos quais 0,05% são eficazes. O número de eventos reativos é 2×10⁶×0,0005=1.000 por segundo. Se a frequência dobrar e a fração eficaz permanecer igual, serão 2.000 eventos por segundo. Caso a fração eficaz também dobre, serão 4.000 eventos por segundo."
       ],
       "warnings": [
         "Nem toda colisão resulta em reação."
@@ -15406,10 +15410,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Energia de ativação": {
       "theory": [
-        "Energia de ativação caracteriza a dependência da constante cinética com a temperatura. No modelo de Arrhenius, k=A exp(−Ea/RT)."
+        "Energia de ativação caracteriza a dependência da constante cinética com a temperatura. No modelo de Arrhenius, k=A exp(−Ea/RT).",
+        "A energia de ativação é um parâmetro cinético relacionado à sensibilidade da constante de velocidade à temperatura. Para muitas reações, a equação de Arrhenius k=Aexp(−Ea/RT) descreve aproximadamente essa dependência em uma faixa de temperatura. Ea deve ter unidade compatível com R; por exemplo, J/mol quando R=8,314 J·mol⁻¹·K⁻¹. A representação de uma barreira energética em um perfil reacional é uma interpretação útil, mas a energia de ativação experimental não é necessariamente idêntica à diferença de energia potencial de uma única configuração de transição em mecanismos complexos. A energia de ativação não determina o sinal da entalpia de reação. Processos exotérmicos podem ter barreiras altas e ser lentos. Em um gráfico de ln k versus 1/T, a inclinação é −Ea/R quando o comportamento de Arrhenius é adequado. Caminhos catalisados podem apresentar parâmetros cinéticos distintos. Compare constantes apenas sob condições e unidades coerentes."
       ],
       "worked": [
-        "Com Ea positiva, elevar T reduz o módulo do expoente negativo e aumenta k, para A aproximadamente constante."
+        "Com Ea positiva, elevar T reduz o módulo do expoente negativo e aumenta k, para A aproximadamente constante.",
+        "Dois caminhos hipotéticos têm o mesmo fator pré-exponencial e energias de ativação de 60 e 50 kJ/mol a 300 K. A razão k(50)/k(60)=exp(10.000/(8,314×300))≈exp(4,01)≈55. O caminho de menor barreira tem constante aproximadamente 55 vezes maior sob essas hipóteses, sem que isso implique mudança da entalpia ou do equilíbrio."
       ],
       "warnings": [
         "Ea não é a variação de entalpia da reação."
@@ -15420,10 +15426,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Temperatura": {
       "theory": [
-        "A temperatura modifica a distribuição de energias das partículas e, em muitas reações, a constante cinética. T deve ser expressa em kelvin na equação de Arrhenius."
+        "A temperatura modifica a distribuição de energias das partículas e, em muitas reações, a constante cinética. T deve ser expressa em kelvin na equação de Arrhenius.",
+        "A temperatura modifica a distribuição de energias das partículas e frequentemente altera a constante de velocidade de maneira não linear. Em um intervalo onde a equação de Arrhenius é válida, compare duas temperaturas por ln(k₂/k₁)=Ea/R×(1/T₁−1/T₂), admitindo Ea aproximadamente constante. As temperaturas devem ser absolutas. A regra informal de duplicação da velocidade a cada aumento de dez graus não é universal, pois o fator depende da energia de ativação e da faixa térmica. A concentração também pode variar com temperatura, especialmente em gases, de modo que mudanças na velocidade observada nem sempre se devem exclusivamente à constante cinética. Em sistemas biológicos, altas temperaturas podem alterar a estrutura de enzimas e reduzir a atividade, mesmo quando um modelo simples preveria aumento de k. O equilíbrio químico e a cinética são dimensões distintas: a temperatura pode afetar ambos. Controle as demais variáveis ao comparar experimentos."
       ],
       "worked": [
-        "De 300 para 310 K, uma reação com Ea=50 kJ/mol tem k₂/k₁≈exp[(50000/8,314)(1/300−1/310)]≈1,91."
+        "De 300 para 310 K, uma reação com Ea=50 kJ/mol tem k₂/k₁≈exp[(50000/8,314)(1/300−1/310)]≈1,91.",
+        "Para uma reação com Ea=50.000 J/mol, compare k a 300 K e 310 K. ln(k₂/k₁)=50.000/8,314×(1/300−1/310)≈0,647. Logo k₂/k₁≈1,91. A constante aumenta aproximadamente 91%, não exatamente 100%. Essa comparação pressupõe mecanismo e parâmetros constantes."
       ],
       "warnings": [
         "Não adote a regra de duplicação a cada 10 °C como lei universal."
@@ -15434,10 +15442,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Concentração": {
       "theory": [
-        "A dependência da velocidade com a concentração é expressa por uma lei experimental, como v=k[A]^m[B]^n. As ordens não são automaticamente os coeficientes da reação global."
+        "A dependência da velocidade com a concentração é expressa por uma lei experimental, como v=k[A]^m[B]^n. As ordens não são automaticamente os coeficientes da reação global.",
+        "A influência da concentração deve ser determinada pela lei de velocidade da transformação. Em uma expressão v=k[A]ᵐ[B]ⁿ, os expoentes representam ordens parciais experimentais, podendo ser diferentes dos coeficientes da equação global. Se m=1, dobrar [A] dobra a velocidade inicial mantendo [B] e temperatura constantes; se m=2, quadruplica; se m=0, não produz efeito nesse regime. Ordens negativas ou fracionárias podem surgir em mecanismos complexos. O método das velocidades iniciais compara ensaios nos quais se altera uma variável de cada vez, reduzindo a influência das mudanças de composição ao longo do tempo. Em sistemas saturados, a resposta à concentração pode deixar de seguir uma potência simples em faixas amplas. Para gases, pressão parcial e concentração são relacionadas sob temperatura fixa no modelo ideal. O efeito observado não deve ser confundido com a alteração de constante de equilíbrio causada por temperatura."
       ],
       "worked": [
-        "Se v=k[A]²[B], duplicar [A] mantendo [B] constante quadruplica v."
+        "Se v=k[A]²[B], duplicar [A] mantendo [B] constante quadruplica v.",
+        "Três ensaios hipotéticos apresentam v=k[A]²[B]. Partindo de [A]=0,10 mol/L e [B]=0,20 mol/L com v=0,004 mol·L⁻¹·s⁻¹, elevar somente [A] para 0,20 multiplica v por 4, resultando em 0,016. Elevar também [B] para 0,40 multiplica esse resultado por 2, chegando a 0,032 mol·L⁻¹·s⁻¹."
       ],
       "warnings": [
         "Concentração maior não implica aumento da velocidade para toda lei cinética."
@@ -15448,10 +15458,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Superfície de contato": {
       "theory": [
-        "Em reações heterogêneas, a transformação pode ocorrer nas interfaces. Maior área exposta tende a aumentar o número de locais disponíveis para reação."
+        "Em reações heterogêneas, a transformação pode ocorrer nas interfaces. Maior área exposta tende a aumentar o número de locais disponíveis para reação.",
+        "Em uma reação heterogênea, as espécies podem interagir na interface entre fases. A área exposta de um sólido afeta o número de regiões acessíveis à transformação. Para partículas esféricas de mesma densidade e massa total fixa, reduzir o raio aumenta a área total: A/V=3/r. A área geométrica, entretanto, não é necessariamente igual à área efetivamente ativa, pois porosidade, aglomeração, cobertura de superfície e disponibilidade de sítios influenciam o contato. O transporte de reagentes e produtos através de filmes líquidos ou gasosos também pode limitar a velocidade. Uma maior área pode aumentar a rapidez inicial sem alterar a quantidade teórica de produto prevista pela estequiometria. A comparação exige controlar temperatura, composição e massa de sólido. Em sistemas homogêneos, o conceito de área interfacial de sólido não se aplica da mesma maneira. Diferencie fenômenos cinéticos de alterações na solubilidade de equilíbrio."
       ],
       "worked": [
-        "A divisão de um sólido em partículas menores aumenta sua área total para a mesma massa, podendo acelerar sua reação com um líquido."
+        "A divisão de um sólido em partículas menores aumenta sua área total para a mesma massa, podendo acelerar sua reação com um líquido.",
+        "Considere partículas esféricas ideais de um sólido, com massa e densidade totais fixas. Se o raio médio passa de 2 mm para 1 mm, cada partícula tem um oitavo do volume inicial e são necessárias oito vezes mais partículas. A área de cada uma fica quatro vezes menor, mas a área total dobra. Se a velocidade inicial for proporcional à área efetivamente exposta, ela também dobrará."
       ],
       "warnings": [
         "A área não altera por si só a constante de equilíbrio termodinâmico."
@@ -15462,10 +15474,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Catalisadores": {
       "theory": [
-        "Catalisadores participam do mecanismo e são regenerados no ciclo ideal. Oferecem caminhos cinéticos alternativos, acelerando a aproximação ao equilíbrio."
+        "Catalisadores participam do mecanismo e são regenerados no ciclo ideal. Oferecem caminhos cinéticos alternativos, acelerando a aproximação ao equilíbrio.",
+        "Um catalisador modifica a velocidade ao participar de um mecanismo alternativo e ser regenerado no balanço global ideal. Pode atuar na mesma fase dos reagentes, em outra fase ou como biomolécula, como uma enzima. Em um sistema reversível, a catálise acelera a aproximação ao equilíbrio sem alterar a constante de equilíbrio nem a diferença de energia livre entre estados inicial e final. A representação de uma barreira menor ilustra o efeito de muitos catalisadores, mas mecanismos reais podem envolver várias etapas e estados de transição. Catalisadores podem perder atividade por contaminação, alterações estruturais ou bloqueio de sítios ativos. A seletividade é relevante quando diferentes caminhos competem: um catalisador pode favorecer a formação cinética de um produto. A eficiência depende das condições e da disponibilidade de sítios. Não confunda o efeito catalítico com o fornecimento de reagente adicional ou com uma mudança na quantidade máxima termodinâmica de produto."
       ],
       "worked": [
-        "Uma enzima pode acelerar a transformação de um substrato ao estabilizar estados de transição e orientar grupos reativos."
+        "Uma enzima pode acelerar a transformação de um substrato ao estabilizar estados de transição e orientar grupos reativos.",
+        "Uma reação reversível hipotética atinge a mesma composição de equilíbrio em dois ensaios. Sem catalisador, a concentração fica próxima do equilíbrio em 100 minutos; com catalisador, em 10 minutos. O segundo ensaio chega dez vezes mais cedo ao critério de proximidade adotado, mas a composição final permanece a mesma. Isso não permite concluir que toda constante de etapa elementar tenha aumentado exatamente dez vezes."
       ],
       "warnings": [
         "Catalisador não altera ΔG° nem a composição de equilíbrio a temperatura fixa."
@@ -15476,10 +15490,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Lei de velocidade": {
       "theory": [
-        "A lei de velocidade relaciona a taxa de reação às concentrações por meio de uma constante k e ordens determinadas experimentalmente."
+        "A lei de velocidade relaciona a taxa de reação às concentrações por meio de uma constante k e ordens determinadas experimentalmente.",
+        "A lei de velocidade relaciona a rapidez observada às concentrações e às condições da reação. Para v=k[A]ᵐ[B]ⁿ, determine m comparando ensaios que mantenham [B] constante e n comparando ensaios que mantenham [A] constante. A razão das velocidades permite obter cada expoente por logaritmos quando necessário. Após conhecer as ordens, calcule k substituindo um conjunto experimental. A unidade de k depende da ordem total; para uma velocidade em mol·L⁻¹·s⁻¹ e concentração em mol/L, uma reação de segunda ordem apresenta k em L·mol⁻¹·s⁻¹. A lei não é deduzida automaticamente da equação global, salvo quando uma etapa elementar específica justifica a relação. Leis empíricas podem mudar de regime conforme composição ou mecanismo. Mantenha temperatura, solvente e demais condições comparáveis. As velocidades iniciais precisam ser determinadas com um intervalo suficientemente curto para representar a composição inicial."
       ],
       "worked": [
-        "Para v=k[A][B]², com k=2 L²/(mol²·s), [A]=0,1 e [B]=0,2 mol/L, v=2×0,1×0,04=0,008 mol/(L·s)."
+        "Para v=k[A][B]², com k=2 L²/(mol²·s), [A]=0,1 e [B]=0,2 mol/L, v=2×0,1×0,04=0,008 mol/(L·s).",
+        "Ensaios hipotéticos: com [A]=0,10 e [B]=0,10 mol/L, v=0,002; dobrando apenas [A], v=0,008; dobrando apenas [B] em relação ao primeiro ensaio, v=0,004, em mol·L⁻¹·s⁻¹. Assim m=2 e n=1. k=0,002/(0,10²×0,10)=2,0 L²·mol⁻²·s⁻¹. A ordem total é 3."
       ],
       "warnings": [
         "Não deduza a lei de uma equação global sem conhecer o mecanismo ou dados experimentais."
@@ -15490,10 +15506,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Ordem de reação": {
       "theory": [
-        "A ordem parcial é o expoente da concentração na lei de velocidade; a ordem global é a soma dos expoentes. Ordens podem ser fracionárias ou negativas em certos mecanismos."
+        "A ordem parcial é o expoente da concentração na lei de velocidade; a ordem global é a soma dos expoentes. Ordens podem ser fracionárias ou negativas em certos mecanismos.",
+        "A ordem de uma reação caracteriza a dependência empírica da velocidade em relação às concentrações. Em uma lei de potência, a ordem total é a soma dos expoentes parciais. Para uma reação simples de primeira ordem com consumo de A, [A]=[A]₀exp(−kt) e t½=ln2/k, independendo da concentração inicial. Para consumo de A segundo −d[A]/dt=k[A]², 1/[A]=1/[A]₀+kt e a meia-vida depende da concentração inicial. Em ordem zero, a concentração decresce linearmente enquanto o regime for válido. A identificação de ordem pode usar velocidades iniciais ou ajustes das leis integradas, verificando resíduos e intervalo de validade. Molecularidade é o número de entidades envolvidas em uma etapa elementar e não deve ser confundida com ordem experimental da reação global. Em pseudo-primeira ordem, uma espécie em grande excesso pode ter concentração aproximadamente constante, incorporada à constante observada."
       ],
       "worked": [
-        "Para v=k[A]²[B], a ordem em A é dois, em B é um e a global é três."
+        "Para v=k[A]²[B], a ordem em A é dois, em B é um e a global é três.",
+        "Uma transformação de primeira ordem tem k=0,0693 min⁻¹ e [A]₀=0,80 mol/L. A meia-vida é 0,693/0,0693=10 min. Após 30 min, transcorreram três meias-vidas e [A]=0,80/2³=0,10 mol/L. Se a concentração inicial fosse 0,40 mol/L, após 30 min seria 0,050 mol/L, mantendo a mesma meia-vida."
       ],
       "warnings": [
         "Ordem de reação não é necessariamente molecularidade."
@@ -15504,10 +15522,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Perfil energético": {
       "theory": [
-        "Um perfil energético representa a energia ao longo da coordenada de reação, incluindo reagentes, produtos, estados de transição e eventuais intermediários."
+        "Um perfil energético representa a energia ao longo da coordenada de reação, incluindo reagentes, produtos, estados de transição e eventuais intermediários.",
+        "Um perfil energético representa a variação de energia ou de energia livre ao longo de uma coordenada reacional. Os mínimos podem representar reagentes, produtos ou intermediários, enquanto máximos em um modelo simples representam estados de transição. A diferença entre estados inicial e final caracteriza a variação termodinâmica na grandeza escolhida. A altura da barreira em relação ao mínimo de partida está relacionada à dificuldade cinética da etapa. Em uma reação de etapa única descrita por um perfil de entalpia aproximado, a barreira inversa difere da direta pela entalpia da transformação. Em mecanismos com várias etapas, a etapa mais lenta não pode ser identificada apenas pelo máximo absoluto do desenho sem considerar o estado precedente e as populações. Um caminho catalisado pode incluir mais etapas com barreiras efetivas menores, preservando os estados inicial e final. Identifique se o eixo vertical representa entalpia, energia potencial ou energia livre antes de interpretar o gráfico."
       ],
       "worked": [
-        "Se reagentes estão a 20 kJ/mol, máximo a 90 e produtos a 5, a barreira direta é 70 kJ/mol e a diferença final é −15 kJ/mol nessa escala."
+        "Se reagentes estão a 20 kJ/mol, máximo a 90 e produtos a 5, a barreira direta é 70 kJ/mol e a diferença final é −15 kJ/mol nessa escala.",
+        "Em um perfil hipotético de energia, reagentes estão em 40 kJ/mol, estado de transição em 110 e produtos em 10. A barreira direta é 70 kJ/mol e a inversa 100 kJ/mol; a diferença final−inicial é −30 kJ/mol. Um caminho alternativo com máximo em 80 teria barreira direta de 40 e inversa de 70, mantendo a diferença entre produtos e reagentes."
       ],
       "warnings": [
         "O eixo horizontal não representa necessariamente tempo."
@@ -15520,10 +15540,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
   "Equilíbrio Químico": {
     "Equilíbrio dinâmico": {
       "theory": [
-        "Em sistema fechado em condições constantes, equilíbrio químico corresponde à igualdade das velocidades direta e inversa. As concentrações macroscópicas permanecem constantes."
+        "Em sistema fechado em condições constantes, equilíbrio químico corresponde à igualdade das velocidades direta e inversa. As concentrações macroscópicas permanecem constantes.",
+        "O equilíbrio químico de uma transformação reversível em sistema fechado ocorre quando não há alteração líquida macroscópica da composição sob condições constantes. Em nível microscópico, as transformações direta e inversa continuam ocorrendo com velocidades iguais. Igualdade de velocidades não implica igualdade das concentrações, pois as constantes cinéticas e as dependências de composição podem ser diferentes. A condição termodinâmica de equilíbrio, a temperatura e pressão fixas, corresponde à energia livre de Gibbs mínima sob as restrições do sistema. Para uma reação específica, a energia livre de reação é nula no equilíbrio. Sistemas podem permanecer temporariamente fora do equilíbrio devido a barreiras cinéticas; uma composição aparentemente constante não demonstra sozinha equilíbrio. Perturbações podem produzir evolução até nova composição de equilíbrio. Um catalisador acelera a aproximação sem alterar o estado de equilíbrio. A descrição pressupõe condições e fronteiras definidas; estados estacionários de sistemas abertos não são necessariamente estados de equilíbrio."
       ],
       "worked": [
-        "Em A⇌B, podem ocorrer continuamente conversões nos dois sentidos sem mudança líquida nas concentrações."
+        "Em A⇌B, podem ocorrer continuamente conversões nos dois sentidos sem mudança líquida nas concentrações.",
+        "Em um modelo A⇌B com cinética de primeira ordem nos dois sentidos, kdireta=0,20 min⁻¹ e kinversa=0,10 min⁻¹. No equilíbrio, 0,20[A]=0,10[B], então [B]=2[A]. Se [A]+[B]=0,90 mol/L, [A]=0,30 e [B]=0,60 mol/L. As velocidades nos dois sentidos são iguais a 0,060 mol·L⁻¹·min⁻¹, embora as concentrações sejam distintas."
       ],
       "warnings": [
         "Equilíbrio não exige concentrações iguais de reagentes e produtos."
@@ -15534,10 +15556,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Constante Kc": {
       "theory": [
-        "Para aA+bB⇌cC+dD em solução ideal, Kc=[C]^c[D]^d/([A]^a[B]^b), com concentrações de equilíbrio. A formulação termodinâmica rigorosa utiliza atividades."
+        "Para aA+bB⇌cC+dD em solução ideal, Kc=[C]^c[D]^d/([A]^a[B]^b), com concentrações de equilíbrio. A formulação termodinâmica rigorosa utiliza atividades.",
+        "A constante de equilíbrio expressa a relação entre atividades das espécies na reação balanceada. Para aA+bB⇌cC+dD, K=a(C)ᶜa(D)ᵈ/[a(A)ᵃa(B)ᵇ]. Em soluções suficientemente diluídas, aproximações com concentrações normalizadas pelo estado de referência são comuns; no ensino médio usa-se frequentemente a expressão Kc em concentrações numéricas. Sólidos e líquidos puros em seus estados de referência têm atividade unitária e são omitidos quando presentes como fases puras. A constante termodinâmica é adimensional e depende da temperatura e da equação escrita. Inverter a reação transforma K em 1/K; multiplicar coeficientes por um fator eleva K a esse fator. Um K elevado indica favorecimento relativo de produtos, mas não informa a rapidez de aproximação ao equilíbrio. Para determinar composições, combine a expressão de equilíbrio com balanços de matéria e restrições do problema. Não inclua catalisadores na expressão global quando não forem espécies da reação."
       ],
       "worked": [
-        "Para A⇌2B com [A]=0,5 e [B]=0,2 mol/L, o valor numérico de Kc é 0,2²/0,5=0,08 na convenção de concentração adotada."
+        "Para A⇌2B com [A]=0,5 e [B]=0,2 mol/L, o valor numérico de Kc é 0,2²/0,5=0,08 na convenção de concentração adotada.",
+        "Para A⇌2B, suponha valores de equilíbrio [A]=0,20 e [B]=0,40 mol/L, usando concentrações numéricas referidas a 1 mol/L. Kc=0,40²/0,20=0,80. Para 2B⇌A, K=1/0,80=1,25. Ao escrever 2A⇌4B, a constante passa a 0,80²=0,64 na mesma temperatura e convenção."
       ],
       "warnings": [
         "Sólidos e líquidos puros não aparecem explicitamente na expressão de atividades."
@@ -15548,10 +15572,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Quociente Q": {
       "theory": [
-        "O quociente de reação Q tem a mesma forma algébrica de K, mas usa a composição instantânea. A comparação com K permite prever o sentido líquido de evolução."
+        "O quociente de reação Q tem a mesma forma algébrica de K, mas usa a composição instantânea. A comparação com K permite prever o sentido líquido de evolução.",
+        "O quociente reacional Q possui a mesma forma algébrica de K, mas é calculado com as atividades da composição atual, não necessariamente de equilíbrio. Comparar Q e K na mesma temperatura permite prever o sentido termodinâmico de evolução da reação. Quando Q<K, a transformação direta é favorecida; quando Q>K, a inversa é favorecida; quando Q=K, a reação está em equilíbrio sob as hipóteses consideradas. A relação ΔrG=RT ln(Q/K) formaliza essa interpretação. Q muda conforme a composição evolui, enquanto K permanece fixo a temperatura constante para a equação e estados de referência definidos. O critério indica tendência, não velocidade nem garantia de que o equilíbrio será alcançado rapidamente. Para sistemas com fases puras, considere se essas fases estão presentes e disponíveis. O cálculo deve usar a equação corretamente balanceada e valores coerentes de atividade ou a aproximação de concentração adotada."
       ],
       "worked": [
-        "Para A⇌B, K=4 e Q=[B]/[A]=1, a reação avança no sentido de formar B até alcançar equilíbrio."
+        "Para A⇌B, K=4 e Q=[B]/[A]=1, a reação avança no sentido de formar B até alcançar equilíbrio.",
+        "Para A+B⇌C, considere K=4,0 e concentrações normalizadas atuais [A]=0,50, [B]=0,20 e [C]=0,10. Q=0,10/(0,50×0,20)=1,0. Como Q<K, há tendência de formação de C. Em outra mistura com [A]=[B]=0,10 e [C]=0,20, Q=20>K; a tendência é inversa. Em ambos os casos, a velocidade não pode ser determinada apenas pelo quociente."
       ],
       "warnings": [
         "Q não é necessariamente igual a K fora do equilíbrio."
@@ -15562,10 +15588,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Le Chatelier": {
       "theory": [
-        "O princípio de Le Chatelier descreve qualitativamente como um equilíbrio responde a perturbações de composição, pressão ou temperatura."
+        "O princípio de Le Chatelier descreve qualitativamente como um equilíbrio responde a perturbações de composição, pressão ou temperatura.",
+        "O princípio de Le Chatelier é uma regra qualitativa para interpretar a resposta de um sistema em equilíbrio a alterações de composição, pressão ou temperatura. Após a perturbação, a composição tende a evoluir em sentido que reduza parte do efeito imposto, sem necessariamente anulá-lo. O método mais rigoroso compara Q e K imediatamente após a mudança. Adicionar um reagente pode favorecer a transformação direta quando sua atividade aumenta e os demais fatores são mantidos; retirar produto pode ter efeito semelhante. Alterar a concentração de uma fase sólida pura não modifica sua atividade enquanto a fase permanecer presente. Alterações de pressão exigem distinguir compressão, expansão e adição de gás inerte. Temperatura modifica a própria constante de equilíbrio, ao contrário de mudanças de composição a temperatura fixa. Catalisadores não deslocam o equilíbrio. Em sistemas não ideais, alterações de atividade podem exigir análise além das regras escolares. A resposta deve ser interpretada com as restrições físicas do experimento."
       ],
       "worked": [
-        "Em A⇌B, adicionar A reduz Q inicialmente e favorece a formação de B até que Q volte a K, mantendo T constante."
+        "Em A⇌B, adicionar A reduz Q inicialmente e favorece a formação de B até que Q volte a K, mantendo T constante.",
+        "Para A+B⇌C, K=2,0 e [A]=[B]=0,50, [C]=0,50 mol/L em um modelo ideal. Adicionar A de modo que sua concentração imediatamente passe a 1,0, mantendo os outros valores, resulta em Q=0,50/(1,0×0,50)=1,0<K. O sistema tende a consumir A e B e formar C até restabelecer Q=2,0, sem que toda a quantidade adicionada precise ser consumida."
       ],
       "warnings": [
         "A perturbação não é necessariamente anulada integralmente."
@@ -15576,10 +15604,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Pressão e gases": {
       "theory": [
-        "Para equilíbrios gasosos ideais, reduzir o volume a temperatura constante favorece o lado com menor soma de coeficientes gasosos, quando há diferença entre os lados."
+        "Para equilíbrios gasosos ideais, reduzir o volume a temperatura constante favorece o lado com menor soma de coeficientes gasosos, quando há diferença entre os lados.",
+        "Em equilíbrios gasosos ideais, o efeito de uma compressão isotérmica pode ser analisado pelas pressões parciais. Reduzir o volume aumenta inicialmente todas as pressões parciais dos gases presentes. Se a reação apresenta mudança no número estequiométrico de mols gasosos, a composição de equilíbrio pode se deslocar. A compressão favorece o lado com menor número de mols gasosos, no caso ideal e quando a composição inicialmente não muda. Se o número de mols gasosos é igual nos dois lados, o fator de pressão cancela em Q. Adicionar gás inerte a volume e temperatura constantes não altera as pressões parciais dos reagentes ideais; a pressão total aumenta, mas Q permanece igual. A pressão total isoladamente não informa o efeito quando outras condições variam. A temperatura deve ser mantida para usar K constante. Para gases não ideais, fugacidades substituem pressões parciais na expressão termodinâmica."
       ],
       "worked": [
-        "Em N₂O₄(g)⇌2NO₂(g), compressão favorece N₂O₄, pois esse lado possui menor quantidade estequiométrica de gás."
+        "Em N₂O₄(g)⇌2NO₂(g), compressão favorece N₂O₄, pois esse lado possui menor quantidade estequiométrica de gás.",
+        "Para N₂+3H₂⇌2NH₃, suponha Qp=Kp inicialmente. Se o volume é reduzido à metade a temperatura constante, as pressões parciais dobram antes de ocorrer reação. Qp muda pelo fator 2²/2⁴=1/4. Portanto Qp=Kp/4<Kp e há tendência de formação de NH₃. Se apenas gás inerte for adicionado a volume fixo no modelo ideal, Qp não muda."
       ],
       "warnings": [
         "Adicionar gás inerte a volume constante não altera as pressões parciais ideais dos reagentes."
@@ -15590,10 +15620,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Temperatura no equilíbrio": {
       "theory": [
-        "A constante de equilíbrio depende da temperatura. Pela relação de van't Hoff, para reação endotérmica, K tende a aumentar com T; para exotérmica, tende a diminuir."
+        "A constante de equilíbrio depende da temperatura. Pela relação de van't Hoff, para reação endotérmica, K tende a aumentar com T; para exotérmica, tende a diminuir.",
+        "A temperatura altera a constante de equilíbrio porque modifica a relação entre energia livre padrão e composição. A equação de van’t Hoff, para entalpia padrão de reação aproximadamente constante, fornece ln(K₂/K₁)=−ΔrH°/R×(1/T₂−1/T₁). Para uma reação direta endotérmica, elevar a temperatura tende a aumentar K; para uma exotérmica, tende a diminuí-lo. Essa regra depende da entalpia da reação na faixa considerada, que pode variar com temperatura. O efeito térmico sobre K não é equivalente ao efeito sobre a constante de velocidade: tanto a reação direta quanto a inversa podem se tornar mais rápidas, enquanto o equilíbrio se altera de maneira específica. Pressão e composição, por sua vez, podem alterar Q sem alterar K a temperatura fixa. Em cálculos, use temperaturas absolutas, entalpia em unidades coerentes com R e a mesma equação de reação. A aproximação de entalpia constante deve ser indicada."
       ],
       "worked": [
-        "Em uma transformação direta endotérmica, aquecimento favorece relativamente os produtos e aumenta K, considerando a faixa de temperatura pertinente."
+        "Em uma transformação direta endotérmica, aquecimento favorece relativamente os produtos e aumenta K, considerando a faixa de temperatura pertinente.",
+        "Para uma reação hipotética endotérmica com ΔrH°=40.000 J/mol e K₁=2,0 a 300 K, estime K₂ a 330 K. ln(K₂/K₁)=−40.000/8,314×(1/330−1/300)≈1,46. K₂≈2,0×exp(1,46)≈8,6. O aumento favorece relativamente os produtos nessa faixa, mas não determina o tempo necessário para o novo equilíbrio."
       ],
       "warnings": [
         "A temperatura altera K; variações de concentração a T fixa alteram Q, não K."
@@ -15604,10 +15636,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "pH e pOH": {
       "theory": [
-        "pH=−log₁₀ a(H₃O⁺) e pOH=−log₁₀ a(OH⁻). Em água a 25 °C, pH+pOH≈14; em outras temperaturas, a constante de autoionização muda."
+        "pH=−log₁₀ a(H₃O⁺) e pOH=−log₁₀ a(OH⁻). Em água a 25 °C, pH+pOH≈14; em outras temperaturas, a constante de autoionização muda.",
+        "O pH é definido pelo logaritmo negativo da atividade do íon hidrogênio em solução; em sistemas diluídos, usa-se a aproximação pH=−log₁₀[H₃O⁺], com concentração referida a 1 mol/L. O pOH é definido analogamente para OH⁻. O produto iônico da água relaciona as atividades de H₃O⁺ e OH⁻: pH+pOH=pKw. A 25 °C, pKw≈14,00 em condições usuais; esse valor varia com temperatura, portanto pH neutro não é universalmente sete. Neutralidade significa igualdade das atividades correspondentes no modelo aquoso usual. A escala é logarítmica: uma unidade de pH equivale a um fator dez de atividade. Soluções concentradas podem apresentar pH fora do intervalo escolar de zero a quatorze, e aproximações de atividade por concentração tornam-se menos confiáveis. Em misturas ácido-base, determine primeiro a reação e depois a concentração ou equilíbrio residual. Não calcule pH médio por média aritmética de valores individuais."
       ],
       "worked": [
-        "Para [OH⁻]≈10⁻⁴ mol/L em solução diluída a 25 °C, pOH=4 e pH=10."
+        "Para [OH⁻]≈10⁻⁴ mol/L em solução diluída a 25 °C, pOH=4 e pH=10.",
+        "Uma solução ideal diluída a 25 °C apresenta [H₃O⁺]=2,0×10⁻³ mol/L. pH=−log₁₀(2,0×10⁻³)≈2,70. pOH≈14,00−2,70=11,30. A concentração aproximada de OH⁻ é 10⁻¹⁴/(2,0×10⁻³)=5,0×10⁻¹² mol/L. Uma solução de pH 3,70 tem atividade de H₃O⁺ dez vezes menor."
       ],
       "warnings": [
         "Não imponha pH neutro 7 em toda temperatura."
@@ -15618,10 +15652,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Ácidos fortes e fracos": {
       "theory": [
-        "A força de um ácido está ligada à sua tendência de doar prótons. Ácidos fracos estabelecem equilíbrio de ionização com Ka finita; ácidos fortes ionizam-se extensamente em água diluída."
+        "A força de um ácido está ligada à sua tendência de doar prótons. Ácidos fracos estabelecem equilíbrio de ionização com Ka finita; ácidos fortes ionizam-se extensamente em água diluída.",
+        "A força de um ácido caracteriza sua tendência de transferir prótons ao solvente, e não sua concentração analítica. Em meio aquoso, ácidos fortes apresentam ionização praticamente completa em condições diluídas usuais; ácidos fracos estabelecem equilíbrio de ionização. Para HA+H₂O⇌H₃O⁺+A⁻, Ka relaciona as atividades das espécies. Em um modelo ideal diluído com concentração inicial C e ionização x, Ka≈x²/(C−x), desprezando a autoionização da água quando apropriado. A aproximação C−x≈C só é adequada se x for pequeno comparado a C; caso contrário, resolva a equação quadrática. A diluição de ácido fraco geralmente eleva a fração ionizada, embora possa reduzir a concentração absoluta de H₃O⁺. Ácidos polipróticos possuem etapas de dissociação distintas, e a contribuição de cada etapa depende do equilíbrio. Força ácida não é sinônimo de risco químico nem de quantidade de ácido disponível para neutralização. Compare valores de Ka em condições compatíveis."
       ],
       "worked": [
-        "Para HA 0,1 M com Ka=10⁻⁵, a aproximação [H₃O⁺]≈√(Ka·c)=10⁻³ M fornece pH≈3, com ionização de aproximadamente 1%."
+        "Para HA 0,1 M com Ka=10⁻⁵, a aproximação [H₃O⁺]≈√(Ka·c)=10⁻³ M fornece pH≈3, com ionização de aproximadamente 1%.",
+        "Para um ácido monoprótico hipotético de C=0,10 mol/L e Ka=1,0×10⁻⁵, a aproximação x≈√(KaC)=1,0×10⁻³ mol/L fornece pH≈3,00. A fração ionizada é aproximadamente 1%, justificando a aproximação. Um ácido forte monoprótico de mesma concentração teria pH aproximadamente 1,00 no modelo ideal; a diferença decorre do grau de ionização, não da concentração formal."
       ],
       "warnings": [
         "Ácido fraco concentrado pode ser corrosivo; força não equivale a segurança."
@@ -15632,10 +15668,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Produto de solubilidade": {
       "theory": [
-        "Kps descreve equilíbrio entre sólido iônico e íons dissolvidos. Para AB(s)⇌A⁺+B⁻, Kps=a(A⁺)a(B⁻)."
+        "Kps descreve equilíbrio entre sólido iônico e íons dissolvidos. Para AB(s)⇌A⁺+B⁻, Kps=a(A⁺)a(B⁻).",
+        "O produto de solubilidade Kps representa a constante de equilíbrio da dissolução de um sólido pouco solúvel em seus íons. Para MA₂(s)⇌M²⁺+2A⁻, Kps=a(M²⁺)a(A⁻)², omitindo o sólido puro. Em água pura ideal, se a solubilidade molar é s e não existem reações secundárias, as concentrações são s e 2s, resultando em Kps≈4s³ na convenção numérica de concentrações. A presença de íon comum pode reduzir a solubilidade, enquanto complexação ou reações ácido-base podem modificar as concentrações livres e alterar a solubilidade total. O quociente iônico Qps comparado a Kps indica a tendência de precipitação quando Qps>Kps e de dissolução de sólido disponível quando Qps<Kps. A nucleação pode atrasar a precipitação, e o equilíbrio não informa sua rapidez. Kps de sais com estequiometrias diferentes não deve ser comparado diretamente como medida de solubilidade molar. Considere temperatura e atividades."
       ],
       "worked": [
-        "Para AB com Kps=10⁻¹⁰ em água ideal sem íons comuns, s²=10⁻¹⁰, então s=10⁻⁵ mol/L."
+        "Para AB com Kps=10⁻¹⁰ em água ideal sem íons comuns, s²=10⁻¹⁰, então s=10⁻⁵ mol/L.",
+        "Para um sal hipotético MA₂ com Kps=4,0×10⁻¹² e água pura, use 4s³=4,0×10⁻¹². Logo s³=10⁻¹² e s=1,0×10⁻⁴ mol/L. As concentrações são [M²⁺]=1,0×10⁻⁴ e [A⁻]=2,0×10⁻⁴ mol/L. Se uma mistura inicialmente tem [M²⁺]=10⁻³ e [A⁻]=10⁻³, Qps=10⁻⁹>Kps, indicando tendência de precipitação."
       ],
       "warnings": [
         "Para sais com proporções diferentes, Kps não é simplesmente s²."
@@ -15646,10 +15684,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Soluções tampão": {
       "theory": [
-        "Tampões contêm par ácido fraco/base conjugada ou base fraca/ácido conjugado. Resistência a alterações de pH é limitada pela capacidade do sistema."
+        "Tampões contêm par ácido fraco/base conjugada ou base fraca/ácido conjugado. Resistência a alterações de pH é limitada pela capacidade do sistema.",
+        "Uma solução tampão contém componentes capazes de consumir pequenas adições de ácido ou base, geralmente um ácido fraco e sua base conjugada. Para um par HA/A⁻, a relação de Henderson–Hasselbalch pH≈pKa+log([A⁻]/[HA]) é útil em solução aproximadamente ideal quando as concentrações representam adequadamente as atividades. O pH depende principalmente da razão entre componentes, enquanto a capacidade tamponante depende também das quantidades totais disponíveis. A adição de ácido converte parte da base conjugada em ácido fraco; a adição de base faz o inverso. Calcule primeiro a neutralização estequiométrica e depois aplique a relação de equilíbrio quando ambos os componentes ainda estiverem presentes em quantidades adequadas. O tampão não mantém pH invariável e pode ser esgotado. A diluição ideal pode manter aproximadamente a razão e o pH, mas reduz a capacidade por unidade de volume. Temperatura, força iônica e outros equilíbrios podem modificar a resposta."
       ],
       "worked": [
-        "Com pKa=4,76 e [A⁻]=[HA], Henderson–Hasselbalch dá pH≈4,76. Se a razão passa a 10, pH≈5,76."
+        "Com pKa=4,76 e [A⁻]=[HA], Henderson–Hasselbalch dá pH≈4,76. Se a razão passa a 10, pH≈5,76.",
+        "Um tampão hipotético possui 0,10 mol de HA e 0,10 mol de A⁻, com pKa=4,80. Inicialmente pH≈4,80. Após adição teórica de 0,010 mol de ácido forte, A⁻ cai a 0,090 mol e HA sobe a 0,110 mol. Admitindo neutralização completa e solução ideal, pH≈4,80+log(0,090/0,110)≈4,71. O pH diminui cerca de 0,09 unidade, sem permanecer exatamente constante."
       ],
       "warnings": [
         "Tampão não mantém pH rigorosamente constante perante qualquer quantidade de ácido ou base."
@@ -15662,10 +15702,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
   "Eletroquímica": {
     "Oxidação e redução": {
       "theory": [
-        "Oxidação corresponde à perda de elétrons ou aumento de NOX; redução corresponde ao ganho de elétrons ou diminuição de NOX. Os processos são acoplados."
+        "Oxidação corresponde à perda de elétrons ou aumento de NOX; redução corresponde ao ganho de elétrons ou diminuição de NOX. Os processos são acoplados.",
+        "Reações de oxirredução envolvem mudanças nos estados de oxidação e podem ser representadas por semirreações de transferência de elétrons. Oxidação corresponde ao aumento do número de oxidação, enquanto redução corresponde à diminuição. Em uma reação global, a quantidade de elétrons formalmente cedida deve igualar a quantidade recebida. Os elétrons cancelam ao somar semirreações adequadamente balanceadas. Em compostos covalentes, números de oxidação são atribuições formais e não necessariamente cargas reais dos átomos. A identificação de processos redox exige comparar a mesma espécie elementar antes e depois da transformação. Nem toda reação química é redox: neutralizações simples podem conservar os estados de oxidação. O balanço em meio aquoso precisa conservar massa e carga, incluindo as espécies permitidas pelo meio. Em células eletroquímicas, as semirreações podem ocorrer em interfaces separadas, permitindo circulação de elétrons pelo circuito externo. A termodinâmica determina a tendência de reação e a cinética afeta sua velocidade."
       ],
       "worked": [
-        "Zn+Cu²⁺→Zn²⁺+Cu: Zn passa de 0 a +2 e perde dois elétrons; Cu²⁺ ganha dois elétrons."
+        "Zn+Cu²⁺→Zn²⁺+Cu: Zn passa de 0 a +2 e perde dois elétrons; Cu²⁺ ganha dois elétrons.",
+        "Na reação Zn(s)+Cu²⁺(aq)→Zn²⁺(aq)+Cu(s), Zn passa de NOX 0 para +2 e oxida; Cu passa de +2 para 0 e reduz. As semirreações são Zn→Zn²⁺+2e⁻ e Cu²⁺+2e⁻→Cu. Para 0,15 mol de Zn consumido, são transferidos formalmente 0,30 mol de elétrons e formados 0,15 mol de Cu, sob conversão exclusiva."
       ],
       "warnings": [
         "Oxidação não exige presença de oxigênio."
@@ -15676,10 +15718,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Agente oxidante": {
       "theory": [
-        "Agente oxidante aceita elétrons e é reduzido; agente redutor fornece elétrons e é oxidado."
+        "Agente oxidante aceita elétrons e é reduzido; agente redutor fornece elétrons e é oxidado.",
+        "O agente oxidante é a espécie que promove a oxidação de outra e sofre redução no balanço global. O agente redutor, inversamente, promove redução de outra espécie e sofre oxidação. Os nomes descrevem o efeito sobre o parceiro reacional, não a transformação sofrida pelo próprio agente. Para identificá-los, atribua números de oxidação antes e depois, localize a espécie cujo número diminui e verifique qual aumenta. Potenciais de redução podem ajudar a comparar tendências termodinâmicas sob condições definidas, mas concentração, pH e complexação podem mudar o comportamento efetivo. A força de um agente oxidante não é uma medida direta de velocidade nem uma classificação geral de segurança. A capacidade estequiométrica de aceitar elétrons depende da semirreação considerada. Em processos com múltiplos produtos, a identificação deve levar em conta a transformação realmente observada. Nem toda reação de uma espécie conhecida como oxidante necessariamente ocorre da mesma forma."
       ],
       "worked": [
-        "Em Zn+Cu²⁺→Zn²⁺+Cu, Cu²⁺ é oxidante e Zn é redutor."
+        "Em Zn+Cu²⁺→Zn²⁺+Cu, Cu²⁺ é oxidante e Zn é redutor.",
+        "Na reação 2Fe³⁺+Sn²⁺→2Fe²⁺+Sn⁴⁺, cada Fe³⁺ recebe um elétron e sofre redução; logo Fe³⁺ é o agente oxidante. Sn²⁺ perde dois elétrons e é o agente redutor. Para 0,10 mol de Sn²⁺ totalmente oxidado, consomem-se 0,20 mol de Fe³⁺ e formam-se 0,20 mol de Fe²⁺."
       ],
       "warnings": [
         "O agente oxidante não é a espécie que sofre oxidação."
@@ -15690,10 +15734,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Número de oxidação": {
       "theory": [
-        "NOX é uma atribuição formal baseada em regras de distribuição eletrônica. A soma dos NOX equivale à carga total da espécie."
+        "NOX é uma atribuição formal baseada em regras de distribuição eletrônica. A soma dos NOX equivale à carga total da espécie.",
+        "O número de oxidação é uma atribuição formal baseada na distribuição dos elétrons de ligação segundo regras convencionais. Elementos em substâncias simples têm NOX zero; íons monoatômicos têm NOX igual à carga. A soma dos NOX em uma espécie é igual à sua carga total. Oxigênio geralmente apresenta −2, com exceções como peróxidos e compostos com flúor; hidrogênio geralmente apresenta +1 com não metais e −1 em hidretos metálicos. Flúor apresenta −1 em seus compostos usuais. Atribua primeiro os valores mais definidos e resolva o balanço para o elemento desconhecido. Em espécies com vários átomos do mesmo elemento em ambientes diferentes, a aplicação direta da soma pode produzir um NOX médio, não necessariamente o valor individual. A mudança de NOX permite contabilizar elétrons formalmente envolvidos em redox, mas não representa necessariamente transferência integral de carga em ligações covalentes. A estrutura e a identidade da espécie devem ser consideradas."
       ],
       "worked": [
-        "Em SO₄²⁻, tomando O=−2, x+4(−2)=−2, logo S=+6."
+        "Em SO₄²⁻, tomando O=−2, x+4(−2)=−2, logo S=+6.",
+        "Em MnO₄⁻, atribua −2 a cada oxigênio. Se x é o NOX do Mn, x+4(−2)=−1, logo x=+7. Em Mn²⁺, o NOX é +2. A mudança de +7 para +2 corresponde formalmente ao recebimento de cinco elétrons por átomo de Mn. Em H₂O₂, por outro lado, cada oxigênio apresenta −1, mostrando a exceção dos peróxidos."
       ],
       "warnings": [
         "NOX não representa necessariamente carga real localizada; peróxidos e hidretos possuem exceções usuais."
@@ -15704,10 +15750,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Pilhas galvânicas": {
       "theory": [
-        "Pilhas galvânicas convertem energia livre de reação redox espontânea em energia elétrica. Elétrons percorrem o circuito externo do ânodo ao cátodo."
+        "Pilhas galvânicas convertem energia livre de reação redox espontânea em energia elétrica. Elétrons percorrem o circuito externo do ânodo ao cátodo.",
+        "Uma célula galvânica converte parte da energia livre de uma reação redox espontânea em energia elétrica. As semirreações ocorrem em eletrodos, com oxidação no ânodo e redução no cátodo. Em uma pilha em descarga, elétrons percorrem o circuito externo do ânodo para o cátodo, enquanto espécies iônicas se movimentam no eletrólito para manter a continuidade da corrente e a eletroneutralidade aproximada. A diferença de potencial em circuito aberto caracteriza a força eletromotriz sob condições definidas. Quando há corrente, a tensão terminal pode ser menor devido a resistência interna, polarização e limitações de transporte. A notação de célula usa barras simples para interfaces e barra dupla para a junção eletrolítica. A quantidade de carga disponível depende da extensão de reação e do número de elétrons transferidos. A tensão não determina sozinha a capacidade nem a energia total entregue. Em sistemas reais, a eficiência depende também das condições de descarga."
       ],
       "worked": [
-        "Na pilha ideal Zn/Zn²⁺ e Cu²⁺/Cu, Zn é oxidado no ânodo e Cu²⁺ reduzido no cátodo; a ddp padrão é aproximadamente 1,10 V."
+        "Na pilha ideal Zn/Zn²⁺ e Cu²⁺/Cu, Zn é oxidado no ânodo e Cu²⁺ reduzido no cátodo; a ddp padrão é aproximadamente 1,10 V.",
+        "Em uma pilha ideal Zn|Zn²⁺||Cu²⁺|Cu, use potenciais padrão de redução −0,76 V para Zn²⁺/Zn e +0,34 V para Cu²⁺/Cu. E°=0,34−(−0,76)=1,10 V. Se a reação avança 0,010 mol, transferem-se 0,020 mol de elétrons, correspondendo a Q≈0,020×96.485=1.930 C, ou 0,536 Ah teóricos."
       ],
       "warnings": [
         "A corrente convencional tem sentido oposto ao fluxo de elétrons no circuito metálico."
@@ -15718,10 +15766,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Ânodo e cátodo": {
       "theory": [
-        "Ânodo é sempre o eletrodo de oxidação e cátodo o de redução. Na pilha galvânica o ânodo é negativo; na célula eletrolítica usual, positivo."
+        "Ânodo é sempre o eletrodo de oxidação e cátodo o de redução. Na pilha galvânica o ânodo é negativo; na célula eletrolítica usual, positivo.",
+        "A definição de ânodo e cátodo é independente do sinal elétrico: ânodo é sempre a região onde ocorre oxidação e cátodo é a região de redução. Em uma célula galvânica durante descarga, o ânodo é usualmente o polo negativo e o cátodo o positivo. Em uma célula eletrolítica convencional, a fonte externa força a reação e o ânodo é conectado ao polo positivo da fonte, enquanto o cátodo recebe elétrons pelo polo negativo. Em dispositivos recarregáveis, a função eletroquímica dos eletrodos se inverte entre descarga e carga, embora a nomenclatura comercial possa conservar os nomes associados à descarga. O movimento de elétrons pelo circuito externo não se confunde com a condução iônica no eletrólito. Para identificar o eletrodo, determine a semirreação e a variação de NOX antes de associar polaridade. Eletrodos podem ser ativos, participando da reação, ou fornecer uma superfície condutora sem consumo estequiométrico ideal."
       ],
       "worked": [
-        "Em uma pilha Zn/Cu, Zn→Zn²⁺+2e⁻ ocorre no ânodo; Cu²⁺+2e⁻→Cu no cátodo."
+        "Em uma pilha Zn/Cu, Zn→Zn²⁺+2e⁻ ocorre no ânodo; Cu²⁺+2e⁻→Cu no cátodo.",
+        "Considere uma célula em que M(s)→M²⁺+2e⁻ ocorre no eletrodo X e N²⁺+2e⁻→N(s) no eletrodo Y. X é ânodo e Y é cátodo. Se a célula opera espontaneamente em descarga, X é o polo negativo e Y positivo. Quando a reação inversa é forçada idealmente por fonte externa, Y passa a oxidar e X a reduzir, invertendo suas funções."
       ],
       "warnings": [
         "Não memorize a polaridade como definição universal dos eletrodos."
@@ -15732,10 +15782,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Ponte salina": {
       "theory": [
-        "A ponte salina permite migração de íons entre semicélulas, mantendo eletroneutralidade e completando o circuito interno sem mistura direta significativa."
+        "A ponte salina permite migração de íons entre semicélulas, mantendo eletroneutralidade e completando o circuito interno sem mistura direta significativa.",
+        "A ponte salina ou separador iônico fecha o caminho interno de condução em uma célula eletroquímica e limita o acúmulo de cargas nas semicélulas. O eletrólito deve permitir movimento iônico e ser suficientemente compatível com as espécies presentes, evitando reações indesejadas que alterem a composição. Em uma pilha metálica típica, a oxidação no ânodo gera cátions; ânions podem migrar para essa região. No cátodo, a redução de cátions pode exigir reposição de carga positiva por migração de cátions do eletrólito. A direção específica depende do balanço de espécies e da configuração da célula. A ponte não conduz elétrons como um fio metálico; a corrente interna é transportada por íons. Difusão, migração e potenciais de junção podem influenciar a medição real. Membranas seletivas podem cumprir função relacionada, permitindo transporte preferencial de determinados íons. Sem um caminho interno adequado, a separação de cargas limita rapidamente a corrente sustentada."
       ],
       "worked": [
-        "Na pilha Zn/Cu, ânions migram predominantemente para a semicélula do Zn, onde se formam cátions; cátions compensam a perda de Cu²⁺ na outra."
+        "Na pilha Zn/Cu, ânions migram predominantemente para a semicélula do Zn, onde se formam cátions; cátions compensam a perda de Cu²⁺ na outra.",
+        "Em uma célula ideal de Zn/Cu, 0,020 mol de Zn oxidado produz 0,020 mol de Zn²⁺, equivalentes a 0,040 mol de carga positiva elementar. Simultaneamente, 0,020 mol de Cu²⁺ é consumido no cátodo. Uma representação simplificada com íons monovalentes considera compensação de 0,040 mol de carga negativa no compartimento anódico e positiva no catódico, sem exigir que elétrons atravessem a ponte."
       ],
       "warnings": [
         "Elétrons não atravessam a ponte salina como portadores principais de corrente."
@@ -15746,10 +15798,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Potencial da célula": {
       "theory": [
-        "Com potenciais padrão de redução, E°célula=E°cátodo−E°ânodo. A relação com energia livre é ΔG°=−nFE°."
+        "Com potenciais padrão de redução, E°célula=E°cátodo−E°ânodo. A relação com energia livre é ΔG°=−nFE°.",
+        "O potencial padrão de célula é calculado subtraindo o potencial padrão de redução do ânodo do potencial padrão de redução do cátodo. Os potenciais são grandezas intensivas e não são multiplicados pelos coeficientes usados para balancear elétrons. Para uma reação escrita no sentido considerado, ΔrG°=−nFE°, em que n é o número de mols de elétrons por mol de reação e F é a constante de Faraday. Um E positivo indica tendência termodinâmica espontânea nesse sentido sob as condições correspondentes. Fora do estado padrão, a equação de Nernst E=E°−RT/(nF)ln Q relaciona potencial reversível à composição. Q não inclui elétrons e omite fases puras de atividade unitária. A tensão terminal sob corrente também depende de perdas resistivas e polarização, e não deve ser confundida com o potencial reversível. Temperatura, atividades e referência dos potenciais precisam ser compatíveis. Uma célula de maior tensão não necessariamente fornece maior capacidade de carga."
       ],
       "worked": [
-        "Para E°(Cu²⁺/Cu)=+0,34 V e E°(Zn²⁺/Zn)=−0,76 V, E°=1,10 V. Com n=2, ΔG°≈−212 kJ/mol."
+        "Para E°(Cu²⁺/Cu)=+0,34 V e E°(Zn²⁺/Zn)=−0,76 V, E°=1,10 V. Com n=2, ΔG°≈−212 kJ/mol.",
+        "Para uma célula hipotética com E°=1,10 V e n=2, ΔrG°=−2×96.485×1,10≈−212 kJ/mol de reação. A 298 K, se Q=100, E≈1,10−(0,05916/2)log₁₀(100)=1,041 V. O potencial reversível diminui cerca de 0,059 V nesse estado, sem que se tenha calculado a tensão sob carga."
       ],
       "warnings": [
         "Não multiplique potenciais de eletrodo pelos coeficientes ao balancear elétrons."
@@ -15760,10 +15814,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Eletrólise": {
       "theory": [
-        "Eletrólise usa energia elétrica externa para promover transformação redox não espontânea nas condições escolhidas. Produtos dependem de espécies presentes, potenciais e condições cinéticas."
+        "Eletrólise usa energia elétrica externa para promover transformação redox não espontânea nas condições escolhidas. Produtos dependem de espécies presentes, potenciais e condições cinéticas.",
+        "Eletrólise utiliza energia elétrica de uma fonte externa para sustentar transformações redox. Ocorre oxidação no ânodo e redução no cátodo, independentemente da polaridade utilizada para identificá-los. A reação observada depende da composição do eletrólito, dos eletrodos, das atividades das espécies e das barreiras cinéticas. Em soluções aquosas, o próprio solvente pode competir em processos de eletrodo, portanto uma tabela de potenciais padrão isoladamente nem sempre prevê a distribuição de produtos. A tensão aplicada real precisa considerar o potencial reversível, sobrepotenciais e perdas resistivas. A eficiência de corrente indica a fração da carga associada ao produto de interesse; reações secundárias podem reduzir esse valor. A quantidade teórica transformada é calculada pelo balanço de elétrons e pela carga total. É importante distinguir a análise quantitativa escolar de um protocolo experimental, pois as reações de eletrólise podem envolver riscos específicos. O balanço global deve conservar matéria e carga."
       ],
       "worked": [
-        "Em um modelo ideal de deposição, Cu²⁺+2e⁻→Cu no cátodo; cada mol de cobre depositado corresponde a dois mols de elétrons."
+        "Em um modelo ideal de deposição, Cu²⁺+2e⁻→Cu no cátodo; cada mol de cobre depositado corresponde a dois mols de elétrons.",
+        "Em um modelo de deposição de M²⁺+2e⁻→M com massa molar de 60 g/mol, passam 1.930 C pela célula. Para eficiência de corrente de 100%, n(e⁻)=1.930/96.485≈0,0200 mol; n(M)=0,0100 mol e m≈0,600 g. Se apenas 80% da carga contribuir para essa transformação, a massa prevista é 0,480 g."
       ],
       "warnings": [
         "Não suponha que o soluto seja sempre descarregado preferencialmente em solução aquosa; solvente também pode reagir."
@@ -15774,10 +15830,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Lei de Faraday": {
       "theory": [
-        "A carga transferida é Q=It para corrente constante. Quantidade de elétrons nₑ=Q/F, com F≈96485 C/mol; a massa teórica depositada é m=MQ/(zF)."
+        "A carga transferida é Q=It para corrente constante. Quantidade de elétrons nₑ=Q/F, com F≈96485 C/mol; a massa teórica depositada é m=MQ/(zF).",
+        "As leis de Faraday relacionam a quantidade de substância transformada em um eletrodo à carga elétrica associada à semirreação. Para corrente constante, Q=It; para corrente variável, a carga é a integral da corrente no intervalo. A quantidade de elétrons é Q/F, com F≈96.485 C/mol. Se a formação de um mol de produto exige z mols de elétrons, a massa teórica é m=MQ/(zF), onde M é a massa molar. Quando a eficiência de corrente η é inferior à unidade, multiplique a previsão teórica por η, desde que se refira à mesma reação. As unidades devem ser coerentes: ampère é coulomb por segundo e o tempo deve ser convertido para segundos. A carga expressa em ampère-hora pode ser convertida usando 1 Ah=3.600 C. O modelo não garante a pureza ou a aderência de um depósito, e não informa sozinho a energia elétrica consumida, que também depende da tensão. O valor de z precisa vir da semirreação balanceada."
       ],
       "worked": [
-        "Para uma transferência de 19297 C e reação que exige dois elétrons por íon, n de produto=19297/(2×96485)=0,10 mol, se a eficiência faradaica é 100%."
+        "Para uma transferência de 19297 C e reação que exige dois elétrons por íon, n de produto=19297/(2×96485)=0,10 mol, se a eficiência faradaica é 100%.",
+        "Uma transformação hipotética M³⁺+3e⁻→M envolve M=27 g/mol e carga total de 0,50 Ah. Q=0,50×3.600=1.800 C. A massa teórica é 27×1.800/(3×96.485)≈0,168 g. Para eficiência de corrente de 90%, a previsão é 0,151 g. Se o íon tivesse carga +2 em outra transformação, o fator estequiométrico seria diferente."
       ],
       "warnings": [
         "Eficiência faradaica inferior a 100% reduz a quantidade real do produto desejado."
@@ -15788,10 +15846,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Corrosão": {
       "theory": [
-        "Corrosão envolve degradação de materiais por interações químicas ou eletroquímicas. No ferro em ambiente úmido, regiões anódicas sofrem oxidação enquanto reações catódicas consomem elétrons."
+        "Corrosão envolve degradação de materiais por interações químicas ou eletroquímicas. No ferro em ambiente úmido, regiões anódicas sofrem oxidação enquanto reações catódicas consomem elétrons.",
+        "Corrosão é a deterioração de materiais por interação química ou eletroquímica com o ambiente. Em metais, processos anódicos de oxidação podem coexistir com reações catódicas, cuja natureza depende do eletrólito, do oxigênio dissolvido e do pH. Diferenças locais de composição, aeração ou contato entre materiais podem estabelecer células eletroquímicas. A proteção depende do mecanismo: revestimentos reduzem o contato com o ambiente; ligas resistentes podem formar filmes passivos; proteção catódica modifica o comportamento eletroquímico da estrutura. Passivação não significa imunidade absoluta, pois defeitos e determinadas condições podem favorecer ataque localizado. A velocidade de corrosão não é deduzida apenas de potenciais padrão e exige considerar cinética, transporte, área e ambiente. Perda de massa média pode ocultar cavidades profundas, portanto inspeções e critérios específicos são necessários para componentes críticos. Em cálculos escolares, indique se a perda é uniforme e se toda a carga corresponde à dissolução considerada."
       ],
       "worked": [
-        "Revestimentos podem reduzir contato com eletrólito; proteção galvânica usa material que se oxida preferencialmente em configuração adequada."
+        "Revestimentos podem reduzir contato com eletrólito; proteção galvânica usa material que se oxida preferencialmente em configuração adequada.",
+        "Uma amostra metálica hipotética perde 0,24 g em 30 dias em uma área exposta de 20 cm². A taxa média de perda de massa é 0,24/(30×20)=0,00040 g·cm⁻²·dia⁻¹, ou 0,40 mg·cm⁻²·dia⁻¹. Se a densidade for 8,0 g/cm³ e o ataque for uniforme, a perda média de espessura é 0,24/(8×20)=0,0015 cm, ou 15 µm no período."
       ],
       "warnings": [
         "Ferrugem não é simplesmente ferro dissolvido: inclui óxidos e hidróxidos hidratados."
