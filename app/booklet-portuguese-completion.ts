@@ -3240,5 +3240,773 @@ export const portugueseCompletionEditorial: Record<string, Record<string, DeepCh
         "Analise 'Embora estivesse cansada, Ana leu o texto e resolveu as questões'. Resposta: subordinada adverbial concessiva seguida de duas orações coordenadas entre si por adição."
       ]
     }
+  },
+  "Concordância verbal": {
+    "Sujeito simples": {
+      "theory": [
+        "O verbo concorda em pessoa e número com o núcleo do sujeito simples, independentemente da posição desse núcleo na oração.",
+        "Expressões que modificam o núcleo não determinam por si mesmas a flexão verbal. Em uma construção como o conjunto de documentos, o núcleo é conjunto, e não documentos.",
+        "Para revisar a concordância, localize o verbo, identifique o sujeito e substitua o grupo nominal por um pronome pessoal correspondente.",
+        "A concordância relaciona o verbo finito ao núcleo do sujeito, e não necessariamente ao substantivo imediatamente anterior. Um grupo nominal pode conter complementos, adjuntos e orações relativas com outros nomes no singular ou plural. A expressão 'O resultado das análises' tem núcleo resultado; já 'Os resultados da análise' tem núcleo resultados. Sujeitos pronominais também determinam pessoa e número: nós avaliamos, eles avaliam. Em construções passivas, o paciente pode ser o sujeito gramatical. Portanto, identificar quem pratica a ação é uma estratégia insuficiente para todas as orações."
+      ],
+      "worked": [
+        "A lista de candidatos chegou: lista é núcleo singular.",
+        "Chegaram os resultados: resultados é sujeito plural posposto.",
+        "Compare 'A relação dos participantes foi publicada' e 'As relações dos participantes foram publicadas'. A alteração do núcleo exige mudança no auxiliar e no particípio da construção passiva. Em 'Faltaram dois documentos ao processo', documentos é sujeito posposto; o verbo deve permanecer no plural. Em 'O conjunto de documentos chegou', o núcleo conjunto determina o singular, mesmo com documentos imediatamente antes do verbo. Substitua cada sujeito completo por ele ou eles e confira a flexão. Em seguida, transforme os grupos nominais em sujeitos de número oposto, preservando os modificadores e ajustando a concordância de toda a oração."
+      ],
+      "warnings": [
+        "Não faça o verbo concordar automaticamente com o substantivo mais próximo."
+      ],
+      "check": [
+        "Corrija 'A qualidade dos materiais melhoraram'. Resposta: A qualidade dos materiais melhorou."
+      ]
+    },
+    "Sujeito composto anteposto": {
+      "theory": [
+        "Quando o sujeito composto antecede o verbo, a regra geral estabelece concordância no plural, pois existem dois ou mais núcleos coordenados.",
+        "Na combinação de pessoas gramaticais, a primeira pessoa prevalece sobre as demais. A combinação de segunda e terceira pessoas admite variação conforme o sistema de tratamento empregado.",
+        "Construções com núcleos sinônimos, gradação ou coordenação alternativa podem apresentar particularidades; a regra geral não elimina a necessidade de interpretar o contexto.",
+        "Dois ou mais núcleos coordenados normalmente formam sujeito composto e exigem verbo no plural quando antecedem a predicação. A pessoa gramatical depende dos participantes: eu e você correspondem a nós; ela e você correspondem normalmente à terceira pessoa do plural no sistema brasileiro de tratamento. A coordenação com ou pode apresentar exclusão ou inclusão, de modo que o sentido interfere na concordância. A presença de vários nomes dentro de um mesmo grupo não caracteriza, por si só, vários núcleos coordenados. Diferencie complementação nominal de coordenação entre termos que compartilham a função de sujeito."
+      ],
+      "worked": [
+        "Ana e Pedro chegaram: terceira pessoa do plural.",
+        "Eu e Ana chegamos: primeira pessoa do plural.",
+        "Em 'O gerente e a supervisora conferiram os dados', gerente e supervisora são núcleos coordenados, justificando conferiram. Compare 'O gerente da supervisora conferiu os dados': da supervisora modifica gerente, sem criar outro núcleo. Em 'Eu e os técnicos conferimos os dados', a primeira pessoa prevalece, por isso se emprega conferimos. Em 'Pedro ou Ana ocupará a única vaga', o contexto apresenta alternativas excludentes e favorece singular. Se ambos puderem participar de uma atividade, reformule com e para explicitar a inclusão. Justifique o número e a pessoa do verbo sem contar simplesmente os substantivos presentes antes dele."
+      ],
+      "warnings": [
+        "Não faça concordância apenas com o último núcleo em sujeitos compostos antepostos comuns."
+      ],
+      "check": [
+        "Complete 'O professor e a diretora ___ presentes'. Resposta: estavam."
+      ]
+    },
+    "Sujeito composto posposto": {
+      "theory": [
+        "Quando o sujeito composto aparece depois do verbo, a norma admite, em muitas construções, concordância com todos os núcleos ou com o núcleo mais próximo.",
+        "O plural explicita a participação conjunta dos núcleos e costuma favorecer a clareza em textos formais. A concordância por proximidade deve respeitar as características sintáticas da construção.",
+        "A posição do sujeito não altera sua função. É necessário distinguir sujeito posposto de objeto direto antes de aplicar a regra.",
+        "A inversão da ordem sujeito-verbo pode ocorrer por organização discursiva, apresentação de novos participantes ou características da construção. Com sujeito composto posposto, muitas construções admitem concordância plural com os núcleos ou concordância com o mais próximo. Essa possibilidade não autoriza flexionar indiscriminadamente qualquer verbo seguido de nomes plurais. É preciso reconhecer a existência de sujeito e verificar se os elementos coordenados participam da predicação. Quando a leitura exige participação conjunta, o plural evita dúvidas. A alternância normativa depende da construção; verbos pronominais recíprocos, por exemplo, podem exigir referência conjunta."
+      ],
+      "worked": [
+        "Chegaram o diretor e a professora: concordância plural.",
+        "Chegou o diretor e a professora: concordância por proximidade.",
+        "Considere 'Chegaram o relatório e a planilha' e 'Chegou o relatório e a planilha'. Na construção apresentada, a primeira forma concorda com ambos os núcleos e a segunda, com o mais próximo. Em um registro técnico, prefira chegaram quando quiser destacar os dois itens recebidos. Compare 'Recebeu o relatório e a planilha': nessa frase, o grupo coordenado pode ser objeto direto de recebeu, e não sujeito posposto; a concordância dependerá de quem recebeu. Em 'Cumprimentaram-se os dois representantes', a leitura recíproca exige plural. Identifique função sintática e alcance da predicação antes de escolher a flexão."
+      ],
+      "warnings": [
+        "Não aplique a regra de proximidade indiscriminadamente a sujeitos antepostos."
+      ],
+      "check": [
+        "Reescreva 'Surgiu uma dúvida e uma proposta' com concordância plural. Resposta: Surgiram uma dúvida e uma proposta."
+      ]
+    },
+    "Verbo haver impessoal": {
+      "theory": [
+        "O verbo haver, quando significa existir ou indica tempo decorrido, é impessoal e permanece na terceira pessoa do singular.",
+        "Em locuções verbais com haver impessoal, o auxiliar também permanece no singular. O termo que segue haver existencial não é sujeito na análise tradicional.",
+        "Quando haver funciona como auxiliar de um verbo pessoal, pode flexionar normalmente. O verbo existir, por sua vez, concorda com seu sujeito.",
+        "Haver existencial não atribui função de sujeito ao grupo nominal que indica aquilo que existe ou ocorre. Por isso, mantém a terceira pessoa do singular em diferentes tempos: há, havia, houve, haverá e haveria. Em construções como pode haver e deve haver, o auxiliar também permanece singular na norma-padrão. Essa propriedade não se transfere automaticamente para existir, acontecer ou ocorrer, que normalmente possuem sujeito. Haver pode ainda integrar tempos compostos, como haviam terminado, quando concorda com o sujeito da construção pessoal. A acepção e a função do verbo determinam a regra aplicável."
+      ],
+      "worked": [
+        "Havia muitas dúvidas: haver existencial singular.",
+        "Deve haver soluções: auxiliar singular.",
+        "Revise 'Houveram atrasos e poderão haver novas dificuldades'. Na norma-padrão, escreva 'Houve atrasos e poderá haver novas dificuldades'. Ambas as ocorrências de haver são existenciais. Se substituir por existir, obtenha 'Existiram atrasos e poderão existir novas dificuldades', com concordância plural. Em 'Os alunos haviam terminado o exercício', haviam é auxiliar de terminado e concorda com alunos. Compare ainda 'Há três meses iniciamos o projeto', em que há indica tempo decorrido. Monte pares com haver e existir no presente, passado e futuro, observando que a equivalência aproximada de significado não implica identidade de estrutura sintática."
+      ],
+      "warnings": [
+        "Não transfira para haver a concordância exigida por existir."
+      ],
+      "check": [
+        "Corrija 'Houveram mudanças'. Resposta: Houve mudanças."
+      ]
+    },
+    "Verbo fazer temporal": {
+      "theory": [
+        "O verbo fazer é impessoal quando indica tempo decorrido ou determinadas condições meteorológicas. Nesses empregos, permanece na terceira pessoa do singular.",
+        "A impessoalidade estende-se ao auxiliar nas locuções que expressam tempo decorrido. O numeral plural não constitui sujeito.",
+        "Em outros sentidos, fazer é pessoal e concorda normalmente com seu sujeito. A interpretação do significado precede a aplicação da regra.",
+        "Fazer é impessoal em expressões que situam um intervalo temporal decorrido, como faz uma semana e fazia dois anos. O grupo numérico indica duração, não sujeito sintático. Em locuções como deve fazer três meses, a impessoalidade determina a forma singular do auxiliar. Fazer também pode indicar fenômeno meteorológico, como faz frio, sem sujeito. Quando significa realizar, produzir ou executar, é verbo pessoal e concorda normalmente com seu sujeito. A análise precisa separar usos temporais e meteorológicos de usos em que participantes realizam uma ação, sem aplicar a mesma regra a todas as formas do verbo."
+      ],
+      "worked": [
+        "Faz cinco anos que trabalho aqui.",
+        "Vai fazer dois meses desde a mudança.",
+        "Corrija 'Fazem seis meses que a equipe começou e devem fazer dois anos desde a reforma'. A redação normativa é 'Faz seis meses que a equipe começou e deve fazer dois anos desde a reforma'. Os numerais expressam duração. Em 'Os técnicos fazem seis testes por semana', fazem concorda com técnicos, pois significa realizar. Compare 'Ontem fez frio' e 'Os ventiladores fizeram muito barulho': o primeiro uso é impessoal; o segundo tem sujeito plural. Reescreva uma expressão de tempo no passado, usando fazia, e no futuro, usando fará. Identifique o sentido antes de justificar cada flexão."
+      ],
+      "warnings": [
+        "Não flexione fazer temporal por influência do numeral."
+      ],
+      "check": [
+        "Corrija 'Fazem três semanas que começou'. Resposta: Faz três semanas que começou."
+      ]
+    },
+    "Verbo ser em expressões de tempo": {
+      "theory": [
+        "Nas indicações de horas, o verbo ser geralmente concorda com a expressão numérica: é uma hora, são duas horas.",
+        "Nas indicações de datas, pode ocorrer concordância com o numeral ou com a palavra dia, expressa ou subentendida, conforme a construção.",
+        "Expressões de quantidade avaliadas como unidade podem manter ser no singular, especialmente com predicativos como pouco, muito e suficiente.",
+        "Nas indicações de horas, o verbo ser apresenta concordância usual com a expressão horária: é uma hora, são duas horas, é meio-dia e são doze horas. A palavra meia em uma hora e meia remete a meia hora, não a meio-dia. Em datas, construções como hoje é dia dez e hoje são dez de maio apresentam formas diferentes conforme a presença ou interpretação de dia. Também se emprega ser no singular em avaliações de quantidade tomada como um todo, como dez páginas é pouco para determinado propósito. Não se deve confundir essas construções com a regra dos demais verbos impessoais."
+      ],
+      "worked": [
+        "São dez horas: concordância com dez.",
+        "É meio-dia: expressão singular.",
+        "Complete 'Agora ___ uma hora; daqui a pouco ___ duas horas'. As formas são é e são, respectivamente. Compare 'É meio-dia e meia' com 'São doze horas e trinta minutos': ambas podem indicar o mesmo horário, com estruturas diferentes. Em 'Hoje é dia quinze de agosto', dia é singular; em 'Hoje são quinze de agosto', a concordância acompanha a expressão numérica segundo uma construção admitida. Analise ainda 'Três horas é suficiente para esta etapa', com duração considerada globalmente. Em cada exemplo, determine se há indicação de hora, data ou avaliação de quantidade antes de selecionar a forma."
+      ],
+      "warnings": [
+        "Não aplique a impessoalidade de haver à indicação de horas com ser."
+      ],
+      "check": [
+        "Complete 'Agora ___ três horas'. Resposta: são."
+      ]
+    },
+    "Pronomes relativos que e quem": {
+      "theory": [
+        "Quando que exerce função de sujeito da oração relativa, o verbo concorda com seu antecedente em pessoa e número.",
+        "Com quem como sujeito, a tradição normativa admite a terceira pessoa do singular ou a concordância com o antecedente em construções como fui eu quem fez ou fiz.",
+        "Antes de aplicar essas regras, determine se o relativo é efetivamente sujeito. Quando funciona como objeto, a concordância depende do sujeito da oração subordinada.",
+        "O relativo que pode exercer função de sujeito ou de complemento dentro da oração que introduz. Quando é sujeito, a concordância acompanha o antecedente, como em 'Os alunos que chegaram'. Quando é objeto, o verbo concorda com o sujeito interno, como em 'Os relatórios que a técnica revisou'. Quem, em construções enfáticas como fui eu quem fez, admite tradicionalmente a terceira pessoa singular e, em certos usos normativos, a concordância com o antecedente. A análise requer delimitar a oração relativa, identificar sua função interna e só então aplicar a concordância. O antecedente não determina automaticamente toda flexão posterior."
+      ],
+      "worked": [
+        "Fomos nós que organizamos: concordância com nós.",
+        "Fui eu quem resolveu: terceira pessoa do singular.",
+        "Compare 'Foram os técnicos que revisaram o equipamento' e 'Foram os equipamentos que o técnico revisou'. Na primeira, que é sujeito de revisaram e retoma técnicos; na segunda, que é objeto de revisou e o sujeito é o técnico. Em 'Fui eu quem conferiu os resultados', quem admite verbo na terceira pessoa singular; 'Fui eu quem conferi os resultados' representa variante tradicionalmente admitida. Reescreva a primeira frase com nós: 'Fomos nós que revisamos o equipamento'. Identifique cada sujeito e destaque o verbo interno da relativa. A atividade demonstra por que concordância por simples proximidade gera erros."
+      ],
+      "warnings": [
+        "Não faça o verbo concordar com o antecedente quando o relativo é objeto."
+      ],
+      "check": [
+        "Complete 'Foram elas que ___ o relatório'. Resposta: escreveram."
+      ]
+    },
+    "Expressões partitivas": {
+      "theory": [
+        "Expressões partitivas como a maioria de e parte de indicam uma parcela de um conjunto. Quando seguidas de complemento plural, podem admitir concordância singular ou plural.",
+        "O singular destaca a parcela como unidade; o plural pode enfatizar seus integrantes. A escolha deve preservar a coerência da construção.",
+        "Sem complemento plural expresso, a concordância normalmente acompanha o núcleo singular. Outras expressões quantitativas podem seguir regras próprias.",
+        "A concordância de expressões como a maioria dos participantes e parte dos documentos pode refletir a parcela tomada como unidade ou seus integrantes. Quando o complemento está no plural, a tradição normativa admite, em muitos casos, singular com o núcleo partitivo ou plural com o complemento. Essa flexibilidade não se estende a qualquer grupo nominal com de: em 'A lista dos participantes chegou', lista não funciona como expressão partitiva equivalente a maioria. Quantificadores percentuais, numerais e expressões aproximativas podem seguir padrões específicos. A escolha deve manter clareza e coerência, sem transformar uma variante admitida em obrigação universal."
+      ],
+      "worked": [
+        "A maioria dos alunos compareceu: concordância com maioria.",
+        "A maioria dos alunos compareceram: concordância com alunos, variante admitida.",
+        "Compare 'A maioria dos candidatos compareceu' e 'A maioria dos candidatos compareceram'. Ambas são admitidas na construção apresentada; a primeira destaca a parcela, a segunda, os indivíduos. Já em 'A lista dos candidatos foi publicada', lista determina singular. Em 'Parte das amostras apresentou alteração', a concordância singular focaliza a parcela; 'Parte das amostras apresentaram alteração' focaliza os elementos. Se o complemento estiver omitido em 'A maioria compareceu', o singular é a escolha usual. Reescreva uma dessas frases com sujeito claramente plural, como 'Muitos candidatos compareceram', e explique como a alteração da estrutura elimina a possibilidade de variação."
+      ],
+      "warnings": [
+        "Não generalize essa variação para qualquer substantivo seguido de complemento plural."
+      ],
+      "check": [
+        "Complete 'Grande parte dos candidatos ___ a prova'. Resposta: concluiu ou concluíram."
+      ]
+    },
+    "Índice de indeterminação e partícula apassivadora": {
+      "theory": [
+        "Com se apassivador, o verbo transitivo direto ou direto e indireto concorda com o sujeito paciente. A construção pode frequentemente ser convertida em passiva analítica.",
+        "Com se como índice de indeterminação do sujeito, em construções com verbos transitivos indiretos, intransitivos ou de ligação, o verbo permanece na terceira pessoa do singular.",
+        "A distinção exige examinar a transitividade e a possibilidade de passivização, não apenas a presença de se.",
+        "A presença de se exige identificar a transitividade e a estrutura da oração. Na passiva sintética, um verbo transitivo direto ou direto e indireto admite sujeito paciente e concorda com ele. Com índice de indeterminação, o verbo permanece na terceira pessoa singular, como em precisa-se de pessoal ou trabalha-se muito. A conversão em passiva analítica é uma pista importante, desde que preserve sentido e estrutura. Outros empregos de se incluem reflexividade e reciprocidade, que não se confundem com essas categorias. Portanto, a posição de um grupo nominal plural depois do verbo não basta para decidir a concordância."
+      ],
+      "worked": [
+        "Vendem-se apartamentos: apartamentos são vendidos.",
+        "Precisa-se de funcionários: sujeito indeterminado, verbo singular.",
+        "Compare 'Publicam-se relatórios' com 'Precisa-se de relatórios'. A primeira admite 'Relatórios são publicados', de modo que relatórios é sujeito paciente e exige plural. A segunda contém complemento introduzido por de, selecionado por precisar, e o verbo permanece singular com sujeito indeterminado. Em 'Os alunos se cumprimentaram', se expressa relação recíproca e o verbo concorda com o sujeito explícito. Revise 'Aluga-se apartamentos' para 'Alugam-se apartamentos' na norma-padrão. Em 'Trabalha-se com equipamentos especiais', a forma singular está adequada. Justifique cada classificação pela regência e pela função dos constituintes, não pela presença isolada do pronome."
+      ],
+      "warnings": [
+        "Não escreva precisam-se de funcionários na norma formal."
+      ],
+      "check": [
+        "Corrija 'Aluga-se salas'. Resposta: Alugam-se salas."
+      ]
+    },
+    "Revisão de concordância": {
+      "theory": [
+        "A revisão da concordância verbal exige identificar o sujeito, seus núcleos e a natureza pessoal ou impessoal do verbo.",
+        "Examine separadamente construções com sujeito composto, relativos, expressões partitivas e se. A proximidade entre palavras não substitui a análise sintática.",
+        "Em textos formais, prefira construções claras e mantenha as variantes normativas quando forem pertinentes. Justifique cada correção pela regra aplicável.",
+        "Uma revisão consistente começa por localizar todos os verbos finitos e as respectivas orações. Em seguida, distingue verbos pessoais de impessoais e identifica o núcleo do sujeito de cada construção. Verifique sujeitos coordenados, pospostos e expressões partitivas, respeitando as variantes admitidas. Em orações relativas, determine a função do relativo; em construções com se, diferencie passiva e indeterminação. O número de substantivos próximos ao verbo não é um critério confiável. Em textos técnicos, priorize formulações que permitam ao leitor reconhecer imediatamente quem ou o que participa da predicação."
+      ],
+      "worked": [
+        "Existem problemas, mas há soluções: existir concorda; haver é impessoal.",
+        "Faz dois anos que se vendem livros aqui: fazer temporal singular e passiva sintética plural.",
+        "Revise 'Fazem três meses que se publica os relatórios; ainda existem dúvidas, mas houveram avanços'. A redação adequada é 'Faz três meses que se publicam os relatórios; ainda existem dúvidas, mas houve avanços'. Fazer temporal e haver existencial são impessoais; publicam concorda com relatórios, sujeito paciente; existem concorda com dúvidas, sujeito posposto. Compare 'A maioria dos técnicos conferiu os resultados' com a variante plural admitida nessa construção. Em 'Os resultados que a equipe conferiu foram arquivados', conferiu concorda com equipe, e foram arquivados, com resultados. Identifique as orações e fundamente cada ajuste pela estrutura correspondente."
+      ],
+      "warnings": [
+        "Não trate todas as formas plurais próximas ao verbo como sujeitos."
+      ],
+      "check": [
+        "Corrija 'Devem haver vagas e precisa-se de candidatos'. Resposta: Deve haver vagas e precisa-se de candidatos."
+      ]
+    }
+  },
+  "Concordância nominal": {
+    "Regra geral": {
+      "theory": [
+        "A concordância nominal estabelece a correspondência de gênero e número entre o substantivo e os elementos variáveis que o determinam ou caracterizam, como artigos e adjetivos.",
+        "O núcleo nominal orienta a flexão dos modificadores. Em grupos com mais de um núcleo, a posição e a função do adjetivo podem determinar possibilidades distintas de concordância.",
+        "Para revisar um grupo nominal, identifique seu núcleo e verifique separadamente cada modificador. Advérbios, por serem invariáveis, não seguem a mesma regra.",
+        "A concordância nominal permite reconhecer vínculos entre substantivos e elementos determinantes ou caracterizadores. Artigos, demonstrativos, possessivos, certos numerais e adjetivos podem apresentar flexão de gênero e número de acordo com o núcleo relevante. Algumas formas são uniformes em gênero, como inteligente, mas variam em número; outras são invariáveis em determinados empregos. A existência de um substantivo plural próximo não obriga a flexão de todo modificador, pois um advérbio pode incidir sobre um adjetivo. Em grupos complexos, é necessário identificar qual núcleo cada elemento modifica e distinguir relações atributivas de predicativas."
+      ],
+      "worked": [
+        "As novas propostas foram aprovadas: artigo e adjetivo concordam com propostas.",
+        "Os documentos necessários chegaram: necessário recebe masculino plural.",
+        "Passe ao plural 'A nova proposta técnica estava bastante detalhada'. Obtenha 'As novas propostas técnicas estavam bastante detalhadas'. Artigo, adjetivos e predicativo acompanham propostas; bastante permanece invariável porque intensifica detalhadas. Compare 'O conjunto de propostas estava completo': completo caracteriza conjunto, e não propostas. Em 'As propostas do conjunto estavam completas', o predicativo passa a concordar com propostas. Identifique o núcleo de cada grupo, marque o gênero e o número e justifique as formas escolhidas. Depois transforme um sujeito masculino singular em feminino plural e revise todos os elementos que dependem dele, sem alterar advérbios."
+      ],
+      "warnings": [
+        "Não flexione advérbios por influência de substantivos próximos."
+      ],
+      "check": [
+        "Corrija 'As questão difícil'. Resposta: As questões difíceis."
+      ]
+    },
+    "Adjetivo após dois substantivos": {
+      "theory": [
+        "Um adjetivo posposto que caracteriza dois substantivos pode concordar com ambos ou, em determinadas construções atributivas, com o mais próximo.",
+        "Quando os núcleos possuem gêneros diferentes, a concordância abrangente geralmente emprega o masculino plural. Se possuem o mesmo gênero, mantém-se esse gênero no plural.",
+        "A concordância por proximidade pode criar ambiguidade sobre o alcance da caracterização. Em textos técnicos, prefira uma construção que explicite quais elementos possuem a propriedade.",
+        "Na posição posposta, um adjetivo pode modificar conjuntamente dois substantivos coordenados ou apenas um deles. Se caracteriza ambos e os gêneros são iguais, a concordância plural mantém esse gênero; se são diferentes, a forma abrangente usual é masculino plural. Em certas construções atributivas, a norma admite concordância com o substantivo mais próximo, mas a interpretação pode tornar-se menos evidente. A função predicativa e a relação semântica devem ser analisadas separadamente. Em instruções, contratos e relatórios, repetir o adjetivo ou separar os grupos pode ser preferível quando a abrangência da propriedade precisa ser inequívoca."
+      ],
+      "worked": [
+        "Comprou camisa e calça novas: ambas são novas.",
+        "Comprou livro e revista novos: masculino plural abrange ambos.",
+        "Compare 'Compramos mesa e cadeira novas' e 'Compramos mesa e cadeira nova'. A primeira explicita concordância abrangente no feminino plural; a segunda admite leitura em que nova caracteriza apenas cadeira ou concordância atributiva por proximidade, conforme o contexto. Em 'Compramos caderno e pasta novos', o masculino plural abrange os dois substantivos de gêneros diferentes. Se somente a pasta for nova, escreva 'Compramos um caderno e uma pasta nova'. Em 'O caderno e a pasta estavam novos', o predicativo caracteriza ambos. Reescreva cada caso para eliminar ambiguidades e explique quais referentes recebem a propriedade expressa."
+      ],
+      "warnings": [
+        "Não aplique automaticamente a concordância por proximidade a predicativos de sujeito composto."
+      ],
+      "check": [
+        "Complete indicando que ambos são antigos: 'Visitamos museu e igreja ___'. Resposta: antigos."
+      ]
+    },
+    "Adjetivo anteposto": {
+      "theory": [
+        "Quando um adjetivo atributivo antecede dois substantivos coordenados, a concordância com o núcleo mais próximo constitui a regra geral.",
+        "Essa construção difere daquela em que o adjetivo funciona como predicativo. Nomes próprios e expressões de parentesco também podem apresentar particularidades de concordância.",
+        "A posição do adjetivo pode influenciar a interpretação e o alcance semântico. Quando houver risco de ambiguidade, repita o modificador ou reorganize o grupo nominal.",
+        "A posição anterior do adjetivo em grupos nominais coordenados favorece tradicionalmente concordância com o primeiro núcleo. Em 'Demonstrou grande respeito e admiração', grande é uniforme em gênero; em 'Demonstrou sincera admiração e respeito', a forma feminina concorda com admiração. A ordem dos substantivos pode modificar a flexão sem alterar necessariamente o conjunto de qualidades pretendidas. Casos específicos envolvendo nomes próprios e determinadas relações de parentesco admitem padrões próprios. A regra de anteposição não deve ser transferida automaticamente a predicativos ou aplicada sem considerar a abrangência semântica. Quando necessário, a repetição do modificador esclarece a interpretação."
+      ],
+      "worked": [
+        "Demonstrou profunda dedicação e respeito: profunda concorda com dedicação.",
+        "Demonstrou profundo respeito e dedicação: profundo concorda com respeito.",
+        "Compare 'Manifestou profunda admiração e respeito' com 'Manifestou profundo respeito e admiração'. A alteração da ordem muda a flexão porque o adjetivo atributivo anteposto concorda com o núcleo mais próximo. Para afirmar explicitamente a intensidade das duas atitudes, escreva 'Manifestou profunda admiração e profundo respeito'. Em 'A admiração e o respeito eram profundos', profundos atua como predicativo abrangente e apresenta masculino plural. Analise também 'As dedicadas Ana e Clara concluíram a atividade', construção em que a caracterização abrange dois nomes próprios. Explique por que posição, função sintática e referência precisam ser examinadas antes da escolha da concordância."
+      ],
+      "warnings": [
+        "Não transfira a regra do adjetivo atributivo anteposto para todo predicativo."
+      ],
+      "check": [
+        "Complete 'Manifestou ___ admiração e carinho', usando sincero. Resposta: sincera."
+      ]
+    },
+    "Predicativo do sujeito": {
+      "theory": [
+        "O predicativo atribui estado, qualidade ou classificação ao sujeito e geralmente concorda com ele em gênero e número.",
+        "Com sujeito composto de gêneros diferentes, o predicativo normalmente assume masculino plural quando caracteriza todos os núcleos.",
+        "A distinção entre predicativo e advérbio depende da função. O predicativo caracteriza um participante; o advérbio modifica o processo ou outra propriedade.",
+        "O predicativo estabelece uma predicação sobre o sujeito, atribuindo-lhe propriedade, estado ou classificação. Pode ocorrer com verbo de ligação, como em 'As tarefas estavam completas', ou com verbo significativo, como em 'As alunas chegaram cansadas'. Quando caracteriza mais de um núcleo de gêneros diferentes, o masculino plural é a concordância usual. Advérbios, por outro lado, podem modificar o acontecimento ou intensificar o predicativo e não concordam nominalmente. Um adjetivo pode ainda integrar o próprio grupo nominal como modificador atributivo. A distinção exige reconhecer a estrutura da oração, não somente a posição da palavra depois do verbo."
+      ],
+      "worked": [
+        "As alunas chegaram cansadas: cansadas caracteriza as alunas.",
+        "O professor e a diretora estavam satisfeitos: predicativo masculino plural.",
+        "Compare 'As atletas chegaram cansadas', 'As atletas chegaram cedo' e 'As atletas cansadas chegaram'. Cansadas é predicativo na primeira e adjunto adnominal na terceira; cedo é advérbio na segunda. Em 'O pesquisador e a pesquisadora estavam satisfeitos', satisfeitos caracteriza os dois participantes. Acrescente bastante: 'estavam bastante satisfeitos'; o advérbio permanece singular. Reescreva 'A técnica saiu preocupada' com sujeito plural, obtendo 'As técnicas saíram preocupadas'. Identifique a propriedade atribuída ao sujeito e explique por que não se deve substituir preocupadas por uma forma invariável apenas por ocorrer depois de um verbo significativo."
+      ],
+      "warnings": [
+        "Não trate todo modificador de um verbo significativo como advérbio."
+      ],
+      "check": [
+        "Corrija 'As portas ficaram aberto'. Resposta: As portas ficaram abertas."
+      ]
+    },
+    "É proibido, é necessário": {
+      "theory": [
+        "Expressões como é proibido, é necessário e é permitido podem permanecer no masculino singular quando o substantivo é empregado genericamente, sem determinante.",
+        "Quando o sujeito nominal apresenta artigo ou outro determinante, o adjetivo normalmente concorda com seu gênero e número.",
+        "A análise deve considerar a construção completa. Quando o sujeito é uma oração infinitiva, como em é necessário estudar, o predicativo permanece no masculino singular.",
+        "Construções com ser e adjetivos como proibido, necessário, permitido e bom apresentam padrões tradicionais associados à determinação do sujeito nominal. Quando o nome ocorre genericamente, sem determinante, admite-se frequentemente a fórmula masculina singular, como 'É necessário autorização'. Quando o grupo apresenta artigo ou outro determinante, a concordância com o núcleo normalmente se manifesta: 'É necessária a autorização'. Orações substantivas e infinitivas, como revisar os dados, também favorecem o masculino singular. A regra não autoriza ignorar qualquer sujeito feminino; é preciso considerar a determinação, a estrutura e a formulação adotada no contexto."
+      ],
+      "worked": [
+        "É proibido entrada: construção genérica tradicional.",
+        "É proibida a entrada: concordância com sujeito determinado.",
+        "Compare os avisos 'É proibido entrada' e 'É proibida a entrada de pessoas não autorizadas'. A primeira construção corresponde à fórmula genérica tradicional; a segunda apresenta o artigo a e concordância feminina. Em 'É necessário revisar os arquivos', o sujeito tem estrutura oracional, e necessário permanece singular. Já em 'São necessárias duas autorizações', o grupo nominal determinado exige concordância feminina plural. Reescreva um aviso genérico como frase com sujeito determinado e ajuste o adjetivo. Em textos administrativos, a versão 'A entrada é proibida' pode favorecer clareza. Justifique as formas pela estrutura e não apenas pela proximidade do substantivo."
+      ],
+      "warnings": [
+        "Não mantenha o masculino singular indiscriminadamente diante de sujeito feminino determinado."
+      ],
+      "check": [
+        "Corrija 'É necessário a autorização'. Resposta: É necessária a autorização."
+      ]
+    },
+    "Anexo, incluso e obrigado": {
+      "theory": [
+        "Anexo e incluso, quando empregados como adjetivos, concordam com o substantivo a que se referem.",
+        "Obrigado, na fórmula de agradecimento, tradicionalmente concorda com quem agradece. A expressão em anexo é invariável.",
+        "Identifique se a palavra integra uma expressão fixa ou funciona como adjetivo. Essa distinção evita flexões indevidas em comunicações administrativas.",
+        "Anexo e incluso funcionam frequentemente como adjetivos e, nesses empregos, apresentam flexão de gênero e número. A construção em anexo, ao contrário, funciona como expressão invariável. Convém distinguir 'Os relatórios estão anexos' de 'Os relatórios seguem em anexo', sem combinar as duas estruturas de maneira inadequada. A palavra obrigado, na fórmula tradicional de agradecimento, concorda com a pessoa que agradece, não necessariamente com quem recebe o agradecimento. Em outros usos, obrigado pode ser particípio ou adjetivo associado à obrigação. A interpretação da classe e da função é essencial para aplicar a concordância correspondente."
+      ],
+      "worked": [
+        "Seguem anexas as planilhas: feminino plural.",
+        "Os comprovantes estão inclusos: masculino plural.",
+        "Revise a mensagem 'Segue anexo as duas planilhas e os comprovantes incluso'. Uma redação adequada é 'Seguem anexas as duas planilhas, e os comprovantes estão inclusos'. Também se pode escrever 'As duas planilhas e os comprovantes seguem em anexo'. A expressão fixa permanece invariável. Uma pessoa que se identifica no feminino pode empregar 'Muito obrigada', independentemente do gênero do destinatário; a forma masculina tradicional é 'Muito obrigado'. Compare com 'As empresas foram obrigadas a revisar os contratos', em que obrigadas integra uma construção verbal e concorda com empresas. Separe a fórmula de agradecimento dos demais usos."
+      ],
+      "warnings": [
+        "Não flexione a expressão em anexo."
+      ],
+      "check": [
+        "Corrija 'Segue anexo as declarações'. Resposta: Seguem anexas as declarações."
+      ]
+    },
+    "Meio e meia": {
+      "theory": [
+        "Meio pode funcionar como numeral fracionário, indicando metade, ou como advérbio de intensidade, indicando parcialmente.",
+        "Quando numeral, concorda com o substantivo: meio copo, meia xícara. Quando advérbio, permanece invariável: meio cansadas.",
+        "A função sintática e o significado são critérios complementares. A substituição por metade ou um pouco ajuda a distinguir os empregos.",
+        "Meio possui diferentes funções gramaticais. Como numeral fracionário, representa metade de uma unidade e flexiona segundo o substantivo: meio litro, meia hora e meias porções. Como advérbio de intensidade, equivale aproximadamente a um pouco e permanece invariável, mesmo diante de adjetivo feminino plural. Meio também pode ser substantivo, como em meio de transporte, com plural meios. A expressão meio-dia e meia contém uma referência subentendida a meia hora. A interpretação não deve ser decidida pela palavra seguinte isolada: observe o termo modificado, a possibilidade de substituição por metade e o sentido global."
+      ],
+      "worked": [
+        "Tomou meia garrafa: metade da garrafa.",
+        "As crianças estavam meio sonolentas: um pouco sonolentas.",
+        "Compare 'A aluna bebeu meia garrafa e ficou meio enjoada'. Meia representa metade da garrafa e concorda com o substantivo; meio intensifica enjoada e é invariável. Passe para o plural: 'As alunas beberam meias garrafas e ficaram meio enjoadas', se cada uma bebeu meia unidade. Em 'Os meios de comunicação divulgaram a informação', meios é substantivo plural. Corrija 'As técnicas estavam meias preocupadas' para 'As técnicas estavam meio preocupadas'. Complete 'A reunião terminou ao meio-dia e meia', entendendo meia como meia hora. Justifique a forma pela categoria e pelo elemento modificado, sem recorrer à concordância por proximidade."
+      ],
+      "warnings": [
+        "Não flexione meio quando modifica um adjetivo."
+      ],
+      "check": [
+        "Complete 'Ela estava ___ preocupada e bebeu ___ xícara de chá'. Resposta: meio; meia."
+      ]
+    },
+    "Bastante e bastantes": {
+      "theory": [
+        "Bastante pode funcionar como quantificador variável de substantivos ou como advérbio invariável de intensidade.",
+        "Quando acompanha um substantivo com sentido de muitos ou suficientes, admite plural. Quando modifica verbo, adjetivo ou advérbio, permanece invariável.",
+        "A substituição por muito ou muitos ajuda a identificar a função. A concordância deve refletir a estrutura, não apenas a proximidade de uma palavra plural.",
+        "Bastante pode quantificar entidades ou intensificar uma propriedade. Na função quantificadora junto a substantivos contáveis, admite flexão plural, como bastantes razões. Quando modifica um verbo, adjetivo ou outro advérbio, permanece invariável. Em certos contextos, bastante significa suficiente, o que exige considerar também o sentido e não apenas a substituição por muitos. O teste de substituir por muito ajuda quando se distingue muito difíceis de muitas tarefas. Uma frase pode conter simultaneamente os dois empregos. A concordância nominal não depende da posição imediatamente anterior a uma palavra no plural, mas da relação estabelecida no grupo."
+      ],
+      "worked": [
+        "Havia bastantes motivos: quantificador plural.",
+        "As tarefas eram bastante difíceis: advérbio invariável.",
+        "Analise 'Havia bastantes questões bastante difíceis'. O primeiro bastantes quantifica questões e admite plural; o segundo bastante intensifica difíceis e permanece invariável. Compare 'Os estudantes praticaram bastante', em que modifica o verbo, com 'Os estudantes realizaram bastantes atividades', em que quantifica atividades. Corrija 'As respostas estavam bastantes completas' para 'As respostas estavam bastante completas'. Reescreva 'Recebemos bastantes sugestões' usando muitas e verifique a concordância. Em 'A quantidade de materiais era bastante para a turma', a palavra pode expressar suficiência em função predicativa. Identifique o uso específico antes de generalizar a regra."
+      ],
+      "warnings": [
+        "Não escreva bastantes difíceis para intensificar um adjetivo."
+      ],
+      "check": [
+        "Complete 'Temos ___ exercícios, todos ___ úteis'. Resposta: bastantes; bastante."
+      ]
+    },
+    "Menos, alerta e só": {
+      "theory": [
+        "Menos é invariável, inclusive diante de substantivos femininos. Alerta, na expressão estar alerta, é tradicionalmente empregado como advérbio invariável, embora usos adjetivais flexionados também sejam registrados.",
+        "Só pode funcionar como advérbio com sentido de somente, permanecendo invariável, ou como adjetivo com sentido de sozinho, flexionando-se em número.",
+        "A locução a sós é invariável. A identificação do significado e da função permite escolher a forma adequada sem generalizar uma regra a todos os usos.",
+        "Menos funciona como forma invariável em construções de quantidade ou comparação, sem feminino menas na norma-padrão. Só pode significar somente, como advérbio invariável, ou sozinho, como adjetivo que varia em número. A expressão a sós constitui locução fixa. Alerta apresenta emprego tradicional invariável em certas construções, mas também é registrado como adjetivo flexionável em usos pertinentes; portanto, não convém condenar automaticamente toda forma alertas. A análise deve considerar o significado e a categoria em cada frase, além de distinguir variação legítima de formas não previstas pela norma solicitada."
+      ],
+      "worked": [
+        "Havia menos pessoas: menos não varia.",
+        "Elas ficaram sós: adjetivo plural; elas só estudaram: advérbio.",
+        "Compare 'As pesquisadoras só revisaram os dados' e 'As pesquisadoras ficaram sós no laboratório'. Só significa somente na primeira frase; sós significa desacompanhadas na segunda. Em 'As pesquisadoras conversaram a sós', a locução permanece fixa. Corrija 'Havia menas dúvidas' para 'Havia menos dúvidas'. Em 'Os técnicos permaneceram alerta durante o teste', a forma tradicional invariável é possível; o emprego adjetival alertas também é registrado. Escreva duas frases com só, alterando o sentido e verificando se o plural é necessário. Explique por que invariabilidade de menos não pode ser estendida a todos os usos das demais palavras."
+      ],
+      "warnings": [
+        "Evite a forma menas na norma-padrão."
+      ],
+      "check": [
+        "Complete 'As estudantes ficaram ___ na sala', com sentido de sozinhas. Resposta: sós."
+      ]
+    },
+    "Revisão de concordância nominal": {
+      "theory": [
+        "A revisão nominal começa pela identificação do substantivo ou participante caracterizado e pela distinção entre modificadores variáveis e invariáveis.",
+        "Examine a posição do adjetivo, o número de núcleos e a função atributiva ou predicativa. Depois verifique expressões especiais como em anexo, meio e bastante.",
+        "A concordância deve preservar o alcance semântico pretendido. Quando houver mais de uma construção normativa, escolha a que comunique a informação com maior clareza.",
+        "Uma revisão completa localiza os núcleos nominais e as relações de determinação, caracterização e predicação. Para cada forma variável, identifique gênero e número do referente pertinente. Em coordenações, verifique se o adjetivo caracteriza um ou todos os núcleos e considere sua posição. Depois examine palavras de classe variável conforme o contexto, como meio, bastante e só. Expressões fixas, como em anexo e a sós, não devem receber flexão por analogia com adjetivos. Por fim, confira se a correção mantém o sentido e a abrangência da caracterização pretendida, sem substituir variantes normativas apenas por preferência de estilo."
+      ],
+      "worked": [
+        "Seguem anexos os documentos, bastante detalhados: anexos concorda; bastante intensifica.",
+        "As candidatas estavam meio cansadas, mas satisfeitas: meio é invariável; os adjetivos concordam.",
+        "Revise 'Segue anexo as planilhas; as técnicas estavam meias cansadas, mas bastantes satisfeitas com as novas proposta'. A versão adequada é 'Seguem anexas as planilhas; as técnicas estavam meio cansadas, mas bastante satisfeitas com as novas propostas'. Anexas concorda com planilhas; meio e bastante modificam adjetivos e permanecem invariáveis; novas e propostas integram grupo feminino plural. Compare 'Havia bastantes propostas', em que bastantes é quantificador variável. Em 'O relatório e a planilha ficaram completos', o predicativo abrange dois núcleos de gêneros diferentes. Identifique a função de cada termo e fundamente cada alteração, distinguindo concordância nominal de verbal."
+      ],
+      "warnings": [
+        "Não aplique flexão nominal a palavras que funcionam como advérbios."
+      ],
+      "check": [
+        "Corrija 'As alunas estavam meias cansadas e enviaram bastante respostas'. Resposta: As alunas estavam meio cansadas e enviaram bastantes respostas."
+      ]
+    }
+  },
+  "Regência verbal e nominal": {
+    "O que é regência": {
+      "theory": [
+        "Regência é a relação de dependência entre um termo regente e seu complemento. A regência verbal envolve verbos; a nominal envolve substantivos, adjetivos e advérbios.",
+        "A preposição pode ser exigida pela construção, como em gostar de música, ou introduzir uma circunstância independente, como em estudar de manhã. A distinção depende da estrutura sintática.",
+        "Para revisar, identifique a acepção do regente, localize o complemento e verifique a preposição correspondente. Preserve essa preposição também diante de pronomes relativos.",
+        "A regência organiza a seleção de complementos pelos núcleos verbais e nominais. Em gostar de música, o verbo seleciona de; em favorável a uma proposta, o adjetivo seleciona a. A mesma preposição pode introduzir um argumento exigido pela acepção ou um modificador circunstancial, como em sair de manhã. Algumas construções admitem omissão de complementos quando o conteúdo é recuperável, sem que isso elimine sua possibilidade regencial. A análise deve reconhecer a relação sintática e a acepção do termo, evitando identificar todo grupo preposicionado como objeto indireto. A mudança de núcleo pode exigir outra preposição."
+      ],
+      "worked": [
+        "Necessito de apoio: regência verbal com de.",
+        "Tenho necessidade de apoio: regência nominal com de.",
+        "Compare 'A pesquisadora necessita de recursos', 'A pesquisadora utiliza recursos' e 'A pesquisadora tem necessidade de recursos'. O primeiro exemplo contém complemento verbal introduzido por de; o segundo, objeto direto; o terceiro, complemento do nome necessidade. Em 'A pesquisadora trabalhou de manhã', de manhã expressa tempo e não completa a regência de trabalhar. Reescreva 'Os recursos de que necessitamos estão disponíveis' sem oração relativa: 'Necessitamos dos recursos disponíveis'. Observe que a preposição se mantém. Identifique regente, complemento e preposição em cada frase e explique por que equivalência temática não implica identidade de estrutura sintática."
+      ],
+      "warnings": [
+        "Não considere toda expressão preposicionada um complemento obrigatório."
+      ],
+      "check": [
+        "Identifique a regência em 'Confio em você'. Resposta: verbal, com a preposição em."
+      ]
+    },
+    "Assistir: ver e prestar assistência": {
+      "theory": [
+        "Na norma-padrão tradicional, assistir no sentido de presenciar ou ver seleciona complemento introduzido por a. No português brasileiro cotidiano, também é frequente o emprego direto.",
+        "No sentido de prestar assistência, assistir admite construção transitiva direta, como assistir o paciente. Há também registros de construção indireta nessa acepção.",
+        "A escolha deve considerar o significado e o registro. Em exercícios escolares sobre regência, a distinção tradicional costuma orientar a resposta.",
+        "A regência de assistir varia conforme a acepção e o registro. No sentido de presenciar ou ver, a tradição escolar recomenda assistir a algo: assistir ao jogo, à aula ou à apresentação. No sentido de prestar assistência, a construção direta é admitida e frequente: assistir o paciente, assistir os feridos. Também há outros empregos, como assistir a alguém no sentido de caber-lhe um direito, que exigem análise própria. A construção direta com sentido de ver é comum no português brasileiro, mas exercícios de norma-padrão tradicional costumam exigir a preposição a. A escolha deve preservar o sentido pretendido."
+      ],
+      "worked": [
+        "Assistimos ao filme: presenciamos a exibição.",
+        "A equipe assistiu os feridos: prestou assistência.",
+        "Revise, conforme a convenção escolar, 'Os alunos assistiram a apresentação e os profissionais assistiram os pacientes'. Escreva 'Os alunos assistiram à apresentação e os profissionais assistiram os pacientes'. Na primeira, a preposição a funde-se com o artigo feminino; na segunda, o complemento direto é admitido no sentido de prestar assistência. Em 'O filme a que assistimos foi comentado', a preposição acompanha o relativo. Compare com 'O paciente que a equipe assistiu recebeu atendimento', em que a construção direta é possível. Identifique as acepções e explique por que não se deve inserir crase automaticamente em toda ocorrência seguida de nome feminino."
+      ],
+      "warnings": [
+        "Não confunda a regência tradicional de assistir a um espetáculo com a de auxiliar alguém."
+      ],
+      "check": [
+        "Complete na norma-padrão tradicional: 'Assistimos ___ peça'. Resposta: à."
+      ]
+    },
+    "Aspirar: respirar e desejar": {
+      "theory": [
+        "Aspirar no sentido de inalar ou sugar é transitivo direto. Seu complemento designa aquilo que é aspirado.",
+        "No sentido de desejar ou almejar, a regência tradicional exige a preposição a. A mudança de acepção altera a relação sintática.",
+        "Diante de substantivo feminino determinado, a preposição a pode fundir-se com o artigo a. A análise deve preceder a aplicação da crase.",
+        "Aspirar pode designar a ação de inalar, sugar ou retirar algo por sucção. Nesse emprego, apresenta construção direta: aspirar o ar, aspirar o pó. Quando expressa desejo ou ambição, a tradição normativa emprega a preposição a: aspirar a um cargo, aspirar à promoção. O significado selecionado altera a estrutura do complemento, ainda que a forma verbal seja idêntica. A crase surge apenas quando a preposição requerida se combina com artigo feminino ou outro elemento que permita fusão. Em orações relativas, a preposição exigida pela acepção deve ser preservada antes do pronome relativo."
+      ],
+      "worked": [
+        "Aspirou o ar puro: objeto direto.",
+        "Aspira à promoção: objeto indireto com crase.",
+        "Compare 'O equipamento aspirou a poeira' e 'A profissional aspirou à liderança da equipe'. Na primeira frase, aspirar significa sugar e a é artigo do objeto direto. Na segunda, aspirar significa almejar; a preposição a funde-se com o artigo feminino. Reescreva a segunda com nome masculino: 'A profissional aspirou ao cargo de liderança'. Em 'O cargo a que aspirava ficou disponível', a preposição aparece antes do relativo. Já em 'A poeira que o aparelho aspirou foi recolhida', que funciona como objeto direto. Classifique as acepções, identifique os complementos e justifique a diferença gráfica."
+      ],
+      "warnings": [
+        "Não use a mesma regência para todas as acepções sem considerar o contexto."
+      ],
+      "check": [
+        "Complete 'Ela aspira ___ cargo de diretora'. Resposta: ao."
+      ]
+    },
+    "Preferir e comparação": {
+      "theory": [
+        "Na construção comparativa tradicional, preferir seleciona objeto direto e complemento introduzido pela preposição a. A estrutura estabelece uma escolha entre alternativas.",
+        "Expressões como mais e do que são dispensáveis nessa construção normativa, pois o próprio verbo já contém valor comparativo.",
+        "Quando a segunda alternativa contém artigo feminino, ocorre crase se houver fusão entre a preposição e o artigo. Mantenha o paralelismo entre os termos comparados.",
+        "Preferir contém lexicalmente uma comparação de escolhas e, na construção tradicional com duas alternativas, seleciona objeto direto e termo introduzido por a. O paralelismo ajuda a manter equivalência estrutural entre os elementos comparados, como substantivos com substantivos ou infinitivos com infinitivos. Na norma-padrão escolar, recomenda-se preferir X a Y, sem necessidade de reforço por mais ou do que. O verbo também pode ocorrer com apenas uma alternativa expressa, se a outra estiver implícita. A crase depende de a segunda alternativa receber artigo feminino, não da comparação em si. A escolha deve preservar a relação lógica entre as opções."
+      ],
+      "worked": [
+        "Prefiro café a chá: comparação sem artigos.",
+        "Prefiro a leitura à televisão: comparação com artigos.",
+        "Corrija 'Prefiro mais estudar do que improvisar' segundo a construção normativa tradicional: 'Prefiro estudar a improvisar'. Os dois infinitivos estabelecem alternativas comparáveis, e não ocorre crase antes de verbo. Em 'Prefiro a revisão à improvisação', a segunda opção contém a preposição a e o artigo feminino a, justificando o acento grave. Compare 'Prefiro café a chá', sem artigos definidos, e 'Prefiro o café ao chá', com artigos. Reescreva uma frase que compare dois métodos de estudo usando construções paralelas. Identifique os complementos e explique por que a presença de preferência não obriga o uso de crase."
+      ],
+      "warnings": [
+        "Evite 'prefiro mais café do que chá' em exercícios de norma-padrão."
+      ],
+      "check": [
+        "Corrija 'Prefiro estudar do que sair'. Resposta: Prefiro estudar a sair."
+      ]
+    },
+    "Obedecer e desobedecer": {
+      "theory": [
+        "Obedecer e desobedecer selecionam tradicionalmente complementos introduzidos pela preposição a. O complemento indica pessoa, regra ou autoridade.",
+        "A preposição permanece quando o complemento é retomado por pronome relativo. Com artigos femininos, pode ocorrer crase.",
+        "Embora construções diretas ocorram na fala, exercícios de regência normativa geralmente exigem a construção indireta.",
+        "Os verbos obedecer e desobedecer selecionam tradicionalmente a preposição a quando indicam cumprimento ou descumprimento de regra, ordem ou autoridade. O complemento pode aparecer como grupo nominal, pronome ou relativo. Em obedecer ao regulamento, ao representa a mais o; em obedecer às instruções, às representa a mais as. Diante de pronome pessoal tônico, pode haver apenas a preposição, como obedecer a ela. A fala brasileira apresenta variação, mas atividades de regência formal geralmente pedem a construção indireta. Em determinados contextos, esses verbos também admitem construções passivas consagradas, o que não elimina a regência tradicional."
+      ],
+      "worked": [
+        "Obedeceu ao regulamento: a mais o.",
+        "Desobedeceu às instruções: a mais as.",
+        "Revise 'Os participantes obedeceram as normas, mas um deles desobedeceu o aviso'. Na convenção escolar, escreva 'Os participantes obedeceram às normas, mas um deles desobedeceu ao aviso'. A primeira forma contém crase; a segunda, combinação a mais o. Em 'As regras a que obedecemos foram atualizadas', a preposição deve acompanhar o relativo. Compare 'Obedeceram a ela', em que não há artigo feminino diante do pronome. Reescreva uma instrução com obedecer a uma regra não determinada e observe que não ocorre acento grave antes de uma. Identifique os complementos e justifique separadamente regência, determinação e grafia."
+      ],
+      "warnings": [
+        "Não omita a preposição exigida na escrita formal."
+      ],
+      "check": [
+        "Corrija 'Obedeceu as orientações'. Resposta: Obedeceu às orientações."
+      ]
+    },
+    "Chegar e ir": {
+      "theory": [
+        "Na norma-padrão tradicional, chegar com indicação de destino emprega a preposição a. Ir pode empregar a ou para, conforme a construção e o sentido.",
+        "A preposição de pode indicar origem, enquanto por pode indicar percurso. A escolha depende da relação espacial expressa.",
+        "O uso de chegar em é frequente no português brasileiro. Em atividades de regência formal, observe a convenção solicitada e a possibilidade de crase diante de artigo feminino.",
+        "A expressão de movimento pode incluir destino, origem, percurso e direção. Na tradição normativa escolar, chegar ao destino emprega a preposição a; ir admite a ou para conforme a construção e o sentido. A preposição para pode indicar direção ou destino, sem que seja necessário estabelecer uma oposição rígida de duração da permanência. De indica frequentemente origem, e por pode indicar percurso. O uso chegar em é difundido no português brasileiro, mas o exercício formal pode exigir chegar a. A crase depende da presença de artigo feminino no destino. A escolha precisa respeitar a relação espacial e a convenção de registro solicitada."
+      ],
+      "worked": [
+        "Chegou à escola: destino com a mais a.",
+        "Foi para Recife: destino introduzido por para.",
+        "Compare 'A equipe chegou à unidade', 'A equipe saiu da unidade' e 'A equipe foi para a unidade'. À resulta de chegar a mais artigo a; da indica origem com de mais a; para a apresenta preposição para seguida de artigo, sem crase. Em 'Chegamos ao laboratório', ao corresponde a a mais o. Compare 'Fui a Brasília' e 'Fui à Bahia': o uso habitual de artigo distingue os topônimos nas construções apresentadas. Reescreva um itinerário indicando origem e destino com preposições adequadas. Explique por que mudar a preposição altera a relação espacial e por que o destino feminino nem sempre recebe acento grave."
+      ],
+      "warnings": [
+        "Não aplique crase antes de para nem automaticamente antes de todo nome de cidade."
+      ],
+      "check": [
+        "Reescreva na norma tradicional 'Chegou na estação'. Resposta: Chegou à estação."
+      ]
+    },
+    "Lembrar e esquecer": {
+      "theory": [
+        "Na construção tradicional não pronominal, lembrar e esquecer podem selecionar objeto direto: lembrar o compromisso, esquecer a senha.",
+        "Nas construções pronominais lembrar-se e esquecer-se, o complemento é normalmente introduzido por de.",
+        "Outras construções são registradas no uso brasileiro, mas a distinção tradicional é importante em exercícios de regência. Observe também a preposição antes do relativo.",
+        "Na construção escolar tradicional, lembrar e esquecer sem pronome podem selecionar objeto direto; lembrar-se e esquecer-se normalmente selecionam complemento introduzido por de. A presença do pronome altera a estrutura verbal, e a preposição deve ser preservada antes de relativo quando exigida. Outros padrões ocorrem no uso brasileiro, e lembrar alguém de algo apresenta uma construção distinta de recordar um conteúdo. O contexto permite identificar quem recorda, o conteúdo lembrado e, quando pertinente, quem recebe o lembrete. Não se deve retirar ou acrescentar de automaticamente a toda forma do verbo sem reconhecer a construção e a acepção."
+      ],
+      "worked": [
+        "Lembrei o endereço: objeto direto.",
+        "Lembrei-me do endereço: construção pronominal com de.",
+        "Compare 'Lembrei o prazo', 'Lembrei-me do prazo' e 'Lembrei o colega do prazo'. A primeira contém objeto direto que representa o conteúdo lembrado; a segunda emprega verbo pronominal e complemento com de; a terceira apresenta a pessoa lembrada e o conteúdo do lembrete. Em 'O prazo de que me lembrei terminava amanhã', de acompanha o relativo. Já 'O prazo que lembrei' pode apresentar construção direta. Reescreva 'Esqueci a senha' como 'Esqueci-me da senha' e identifique os componentes de da. Explique por que a alteração do pronome exige ajuste na estrutura, preservando o sentido básico."
+      ],
+      "warnings": [
+        "Não misture mecanicamente os dois padrões em exercícios normativos."
+      ],
+      "check": [
+        "Reescreva 'Esqueci a data' usando esquecer-se. Resposta: Esqueci-me da data."
+      ]
+    },
+    "Regência de nomes": {
+      "theory": [
+        "Substantivos, adjetivos e advérbios podem selecionar complementos preposicionados. A relação é denominada regência nominal.",
+        "A preposição depende do nome e de sua acepção. Exemplos incluem necessidade de, favorável a, compatível com e longe de.",
+        "Alguns nomes admitem mais de uma preposição conforme o significado. A revisão deve considerar a construção completa e consultar referências normativas quando necessário.",
+        "A regência nominal envolve complementos selecionados por substantivos, adjetivos e, em certas construções, advérbios. Necessidade de apoio, contrário a uma medida, satisfeito com o resultado e perto de casa ilustram relações diferentes. O mesmo nome pode admitir preposições distintas conforme a acepção ou o papel semântico do complemento. Um grupo preposicionado que apenas caracteriza o nome não é necessariamente complemento nominal: em 'mesa de madeira', de madeira indica matéria. A análise considera a dependência semântica e a construção consagrada, evitando atribuir a todos os nomes a regência de verbos relacionados."
+      ],
+      "worked": [
+        "Favorável à mudança: adjetivo regente com a.",
+        "Compatível com o sistema: adjetivo regente com com.",
+        "Compare 'A equipe necessita de apoio' e 'A equipe tem necessidade de apoio'. A primeira relação é verbal; a segunda, nominal. Em 'A equipe está satisfeita com os resultados', com introduz complemento do adjetivo satisfeita. Já em 'A equipe trabalha com cuidado', o grupo expressa modo. Corrija 'O parecer é contrário a proposta' para 'O parecer é contrário à proposta', se a proposta estiver determinada pelo artigo feminino. Em 'O sistema é compatível com a versão atual', a preposição exigida é com, sem possibilidade de fusão de a. Identifique o núcleo regente e justifique a preposição em cada exemplo."
+      ],
+      "warnings": [
+        "Não suponha que nomes derivados de verbos sempre preservem a mesma regência."
+      ],
+      "check": [
+        "Complete 'Ela tem aversão ___ injustiça', com artigo definido. Resposta: à."
+      ]
+    },
+    "Regência e crase": {
+      "theory": [
+        "A crase marcada pelo acento grave pode resultar da fusão da preposição a exigida pelo regente com o artigo feminino a ou as.",
+        "O teste de substituição por um substantivo masculino comparável ajuda: se surgir ao, há indício de crase na construção feminina correspondente.",
+        "A presença de palavra feminina não basta. É preciso verificar a exigência da preposição e a presença do artigo ou de outro elemento compatível com a fusão.",
+        "A crase é consequência de uma combinação estrutural, não propriedade automática de palavras femininas. Primeiro, identifique se o termo regente exige ou admite a preposição a; depois verifique se o grupo seguinte contém artigo feminino definido ou demonstrativo compatível com fusão. Em referir-se à decisão, os dois elementos estão presentes. Em analisar a decisão, a funciona apenas como artigo. O teste de substituição por termo masculino comparável ajuda a distinguir ao de o, desde que se mantenham regência e determinação. A presença de outra preposição, de artigo indefinido ou de infinitivo geralmente impede essa fusão específica."
+      ],
+      "worked": [
+        "Referiu-se à proposta: referir-se a mais a proposta.",
+        "Conheceu a proposta: conhecer seleciona objeto direto, sem preposição a.",
+        "Compare 'A comissão referiu-se à proposta' e 'A comissão analisou a proposta'. Referir-se seleciona a; analisar, objeto direto. Substitua proposta por projeto: 'referiu-se ao projeto' e 'analisou o projeto'. Em 'A comissão é favorável à proposta', a regência nominal também exige a. Já 'A comissão apresentou argumentos contra a proposta' contém preposição contra e artigo a, sem crase. Analise ainda 'Começou a avaliar a proposta', em que o primeiro a precede infinitivo e o segundo determina objeto direto. Separe cada ocorrência de a em preposição, artigo ou fusão e fundamente a grafia."
+      ],
+      "warnings": [
+        "Não coloque acento grave apenas porque o substantivo é feminino."
+      ],
+      "check": [
+        "Compare 'Visitou a escola' e 'Foi à escola'. Resposta: somente a segunda apresenta preposição a fundida com artigo."
+      ]
+    },
+    "Revisão de regência": {
+      "theory": [
+        "A revisão integrada começa pela identificação dos termos regentes e de suas acepções. Em seguida, determine os complementos e as preposições selecionadas.",
+        "Verifique construções com relativos, pronomes oblíquos e crase. Uma alteração na regência pode exigir mudanças em outros elementos do período.",
+        "Diferencie convenções da norma-padrão e usos correntes, especialmente em atividades escolares. Justifique a correção pela estrutura e pelo significado.",
+        "Uma revisão de regência exige reconhecer o núcleo que seleciona complementos, sua acepção e a estrutura em que aparece. Diferencie complementos diretos, indiretos e circunstâncias. Em orações relativas, verifique se a preposição do complemento precisa anteceder o pronome; em verbos pronominais, observe a construção correspondente. Examine também nomes e adjetivos regentes e aplique a crase somente quando houver fusão pertinente. A norma-padrão escolar pode apresentar convenções diferentes de usos coloquiais brasileiros; a revisão deve respeitar o registro solicitado, sem transformar diferenças de variedade em incapacidade comunicativa. Justifique cada alteração separadamente."
+      ],
+      "worked": [
+        "O filme a que assisti: preposição exigida na acepção de ver.",
+        "A proposta de que gostei: preposição selecionada por gostar.",
+        "Revise 'O aluno assistiu a aula, gostou o material e se referiu as questões que precisava'. Segundo a regência tradicional, escreva 'O aluno assistiu à aula, gostou do material e se referiu às questões de que precisava'. Assistir no sentido de ver seleciona a; gostar e precisar selecionam de; referir-se seleciona a. A preposição de acompanha o relativo que. Em 'O aluno esqueceu a senha', a construção direta é possível; em 'O aluno esqueceu-se da senha', emprega-se de. Compare cada versão e identifique regente, acepção e complemento. Explique por que corrigir apenas os acentos não resolveria os problemas de regência."
+      ],
+      "warnings": [
+        "Não elimine a preposição diante de pronome relativo quando ela é exigida."
+      ],
+      "check": [
+        "Corrija 'O cargo que aspiro exige experiência'. Resposta: O cargo a que aspiro exige experiência."
+      ]
+    }
+  },
+  "Crase": {
+    "Conceito de crase": {
+      "theory": [
+        "Crase é a fusão de duas vogais idênticas. Na escrita portuguesa, o acento grave sinaliza especialmente a fusão da preposição a com o artigo feminino a ou as.",
+        "A ocorrência depende da regência do termo anterior e da possibilidade de artigo diante do termo seguinte. Em certas construções, a preposição também se funde com demonstrativos.",
+        "A análise deve separar os componentes da construção antes de decidir pela marca gráfica. O acento grave não indica tonicidade nem constitui uma preposição independente.",
+        "Na escrita normativa, o acento grave registra principalmente a fusão da preposição a com o artigo definido feminino a ou as e com determinados demonstrativos. A decisão depende de dois componentes: a construção anterior deve exigir ou admitir a preposição e a expressão posterior deve permitir a fusão. A presença de um substantivo feminino não basta, pois ele pode exercer função de objeto direto, como em visitar a escola. Também existem locuções convencionais com acento grave. O sinal não indica a sílaba tônica nem altera automaticamente o sentido lexical da palavra. A análise precisa distinguir contração, regência e determinação nominal."
+      ],
+      "worked": [
+        "Fui à biblioteca: ir a mais a biblioteca.",
+        "Visitei a biblioteca: visitar não exige preposição a.",
+        "Compare 'Entrei na biblioteca', 'Fui à biblioteca' e 'Visitei a biblioteca'. Na primeira, na combina em mais a; na segunda, à combina a mais a; na terceira, a é somente artigo. Substitua biblioteca por laboratório: 'Entrei no laboratório', 'Fui ao laboratório' e 'Visitei o laboratório'. A comparação evidencia a preposição em fui ao. Em 'Refiro-me àquela biblioteca', a preposição funde-se com a inicial de aquela. Escreva uma frase em que a mesma palavra feminina receba crase e outra em que não receba. Identifique os componentes e justifique a grafia pela função sintática."
+      ],
+      "warnings": [
+        "Não confunda o acento grave com o agudo."
+      ],
+      "check": [
+        "Explique a crase em 'Obedeceu às normas'. Resposta: preposição a exigida por obedecer mais artigo as."
+      ]
+    },
+    "Teste do masculino": {
+      "theory": [
+        "O teste do masculino consiste em substituir o substantivo feminino por um masculino equivalente, preservando a regência e a determinação nominal.",
+        "Se a construção masculina apresentar ao, a correspondente feminina normalmente apresentará à. Se apresentar apenas o, não haverá fusão de preposição e artigo.",
+        "O teste é auxiliar e não universal. Locuções fixas, nomes próprios e demonstrativos exigem análise específica; a substituição deve preservar a estrutura e o sentido.",
+        "O teste de substituição por masculino procura evidenciar a presença conjunta da preposição a e do artigo definido. Quando a construção feminina corresponde a uma masculina com ao, há indício de fusão em à. Quando aparece apenas o, normalmente existe artigo sem preposição. O procedimento só funciona se o termo substituto conservar regência, função e determinação comparáveis. Trocar uma expressão definida por outra indefinida ou mudar o sentido verbal compromete a conclusão. Locuções fixas, nomes geográficos com usos próprios de artigo e demonstrativos exigem critérios complementares. Portanto, o teste é instrumento de análise, e não regra universal independente do contexto."
+      ],
+      "worked": [
+        "Referiu-se ao relatório: referiu-se à proposta.",
+        "Leu o relatório: leu a proposta.",
+        "Analise 'Entreguei o formulário à coordenadora'. Substitua coordenadora por coordenador: 'Entreguei o formulário ao coordenador'. A forma ao revela preposição e artigo. Em 'Cumprimentei a coordenadora', a versão masculina é 'Cumprimentei o coordenador', indicando objeto direto sem preposição. Compare 'Entreguei o formulário a uma coordenadora': a expressão indefinida não admite fusão com artigo definido a. Em 'Refiro-me àquele procedimento', prefira o teste com este procedimento, que mantém a preposição a. Faça as substituições preservando o sentido e a determinação e explique por que um resultado obtido após mudar a estrutura não é evidência válida."
+      ],
+      "warnings": [
+        "Não altere o verbo ou a regência durante a substituição."
+      ],
+      "check": [
+        "Complete 'Entregou o documento ___ diretora'. Resposta: à; compare ao diretor."
+      ]
+    },
+    "Crase antes de nomes femininos": {
+      "theory": [
+        "Diante de substantivo feminino, a crase ocorre quando a construção exige preposição a e o substantivo admite artigo definido a ou as.",
+        "A determinação nominal é decisiva. Uma expressão genérica sem artigo pode apresentar somente a preposição, enquanto uma expressão determinada pode exigir a fusão.",
+        "Nomes geográficos apresentam usos distintos de artigo. O contraste entre voltar da e voltar de ajuda a identificar a presença do artigo em muitos topônimos.",
+        "A crase diante de nome feminino ocorre quando a preposição a exigida ou admitida pela construção encontra o artigo feminino definido. Uma expressão genérica pode aparecer sem artigo, enquanto a referência a uma entidade identificada pode admiti-lo. Em nomes geográficos, o artigo depende do uso estabelecido e do contexto: ir à Bahia contrasta com ir a Brasília nas construções usuais. A especificação de um topônimo pode alterar sua determinação, como em referência à Brasília de determinada época. O teste voltar da ou voltar de auxilia na verificação do artigo, mas não dispensa a análise da preposição empregada no destino."
+      ],
+      "worked": [
+        "Foi à Bahia: volta da Bahia.",
+        "Foi a Brasília: volta de Brasília.",
+        "Compare 'A medida beneficia a comunidade' e 'A medida oferece apoio à comunidade'. Beneficiar seleciona objeto direto; apoio a estabelece relação preposicionada com grupo definido. Em 'O programa oferece apoio a comunidades vulneráveis', a precede grupo plural sem artigo definido, portanto não se usa às. Compare 'Oferece apoio às comunidades cadastradas', com artigo plural. Nos topônimos, 'Volto da Bahia' favorece 'Vou à Bahia'; 'Volto de Brasília' favorece 'Vou a Brasília'. Reescreva cada construção com um referente definido e outro genérico. Explique por que o gênero feminino e a ideia de destino não são critérios suficientes isoladamente."
+      ],
+      "warnings": [
+        "Não coloque crase diante de toda palavra feminina."
+      ],
+      "check": [
+        "Complete 'A equipe retornou ___ escola onde estudava'. Resposta: à."
+      ]
+    },
+    "Locuções femininas": {
+      "theory": [
+        "Diversas locuções adverbiais, prepositivas e conjuntivas de base feminina são grafadas com acento grave, como à noite, à procura de e à medida que.",
+        "A grafia dessas expressões é convencional e deve ser aprendida em conjunto com seu significado. Nem toda sequência preposicionada feminina constitui uma locução fixa.",
+        "Algumas expressões de instrumento apresentam variação normativa, especialmente quando não há risco de ambiguidade. Em exercícios escolares, observe a convenção indicada.",
+        "Diversas locuções apresentam grafia convencional com acento grave, especialmente expressões adverbiais, prepositivas e conjuntivas de base feminina. À tarde, às vezes, à direita, à espera de e à medida que ilustram valores temporais, espaciais e relacionais. A grafia deve ser estudada junto ao funcionamento da expressão, pois nem toda sequência de a mais nome feminino forma locução consagrada. Em certos usos instrumentais, gramáticas registram variação, e a distinção pode favorecer clareza, como em escrita à mão. É importante distinguir expressões fixas de grupos nominais regidos que exigem o exame regular da preposição e do artigo."
+      ],
+      "worked": [
+        "Estudamos à tarde: locução temporal.",
+        "À medida que avançava, compreendia melhor: locução conjuntiva proporcional.",
+        "Analise 'À tarde, a equipe ficou à espera de uma resposta e avançou à medida que recebeu os dados'. À tarde situa o tempo; à espera de expressa situação de espera; à medida que estabelece relação proporcional. Em 'O técnico escreveu à mão', a locução indica modo ou instrumento. Compare 'O técnico examinou a mão', em que a é artigo de objeto direto. Em 'Às vezes, os alunos estudam à noite', ambas as locuções temporais apresentam acento grave. Reescreva um texto curto substituindo locuções por advérbios equivalentes quando possível e explique quais relações permanecem, sem confundir grafia convencional com crase automática diante de substantivos femininos."
+      ],
+      "warnings": [
+        "Não generalize a regra para expressões masculinas como a pé."
+      ],
+      "check": [
+        "Complete 'Saiu ___ pressas'. Resposta: às."
+      ]
+    },
+    "Antes de verbo": {
+      "theory": [
+        "Verbos no infinitivo não admitem artigo feminino a como determinante. Por isso, a preposição a diante de verbo não recebe acento grave.",
+        "Construções como começar a estudar e disposto a colaborar apresentam apenas preposição. A forma nominal do verbo não altera essa regra.",
+        "É importante identificar se a palavra seguinte é efetivamente verbo ou substantivo. Um infinitivo substantivado pode receber artigo masculino, como o estudar.",
+        "O infinitivo pode funcionar como núcleo de uma oração ou integrar locuções verbais, mas não recebe artigo feminino a como determinante nessa posição. Assim, em começar a estudar, o elemento a é preposição, não fusão com artigo. A forma infinitiva pode ser substantivada com artigo masculino em construções como o saber ou o estudar, o que não cria possibilidade regular de à diante do verbo. A identificação exige distinguir formas homógrafas que possam exercer classes diferentes, como a entrada, substantivo, e entrar, verbo. A presença de uma preposição exigida pelo regente não basta para produzir acento grave."
+      ],
+      "worked": [
+        "Começou a trabalhar: sem crase.",
+        "Estamos dispostos a aprender: sem crase.",
+        "Corrija 'Os alunos começaram à revisar e estavam dispostos à colaborar'. Escreva 'Os alunos começaram a revisar e estavam dispostos a colaborar'. Revisar e colaborar são infinitivos; o a anterior é apenas preposição. Compare 'Os alunos deram início à revisão': revisão é substantivo feminino determinado e a expressão dar início a exige preposição. Em 'O prazo começou a contar a partir de hoje', ambos os a anteriores aos infinitivos não apresentam crase. Reescreva uma construção infinitiva usando um substantivo correspondente e examine a regência e o artigo. Explique por que a mudança de classe pode modificar a grafia."
+      ],
+      "warnings": [
+        "Não escreva à partir de na norma-padrão."
+      ],
+      "check": [
+        "Corrija 'O curso começa à funcionar amanhã'. Resposta: O curso começa a funcionar amanhã."
+      ]
+    },
+    "Antes de palavra masculina": {
+      "theory": [
+        "Em regra, não há crase antes de substantivo masculino porque o artigo correspondente é o, e não a. A combinação da preposição a com o artigo o resulta em ao.",
+        "Uma exceção aparente ocorre quando se subentende uma expressão feminina, especialmente à moda de ou à maneira de, antes de nome masculino.",
+        "A identificação da expressão elíptica depende do significado. Não se deve presumir uma locução feminina oculta em qualquer construção com palavra masculina.",
+        "Substantivos masculinos normalmente recebem artigo o, de modo que a combinação da preposição a com esse artigo resulta em ao, não em à. Expressões como a pé, a prazo e a cavalo empregam a sem acento grave nas construções usuais. A exceção tradicional envolve a elipse de uma expressão feminina, especialmente à moda de ou à maneira de, quando o sentido realmente pressupõe esse elemento. Demonstrativos como aquele também admitem fusão própria com a preposição a, embora possam acompanhar nome masculino. É necessário distinguir a exceção elíptica da regra dos demonstrativos e não inventar um nome feminino implícito para justificar qualquer acento."
+      ],
+      "worked": [
+        "Foi a pé: sem crase.",
+        "Preparou um bife à Oswaldo Aranha: à moda de Oswaldo Aranha.",
+        "Compare 'Pagou a prazo', 'Foi ao mercado' e 'Preparou um bife à Oswaldo Aranha'. Na primeira, a precede expressão masculina sem artigo feminino; na segunda, ao resulta de a mais o; na terceira, subentende-se à moda de Oswaldo Aranha. Em 'Refiro-me àquele mercado', a fusão ocorre com a inicial de aquele, não com artigo feminino. Corrija 'Caminhou à pé' para 'Caminhou a pé'. Reescreva uma frase que indique estilo, usando explicitamente à maneira de, e verifique se a forma elíptica mantém esse sentido. Justifique as exceções pela estrutura específica, não pelo gênero isolado do nome."
+      ],
+      "warnings": [
+        "Não escreva pagamento à prazo."
+      ],
+      "check": [
+        "Corrija 'O produto foi vendido à prazo'. Resposta: O produto foi vendido a prazo."
+      ]
+    },
+    "Antes de pronomes": {
+      "theory": [
+        "A maioria dos pronomes pessoais, indefinidos e de tratamento não admite artigo feminino imediatamente antes de si. Nessas construções, a preposição a não recebe acento grave.",
+        "Há exceções conforme a possibilidade de artigo ou fusão com demonstrativo, como diante de senhora e em construções com a qual ou aquela.",
+        "Pronomes possessivos femininos podem admitir artigo facultativo em determinados contextos. A análise deve considerar a função do pronome e a regência.",
+        "A maioria dos pronomes pessoais tônicos e de certos indefinidos não recebe artigo feminino definido imediatamente antes, como em a ela, a alguém e a nenhuma pessoa. Nesses casos, há apenas a preposição, quando exigida. Algumas formas de tratamento admitem artigo, como a senhora, e relativos compostos como a qual podem participar de fusão quando a regência exige a. Demonstrativos aquele, aquela e aquilo apresentam regra própria. Possessivos femininos singulares podem admitir artigo facultativo em determinadas construções. A decisão depende da estrutura pronominal e do termo regente, não da referência feminina da pessoa mencionada."
+      ],
+      "worked": [
+        "Entreguei a ela: sem artigo.",
+        "Referi-me à senhora: preposição mais artigo.",
+        "Compare 'Entreguei o documento a ela', 'Entreguei o documento à senhora' e 'Entreguei o documento àquela pessoa'. Na primeira, ela não admite artigo; na segunda, a construção admite a mais a senhora; na terceira, a preposição funde-se com aquela. Em 'A proposta à qual me referi foi aprovada', referir-se exige a diante de a qual. Já 'A proposta a qual analisei' pode ser reformulada como 'A proposta que analisei', com objeto direto e sem preposição exigida. Identifique o tipo de pronome e a regência de cada construção. Não aplique acento grave apenas porque o referente é mulher."
+      ],
+      "warnings": [
+        "Não escreva à você."
+      ],
+      "check": [
+        "Complete 'Enviei a mensagem ___ Vossa Excelência'. Resposta: a."
+      ]
+    },
+    "Àquele, àquela e àquilo": {
+      "theory": [
+        "A preposição a pode fundir-se com a vogal inicial dos demonstrativos aquele, aquela e aquilo. O resultado é marcado pelo acento grave.",
+        "Essa ocorrência não depende do gênero feminino do referente. Àquele é possível porque a fusão envolve a preposição e a vogal inicial do demonstrativo masculino.",
+        "Para verificar a regência, substitua o demonstrativo por este, esta ou isto. Se a preposição permanecer, a fusão com aquele, aquela ou aquilo é pertinente.",
+        "Os demonstrativos aquele, aquela e aquilo começam com a vogal a e podem receber a preposição a por exigência do termo regente. A fusão é registrada em àquele, àquela e àquilo, independentemente do gênero do nome associado. O teste de substituir por este, esta ou isto evidencia se a preposição permanece: referir-se a este assunto corresponde a referir-se àquele assunto. Se o verbo selecionar objeto direto, não há preposição a fundir, como em analisar aquele assunto. A construção também pode ocorrer com formas plurais àqueles e àquelas. A análise precisa reconhecer o demonstrativo completo, e não tratá-lo como artigo feminino comum."
+      ],
+      "worked": [
+        "Referiu-se àquele assunto: referiu-se a este assunto.",
+        "Não deu importância àquilo: não deu importância a isto.",
+        "Compare 'O professor deu atenção àquele exercício' e 'O professor resolveu aquele exercício'. Dar atenção a exige preposição; resolver seleciona objeto direto. Substitua aquele por este: 'deu atenção a este exercício' e 'resolveu este exercício'. Em 'Não concordo com aquilo', a preposição é com e não ocorre fusão de a. Em 'Não atribuo importância àquilo', importância a permite a fusão. Passe 'Referiu-se àquela questão' para o plural: 'Referiu-se àquelas questões'. Identifique a preposição anterior em cada caso e explique por que àquele pode preceder nome masculino sem contrariar a regra geral de crase."
+      ],
+      "warnings": [
+        "Não coloque acento grave quando o verbo não exige preposição a."
+      ],
+      "check": [
+        "Complete 'Conheço ___ pessoa', usando aquela. Resposta: aquela, sem crase."
+      ]
+    },
+    "Crase facultativa": {
+      "theory": [
+        "A crase pode ser facultativa quando a preposição a é obrigatória, mas o emprego do artigo feminino é opcional. Isso ocorre em certos contextos com possessivos femininos singulares e nomes próprios femininos.",
+        "Depois de até, a presença de uma segunda preposição a pode ser facultativa em construções de destino. Se houver essa preposição e artigo feminino, ocorre crase.",
+        "A facultatividade depende da estrutura e da variedade de uso. Não se aplica automaticamente a qualquer possessivo, nome próprio ou expressão iniciada por até.",
+        "A facultatividade surge quando a estrutura permite mais de uma realização normativa. Diante de possessivo feminino singular acompanhado de substantivo, o artigo pode ser empregado ou omitido em muitos contextos; se a preposição a estiver presente, essa escolha produz à minha ou a minha. Nomes próprios femininos podem admitir ou dispensar artigo conforme uso regional, familiaridade e contexto. Depois de até, certas construções admitem a preposição adicional a, mas isso não torna toda expressão com até facultativa. O exame deve preservar a regência e verificar se o artigo é realmente opcional. A escolha coerente favorece uniformidade textual."
+      ],
+      "worked": [
+        "Entreguei o livro a minha irmã ou à minha irmã.",
+        "Caminhou até a praça ou até à praça.",
+        "Compare 'Enviei a mensagem a minha irmã' e 'Enviei a mensagem à minha irmã'. Enviar algo a alguém exige a; o artigo diante do possessivo é facultativo nessa construção. Em 'Visitei minha irmã' e 'Visitei a minha irmã', visitar seleciona objeto direto; não se produz crase apenas pela possibilidade de artigo. Compare 'Caminhei até a praça' e 'Caminhei até à praça', variantes admitidas no contexto pertinente. Em 'Enviei a mensagem às minhas irmãs', há preposição e artigo plural; não confunda com 'a minhas irmãs', sem artigo. Explique quais componentes são obrigatórios ou opcionais em cada versão."
+      ],
+      "warnings": [
+        "Não confunda crase facultativa com ausência da preposição exigida pelo verbo."
+      ],
+      "check": [
+        "Apresente duas formas aceitas para 'Referiu-se a sua professora'. Resposta: a sua professora e à sua professora."
+      ]
+    },
+    "Revisão integrada de crase": {
+      "theory": [
+        "A revisão começa pela identificação do termo regente e da preposição exigida. Em seguida, examine se o termo seguinte admite artigo feminino ou demonstrativo compatível com a fusão.",
+        "Verifique separadamente locuções convencionais, nomes geográficos, possessivos e construções com até. O teste do masculino auxilia nos casos em que a substituição preserva a estrutura.",
+        "A decisão deve ser justificada pela composição sintática e pela convenção ortográfica. Em textos formais, revise também o plural e a presença de artigos definidos.",
+        "A revisão integrada começa localizando cada ocorrência de a, as, aquele e formas relacionadas. Identifique o termo regente, sua acepção e a presença ou ausência de artigo ou demonstrativo compatível. Depois trate separadamente locuções convencionais, nomes geográficos, expressões elípticas, possessivos e construções com até. O teste do masculino é útil para grupos nominais comparáveis; o teste com este ou isto auxilia demonstrativos. Evite corrigir o acento sem examinar a regência ou aplicar a regra de um caso especial a outro. A explicação deve indicar os componentes da fusão, ou justificar por que existe apenas preposição ou artigo."
+      ],
+      "worked": [
+        "Às oito horas: locução temporal; a partir das oito: preposição diante de verbo.",
+        "Obedeceu à regra, mas ignorou a orientação: apenas obedecer exige a.",
+        "Revise 'À partir de amanhã, os alunos terão acesso as atividades e poderão recorrer aquela orientação; a noite, começarão à revisar'. A versão adequada é 'A partir de amanhã, os alunos terão acesso às atividades e poderão recorrer àquela orientação; à noite, começarão a revisar'. A partir e a revisar apresentam preposição antes de infinitivo; acesso a funde-se com as; recorrer a funde-se com aquela; à noite é locução convencional. Compare 'Lerão a orientação', sem preposição exigida, com 'Referir-se-ão à orientação'. Identifique a estrutura de cada ocorrência e justifique a grafia sem considerar apenas o gênero da palavra seguinte."
+      ],
+      "warnings": [
+        "Não aplique crase por mera proximidade de uma palavra feminina."
+      ],
+      "check": [
+        "Corrija 'Fui a escola à pé e entreguei o trabalho à ela'. Resposta: Fui à escola a pé e entreguei o trabalho a ela."
+      ]
+    }
   }
 };
