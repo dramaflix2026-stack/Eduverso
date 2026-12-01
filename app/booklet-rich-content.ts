@@ -16350,10 +16350,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
   "Átomos": {
     "Prótons, nêutrons e elétrons": {
       "theory": [
-        "O núcleo contém prótons positivos e nêutrons eletricamente neutros; elétrons negativos ocupam estados quânticos externos ao núcleo. A massa do átomo concentra-se predominantemente no núcleo."
+        "O núcleo contém prótons positivos e nêutrons eletricamente neutros; elétrons negativos ocupam estados quânticos externos ao núcleo. A massa do átomo concentra-se predominantemente no núcleo.",
+        "Prótons e nêutrons constituem os núcleos dos átomos comuns; elétrons ocupam estados quânticos associados à região externa. O próton possui carga elementar positiva, o elétron carga negativa de mesma magnitude e o nêutron carga líquida nula. Prótons e nêutrons têm massas próximas entre si e muito superiores à do elétron. O número de prótons define o elemento químico; a quantidade de nêutrons distingue isótopos e a de elétrons determina, junto com os prótons, a carga total. A massa nuclear não é exatamente a soma das massas das partículas livres devido à energia de ligação. O núcleo concentra praticamente toda a massa, enquanto a distribuição eletrônica determina grande parte do tamanho e da reatividade química. O átomo não deve ser interpretado como um sistema planetário clássico."
       ],
       "worked": [
-        "Para ²³Na neutro (Z=11), há 11 prótons, 12 nêutrons e 11 elétrons; Na⁺ possui 10 elétrons."
+        "Para ²³Na neutro (Z=11), há 11 prótons, 12 nêutrons e 11 elétrons; Na⁺ possui 10 elétrons.",
+        "Para ²⁷Al³⁺, Z=13 e A=27. Existem 13 prótons, 27−13=14 nêutrons e 13−3=10 elétrons. A carga líquida é +3e. Se a espécie recebesse um elétron, passaria a Al²⁺ sem mudança no núcleo nem na identidade do elemento."
       ],
       "warnings": [
         "Não confunda carga líquida do átomo com carga nuclear."
@@ -16364,10 +16366,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Número atômico": {
       "theory": [
-        "Z é a quantidade de prótons e define o elemento. Em processos químicos usuais Z permanece constante, inclusive durante ionização."
+        "Z é a quantidade de prótons e define o elemento. Em processos químicos usuais Z permanece constante, inclusive durante ionização.",
+        "O número atômico Z corresponde ao número de prótons do núcleo e constitui o critério fundamental para identificar um elemento. Átomos com o mesmo Z pertencem ao mesmo elemento mesmo quando apresentam números de nêutrons ou cargas elétricas diferentes. Na tabela periódica, os elementos são organizados em ordem crescente de Z. Em um átomo neutro, o número de elétrons coincide com Z, mas em íons essa igualdade não se mantém. Processos químicos ordinários envolvem principalmente rearranjos eletrônicos e preservam a identidade nuclear dos elementos. Transformações nucleares podem alterar Z e produzir outro elemento. A identificação deve utilizar a notação do elemento ou a quantidade de prótons, não a massa atômica aproximada. O número atômico é inteiro e não possui unidade física."
       ],
       "worked": [
-        "Um núcleo com 13 prótons identifica alumínio; Al³⁺ possui 10 elétrons."
+        "Um núcleo com 13 prótons identifica alumínio; Al³⁺ possui 10 elétrons.",
+        "Uma espécie possui 17 prótons e 18 elétrons. Z=17 identifica cloro, independentemente do número de nêutrons. Como há um elétron a mais, a espécie é Cl⁻. Outra espécie com 18 prótons e 18 elétrons é argônio neutro. Embora ambas tenham 18 elétrons, pertencem a elementos diferentes."
       ],
       "warnings": [
         "Z não representa o número de elétrons de um íon."
@@ -16378,10 +16382,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Número de massa": {
       "theory": [
-        "A soma de prótons e nêutrons define o número de massa A; N=A−Z. A é inteiro para um nuclídeo específico."
+        "A soma de prótons e nêutrons define o número de massa A; N=A−Z. A é inteiro para um nuclídeo específico.",
+        "O número de massa A representa a quantidade total de núcleons, isto é, prótons e nêutrons. A relação A=Z+N permite determinar o número de nêutrons N quando o elemento e o nuclídeo são identificados. A é um número inteiro específico de cada nuclídeo, diferentemente da massa atômica relativa média apresentada em tabelas periódicas. Também não corresponde exatamente à massa medida do átomo em unidades de massa atômica, devido às massas reais das partículas e à energia de ligação nuclear. A formação de íons altera o número de elétrons e não modifica A. Nuclídeos de elementos distintos podem ter o mesmo A sem apresentar o mesmo Z. O símbolo de nuclídeo deve explicitar corretamente a posição do número de massa e do número atômico."
       ],
       "worked": [
-        "Para ⁵⁶Fe, Z=26, então N=56−26=30."
+        "Para ⁵⁶Fe, Z=26, então N=56−26=30.",
+        "Para ⁵⁶Fe, Z=26, logo N=56−26=30. O íon ⁵⁶Fe²⁺ continua com 26 prótons e 30 nêutrons, mas possui 24 elétrons. Já ⁵⁷Fe apresenta 31 nêutrons. Os dois nuclídeos pertencem ao ferro, embora tenham diferentes números de massa."
       ],
       "warnings": [
         "Massa atômica média e número de massa não são a mesma grandeza."
@@ -16392,10 +16398,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Íons e isótopos": {
       "theory": [
-        "Íons diferem em quantidade de elétrons em relação ao átomo neutro; isótopos de um elemento diferem em nêutrons. Essas classificações são independentes."
+        "Íons diferem em quantidade de elétrons em relação ao átomo neutro; isótopos de um elemento diferem em nêutrons. Essas classificações são independentes.",
+        "Íons e isótopos descrevem aspectos independentes da estrutura atômica. Um íon monoatômico surge quando o número de elétrons difere do número de prótons; seu sinal depende da diferença Z−Ne. Isótopos são nuclídeos do mesmo elemento com diferentes números de nêutrons, portanto apresentam igual Z e diferentes A. Um mesmo isótopo pode existir como átomo neutro ou em vários estados de carga. Em reações químicas comuns, a formação de íons preserva o núcleo; mudanças isotópicas exigem considerar processos nucleares ou a seleção de nuclídeos já existentes. Isótopos de um elemento apresentam comportamento químico frequentemente semelhante, mas diferenças de massa podem influenciar velocidades e equilíbrios. Espécies com igual número de elétrons não precisam ter o mesmo elemento nem o mesmo raio."
       ],
       "worked": [
-        "³⁵Cl⁻ e ³⁷Cl⁻ têm 17 prótons e 18 elétrons, mas respectivamente 18 e 20 nêutrons."
+        "³⁵Cl⁻ e ³⁷Cl⁻ têm 17 prótons e 18 elétrons, mas respectivamente 18 e 20 nêutrons.",
+        "Compare ³⁵Cl⁻ e ³⁷Cl⁻. Ambos têm Z=17, 18 elétrons e carga −1, mas o primeiro possui 18 nêutrons e o segundo 20. São isótopos em igual estado de carga. Já ³⁵Cl neutro tem o mesmo núcleo de ³⁵Cl⁻ e somente 17 elétrons, demonstrando que ionização e identidade isotópica são conceitos distintos."
       ],
       "warnings": [
         "Alterar nêutrons não determina por si só carga elétrica."
@@ -16406,10 +16414,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Modelos atômicos": {
       "theory": [
-        "Dalton descreveu unidades discretas da matéria; Thomson introduziu elétrons; Rutherford identificou núcleo; Bohr propôs níveis discretos. A mecânica quântica descreve estados eletrônicos por funções de onda."
+        "Dalton descreveu unidades discretas da matéria; Thomson introduziu elétrons; Rutherford identificou núcleo; Bohr propôs níveis discretos. A mecânica quântica descreve estados eletrônicos por funções de onda.",
+        "Modelos científicos representam fenômenos de acordo com evidências e hipóteses, sendo revisados quando surgem observações que não conseguem explicar. Dalton associou átomos às proporções químicas; Thomson incorporou elétrons; Rutherford propôs um núcleo pequeno e positivo a partir de espalhamento; Bohr introduziu níveis quantizados em um modelo que explica aspectos do espectro do hidrogênio. A descrição quântica moderna utiliza funções de onda e orbitais, substituindo trajetórias clássicas definidas por distribuições de probabilidade. Cada modelo histórico precisa ser avaliado em relação às questões que buscava resolver, sem atribuir a ele descobertas posteriores. A existência de níveis eletrônicos discretos explica a emissão e absorção de fótons em transições permitidas. Modelos de estrutura nuclear e de ligação química complementam a descrição eletrônica. Nenhuma representação escolar constitui uma fotografia literal do átomo."
       ],
       "worked": [
-        "Espectros de linhas do hidrogênio sustentam a quantização, algo não explicado pelo modelo nuclear clássico isoladamente."
+        "Espectros de linhas do hidrogênio sustentam a quantização, algo não explicado pelo modelo nuclear clássico isoladamente.",
+        "Associe três evidências aos modelos: a existência de elétrons em raios catódicos contraria a indivisibilidade de Dalton; desvios intensos de poucas partículas em espalhamento sustentam um núcleo concentrado no modelo de Rutherford; linhas discretas do hidrogênio indicam diferenças quantizadas de energia, tratadas por Bohr. A descrição por orbitais supera a ideia de órbitas clássicas fixas."
       ],
       "warnings": [
         "Um modelo científico possui domínio de validade, não é fotografia literal do átomo."
@@ -16420,10 +16430,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Experimento de Rutherford": {
       "theory": [
-        "Espalhamento de partículas alfa em lâminas metálicas revelou raros desvios grandes, evidência de carga positiva concentrada em região muito pequena."
+        "Espalhamento de partículas alfa em lâminas metálicas revelou raros desvios grandes, evidência de carga positiva concentrada em região muito pequena.",
+        "O espalhamento de partículas alfa por lâminas metálicas finas revelou que a maioria atravessava o material com pequenos desvios, mas uma fração rara sofria grandes deflexões. Uma distribuição positiva difusa, como a concebida no modelo de Thomson, não explicava adequadamente a frequência de desvios intensos. A interpretação nuclear concentrou carga positiva e grande parte da massa em uma região de dimensão muito menor que o átomo. A interação eletrostática entre a partícula alfa positiva e o núcleo positivo produz repulsão, cuja intensidade depende da aproximação e da energia do projétil. O experimento forneceu evidência indireta de estrutura interna, não uma imagem visual do núcleo. A descrição não explicava, por si só, estabilidade eletrônica nem espectros discretos, questões posteriormente tratadas por modelos quânticos. A trajetória da partícula no experimento não deve ser confundida com uma órbita eletrônica."
       ],
       "worked": [
-        "A maioria atravessava a lâmina com pouco desvio; o resultado contrariava a distribuição difusa de carga positiva do modelo de Thomson."
+        "A maioria atravessava a lâmina com pouco desvio; o resultado contrariava a distribuição difusa de carga positiva do modelo de Thomson.",
+        "Em um conjunto didático fictício de 100.000 eventos, 99.900 apresentam pequenos desvios e 100 grandes desvios. A fração de eventos com grande desvio é 100/100.000=0,001, ou 0,1%. Mesmo raros, esses eventos são decisivos para avaliar a concentração da carga positiva. Os números são ilustrativos e não correspondem a uma reprodução dos dados históricos."
       ],
       "warnings": [
         "Não conclua que a eletrosfera é completamente vazia de matéria."
@@ -16434,10 +16446,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Isótopos": {
       "theory": [
-        "Isótopos apresentam o mesmo número de prótons e diferentes números de nêutrons. Propriedades químicas costumam ser semelhantes, embora efeitos isotópicos possam existir."
+        "Isótopos apresentam o mesmo número de prótons e diferentes números de nêutrons. Propriedades químicas costumam ser semelhantes, embora efeitos isotópicos possam existir.",
+        "Isótopos são átomos cujos núcleos têm igual número de prótons e diferentes números de nêutrons. A identificação do elemento é preservada porque depende de Z, mas o número de massa varia. Isótopos podem ser estáveis ou radioativos; a estabilidade não depende apenas da quantidade total de núcleons, mas da estrutura nuclear. As abundâncias isotópicas de uma amostra contribuem para sua massa atômica relativa média. Uma média ponderada deve usar as frações de abundância, não a média aritmética simples, salvo quando as abundâncias são iguais. Diferenças de massa podem modificar certas propriedades físicas e efeitos isotópicos em reações, apesar da semelhança eletrônica entre átomos neutros do mesmo elemento. A massa de um isótopo medida experimentalmente não é exatamente seu número de massa. Em exercícios introdutórios, aproximar a massa isotópica por A é aceitável quando explicitado."
       ],
       "worked": [
-        "¹H, ²H e ³H têm um próton; possuem respectivamente zero, um e dois nêutrons."
+        "¹H, ²H e ³H têm um próton; possuem respectivamente zero, um e dois nêutrons.",
+        "Um elemento fictício apresenta dois isótopos de massas aproximadas 20 u e 22 u, com abundâncias de 90% e 10%. A massa média é 20×0,90+22×0,10=20,2 u. A média fica próxima de 20 u porque esse isótopo predomina. Nenhum núcleo individual precisa ter número de massa 20,2."
       ],
       "warnings": [
         "Nem todo isótopo é instável."
@@ -16448,10 +16462,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Íons": {
       "theory": [
-        "A carga de espécie monoatômica em unidades de e é Z−nₑ; perda de elétrons gera cátion e ganho gera ânion."
+        "A carga de espécie monoatômica em unidades de e é Z−nₑ; perda de elétrons gera cátion e ganho gera ânion.",
+        "Um íon é uma espécie com carga elétrica líquida. Íons monoatômicos apresentam diferença entre números de prótons e elétrons; íons poliatômicos têm carga distribuída em uma estrutura com vários átomos. A perda de elétrons produz carga mais positiva e o ganho, carga mais negativa. Em sólidos iônicos, as espécies são estabilizadas coletivamente por interações eletrostáticas; em solução, a solvatação influencia a estabilidade e a mobilidade. A formação de um íon não modifica a quantidade de prótons de um átomo em processos químicos ordinários. O estado de carga não deve ser confundido com o número de oxidação, que é uma atribuição formal e pode não representar carga real em estruturas covalentes. Em equações iônicas, a soma das cargas precisa ser conservada, assim como a quantidade de átomos de cada elemento. A configuração eletrônica influencia a tendência de formação de espécies."
       ],
       "worked": [
-        "S²⁻ tem Z=16 e 18 elétrons; Mg²⁺ tem Z=12 e 10 elétrons."
+        "S²⁻ tem Z=16 e 18 elétrons; Mg²⁺ tem Z=12 e 10 elétrons.",
+        "O magnésio possui Z=12. Mg²⁺ contém 10 elétrons, enquanto Mg neutro contém 12. O oxigênio possui Z=8; O²⁻ também contém 10 elétrons. Essas espécies são isoeletrônicas, mas têm cargas e números de prótons diferentes. Uma unidade de fórmula MgO apresenta balanço formal de cargas +2−2=0."
       ],
       "warnings": [
         "Não modifique o número de prótons ao calcular ionização química."
@@ -16462,10 +16478,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Cátions e ânions": {
       "theory": [
-        "Cátions possuem carga positiva e ânions negativa. Íons monoatômicos e poliatômicos podem compor substâncias iônicas eletricamente neutras."
+        "Cátions possuem carga positiva e ânions negativa. Íons monoatômicos e poliatômicos podem compor substâncias iônicas eletricamente neutras.",
+        "Cátions possuem carga líquida positiva e ânions apresentam carga líquida negativa. Em espécies monoatômicas, a formação de um cátion corresponde à remoção de elétrons, e a de um ânion, à adição. Em íons poliatômicos, a carga líquida é propriedade da espécie inteira e não significa que todos os átomos tenham a mesma carga. A neutralidade de um composto iônico exige proporções estequiométricas que equilibrem as cargas formais dos íons. Ao comparar raios de um átomo e seu cátion, a perda de elétrons geralmente reduz o raio; o ânion tende a apresentar raio maior devido à redistribuição da densidade eletrônica. Essas comparações dependem da definição de raio e do ambiente químico. A identificação de cátions e ânions deve ser feita pelo sinal da carga, e não pelo grupo periódico isoladamente. Compostos podem incluir íons de elementos ou de grupos poliatômicos."
       ],
       "worked": [
-        "Ca²⁺ e Cl⁻ combinam-se na razão 1:2 para resultar em CaCl₂ neutro."
+        "Ca²⁺ e Cl⁻ combinam-se na razão 1:2 para resultar em CaCl₂ neutro.",
+        "Para combinar Al³⁺ e O²⁻ em um sólido eletricamente neutro, o mínimo múltiplo comum de 3 e 2 é 6. São necessárias duas unidades de Al³⁺ e três de O²⁻, resultando em Al₂O₃. A soma de cargas é 2×(+3)+3×(−2)=0. A fórmula descreve a proporção mínima, não uma molécula isolada obrigatória."
       ],
       "warnings": [
         "O índice da fórmula decorre do balanço de cargas, não de uma regra fixa de trocar números sem simplificar."
@@ -16476,10 +16494,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Eletrosfera e níveis": {
       "theory": [
-        "Estados eletrônicos organizam-se em níveis e subníveis de energia. O número quântico principal n caracteriza camadas; orbitais descrevem estados e distribuições de probabilidade."
+        "Estados eletrônicos organizam-se em níveis e subníveis de energia. O número quântico principal n caracteriza camadas; orbitais descrevem estados e distribuições de probabilidade.",
+        "A eletrosfera é a região associada à distribuição eletrônica do átomo, descrita por estados quânticos. O número quântico principal n caracteriza níveis e se relaciona com extensão espacial e energia dos orbitais, embora em átomos multieletrônicos a energia também dependa do subnível e das interações entre elétrons. Os subníveis s, p, d e f correspondem a diferentes valores do número quântico angular. Um nível n admite, em princípio, 2n² estados eletrônicos considerando o spin; essa capacidade não significa que os níveis sejam preenchidos integralmente em ordem de n. A distribuição no estado fundamental segue a organização energética dos orbitais e restrições quânticas. Elétrons podem ser excitados a estados de maior energia mediante transferência adequada de energia. A noção de camada é útil na química introdutória, mas não corresponde a uma superfície rígida ou órbita circular real."
       ],
       "worked": [
-        "No Na neutro, 1s²2s²2p⁶3s¹, os elétrons ocupam três níveis principais."
+        "No Na neutro, 1s²2s²2p⁶3s¹, os elétrons ocupam três níveis principais.",
+        "O nível n=2 admite subníveis 2s e 2p. Há um orbital s e três orbitais p, cada um com até dois elétrons, totalizando oito. Para o neônio, Z=10, a configuração 1s²2s²2p⁶ preenche n=1 com dois elétrons e n=2 com oito. Já um átomo de sódio neutro possui mais um elétron em 3s."
       ],
       "warnings": [
         "Camadas não são trajetórias circulares rígidas no modelo quântico."
@@ -16490,10 +16510,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Configuração eletrônica": {
       "theory": [
-        "A configuração do estado fundamental segue minimização de energia, exclusão de Pauli e regra de Hund; existem exceções à sequência simplificada de preenchimento."
+        "A configuração do estado fundamental segue minimização de energia, exclusão de Pauli e regra de Hund; existem exceções à sequência simplificada de preenchimento.",
+        "A configuração eletrônica descreve a ocupação dos orbitais por elétrons. No estado fundamental, utilizam-se critérios de minimização de energia, exclusão de Pauli e regra de Hund para orbitais degenerados. Subníveis s, p, d e f comportam até 2, 6, 10 e 14 elétrons, respectivamente. A ordem de preenchimento usual constitui uma aproximação prática, com exceções em certos elementos, especialmente metais de transição. Na formação de cátions de metais de transição, elétrons do subnível ns são geralmente removidos antes dos elétrons (n−1)d. Para representar configuração abreviada, usa-se o gás nobre precedente como núcleo eletrônico de referência. A soma dos expoentes deve coincidir com o número de elétrons da espécie. Configuração de estado excitado não deve ser confundida com a configuração fundamental. A distribuição eletrônica permite interpretar famílias periódicas, magnetismo qualitativo e tendências de ligação."
       ],
       "worked": [
-        "Cl (Z=17): 1s²2s²2p⁶3s²3p⁵. Cl⁻ ganha um elétron e adquire configuração do argônio."
+        "Cl (Z=17): 1s²2s²2p⁶3s²3p⁵. Cl⁻ ganha um elétron e adquire configuração do argônio.",
+        "Para Ca neutro, Z=20, a configuração abreviada é [Ar]4s². Ca²⁺ perde os dois elétrons 4s e apresenta [Ar], com 18 elétrons. Para Fe neutro, a configuração usual é [Ar]3d⁶4s²; Fe²⁺ apresenta [Ar]3d⁶. A contagem confirma 26 elétrons no átomo de ferro e 24 no cátion."
       ],
       "warnings": [
         "Em cátions de transição, retire elétrons considerando a energia dos orbitais após ionização, não apenas a ordem de preenchimento."
@@ -16504,10 +16526,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Elétrons de valência": {
       "theory": [
-        "Elétrons de valência participam das interações químicas. Para elementos representativos, os elétrons da camada mais externa ajudam a prever ligações e reatividade."
+        "Elétrons de valência participam das interações químicas. Para elementos representativos, os elétrons da camada mais externa ajudam a prever ligações e reatividade.",
+        "Elétrons de valência são aqueles que participam mais diretamente da formação de ligações e das transformações químicas. Nos elementos representativos, normalmente correspondem aos elétrons dos subníveis s e p da camada de maior número quântico principal. Em metais de transição, elétrons d da camada imediatamente interna também podem participar, tornando a contagem dependente do contexto. Elementos de um mesmo grupo representativo apresentam configurações de valência semelhantes, o que explica muitas semelhanças químicas. A tendência de adquirir configurações eletrônicas estáveis é útil como modelo, mas a estabilidade real de um composto depende das energias de todas as interações envolvidas. A regra do octeto não é uma lei sem exceções. A contagem de elétrons de valência fundamenta estruturas de Lewis e análise de cargas formais. Não se deve confundir elétrons de valência com a quantidade total de elétrons de um átomo."
       ],
       "worked": [
-        "O enxofre neutro termina em 3s²3p⁴, com seis elétrons de valência; pode formar S²⁻ em compostos iônicos apropriados."
+        "O enxofre neutro termina em 3s²3p⁴, com seis elétrons de valência; pode formar S²⁻ em compostos iônicos apropriados.",
+        "O nitrogênio neutro apresenta configuração [He]2s²2p³, com cinco elétrons de valência. Cada hidrogênio contribui com um elétron na molécula NH₃, totalizando oito elétrons de valência. Três ligações N–H utilizam seis elétrons e resta um par não ligante no nitrogênio, completando a contagem da estrutura de Lewis."
       ],
       "warnings": [
         "Metais de transição podem envolver subníveis d em sua química."
@@ -16518,10 +16542,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Orbitais": {
       "theory": [
-        "Orbitais atômicos são funções de onda de um elétron em modelos quânticos. O quadrado do módulo associa-se à densidade de probabilidade; cada orbital espacial admite até dois elétrons."
+        "Orbitais atômicos são funções de onda de um elétron em modelos quânticos. O quadrado do módulo associa-se à densidade de probabilidade; cada orbital espacial admite até dois elétrons.",
+        "Um orbital atômico é uma função que descreve um estado espacial eletrônico em modelos quânticos apropriados. O quadrado do módulo da função de onda relaciona-se à densidade de probabilidade de encontrar o elétron em determinada região. Desenhos de orbitais representam superfícies que delimitam regiões de probabilidade escolhida, não trajetórias percorridas por partículas. O subnível s possui um orbital, p possui três, d cinco e f sete. Cada orbital espacial comporta no máximo dois elétrons com spins opostos, conforme Pauli. Orbitais de mesma família podem ter diferentes orientações espaciais. Nós correspondem a regiões onde a função de onda se anula. Em átomos multieletrônicos, interações modificam energias e extensões espaciais. Modelos de orbitais híbridos e moleculares são úteis para explicar ligações, mas não devem ser confundidos com orbitais atômicos isolados. A interpretação adequada evita imaginar elétrons em caminhos circulares fixos."
       ],
       "worked": [
-        "O subnível p contém três orbitais espaciais e comporta no máximo seis elétrons."
+        "O subnível p contém três orbitais espaciais e comporta no máximo seis elétrons.",
+        "O subnível 3d contém cinco orbitais e admite até dez elétrons. Para uma ocupação 3d⁵ em orbitais degenerados no modelo de Hund, cada orbital recebe inicialmente um elétron com spins paralelos, totalizando cinco elétrons desemparelhados. Para 3d¹⁰, todos estão duplamente ocupados. Essas contagens descrevem o modelo de orbitais, não posições instantâneas fixas."
       ],
       "warnings": [
         "Orbital não é órbita nem caminho clássico."
@@ -16532,10 +16558,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Princípio de Pauli": {
       "theory": [
-        "Dois elétrons de um átomo não podem compartilhar os quatro números quânticos. Em um orbital espacial, dois elétrons devem ter projeções de spin opostas."
+        "Dois elétrons de um átomo não podem compartilhar os quatro números quânticos. Em um orbital espacial, dois elétrons devem ter projeções de spin opostas.",
+        "O princípio de exclusão de Pauli determina que dois elétrons de um mesmo sistema não podem ocupar o mesmo estado quântico completo. Na descrição por orbitais atômicos, cada elétron é identificado por quatro números quânticos: principal, angular, magnético e de spin. Dois elétrons podem compartilhar o mesmo orbital espacial, desde que seus estados de spin sejam distintos. Por isso um orbital admite no máximo dois elétrons. Essa restrição diferencia-se da regra de Hund, que orienta a ocupação de orbitais degenerados, e da regra prática de preenchimento energético. Pauli decorre da natureza fermiônica dos elétrons e constitui uma restrição fundamental. Os valores permitidos para l vão de zero a n−1 e os de ml de −l a +l. A contagem de estados disponíveis explica as capacidades dos subníveis, mas não determina sozinha a ordem energética de ocupação."
       ],
       "worked": [
-        "No orbital 1s do hélio, dois elétrons ocupam o mesmo estado espacial com spins opostos."
+        "No orbital 1s do hélio, dois elétrons ocupam o mesmo estado espacial com spins opostos.",
+        "No subnível 2p, n=2 e l=1; ml pode ser −1, 0 ou +1. Para cada valor de ml existem dois estados de spin, +½ e −½, totalizando seis estados. Uma configuração 2p⁷ é impossível porque repetiria um conjunto completo de números quânticos. A configuração 2p⁶ é permitida e corresponde ao subnível cheio."
       ],
       "warnings": [
         "A regra de Hund orienta ocupação de orbitais degenerados; não é sinônimo da exclusão de Pauli."
@@ -16546,10 +16574,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Transições eletrônicas": {
       "theory": [
-        "Transições entre estados discretos podem envolver absorção ou emissão de radiação com energia hν=|ΔE|, respeitando as regras de seleção pertinentes."
+        "Transições entre estados discretos podem envolver absorção ou emissão de radiação com energia hν=|ΔE|, respeitando as regras de seleção pertinentes.",
+        "Elétrons em átomos ocupam estados de energia quantizada. Uma transição entre estados pode ocorrer por absorção ou emissão de energia, incluindo interação com radiação eletromagnética. Para uma transição radiativa entre dois níveis, a energia do fóton é E=hν=hc/λ, igual ao módulo da diferença energética entre os estados, desprezando efeitos menores como recuo. Na absorção, o sistema passa a um estado de maior energia; na emissão, passa a um estado de menor energia. Nem toda transição energeticamente possível tem a mesma probabilidade, pois regras de seleção e interações determinam intensidades. Espectros atômicos apresentam linhas características que ajudam a identificar espécies. Em moléculas e sólidos, interações e estruturas adicionais podem produzir bandas mais complexas. Comprimento de onda menor corresponde a maior energia por fóton. Não se deve interpretar uma transição como movimento orbital clássico entre círculos desenhados."
       ],
       "worked": [
-        "Uma transição que libera 3,0 eV emite fóton com λ≈1240/3,0=413 nm."
+        "Uma transição que libera 3,0 eV emite fóton com λ≈1240/3,0=413 nm.",
+        "Uma transição hipotética emite fóton de comprimento de onda 500 nm. Convertendo λ=5,00×10⁻⁷ m e usando h=6,626×10⁻³⁴ J·s e c=3,00×10⁸ m/s, E≈3,98×10⁻¹⁹ J por fóton. Multiplicando pela constante de Avogadro, obtém-se aproximadamente 240 kJ por mol de fótons. A emissão corresponde à diminuição de energia do sistema."
       ],
       "warnings": [
         "Emissão reduz a energia do sistema; absorção a aumenta."
@@ -16560,10 +16590,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Massa atômica média": {
       "theory": [
-        "A massa atômica de uma amostra natural é média ponderada pelas frações isotópicas; use as massas isotópicas quando fornecidas."
+        "A massa atômica de uma amostra natural é média ponderada pelas frações isotópicas; use as massas isotópicas quando fornecidas.",
+        "A massa atômica relativa de um elemento em uma amostra depende das massas isotópicas e de suas abundâncias relativas. A expressão de média ponderada é soma de mi×fi, em que fi representa a fração de cada isótopo e a soma das frações é um. As massas isotópicas reais são medidas e podem diferir dos números de massa inteiros. Quando a composição isotópica natural varia, valores tabelados podem representar intervalos ou valores convencionais. A massa atômica relativa é adimensional quando referida à unidade de massa atômica; o valor numérico de massa média expresso em u é correspondente. A massa molar em g/mol tem valor numérico aproximadamente igual na precisão escolar. Não confunda a média de uma população com a massa de cada átomo individual. É possível determinar abundâncias desconhecidas por balanço ponderado quando as massas isotópicas e a média são dadas."
       ],
       "worked": [
-        "Para massas aproximadas 10 e 11 u com abundâncias de 20% e 80%, a média é 10×0,2+11×0,8=10,8 u."
+        "Para massas aproximadas 10 e 11 u com abundâncias de 20% e 80%, a média é 10×0,2+11×0,8=10,8 u.",
+        "Um elemento hipotético tem isótopos de massas 10 e 11 u e média de 10,8 u. Seja x a fração do isótopo de 11 u. A equação 10(1−x)+11x=10,8 resulta em x=0,8. Portanto as abundâncias são 80% do isótopo de 11 u e 20% do de 10 u, admitindo apenas esses dois isótopos."
       ],
       "warnings": [
         "Abundâncias percentuais precisam ser divididas por 100."
@@ -16574,10 +16606,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Radioatividade": {
       "theory": [
-        "Radioatividade envolve transformações espontâneas de núcleos instáveis. Em uma população de nuclídeos, N=N₀(1/2)^(t/T½) descreve o decaimento esperado."
+        "Radioatividade envolve transformações espontâneas de núcleos instáveis. Em uma população de nuclídeos, N=N₀(1/2)^(t/T½) descreve o decaimento esperado.",
+        "Radioatividade é a transformação espontânea de núcleos instáveis, acompanhada de emissão de partículas ou radiação. Em decaimentos alfa, o núcleo perde dois prótons e dois nêutrons; em beta menos, ocorre conversão nuclear que aumenta Z em uma unidade sem alterar A; emissão gama corresponde à transição energética nuclear sem mudança de Z ou A. A meia-vida caracteriza o tempo necessário para que a quantidade esperada de núcleos radioativos de um determinado nuclídeo se reduza à metade em um modelo de decaimento simples. Não permite prever o instante de transformação de um núcleo individual. Atividade é a taxa de decaimentos, medida em becquerel, enquanto dose de radiação descreve grandezas distintas associadas à exposição. A aplicação científica exige diferenciar processos nucleares de reações químicas e utilizar proteção apropriada. A existência de radioatividade não determina sozinha o risco de uma exposição."
       ],
       "worked": [
-        "Após três meias-vidas, uma amostra contém em média 1/8 da quantidade inicial de núcleos radioativos."
+        "Após três meias-vidas, uma amostra contém em média 1/8 da quantidade inicial de núcleos radioativos.",
+        "Uma população hipotética de 8.000 núcleos de um nuclídeo com meia-vida de 4 horas apresenta, em média, 4.000 núcleos remanescentes após 4 horas e 1.000 após 12 horas. A expressão N=N₀(½)^(t/t½) fornece 8.000/8=1.000. O cálculo descreve a expectativa estatística, não uma contagem exata obrigatória."
       ],
       "warnings": [
         "Radioatividade não é uma reação química comum nem depende apenas da eletrosfera."
@@ -16635,10 +16669,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
   "Tabela periódica": {
     "Períodos e grupos": {
       "theory": [
-        "A tabela periódica organiza elementos por Z crescente. Períodos são linhas; grupos são colunas numeradas de 1 a 18 e reúnem padrões eletrônicos relacionados."
+        "A tabela periódica organiza elementos por Z crescente. Períodos são linhas; grupos são colunas numeradas de 1 a 18 e reúnem padrões eletrônicos relacionados.",
+        "A tabela periódica organiza elementos em ordem crescente de número atômico, permitindo observar recorrência de propriedades relacionadas à estrutura eletrônica. Períodos são linhas horizontais e grupos são colunas, numeradas convencionalmente de 1 a 18. Nos elementos representativos, membros de um grupo apresentam padrões semelhantes de configuração de valência. O período indica a posição na sequência de preenchimento eletrônico e, para muitos átomos representativos no estado fundamental, coincide com o maior número quântico principal ocupado. Essa associação precisa de cautela em elementos de transição. A tabela apresenta blocos s, p, d e f associados aos subníveis característicos. Lantanídeos e actinídeos são frequentemente apresentados abaixo por conveniência gráfica, mas integram os períodos sexto e sétimo. Posição periódica ajuda a prever tendências, sem garantir propriedades idênticas entre membros de um grupo."
       ],
       "worked": [
-        "Na e K estão no grupo 1, mas nos períodos 3 e 4; ambos apresentam configuração externa ns¹."
+        "Na e K estão no grupo 1, mas nos períodos 3 e 4; ambos apresentam configuração externa ns¹.",
+        "O magnésio apresenta [Ne]3s² e pertence ao período 3, grupo 2. O cloro apresenta [Ne]3s²3p⁵ e pertence ao período 3, grupo 17. Ambos possuem elétrons na camada n=3, mas suas configurações de valência diferem, explicando a diferença de famílias e tendências químicas."
       ],
       "warnings": [
         "Grupos não são linhas horizontais."
@@ -16649,10 +16685,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Metais e ametais": {
       "theory": [
-        "Metais geralmente apresentam boa condução elétrica, maleabilidade e ligação metálica; ametais têm comportamento diverso, muitas vezes formando ligações covalentes."
+        "Metais geralmente apresentam boa condução elétrica, maleabilidade e ligação metálica; ametais têm comportamento diverso, muitas vezes formando ligações covalentes.",
+        "Metais e ametais apresentam padrões distintos de propriedades, embora existam exceções e regiões intermediárias. Metais geralmente têm boa condutividade elétrica e térmica, associada à estrutura eletrônica coletiva, e muitos apresentam ductilidade e maleabilidade. Ametais podem formar sólidos moleculares, redes covalentes ou espécies gasosas, com propriedades muito variadas. A classificação deve considerar estrutura e comportamento, não apenas estado físico: mercúrio é metal líquido em condições ambientais usuais, e grafite é uma forma de carbono capaz de conduzir eletricidade. Na tabela, metais predominam à esquerda e no centro, enquanto ametais concentram-se na região superior direita e incluem o hidrogênio. Tendências de perda ou ganho de elétrons ajudam a interpretar compostos simples, mas não constituem regras absolutas. Propriedades dependem da forma alotrópica e das condições de medição."
       ],
       "worked": [
-        "Cobre conduz por portadores móveis; enxofre sólido molecular é tipicamente mau condutor."
+        "Cobre conduz por portadores móveis; enxofre sólido molecular é tipicamente mau condutor.",
+        "Compare cobre metálico e enxofre sólido em um circuito didático ideal. O cobre apresenta portadores de carga móveis e pode sustentar corrente com baixa resistência relativa. O enxofre molecular sólido não apresenta a mesma mobilidade eletrônica. Entretanto, o carbono na forma de grafite constitui contraexemplo à ideia de que todos os ametais são isolantes."
       ],
       "warnings": [
         "Essas propriedades são tendências com exceções, como grafite condutor."
@@ -16663,10 +16701,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Famílias químicas": {
       "theory": [
-        "Famílias representam grupos com tendências químicas semelhantes, relacionadas à configuração de valência. Alcalinos, halogênios e gases nobres são exemplos."
+        "Famílias representam grupos com tendências químicas semelhantes, relacionadas à configuração de valência. Alcalinos, halogênios e gases nobres são exemplos.",
+        "Famílias periódicas reúnem elementos de grupos que compartilham padrões de configuração eletrônica e tendências químicas. Os grupos 1 e 2 correspondem aos metais alcalinos e alcalino-terrosos, com exceção do hidrogênio no grupo 1; o grupo 17 contém os halogênios e o 18 os gases nobres. Elementos representativos de uma família frequentemente apresentam estados de oxidação comuns relacionados aos elétrons de valência. Entretanto, raio, polarizabilidade, energias de ionização e condições químicas variam ao longo do grupo. A semelhança estrutural explica analogias de fórmulas, mas não garante igual reatividade, toxicidade ou propriedades físicas. Grupos de transição podem apresentar configurações e estados de oxidação mais variados. A nomenclatura moderna por números de grupo evita confusão entre diferentes convenções históricas. A classificação em famílias serve como ponto de partida para analisar ligações e compostos."
       ],
       "worked": [
-        "Na e K tendem a formar cátions +1; F e Cl frequentemente formam ânions −1."
+        "Na e K tendem a formar cátions +1; F e Cl frequentemente formam ânions −1.",
+        "Sódio e potássio pertencem ao grupo 1 e possuem configuração de valência ns¹. Em muitos sais, ambos formam cátions +1; combinados com Cl⁻, produzem fórmulas NaCl e KCl. Magnésio, do grupo 2, forma frequentemente Mg²⁺, exigindo dois cloretos na fórmula MgCl₂. A semelhança de grupo explica as proporções formais, não propriedades idênticas."
       ],
       "warnings": [
         "O hidrogênio pertence ao grupo 1, mas não é metal alcalino."
@@ -16677,10 +16717,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Gases nobres": {
       "theory": [
-        "Elementos do grupo 18 possuem camadas de valência fechadas no estado fundamental: He 1s²; demais, ns²np⁶. Isso contribui para sua baixa reatividade usual."
+        "Elementos do grupo 18 possuem camadas de valência fechadas no estado fundamental: He 1s²; demais, ns²np⁶. Isso contribui para sua baixa reatividade usual.",
+        "Os gases nobres ocupam o grupo 18 e apresentam camadas de valência completas nos modelos usuais: hélio possui 1s², e os demais elementos representativos dessa família apresentam ns²np⁶. Essa configuração relaciona-se a energias de ionização relativamente elevadas e baixa tendência de formar muitas ligações sob condições comuns. São encontrados como espécies monoatômicas em condições ordinárias. Suas interações intermoleculares são principalmente forças de dispersão, que tendem a crescer com polarizabilidade e tamanho eletrônico. Não são absolutamente inertes: existem compostos de alguns gases nobres, especialmente xenônio, em condições apropriadas. As propriedades físicas variam ao longo do grupo, e radônio possui particularidades relacionadas à radioatividade. O fechamento de camada é um modelo útil para interpretar estabilidade, mas a formação de compostos depende de balanço energético global. O grupo deve ser identificado pela posição periódica, não simplesmente pelo estado gasoso."
       ],
       "worked": [
-        "O xenônio pode formar compostos como XeF₂, demonstrando que a inércia não é absoluta."
+        "O xenônio pode formar compostos como XeF₂, demonstrando que a inércia não é absoluta.",
+        "Ne possui dez elétrons, com configuração 1s²2s²2p⁶. Ar possui dezoito, com configuração [Ne]3s²3p⁶. Ambos têm oito elétrons na camada externa, mas argônio apresenta uma camada principal adicional. O hélio, com somente 1s², também tem camada completa e pertence à família, ilustrando a exceção ao padrão de oito elétrons."
       ],
       "warnings": [
         "Não afirme que gases nobres jamais formam ligações."
@@ -16691,10 +16733,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Organização por número atômico": {
       "theory": [
-        "A tabela moderna é ordenada por número de prótons, não pela massa atômica. A repetição de padrões eletrônicos produz periodicidade."
+        "A tabela moderna é ordenada por número de prótons, não pela massa atômica. A repetição de padrões eletrônicos produz periodicidade.",
+        "A organização moderna da tabela periódica utiliza o número atômico, definido pela quantidade de prótons, como variável de ordenação. Elementos consecutivos possuem Z que difere em uma unidade, embora suas massas atômicas médias não sigam necessariamente ordem crescente estrita. A periodicidade surge da recorrência de configurações eletrônicas de valência à medida que aumenta a carga nuclear. A ordenação por Z resolve inconsistências de arranjos históricos baseados apenas em massa e permite preservar as relações químicas entre famílias. Isótopos ocupam a mesma posição porque compartilham Z, e íons de um elemento também não criam novas posições. A massa atômica apresentada em uma célula da tabela é uma informação distinta do número atômico. A estrutura em blocos e grupos facilita a leitura de propriedades, mas deve ser interpretada em conjunto com a configuração eletrônica e as condições químicas."
       ],
       "worked": [
-        "Ar tem Z=18 e K tem Z=19, embora a massa atômica média de Ar seja maior que a de K."
+        "Ar tem Z=18 e K tem Z=19, embora a massa atômica média de Ar seja maior que a de K.",
+        "Argônio tem Z=18 e potássio Z=19. Embora suas massas atômicas médias sejam aproximadamente 39,95 e 39,10 u, respectivamente, argônio aparece antes de potássio. A ordem correta decorre de 18<19, e não das massas médias. Esse exemplo mostra por que a posição periódica não deve ser determinada arredondando a massa atômica."
       ],
       "warnings": [
         "Massa atômica não é o critério de ordenação moderno."
@@ -16705,10 +16749,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Períodos": {
       "theory": [
-        "Os sete períodos correspondem a sequências de preenchimento eletrônico relacionadas aos níveis principais. Para elementos representativos, o maior n ocupado indica o período."
+        "Os sete períodos correspondem a sequências de preenchimento eletrônico relacionadas aos níveis principais. Para elementos representativos, o maior n ocupado indica o período.",
+        "Os períodos são as linhas horizontais da tabela e representam sequências de elementos com números atômicos crescentes. Seu comprimento varia conforme os blocos eletrônicos envolvidos: o primeiro contém dois elementos, o segundo e o terceiro contêm oito, enquanto períodos posteriores incluem elementos de transição. Para elementos representativos no estado fundamental, o maior nível principal ocupado geralmente coincide com o número do período. A estrutura de preenchimento em metais de transição exige distinguir o período do número quântico do subnível d ou f característico. Ao longo de um período, a carga nuclear cresce e a blindagem dos elétrons de valência não compensa integralmente esse aumento, contribuindo para tendências de raio e energia de ionização. Essas tendências apresentam exceções associadas a subníveis e emparelhamento. A identificação do período é uma propriedade da posição do elemento, e não do estado de carga de um íon."
       ],
       "worked": [
-        "Mg: [Ne]3s²; maior n=3, portanto período 3."
+        "Mg: [Ne]3s²; maior n=3, portanto período 3.",
+        "Na sequência Na, Mg, Al e Si, todos os elementos pertencem ao terceiro período. As configurações de valência são, respectivamente, 3s¹, 3s², 3s²3p¹ e 3s²3p². Na⁺ perde o elétron 3s e fica com configuração [Ne], mas o elemento sódio continua no terceiro período."
       ],
       "warnings": [
         "Em metais de transição, subníveis internos d ou f também são preenchidos durante um período."
@@ -16719,10 +16765,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Grupos": {
       "theory": [
-        "Os 18 grupos organizam tendências de valência e reatividade. Nos grupos representativos, padrões ns e np auxiliam a previsão de propriedades."
+        "Os 18 grupos organizam tendências de valência e reatividade. Nos grupos representativos, padrões ns e np auxiliam a previsão de propriedades.",
+        "Grupos são colunas da tabela periódica numeradas de 1 a 18. Para os elementos representativos, as configurações de valência permitem compreender a recorrência de propriedades. Os grupos 1 e 2 apresentam padrões ns¹ e ns²; nos grupos 13 a 18, a ocupação p varia progressivamente de um a seis elétrons, com a particularidade do hélio. A posição no mesmo grupo não garante estados de oxidação únicos: há diferenças de tamanho, energia e estabilidade de ligações ao longo da família. Metais de transição apresentam participação de subníveis d e configurações que não se reduzem à regra simples dos representativos. Uma propriedade periódica deve ser avaliada em condições comparáveis, pois formas cristalinas, estados de oxidação e ambientes químicos podem alterar valores. A convenção de grupos fornece um índice estrutural, não uma medida direta de reatividade. O hidrogênio está no grupo 1 por sua configuração, mas não é metal alcalino."
       ],
       "worked": [
-        "O grupo 16 possui configuração externa típica ns²np⁴, com seis elétrons de valência."
+        "O grupo 16 possui configuração externa típica ns²np⁴, com seis elétrons de valência.",
+        "Carbono e silício pertencem ao grupo 14. Suas configurações de valência são 2s²2p² e 3s²3p², com quatro elétrons de valência. A semelhança ajuda a interpretar a ocorrência de ligações covalentes em ambos, mas as diferenças de tamanho e energia das ligações explicam por que suas químicas não são idênticas."
       ],
       "warnings": [
         "Não aplique a contagem simplificada de elétrons de valência a todos os metais de transição."
@@ -16733,10 +16781,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Metais alcalinos": {
       "theory": [
-        "Metais alcalinos do grupo 1, exceto hidrogênio, apresentam um elétron de valência e formam frequentemente íons M⁺. A reatividade varia ao longo do grupo."
+        "Metais alcalinos do grupo 1, exceto hidrogênio, apresentam um elétron de valência e formam frequentemente íons M⁺. A reatividade varia ao longo do grupo.",
+        "Metais alcalinos são os elementos metálicos do grupo 1, com configuração de valência ns¹. A remoção desse elétron produz frequentemente cátions de carga +1 e uma configuração eletrônica semelhante à de gás nobre. A energia de primeira ionização costuma diminuir ao descer o grupo porque a camada externa está mais distante do núcleo e sofre maior blindagem. Essa tendência contribui para diferenças de reatividade, mas o comportamento real depende do ambiente, da cinética e de superfícies. Os metais alcalinos são quimicamente distintos do hidrogênio, embora este ocupe o grupo 1. Em sais comuns, as fórmulas refletem o balanço de cargas com ânions. O conceito de configuração estável não significa que a perda de elétron isolada seja energeticamente favorável sem considerar as outras etapas do processo. A comparação deve distinguir o metal elementar de seu cátion em um composto."
       ],
       "worked": [
-        "No NaCl, sódio contribui formalmente com Na⁺ e cloro com Cl⁻; o balanço de carga é 1:1."
+        "No NaCl, sódio contribui formalmente com Na⁺ e cloro com Cl⁻; o balanço de carga é 1:1.",
+        "Li, Na e K apresentam configurações externas 2s¹, 3s¹ e 4s¹. Cada um pode formar um cátion monovalente em compostos comuns. Para um ânion sulfato SO₄²⁻, são necessários dois cátions Na⁺ por ânion, produzindo Na₂SO₄. O balanço 2(+1)−2=0 explica a proporção sem inferir a reatividade do metal isolado."
       ],
       "warnings": [
         "Reatividade elevada não autoriza experimentação doméstica com metais alcalinos."
@@ -16747,10 +16797,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Metais alcalino-terrosos": {
       "theory": [
-        "Elementos do grupo 2 apresentam configuração externa ns² e formam frequentemente cátions +2. Seus compostos variam em solubilidade e basicidade."
+        "Elementos do grupo 2 apresentam configuração externa ns² e formam frequentemente cátions +2. Seus compostos variam em solubilidade e basicidade.",
+        "Os elementos do grupo 2 possuem configuração de valência ns² e formam frequentemente cátions de carga +2. A remoção de dois elétrons externos exige energia, mas a formação de compostos pode ser favorecida por outras contribuições energéticas, como interações eletrostáticas e solvatação. Ao longo do grupo, o tamanho atômico tende a aumentar e as primeiras energias de ionização tendem a diminuir. Berílio apresenta comportamento particular devido ao tamanho reduzido e à elevada densidade de carga de suas espécies. Não se deve presumir que todos os compostos do grupo apresentem mesma solubilidade ou mesmo caráter de ligação. Cálcio e magnésio são relevantes em materiais, minerais e sistemas biológicos, mas a função de seus íons é diferente do comportamento dos metais elementares. A classificação periódica permite prever estequiometrias frequentes e identificar padrões que precisam ser confirmados para cada composto."
       ],
       "worked": [
-        "Mg²⁺ e dois ânions Cl⁻ produzem fórmula MgCl₂; Ca²⁺ e O²⁻ produzem CaO."
+        "Mg²⁺ e dois ânions Cl⁻ produzem fórmula MgCl₂; Ca²⁺ e O²⁻ produzem CaO.",
+        "Mg²⁺ e Ca²⁺ combinam-se formalmente com dois íons Cl⁻ para formar MgCl₂ e CaCl₂. Com carbonato CO₃²⁻, a proporção é 1:1, como em CaCO₃. Para 0,20 mol de unidades de fórmula CaCO₃, há 0,20 mol de cálcio e 0,20 mol de grupos carbonato no balanço composicional."
       ],
       "warnings": [
         "Nem todos os hidróxidos desse grupo têm a mesma solubilidade."
@@ -16761,10 +16813,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Halogênios": {
       "theory": [
-        "Elementos do grupo 17 têm configuração externa ns²np⁵. Fluor, cloro, bromo e iodo formam substâncias simples diatômicas nas condições usuais."
+        "Elementos do grupo 17 têm configuração externa ns²np⁵. Fluor, cloro, bromo e iodo formam substâncias simples diatômicas nas condições usuais.",
+        "Halogênios ocupam o grupo 17 e apresentam configuração de valência ns²np⁵ nos elementos representativos. A aquisição de um elétron origina frequentemente um ânion haleto X⁻, embora a formação de ligações covalentes e outros estados de oxidação também seja possível. Muitas substâncias simples dessa família são diatômicas, mas suas propriedades físicas variam com massa e polarizabilidade. Ao descer o grupo, o raio atômico tende a aumentar e as forças de dispersão entre moléculas podem se intensificar. A eletronegatividade geralmente diminui ao longo da família. Flúor possui comportamento particular devido à elevada eletronegatividade e ao pequeno tamanho. Não se deve confundir um halogênio elementar com seu haleto, pois são espécies de propriedades químicas e riscos diferentes. Tendências de poder oxidante precisam considerar o meio, as atividades e a semirreação analisada. O grupo oferece padrões estruturais, não uma previsão absoluta de todas as reações."
       ],
       "worked": [
-        "NaBr contém Br⁻, formado formalmente pelo ganho de um elétron pelo bromo."
+        "NaBr contém Br⁻, formado formalmente pelo ganho de um elétron pelo bromo.",
+        "Cl possui sete elétrons de valência, representados por [Ne]3s²3p⁵. O íon Cl⁻ apresenta configuração [Ar] e carga −1. Em CaCl₂, dois cloretos equilibram a carga de um Ca²⁺. A molécula de cloro Cl₂, por outro lado, possui ligação covalente entre dois átomos neutros e número de oxidação zero."
       ],
       "warnings": [
         "Halogênio elementar e íon haleto têm propriedades distintas."
@@ -16775,10 +16829,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Metais de transição": {
       "theory": [
-        "Elementos de transição possuem átomos ou cátions com subníveis d incompletos, pela definição usual. Muitos apresentam estados de oxidação variados e complexos coloridos."
+        "Elementos de transição possuem átomos ou cátions com subníveis d incompletos, pela definição usual. Muitos apresentam estados de oxidação variados e complexos coloridos.",
+        "Metais de transição estão associados ao preenchimento dos subníveis d e incluem elementos capazes de formar átomos ou cátions com subnível d incompleto, conforme definição química usual. A região do bloco d não é rigorosamente sinônimo dessa definição para todos os elementos. Energias próximas dos orbitais ns e (n−1)d favorecem diversidade de estados de oxidação. Espécies com elétrons d desemparelhados podem apresentar comportamento paramagnético, e transições eletrônicas em complexos podem contribuir para cores características. Entretanto, nem todo composto de metal de transição é colorido ou paramagnético. Ligantes, geometria e estado de oxidação influenciam a distribuição eletrônica. Muitos desses metais e seus compostos participam de processos catalíticos, mas a atividade depende da estrutura e do ambiente. A configuração dos cátions exige atenção à remoção dos elétrons ns antes dos d em muitos casos. Propriedades do metal macroscópico não devem ser atribuídas automaticamente ao íon isolado."
       ],
       "worked": [
-        "Fe pode ocorrer como Fe²⁺ e Fe³⁺, associados a diferentes compostos e processos redox."
+        "Fe pode ocorrer como Fe²⁺ e Fe³⁺, associados a diferentes compostos e processos redox.",
+        "Fe neutro apresenta [Ar]3d⁶4s². Fe²⁺ apresenta [Ar]3d⁶ e Fe³⁺, [Ar]3d⁵. A diferença de um elétron entre os dois cátions explica o balanço Fe³⁺+e⁻→Fe²⁺. O número de elétrons desemparelhados em um complexo específico, porém, depende também da geometria e do campo dos ligantes."
       ],
       "warnings": [
         "Nem todos os compostos de metais de transição são coloridos."
@@ -16789,10 +16845,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Metais e não metais": {
       "theory": [
-        "A distinção relaciona estrutura eletrônica, comportamento de ligação e propriedades macroscópicas. Metais frequentemente formam cátions; não metais podem formar ânions ou ligações covalentes."
+        "A distinção relaciona estrutura eletrônica, comportamento de ligação e propriedades macroscópicas. Metais frequentemente formam cátions; não metais podem formar ânions ou ligações covalentes.",
+        "A distinção entre metais e não metais combina critérios eletrônicos, estruturais e macroscópicos. Em materiais metálicos, estados eletrônicos disponíveis permitem transporte de carga e contribuem para propriedades térmicas e mecânicas. Não metais podem existir em estruturas moleculares, redes covalentes ou formas alotrópicas com características diferentes. A localização na tabela indica tendências de eletronegatividade e formação de íons ou ligações, mas o tipo de ligação em um composto não deve ser decidido exclusivamente pelo rótulo dos elementos. Óxidos metálicos frequentemente apresentam comportamento básico e óxidos não metálicos frequentemente ácido, com exceções neutras e anfóteras. A transição entre categorias não é abrupta em todas as propriedades. A condutividade depende da estrutura do material e do estado físico, não somente da composição elementar. Comparações experimentais devem definir temperatura, pureza e método de medição."
       ],
       "worked": [
-        "MgO é predominantemente iônico, enquanto CO₂ é molecular covalente."
+        "MgO é predominantemente iônico, enquanto CO₂ é molecular covalente.",
+        "Na₂O apresenta caráter predominantemente iônico e pode ser representado por dois Na⁺ e O²⁻ no balanço formal. CO₂ é uma espécie molecular covalente. Ambos contêm oxigênio, mas a natureza das ligações e das estruturas é diferente. Al₂O₃ apresenta comportamento anfótero, mostrando que a regra simplificada sobre óxidos não é universal."
       ],
       "warnings": [
         "Não classifique ligações apenas pela posição dos elementos sem considerar o composto."
@@ -16803,10 +16861,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Semimetais": {
       "theory": [
-        "Semimetais ou metaloides apresentam propriedades intermediárias em classificações escolares, que variam conforme a fonte. Silício e germânio são exemplos típicos."
+        "Semimetais ou metaloides apresentam propriedades intermediárias em classificações escolares, que variam conforme a fonte. Silício e germânio são exemplos típicos.",
+        "A categoria dos semimetais ou metaloides reúne elementos com características intermediárias em determinadas classificações químicas e físicas. A fronteira e a lista exata podem variar conforme o critério adotado, não sendo uma família periódica com configuração de valência única. Silício e germânio são exemplos tradicionais de elementos associados ao comportamento semicondutor. A condutividade de um semicondutor depende da temperatura, da estrutura cristalina e de impurezas controladas. O conceito de metaloide em química não é idêntico ao uso de semimetal na física de bandas eletrônicas. Alguns desses elementos formam redes covalentes e apresentam propriedades distintas das de metais dúcteis ou sólidos moleculares. A posição próxima à separação convencional entre metais e não metais orienta a identificação escolar, mas não substitui critérios físicos. Um elemento não deve ser classificado apenas por brilho ou aparência. Aplicações eletrônicas dependem de propriedades materiais específicas."
       ],
       "worked": [
-        "A condutividade do silício pode ser ajustada por dopagem, propriedade importante em semicondutores."
+        "A condutividade do silício pode ser ajustada por dopagem, propriedade importante em semicondutores.",
+        "Um material semicondutor hipotético apresenta resistência de 1.000 Ω em determinada condição e 250 Ω em outra, mantendo a geometria. Sua condutância passa de 1/1.000=0,001 S para 1/250=0,004 S, quatro vezes maior. O exemplo ilustra a variação de transporte elétrico, mas não identifica sozinho o elemento nem demonstra que todo semimetal tenha igual comportamento."
       ],
       "warnings": [
         "A classificação não é uma fronteira absoluta nem sinônimo de semimetal na física de bandas."
@@ -16817,10 +16877,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Raio atômico": {
       "theory": [
-        "Raio atômico é estimado por critérios como distâncias internucleares. Em geral cresce ao descer um grupo e diminui ao avançar em um período representativo devido à carga nuclear efetiva."
+        "Raio atômico é estimado por critérios como distâncias internucleares. Em geral cresce ao descer um grupo e diminui ao avançar em um período representativo devido à carga nuclear efetiva.",
+        "O raio atômico não corresponde a uma fronteira rígida, pois a densidade eletrônica diminui gradualmente com a distância do núcleo. Diferentes definições experimentais incluem raios covalentes, metálicos e de van der Waals, que não são diretamente intercambiáveis. Ao longo de um período, o aumento da carga nuclear efetiva geralmente atrai mais intensamente os elétrons de valência e reduz o raio. Ao descer um grupo, níveis principais adicionais e blindagem contribuem para aumento do tamanho. Cátions frequentemente são menores que seus átomos de origem, enquanto ânions tendem a ser maiores. Em séries isoeletrônicas, maior número de prótons geralmente corresponde a menor raio, sob definições comparáveis. Elementos de transição podem apresentar variações menos regulares devido à estrutura d e f. A análise deve distinguir raio de átomo neutro e raio iônico em ambiente cristalino, observando número de coordenação e estado de oxidação."
       ],
       "worked": [
-        "Na e Cl estão no período 3; Na costuma apresentar raio atômico maior que Cl em critérios comparáveis."
+        "Na e Cl estão no período 3; Na costuma apresentar raio atômico maior que Cl em critérios comparáveis.",
+        "O²⁻, F⁻, Na⁺ e Mg²⁺ possuem dez elétrons. Seus números atômicos são 8, 9, 11 e 12. Em uma comparação qualitativa isoeletrônica, a atração nuclear cresce com Z e a ordem esperada de raios é O²⁻ > F⁻ > Na⁺ > Mg²⁺. Os valores absolutos dependem da definição e do ambiente."
       ],
       "warnings": [
         "Compare raios definidos pelo mesmo método; íons apresentam tendências próprias."
@@ -16831,10 +16893,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Energia de ionização": {
       "theory": [
-        "Primeira energia de ionização é a energia necessária para remover um elétron de átomo gasoso neutro. Em geral cresce ao longo de um período e diminui ao descer um grupo."
+        "Primeira energia de ionização é a energia necessária para remover um elétron de átomo gasoso neutro. Em geral cresce ao longo de um período e diminui ao descer um grupo.",
+        "A primeira energia de ionização é a energia necessária para remover um elétron de um átomo gasoso isolado no estado fundamental, formando um cátion gasoso. Ionizações sucessivas removem elétrons de espécies cada vez mais positivas e geralmente exigem mais energia. Um aumento particularmente grande entre energias sucessivas pode indicar que os elétrons externos mais acessíveis já foram removidos. Ao longo de um período, a primeira energia tende a aumentar devido à carga nuclear efetiva; ao descer um grupo, tende a diminuir. Há exceções relacionadas à energia de subníveis e ao emparelhamento eletrônico, como as diferenças entre berílio e boro ou nitrogênio e oxigênio. A grandeza não é sinônimo de eletronegatividade nem determina isoladamente se um composto será iônico. A estabilidade de espécies em sólidos e soluções envolve contribuições de ligação, rede e solvatação. Compare valores referidos a processos e estados físicos equivalentes."
       ],
       "worked": [
-        "Na apresenta primeira ionização relativamente baixa; retirar segundo elétron de Na⁺ exige energia muito maior por atingir camada fechada."
+        "Na apresenta primeira ionização relativamente baixa; retirar segundo elétron de Na⁺ exige energia muito maior por atingir camada fechada.",
+        "Um elemento fictício apresenta energias sucessivas de 500, 900 e 7.000 kJ/mol. O salto expressivo da segunda para a terceira indica que remover o terceiro elétron exige acessar uma região eletrônica muito mais fortemente ligada. Isso é compatível, em um modelo representativo, com dois elétrons de valência e favorece investigar sua associação ao grupo 2."
       ],
       "warnings": [
         "Há exceções à tendência, relacionadas a subníveis e emparelhamento."
@@ -16845,10 +16909,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Eletronegatividade": {
       "theory": [
-        "Eletronegatividade mede, em escalas convencionais, a tendência de um átomo em uma ligação atrair densidade eletrônica. Em geral aumenta à direita e para cima na tabela."
+        "Eletronegatividade mede, em escalas convencionais, a tendência de um átomo em uma ligação atrair densidade eletrônica. Em geral aumenta à direita e para cima na tabela.",
+        "Eletronegatividade descreve a tendência relativa de um átomo atrair densidade eletrônica quando participa de uma ligação. Diferentes escalas foram propostas, incluindo a escala de Pauling baseada em relações energéticas de ligação. A propriedade não corresponde diretamente à carga elétrica nem à energia de ionização de um átomo isolado. Em geral, aumenta da esquerda para a direita em um período e diminui ao descer um grupo representativo, com particularidades conforme a escala e o ambiente. Uma diferença de eletronegatividade ajuda a prever a polarização de uma ligação, mas não define de modo absoluto uma fronteira entre ligações iônicas e covalentes. A polaridade de uma molécula também depende da geometria e da soma vetorial dos dipolos. Estados de oxidação, coordenação e estrutura química podem modificar a distribuição real de cargas. Comparações qualitativas devem usar uma escala consistente."
       ],
       "worked": [
-        "Na ligação H–Cl, Cl atrai mais densidade eletrônica, resultando em polaridade com Cl parcialmente negativo."
+        "Na ligação H–Cl, Cl atrai mais densidade eletrônica, resultando em polaridade com Cl parcialmente negativo.",
+        "Usando valores aproximados de Pauling H=2,20, O=3,44 e Cl=3,16, as diferenças são 1,24 para O–H e 0,96 para H–Cl. Ambas as ligações apresentam polarização em direção ao elemento mais eletronegativo. A água é angular e seus dipolos não se cancelam; em uma molécula simétrica como CO₂, a presença de ligações polares não implica dipolo molecular resultante."
       ],
       "warnings": [
         "Eletronegatividade não é energia de ionização nem carga formal."
@@ -16859,10 +16925,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Afinidade eletrônica": {
       "theory": [
-        "Afinidade eletrônica relaciona-se à mudança energética quando uma espécie gasosa recebe elétron. É necessário explicitar a convenção de sinal usada."
+        "Afinidade eletrônica relaciona-se à mudança energética quando uma espécie gasosa recebe elétron. É necessário explicitar a convenção de sinal usada.",
+        "Afinidade eletrônica caracteriza a variação energética associada à adição de um elétron a um átomo gasoso isolado. É necessário identificar a convenção de sinais: algumas tabelas apresentam como valor positivo a energia liberada, enquanto outras usam a variação de energia do processo, negativa quando exotérmico. As tendências periódicas são menos regulares que as de raio, devido à ocupação de orbitais, repulsão eletrônica e estabilidade de configurações. Halogênios frequentemente apresentam adição eletrônica energeticamente favorável, mas o flúor não precisa ter maior energia liberada que o cloro, pois seu tamanho pequeno intensifica repulsões. A segunda adição de elétron a um ânion gasoso pode ser desfavorável mesmo quando o íon resultante é estabilizado em um sólido. Afinidade eletrônica não equivale à eletronegatividade nem prevê sozinha a formação de um composto. O balanço energético deve incluir as demais transformações."
       ],
       "worked": [
-        "A adição de elétron a Cl gasoso libera energia; a variação de energia do processo é negativa, enquanto a afinidade pode ser tabulada como valor positivo liberado."
+        "A adição de elétron a Cl gasoso libera energia; a variação de energia do processo é negativa, enquanto a afinidade pode ser tabulada como valor positivo liberado.",
+        "Considere dois átomos hipotéticos A e B cuja primeira adição eletrônica apresenta ΔE de −100 e −300 kJ/mol, respectivamente, na mesma convenção. A adição a B libera 300 kJ/mol e a A libera 100 kJ/mol. A diferença é 200 kJ/mol. Se a tabela usar energia liberada positiva, os valores correspondentes serão +100 e +300."
       ],
       "warnings": [
         "A tendência periódica possui exceções; não confunda afinidade com eletronegatividade."
@@ -16873,10 +16941,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Estados de oxidação": {
       "theory": [
-        "Estados de oxidação são atribuições formais de elétrons em compostos. A posição na tabela ajuda a prever valores comuns, mas ambiente químico e estrutura importam."
+        "Estados de oxidação são atribuições formais de elétrons em compostos. A posição na tabela ajuda a prever valores comuns, mas ambiente químico e estrutura importam.",
+        "O estado de oxidação é um número formal atribuído a um átomo considerando uma distribuição convencional dos elétrons das ligações. Para elementos em substâncias simples, é zero; para íons monoatômicos, coincide com a carga. A soma dos estados de oxidação de uma espécie é igual à sua carga total. A posição periódica ajuda a reconhecer estados comuns: metais alcalinos frequentemente apresentam +1 e alcalino-terrosos +2, enquanto metais de transição podem apresentar diversos valores. A atribuição usa regras e exceções, como o oxigênio em peróxidos. Estados de oxidação não são necessariamente cargas físicas integrais em moléculas covalentes. A mudança desses números indica processos de oxidação ou redução no balanço global. Quando átomos do mesmo elemento ocupam ambientes distintos, a fórmula pode fornecer apenas um estado médio. É preciso respeitar a estrutura e distinguir estado de oxidação de carga formal e valência."
       ],
       "worked": [
-        "Em Fe₂O₃, 2x+3(−2)=0, logo Fe=+3; em FeO, Fe=+2."
+        "Em Fe₂O₃, 2x+3(−2)=0, logo Fe=+3; em FeO, Fe=+2.",
+        "Em SO₄²⁻, atribuindo −2 a cada oxigênio, o enxofre satisfaz x+4(−2)=−2, portanto x=+6. Em SO₃²⁻, x−6=−2, então x=+4. A transformação formal de sulfito em sulfato aumenta o NOX do enxofre em duas unidades, caracterizando oxidação."
       ],
       "warnings": [
         "O NOX não é necessariamente a carga física do átomo em uma ligação covalente."
@@ -16887,10 +16957,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Previsão de propriedades": {
       "theory": [
-        "Combine posição periódica, configuração eletrônica e tipo de composto para prever raio, reatividade e ligações; tendências são pontos de partida, não leis sem exceções."
+        "Combine posição periódica, configuração eletrônica e tipo de composto para prever raio, reatividade e ligações; tendências são pontos de partida, não leis sem exceções.",
+        "A tabela periódica permite formular previsões qualitativas a partir da posição, configuração eletrônica e tendências de carga nuclear efetiva. Para elementos representativos, o grupo fornece informações sobre elétrons de valência e estados de oxidação comuns; o período ajuda a contextualizar a extensão das camadas ocupadas. Raio, energia de ionização e eletronegatividade apresentam tendências, mas também exceções decorrentes da ocupação de orbitais e das interações eletrônicas. A previsão de propriedades de compostos requer informações adicionais, incluindo composição, estrutura, tipo de ligação e condições ambientais. Um óxido pode apresentar caráter ácido, básico ou anfótero conforme sua química, e a posição do elemento é apenas um indicador inicial. Em materiais, propriedades macroscópicas dependem também de estrutura cristalina, defeitos e processamento. Previsões devem ser justificadas por mecanismos e verificadas com evidências quando houver necessidade de precisão quantitativa. Evite transformar tendências periódicas em regras universais."
       ],
       "worked": [
-        "Um elemento representativo com configuração externa ns²np⁵ tende a formar haleto −1 em sais com metais eletropositivos."
+        "Um elemento representativo com configuração externa ns²np⁵ tende a formar haleto −1 em sais com metais eletropositivos.",
+        "Para Na, Mg e Cl, todos do terceiro período, espera-se qualitativamente maior tendência de perda de elétrons nos metais Na e Mg e maior eletronegatividade do Cl. As configurações sugerem cátions comuns Na⁺ e Mg²⁺ e ânion Cl⁻. Assim prevê-se NaCl e MgCl₂ como proporções formalmente neutras, sem deduzir temperaturas de fusão ou solubilidades apenas a partir dessa posição."
       ],
       "warnings": [
         "Não use uma única tendência para determinar todas as propriedades."
