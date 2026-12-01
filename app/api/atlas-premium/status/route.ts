@@ -1,5 +1,5 @@
 import {NextRequest,NextResponse} from "next/server";
-import {authenticate} from "../../../lib/eduverso-auth";
+import {authenticate,getPaidPlan,authResponse} from "../../../lib/eduverso-auth";
 export const dynamic="force-dynamic";
 const headers={"Cache-Control":"private, no-store, max-age=0","Vary":"Cookie"};
 export async function GET(request:NextRequest){
@@ -7,7 +7,7 @@ export async function GET(request:NextRequest){
   const session=await authenticate(request);
   if(!session)return NextResponse.json({authenticated:false,hasAccess:false,status:"guest"},{headers});
   // Initial free access for authenticated Eduverso users; set ATLAS_FREE_ACCESS=false to restore paid entitlements.
-  if(process.env.ATLAS_FREE_ACCESS!=="false")return NextResponse.json({authenticated:true,hasAccess:true,status:"active"},{headers});
+  if(process.env.ATLAS_FREE_ACCESS!=="false")return authResponse(request,{authenticated:true,hasAccess:true,status:"active",paidPlan:await getPaidPlan(session)},200,session);
   // Server-side entitlement gate, isolated from Estudante/Professor plans.
   const base=process.env.SUPABASE_URL||"";
   const key=process.env.SUPABASE_SERVICE_ROLE_KEY||"";
