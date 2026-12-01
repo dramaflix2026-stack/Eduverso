@@ -19867,268 +19867,339 @@ const biologyEditorial:Record<string,Record<string,DeepChapter>> = {
   "Células": {
     "Membrana plasmática": {
       "theory": [
-        "A bicamada fosfolipídica separa meios aquosos e incorpora proteínas responsáveis por transporte, sinalização e adesão. A assimetria dos folhetos e a composição lipídica influenciam suas propriedades."
+        "A bicamada fosfolipídica separa meios aquosos e incorpora proteínas responsáveis por transporte, sinalização e adesão. A assimetria dos folhetos e a composição lipídica influenciam suas propriedades.",
+        "A bicamada de fosfolipídios separa o citosol do meio externo e organiza proteínas de transporte, reconhecimento e adesão. As regiões polares dos lipídios interagem com água, enquanto as cadeias hidrofóbicas ficam voltadas para o interior. A permeabilidade não é uniforme: moléculas pequenas apolares atravessam com maior facilidade que íons hidratados. Proteínas receptoras reconhecem sinais e podem desencadear respostas sem transportar o próprio sinal para o citosol. O glicocálix contribui para reconhecimento e proteção em muitas células animais. A composição e a mobilidade lateral da membrana variam entre células e compartimentos. Durante endocitose e exocitose, a membrana sofre remodelação, mantendo sua continuidade por mecanismos coordenados. A seletividade permite estabelecer gradientes e regular o volume celular."
       ],
       "worked": [
-        "O oxigênio atravessa a bicamada por difusão; a glicose depende frequentemente de transportadores. A seletividade decorre das características do soluto e da membrana."
+        "O oxigênio atravessa a bicamada por difusão; a glicose depende frequentemente de transportadores. A seletividade decorre das características do soluto e da membrana.",
+        "Uma célula responde a um hormônio hidrossolúvel por meio de um receptor de membrana. O sinal permanece inicialmente fora da célula e a proteína receptora transmite informação a componentes internos. Em outro processo, um canal permite passagem seletiva de íons. Os dois casos utilizam proteínas de membrana, mas representam funções distintas: comunicação e transporte."
       ],
       "warnings": [
         "O mosaico fluido não significa distribuição completamente aleatória de todos os componentes."
       ],
       "check": [
-        "Íons geralmente necessitam de canais ou transportadores para atravessar a bicamada."
+        "Íons geralmente necessitam de canais ou transportadores para atravessar a bicamada.",
+        "Explique por que a bicamada não funciona como filtro baseado exclusivamente no tamanho. Carga, polaridade e disponibilidade de proteínas específicas também determinam a passagem."
       ]
     },
     "Citoplasma e organelas": {
       "theory": [
-        "O citoplasma eucariótico compreende citosol, organelas e estruturas associadas, excluindo o núcleo na definição usual. A compartimentalização permite manter condições específicas para reações distintas."
+        "O citoplasma eucariótico compreende citosol, organelas e estruturas associadas, excluindo o núcleo na definição usual. A compartimentalização permite manter condições específicas para reações distintas.",
+        "O citoplasma inclui citosol, organelas e outras estruturas situadas fora do núcleo em uma célula eucariótica típica. O citosol contém água, íons, proteínas e metabólitos e constitui meio de inúmeras reações. A compartimentalização separa ambientes químicos incompatíveis, concentra componentes e organiza vias metabólicas. Mitocôndrias participam da conversão energética; retículo e Golgi integram vias de síntese e distribuição; lisossomos e compartimentos relacionados processam materiais. Estruturas não membranosas, como ribossomos e elementos do citoesqueleto, também desempenham funções essenciais. Organelas interagem por vesículas, contatos entre membranas e transporte de moléculas. Sua quantidade e organização refletem especialização celular. O citoplasma não é um líquido homogêneo e imóvel: contém estruturas organizadas e fluxos regulados."
       ],
       "worked": [
-        "Uma proteína destinada à secreção é traduzida por ribossomos associados ao retículo, processada no Golgi e transportada em vesículas à superfície celular."
+        "Uma proteína destinada à secreção é traduzida por ribossomos associados ao retículo, processada no Golgi e transportada em vesículas à superfície celular.",
+        "Em uma célula secretora, a tradução produz proteínas que entram no retículo, seguem ao Golgi e podem alcançar a superfície celular em vesículas. Mitocôndrias e vias citosólicas fornecem parte da energia necessária. Essa sequência demonstra que uma função macroscópica depende de cooperação entre várias estruturas, não de uma organela isolada."
       ],
       "warnings": [
         "Citosol não é sinônimo de todo o citoplasma."
       ],
       "check": [
-        "A glicólise ocorre no citosol."
+        "A glicólise ocorre no citosol.",
+        "Distinga citosol de citoplasma: o primeiro é a fase aquosa intracelular; o segundo inclui também organelas e estruturas organizadas fora do núcleo."
       ]
     },
     "Núcleo e DNA": {
       "theory": [
-        "O núcleo eucariótico abriga grande parte do DNA, organizado em cromatina. O envelope nuclear contém poros que regulam trocas; replicação e transcrição nucleares precedem outros processos de expressão gênica."
+        "O núcleo eucariótico abriga grande parte do DNA, organizado em cromatina. O envelope nuclear contém poros que regulam trocas; replicação e transcrição nucleares precedem outros processos de expressão gênica.",
+        "O núcleo de células eucarióticas típicas abriga grande parte do genoma e estabelece um ambiente regulado para replicação e transcrição. O envelope nuclear possui duas membranas e complexos de poros que permitem transporte seletivo de moléculas entre núcleo e citoplasma. A cromatina reúne DNA e proteínas responsáveis por organização e regulação do acesso à informação. Genes incluem sequências associadas à produção de RNAs funcionais, e muitos desses RNAs orientam síntese de proteínas. O nucléolo participa da formação de componentes ribossômicos. DNA mitocondrial e, em células fotossintéticas, DNA plastidial também contribuem para a informação genética. A presença de um genoma não garante expressão de todos os genes em toda célula; a regulação diferencia tecidos e estados fisiológicos. Células especializadas podem perder o núcleo durante maturação."
       ],
       "worked": [
-        "Um gene transcrito em pré-RNA mensageiro pode sofrer processamento e ser exportado ao citoplasma, onde ribossomos realizam tradução."
+        "Um gene transcrito em pré-RNA mensageiro pode sofrer processamento e ser exportado ao citoplasma, onde ribossomos realizam tradução.",
+        "Uma célula muscular e uma célula hepática de um indivíduo geralmente possuem grande parte da mesma informação genômica. Entretanto, expressam conjuntos distintos de genes, produzindo proteínas adequadas às suas funções. A diferença demonstra que identidade celular depende da regulação da expressão e não somente da presença de DNA."
       ],
       "warnings": [
         "Nem todo DNA eucariótico está no núcleo: mitocôndrias e plastídios podem possuir genomas."
       ],
       "check": [
-        "A tradução de RNA mensageiro nuclear ocorre predominantemente no citoplasma."
+        "A tradução de RNA mensageiro nuclear ocorre predominantemente no citoplasma.",
+        "Explique por que nucléolo e núcleo não são sinônimos. O nucléolo é uma região nuclear associada principalmente à biogênese ribossômica, enquanto o núcleo contém diversas estruturas e processos."
       ]
     },
     "Células vegetais e animais": {
       "theory": [
-        "Ambas possuem organização eucariótica, com membrana, núcleo e mitocôndrias típicas. Células vegetais apresentam parede de celulose, plastídios e vacúolos característicos; células animais possuem matriz extracelular distinta."
+        "Ambas possuem organização eucariótica, com membrana, núcleo e mitocôndrias típicas. Células vegetais apresentam parede de celulose, plastídios e vacúolos característicos; células animais possuem matriz extracelular distinta.",
+        "Células vegetais e animais compartilham características eucarióticas, incluindo membrana, ribossomos, cromatina e numerosas organelas. Em células vegetais típicas, a parede rica em celulose limita deformação e coopera com o turgor; plastídios apresentam funções variadas, e vacúolos podem ocupar grande parte do volume. Cloroplastos ocorrem em tecidos fotossintéticos, mas não em toda célula vegetal. Células animais não possuem parede celulósica e utilizam matriz extracelular, junções e citoesqueleto para organização dos tecidos. Ambas apresentam mitocôndrias em grande parte dos tipos celulares e utilizam ATP. A especialização pode alterar profundamente a aparência e a presença de estruturas. A divisão citoplasmática apresenta mecanismos diferentes devido à arquitetura celular. Comparações devem utilizar células típicas e reconhecer exceções decorrentes da diferenciação."
       ],
       "worked": [
-        "Uma célula vegetal em meio hipotônico pode ganhar água e tornar-se túrgida graças à resistência da parede; uma hemácia pode sofrer lise em condição semelhante."
+        "Uma célula vegetal em meio hipotônico pode ganhar água e tornar-se túrgida graças à resistência da parede; uma hemácia pode sofrer lise em condição semelhante.",
+        "Ao comparar uma célula do mesófilo foliar com uma célula epitelial animal, observam-se cloroplastos e parede no primeiro caso. Uma célula de raiz pode não ter cloroplastos e ainda assim apresentar identidade vegetal. A presença de núcleo, por sua vez, não distingue os dois grupos porque ambos são eucarióticos."
       ],
       "warnings": [
         "Células vegetais também respiram e nem todas contêm cloroplastos."
       ],
       "check": [
-        "Parede celular de celulose é característica de células vegetais típicas."
+        "Parede celular de celulose é característica de células vegetais típicas.",
+        "Compare citocinese vegetal, com formação de placa celular, e animal, frequentemente associada a sulco de clivagem. A diferença relaciona-se à existência da parede rígida."
       ]
     },
     "Teoria celular": {
       "theory": [
-        "A célula é unidade básica da organização dos organismos celulares e novas células derivam de células anteriores. Continuidade genética e metabolismo são elementos fundamentais dessa organização."
+        "A célula é unidade básica da organização dos organismos celulares e novas células derivam de células anteriores. Continuidade genética e metabolismo são elementos fundamentais dessa organização.",
+        "A teoria celular foi construída com observações microscópicas e investigações sobre desenvolvimento e reprodução. Seus princípios descrevem células como unidades fundamentais dos organismos celulares e estabelecem continuidade entre células preexistentes e células descendentes. Organismos unicelulares realizam funções essenciais em uma unidade; organismos multicelulares dependem de especialização e integração de numerosas células. Tecidos apresentam propriedades emergentes que não correspondem simplesmente à soma de células isoladas. A informação hereditária é copiada e transmitida durante processos de divisão, embora mutações possam introduzir diferenças. Vírus são acelulares e dependem de sistemas celulares para multiplicação. A teoria não constitui explicação completa da origem das primeiras células, questão investigada por outras áreas. Observações de organelas e estruturas subcelulares não transformam cada componente em um organismo independente."
       ],
       "worked": [
-        "Um epitélio lesionado pode ser renovado pela proliferação de células progenitoras, demonstrando origem celular a partir de células preexistentes."
+        "Um epitélio lesionado pode ser renovado pela proliferação de células progenitoras, demonstrando origem celular a partir de células preexistentes.",
+        "Uma cultura de células eucarióticas pode originar novas células a partir da divisão de unidades já existentes. Um vírus adicionado ao sistema depende das células compatíveis para produzir novos componentes virais. O contraste permite distinguir reprodução celular e multiplicação de entidades acelulares, sem negar que vírus possuam informação genética."
       ],
       "warnings": [
         "Vírus não constituem células e dependem de hospedeiros para replicação."
       ],
       "check": [
-        "Organismos unicelulares realizam funções vitais em uma célula."
+        "Organismos unicelulares realizam funções vitais em uma célula.",
+        "Justifique por que uma mitocôndria não é considerada uma célula autônoma no organismo atual. Possui componentes próprios, mas depende amplamente da célula que a contém."
       ]
     },
     "Procariontes e eucariontes": {
       "theory": [
-        "Bactérias e arqueias possuem organização procariótica sem núcleo membranoso; eucariontes possuem compartimentalização nuclear. Membranas, DNA e ribossomos são compartilhados pelos organismos celulares."
+        "Bactérias e arqueias possuem organização procariótica sem núcleo membranoso; eucariontes possuem compartimentalização nuclear. Membranas, DNA e ribossomos são compartilhados pelos organismos celulares.",
+        "A distinção entre organização procariótica e eucariótica envolve principalmente a compartimentalização do material genético e a arquitetura interna. Bactérias e arqueias não possuem núcleo delimitado por envelope nuclear, mas apresentam mecanismos sofisticados de expressão e regulação gênica. Células eucarióticas apresentam núcleo típico e sistemas membranosos internos, com exceções em células diferenciadas. Ribossomos, membrana plasmática e moléculas hereditárias são compartilhados pelos dois tipos de organização. A produção de energia em procariontes pode envolver membrana plasmática e outras estruturas, sem depender de mitocôndrias. Tamanho não define de forma absoluta os grupos. A endossimbiose explica aspectos da origem das mitocôndrias e plastídios. Bactérias e arqueias são linhagens diferentes, mesmo compartilhando arquitetura procariótica. O estudo comparativo deve separar características universais das especializações de determinados grupos."
       ],
       "worked": [
-        "Em uma bactéria, transcrição e tradução podem estar acopladas espacialmente; em células eucarióticas, a transcrição nuclear e a tradução citoplasmática são separadas pelo envelope."
+        "Em uma bactéria, transcrição e tradução podem estar acopladas espacialmente; em células eucarióticas, a transcrição nuclear e a tradução citoplasmática são separadas pelo envelope.",
+        "Uma bactéria produz proteínas em ribossomos citoplasmáticos e pode realizar processos respiratórios associados à membrana. Uma célula eucariótica típica utiliza ribossomos e mitocôndrias, entre outras estruturas. Ambas realizam metabolismo, mas organizam as vias em arquiteturas distintas. Ausência de mitocôndria não significa ausência de produção de ATP."
       ],
       "warnings": [
         "A ausência de núcleo não implica ausência de organização interna ou DNA."
       ],
       "check": [
-        "Arqueias não são um subgrupo de bactérias."
+        "Arqueias não são um subgrupo de bactérias.",
+        "Identifique uma característica compartilhada pelos dois tipos celulares: ribossomos. O núcleo delimitado por envelope, por outro lado, caracteriza a organização eucariótica típica."
       ]
     },
     "Difusão simples": {
       "theory": [
-        "Difusão resulta de movimentos térmicos e diferenças de potencial químico. Para transporte através de uma membrana, a permeabilidade e o gradiente influenciam o fluxo."
+        "Difusão resulta de movimentos térmicos e diferenças de potencial químico. Para transporte através de uma membrana, a permeabilidade e o gradiente influenciam o fluxo.",
+        "A difusão resulta do movimento térmico de partículas e pode produzir fluxo líquido quando existe diferença de potencial químico. Para moléculas neutras em sistemas simples, um gradiente de concentração favorece movimento líquido da região mais concentrada para a menos concentrada. A passagem direta pela bicamada caracteriza difusão simples quando não há participação de uma proteína transportadora. O fluxo depende da área, distância, diferença de concentração e propriedades da barreira. Moléculas como oxigênio e dióxido de carbono podem atravessar muitas membranas por esse mecanismo. Quando concentrações se igualam em condições adequadas, o movimento microscópico continua, mas os fluxos opostos se compensam. A célula pode manter gradientes por reações metabólicas que consomem ou produzem substâncias. O transporte passivo não significa ausência de movimento ou de energia térmica."
       ],
       "worked": [
-        "Se a concentração de O₂ é maior no exterior que no interior de uma célula consumidora de oxigênio, há tendência de entrada líquida de O₂ por difusão."
+        "Se a concentração de O₂ é maior no exterior que no interior de uma célula consumidora de oxigênio, há tendência de entrada líquida de O₂ por difusão.",
+        "Em um modelo de duas câmaras separadas por membrana permeável a um soluto, a concentração inicial é 8 unidades de um lado e 2 do outro. O gradiente inicial é seis unidades. À medida que ocorre redistribuição, o gradiente diminui, reduzindo o fluxo líquido quando as demais condições permanecem constantes."
       ],
       "warnings": [
         "Não confunda fluxo líquido com movimento individual de moléculas, que continua no equilíbrio."
       ],
       "check": [
-        "Difusão simples não exige um transportador específico."
+        "Difusão simples não exige um transportador específico.",
+        "Diferencie fluxo líquido de movimento individual. Mesmo no equilíbrio, partículas podem atravessar a membrana em ambos os sentidos sem produzir alteração líquida da distribuição."
       ]
     },
     "Osmose": {
       "theory": [
-        "Osmose corresponde ao fluxo líquido de água através de membrana seletiva em resposta a diferenças de potencial químico. Solutos efetivamente não permeantes influenciam a tonicidade."
+        "Osmose corresponde ao fluxo líquido de água através de membrana seletiva em resposta a diferenças de potencial químico. Solutos efetivamente não permeantes influenciam a tonicidade.",
+        "O movimento osmótico de água depende de diferenças de potencial químico da água entre compartimentos separados por uma membrana seletiva. Em condições escolares simplificadas, solutos que não atravessam a membrana contribuem para atrair água em direção ao compartimento de maior concentração efetiva. A pressão hidrostática pode opor-se ao movimento e estabelecer equilíbrio. A tonicidade depende da capacidade de solutos influenciarem o volume celular de modo sustentado e não equivale sempre à osmolaridade total. Aquaporinas permitem passagem rápida de água em muitas membranas. Células animais não possuem parede rígida e podem sofrer mudanças importantes de volume; células vegetais possuem parede que contribui para turgor. A regulação osmótica envolve também transportadores de íons. A osmose não utiliza ATP diretamente, embora mecanismos de manutenção dos gradientes possam consumir energia."
       ],
       "worked": [
-        "Em solução hipertônica de solutos não permeantes, uma hemácia perde água e reduz seu volume; uma célula vegetal pode sofrer plasmólise."
+        "Em solução hipertônica de solutos não permeantes, uma hemácia perde água e reduz seu volume; uma célula vegetal pode sofrer plasmólise.",
+        "Uma célula vegetal inicialmente túrgida é colocada em meio hipertônico contendo soluto impermeante. A água tende a sair e o turgor diminui; em condições suficientemente intensas pode ocorrer plasmólise. Ao retornar a condições adequadas, a entrada de água pode recuperar o volume, dependendo da integridade celular."
       ],
       "warnings": [
         "A direção do fluxo não depende apenas da contagem total de partículas se solutos atravessam a membrana."
       ],
       "check": [
-        "A parede vegetal limita expansão e permite desenvolvimento de turgor."
+        "A parede vegetal limita expansão e permite desenvolvimento de turgor.",
+        "Diferencie pressão de turgor e concentração de solutos. A primeira é uma pressão mecânica associada ao conteúdo celular contra a parede; a segunda participa dos gradientes osmóticos."
       ]
     },
     "Transporte ativo": {
       "theory": [
-        "O transporte ativo pode mover espécies contra gradientes eletroquímicos. O primário utiliza diretamente uma fonte energética; o secundário acopla o movimento a um gradiente previamente estabelecido."
+        "O transporte ativo pode mover espécies contra gradientes eletroquímicos. O primário utiliza diretamente uma fonte energética; o secundário acopla o movimento a um gradiente previamente estabelecido.",
+        "Transportadores ativos acoplam o movimento desfavorável de uma espécie a um processo energeticamente favorável. Bombas dependentes de ATP representam transporte ativo primário, enquanto o secundário utiliza gradientes previamente estabelecidos. Para partículas carregadas, a tendência de movimento depende de concentração e potencial elétrico, compondo o gradiente eletroquímico. Simporte e antiporte descrevem deslocamentos acoplados no mesmo sentido ou em sentidos opostos. O transporte pode apresentar saturação porque depende do número de proteínas disponíveis e de seus ciclos conformacionais. A manutenção de gradientes exige regulação e contribui para absorção de nutrientes, excitabilidade e controle de volume. A ausência de ATP diretamente no mecanismo não garante que o transporte seja passivo, porque um gradiente iônico pode fornecer energia indireta. Canais passivos permitem fluxo conforme forças eletroquímicas e não substituem bombas na manutenção de gradientes."
       ],
       "worked": [
-        "A Na⁺/K⁺-ATPase exporta três Na⁺ e importa dois K⁺ por ATP hidrolisado em seu ciclo típico, sustentando gradientes úteis a outros transportadores."
+        "A Na⁺/K⁺-ATPase exporta três Na⁺ e importa dois K⁺ por ATP hidrolisado em seu ciclo típico, sustentando gradientes úteis a outros transportadores.",
+        "Um cotransportador hipotético utiliza o movimento favorável de Na⁺ para promover entrada de glicose contra seu gradiente. A bomba que mantém o gradiente de Na⁺ consome ATP em outra etapa. Assim, a captação de glicose depende indiretamente de energia metabólica, mesmo sem hidrólise de ATP pelo cotransportador."
       ],
       "warnings": [
         "Canais passivos não se tornam bombas simplesmente por serem proteínas."
       ],
       "check": [
-        "Um cotransportador pode utilizar energia armazenada no gradiente de Na⁺."
+        "Um cotransportador pode utilizar energia armazenada no gradiente de Na⁺.",
+        "Classifique uma bomba dependente de ATP como transporte ativo primário e o cotransportador dependente de gradiente como secundário. Ambos devem ser analisados pelo balanço energético."
       ]
     },
     "Citoplasma e citoesqueleto": {
       "theory": [
-        "O citoesqueleto inclui filamentos de actina, microtúbulos e filamentos intermediários em células animais típicas. Participa da forma, transporte intracelular, divisão e motilidade."
+        "O citoesqueleto inclui filamentos de actina, microtúbulos e filamentos intermediários em células animais típicas. Participa da forma, transporte intracelular, divisão e motilidade.",
+        "O citoesqueleto é uma rede dinâmica de filamentos proteicos que contribui para forma, organização interna, transporte e divisão celular. Microfilamentos de actina participam de movimentos da superfície, contração e citocinese. Microtúbulos formam trajetórias para transporte associado a proteínas motoras e integram estruturas como o fuso mitótico. Filamentos intermediários contribuem para resistência mecânica em diversos tipos celulares animais. A organização varia entre grupos e células e é regulada por montagem, desmontagem e proteínas associadas. O citoplasma possui movimentos internos e distribuição espacial de organelas, de modo que não corresponde a uma mistura homogênea. Motores moleculares podem utilizar ATP para deslocar cargas ao longo de filamentos. As funções dependem da polaridade e da organização de cada rede. Citoesqueleto não equivale a uma estrutura rígida permanente; sua dinâmica permite alterações de forma e adaptação a demandas celulares."
       ],
       "worked": [
-        "Proteínas motoras transportam vesículas ao longo de microtúbulos; actina e miosina participam do anel contrátil na citocinese animal."
+        "Proteínas motoras transportam vesículas ao longo de microtúbulos; actina e miosina participam do anel contrátil na citocinese animal.",
+        "Durante transporte intracelular, uma vesícula pode associar-se a proteínas motoras que se deslocam sobre microtúbulos. Em uma célula animal em divisão, actina participa da constrição que separa o citoplasma. Os exemplos mostram que filamentos distintos exercem funções coordenadas de transporte e remodelação."
       ],
       "warnings": [
         "O citoesqueleto é dinâmico, não uma armação imóvel."
       ],
       "check": [
-        "Microtúbulos integram o fuso mitótico."
+        "Microtúbulos integram o fuso mitótico.",
+        "Associe microtúbulos ao fuso mitótico e actina ao anel contrátil. A segregação cromossômica e a divisão do citoplasma são eventos distintos, embora coordenados."
       ]
     },
     "Ribossomos": {
       "theory": [
-        "Ribossomos coordenam decodificação de códons e formação de ligações peptídicas. RNA ribossômico desempenha papel catalítico; RNAs transportadores entregam aminoácidos."
+        "Ribossomos coordenam decodificação de códons e formação de ligações peptídicas. RNA ribossômico desempenha papel catalítico; RNAs transportadores entregam aminoácidos.",
+        "Ribossomos realizam tradução de RNA mensageiro e são constituídos por RNAs ribossômicos e proteínas organizados em subunidades. Durante tradução, códons orientam a incorporação de aminoácidos transportados por RNAs específicos. O reconhecimento depende de complementaridade entre códon e anticódon e de sistemas que associam aminoácidos aos respectivos RNAs transportadores. A formação de ligações peptídicas envolve atividade catalítica do RNA ribossômico. Ribossomos associados ao retículo sintetizam proteínas que entram em determinada via de direcionamento, enquanto ribossomos livres produzem muitas proteínas destinadas ao citosol e a outras regiões. Uma mesma molécula mensageira pode ser traduzida por vários ribossomos, formando um polissomo. Ribossomos não são delimitados por membrana e também existem em procariontes. A tradução não produz necessariamente uma proteína imediatamente funcional, pois dobramento e modificações podem ser necessários."
       ],
       "worked": [
-        "Em uma sequência de RNA mensageiro AUG-GCU-UAA, o código padrão determina início com metionina, alanina e término da tradução."
+        "Em uma sequência de RNA mensageiro AUG-GCU-UAA, o código padrão determina início com metionina, alanina e término da tradução.",
+        "Um RNA mensageiro hipotético é traduzido simultaneamente por cinco ribossomos. Cada um percorre a sequência e pode produzir uma cadeia polipeptídica separada. Isso aumenta a quantidade produzida sem exigir cinco cópias independentes de DNA. O resultado depende de iniciação, elongação e término adequados."
       ],
       "warnings": [
         "Códons de parada não especificam aminoácido no código genético padrão."
       ],
       "check": [
-        "Ribossomos livres e ligados ao retículo possuem a mesma função básica de tradução."
+        "Ribossomos livres e ligados ao retículo possuem a mesma função básica de tradução.",
+        "Diferencie transcrição de tradução. A transcrição produz RNA a partir de molde de DNA; a tradução utiliza informação de RNA mensageiro para sintetizar polipeptídeos."
       ]
     },
     "Retículo endoplasmático": {
       "theory": [
-        "Retículo rugoso recebe proteínas em síntese destinadas ao sistema endomembranar ou secreção; o liso participa de síntese lipídica e armazenamento de cálcio, entre outras funções."
+        "Retículo rugoso recebe proteínas em síntese destinadas ao sistema endomembranar ou secreção; o liso participa de síntese lipídica e armazenamento de cálcio, entre outras funções.",
+        "O retículo endoplasmático forma uma rede membranosa contínua em muitas células eucarióticas. Regiões rugosas apresentam ribossomos associados e integram a via de síntese, dobramento e controle de qualidade de proteínas destinadas a secreção ou membranas. A entrada de proteínas depende de sinais moleculares e mecanismos de reconhecimento. Regiões lisas participam de síntese de lipídios e outros processos conforme a especialização celular. Em fibras musculares, uma forma especializada do retículo contribui para armazenamento e liberação de cálcio. As duas regiões mantêm relações funcionais e não são organelas completamente independentes. Componentes produzidos ou processados podem seguir por vesículas ao Golgi ou permanecer na rede. A demanda de síntese modifica sua organização e pode ativar respostas de controle de qualidade. O retículo não determina a sequência de aminoácidos, função executada durante tradução ribossômica."
       ],
       "worked": [
-        "A remoção ou falha de um sinal de endereçamento pode impedir a entrada de uma proteína secretória na via do retículo."
+        "A remoção ou falha de um sinal de endereçamento pode impedir a entrada de uma proteína secretória na via do retículo.",
+        "Uma célula que produz grande quantidade de proteínas secretadas apresenta demanda elevada por tradução associada ao retículo e processamento inicial. Uma célula com forte atividade de síntese lipídica pode apresentar regiões lisas desenvolvidas. A comparação relaciona arquitetura interna à especialização funcional sem pressupor exclusividade de uma região."
       ],
       "warnings": [
         "A presença de ribossomos explica a aparência rugosa; o retículo não sintetiza proteínas sozinho."
       ],
       "check": [
-        "Proteínas de membrana frequentemente passam pelo retículo rugoso."
+        "Proteínas de membrana frequentemente passam pelo retículo rugoso.",
+        "Explique a diferença entre síntese de polipeptídeos e processamento proteico. Ribossomos formam a cadeia; o retículo pode contribuir para dobramento, modificações e encaminhamento."
       ]
     },
     "Complexo de Golgi": {
       "theory": [
-        "Cisternas de Golgi modificam e classificam componentes da via secretória. O tráfego entre regiões cis, mediais e trans permite maturação e distribuição de produtos."
+        "Cisternas de Golgi modificam e classificam componentes da via secretória. O tráfego entre regiões cis, mediais e trans permite maturação e distribuição de produtos.",
+        "O complexo de Golgi recebe e encaminha componentes da via secretora e de outras rotas celulares. Suas cisternas organizadas apresentam regiões com funções de processamento distintas, e o tráfego envolve vesículas e maturação de compartimentos. Proteínas e lipídios podem sofrer modificações em grupos de carboidratos, dependendo das enzimas presentes e do destino. A região trans participa de seleção de cargas destinadas à membrana, secreção ou compartimentos internos. Sinais moleculares e proteínas de reconhecimento conferem especificidade ao transporte. A alteração do destino de uma proteína pode comprometer sua função mesmo quando a sequência de aminoácidos está correta. O Golgi não sintetiza proteínas a partir de RNA mensageiro, mas trabalha em conjunto com ribossomos e retículo. Em células vegetais, estruturas do Golgi também participam da produção e distribuição de componentes da parede. A organização varia conforme atividade e tipo celular."
       ],
       "worked": [
-        "Hidrolases lisossômicas podem receber marcações de endereçamento durante o processamento e ser encaminhadas para compartimentos endossômicos."
+        "Hidrolases lisossômicas podem receber marcações de endereçamento durante o processamento e ser encaminhadas para compartimentos endossômicos.",
+        "Uma enzima destinada a um compartimento degradativo é sintetizada na via do retículo e encaminhada ao Golgi. A seleção de destino evita que ela seja liberada indiscriminadamente fora da célula. Se a sinalização de encaminhamento estiver alterada, a presença da enzima não garante que ela chegue ao compartimento funcional."
       ],
       "warnings": [
         "Golgi não é local principal de síntese de polipeptídeos."
       ],
       "check": [
-        "A rede trans-Golgi participa da triagem de produtos."
+        "A rede trans-Golgi participa da triagem de produtos.",
+        "Diferencie a face receptora e a região de distribuição do Golgi em um esquema simplificado. Elas representam etapas complementares de processamento e encaminhamento de cargas."
       ]
     },
     "Lisossomos": {
       "theory": [
-        "Lisossomos contêm enzimas hidrolíticas ativas em ambiente ácido e participam da degradação de materiais endocitados e componentes celulares. A reciclagem devolve produtos ao metabolismo."
+        "Lisossomos contêm enzimas hidrolíticas ativas em ambiente ácido e participam da degradação de materiais endocitados e componentes celulares. A reciclagem devolve produtos ao metabolismo.",
+        "Compartimentos lisossômicos realizam degradação controlada de materiais provenientes do exterior ou de componentes internos da célula. Enzimas hidrolíticas atuam em condições apropriadas, frequentemente associadas a um ambiente luminal ácido mantido por transporte de prótons. Endossomos participam da triagem de materiais internalizados, enquanto vias de autofagia encaminham componentes celulares para reciclagem. A membrana separa o ambiente degradativo do citosol e permite transporte de produtos resultantes. Aminoácidos e outros componentes podem retornar a vias metabólicas, contribuindo para renovação celular. Defeitos específicos de enzimas ou transporte podem produzir acúmulo de materiais. A atividade lisossômica é regulada e não corresponde à destruição indiscriminada da célula. Diferentes organismos apresentam compartimentos degradativos com características próprias, incluindo vacúolos líticos vegetais. Lisossomos integram uma rede de tráfego, nutrição e regulação."
       ],
       "worked": [
-        "Após endocitose, materiais podem chegar a compartimentos lisossômicos e ser degradados a unidades menores reutilizáveis."
+        "Após endocitose, materiais podem chegar a compartimentos lisossômicos e ser degradados a unidades menores reutilizáveis.",
+        "Uma organela danificada pode ser encaminhada por autofagia a compartimentos degradativos. Seus constituintes são processados e parte dos produtos pode ser reutilizada. A remoção seletiva favorece manutenção celular sem exigir eliminação da célula inteira. A situação distingue reciclagem de morte celular programada."
       ],
       "warnings": [
         "Lisossomos não se destinam exclusivamente à autodestruição celular."
       ],
       "check": [
-        "O pH ácido é mantido por transporte de prótons."
+        "O pH ácido é mantido por transporte de prótons.",
+        "Explique a função do pH ácido no interior lisossômico. Ele favorece a atividade de diversas hidrolases, mas cada enzima possui características próprias e o compartimento precisa permanecer regulado."
       ]
     },
     "Mitocôndrias": {
       "theory": [
-        "Mitocôndrias possuem membrana externa, interna e matriz. A fosforilação oxidativa acopla transferência de elétrons à geração de gradiente de prótons e síntese de ATP."
+        "Mitocôndrias possuem membrana externa, interna e matriz. A fosforilação oxidativa acopla transferência de elétrons à geração de gradiente de prótons e síntese de ATP.",
+        "Mitocôndrias possuem duas membranas, matriz e um sistema de membrana interna com cristas que organizam processos respiratórios. Em condições aeróbias típicas, equivalentes redutores fornecem elétrons à cadeia respiratória e o transporte de elétrons contribui para estabelecer gradiente eletroquímico de prótons. A ATP sintase utiliza essa diferença de potencial para favorecer produção de ATP. O oxigênio atua como aceptor final de elétrons na cadeia aeróbia usual. O número e a distribuição de mitocôndrias variam conforme a função celular e sua organização é dinâmica, com eventos de fusão, fissão e renovação. A organela contém DNA próprio, mas muitas proteínas são codificadas por genes nucleares. Além da produção de ATP, participa de regulação metabólica e sinalização. A glicólise citosólica também pode produzir ATP, por isso não se deve atribuir toda obtenção energética à organela."
       ],
       "worked": [
-        "O NADH produzido em vias oxidativas fornece elétrons à cadeia respiratória; o O₂ recebe elétrons ao final da cadeia aeróbia."
+        "O NADH produzido em vias oxidativas fornece elétrons à cadeia respiratória; o O₂ recebe elétrons ao final da cadeia aeróbia.",
+        "Em um modelo simplificado de respiração celular, elétrons transferidos à cadeia respiratória contribuem para bombear prótons. Quando esses prótons retornam através da ATP sintase, sua energia eletroquímica pode ser acoplada à síntese de ATP. O fluxo eletrônico e a produção de ATP são processos relacionados, mas não idênticos."
       ],
       "warnings": [
         "O ciclo de Krebs não ocorre nas cristas, mas predominantemente na matriz mitocondrial."
       ],
       "check": [
-        "ATP sintase utiliza a força próton-motriz."
+        "ATP sintase utiliza a força próton-motriz.",
+        "Identifique a localização da cadeia respiratória e da ATP sintase na membrana interna. A matriz contém etapas metabólicas que fornecem componentes para esses processos."
       ]
     },
     "Cloroplastos": {
       "theory": [
-        "Cloroplastos possuem estroma e sistema de tilacoides. Fotossistemas e cadeia de transporte eletrônico produzem ATP e NADPH; a assimilação de carbono envolve enzimas do ciclo de Calvin."
+        "Cloroplastos possuem estroma e sistema de tilacoides. Fotossistemas e cadeia de transporte eletrônico produzem ATP e NADPH; a assimilação de carbono envolve enzimas do ciclo de Calvin.",
+        "Cloroplastos são organelas fotossintéticas presentes em células de plantas e algas de determinadas linhagens. Seu envelope delimita o estroma, e membranas internas formam tilacoides que podem organizar-se em pilhas. Pigmentos e complexos associados captam energia luminosa e participam de transferência de elétrons. A fotossíntese oxigênica libera oxigênio a partir da água e produz ATP e NADPH utilizados em processos de incorporação de carbono. O ciclo de Calvin ocorre no estroma e depende das condições metabólicas, não apenas da incidência direta de luz. Produtos intermediários podem contribuir para síntese de açúcares e outras moléculas. Cloroplastos apresentam genoma próprio e origem endossimbiótica, mas dependem de genes nucleares. Outros plastídios podem armazenar substâncias ou desempenhar funções distintas. A presença de cloroplasto não elimina a necessidade de respiração e regulação celular."
       ],
       "worked": [
-        "A energia luminosa promove transferência eletrônica; água fornece elétrons na fotossíntese oxigênica, com liberação de O₂."
+        "A energia luminosa promove transferência eletrônica; água fornece elétrons na fotossíntese oxigênica, com liberação de O₂.",
+        "Em uma célula vegetal iluminada, os tilacoides disponibilizam energia química e poder redutor para processos no estroma. Uma célula radicular sem cloroplastos pode utilizar compostos orgânicos provenientes de tecidos fotossintéticos. A comparação demonstra cooperação entre células com funções diferentes no mesmo organismo."
       ],
       "warnings": [
         "O carbono da matéria orgânica produzida deriva principalmente do CO₂ assimilado, não da água."
       ],
       "check": [
-        "Tilacoides abrigam os complexos das reações luminosas."
+        "Tilacoides abrigam os complexos das reações luminosas.",
+        "Diferencie tilacoide de estroma. O primeiro integra estruturas membranosas associadas às reações dependentes de luz; o segundo constitui a região onde ocorre fixação de carbono no modelo vegetal típico."
       ]
     },
     "Núcleo e cromatina": {
       "theory": [
-        "Cromatina consiste em DNA associado a proteínas, incluindo histonas. Organização e modificações regulatórias influenciam acessibilidade e expressão gênica."
+        "Cromatina consiste em DNA associado a proteínas, incluindo histonas. Organização e modificações regulatórias influenciam acessibilidade e expressão gênica.",
+        "Cromatina é o conjunto de DNA e proteínas que organiza o genoma nuclear. Em eucariontes, histonas participam da formação de nucleossomos e de níveis de organização que influenciam compactação e disponibilidade da informação genética. Regiões com diferentes estados de compactação podem apresentar padrões distintos de acessibilidade e expressão. A estrutura muda durante o ciclo celular: em interfase, grande parte do material permite processos de transcrição e replicação, enquanto a condensação mitótica facilita segregação. Cromossomos existem também durante interfase, embora não apareçam necessariamente como estruturas individualizadas em microscopia comum. Modificações de proteínas e DNA podem contribuir para regulação da cromatina. O genoma não é uma massa aleatória; sua organização espacial participa de processos celulares. A quantidade de cromatina não determina isoladamente a atividade de um gene. É necessário considerar fatores de regulação e contexto."
       ],
       "worked": [
-        "Nucleossomos organizam segmentos de DNA em torno de octâmeros de histonas; o grau de compactação varia entre regiões e estados celulares."
+        "Nucleossomos organizam segmentos de DNA em torno de octâmeros de histonas; o grau de compactação varia entre regiões e estados celulares.",
+        "Em uma célula que inicia mitose, a cromatina condensa-se e cromossomos tornam-se mais distinguíveis. Essa mudança não significa síntese de novas moléculas de DNA, pois replicação ocorreu antes. Após divisão, descondensação permite reorganização da atividade nuclear. A aparência microscópica reflete estado estrutural e não apenas quantidade de informação."
       ],
       "warnings": [
         "Cromossomos existem também fora da mitose, embora estejam menos condensados em geral."
       ],
       "check": [
-        "Cromatina não é composta apenas de DNA."
+        "Cromatina não é composta apenas de DNA.",
+        "Diferencie cromatina de cromossomo condensado. Os termos descrevem níveis ou estados de organização do material genético, e não duas substâncias químicas totalmente diferentes."
       ]
     },
     "Ciclo celular": {
       "theory": [
-        "O ciclo proliferativo inclui crescimento, replicação de DNA e divisão. Complexos ciclina-CDK e checkpoints coordenam eventos e respondem a danos."
+        "O ciclo proliferativo inclui crescimento, replicação de DNA e divisão. Complexos ciclina-CDK e checkpoints coordenam eventos e respondem a danos.",
+        "O ciclo celular coordena crescimento, duplicação de DNA e segregação cromossômica em populações proliferativas. A interfase inclui G1, S e G2 no modelo clássico, e a fase M envolve divisão nuclear e normalmente divisão citoplasmática. Pontos de controle ajudam a integrar sinais sobre recursos, integridade genômica e montagem do fuso. Ciclinas e quinases dependentes de ciclinas participam dessa regulação. Células diferenciadas podem permanecer em estados não proliferativos durante períodos prolongados. A replicação duplica o conteúdo de DNA na fase S, sem alterar imediatamente a ploidia. Alterações nos mecanismos regulatórios podem afetar proliferação, embora não expliquem isoladamente todas as doenças associadas. A duração de cada fase depende de tipo celular e condições. O modelo não exige que toda célula do organismo esteja simultaneamente em divisão."
       ],
       "worked": [
-        "Uma célula 2n=6 e 2C de DNA em G1 apresenta 2n=6 e 4C após a replicação, antes da segregação mitótica."
+        "Uma célula 2n=6 e 2C de DNA em G1 apresenta 2n=6 e 4C após a replicação, antes da segregação mitótica.",
+        "Uma população de células apresenta conteúdo de DNA distribuído entre 2C e 4C. Células com 2C podem estar em G1; valores intermediários são compatíveis com replicação; 4C pode ocorrer em G2 ou M antes da divisão. Para separar as últimas situações, utiliza-se informação adicional sobre organização cromossômica."
       ],
       "warnings": [
         "Duplicação da quantidade de DNA não altera automaticamente a ploidia."
       ],
       "check": [
-        "A fase S corresponde à replicação do DNA nuclear."
+        "A fase S corresponde à replicação do DNA nuclear.",
+        "Explique por que duplicação de DNA e duplicação do número de conjuntos cromossômicos não são equivalentes. Cromátides irmãs representam cópias associadas do mesmo cromossomo."
       ]
     },
     "Mitose e citocinese": {
       "theory": [
-        "Mitose segrega cromossomos duplicados em núcleos-filhos; citocinese divide o citoplasma. A sequência de fases promove distribuição organizada das cromátides."
+        "Mitose segrega cromossomos duplicados em núcleos-filhos; citocinese divide o citoplasma. A sequência de fases promove distribuição organizada das cromátides.",
+        "Mitose distribui cromossomos previamente duplicados entre núcleos descendentes. A condensação cromossômica e a formação do fuso permitem organização e segregação. Cromátides irmãs separam-se na anáfase, após condições regulatórias relacionadas à montagem do fuso. Na telófase, os conjuntos segregados passam por reorganização nuclear. Citocinese divide o citoplasma, podendo ocorrer parcialmente durante as etapas finais da mitose. Células animais frequentemente utilizam anel contrátil, enquanto células vegetais formam placa celular. A distribuição adequada de organelas e componentes contribui para funcionamento das células-filhas. Em condições usuais, a mitose preserva a ploidia, mas erros de segregação e mutações podem originar diferenças. Mitose não corresponde à meiose, pois não envolve uma primeira divisão destinada à separação de homólogos. A coordenação entre divisão nuclear e citoplasmática é essencial, embora possam existir situações de desacoplamento."
       ],
       "worked": [
-        "Uma célula diploide 2n=8 produz, após mitose e citocinese normais, duas células com oito cromossomos cada; em plantas, forma-se placa celular."
+        "Uma célula diploide 2n=8 produz, após mitose e citocinese normais, duas células com oito cromossomos cada; em plantas, forma-se placa celular.",
+        "Uma célula diploide com 2n=6 replica seu DNA e entra em mitose com seis cromossomos duplicados. As cromátides separam-se e cada polo recebe seis cromossomos. Após citocinese adequada, resultam duas células com seis cromossomos cada. A quantidade de células dobra, mas a ploidia de cada descendente permanece diploide."
       ],
       "warnings": [
         "Citocinese não é necessariamente simultânea à separação nuclear."
       ],
       "check": [
-        "A separação das cromátides-irmãs ocorre na anáfase mitótica."
+        "A separação das cromátides-irmãs ocorre na anáfase mitótica.",
+        "Diferencie falha de citocinese de falha de segregação. A primeira pode manter dois núcleos em uma mesma célula; a segunda altera a distribuição dos cromossomos."
+      ]
+    },
+    "Difusão facilitada": {
+      "theory": [
+        "A difusão facilitada permite o transporte passivo de substâncias por proteínas de membrana, seguindo o gradiente de potencial químico ou eletroquímico. Canais formam vias seletivas que podem abrir ou fechar mediante sinais; transportadores associam-se a solutos e passam por mudanças conformacionais. A especificidade depende da estrutura da proteína e das propriedades da espécie transportada. Transportadores frequentemente apresentam saturação em concentrações elevadas, pois seu número e velocidade de ciclo são limitados. O mecanismo não consome ATP diretamente para deslocar soluto contra seu gradiente. A existência de uma proteína transportadora não caracteriza automaticamente transporte ativo. Gradientes podem ser mantidos por bombas e metabolismo, permitindo fluxos passivos sustentados em células vivas. A difusão facilitada desempenha papéis em captação de nutrientes e movimentos de íons, e pode ser regulada conforme sinais fisiológicos. Para íons, concentração e diferença de potencial elétrico devem ser consideradas conjuntamente. No equilíbrio, fluxos opostos podem continuar sem movimento líquido."
+      ],
+      "worked": [
+        "Um transportador hipotético apresenta velocidade de entrada de glicose de 2 unidades por minuto em baixa concentração externa, 6 em concentração intermediária e 7 em concentração elevada. O aumento progressivamente menor sugere aproximação da saturação. Se a diferença de potencial químico for invertida, um transportador passivo reversível pode favorecer o fluxo oposto. O modelo não pressupõe gasto direto de ATP."
+      ],
+      "warnings": [
+        "Não confunda transporte mediado por proteína com transporte necessariamente ativo."
+      ],
+      "check": [
+        "Compare difusão simples e facilitada. Ambas podem ocorrer a favor do gradiente, mas a facilitada exige uma proteína específica. O transporte ativo, diferentemente, utiliza acoplamento energético para promover movimento desfavorável."
       ]
     }
   },
