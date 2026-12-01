@@ -1,0 +1,3 @@
+# Modelo ilustrativo 3D — Hero
+Anatomical Human Brain, Mint, CC0 1.0 Universal. https://mint.gg/free-3d-models/anatomical-human-brain
+Gerado por IA, usado apenas como representação comercial provisória. Não é material anatômico validado nem função anunciada como disponível dentro do Atlas. O modelo original é baixado no build e servido localmente. Biblioteca @google/model-viewer para renderização WebGL.
