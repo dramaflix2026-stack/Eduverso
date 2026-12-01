@@ -14,8 +14,8 @@ export async function POST(request:NextRequest){
   if(!result.ok||!result.data.access_token||!result.data.refresh_token)return NextResponse.json({error:safeError(result.data,"E-mail ou senha incorretos.")},{status:401});
   const checked=await supabaseRequest<AuthUser>("/auth/v1/user",{accessToken:result.data.access_token});
   if(!checked.ok||!checked.data.id)return NextResponse.json({error:"Não foi possível validar a conta."},{status:503});
-  const atlas=checked.data.user_metadata?.signup_source==="atlas_gratuito";
-  const destination=atlas&&!(await getPaidPlan({user:checked.data,accessToken:result.data.access_token}))?"/atlas-premium":"/plataforma";
+  
+  const destination=!(await getPaidPlan({user:checked.data,accessToken:result.data.access_token}))?"/atlas-premium":"/plataforma";
   const response=NextResponse.json({ok:true,destination},{headers:{"Cache-Control":"no-store"}});
   writeTokens(response,{access_token:result.data.access_token,refresh_token:result.data.refresh_token,expires_in:result.data.expires_in||3600});
   return response;
