@@ -32,6 +32,29 @@ export async function downloadStudyPdf(request:PdfDocumentRequest):Promise<void>
  const W=595.28,H=841.89,LEFT=53,RIGHT=542,WIDTH=RIGHT-LEFT,MIN=80;
  const fontSize=10.8,leading=16.5;
  let page=doc.addPage([W,H]),y=764,coverPages=0;
+ // The merger emits a structural theme marker before each verified topic.
+ // Use it as the only boundary signal; chapter names may be identical across topics.
+ type Theme={name:string;number:number;headings:string[];start:number;end:number;page:number};
+ const themes:Theme[]=[];
+ const markerThemes=new Map<PdfSection,Theme>();
+ const chapterThemes=new Map<PdfSection,Theme>();
+ let collecting:Theme|undefined;
+ for(const sec of request.sections){
+  if(sec.kind==="chapter"&&sec.paragraphs.length===1&&sec.paragraphs[0]==="Bloco de estudo: "+sec.heading){
+   collecting={name:sec.heading,number:themes.length+1,headings:[],start:0,end:0,page:0};
+   themes.push(collecting);markerThemes.set(sec,collecting);
+  }else if(collecting&&sec.kind==="chapter"&&/^\d{2,}\s{2}/.test(sec.heading)){
+   const n=Number(sec.heading.match(/^\d+/)?.[0]);
+   if(!collecting.headings.length)collecting.start=n;
+   collecting.end=n;collecting.headings.push(sec.heading);chapterThemes.set(sec,collecting);
+  }
+ }
+ const collection=!!request.coverPage&&!request.examLayout&&request.expectedContentPages===undefined&&themes.length>1&&themes.every(t=>t.headings.length>0);
+ const themeLabel=(t:Theme)=>"BLOCO "+String(t.number).padStart(2,"0")+"  -  "+t.name;
+ const rangeLabel=(t:Theme)=>"Capítulos "+String(t.start).padStart(2,"0")+" a "+String(t.end).padStart(2,"0");
+ let currentLabel="";
+ const colors=[purple,rgb(.22,.35,.64),rgb(.10,.40,.43),rgb(.44,.24,.54)];
+ const themeColor=(t:Theme)=>colors[(t.number-1)%colors.length];
  function wrap(value:string,size:number,f:typeof font,width=WIDTH):string[]{
   const out:string[]=[];
   for(const original of clean(value).split("\n")){
@@ -55,7 +78,9 @@ export async function downloadStudyPdf(request:PdfDocumentRequest):Promise<void>
  function topBar(p:typeof page){
   p.drawRectangle({x:0,y:H-(request.examLayout?4:15),width:W,height:request.examLayout?4:15,color:purple});
   p.drawText("EDUVERSO",{x:LEFT,y:791,font:bold,size:11,color:purple});
-  p.drawText(request.examLayout?"AVALIAÇÃO PEDAGÓGICA":"BIBLIOTECA DE CONHECIMENTO",{x:RIGHT-202,y:791,font:bold,size:7.4,color:muted});
+  const running=collection&&currentLabel?currentLabel:request.examLayout?"AVALIAÇÃO PEDAGÓGICA":"BIBLIOTECA DE CONHECIMENTO";
+  const labels=wrap(running,8.2,bold,WIDTH-112).slice(0,2);
+  labels.forEach((row,i)=>p.drawText(row,{x:RIGHT-bold.widthOfTextAtSize(row,8.2),y:labels.length===2?798-i*11:791,font:bold,size:8.2,color:muted}));
   p.drawLine({start:{x:LEFT,y:780},end:{x:RIGHT,y:780},color:line,thickness:.75});
  }
  function newPage(){page=doc.addPage([W,H]);topBar(page);y=749;}
@@ -88,7 +113,7 @@ export async function downloadStudyPdf(request:PdfDocumentRequest):Promise<void>
   page.drawRectangle({x:LEFT,y:H-140,width:48,height:48,color:violet});
   page.drawText("E",{x:LEFT+12,y:H-129,font:bold,size:30,color:white});
   page.drawText("EDUVERSO",{x:LEFT+61,y:H-115,font:bold,size:15,color:white});
-  page.drawText("COLEÇÃO DE ESTUDOS",{x:LEFT,y:581,font:bold,size:11.5,color:rgb(.76,.64,.97)});
+  page.drawText(collection?"COLETÂNEA DE ESTUDOS":"COLEÇÃO DE ESTUDOS",{x:LEFT,y:581,font:bold,size:11.5,color:rgb(.76,.64,.97)});
   let cy=539;
   for(const row of wrap(request.title.replace(/^Apostila de estudos\s*[-—]\s*/,""),30,bold,440).slice(0,5)){
    page.drawText(row,{x:LEFT,y:cy,size:30,font:bold,color:white});cy-=40;
@@ -101,7 +126,11 @@ export async function downloadStudyPdf(request:PdfDocumentRequest):Promise<void>
   const numberedChapters=request.sections.filter(s=>s.kind==="chapter"&&/^\d{2,}\s{2}/.test(s.heading)).length;
   const sectionCount=numberedChapters||request.sections.filter(s=>s.kind==="chapter"&&!/Referências|Gabarito|Atividades de fixação/.test(s.heading)).length;
   page.drawText(sectionCount.toString().padStart(2,"0")+(numberedChapters?"   CAPÍTULOS":"   CAPÍTULOS E SEÇÕES"),{x:LEFT,y:209,size:11,font:bold,color:rgb(.91,.83,1)});
-  page.drawText("TEORIA  /  EXEMPLOS  /  REVISÃO",{x:LEFT,y:179,size:9,font:bold,color:rgb(.71,.64,.85)});
+  if(collection){
+   const count=themes.length+" TEMAS";
+   page.drawText(count,{x:RIGHT-bold.widthOfTextAtSize(count,11),y:209,size:11,font:bold,color:rgb(.91,.83,1)});
+   page.drawText("SUMÁRIO POR BLOCOS  /  ROTEIRO DE ESTUDO",{x:LEFT,y:179,size:9,font:bold,color:rgb(.71,.64,.85)});
+  }else page.drawText("TEORIA  /  EXEMPLOS  /  REVISÃO",{x:LEFT,y:179,size:9,font:bold,color:rgb(.71,.64,.85)});
   page.drawText("MATERIAL DIDÁTICO  -  EDUVERSO",{x:LEFT,y:66,size:8.5,font:bold,color:rgb(.70,.60,.82)});
   newPage();
  }
@@ -141,16 +170,76 @@ export async function downloadStudyPdf(request:PdfDocumentRequest):Promise<void>
  const chapterEntries:{heading:string;page:number}[]=[];
  const tocPages:typeof page[]=[];
  // Reserve contents pages using actual wrapped title heights, not a fixed row count.
- const tocGroups:number[][]=[];
- const tocHeadings=bookletToc?request.sections.filter(s=>s.kind==="chapter"&&/^\d{2,}\s{2}/.test(s.heading)).map(s=>s.heading):[];
+ type TocRow={kind:"theme";theme:Theme;continued:boolean}|{kind:"chapter";index:number;heading:string};
+ const tocGroups:TocRow[][]=[];
+ const numberedSections=bookletToc?request.sections.filter(sec=>sec.kind==="chapter"&&/^\d{2,}\s{2}/.test(sec.heading)):[];
  const tocRowHeight=(heading:string)=>Math.max(34,wrap(heading,11,bold,WIDTH-55).length*13+8);
+ const tocThemeHeight=(t:Theme,continued=false)=>Math.max(39,wrap(themeLabel(t)+(continued?" (continuação)":""),10,bold,WIDTH-90).length*13+18);
  let tocUsed=0;
- for(const [i,heading] of tocHeadings.entries()){
-  const height=tocRowHeight(heading);
-  if(!tocGroups.length||tocUsed+height>612){tocGroups.push([]);tocUsed=0;}
-  tocGroups[tocGroups.length-1].push(i);tocUsed+=height;
+ let previousTheme:Theme|undefined;
+ const startTocPage=()=>{tocGroups.push([]);tocUsed=0;};
+ const appendToc=(row:TocRow,height:number)=>{tocGroups[tocGroups.length-1].push(row);tocUsed+=height;};
+ for(const [i,sec] of numberedSections.entries()){
+  const t=collection?chapterThemes.get(sec):undefined;
+  const height=tocRowHeight(sec.heading);
+  const isNewTheme=!!t&&t!==previousTheme;
+  const extra=isNewTheme?tocThemeHeight(t!):0;
+  if(!tocGroups.length||tocUsed+height+extra>612){
+   startTocPage();
+   if(t&&!isNewTheme)appendToc({kind:"theme",theme:t,continued:true},tocThemeHeight(t,true));
+  }
+  if(t&&isNewTheme)appendToc({kind:"theme",theme:t,continued:false},tocThemeHeight(t));
+  appendToc({kind:"chapter",index:i,heading:sec.heading},height);
+  previousTheme=t;
  }
  for(const _group of tocGroups){tocPages.push(page);newPage();}
+ // A compact map shows the whole collection and the precise range of each block.
+ // It paginates naturally for selections containing many subjects.
+ if(collection){
+  currentLabel="MAPA DA COLETÂNEA";
+  // Reuse the empty page already allocated after the contents.
+  page.drawText("Mapa da coletânea",{x:LEFT,y:735,font:bold,size:25,color:navy});y=694;
+  textBlock("Organize seu estudo por assunto. Cada bloco tem uma abertura própria e uma sequência de capítulos.",11,{color:muted,after:16});
+  for(const t of themes){
+   const titleRows=wrap(t.name,14,bold,WIDTH-90);
+   const cardH=Math.max(78,titleRows.length*18+49);
+   ensure(cardH+12);
+   page.drawRectangle({x:LEFT,y:y-cardH,width:WIDTH,height:cardH,color:subtle,borderColor:line,borderWidth:.7});
+   page.drawRectangle({x:LEFT,y:y-cardH,width:5,height:cardH,color:themeColor(t)});
+   page.drawText(String(t.number).padStart(2,"0"),{x:LEFT+18,y:y-29,font:bold,size:18,color:themeColor(t)});
+   titleRows.forEach((row,j)=>page.drawText(row,{x:LEFT+65,y:y-24-j*18,font:bold,size:14,color:navy}));
+   page.drawText(rangeLabel(t)+"  |  "+t.headings.length+" capítulos",{x:LEFT+65,y:y-cardH+15,font,size:10,color:muted});
+   y-=cardH+12;
+  }
+ }
+ function drawThemeDivider(t:Theme){
+  currentLabel=themeLabel(t);
+  newPage();t.page=doc.getPageCount();
+  const accent=themeColor(t);
+  page.drawRectangle({x:LEFT,y:443,width:WIDTH,height:280,color:navy});
+  page.drawRectangle({x:LEFT,y:443,width:7,height:280,color:accent});
+  page.drawText("BLOCO DE ESTUDO  "+String(t.number).padStart(2,"0")+" / "+String(themes.length).padStart(2,"0"),{x:LEFT+28,y:678,font:bold,size:11,color:rgb(.81,.73,.96)});
+  let dy=633;
+  const titleRows=wrap(t.name,30,bold,WIDTH-56);
+  const titleSize=titleRows.length>4?22:30;
+  for(const row of wrap(t.name,titleSize,bold,WIDTH-56)){page.drawText(row,{x:LEFT+28,y:dy,font:bold,size:titleSize,color:white});dy-=titleSize+8;}
+  page.drawText(rangeLabel(t)+"  |  "+t.headings.length+" capítulos",{x:LEFT+28,y:470,font:bold,size:11,color:rgb(.85,.79,.95)});
+  y=404;
+  page.drawText("Neste bloco",{x:LEFT,y,font:bold,size:17,color:navy});y-=34;
+  for(const heading of t.headings.slice(0,5)){
+   const title=heading.replace(/^\d{2,}\s{2}/,"");
+   const rows=wrap(title,11.5,font,WIDTH-30);
+   const height=rows.length*16+13;
+   if(y-height<125)break;
+   page.drawRectangle({x:LEFT,y:y-1,width:6,height:6,color:accent});
+   rows.forEach((row,j)=>page.drawText(row,{x:LEFT+18,y:y-j*16,font,size:11.5,color:ink}));
+   y-=height;
+  }
+  if(t.headings.length>5){page.drawText("Mais "+(t.headings.length-5)+" capítulos neste bloco. Confira o sumário.",{x:LEFT,y:y-3,font,size:10,color:muted});y-=23;}
+  page.drawLine({start:{x:LEFT,y:104},end:{x:RIGHT,y:104},color:line,thickness:.8});
+  page.drawText("TEORIA  /  EXEMPLOS  /  REVISÃO",{x:LEFT,y:86,font:bold,size:9,color:accent});
+  newPage();
+ }
  if(request.responseFields){
   ensure(140);
   textBlock(request.title,22,{bold:true,leading:27,after:8});
@@ -166,6 +255,11 @@ export async function downloadStudyPdf(request:PdfDocumentRequest):Promise<void>
  }
  for(const section of request.sections){
   const kind=section.kind||"standard";
+  const theme=collection?markerThemes.get(section):undefined;
+  if(theme){drawThemeDivider(theme);continue;}
+  if(collection&&kind==="chapter"&&/^(Atividades de fixação|Gabarito comentado|Referências por assunto)/i.test(section.heading)){
+   currentLabel=section.heading;newPage();
+  }
   // The paginated contents already lists these exact chapters with page numbers.
   if(tocPages.length&&kind==="summary"&&/^(Índice geral|O que você vai estudar)$/.test(section.heading))continue;
   if(section.pageBreakBefore&&y<720)newPage();
@@ -188,10 +282,12 @@ export async function downloadStudyPdf(request:PdfDocumentRequest):Promise<void>
    if(bookletToc&&explicitNumber)chapterEntries.push({heading:section.heading,page:doc.getPageCount()});
    // Introductory sections, theme dividers and answer keys must not advance chapter numbering.
    if(!tocPages.length||explicitNumber){
-    const label=explicitNumber||String(++chapterNumber).padStart(2,"0");
-    page.drawRectangle({x:LEFT,y:y-6,width:42,height:21,color:purple});
-    page.drawText(label,{x:LEFT+11,y:y,font:bold,size:10,color:white});
-    y-=34;
+    const label=explicitNumber?"CAPÍTULO":String(++chapterNumber).padStart(2,"0");
+    const chipColor=collection&&chapterThemes.get(section)?themeColor(chapterThemes.get(section)!):purple;
+    const chipWidth=bold.widthOfTextAtSize(label,9)+20;
+    page.drawRectangle({x:LEFT,y:y-5,width:chipWidth,height:20,color:chipColor});
+    page.drawText(label,{x:LEFT+10,y:y+1,font:bold,size:9,color:white});
+    y-=32;
    }
    for(const row of headingLines){
     ensure(30);page.drawText(row,{x:LEFT,y,size:20,font:bold,color:navy});y-=27;
@@ -208,7 +304,8 @@ export async function downloadStudyPdf(request:PdfDocumentRequest):Promise<void>
   // Para conteúdo muito longo, a caixa é omitida e o texto flui entre páginas.
   const availableHeight=y-MIN;
   const wholeBlock=totalHeight<=availableHeight||totalHeight<570;
-  if(wholeBlock&&totalHeight<660)ensure(totalHeight+5);
+  if(collection&&!isPanel)ensure(Math.min(totalHeight,headingHeight+65));
+  else if(wholeBlock&&totalHeight<660)ensure(totalHeight+5);
   else ensure(45);
   const panelCanFit=isPanel&&totalHeight<650&&y-totalHeight>MIN;
   if(panelCanFit){
@@ -240,11 +337,23 @@ export async function downloadStudyPdf(request:PdfDocumentRequest):Promise<void>
  tocPages.forEach((p,i)=>{
   p.drawText(i===0?"Sumário":"Sumário - continuação",{x:LEFT,y:735,font:bold,size:25,color:navy});
   let ty=690;
-  for(const entryIndex of tocGroups[i]){
-   const entry=chapterEntries[entryIndex];
+  for(const row of tocGroups[i]){
+   if(row.kind==="theme"){
+    const t=row.theme,h=tocThemeHeight(t,row.continued),color=themeColor(t);
+    p.drawRectangle({x:LEFT,y:ty-h+12,width:WIDTH,height:h-6,color:subtle});
+    p.drawRectangle({x:LEFT,y:ty-h+12,width:4,height:h-6,color});
+    const title=themeLabel(t)+(row.continued?" (continuação)":"");
+    wrap(title,10,bold,WIDTH-90).forEach((v,j)=>p.drawText(v,{x:LEFT+12,y:ty-3-j*13,font:bold,size:10,color}));
+    if(!row.continued){
+     const pageLabel=String(t.page);
+     p.drawText(pageLabel,{x:RIGHT-9-bold.widthOfTextAtSize(pageLabel,10),y:ty-3,font:bold,size:10,color});
+    }
+    ty-=h;continue;
+   }
+   const entry=chapterEntries[row.index];
    if(!entry)throw new Error("Sumário incompatível com os capítulos.");
    const rows=wrap(entry.heading,11,bold,WIDTH-55);
-   rows.forEach((row,j)=>p.drawText(row,{x:LEFT,y:ty-j*13,font:bold,size:11,color:ink}));
+   rows.forEach((v,j)=>p.drawText(v,{x:LEFT+(collection?8:0),y:ty-j*13,font:bold,size:11,color:ink}));
    const number=String(entry.page);
    p.drawText(number,{x:RIGHT-bold.widthOfTextAtSize(number,11),y:ty,font:bold,size:11,color:purple});
    p.drawLine({start:{x:LEFT,y:ty-(rows.length-1)*13-6},end:{x:RIGHT,y:ty-(rows.length-1)*13-6},color:line,thickness:.5});
