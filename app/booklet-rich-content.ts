@@ -19007,284 +19007,344 @@ const biologyEditorial:Record<string,Record<string,DeepChapter>> = {
   "Evolução": {
     "Fixismo e transformismo": {
       "theory": [
-        "Fixismo sustentava a imutabilidade das espécies; teorias transformistas propuseram mudanças ao longo do tempo. A síntese evolutiva moderna integra seleção natural com genética populacional."
+        "Fixismo sustentava a imutabilidade das espécies; teorias transformistas propuseram mudanças ao longo do tempo. A síntese evolutiva moderna integra seleção natural com genética populacional.",
+        "O fixismo reúne concepções históricas de imutabilidade das espécies, enquanto o transformismo admite mudanças das linhagens ao longo do tempo. Lamarck propôs uma explicação que incluía uso e desuso de estruturas e transmissão de características adquiridas. Darwin e Wallace formularam a seleção natural, que depende de variação hereditária e diferenças de sucesso reprodutivo. A síntese evolutiva moderna integrou conhecimentos de genética e dinâmica populacional. É importante analisar cada proposta no contexto histórico de suas evidências, sem atribuir aos pesquisadores conceitos moleculares desenvolvidos posteriormente. Evolução não exige uma tendência universal de progresso ou aumento de complexidade. A ancestralidade comum e as mudanças hereditárias são investigadas mediante genética comparativa, fósseis, biogeografia e observações de populações."
       ],
       "worked": [
-        "Fósseis e comparação anatômica apoiam mudanças históricas de linhagens; dados moleculares permitem testar hipóteses de ancestralidade."
+        "Fósseis e comparação anatômica apoiam mudanças históricas de linhagens; dados moleculares permitem testar hipóteses de ancestralidade.",
+        "Compare uma explicação segundo a qual uma estrutura aumenta pelo uso durante a vida e essa alteração é transmitida, com outra baseada na existência de variantes hereditárias e reprodução diferencial. A primeira remete ao mecanismo historicamente associado a Lamarck; a segunda, à seleção natural. A diferença está no mecanismo proposto, não somente no reconhecimento de que as espécies mudam."
       ],
       "warnings": [
         "A ideia histórica de herança de caracteres adquiridos não equivale ao mecanismo genético moderno."
       ],
       "check": [
-        "Evolução envolve mudança hereditária nas populações ao longo de gerações."
+        "Evolução envolve mudança hereditária nas populações ao longo de gerações.",
+        "Explique por que uma modificação muscular adquirida por exercício não demonstra, isoladamente, evolução populacional. É necessário investigar a transmissão hereditária e a mudança entre gerações."
       ]
     },
     "Darwin e seleção natural": {
       "theory": [
-        "Seleção natural ocorre quando variantes hereditárias estão associadas a diferenças de sobrevivência ou reprodução em determinado ambiente. Isso pode alterar frequências de variantes ao longo das gerações."
+        "Seleção natural ocorre quando variantes hereditárias estão associadas a diferenças de sobrevivência ou reprodução em determinado ambiente. Isso pode alterar frequências de variantes ao longo das gerações.",
+        "A seleção natural ocorre quando características hereditárias influenciam a contribuição reprodutiva relativa dos indivíduos em determinado ambiente. A variação existente permite que condições físicas, competição, disponibilidade de recursos e outras interações produzam diferenças de sobrevivência e reprodução. Aptidão evolutiva é contextual e não equivale simplesmente à força física ou longevidade. A seleção atua sobre características expressas, enquanto mudanças hereditárias podem ser descritas por frequências alélicas. Nem toda variação é hereditária e nem toda mudança populacional é causada pela seleção, pois deriva e fluxo gênico também atuam. A seleção não cria necessariamente a variante de que um organismo precisa, nem prevê um objetivo futuro. Darwin e Wallace formularam ideias fundamentais que posteriormente foram integradas à genética. A avaliação de uma hipótese seletiva deve considerar alternativas e dados de reprodução."
       ],
       "worked": [
-        "Em população de insetos com resistência hereditária variável, indivíduos resistentes podem deixar mais descendentes sob exposição a determinado agente seletivo."
+        "Em população de insetos com resistência hereditária variável, indivíduos resistentes podem deixar mais descendentes sob exposição a determinado agente seletivo.",
+        "Em uma população fictícia, indivíduos portadores de uma variante hereditária deixam quatro descendentes reprodutivos em média, enquanto outros deixam dois. Mantidas as condições, a variante pode aumentar de frequência ao longo das gerações. Uma diferença apenas na sobrevivência, sem impacto na contribuição hereditária, não permite concluir o mesmo resultado."
       ],
       "warnings": [
         "A seleção não cria deliberadamente a característica necessária."
       ],
       "check": [
-        "Vantagem adaptativa depende do ambiente."
+        "Vantagem adaptativa depende do ambiente.",
+        "Identifique três requisitos da seleção: variação, hereditariedade e sucesso reprodutivo diferencial. A aptidão de uma variante pode mudar quando o ambiente ou as interações ecológicas se modificam."
       ]
     },
     "Variabilidade genética": {
       "theory": [
-        "Mutações introduzem novas variantes; recombinação e segregação reorganizam alelos; fluxo gênico pode introduzir variantes em populações. A variabilidade é matéria-prima de processos evolutivos."
+        "Mutações introduzem novas variantes; recombinação e segregação reorganizam alelos; fluxo gênico pode introduzir variantes em populações. A variabilidade é matéria-prima de processos evolutivos.",
+        "Variabilidade genética corresponde a diferenças hereditárias entre indivíduos e populações. Mutações podem originar novas variantes de sequência, enquanto recombinação e segregação meiótica reorganizam alelos existentes. Fluxo gênico pode introduzir variantes provenientes de outras populações. Nem toda diferença fenotípica reflete uma diferença genética, pois ambiente, desenvolvimento e interação entre genes e ambiente influenciam características. Frequências alélicas e heterozigosidade são medidas úteis da diversidade, mas não descrevem todas as suas dimensões. Populações pequenas podem perder variantes por deriva; seleção pode modificar suas frequências em função dos efeitos reprodutivos. Mutações não ocorrem obrigatoriamente em resposta à necessidade adaptativa do organismo. A consequência de uma variante depende de sua localização, função e contexto. Diversidade genética pode ampliar possibilidades de resposta evolutiva, sem garantir adaptação a qualquer alteração ambiental."
       ],
       "worked": [
-        "Dois heterozigotos Aa podem gerar descendentes AA, Aa e aa em proporções esperadas de 1:2:1 sob segregação mendeliana simples."
+        "Dois heterozigotos Aa podem gerar descendentes AA, Aa e aa em proporções esperadas de 1:2:1 sob segregação mendeliana simples.",
+        "Uma população diploide possui 50 indivíduos e 100 cópias de um locus autossômico. Se 30 cópias correspondem a A e 70 a a, suas frequências são 0,30 e 0,70. Essas frequências não determinam unicamente a distribuição dos genótipos, porque indivíduos podem possuir duas cópias iguais ou diferentes."
       ],
       "warnings": [
         "Nem toda mutação é benéfica ou altera o fenótipo."
       ],
       "check": [
-        "Recombinação pode gerar novas combinações de alelos existentes."
+        "Recombinação pode gerar novas combinações de alelos existentes.",
+        "Diferencie mutação, recombinação e fluxo gênico. A primeira pode gerar variantes; a segunda reorganiza alelos; o terceiro transfere contribuição hereditária entre populações."
       ]
     },
     "Adaptação evolutiva": {
       "theory": [
-        "Adaptação é característica hereditária moldada por seleção natural que favorece aptidão em determinado contexto. Aclimatação é ajuste fenotípico individual, frequentemente reversível."
+        "Adaptação é característica hereditária moldada por seleção natural que favorece aptidão em determinado contexto. Aclimatação é ajuste fenotípico individual, frequentemente reversível.",
+        "Adaptações evolutivas são características hereditárias moldadas por seleção natural em determinados contextos históricos e ambientais. Uma característica aparentemente útil não pode ser classificada automaticamente como adaptação sem investigar sua origem e relação com aptidão. Aclimatação descreve ajustes do indivíduo ao ambiente durante sua vida, enquanto evolução envolve alteração hereditária em populações. Restrições de desenvolvimento, história evolutiva e custos associados a diferentes funções limitam os resultados possíveis da seleção. Uma característica que favorece reprodução em um ambiente pode ser desfavorável em outro. Exaptação descreve situações em que uma característica originada em outro contexto passa a exercer uma função distinta. Seleção não produz perfeição universal. Estudos comparativos, medidas de desempenho e dados genéticos podem ajudar a testar hipóteses adaptativas. A aparência de uma estrutura, isoladamente, não demonstra a razão de sua origem."
       ],
       "worked": [
-        "Pelagem com coloração que reduz detecção por predadores pode ser favorecida em ambiente específico quando a característica é hereditária."
+        "Pelagem com coloração que reduz detecção por predadores pode ser favorecida em ambiente específico quando a característica é hereditária.",
+        "Imagine plantas com variação hereditária na espessura de cutícula. Em ambiente seco, certas variantes podem reduzir perda de água e melhorar contribuição reprodutiva. Em ambiente úmido, custos associados podem modificar essa vantagem. Para sustentar a hipótese adaptativa, seria necessário relacionar a variante herdável ao desempenho e à reprodução."
       ],
       "warnings": [
         "Não atribua finalidade consciente à evolução."
       ],
       "check": [
-        "Uma característica vantajosa em um ambiente pode ser desvantajosa em outro."
+        "Uma característica vantajosa em um ambiente pode ser desvantajosa em outro.",
+        "Diferencie adaptação de aclimatação. A mudança reversível de um indivíduo diante de temperatura diferente não implica, por si só, mudança nas frequências hereditárias da população."
       ]
     },
     "Deriva genética": {
       "theory": [
-        "Deriva é mudança estocástica das frequências alélicas por amostragem entre gerações. Seus efeitos tendem a ser mais fortes em populações pequenas."
+        "Deriva é mudança estocástica das frequências alélicas por amostragem entre gerações. Seus efeitos tendem a ser mais fortes em populações pequenas.",
+        "A deriva genética corresponde à alteração aleatória das frequências alélicas causada pela amostragem finita de gametas ou indivíduos entre gerações. Seu efeito tende a ser mais intenso quando o tamanho efetivo populacional é pequeno. Alelos podem desaparecer ou tornar-se fixados sem que sejam necessariamente prejudiciais ou vantajosos. Efeito fundador ocorre quando um grupo limitado estabelece uma população e representa apenas parte da diversidade original. Um gargalo pode reduzir diversidade após queda acentuada do tamanho populacional. O tamanho efetivo não coincide obrigatoriamente com a contagem de indivíduos, porque contribuições reprodutivas podem ser desiguais. Deriva e seleção podem atuar simultaneamente, e a direção de uma mudança aleatória específica não é previsível com certeza. Para avaliar hipóteses evolutivas, convém distinguir variação estocástica de diferenças sistemáticas associadas à aptidão."
       ],
       "worked": [
-        "Se poucos indivíduos fundam uma população, suas frequências alélicas podem diferir ao acaso da população de origem, caracterizando efeito fundador."
+        "Se poucos indivíduos fundam uma população, suas frequências alélicas podem diferir ao acaso da população de origem, caracterizando efeito fundador.",
+        "Uma população possui inicialmente frequência de A igual a 0,50. Quatro indivíduos fundadores carregam seis cópias A e duas a. A frequência inicial de A no grupo fundador é 6/8=0,75. A diferença pode resultar da amostragem aleatória, mesmo que os alelos não apresentem vantagens seletivas."
       ],
       "warnings": [
         "Deriva não exige diferença adaptativa entre alelos."
       ],
       "check": [
-        "Gargalos populacionais podem reduzir diversidade genética."
+        "Gargalos populacionais podem reduzir diversidade genética.",
+        "Explique por que deriva pode eliminar uma variante útil. A transmissão entre gerações inclui componentes aleatórios e a vantagem média de uma variante não garante sua preservação em toda população."
       ]
     },
     "Fluxo gênico": {
       "theory": [
-        "Fluxo gênico é transferência de alelos entre populações por movimento e reprodução de indivíduos ou gametas. Pode reduzir diferenciação genética e introduzir variantes."
+        "Fluxo gênico é transferência de alelos entre populações por movimento e reprodução de indivíduos ou gametas. Pode reduzir diferenciação genética e introduzir variantes.",
+        "Fluxo gênico é a transferência de variantes hereditárias entre populações por contribuição reprodutiva de indivíduos ou gametas. Em plantas, pólen e sementes podem transportar material genético de modos distintos. Deslocamento geográfico não constitui necessariamente fluxo gênico se não houver contribuição aos descendentes. A entrada de variantes pode modificar frequências e reduzir diferenciação entre populações, dependendo da proporção de contribuição e das frequências de origem. Fluxo gênico interage com seleção local, deriva e mutação; pode introduzir diversidade, mas também reduzir diferenças estabelecidas por condições ambientais distintas. Barreiras físicas, comportamentais ou temporais podem limitar intercâmbio reprodutivo. A interrupção de fluxo gênico não produz automaticamente novas espécies, embora possa favorecer divergência. Dados sobre movimentação, reprodução e composição genética são necessários para avaliar conectividade efetiva."
       ],
       "worked": [
-        "Em uma população de 100 indivíduos diploides com frequência alélica A=0,2, a chegada reprodutiva de 20 indivíduos todos AA altera a frequência inicial conjunta para (40+40)/240≈0,333."
+        "Em uma população de 100 indivíduos diploides com frequência alélica A=0,2, a chegada reprodutiva de 20 indivíduos todos AA altera a frequência inicial conjunta para (40+40)/240≈0,333.",
+        "Em um modelo de mistura, a população local fornece 80 cópias de um locus, sendo 20 A. Migrantes fornecem 20 cópias, sendo 15 A. A frequência após contribuição conjunta é (20+15)/100=0,35, comparada a 0,25 na contribuição local. A mudança resulta do aporte hereditário, não de transformação dos alelos existentes."
       ],
       "warnings": [
         "Migração sem contribuição genética à população receptora não garante fluxo gênico efetivo."
       ],
       "check": [
-        "Fluxo gênico pode contrariar divergência promovida por deriva ou seleção local."
+        "Fluxo gênico pode contrariar divergência promovida por deriva ou seleção local.",
+        "Um animal que visita outra população e não deixa descendentes promove deslocamento, mas não necessariamente fluxo gênico. Identifique a reprodução como condição relevante para transferência de variantes entre gerações."
       ]
     },
     "Especiação": {
       "theory": [
-        "Especiação envolve divergência de linhagens e estabelecimento de barreiras à troca genética, conforme o conceito de espécie adotado. Pode ocorrer com separação geográfica ou em outros contextos."
+        "Especiação envolve divergência de linhagens e estabelecimento de barreiras à troca genética, conforme o conceito de espécie adotado. Pode ocorrer com separação geográfica ou em outros contextos.",
+        "Especiação envolve o estabelecimento de linhagens evolutivas distintas e, em muitos organismos sexuais, redução do intercâmbio reprodutivo. Na especiação alopátrica, barreiras geográficas podem limitar fluxo gênico e permitir divergência por seleção, deriva e mutação. Processos sem separação geográfica completa também são possíveis, dependendo de fatores ecológicos, comportamentais ou cromossômicos. Barreiras pré-zigóticas reduzem encontro, cruzamento ou fecundação; barreiras pós-zigóticas afetam viabilidade ou fertilidade de descendentes híbridos. O conceito biológico de espécie é útil para organismos sexuais, mas apresenta limitações em fósseis, organismos assexuados e linhagens que hibridizam. Conceitos filogenéticos e ecológicos oferecem perspectivas complementares. A divergência pode ser gradual, e uma barreira geográfica isolada não demonstra que especiação já ocorreu. A classificação exige evidências apropriadas ao grupo analisado."
       ],
       "worked": [
-        "Populações isoladas por uma barreira geográfica podem acumular diferenças genéticas e desenvolver incompatibilidades reprodutivas."
+        "Populações isoladas por uma barreira geográfica podem acumular diferenças genéticas e desenvolver incompatibilidades reprodutivas.",
+        "Duas populações fictícias ficam isoladas e desenvolvem sinais reprodutivos diferentes. Ao restabelecer contato, indivíduos raramente se reconhecem como parceiros. Isso é compatível com isolamento pré-zigótico. Caso cruzem e os híbridos sejam pouco férteis, há uma barreira pós-zigótica. Ambos os processos podem reduzir intercâmbio hereditário."
       ],
       "warnings": [
         "Isolamento geográfico não garante automaticamente especiação."
       ],
       "check": [
-        "Barreiras pré-zigóticas podem impedir acasalamento ou fecundação."
+        "Barreiras pré-zigóticas podem impedir acasalamento ou fecundação.",
+        "Classifique isolamento por épocas diferentes de reprodução como pré-zigótico e redução da fertilidade de híbridos como pós-zigótica. Nenhuma dessas categorias depende necessariamente de uma barreira geográfica presente."
       ]
     },
     "Homologia e analogia": {
       "theory": [
-        "Homologia indica correspondência por ancestralidade comum; analogia funcional pode resultar de evolução convergente. A comparação deve especificar o caráter analisado."
+        "Homologia indica correspondência por ancestralidade comum; analogia funcional pode resultar de evolução convergente. A comparação deve especificar o caráter analisado.",
+        "Estruturas homólogas compartilham uma origem evolutiva, ainda que desempenhem funções distintas. A homologia é uma relação histórica inferida com dados anatômicos, embrionários, moleculares e filogenéticos. Estruturas análogas apresentam semelhança funcional ou morfológica que surgiu independentemente em relação à característica comparada. Evolução convergente pode produzir soluções semelhantes em linhagens expostas a demandas parecidas. A classificação depende do nível de comparação: asas de aves e morcegos são homólogas quanto à estrutura básica dos membros anteriores de tetrápodes, mas o voo ativo desenvolveu-se independentemente nessas linhagens. Semelhança visual não constitui prova suficiente de ancestralidade próxima. Estruturas vestigiais podem conservar relação de homologia mesmo quando sua função original foi reduzida ou modificada. Comparações devem explicitar qual componente está sendo analisado e quais evidências sustentam a inferência histórica."
       ],
       "worked": [
-        "Membros anteriores de morcegos e baleias compartilham plano ósseo homólogo; asas de insetos e aves são análogas quanto à função de voo."
+        "Membros anteriores de morcegos e baleias compartilham plano ósseo homólogo; asas de insetos e aves são análogas quanto à função de voo.",
+        "O braço humano, a nadadeira anterior de uma baleia e a asa de um morcego compartilham um padrão estrutural de membro anterior, apesar de funções diferentes. Já a asa de um inseto e a de uma ave realizam voo, mas não derivam do mesmo tipo de apêndice ancestral. A comparação distingue origem estrutural e função."
       ],
       "warnings": [
         "Semelhança funcional isolada não demonstra ancestralidade próxima."
       ],
       "check": [
-        "A análise filogenética prioriza homologias informativas."
+        "A análise filogenética prioriza homologias informativas.",
+        "Explique por que a capacidade de nadar de um peixe e um mamífero aquático não prova parentesco próximo. A semelhança pode decorrer de convergência sob condições ecológicas semelhantes."
       ]
     },
     "Evidências fósseis": {
       "theory": [
-        "Fósseis documentam organismos e vestígios do passado. Estratigrafia e métodos de datação auxiliam reconstrução temporal; preservação é seletiva e produz lacunas."
+        "Fósseis documentam organismos e vestígios do passado. Estratigrafia e métodos de datação auxiliam reconstrução temporal; preservação é seletiva e produz lacunas.",
+        "Fósseis são vestígios ou restos preservados de organismos e atividades do passado. Sua formação depende de condições específicas de preservação, soterramento e transformação, de modo que o registro é incompleto e apresenta vieses. Estruturas resistentes podem ter maior probabilidade de fossilização que tecidos delicados. A estratigrafia permite interpretar sucessões relativas de camadas, enquanto métodos radiométricos adequados podem estimar idades de materiais associados. Fósseis documentam diversidade extinta, mudanças morfológicas e distribuição histórica das linhagens. Formas transicionais apresentam combinações de características relevantes para reconstruir relações evolutivas, sem exigir que cada fóssil seja ancestral direto de uma espécie atual. Contexto geológico, morfologia comparada e outras evidências ajudam a interpretar o registro. Ausência de fósseis em uma camada não prova ausência absoluta de determinado organismo. A interpretação distingue observações preservadas de hipóteses sobre parentesco."
       ],
       "worked": [
-        "Sequências sedimentares podem registrar mudanças de formas ao longo do tempo, quando sua ordem e contexto geológico são corretamente estabelecidos."
+        "Sequências sedimentares podem registrar mudanças de formas ao longo do tempo, quando sua ordem e contexto geológico são corretamente estabelecidos.",
+        "Em camadas sedimentares não invertidas, uma camada inferior geralmente foi depositada antes de uma superior. Se uma característica aparece em fósseis de diferentes camadas, é possível investigar sua distribuição temporal. Porém, diferenças de preservação e amostragem precisam ser consideradas antes de concluir que uma linhagem surgiu ou desapareceu exatamente naquele intervalo."
       ],
       "warnings": [
         "Ausência de fóssil não prova ausência histórica de um organismo."
       ],
       "check": [
-        "Datação relativa e radiométrica são métodos complementares."
+        "Datação relativa e radiométrica são métodos complementares.",
+        "Diferencie idade relativa de idade numérica. A primeira organiza eventos em sequência; a segunda fornece estimativa temporal baseada em método apropriado e acompanhada de incertezas."
       ]
     },
     "Filogenia": {
       "theory": [
-        "Filogenia representa hipóteses de relações evolutivas entre linhagens. Nós internos indicam ancestrais comuns inferidos; caracteres derivados compartilhados e dados moleculares ajudam a reconstruí-las."
+        "Filogenia representa hipóteses de relações evolutivas entre linhagens. Nós internos indicam ancestrais comuns inferidos; caracteres derivados compartilhados e dados moleculares ajudam a reconstruí-las.",
+        "Filogenia investiga as relações evolutivas entre linhagens, representadas frequentemente por árvores ramificadas. Nós internos representam ancestrais comuns hipotéticos e ramos descrevem trajetórias de descendência. Grupos-irmãos compartilham ancestral comum mais recente entre os grupos considerados. A ordem visual das extremidades pode ser alterada por rotação em torno dos nós sem modificar as relações. Comprimentos de ramos só indicam tempo ou quantidade de mudança quando a representação especifica essa escala. Características morfológicas e sequências moleculares podem contribuir para inferir árvores, mediante modelos e critérios de análise. Homoplasias, como convergências, podem dificultar reconstruções. Árvores são hipóteses avaliáveis e podem ser revisadas com novos dados. Espécies atuais não devem ser interpretadas automaticamente como ancestrais umas das outras. Uma linhagem que se separou cedo não é necessariamente menos evoluída, pois todas as linhagens atuais possuem histórias desde seus ancestrais."
       ],
       "worked": [
-        "Em árvore ((A,B),C), A e B compartilham ancestral comum mais recente entre si do que com C."
+        "Em árvore ((A,B),C), A e B compartilham ancestral comum mais recente entre si do que com C.",
+        "Em uma árvore com ((A,B),C), A e B compartilham ancestral comum mais recente entre si do que com C. Trocar a posição gráfica de A e B não altera essa relação. Sem escala temporal, não é possível calcular a idade de divergência apenas pelo comprimento aparente dos ramos."
       ],
       "warnings": [
         "A posição visual esquerda-direita dos ramos não define grau de evolução."
       ],
       "check": [
-        "Rotacionar ramos em torno de um nó preserva a topologia."
+        "Rotacionar ramos em torno de um nó preserva a topologia.",
+        "Identifique um clado como ancestral comum e todos os seus descendentes. Evite interpretar a sequência de pontas da árvore como uma escala linear de progresso evolutivo."
       ]
     }
   },
   "Classificação dos Seres Vivos": {
     "Taxonomia": {
       "theory": [
-        "Taxonomia descreve, identifica, nomeia e classifica organismos. Sistemática investiga relações evolutivas e fornece base para classificações que reflitam ancestralidade."
+        "Taxonomia descreve, identifica, nomeia e classifica organismos. Sistemática investiga relações evolutivas e fornece base para classificações que reflitam ancestralidade.",
+        "Taxonomia é a área que descreve, identifica, nomeia e classifica organismos mediante critérios explícitos. A sistemática investiga relações e diversidade evolutiva e fornece informações para classificações que representem parentesco. Características morfológicas, dados moleculares, desenvolvimento, distribuição geográfica e outros dados podem orientar a delimitação de grupos. Chaves de identificação organizam alternativas observáveis, mas identificar um organismo por uma chave não equivale a reconstruir toda sua história evolutiva. Classificações são revisáveis quando evidências revelam relações diferentes ou espécies anteriormente não reconhecidas. Nomes científicos facilitam comunicação entre regiões e idiomas, enquanto nomes populares podem corresponder a várias espécies. O conceito de espécie utilizado deve ser adequado ao grupo, sobretudo em organismos assexuados ou com hibridação. A taxonomia não consiste apenas em memorizar categorias: envolve documentação de caracteres, comparação e avaliação de evidências."
       ],
       "worked": [
-        "Comparações morfológicas e sequências de DNA podem revelar que espécies antes reunidas por aparência pertencem a linhagens distintas."
+        "Comparações morfológicas e sequências de DNA podem revelar que espécies antes reunidas por aparência pertencem a linhagens distintas.",
+        "Duas plantas recebem o mesmo nome popular em regiões diferentes. A comparação de flores, frutos e dados genéticos mostra que pertencem a espécies distintas. Uma identificação taxonômica adequada permite registrar nomes científicos diferentes e evitar confusão em pesquisas ou inventários."
       ],
       "warnings": [
         "Classificação científica pode ser revisada com novas evidências."
       ],
       "check": [
-        "Taxonomia e filogenética possuem objetivos relacionados, mas não idênticos."
+        "Taxonomia e filogenética possuem objetivos relacionados, mas não idênticos.",
+        "Diferencie identificação e classificação: identificar é reconhecer a unidade taxonômica de um organismo; classificar é organizá-la em um sistema de grupos e relações. Os resultados dependem dos caracteres examinados."
       ]
     },
     "Nomenclatura binomial": {
       "theory": [
-        "Nomes científicos de espécies seguem códigos nomenclaturais e incluem nome genérico e epíteto específico. Na convenção usual, gênero começa com maiúscula e epíteto com minúscula, ambos em itálico."
+        "Nomes científicos de espécies seguem códigos nomenclaturais e incluem nome genérico e epíteto específico. Na convenção usual, gênero começa com maiúscula e epíteto com minúscula, ambos em itálico.",
+        "A nomenclatura binomial representa o nome de uma espécie por dois termos: o nome do gênero e o epíteto específico. O gênero inicia com letra maiúscula e o epíteto específico com minúscula; ambos são convencionalmente grafados em itálico em textos impressos. O epíteto isolado não constitui um nome completo de espécie, pois pode repetir-se em gêneros diferentes. Após a primeira apresentação, o gênero pode ser abreviado quando não houver ambiguidade. Regras de nomenclatura são organizadas por códigos apropriados a diferentes grupos, com critérios de publicação, tipificação e prioridade. Alterações taxonômicas podem modificar a combinação de um nome quando novas evidências indicam outra posição genérica. Nomenclatura e filogenia não são idênticas: uma organiza nomes, a outra investiga relações evolutivas. Nomes populares permanecem úteis em contextos locais, mas não oferecem necessariamente identificação inequívoca."
       ],
       "worked": [
-        "Homo sapiens: Homo é gênero e sapiens é epíteto específico; juntos formam o nome da espécie."
+        "Homo sapiens: Homo é gênero e sapiens é epíteto específico; juntos formam o nome da espécie.",
+        "Homo sapiens representa gênero Homo e epíteto sapiens. Depois da primeira menção, H. sapiens pode ser usado quando a referência é clara. Escrever apenas sapiens não identifica formalmente a espécie. Em um inventário, o nome científico completo reduz ambiguidades que poderiam surgir com denominações populares."
       ],
       "warnings": [
         "O epíteto sozinho não identifica universalmente uma espécie."
       ],
       "check": [
-        "Pan troglodytes segue a convenção binomial."
+        "Pan troglodytes segue a convenção binomial.",
+        "Corrija a grafia homo Sapiens para Homo sapiens, com os dois termos em itálico no texto formatado. Reconheça que o gênero pode incluir mais de uma espécie."
       ]
     },
     "Categorias taxonômicas": {
       "theory": [
-        "Categorias tradicionais incluem domínio, reino, filo, classe, ordem, família, gênero e espécie. Grupos hierárquicos podem conter categorias intermediárias."
+        "Categorias tradicionais incluem domínio, reino, filo, classe, ordem, família, gênero e espécie. Grupos hierárquicos podem conter categorias intermediárias.",
+        "Categorias taxonômicas organizam grupos em níveis hierárquicos, frequentemente apresentados como domínio, reino, filo, classe, ordem, família, gênero e espécie. Categorias intermediárias podem ser utilizadas conforme a classificação. Uma espécie integra um gênero, que se encontra em agrupamentos mais abrangentes, mas a posição taxonômica pode mudar com revisão de evidências. Táxon é um grupo reconhecido em determinada categoria, como um gênero específico, e não a categoria abstrata em si. Organismos que compartilham um gênero geralmente são considerados mais próximos entre si do que organismos de gêneros muito distantes, dentro de uma classificação coerente. Categorias de mesmo nível em diferentes linhagens não correspondem necessariamente a tempos de divergência equivalentes ou igual diversidade. A taxonomia moderna busca refletir relações evolutivas, mas os nomes e níveis são convenções de organização. É importante distinguir a hierarquia de um diagrama de ancestralidade."
       ],
       "worked": [
-        "Humanos pertencem a Animalia, Chordata, Mammalia, Primates, Hominidae, Homo e Homo sapiens."
+        "Humanos pertencem a Animalia, Chordata, Mammalia, Primates, Hominidae, Homo e Homo sapiens.",
+        "Considere duas espécies fictícias do mesmo gênero e uma terceira de outro gênero da mesma família. As três compartilham família, mas apenas as duas primeiras compartilham gênero. Essa informação indica a organização classificatória, não uma distância genética numérica, que exigiria dados adicionais."
       ],
       "warnings": [
         "Categorias de mesmo nível não implicam necessariamente mesma idade evolutiva ou diversidade."
       ],
       "check": [
-        "Gênero é categoria mais abrangente que espécie."
+        "Gênero é categoria mais abrangente que espécie.",
+        "Ordene família, gênero, espécie e ordem do grupo mais abrangente ao mais restrito: ordem, família, gênero, espécie. Um táxon é a unidade nomeada que ocupa uma dessas categorias."
       ]
     },
     "Três domínios": {
       "theory": [
-        "O modelo dos três domínios distingue Bacteria, Archaea e Eukarya a partir de características moleculares e celulares. Relações profundas entre esses grupos continuam sendo estudadas."
+        "O modelo dos três domínios distingue Bacteria, Archaea e Eukarya a partir de características moleculares e celulares. Relações profundas entre esses grupos continuam sendo estudadas.",
+        "O modelo dos três domínios distingue Bacteria, Archaea e Eukarya com base em diferenças evolutivas e moleculares, incluindo estudos de RNA ribossômico. Bactérias e arqueias possuem organização procariótica, mas apresentam distinções em componentes celulares, membranas e sistemas de processamento de informação. Eucariontes apresentam linhagens com organização nuclear e compartimentalização característica. O domínio Eukarya inclui animais, plantas, fungos e numerosos grupos tradicionalmente chamados protistas. A história evolutiva profunda é complexa, e hipóteses sobre a origem dos eucariontes continuam sendo investigadas, incluindo relações com arqueias e contribuições endossimbióticas bacterianas. O modelo de três domínios não significa que os três grupos sejam igualmente próximos entre si. Vírus não são incluídos como um quarto domínio celular nesse sistema. Classificações podem refletir diferentes modelos filogenéticos e devem ser interpretadas com suas evidências e limitações."
       ],
       "worked": [
-        "Bactérias e arqueias não possuem núcleo membranoso; eucariontes possuem núcleo e organelas características."
+        "Bactérias e arqueias não possuem núcleo membranoso; eucariontes possuem núcleo e organelas características.",
+        "Compare uma bactéria intestinal, uma arqueia metanogênica e uma levedura. As duas primeiras não apresentam núcleo delimitado, mas pertencem a domínios distintos; a levedura pertence a Eukarya. A organização procariótica, por si só, não basta para reunir bactérias e arqueias em uma única linhagem exclusiva."
       ],
       "warnings": [
         "Procarionte descreve organização celular, não um domínio único."
       ],
       "check": [
-        "Archaea é distinto de Bacteria."
+        "Archaea é distinto de Bacteria.",
+        "Identifique a diferença entre domínio e reino: domínio é uma categoria ampla que abrange diversas linhagens classificadas em categorias inferiores. Não confunda Archaea com uma classe de bactérias."
       ]
     },
     "Bactérias e arqueias": {
       "theory": [
-        "Bactérias e arqueias são organismos celulares sem núcleo membranoso, mas diferem em componentes de membrana, parede celular e maquinaria molecular. Arqueias incluem formas de ambientes comuns e extremos."
+        "Bactérias e arqueias são organismos celulares sem núcleo membranoso, mas diferem em componentes de membrana, parede celular e maquinaria molecular. Arqueias incluem formas de ambientes comuns e extremos.",
+        "Bactérias e arqueias apresentam organização celular procariótica, mas possuem diferenças evolutivas e bioquímicas importantes. Bactérias frequentemente apresentam peptidoglicano na parede celular, embora existam exceções. Arqueias não possuem peptidoglicano bacteriano típico e apresentam lipídios de membrana com características químicas distintas. Sistemas de processamento da informação genética em arqueias compartilham algumas semelhanças com os eucariontes. Ambas as linhagens apresentam enorme diversidade metabólica e ecológica, incluindo organismos de ambientes moderados e extremos. A ideia de que toda arqueia vive em condições extremas é incorreta. Muitos microrganismos participam de ciclos biogeoquímicos, relações simbióticas e transformação de matéria orgânica. A morfologia microscópica isolada não permite distinguir confiavelmente os domínios. Dados moleculares e propriedades bioquímicas fornecem evidências mais específicas. A ausência de núcleo não equivale a ausência de DNA, ribossomos ou mecanismos regulatórios."
       ],
       "worked": [
-        "Muitas bactérias possuem peptidoglicano na parede; arqueias não apresentam peptidoglicano bacteriano típico."
+        "Muitas bactérias possuem peptidoglicano na parede; arqueias não apresentam peptidoglicano bacteriano típico.",
+        "Uma célula procariótica isolada de sedimento apresenta atividade metanogênica e características moleculares associadas a arqueias. Outra apresenta parede com peptidoglicano e marcadores bacterianos. A classificação exige avaliar essas evidências; o tamanho reduzido e a forma celular não resolvem sozinhos a identidade taxonômica."
       ],
       "warnings": [
         "Nem toda arqueia é extremófila e nem toda bactéria é patogênica."
       ],
       "check": [
-        "Ambos os grupos possuem ribossomos e material genético."
+        "Ambos os grupos possuem ribossomos e material genético.",
+        "Explique por que arqueias não devem ser chamadas simplesmente de bactérias extremófilas. Constituem uma linhagem distinta, com características moleculares próprias, e muitas habitam condições não extremas."
       ]
     },
     "Protistas": {
       "theory": [
-        "Protistas é designação tradicional para diversos eucariontes que não se enquadram nos grupos animais, plantas e fungos em classificações escolares. Não representa necessariamente um clado único."
+        "Protistas é designação tradicional para diversos eucariontes que não se enquadram nos grupos animais, plantas e fungos em classificações escolares. Não representa necessariamente um clado único.",
+        "Protistas é uma denominação tradicional para diversos eucariontes que não se enquadram nas categorias usuais de animais, plantas e fungos. Não corresponde a um único clado natural em classificações filogenéticas modernas. Inclui linhagens unicelulares e algumas multicelulares, com modos de nutrição e organização variados. Alguns organismos realizam fotossíntese, outros ingerem ou absorvem matéria orgânica e outros combinam estratégias. Estruturas como cílios, flagelos e pseudópodes podem participar de locomoção ou alimentação em grupos específicos. A reprodução pode incluir etapas assexuadas e sexuais, dependendo da linhagem. Muitos protistas integram comunidades aquáticas, atuam como produtores, consumidores ou simbiontes e participam de ciclos de nutrientes. Alguns são associados a doenças, mas isso não caracteriza toda a diversidade. Identificação deve considerar estrutura, metabolismo e relações evolutivas, evitando tratar a categoria histórica como uma família homogênea."
       ],
       "worked": [
-        "Amebas heterotróficas e diversas algas fotossintéticas exemplificam a diversidade de formas reunidas nesse termo."
+        "Amebas heterotróficas e diversas algas fotossintéticas exemplificam a diversidade de formas reunidas nesse termo.",
+        "Uma ameba captura partículas por mecanismos de fagocitose, enquanto uma microalga fotossintética pode incorporar carbono inorgânico utilizando energia luminosa. Ambas podem ser chamadas protistas em classificação escolar tradicional, mas apresentam estratégias nutricionais distintas e não formam necessariamente um grupo evolutivo exclusivo."
       ],
       "warnings": [
         "Nem todos os protistas são unicelulares ou fotossintéticos."
       ],
       "check": [
-        "Protistas possuem organização celular eucariótica."
+        "Protistas possuem organização celular eucariótica.",
+        "Diferencie eucarionte unicelular de procarionte. Uma única célula eucariótica pode possuir núcleo e compartimentos membranosos; unicelularidade não define um domínio específico."
       ]
     },
     "Fungos": {
       "theory": [
-        "Fungos são eucariontes heterotróficos por absorção, frequentemente com paredes celulares contendo quitina. Leveduras são unicelulares; muitos fungos formam hifas e micélios."
+        "Fungos são eucariontes heterotróficos por absorção, frequentemente com paredes celulares contendo quitina. Leveduras são unicelulares; muitos fungos formam hifas e micélios.",
+        "Fungos são eucariontes heterotróficos que obtêm nutrientes principalmente por absorção após processamento de matéria orgânica. Muitos possuem parede celular com quitina e glucanos, composição distinta da parede vegetal típica. Fungos filamentosos apresentam hifas que podem organizar-se em micélio, enquanto leveduras possuem organização predominantemente unicelular. Esporos podem participar de dispersão e reprodução, mas suas origens e funções variam conforme o ciclo de vida. Fungos atuam como decompositores, simbiontes e, em alguns casos, parasitas. Micorrizas representam associações entre fungos e raízes vegetais que podem envolver intercâmbio de nutrientes. Líquens são associações complexas envolvendo fungos e parceiros fotossintetizantes. Fungos não são plantas sem clorofila: constituem linhagens evolutivas distintas com estratégias próprias de nutrição. Aplicações incluem fermentação e transformação de alimentos, mas a segurança e utilidade dependem da espécie e do contexto."
       ],
       "worked": [
-        "Fungo decompositor secreta enzimas no substrato e absorve moléculas resultantes, participando da ciclagem de nutrientes."
+        "Fungo decompositor secreta enzimas no substrato e absorve moléculas resultantes, participando da ciclagem de nutrientes.",
+        "Uma levedura pode metabolizar açúcares e produzir dióxido de carbono em fermentação, contribuindo para expansão de massa de pão. Um fungo filamentoso decompositor libera enzimas e absorve produtos da degradação. Ambos realizam nutrição heterotrófica, embora tenham formas de crescimento diferentes."
       ],
       "warnings": [
         "Fungos não são plantas sem clorofila."
       ],
       "check": [
-        "Hifas são estruturas filamentosas que podem formar micélio."
+        "Hifas são estruturas filamentosas que podem formar micélio.",
+        "Identifique a absorção de nutrientes como característica importante dos fungos. Diferencie hifa, filamento individual, de micélio, conjunto de hifas que constitui parte da organização do fungo."
       ]
     },
     "Plantas": {
       "theory": [
-        "Plantas terrestres constituem linhagem eucariótica com características como alternância de gerações e, geralmente, fotossíntese com cloroplastos. Grupos diferem em vascularização, sementes e flores."
+        "Plantas terrestres constituem linhagem eucariótica com características como alternância de gerações e, geralmente, fotossíntese com cloroplastos. Grupos diferem em vascularização, sementes e flores.",
+        "Plantas terrestres constituem linhagens eucarióticas multicelulares associadas evolutivamente a algas verdes. Células vegetais típicas apresentam parede rica em celulose, plastídios e vacúolos com funções variadas. A fotossíntese predomina em muitos tecidos, mas plantas também respiram e existem espécies com dependência heterotrófica parcial ou ampla. O ciclo de vida inclui alternância entre gerações haploides e diploides, com proporções e funções distintas entre grupos. Briófitas não possuem tecidos vasculares lignificados típicos das plantas vasculares; samambaias apresentam tecidos condutores, mas não sementes. Gimnospermas produzem sementes sem frutos no sentido botânico das angiospermas, enquanto angiospermas apresentam flores e frutos. Características como sementes, pólen e tecidos vasculares surgiram em diferentes etapas evolutivas. A classificação não constitui uma escala de superioridade, pois grupos atuais possuem adaptações aos seus ambientes e histórias próprias."
       ],
       "worked": [
-        "Briófitas não possuem sistema vascular lignificado típico das traqueófitas; angiospermas produzem flores e sementes associadas a frutos."
+        "Briófitas não possuem sistema vascular lignificado típico das traqueófitas; angiospermas produzem flores e sementes associadas a frutos.",
+        "Compare um musgo, uma samambaia, um pinheiro e uma angiosperma. O musgo apresenta gametófito conspícuo; samambaias possuem vasos condutores e reprodução por esporos; pinheiros produzem sementes; angiospermas apresentam flores e frutos. A comparação destaca diferenças de ciclo e estruturas, sem pressupor que uma espécie atual seja ancestral direto da outra."
       ],
       "warnings": [
         "Nem toda planta depende exclusivamente de fotossíntese para nutrição."
       ],
       "check": [
-        "Xilema e floema são tecidos vasculares das traqueófitas."
+        "Xilema e floema são tecidos vasculares das traqueófitas.",
+        "Diferencie semente de esporo. A semente contém estrutura embrionária e componentes associados; o esporo pode iniciar uma fase do ciclo sem corresponder a um embrião multicelular protegido por tegumentos."
       ]
     },
     "Animais": {
       "theory": [
-        "Animais são eucariontes multicelulares heterotróficos pertencentes a Metazoa, com desenvolvimento e organização celular característicos. Muitos apresentam tecidos especializados e mobilidade em alguma fase."
+        "Animais são eucariontes multicelulares heterotróficos pertencentes a Metazoa, com desenvolvimento e organização celular característicos. Muitos apresentam tecidos especializados e mobilidade em alguma fase.",
+        "Animais são eucariontes multicelulares heterotróficos que apresentam organização e desenvolvimento característicos. Células animais não possuem parede celular rígida típica das plantas ou fungos. A maioria dos grupos apresenta tecidos especializados e coordenação de funções, embora esponjas possuam organização distinta da maioria dos animais com tecidos verdadeiros. A nutrição frequentemente envolve ingestão e digestão, com variações entre linhagens. Simetria corporal, camadas germinativas, desenvolvimento embrionário e organização de sistemas são caracteres utilizados na comparação zoológica. A capacidade de movimento varia entre fases de vida: animais sésseis podem apresentar larvas móveis ou mecanismos de transporte de gametas. Vertebrados constituem apenas parte da diversidade animal, e muitos filos não possuem coluna vertebral. O parentesco deve ser avaliado por caracteres e evidências filogenéticas, não por aparência ou complexidade percebida. A multicelularidade, isoladamente, não identifica um organismo como animal."
       ],
       "worked": [
-        "Esponjas possuem organização multicelular sem tecidos verdadeiros típicos de outros animais; cnidários apresentam tecidos organizados e cnidócitos."
+        "Esponjas possuem organização multicelular sem tecidos verdadeiros típicos de outros animais; cnidários apresentam tecidos organizados e cnidócitos.",
+        "Uma esponja adulta fixada ao substrato filtra partículas transportadas pela água. Um inseto pode deslocar-se e ingerir alimento por estruturas especializadas. Ambos pertencem a Animalia, apesar de diferenças de mobilidade e organização. O critério classificatório envolve características celulares e história evolutiva, não apenas capacidade de caminhar."
       ],
       "warnings": [
         "Nem todo animal possui sistema nervoso, órgãos ou locomoção na fase adulta."
       ],
       "check": [
-        "Poríferos pertencem ao reino Animalia."
+        "Poríferos pertencem ao reino Animalia.",
+        "Explique por que uma planta multicelular e um animal multicelular pertencem a linhagens distintas. A multicelularidade é compartilhada, mas organização celular, nutrição e desenvolvimento apresentam diferenças importantes."
       ]
     },
     "Cladística": {
       "theory": [
-        "Cladística agrupa organismos em clados com ancestral comum e todos os seus descendentes, usando caracteres derivados compartilhados para inferir relações."
+        "Cladística agrupa organismos em clados com ancestral comum e todos os seus descendentes, usando caracteres derivados compartilhados para inferir relações.",
+        "Cladística é uma abordagem de reconstrução de relações evolutivas que utiliza caracteres compartilhados derivados, chamados sinapomorfias, para inferir agrupamentos. Um grupo monofilético inclui um ancestral comum e todos os seus descendentes. Grupos parafiléticos excluem parte dos descendentes, enquanto grupos polifiléticos reúnem linhagens sem incluir adequadamente o ancestral comum relevante. Um caráter ancestral compartilhado pode ser pouco informativo para distinguir grupos internos. A escolha de grupo externo pode ajudar a inferir a polaridade dos caracteres em determinado estudo. Convergências, reversões e perdas podem gerar homoplasias, dificultando reconstruções. Dados moleculares e morfológicos são analisados mediante critérios e modelos explícitos, e árvores podem apresentar incerteza. Cladogramas mostram padrões de ramificação e não uma escala de progresso. A classificação de uma característica como derivada depende da comparação e do contexto filogenético."
       ],
       "worked": [
-        "Se A e B compartilham uma novidade evolutiva exclusiva em relação a C, essa sinapomorfia pode sustentar um clado A+B, dependendo de evidências adicionais."
+        "Se A e B compartilham uma novidade evolutiva exclusiva em relação a C, essa sinapomorfia pode sustentar um clado A+B, dependendo de evidências adicionais.",
+        "Considere três táxons A, B e C e um caráter derivado compartilhado apenas por A e B. Se outras evidências forem coerentes, esse caráter pode apoiar a hipótese de que A e B formem um clado. Caso a semelhança tenha surgido independentemente, será uma homoplasia, e não evidência direta de ancestralidade exclusiva."
       ],
       "warnings": [
         "Similaridade por convergência pode gerar homoplasia e confundir inferências."
       ],
       "check": [
-        "Grupo monofilético inclui ancestral e todos os descendentes."
+        "Grupo monofilético inclui ancestral e todos os descendentes.",
+        "Identifique um grupo que contém ancestral comum mas exclui uma de suas linhagens descendentes como parafilético. Uma rotação gráfica de ramos em torno de um nó não altera a composição dos clados."
       ]
     }
   },
