@@ -1138,7 +1138,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
   "Sistema Imunológico": {
     "Barreiras físicas": {
       "theory": [
-        "Pele, epitélios mucosos e mecanismos como junções celulares, muco, cílios e fluxos de secreção constituem barreiras iniciais contra invasão. Fatores químicos e microbiota também contribuem para proteção."
+        "Pele, epitélios mucosos e mecanismos como junções celulares, muco, cílios e fluxos de secreção constituem barreiras iniciais contra invasão. Fatores químicos e microbiota também contribuem para proteção.",
+        "A epiderme queratinizada estabelece uma interface relativamente resistente entre tecidos internos e ambiente. Nas mucosas respiratória e digestória, epitélios especializados precisam permitir trocas ou transporte de substâncias sem perder sua capacidade de proteção. Junções intercelulares regulam a passagem entre células, enquanto secreções, renovação epitelial e movimentos mecânicos limitam a permanência de partículas e microrganismos. A microbiota residente também participa da competição por nutrientes e locais de colonização. Esses mecanismos integram a imunidade inata e operam antes da ativação de respostas adaptativas específicas.",
+        "Em uma atividade, compare a superfície cutânea com o epitélio respiratório ciliado. Na primeira, a camada córnea e os lipídios intercelulares contribuem para a barreira; no segundo, a organização do muco e do transporte mucociliar favorece remoção de material inalado. A integridade das junções epiteliais é importante em ambos os casos, mas as propriedades mecânicas e secretoras diferem. As barreiras não tornam os tecidos absolutamente impermeáveis e sua função depende da manutenção de condições locais. Diferencie uma barreira estrutural de uma resposta celular desencadeada após reconhecimento de material estranho. A proteção resulta da cooperação de mecanismos físicos, químicos e biológicos."
       ],
       "worked": [
         "Na via aérea, muco captura partículas e o movimento ciliar auxilia seu transporte em direção à faringe, reduzindo retenção em regiões profundas."
@@ -1152,7 +1154,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Neutrófilos": {
       "theory": [
-        "Neutrófilos são granulócitos derivados da linhagem mieloide, com núcleo geralmente multilobulado. Recrutados por sinais inflamatórios, podem fagocitar partículas e microrganismos e utilizar mecanismos microbicidas."
+        "Neutrófilos são granulócitos derivados da linhagem mieloide, com núcleo geralmente multilobulado. Recrutados por sinais inflamatórios, podem fagocitar partículas e microrganismos e utilizar mecanismos microbicidas.",
+        "Os neutrófilos amadurecem na medula óssea e circulam no sangue antes de serem recrutados a tecidos por sinais locais. Seu citoplasma contém grânulos com proteínas e enzimas associadas a mecanismos de defesa. Durante uma resposta inflamatória, alterações do endotélio favorecem etapas de rolamento, adesão e migração através da parede vascular. Quimiocinas e outros mediadores orientam o deslocamento em direção a regiões de inflamação. A capacidade de reconhecimento e ingestão de partículas pode ser favorecida pela presença de opsoninas em suas superfícies.",
+        "Após fagocitose, compartimentos intracelulares e mecanismos oxidativos contribuem para processamento do material ingerido. A ativação intensa também pode afetar tecidos vizinhos, demonstrando a necessidade de regulação e resolução da inflamação. Em uma atividade, organize uma sequência entre circulação sanguínea, adesão endotelial, migração tecidual e fagocitose. Identifique a diferença entre o sinal que direciona a célula e o mecanismo que atua sobre material fagocitado. Neutrófilos não produzem anticorpos específicos como os plasmócitos, embora possam responder a alvos recobertos por anticorpos. Sua abundância e participação variam conforme o contexto fisiológico; a contagem sanguínea isolada não permite determinar a causa de uma alteração."
       ],
       "worked": [
         "Durante inflamação aguda, neutrófilos circulantes podem aderir ao endotélio, atravessá-lo e migrar segundo gradientes de sinais quimiotáticos."
@@ -1166,7 +1170,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Macrófagos": {
       "theory": [
-        "Macrófagos são células fagocíticas teciduais com origens diversas, incluindo precursores embrionários e monócitos em diferentes contextos. Participam de remoção de resíduos, defesa, sinalização e reparo."
+        "Macrófagos são células fagocíticas teciduais com origens diversas, incluindo precursores embrionários e monócitos em diferentes contextos. Participam de remoção de resíduos, defesa, sinalização e reparo.",
+        "Macrófagos distribuem-se por numerosos tecidos e podem apresentar especializações locais. Células de Kupffer no fígado, macrófagos alveolares e micróglia no sistema nervoso central exemplificam populações adaptadas a ambientes distintos. Algumas populações estabelecem-se durante o desenvolvimento embrionário e mantêm renovação local; em outros contextos, monócitos circulantes originam macrófagos após migração tecidual. Receptores de reconhecimento e moléculas sinalizadoras permitem detectar alterações no meio, remover resíduos e modular a atividade de outras células.",
+        "A fagocitose envolve envolvimento do material por membrana, formação de compartimentos intracelulares e processamento posterior. Macrófagos também apresentam antígenos e secretam mediadores que podem favorecer inflamação ou reparo, dependendo dos estímulos recebidos. Em uma atividade, compare a remoção de uma hemácia envelhecida na polpa vermelha esplênica com a resposta de um macrófago a um microrganismo em tecido periférico. A atividade fagocítica está presente em ambos os casos, mas os sinais e consequências diferem. Evite classificar todos os macrófagos em apenas dois estados rígidos, pois seus perfis funcionais são diversos e dinâmicos. A manutenção da homeostase tecidual constitui função tão importante quanto a participação na defesa."
       ],
       "worked": [
         "Após lesão, macrófagos podem remover células mortas, produzir mediadores e posteriormente contribuir para resolução inflamatória e remodelação tecidual."
@@ -1180,7 +1186,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Células dendríticas": {
       "theory": [
-        "Células dendríticas constituem populações especializadas na captura, processamento e apresentação de antígenos, importantes na iniciação de respostas de linfócitos T. Possuem subtipos com funções distintas."
+        "Células dendríticas constituem populações especializadas na captura, processamento e apresentação de antígenos, importantes na iniciação de respostas de linfócitos T. Possuem subtipos com funções distintas.",
+        "As células dendríticas apresentam subtipos distribuídos por órgãos linfoides e tecidos periféricos. As dendríticas convencionais possuem especializações relacionadas à apresentação de antígenos, enquanto outras populações, como as plasmocitoides, participam de respostas específicas de sinalização imune. A captura de material extracelular e seu processamento permitem gerar fragmentos antigênicos associados a moléculas de apresentação. Dependendo do subtipo e do estímulo, células dendríticas aumentam a expressão de moléculas coestimuladoras e modificam sua capacidade de migração.",
+        "Nos linfonodos, a organização do paracórtex aproxima células apresentadoras de linfócitos T que circulam pela região. A apresentação de peptídeos em MHC classe II favorece interações com células CD4, e determinadas dendríticas também realizam apresentação cruzada em MHC classe I. Em uma atividade, represente a passagem de uma célula dendrítica de um epitélio para um vaso linfático aferente e posteriormente para o linfonodo. Diferencie captura do antígeno, apresentação e sinais necessários à ativação de linfócitos. A simples presença de um antígeno não garante resposta efetora, pois o contexto de sinalização também influencia tolerância e ativação. A célula dendrítica conecta reconhecimento inato à organização de respostas adaptativas."
       ],
       "worked": [
         "Uma célula dendrítica ativada em tecido periférico pode migrar por vasos linfáticos até linfonodo e apresentar peptídeos em moléculas de MHC, acompanhados de sinais coestimuladores."
@@ -1194,7 +1202,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Linfócitos B": {
       "theory": [
-        "Linfócitos B reconhecem antígenos por receptores de membrana e podem apresentar antígenos a células T. Sob sinais apropriados, diferenciam-se em plasmócitos produtores de anticorpos e células de memória."
+        "Linfócitos B reconhecem antígenos por receptores de membrana e podem apresentar antígenos a células T. Sob sinais apropriados, diferenciam-se em plasmócitos produtores de anticorpos e células de memória.",
+        "Os linfócitos B desenvolvem-se principalmente na medula óssea, passando por etapas de formação de receptores antigênicos e mecanismos de tolerância. Células maduras circulam por sangue e órgãos linfoides secundários, onde podem encontrar antígenos. O receptor de célula B reconhece estruturas antigênicas em sua forma acessível, sem exigir necessariamente apresentação prévia em MHC por outra célula. Após reconhecimento e recebimento de sinais complementares, populações específicas podem proliferar e diferenciar-se.",
+        "Em respostas dependentes de auxílio de células T, folículos linfoides podem organizar centros germinativos, nos quais ocorrem seleção de clones e mudanças na afinidade dos anticorpos. A troca de classe modifica a região constante e propriedades efetoras da imunoglobulina, sem substituir necessariamente sua especificidade original. Em uma atividade, compare um linfócito B de memória com um plasmócito: o primeiro pode participar de respostas posteriores, enquanto o segundo é especializado em secreção de anticorpos. Identifique ainda que a ativação de células B pode seguir mecanismos diferentes conforme o tipo de antígeno. A imunidade humoral envolve reconhecimento, expansão clonal e diferenciação, e não apenas a presença de anticorpos circulantes."
       ],
       "worked": [
         "Em centros germinativos, respostas B dependentes de T podem envolver hipermutação somática, seleção por afinidade e troca de classe de imunoglobulina."
@@ -1208,7 +1218,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Linfócitos T auxiliares": {
       "theory": [
-        "Linfócitos T auxiliares geralmente expressam CD4 e reconhecem peptídeos apresentados em MHC classe II. Seus mediadores e interações celulares coordenam respostas de outras células imunes."
+        "Linfócitos T auxiliares geralmente expressam CD4 e reconhecem peptídeos apresentados em MHC classe II. Seus mediadores e interações celulares coordenam respostas de outras células imunes.",
+        "Os linfócitos T CD4 desenvolvem-se no timo e reconhecem peptídeos associados a moléculas de MHC classe II por meio de seus receptores. A ativação de células inicialmente virgens depende de sinais antigênicos, coestimulação e contexto de mediadores. Diferentes programas de diferenciação produzem populações com funções relacionadas à defesa contra agentes variados, auxílio a macrófagos, regulação de respostas e interação com linfócitos B. A atividade dessas células depende de comunicação por citocinas e contatos específicos com outras populações.",
+        "Em uma resposta folicular, células T auxiliares especializadas participam de interações que favorecem maturação da resposta humoral. Em outros tecidos, sinais de células CD4 podem modificar recrutamento ou atividade de células da imunidade inata. Em uma atividade, compare o reconhecimento de um peptídeo apresentado por uma célula dendrítica com a ligação direta de um anticorpo a um antígeno. O primeiro envolve receptor de célula T e MHC; o segundo não exige essa mesma estrutura de apresentação. Nem todos os linfócitos CD4 exercem a mesma função, e populações reguladoras contribuem para limitar respostas excessivas e manter tolerância. O auxílio imunológico é uma rede de comunicação, não uma ordem isolada enviada a todas as células de defesa."
       ],
       "worked": [
         "Células T auxiliares foliculares fornecem sinais importantes para seleção e diferenciação de linfócitos B em centros germinativos."
@@ -1222,7 +1234,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Linfócitos T citotóxicos": {
       "theory": [
-        "Linfócitos T citotóxicos geralmente expressam CD8 e reconhecem peptídeos em MHC classe I. Células efetoras podem induzir morte programada de células-alvo por mecanismos como perforina e granzimas."
+        "Linfócitos T citotóxicos geralmente expressam CD8 e reconhecem peptídeos em MHC classe I. Células efetoras podem induzir morte programada de células-alvo por mecanismos como perforina e granzimas.",
+        "As células T CD8 reconhecem complexos de peptídeos e MHC classe I, presentes na maioria das células nucleadas. O desenvolvimento tímico contribui para selecionar receptores capazes de funcionar nesse contexto e limitar autorreatividade. A ativação inicial de células virgens ocorre em condições que envolvem apresentação antigênica e sinais complementares, frequentemente fornecidos por células dendríticas. Após expansão e diferenciação, células efetoras podem reconhecer alvos que exibem o complexo antigênico apropriado.",
+        "A eliminação de células-alvo envolve mecanismos regulados de indução de morte celular, com comunicação organizada na interface entre linfócito e alvo. Em uma atividade, compare a função de um T citotóxico com a de um neutrófilo fagocítico: o primeiro reconhece peptídeos apresentados e promove eliminação de células específicas, enquanto o segundo pode internalizar material e utilizar mecanismos inatos de defesa. Diferencie também células T CD8 de células NK, que possuem formas distintas de reconhecimento. Após o controle da resposta, parte das células efetoras desaparece e outras podem persistir como memória. A citotoxicidade fisiológica precisa ser regulada para limitar dano a tecidos, e não constitui um mecanismo de destruição indiscriminada de todas as células próximas."
       ],
       "worked": [
         "Uma célula infectada que apresenta peptídeo reconhecido por um T citotóxico efetor pode ser eliminada por sinais que ativam vias de morte celular."
@@ -1236,7 +1250,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Anticorpos": {
       "theory": [
-        "Anticorpos são imunoglobulinas produzidas por células da linhagem B, com regiões de reconhecimento antigênico e regiões constantes associadas a funções efetoras. Classes incluem IgM, IgG, IgA, IgE e IgD."
+        "Anticorpos são imunoglobulinas produzidas por células da linhagem B, com regiões de reconhecimento antigênico e regiões constantes associadas a funções efetoras. Classes incluem IgM, IgG, IgA, IgE e IgD.",
+        "Uma imunoglobulina típica contém duas cadeias pesadas e duas leves, organizadas em regiões variáveis e constantes. As regiões variáveis contribuem para o reconhecimento de estruturas antigênicas, enquanto regiões constantes determinam propriedades relacionadas à classe e interação com receptores ou outros componentes imunes. IgM participa frequentemente de respostas iniciais; IgG possui funções importantes na circulação e nos tecidos; IgA contribui para defesa mucosa; IgE participa de respostas específicas, incluindo mecanismos alérgicos; IgD é encontrada principalmente como componente de receptores de células B maduras.",
+        "A ligação a um antígeno não implica obrigatoriamente sua destruição direta. Anticorpos podem impedir interações entre um alvo e células do hospedeiro, favorecer reconhecimento por fagócitos ou ativar mecanismos complementares. Em uma atividade, compare a neutralização de uma molécula pela ligação de um anticorpo com sua opsonização para reconhecimento por células fagocíticas. Identifique quais partes da imunoglobulina participam de cada interação. A especificidade depende das características do sítio de ligação e pode envolver reatividade cruzada. O tipo de anticorpo e o ambiente em que atua influenciam suas funções. Não confunda anticorpo, que é uma molécula efetora, com o linfócito B ou plasmócito que participa de sua produção."
       ],
       "worked": [
         "IgA secretória contribui para defesa de superfícies mucosas; anticorpos podem neutralizar alvos, favorecer fagocitose ou ativar complemento, conforme classe e contexto."
@@ -1250,7 +1266,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Sistema complemento": {
       "theory": [
-        "Complemento é uma rede de proteínas plasmáticas e associadas a superfícies, ativada pelas vias clássica, alternativa e das lectinas. Produtos de ativação participam de opsonização, inflamação e formação do complexo de ataque à membrana."
+        "Complemento é uma rede de proteínas plasmáticas e associadas a superfícies, ativada pelas vias clássica, alternativa e das lectinas. Produtos de ativação participam de opsonização, inflamação e formação do complexo de ataque à membrana.",
+        "As proteínas do complemento circulam ou se associam a superfícies celulares, muitas vezes como precursores cuja ativação é regulada. A via clássica pode ser iniciada em determinados contextos por anticorpos ligados a alvos; a via das lectinas reconhece padrões moleculares por proteínas específicas; a alternativa participa da ativação e amplificação em superfícies apropriadas. As vias convergem para etapas que envolvem clivagem de C3 e posteriormente mecanismos associados a C5. Moléculas reguladoras presentes no plasma e nas células ajudam a limitar ativação inadequada.",
+        "Fragmentos do complemento exercem funções distintas. C3b contribui para opsonização, enquanto mediadores como C3a e C5a participam da sinalização inflamatória; componentes terminais podem formar complexos capazes de afetar membranas suscetíveis. Em uma atividade, desenhe três vias de entrada convergindo para C3 e separe os resultados em reconhecimento por fagócitos, sinalização e ação sobre membranas. Não atribua todos os efeitos a uma única proteína. O complemento pode atuar sem participação inicial de anticorpos e integra mecanismos inatos e adaptativos. Sua atividade precisa de controle para proteger tecidos próprios; ativação excessiva ou deficiência de componentes pode alterar o equilíbrio imunológico. O esquema é funcional e não substitui avaliação clínica."
       ],
       "worked": [
         "C3b pode depositar-se em superfícies e facilitar reconhecimento por fagócitos; a formação de C5b-9 pode lesar membranas de alvos suscetíveis."
@@ -1264,7 +1282,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Memória imunológica": {
       "theory": [
-        "Memória adaptativa envolve populações de linfócitos B e T persistentes e, em alguns casos, plasmócitos de longa duração. Uma nova exposição ao antígeno pode produzir resposta mais rápida ou eficaz."
+        "Memória adaptativa envolve populações de linfócitos B e T persistentes e, em alguns casos, plasmócitos de longa duração. Uma nova exposição ao antígeno pode produzir resposta mais rápida ou eficaz.",
+        "A resposta adaptativa pode produzir populações celulares que persistem após a redução do estímulo antigênico. Linfócitos B de memória, linfócitos T de memória e plasmócitos de longa duração apresentam propriedades distintas. Parte das células permanece em circulação ou órgãos linfoides, enquanto outras podem ocupar tecidos específicos. A manutenção da memória depende de sinais celulares e microambientes, e sua duração varia conforme o antígeno, o tipo de resposta e características individuais.",
+        "Em uma exposição posterior, células específicas podem responder com menor demora ou apresentar propriedades efetoras diferentes daquelas observadas na resposta inicial. Em uma atividade, compare duas curvas hipotéticas de concentração de anticorpos após exposições sucessivas ao mesmo antígeno. Identifique diferenças de tempo de início e intensidade sem pressupor que a segunda resposta seja sempre absolutamente protetora. A vacinação utiliza princípios de indução de resposta e memória sem exigir que a pessoa desenvolva a doença que se pretende prevenir. A proteção pode envolver anticorpos e células T, e sua efetividade depende também da correspondência antigênica e de outros fatores. Diferencie memória imunológica de simples persistência do antígeno: células e moléculas protetoras podem permanecer após sua eliminação."
       ],
       "worked": [
         "Após vacinação apropriada, células de memória podem reagir a exposições posteriores, reduzindo risco de doença ou gravidade conforme as características da vacina e do agente."
@@ -1280,7 +1300,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
   "Sistema Tegumentar": {
     "Epiderme": {
       "theory": [
-        "Epiderme é epitélio estratificado pavimentoso queratinizado, sem vasos sanguíneos próprios. Seus estratos incluem basal, espinhoso, granuloso e córneo; o lúcido é característico da pele espessa em descrições histológicas usuais."
+        "Epiderme é epitélio estratificado pavimentoso queratinizado, sem vasos sanguíneos próprios. Seus estratos incluem basal, espinhoso, granuloso e córneo; o lúcido é característico da pele espessa em descrições histológicas usuais.",
+        "A epiderme repousa sobre uma membrana basal que estabelece interface com a derme. No estrato basal encontram-se células proliferativas, melanócitos e outras populações. O estrato espinhoso apresenta queratinócitos unidos por numerosas junções, enquanto o granuloso contém componentes associados à diferenciação terminal e formação da barreira. Na superfície, corneócitos e lipídios intercelulares constituem o estrato córneo. A pele espessa das palmas e plantas apresenta características específicas, incluindo estrato lúcido reconhecível e ausência habitual de folículos pilosos.",
+        "Como a epiderme não possui vasos sanguíneos próprios, nutrientes difundem-se a partir de tecidos vascularizados subjacentes. Em uma atividade, organize os estratos desde a membrana basal até a superfície e identifique a mudança progressiva de células metabolicamente ativas para estruturas cornificadas. Compare a espessura relativa da epiderme palmar com a de uma região pilosa. A espessura da camada córnea não representa necessariamente a espessura de toda a pele, que inclui também a derme. A renovação epidérmica depende do equilíbrio entre proliferação, diferenciação e descamação. A barreira protege contra perda excessiva de água e agentes externos, ao mesmo tempo que interage com sinais imunológicos e ambientais."
       ],
       "worked": [
         "Queratinócitos proliferam principalmente no estrato basal e diferenciam-se enquanto migram em direção à superfície, formando barreira córnea."
@@ -1294,7 +1316,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Derme": {
       "theory": [
-        "Derme é tecido conjuntivo vascularizado situado sob a epiderme, composto por regiões papilar e reticular. Colágeno, fibras elásticas, vasos, nervos e anexos cutâneos contribuem para sustentação, nutrição e função sensorial."
+        "Derme é tecido conjuntivo vascularizado situado sob a epiderme, composto por regiões papilar e reticular. Colágeno, fibras elásticas, vasos, nervos e anexos cutâneos contribuem para sustentação, nutrição e função sensorial.",
+        "A derme papilar possui tecido conjuntivo relativamente frouxo e forma projeções relacionadas à interface epidérmica. A derme reticular contém tecido conjuntivo denso irregular, com feixes de colágeno e fibras elásticas que contribuem para resistência e deformabilidade. Fibroblastos produzem e organizam componentes da matriz extracelular. Redes vasculares dérmicas participam da nutrição dos tecidos, termorregulação e respostas inflamatórias, enquanto fibras nervosas e receptores contribuem para a sensibilidade cutânea. A localização dos anexos varia conforme região e profundidade.",
+        "Em uma representação histológica, identifique a transição entre epitélio epidérmico e conjuntivo dérmico. Compare a disposição relativamente frouxa de fibras na região papilar com os feixes mais espessos da reticular. Folículos e glândulas podem estender-se por diferentes níveis, e a presença de vasos diferencia a derme da epiderme avascular. Em uma atividade, relacione colágeno à resistência à tração e fibras elásticas à recuperação de forma após deformação, reconhecendo que as propriedades mecânicas dependem da matriz como conjunto. A reparação dérmica envolve fibroblastos, vasos e células imunológicas, podendo modificar a arquitetura original. A derme não é apenas uma camada de preenchimento: integra suporte estrutural, sensibilidade e regulação fisiológica."
       ],
       "worked": [
         "A derme papilar estabelece interface com a epiderme; a reticular contém feixes conjuntivos mais espessos e abriga muitos anexos cutâneos."
@@ -1308,7 +1332,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Hipoderme": {
       "theory": [
-        "Hipoderme ou tecido subcutâneo situa-se abaixo da derme e contém tecido conjuntivo e quantidade variável de tecido adiposo. Participa de isolamento, amortecimento, mobilidade da pele e reserva energética."
+        "Hipoderme ou tecido subcutâneo situa-se abaixo da derme e contém tecido conjuntivo e quantidade variável de tecido adiposo. Participa de isolamento, amortecimento, mobilidade da pele e reserva energética.",
+        "O tecido subcutâneo contém lóbulos adiposos separados por septos conjuntivos, além de vasos e nervos que se dirigem a planos superficiais ou profundos. Sua organização varia conforme região corporal, idade, características individuais e condições metabólicas. Embora esteja intimamente associado à pele, muitas classificações distinguem a hipoderme da pele propriamente dita, formada por epiderme e derme. Os septos influenciam a mobilidade e fixação regional da superfície cutânea, e os adipócitos armazenam energia e secretam mediadores metabólicos.",
+        "Em uma atividade, compare um corte de região com tecido subcutâneo espesso a outro onde a pele se relaciona mais diretamente com estruturas profundas. Identifique a diferença entre a espessura epidérmica, a dérmica e a do compartimento adiposo. A função de amortecimento depende da arquitetura dos tecidos e da distribuição de forças, enquanto o isolamento térmico relaciona-se às propriedades do tecido e à circulação local. Não presuma que toda gordura corporal se encontra na hipoderme: também existem depósitos em compartimentos viscerais e outras regiões. A hipoderme contribui para a integração mecânica entre tegumento e planos fasciais, além de participar do balanço energético. Sua estrutura deve ser compreendida como variável, não como camada de espessura constante."
       ],
       "worked": [
         "A espessura subcutânea varia entre regiões e indivíduos. Septos conjuntivos conectam a pele a planos profundos e delimitam compartimentos adiposos."
@@ -1322,7 +1348,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Queratinócitos": {
       "theory": [
-        "Queratinócitos são as células predominantes da epiderme. Produzem queratinas e componentes da barreira, passam por diferenciação terminal e originam corneócitos, que participam da proteção superficial."
+        "Queratinócitos são as células predominantes da epiderme. Produzem queratinas e componentes da barreira, passam por diferenciação terminal e originam corneócitos, que participam da proteção superficial.",
+        "Queratinócitos são produzidos principalmente por populações proliferativas da camada basal. Ao se deslocarem para níveis superiores, modificam a expressão de proteínas estruturais, estabelecem junções e desenvolvem componentes necessários à diferenciação epidérmica. Filamentos intermediários de queratina contribuem para resistência mecânica, enquanto desmossomos conectam células vizinhas. Nos estratos mais superficiais, alterações celulares levam à formação do envelope cornificado e à perda de estruturas internas típicas de células vivas. Lipídios secretados para espaços intercelulares completam a organização da barreira.",
+        "Em uma atividade, acompanhe um queratinócito desde o estrato basal até sua transformação em corneócito. Diferencie a função de proliferação na base daquela de proteção na superfície. A remoção de células cornificadas por descamação deve ser compensada por renovação epitelial, mantendo a continuidade da camada. Os queratinócitos também produzem sinais que participam de respostas a alterações ambientais e interações imunes. Não confunda queratina, proteína estrutural, com melanina, pigmento sintetizado principalmente por melanócitos e transferido às células epidérmicas. A barreira cutânea depende tanto das células diferenciadas quanto dos componentes lipídicos ao seu redor. Essa integração explica por que a função epidérmica não pode ser atribuída exclusivamente à espessura da camada córnea."
       ],
       "worked": [
         "A secreção de lipídios por corpos lamelares e a formação do envelope cornificado ajudam a reduzir a perda de água pela superfície."
@@ -1336,7 +1364,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Melanócitos": {
       "theory": [
-        "Melanócitos epidérmicos localizam-se principalmente na camada basal e sintetizam melanina em melanossomos, transferidos a queratinócitos. A distribuição e o tipo de melanina influenciam pigmentação e proteção contra radiação ultravioleta."
+        "Melanócitos epidérmicos localizam-se principalmente na camada basal e sintetizam melanina em melanossomos, transferidos a queratinócitos. A distribuição e o tipo de melanina influenciam pigmentação e proteção contra radiação ultravioleta.",
+        "Melanócitos derivam de células da crista neural e colonizam diferentes regiões durante o desenvolvimento. Na epiderme, localizam-se principalmente entre células da camada basal e apresentam prolongamentos que estabelecem relações com queratinócitos vizinhos. A síntese de melanina ocorre em organelas especializadas denominadas melanossomos, com participação de enzimas como a tirosinase. Eumelanina e feomelanina apresentam propriedades diferentes, e a distribuição, quantidade e processamento dos melanossomos contribuem para variações de pigmentação.",
+        "A exposição à radiação ultravioleta pode modificar a atividade de sistemas de sinalização relacionados à pigmentação. Em uma atividade, compare a célula que sintetiza melanina com o queratinócito que recebe melanossomos. Identifique que a presença de pigmento em uma célula não implica que ela tenha realizado sua síntese. Diferenças de cor da pele não resultam simplesmente de uma diferença proporcional no número de melanócitos; outras características celulares e do pigmento exercem influência importante. A melanina contribui para proteção contra efeitos da radiação, mas não elimina a possibilidade de dano cutâneo. Diferencie pigmentação epidérmica de alterações de coloração relacionadas à vascularização ou a outros pigmentos. A descrição anatômica deve reconhecer a diversidade fisiológica normal sem estabelecer hierarquias entre características humanas."
       ],
       "worked": [
         "Melanossomos transferidos aos queratinócitos podem organizar-se de modo a contribuir para proteção do material genético nuclear."
@@ -1350,7 +1380,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Glândulas sudoríparas": {
       "theory": [
-        "Glândulas écrinas possuem porção secretora enrolada e ducto que geralmente abre na superfície cutânea; contribuem para termorregulação. Glândulas apócrinas distribuem-se em regiões específicas e costumam desembocar em folículos pilosos."
+        "Glândulas écrinas possuem porção secretora enrolada e ducto que geralmente abre na superfície cutânea; contribuem para termorregulação. Glândulas apócrinas distribuem-se em regiões específicas e costumam desembocar em folículos pilosos.",
+        "Glândulas écrinas apresentam uma porção secretora tubular enrolada geralmente situada na derme profunda ou próxima ao tecido subcutâneo. O ducto conduz a secreção à superfície e modifica sua composição por transporte de eletrólitos. Células mioepiteliais associadas à porção secretora contribuem para o deslocamento do fluido. Essas glândulas distribuem-se amplamente, com densidade variável conforme a região. A regulação da sudorese écrina relacionada ao calor envolve fibras simpáticas predominantemente colinérgicas.",
+        "Glândulas apócrinas possuem distribuição mais restrita, incluindo regiões axilares, e frequentemente se associam a folículos. Em uma atividade, desenhe duas unidades glandulares e compare uma abertura direta na superfície com outra associada ao folículo piloso. Diferencie produção de suor da perda efetiva de calor: o resfriamento depende da evaporação, que sofre influência da umidade e circulação de ar. A secreção cutânea também contribui para o ambiente químico da superfície, mas não substitui a função renal de controle de solutos. Não atribua todo odor corporal ao suor écrino recém-secretado; interações com a microbiota podem modificar componentes das secreções. A organização glandular integra termorregulação, controle nervoso e relações com os anexos cutâneos."
       ],
       "worked": [
         "Sudorese écrina favorece perda de calor quando ocorre evaporação. Secreções apócrinas podem sofrer transformação por microbiota, contribuindo para odor."
@@ -1364,7 +1396,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Glândulas sebáceas": {
       "theory": [
-        "Glândulas sebáceas são anexos cutâneos que liberam sebo por secreção holócrina. Muitas desembocam em folículos pilosos, embora existam glândulas que se abrem diretamente em superfícies específicas."
+        "Glândulas sebáceas são anexos cutâneos que liberam sebo por secreção holócrina. Muitas desembocam em folículos pilosos, embora existam glândulas que se abrem diretamente em superfícies específicas.",
+        "As glândulas sebáceas integram muitas unidades pilossebáceas e possuem lóbulos de células epiteliais que se diferenciam em direção ao centro secretor. Durante a maturação, sebócitos acumulam lipídios e posteriormente liberam seu conteúdo por desintegração celular, característica da secreção holócrina. Células periféricas contribuem para renovação contínua. A distribuição dessas glândulas é desigual: são numerosas em determinadas regiões pilosas e não constituem anexos típicos da pele espessa palmar e plantar. Sua atividade sofre influência hormonal e de outros sinais locais.",
+        "O sebo contém lipídios que alcançam a superfície e participam das propriedades do filme cutâneo. Em uma atividade, compare uma glândula sebácea associada ao folículo com uma glândula sudorípara écrina. Identifique diferenças na forma, composição do produto, abertura ductal e mecanismo secretor. A secreção holócrina envolve perda da célula diferenciada, ao contrário de mecanismos nos quais a célula preserva sua estrutura após liberar produtos. Não confunda sebo com o conjunto de lipídios da barreira do estrato córneo, pois possuem origens e funções parcialmente distintas. A quantidade de sebo varia ao longo da vida e entre regiões, e sua produção deve ser estudada em associação com a anatomia folicular."
       ],
       "worked": [
         "Sebócitos acumulam lipídios e, ao se desintegrarem no processo secretor, contribuem para o sebo presente na unidade pilossebácea."
@@ -1378,7 +1412,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Folículos pilosos": {
       "theory": [
-        "Folículo piloso é invaginação epitelial associada a estruturas dérmicas. Bulbo, matriz e papila dérmica participam do crescimento do pelo, que atravessa fases de crescimento, regressão e repouso."
+        "Folículo piloso é invaginação epitelial associada a estruturas dérmicas. Bulbo, matriz e papila dérmica participam do crescimento do pelo, que atravessa fases de crescimento, regressão e repouso.",
+        "O folículo piloso estende-se da superfície epidérmica para a derme e, em determinadas fases, alcança planos mais profundos. Sua região inferior inclui o bulbo, onde células da matriz proliferam em contato funcional com a papila dérmica vascularizada. A haste formada contém componentes queratinizados, e suas características dependem de processos de diferenciação e pigmentação. Bainhas radiculares envolvem o pelo e participam da organização folicular. Glândula sebácea e músculo eretor do pelo frequentemente se relacionam à unidade pilossebácea.",
+        "O ciclo folicular compreende fase anágena de crescimento, catágena de regressão e telógena de repouso, com etapas de liberação do pelo que podem ser descritas separadamente. A duração dessas fases varia conforme região corporal e outros fatores. Em uma atividade, compare um folículo em crescimento ativo com outro em repouso, observando a atividade matricial e as relações entre bulbo e papila. Diferencie a haste visível, composta predominantemente por material queratinizado, das células vivas que produzem sua estrutura. A contração do músculo eretor modifica a posição do pelo e a superfície cutânea local, mas não constitui o mecanismo de crescimento da haste. O folículo é uma unidade epitelial dinâmica, não apenas um canal de passagem."
       ],
       "worked": [
         "Na fase anágena, células da matriz proliferam e diferenciam-se para formar estruturas da haste pilosa. Músculo eretor do pelo liga-se à unidade folicular."
@@ -1392,7 +1428,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Unhas": {
       "theory": [
-        "Unhas são estruturas queratinizadas constituídas por lâmina ungueal, leito, matriz e pregas associadas. A matriz contribui de modo importante para o crescimento da lâmina."
+        "Unhas são estruturas queratinizadas constituídas por lâmina ungueal, leito, matriz e pregas associadas. A matriz contribui de modo importante para o crescimento da lâmina.",
+        "O aparelho ungueal inclui a lâmina, a matriz, o leito, as pregas proximal e laterais e o hiponíquio na região distal. A matriz produz grande parte da lâmina por proliferação e diferenciação de células epiteliais especializadas. A lúnula, quando visível, corresponde à porção distal aparente da matriz. O leito sustenta a lâmina e contribui para sua relação com o dedo, enquanto a cutícula ajuda a vedar a interface entre a prega proximal e a superfície ungueal.",
+        "A lâmina é constituída por material queratinizado resistente e cresce progressivamente em direção à extremidade distal. Em uma atividade, acompanhe uma marca hipotética incorporada à lâmina em sua região proximal: com o crescimento, ela se desloca distalmente até alcançar a borda livre. Identifique a diferença entre o movimento aparente da marca e a atividade proliferativa que ocorre na matriz. A unha auxilia proteção da extremidade digital e manipulação de objetos, mas não contém a mesma organização sensorial dos tecidos subjacentes. Velocidade de crescimento e forma variam conforme dedo, idade e características individuais. Não confunda matriz ungueal com leito: o primeiro é um importante local de produção, enquanto o segundo constitui superfície de apoio."
       ],
       "worked": [
         "Proliferação e diferenciação de células matriciais impulsionam a lâmina em direção distal, enquanto o leito oferece superfície de suporte."
@@ -1406,7 +1444,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Receptores cutâneos": {
       "theory": [
-        "A sensibilidade cutânea envolve terminações livres e receptores especializados que respondem a estímulos mecânicos, térmicos e potencialmente lesivos. Distribuição, adaptação e campos receptivos variam."
+        "A sensibilidade cutânea envolve terminações livres e receptores especializados que respondem a estímulos mecânicos, térmicos e potencialmente lesivos. Distribuição, adaptação e campos receptivos variam.",
+        "A pele contém terminações nervosas livres e complexos sensoriais especializados. Receptores associados a células de Merkel respondem a estímulos mecânicos sustentados e ajudam a distinguir características espaciais. Corpúsculos de Meissner relacionam-se a estímulos táteis dinâmicos, especialmente em regiões de pele glabra. Corpúsculos de Pacini respondem a variações rápidas e vibração, enquanto outras terminações participam da percepção de estiramento. A sensibilidade térmica e a nocicepção envolvem populações de fibras e terminações com mecanismos moleculares especializados.",
+        "O campo receptivo corresponde à região cuja estimulação modifica a atividade de determinada unidade sensorial. A densidade de receptores e o processamento central influenciam a capacidade de discriminação espacial. Em uma atividade, compare o reconhecimento de uma borda pressionada contra a ponta do dedo com a percepção de uma vibração breve. Identifique que adaptação temporal e distribuição de receptores contribuem para essas modalidades. A intensidade percebida não depende apenas de um receptor isolado, mas da atividade de populações neuronais e circuitos centrais. Não atribua todo tipo de sensibilidade a corpúsculos encapsulados; terminações livres são fundamentais para várias modalidades. A anatomia sensorial cutânea integra tegumento, nervos periféricos e vias do sistema nervoso central."
       ],
       "worked": [
         "Corpúsculos de Pacini respondem especialmente a vibrações e mudanças rápidas de pressão; complexos associados a células de Merkel participam da percepção de pressão localizada e forma."
@@ -1422,7 +1462,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
   "Órgãos dos Sentidos": {
     "Córnea": {
       "theory": [
-        "Córnea é estrutura transparente anterior do globo ocular, avascular em condições normais, com camadas epitelial, estromal e endotelial, entre outras. Sua curvatura e interface com o ar fornecem grande parte do poder refrativo do olho."
+        "Córnea é estrutura transparente anterior do globo ocular, avascular em condições normais, com camadas epitelial, estromal e endotelial, entre outras. Sua curvatura e interface com o ar fornecem grande parte do poder refrativo do olho.",
+        "A córnea constitui a porção anterior transparente da túnica fibrosa ocular e se continua perifericamente com a esclera na região do limbo. A descrição clássica reconhece epitélio anterior, camada de Bowman, estroma, membrana de Descemet e endotélio posterior. O epitélio participa da proteção superficial e da interface com o filme lacrimal. O estroma representa grande parte da espessura e apresenta organização regular de componentes conjuntivos. O endotélio regula o transporte de fluido, contribuindo para manter condições de hidratação compatíveis com transparência.",
+        "A refração depende da diferença de índice entre os meios e da curvatura das superfícies. A interface anterior do olho fornece grande contribuição à convergência luminosa, enquanto o cristalino participa de ajustes de foco. Em uma atividade, compare a função da córnea com a da íris: a primeira desvia raios luminosos em direção ao sistema óptico interno; a segunda regula a quantidade de luz admitida pela pupila. A ausência habitual de vasos centrais favorece a transparência, e a nutrição envolve trocas com meios adjacentes. A córnea possui inervação sensitiva abundante, importante em respostas protetoras. Não confunda transparência com ausência de células ou de atividade metabólica."
       ],
       "worked": [
         "O estroma possui organização colágena que contribui para transparência; endotélio regula hidratação estromal, necessária à manutenção dessa propriedade."
@@ -1436,7 +1478,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Íris e pupila": {
       "theory": [
-        "Íris é diafragma pigmentado anterior ao cristalino, contendo músculos esfíncter e dilatador da pupila. Pupila é abertura central que regula a quantidade de luz que entra no olho."
+        "Íris é diafragma pigmentado anterior ao cristalino, contendo músculos esfíncter e dilatador da pupila. Pupila é abertura central que regula a quantidade de luz que entra no olho.",
+        "A íris constitui a porção anterior da túnica vascular do olho e localiza-se entre córnea e cristalino, separando parcialmente as câmaras anterior e posterior. Seu estroma contém vasos, células pigmentadas e componentes conjuntivos; a superfície posterior apresenta epitélio pigmentado. O esfíncter da pupila dispõe-se circularmente em relação à abertura central, enquanto o músculo dilatador possui organização radial. Esses músculos respondem a vias autonômicas diferentes, permitindo ajustar o diâmetro pupilar.",
+        "A informação luminosa captada pela retina participa de circuitos reflexos que alcançam estruturas do mesencéfalo e vias parassimpáticas relacionadas ao nervo oculomotor. A atividade simpática contribui para dilatação em determinados contextos. Em uma atividade, desenhe duas íris com aberturas de tamanhos distintos e associe a menor abertura à contração do esfíncter. Diferencie o controle da entrada de luz da acomodação, que modifica propriedades do cristalino. O reflexo fotomotor pode envolver respostas diretas e consensuais devido às conexões bilaterais dos circuitos. A cor da íris depende de pigmentação e propriedades ópticas de seus tecidos, não da cor da abertura pupilar. A pupila é um espaço, não uma estrutura muscular independente."
       ],
       "worked": [
         "Em resposta à luz intensa, o reflexo fotomotor ativa mecanismos parassimpáticos que favorecem contração do esfíncter pupilar e redução do diâmetro da pupila."
@@ -1450,7 +1494,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Cristalino": {
       "theory": [
-        "Cristalino é estrutura transparente biconvexa, avascular, suspensa por fibras zonulares relacionadas ao corpo ciliar. Modifica sua forma durante acomodação, contribuindo para focalização de objetos a diferentes distâncias."
+        "Cristalino é estrutura transparente biconvexa, avascular, suspensa por fibras zonulares relacionadas ao corpo ciliar. Modifica sua forma durante acomodação, contribuindo para focalização de objetos a diferentes distâncias.",
+        "O cristalino encontra-se posteriormente à íris e anteriormente ao corpo vítreo, envolvido por uma cápsula transparente. Células epiteliais na superfície anterior e fibras cristalinianas diferenciadas contribuem para sua organização interna. A transparência depende da disposição dessas fibras e de suas proteínas, além da ausência habitual de vasos. Fibras zonulares conectam a região equatorial do cristalino ao corpo ciliar, transmitindo mudanças de tensão associadas à atividade muscular ciliar.",
+        "Na acomodação para objetos próximos, a contração do músculo ciliar reduz a tensão zonular e permite que a elasticidade do cristalino aumente sua curvatura. Para visão distante, a configuração tende a apresentar menor curvatura em condições habituais. Em uma atividade, compare a convergência de raios provenientes de um objeto distante com a de raios provenientes de um objeto próximo. Identifique a necessidade de ajuste do poder refrativo para posicionar o foco sobre a retina. O cristalino não controla sozinho toda a refração ocular, pois a córnea fornece contribuição importante. Mudanças relacionadas à idade podem modificar a capacidade de acomodação. Diferencie a alteração reversível de forma na acomodação de modificações na transparência do tecido; os dois fenômenos possuem mecanismos diferentes."
       ],
       "worked": [
         "Na acomodação para perto, contração do músculo ciliar reduz a tensão zonular e permite aumento da curvatura do cristalino em condições fisiológicas usuais."
@@ -1464,7 +1510,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Retina": {
       "theory": [
-        "Retina é tecido neural estratificado que contém fotorreceptores, interneurônios e células ganglionares, associado ao epitélio pigmentado. Bastonetes são importantes em baixa luminosidade; cones contribuem para visão de cores e alta resolução."
+        "Retina é tecido neural estratificado que contém fotorreceptores, interneurônios e células ganglionares, associado ao epitélio pigmentado. Bastonetes são importantes em baixa luminosidade; cones contribuem para visão de cores e alta resolução.",
+        "A retina neural organiza-se em camadas que incluem fotorreceptores, células bipolares, horizontais, amácrinas e ganglionares. O epitélio pigmentado associado participa da manutenção dos fotorreceptores e de trocas metabólicas. Em grande parte da retina, a luz atravessa camadas internas antes de atingir os segmentos dos fotorreceptores, que se situam externamente em relação à superfície voltada ao vítreo. Na fóvea, especializações estruturais favorecem alta acuidade e predominância de cones.",
+        "A fototransdução modifica a atividade elétrica dos fotorreceptores, e circuitos retinianos processam informações antes de sua transmissão pelos axônios ganglionares. Bastonetes apresentam elevada sensibilidade em baixa luminosidade, enquanto cones sustentam visão cromática e resolução espacial em condições adequadas. Em uma atividade, compare a função de um fotorreceptor com a de uma célula ganglionar: o primeiro converte estímulo luminoso em sinal celular; a segunda envia informações processadas ao sistema nervoso central. O disco óptico não possui a mesma distribuição de fotorreceptores da retina vizinha, pois corresponde à região de saída axonal. Diferencie a posição da fóvea da do disco óptico em uma imagem do fundo ocular. A percepção visual depende também das vias e áreas encefálicas posteriores."
       ],
       "worked": [
         "A fóvea central possui especialização para acuidade visual, com grande densidade de cones. Axônios de células ganglionares convergem para o disco óptico."
@@ -1478,7 +1526,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Nervo óptico": {
       "theory": [
-        "Nervo óptico é formado por axônios de células ganglionares retinianas e integra o sistema nervoso central. No quiasma óptico, fibras provenientes das hemirretinas nasais cruzam, enquanto fibras temporais permanecem predominantemente ipsilaterais."
+        "Nervo óptico é formado por axônios de células ganglionares retinianas e integra o sistema nervoso central. No quiasma óptico, fibras provenientes das hemirretinas nasais cruzam, enquanto fibras temporais permanecem predominantemente ipsilaterais.",
+        "Os axônios das células ganglionares convergem no disco óptico e prosseguem pelo nervo através da órbita e do canal óptico. Diferentemente dos nervos periféricos típicos, o nervo óptico possui características de uma via do sistema nervoso central, incluindo mielinização por oligodendrócitos em segmentos apropriados e revestimentos meníngeos. No quiasma, fibras das hemirretinas nasais cruzam, enquanto as temporais prosseguem principalmente do mesmo lado. Os tratos ópticos conduzem informações de hemicampos visuais contralaterais.",
+        "Grande parte das fibras relacionadas à visão consciente alcança o corpo geniculado lateral e segue pelas radiações ópticas até o córtex visual. Outras projeções participam de reflexos pupilares, orientação e sincronização circadiana. Em uma atividade, trace informações provenientes do campo visual direito até as hemirretinas correspondentes dos dois olhos e identifique sua representação predominante no lado esquerdo após o quiasma. Diferencie lado do olho, lado da hemirretina e lado do campo visual. O cruzamento é parcial, não total, e permite reunir informações de um mesmo hemicampo visual. A anatomia dessas conexões explica a organização espacial da via sem permitir diagnóstico individual apenas por um esquema didático."
       ],
       "worked": [
         "Informações do hemicampo visual esquerdo de ambos os olhos seguem predominantemente pelo trato óptico direito após o quiasma, em razão da projeção retiniana e do cruzamento parcial."
@@ -1492,7 +1542,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Ouvido externo": {
       "theory": [
-        "Ouvido externo compreende pavilhão auricular e meato acústico externo, terminando na membrana timpânica como limite com o ouvido médio. A geometria dessas estruturas influencia captação e localização sonora."
+        "Ouvido externo compreende pavilhão auricular e meato acústico externo, terminando na membrana timpânica como limite com o ouvido médio. A geometria dessas estruturas influencia captação e localização sonora.",
+        "O pavilhão auricular apresenta cartilagem elástica recoberta por pele, com exceção de regiões como o lóbulo, que possui composição diferente. Suas saliências e depressões modificam a propagação de frequências sonoras e contribuem para pistas de localização. O meato acústico externo possui porções cartilaginosa e óssea e termina na membrana timpânica. Em sua região lateral, pelos e glândulas participam da produção e movimentação de cerume, que integra mecanismos de proteção do conduto.",
+        "A membrana timpânica converte variações de pressão sonora em movimentos mecânicos transmitidos ao martelo. Em uma atividade, acompanhe a onda sonora desde o pavilhão até a membrana e identifique a transição entre o espaço aéreo externo e a cavidade do ouvido médio. Compare a função do meato de conduzir som com a função das células sensoriais cocleares de transduzir estímulos. A presença de cerume possui função fisiológica e não representa por si só uma alteração patológica. O ouvido externo participa de proteção e direcionamento do som, mas não contém o órgão de Corti nem os receptores vestibulares. Sua anatomia deve ser interpretada em relação às estruturas profundas do osso temporal."
       ],
       "worked": [
         "Ondas sonoras alcançam a membrana timpânica pelo meato externo e produzem vibrações mecânicas. Cerume contribui para proteção do conduto."
@@ -1506,7 +1558,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Ouvido médio": {
       "theory": [
-        "Ouvido médio é cavidade aérea na qual se encontram martelo, bigorna e estribo. A cadeia ossicular transmite vibrações da membrana timpânica à janela oval; a tuba auditiva comunica-se com a nasofaringe."
+        "Ouvido médio é cavidade aérea na qual se encontram martelo, bigorna e estribo. A cadeia ossicular transmite vibrações da membrana timpânica à janela oval; a tuba auditiva comunica-se com a nasofaringe.",
+        "A cavidade timpânica situa-se no osso temporal e contém os ossículos auditivos articulados entre si. O martelo relaciona-se à membrana timpânica, a bigorna transmite movimentos entre martelo e estribo, e a base do estribo ocupa a janela oval. Pequenos músculos, tensor do tímpano e estapédio, modificam características da transmissão mecânica em resposta a determinados estímulos. A tuba auditiva comunica a cavidade com a nasofaringe e participa da equalização de pressões em relação ao ambiente externo.",
+        "A transmissão ossicular ajuda a superar diferenças de impedância entre ar e líquido, permitindo que vibrações alcancem o ouvido interno. A janela redonda possibilita deslocamentos compensatórios relacionados ao movimento dos líquidos cocleares. Em uma atividade, desenhe uma sequência composta por membrana timpânica, martelo, bigorna, estribo e janela oval. Diferencie essa sequência de uma via nervosa, pois seus elementos transmitem inicialmente energia mecânica. Compare a função da tuba auditiva na ventilação da cavidade com a função da cadeia ossicular na condução sonora. O ouvido médio não converte diretamente vibração em impulsos nervosos auditivos; a transdução sensorial ocorre em estruturas do ouvido interno."
       ],
       "worked": [
         "A relação entre área timpânica efetiva, janela oval e alavancas ossiculares ajuda a transferir energia acústica do ar para os líquidos cocleares."
@@ -1520,7 +1574,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Cóclea": {
       "theory": [
-        "Cóclea é estrutura espiral do ouvido interno contendo compartimentos líquidos e o órgão espiral de Corti. Movimentos da membrana basilar estimulam células ciliadas, que participam da transdução mecanoelétrica."
+        "Cóclea é estrutura espiral do ouvido interno contendo compartimentos líquidos e o órgão espiral de Corti. Movimentos da membrana basilar estimulam células ciliadas, que participam da transdução mecanoelétrica.",
+        "A cóclea possui uma organização espiral ao redor de um eixo ósseo denominado modíolo. Seus compartimentos incluem as escalas vestibular e timpânica, preenchidas por perilinfa, e o ducto coclear, que contém endolinfa. O órgão espiral situa-se sobre a membrana basilar e contém células ciliadas internas e externas associadas a estruturas de suporte. A composição iônica dos líquidos e o potencial endococlear contribuem para condições necessárias à transdução sensorial. Movimentos iniciados na janela oval propagam-se pelo sistema coclear.",
+        "A membrana basilar apresenta propriedades mecânicas que variam da base ao ápice, permitindo separação espacial de frequências. Células ciliadas internas desempenham papel central na transmissão sensorial a fibras auditivas, enquanto as externas contribuem para amplificação e ajuste mecânico. Em uma atividade, compare a localização de máxima resposta a um tom agudo com a de um tom grave. Identifique a base e o ápice em uma representação desenrolada da cóclea. Diferencie o movimento mecânico inicial da alteração elétrica produzida nas células sensoriais e da atividade transmitida pelo nervo coclear. A cóclea organiza informações de frequência, mas a percepção final de sons depende de circuitos auditivos centrais."
       ],
       "worked": [
         "Frequências altas produzem máxima resposta próxima à base coclear; frequências baixas, mais próximas do ápice, refletindo organização tonotópica."
@@ -1534,7 +1590,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Sistema vestibular": {
       "theory": [
-        "Sistema vestibular inclui canais semicirculares, utrículo e sáculo. Canais respondem especialmente a acelerações angulares; órgãos otolíticos detectam acelerações lineares e inclinação relativa à gravidade."
+        "Sistema vestibular inclui canais semicirculares, utrículo e sáculo. Canais respondem especialmente a acelerações angulares; órgãos otolíticos detectam acelerações lineares e inclinação relativa à gravidade.",
+        "O labirinto vestibular contém três canais semicirculares orientados em planos aproximadamente diferentes e dois órgãos otolíticos, utrículo e sáculo. Os ductos semicirculares possuem regiões dilatadas denominadas ampolas, onde cristas sensoriais se relacionam à cúpula. Nos órgãos otolíticos, máculas contendo células ciliadas interagem com membranas associadas a otocônias, cuja massa contribui para respostas à aceleração linear e à gravidade. A deflexão de prolongamentos das células sensoriais modifica a sinalização enviada por fibras vestibulares.",
+        "Em uma atividade, compare a informação gerada ao iniciar uma rotação da cabeça com aquela produzida durante inclinação estática em relação à gravidade. Os canais semicirculares respondem principalmente a mudanças rotacionais, enquanto os órgãos otolíticos participam da segunda situação e de acelerações lineares. Sinais vestibulares integram-se a informações visuais e proprioceptivas no controle postural. O reflexo vestíbulo-ocular contribui para estabilizar imagens retinianas durante movimentos da cabeça. O equilíbrio não depende exclusivamente de uma estrutura do ouvido interno, pois envolve circuitos do tronco encefálico, cerebelo e outros sistemas. Diferencie também a função vestibular da transdução auditiva coclear, embora ambas utilizem células ciliadas."
       ],
       "worked": [
         "Durante rotação da cabeça, movimentos relativos da endolinfa influenciam a deflexão de estruturas sensoriais nas ampolas dos canais semicirculares, desencadeando sinais vestibulares."
@@ -1548,7 +1606,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Olfato e paladar": {
       "theory": [
-        "Olfato depende de receptores em neurônios do epitélio olfatório; seus axônios atravessam a lâmina crivosa em direção ao bulbo olfatório. Paladar envolve células receptoras em botões gustativos e vias dos nervos cranianos VII, IX e X."
+        "Olfato depende de receptores em neurônios do epitélio olfatório; seus axônios atravessam a lâmina crivosa em direção ao bulbo olfatório. Paladar envolve células receptoras em botões gustativos e vias dos nervos cranianos VII, IX e X.",
+        "O epitélio olfatório contém neurônios receptores, células sustentaculares e populações basais relacionadas à renovação. Substâncias odoríferas interagem com receptores em especializações dos neurônios, cujos axônios seguem pelos pequenos orifícios da lâmina crivosa até o bulbo olfatório. Circuitos bulbares organizam informações destinadas a regiões encefálicas relacionadas à percepção, memória e comportamento. No sistema gustativo, botões gustativos contêm células receptoras que respondem a propriedades químicas dos estímulos dissolvidos na saliva.",
+        "As informações gustativas seguem por ramos dos nervos facial, glossofaríngeo e vago, conforme a região. Em uma atividade, compare a percepção de uma solução doce com a identificação do aroma de um alimento. A primeira envolve principalmente mecanismos gustativos, enquanto a segunda depende de moléculas voláteis e do sistema olfatório. Durante a alimentação, ambas as modalidades integram-se também a informações somatossensoriais, como temperatura e textura. Não utilize o antigo mapa rígido da língua que limita cada sabor básico a uma região exclusiva; diferentes regiões com botões gustativos podem responder a múltiplas qualidades. Olfato e paladar são sistemas quimiossensoriais distintos que cooperam na percepção global do sabor."
       ],
       "worked": [
         "Durante alimentação, compostos voláteis podem alcançar a região olfatória por via retronasal, integrando-se às informações gustativas na percepção do sabor."
