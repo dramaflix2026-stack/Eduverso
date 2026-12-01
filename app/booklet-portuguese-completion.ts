@@ -1704,5 +1704,581 @@ export const portugueseCompletionEditorial: Record<string, Record<string, DeepCh
         "Analise 'rainha'. Resposta: ra-i-nha, hiato A-I, dígrafo NH e palavra paroxítona."
       ]
     }
+  },
+  "Formação de palavras": {
+    "Radical, prefixo e sufixo": {
+      "theory": [
+        "O radical concentra a base lexical compartilhada por palavras de uma família, como pedra, pedreiro e pedregulho. A identificação exige observar relações de forma e significado.",
+        "Prefixos antecedem a base e modificam seu sentido; sufixos aparecem depois dela e podem modificar o sentido ou a classe gramatical. Nem toda sequência inicial ou final constitui um afixo.",
+        "A análise morfológica distingue afixos derivacionais de marcas flexionais. Em infelizmente, in- expressa negação e -mente forma advérbio; em meninas, -s marca plural.",
+        "A análise morfológica identifica unidades recorrentes de forma e significado, mas não deve confundir radical com palavra primitiva. Em livro, livraria e livreiro, o segmento livr- constitui uma base compartilhada. A vogal temática e as desinências podem integrar a estrutura sem criar um novo item lexical. Em cantávamos, por exemplo, cant- é radical, a é vogal temática e as demais marcas participam da flexão verbal. Já em cantor e cantoria, os elementos derivados produzem novos nomes. Uma mesma família pode apresentar alterações formais, de modo que a identidade absoluta das letras não é condição necessária para reconhecer parentesco lexical."
+      ],
+      "worked": [
+        "Em desleal, des- acrescenta negação à base leal.",
+        "Em livraria, a base livr- recebe o sufixo -aria.",
+        "Compare deslealdade, lealdade e leais. Deslealdade combina a negação des- com a base lealdade; lealdade relaciona-se a leal por derivação sufixal; leais é a flexão plural do adjetivo leal. Não se deve classificar a marca de plural como sufixo derivacional, pois não cria outro conceito lexical. Faça o mesmo com reorganização, organizar e organizamos: re- introduz repetição, -ção participa da nominalização e -mos indica a primeira pessoa do plural na flexão verbal. Registre o efeito de cada segmento e confirme a relação semântica entre as palavras."
+      ],
+      "warnings": [
+        "Não confunda desinência de plural com sufixo derivacional."
+      ],
+      "check": [
+        "Identifique os afixos de infelizmente. Resposta: in- e -mente."
+      ]
+    },
+    "Derivação prefixal": {
+      "theory": [
+        "A derivação prefixal forma palavras pela adição de um prefixo a uma base existente. O prefixo pode indicar negação, repetição, anterioridade ou outras relações.",
+        "Em geral, a prefixação preserva a classe gramatical da base, embora modifique seu significado. Refazer continua sendo verbo; desleal continua sendo adjetivo.",
+        "O significado do prefixo depende do contexto e da palavra formada. A análise deve verificar se a base é reconhecível e se existe relação semântica entre as formas.",
+        "Os prefixos podem expressar oposição, privação, repetição, posição, intensidade ou relações temporais. Em pré-história, pré- indica anterioridade; em pós-graduação, pós- indica posterioridade; em subsolo, sub- indica posição inferior. Em reavaliar, re- expressa nova avaliação, embora nem toda palavra iniciada por re apresente o mesmo processo produtivo. Prefixos negativos também podem assumir formas distintas, como in-, im- e i-, conforme a base: incapaz, impossível e ilegal. A identificação precisa observar a relação entre a palavra e sua base, não apenas a presença das letras iniciais. A grafia dos compostos prefixados segue regras próprias de hífen e duplicação de consoantes."
+      ],
+      "worked": [
+        "Re + fazer produz refazer, fazer novamente.",
+        "In + capaz produz incapaz, ausência de capacidade.",
+        "Considere um relatório que afirma: 'A equipe refez a análise, desativou o equipamento e reabriu o laboratório'. Refazer pressupõe fazer novamente; desativar significa tornar inativo; reabrir pressupõe abertura anterior ou nova abertura. Os verbos continuam pertencendo à mesma classe de suas bases. Compare infeliz e início: in- funciona como prefixo negativo em infeliz, mas não se pode retirar in- de início para encontrar uma base com significado relacionado. Depois analise antirracismo: anti- expressa oposição e a grafia duplica r para preservar o som forte entre vogais. A justificativa morfológica e a ortográfica devem ser registradas separadamente."
+      ],
+      "warnings": [
+        "Não identifique prefixos apenas pela coincidência de letras iniciais."
+      ],
+      "check": [
+        "Classifique desorganizar. Resposta: derivação prefixal de organizar com des-."
+      ]
+    },
+    "Derivação sufixal": {
+      "theory": [
+        "A derivação sufixal acrescenta um sufixo à base lexical, criando uma nova palavra. O processo pode alterar a classe gramatical ou acrescentar significado.",
+        "Sufixos como -mente formam advérbios a partir de adjetivos; -dade pode formar substantivos abstratos; -eiro pode indicar profissão ou relação com uma atividade.",
+        "A produtividade dos sufixos não significa que toda combinação seja aceita. A forma resultante deve respeitar padrões morfológicos e usos estabelecidos.",
+        "Sufixos podem formar nomes de agentes, qualidades, ações e relações, além de alterar a classe da base. Em pesquisador, -dor identifica quem pesquisa; em pesquisável, -vel sugere possibilidade; em pesquisa, a relação com pesquisar é tratada na análise escolar como formação regressiva. Sufixos como -ção e -mento frequentemente nominalizam verbos, enquanto -oso e -al podem formar adjetivos. Nem sempre uma forma derivada admite uma interpretação literal previsível: a lexicalização e os usos sociais podem especializar o significado. É importante reconhecer a base e a categoria da palavra resultante antes de atribuir uma função a uma sequência final de letras."
+      ],
+      "worked": [
+        "Feliz + -mente produz felizmente, advérbio.",
+        "Leal + -dade produz lealdade, substantivo abstrato.",
+        "Transforme 'A equipe analisou cuidadosamente o relatório' em construções nominais: 'A análise cuidadosa do relatório foi realizada pela equipe'. Cuidadosamente deriva de cuidadosa com -mente, formando advérbio; cuidadosa deriva de cuidado com -oso e flexão feminina. Compare cuidado, cuidadoso e cuidadosamente para observar como a categoria e a função sintática mudam. Em 'A documentação estava incompleta', documentação relaciona-se a documentar por sufixação e atua como núcleo nominal. Procure ainda um substantivo de qualidade em -dade, como honestidade, e um nome de agente em -eiro, como padeiro. Justifique a formação e o uso de cada derivado numa frase própria."
+      ],
+      "warnings": [
+        "Não confunda formação de palavra com flexão de gênero ou número."
+      ],
+      "check": [
+        "Classifique jardinagem. Resposta: derivação sufixal de jardim."
+      ]
+    },
+    "Derivação parassintética": {
+      "theory": [
+        "Na derivação parassintética, prefixo e sufixo participam conjuntamente da formação da palavra, como em anoitecer, a partir de noite.",
+        "O teste escolar consiste em retirar um afixo de cada vez e verificar se as formas intermediárias existem com o sentido pertinente. A ausência dessas etapas independentes indica parassíntese.",
+        "A simples presença de dois afixos não basta: infelizmente permite reconhecer infeliz e felizmente, por isso não constitui o mesmo processo.",
+        "A análise escolar da parassíntese verifica se os dois afixos são necessários à formação do derivado com o significado em questão. Em envelhecer, relacionam-se velho, en- e -ecer; a retirada isolada de um afixo não produz uma etapa lexical independente usual com o sentido de tornar velho. Já em deslealdade, desleal e lealdade são formas reconhecíveis, permitindo analisar prefixação e sufixação em etapas. A presença de prefixo e sufixo não é suficiente para determinar a parassíntese. Também se deve distinguir a marca de infinitivo e outras flexões verbais dos elementos que integram o processo derivacional, adotando a segmentação escolar pertinente."
+      ],
+      "worked": [
+        "A + noite + ecer forma anoitecer.",
+        "En + tarde + ecer forma entardecer.",
+        "Compare entardecer, empobrecer e infelizmente. Entardecer relaciona-se a tarde; empobrecer relaciona-se a pobre; em ambos, a formação verbal envolve elementos colocados antes e depois da base. Teste as possíveis etapas intermediárias e observe que não há formas independentes usuais com o mesmo valor derivacional. Em infelizmente, pelo contrário, existem infeliz e felizmente, de modo que os afixos podem ser identificados em etapas independentes. Elabore frases com 'A cidade empobreceu' e 'O céu escureceu ao entardecer'. Explique que a classificação resulta da estrutura da palavra, não de todos os verbos que indicam transformação. Compare também clarear, que não apresenta o mesmo padrão de prefixação."
+      ],
+      "warnings": [
+        "Não classifique toda palavra com prefixo e sufixo como parassintética."
+      ],
+      "check": [
+        "Compare anoitecer e infelizmente. Resposta: parassíntese no primeiro; prefixação e sufixação independentes no segundo."
+      ]
+    },
+    "Derivação regressiva": {
+      "theory": [
+        "A derivação regressiva forma uma palavra por redução da base, frequentemente um substantivo que designa ação ou resultado de um verbo.",
+        "Na análise escolar, substantivos como pesca e ataque relacionam-se a pescar e atacar. A redução formal acompanha a mudança de categoria gramatical.",
+        "A direção da formação não deve ser determinada apenas pelo tamanho da palavra. É necessário considerar a relação semântica e, quando necessário, a história lexical.",
+        "A derivação regressiva é tradicionalmente reconhecida em substantivos deverbais cujo significado indica ação, processo ou resultado. A forma nominal pode apresentar final em a, e ou o, como luta, corte e grito, relacionados a lutar, cortar e gritar. A semelhança formal, entretanto, não resolve sozinha a direção da formação. Em martelo e martelar, a denominação do instrumento é uma base plausível para o verbo, diferentemente de um nome que designa diretamente a ação verbal. A análise sincrônica adotada em exercícios escolares nem sempre corresponde a uma reconstrução histórica rigorosa. É útil declarar o critério de classificação e consultar informações etimológicas quando a direção for controversa."
+      ],
+      "worked": [
+        "Pescar origina pesca, nome da atividade.",
+        "Atacar origina ataque, nome da ação.",
+        "Leia 'O atleta saltou durante o treino. O salto foi registrado, e o treinador avaliou o desempenho'. Salto nomeia o ato ou resultado de saltar, ilustrando a análise regressiva tradicional. Treino relaciona-se a treinar na mesma perspectiva. Compare 'O funcionário martelou a peça com um martelo': o substantivo martelo nomeia um instrumento, enquanto martelar designa uma ação realizada com ele. Essa distinção semântica ajuda a evitar a regra incorreta de que toda palavra mais curta deriva da mais longa. Classifique ainda corte em relação a cortar e grito em relação a gritar; escreva frases que evidenciem a nominalização da ação."
+      ],
+      "warnings": [
+        "Não suponha que todo substantivo curto derive de um verbo semelhante."
+      ],
+      "check": [
+        "Classifique a formação de combate a partir de combater. Resposta: derivação regressiva."
+      ]
+    },
+    "Derivação imprópria": {
+      "theory": [
+        "A derivação imprópria, também chamada conversão, ocorre quando uma palavra passa a desempenhar função de outra classe gramatical sem alteração formal.",
+        "Artigos e outros determinantes podem substantivar adjetivos, verbos ou advérbios. A mudança é reconhecida pela função sintática no enunciado.",
+        "O contexto é indispensável: uma forma pode pertencer a classes diferentes conforme seu emprego, sem que seja necessário acrescentar afixos.",
+        "A conversão é identificada quando uma forma assume distribuição sintática própria de outra categoria sem acréscimo de afixos derivacionais. Um adjetivo pode passar a constituir núcleo nominal, como em os responsáveis; um infinitivo pode ser empregado nominalmente, como em o amanhecer; um advérbio ou expressão pode ser citado como objeto de reflexão, como em um talvez. A presença de artigo é uma pista, mas a análise deve considerar a função de todo o grupo e a possibilidade de modificadores. Em certas construções, a fronteira entre substantivação e elipse de um substantivo recuperável depende do contexto. Não se deve concluir que toda forma precedida de artigo mudou permanentemente de classe."
+      ],
+      "worked": [
+        "Em 'O jantar está pronto', jantar funciona como substantivo.",
+        "Em 'O belo merece atenção', belo está substantivado.",
+        "Compare 'Os estudantes responsáveis entregaram o trabalho' e 'Os responsáveis entregaram o trabalho'. No primeiro caso, responsáveis caracteriza estudantes; no segundo, constitui o núcleo nominal ou remete a um nome elíptico recuperável no contexto. Em 'O estudar exige organização', o infinitivo estudar assume função nominal de sujeito; em 'Precisamos estudar', integra a construção verbal. Analise também 'Ela respondeu não' e 'O não foi inesperado': no segundo enunciado, o artigo determina uma forma empregada como nome de uma resposta. Indique a função sintática de cada ocorrência e explique por que não houve acréscimo de prefixos ou sufixos."
+      ],
+      "warnings": [
+        "Não classifique a palavra isoladamente sem observar sua função."
+      ],
+      "check": [
+        "Analise 'O não foi definitivo'. Resposta: não foi substantivado por conversão."
+      ]
+    },
+    "Composição por justaposição": {
+      "theory": [
+        "A composição reúne duas ou mais bases lexicais para formar uma unidade com significado próprio.",
+        "Na justaposição, as bases conservam sua integridade sonora essencial. O emprego de hífen depende das regras ortográficas e não define sozinho o processo.",
+        "O significado do composto pode ser previsível ou convencional. Guarda-chuva designa um objeto específico, não qualquer combinação livre de guardar e chuva.",
+        "Compostos podem combinar substantivos, verbos, adjetivos e outras bases, originando uma unidade lexical. Em guarda-chuva, a combinação verbal e nominal nomeia um objeto; em peixe-espada, dois substantivos identificam uma espécie por denominação convencional. A justaposição conserva essencialmente as bases, mesmo quando a grafia reúne os elementos numa palavra única, como girassol. O hífen é uma questão ortográfica que não coincide automaticamente com a classificação morfológica. A composição também deve ser diferenciada de um grupo sintático livre: em casa amarela, o adjetivo pode ser substituído livremente, enquanto certos compostos possuem significado estável que não resulta de uma simples descrição circunstancial."
+      ],
+      "worked": [
+        "Passatempo reúne passa e tempo sem perda de segmentos.",
+        "Beija-flor reúne beija e flor e designa uma ave.",
+        "Compare passatempo, guarda-roupa, girassol e couve-flor. Em passatempo, as bases passa e tempo formam uma unidade associada a atividade recreativa. Guarda-roupa nomeia um móvel específico; girassol nomeia uma planta e conserva as bases gira e sol, com ajuste gráfico de s. Couve-flor preserva as duas bases nominais. Em seguida, confronte 'peixe grande' e 'peixe-espada': o primeiro descreve tamanho, enquanto o segundo funciona como denominação lexical. Identifique as categorias das bases, o significado do composto e a presença ou ausência de hífen. A classificação deve partir da estrutura e da lexicalização, não apenas da aparência escrita."
+      ],
+      "warnings": [
+        "Não confunda ausência de hífen com aglutinação."
+      ],
+      "check": [
+        "Classifique couve-flor. Resposta: composição por justaposição."
+      ]
+    },
+    "Composição por aglutinação": {
+      "theory": [
+        "A aglutinação reúne bases lexicais com alteração ou perda de segmentos na forma resultante.",
+        "O composto passa a constituir uma unidade lexical cuja estrutura original pode ficar menos transparente. Planalto, por exemplo, resulta da união de plano e alto.",
+        "A identificação deve comparar as bases com a palavra formada, observando alterações fonológicas e não apenas a ausência de espaço ou hífen.",
+        "Na aglutinação, a integração de bases resulta em alterações segmentais ou prosódicas que tornam a forma resultante diferente da mera sequência dos componentes. Em planalto, a vogal final de plano não permanece como segmento independente; em aguardente, água e ardente apresentam fusão na junção. Algumas formas consagradas, como embora, remontam historicamente a expressões mais amplas, cuja análise pode ser menos transparente ao falante contemporâneo. A classificação escolar utiliza exemplos estabelecidos e distingue composição sincrônica de processos históricos de gramaticalização. A ausência de hífen não prova aglutinação: girassol, por exemplo, é classificado como justaposição, apesar de ser escrito sem separador gráfico."
+      ],
+      "worked": [
+        "Plano + alto resulta em planalto.",
+        "Água + ardente resulta em aguardente, com fusão das bases.",
+        "Examine planalto e aguardente. Reconstrua plano + alto e água + ardente, comparando a sequência das bases com a palavra resultante. Observe que a junção modifica ou funde segmentos. Agora compare com girassol e passatempo: nestes, as bases permanecem reconhecíveis sem a perda característica dos exemplos anteriores; a duplicação gráfica de s em girassol conserva a representação sonora entre vogais. Em 'O rio atravessa o planalto', o composto nomeia uma forma de relevo, não um grupo ocasional de adjetivos. Registre as bases, as alterações formais e a categoria do processo para cada exemplo. A justificativa não deve depender exclusivamente de haver ou não hífen."
+      ],
+      "warnings": [
+        "Não classifique todo composto escrito sem hífen como aglutinação."
+      ],
+      "check": [
+        "Classifique passatempo e planalto. Resposta: justaposição e aglutinação, respectivamente."
+      ]
+    },
+    "Siglas, acrônimos e abreviações": {
+      "theory": [
+        "Siglas representam expressões por letras ou segmentos iniciais, como CPF. Acrônimos são formas que podem ser pronunciadas como palavras, como Unesco.",
+        "Abreviações reduzem a representação escrita de uma palavra, como pág. para página. Reduções vocabulares, como foto de fotografia, podem funcionar como palavras autônomas.",
+        "A escolha entre forma completa e reduzida depende do gênero textual e do público. Em textos formais, apresentar a expressão completa na primeira ocorrência facilita a compreensão.",
+        "A redução de expressões atende a necessidades de economia textual e identificação institucional. Algumas siglas são lidas letra por letra, como CPF e RG; outras são pronunciáveis como uma palavra, como Unesco. Acrônimo é uma denominação frequentemente aplicada às siglas pronunciáveis, embora as classificações possam variar. Abreviaturas gráficas, como prof. e pág., representam formas reduzidas que podem ser lidas por extenso. Já foto e moto são reduções vocabulares que circulam como palavras autônomas, aceitando determinantes e flexão de plural. Em documentos, respeite a grafia institucional, defina siglas pouco conhecidas na primeira menção e evite criar abreviações que gerem ambiguidade."
+      ],
+      "worked": [
+        "CPF representa Cadastro de Pessoas Físicas.",
+        "Foto é redução vocabular de fotografia; pág. é abreviatura gráfica.",
+        "Revise um comunicado: 'A Organização das Nações Unidas (ONU) divulgou um relatório. A ONU disponibilizou a versão na pág. 12'. A primeira ocorrência apresenta o nome completo e a sigla; a segunda emprega a forma reduzida de modo recuperável. Pág. é abreviatura de página e pode ser expandida durante a leitura. Compare 'As fotos foram anexadas': foto funciona como redução lexical de fotografia, possui plural e integra normalmente o grupo nominal. Em 'O CPF foi conferido', a sigla é lida pelas letras e identifica um documento ou cadastro conforme o contexto. Classifique cada redução e explique quando uma apresentação por extenso favorece a clareza."
+      ],
+      "warnings": [
+        "Não trate toda redução como sigla."
+      ],
+      "check": [
+        "Classifique ONU e pág. Resposta: sigla pronunciável como palavra e abreviatura gráfica."
+      ]
+    },
+    "Revisão de processos de formação": {
+      "theory": [
+        "A análise da formação de palavras distingue derivação, composição e outros mecanismos de ampliação lexical. Comece identificando as bases e os possíveis afixos.",
+        "Na derivação, observe a relação entre uma base e a palavra derivada. Na composição, identifique duas ou mais bases e verifique se sofreram alteração formal.",
+        "A classificação deve ser acompanhada de justificativa. Compare a estrutura e o significado das formas intermediárias para evitar confundir parassíntese, prefixação e sufixação.",
+        "A classificação começa pela identificação de bases reconhecíveis e pela análise da contribuição semântica dos segmentos. Quando há uma base lexical acompanhada de afixo, examine derivação prefixal ou sufixal; quando ambos aparecem, teste as etapas intermediárias antes de considerar parassíntese. Quando duas bases se combinam, observe se ocorre preservação ou alteração formal. Nomes de ação podem ilustrar a derivação regressiva; mudanças de categoria sem alteração formal podem ilustrar conversão. Siglas e reduções obedecem a mecanismos próprios. Uma palavra pode conter resultados de vários processos sucessivos, por isso é importante indicar a etapa de formação que está sendo analisada, em vez de impor uma classificação única a toda a estrutura."
+      ],
+      "worked": [
+        "Desleal exemplifica prefixação; lealdade exemplifica sufixação.",
+        "Guarda-chuva exemplifica justaposição; planalto exemplifica aglutinação.",
+        "Classifique desorganização, empobrecer, guarda-chuva, planalto, pesca e 'o belo'. Desorganização admite etapas de prefixação e sufixação, pois desorganizar e organização são reconhecíveis; empobrecer exemplifica parassíntese na análise escolar; guarda-chuva conserva bases por justaposição; planalto apresenta aglutinação; pesca relaciona-se regressivamente a pescar; o belo apresenta substantivação de adjetivo. Compare ainda ONU e fotografia reduzida a foto: a primeira resulta de iniciais, a segunda de redução vocabular. Escreva uma justificativa para cada resposta, nomeando a base e a transformação observada. Se uma classificação depender de convenção histórica, declare essa limitação. A atividade testa raciocínio morfológico, não simples reconhecimento de terminações."
+      ],
+      "warnings": [
+        "Não determine o processo apenas pela extensão ou pela grafia da palavra."
+      ],
+      "check": [
+        "Classifique refazer, felizmente e entardecer. Resposta: prefixal, sufixal e parassintética."
+      ]
+    }
+  },
+  "Substantivos e artigos": {
+    "O substantivo na oração": {
+      "theory": [
+        "Substantivos nomeiam entidades, processos, estados e conceitos. Na oração, podem constituir o núcleo de grupos nominais acompanhados de determinantes e modificadores.",
+        "A classe substantivo não determina uma única função sintática. Um substantivo pode integrar o sujeito, o objeto, o predicativo ou outros constituintes, conforme a relação estabelecida com os demais termos.",
+        "Para identificar o núcleo nominal, observe a concordância e retire os modificadores sem perder a referência central do grupo. A análise deve distinguir classe morfológica de função sintática.",
+        "O substantivo pode exercer diferentes funções porque sua classe não determina a posição sintática. Em grupos nominais, o núcleo estabelece a referência principal, enquanto artigos, numerais e adjetivos delimitam ou caracterizam essa referência. Em 'Os dois relatórios técnicos chegaram', relatórios controla a concordância dos modificadores e integra o sujeito. Em 'Entregamos os relatórios técnicos', o mesmo grupo funciona como objeto direto. Em 'Ela é pesquisadora', pesquisadora exerce função predicativa. Um substantivo também pode integrar um complemento introduzido por preposição. Para analisar a oração, localize primeiro o verbo e os constituintes relacionados a ele, depois identifique o núcleo de cada grupo nominal."
+      ],
+      "worked": [
+        "Em 'Os alunos atentos chegaram', alunos é núcleo do sujeito.",
+        "Em 'Compramos livros novos', livros é núcleo do objeto direto.",
+        "Analise 'A equipe entregou os resultados ao diretor durante a reunião'. Equipe é núcleo do sujeito; resultados é núcleo do objeto direto, pois representa o que foi entregue; diretor é núcleo do complemento introduzido por a; reunião integra uma expressão circunstancial de tempo. Agora transforme a frase em 'Os resultados foram entregues ao diretor pela equipe'. Resultados passa a integrar o sujeito da construção passiva, embora continue sendo substantivo e represente a entidade entregue. Compare as duas estruturas e explique por que a classe morfológica se mantém enquanto a função sintática muda. Sublinhe também os artigos e identifique a concordância nominal."
+      ],
+      "warnings": [
+        "Não classifique todo substantivo como sujeito."
+      ],
+      "check": [
+        "Identifique a função de flores em 'Recebi flores'. Resposta: núcleo do objeto direto."
+      ]
+    },
+    "Comuns e próprios": {
+      "theory": [
+        "Substantivos comuns designam integrantes de uma classe, enquanto próprios individualizam referentes por meio de nomes particulares.",
+        "Na escrita, nomes próprios geralmente começam com maiúscula. A inicial maiúscula por início de frase, contudo, não transforma um substantivo comum em próprio.",
+        "A classificação depende do contexto referencial. Uma mesma forma pode funcionar como nome próprio ou comum conforme seu emprego, como Rosa e rosa.",
+        "Nomes comuns apresentam referentes como integrantes de uma classe, ao passo que nomes próprios os individualizam em determinado contexto. Em 'uma cidade', o substantivo pode referir-se a qualquer integrante da categoria; em 'Curitiba', o nome individualiza uma cidade. Nomes próprios podem designar pessoas, instituições, lugares e outras entidades, mas não precisam ser mundialmente exclusivos: várias pessoas podem compartilhar o mesmo prenome. A inicial maiúscula segue convenções de escrita e não substitui a análise do sentido. Um nome próprio também pode adquirir emprego comum ou metafórico em certos contextos, e nomes comuns podem integrar denominações oficiais de instituições. A classificação depende da função referencial assumida na frase."
+      ],
+      "worked": [
+        "Brasil individualiza um país; país designa uma classe de entidades.",
+        "Em 'Rosa comprou uma rosa', a primeira ocorrência é nome próprio e a segunda é comum.",
+        "Compare 'A escola recebeu uma visita' e 'A Escola Municipal Horizonte recebeu uma visita'. No primeiro enunciado, escola é nome comum; no segundo, a expressão inteira funciona como denominação particular fictícia de uma instituição. Em 'Rosa plantou uma rosa', Rosa identifica uma pessoa e rosa designa uma flor. Em 'Cidade precisa de planejamento', a maiúscula decorre da posição inicial, não de transformação em nome próprio. Reescreva uma notícia fictícia substituindo uma cidade por um nome específico e uma pesquisadora por um nome pessoal. Observe como muda a identificação dos referentes sem que se altere necessariamente a função sintática do grupo nominal."
+      ],
+      "warnings": [
+        "Não use apenas a maiúscula como critério de classificação."
+      ],
+      "check": [
+        "Classifique cidade e Campinas. Resposta: comum e próprio."
+      ]
+    },
+    "Concretos e abstratos": {
+      "theory": [
+        "Substantivos concretos designam seres ou entidades concebidos como independentes, inclusive personagens imaginários. Não precisam corresponder a objetos fisicamente existentes.",
+        "Substantivos abstratos designam qualidades, ações, estados ou sentimentos considerados em relação aos seres que os manifestam.",
+        "O contexto pode modificar a interpretação de uma palavra. A classificação escolar deve considerar o significado assumido no enunciado, não apenas a possibilidade de tocar o referente.",
+        "A distinção tradicional entre concreto e abstrato não equivale à oposição entre material e imaterial. Entidades imaginárias como dragão e fada são classificadas como concretas porque são concebidas como seres individualizáveis. Já medo, beleza, caminhada e crescimento nomeiam estados, qualidades, ações ou processos associados a entidades. Alguns nomes mudam de interpretação conforme o contexto: construção pode designar o processo de construir ou o edifício resultante; pintura pode designar uma atividade ou uma obra. Portanto, a classificação deve considerar a leitura contextual e a convenção escolar. Não é suficiente perguntar se o objeto existe fisicamente, pois abstrações podem produzir consequências observáveis e seres ficcionais não precisam existir no mundo real."
+      ],
+      "worked": [
+        "Fada é concreto, embora seja um ser imaginário.",
+        "Coragem é abstrato, pois nomeia uma qualidade.",
+        "Compare 'A construção da ponte demorou dois anos' e 'A construção ocupa toda a esquina'. No primeiro trecho, construção designa um processo e recebe leitura abstrata; no segundo, pode designar uma edificação e recebe leitura concreta. Em 'A coragem do personagem impressionou a turma', coragem nomeia uma qualidade, personagem identifica uma entidade concebida e turma nomeia um conjunto de pessoas. Analise ainda 'A pintura exigiu paciência' e 'A pintura foi pendurada na parede': o contexto distingue atividade de objeto artístico. Explique cada classificação sem utilizar apenas o teste de possibilidade de tocar. Quando houver mais de uma leitura plausível, explicite a interpretação adotada."
+      ],
+      "warnings": [
+        "Não confunda concreto com real ou material."
+      ],
+      "check": [
+        "Classifique tristeza e dragão. Resposta: abstrato e concreto."
+      ]
+    },
+    "Simples, compostos, primitivos e derivados": {
+      "theory": [
+        "Substantivos simples apresentam uma base lexical; compostos resultam da combinação de duas ou mais bases. A presença de hífen não é critério suficiente.",
+        "Primitivos são considerados bases de formação de outras palavras na análise sincrônica; derivados resultam de processos como prefixação e sufixação.",
+        "Essas classificações representam dimensões diferentes. Uma palavra pode ser simples e derivada simultaneamente, como pedreiro, que deriva de pedra e possui uma base lexical.",
+        "As classificações simples e composto consideram a quantidade de bases lexicais; primitivo e derivado consideram relações de formação. Assim, uma palavra pode ser simples e derivada, como florista, que contém a base flor e o sufixo -ista. Guarda-chuva é composto, pois reúne duas bases, mesmo que funcione como uma única unidade lexical. A classificação como primitivo é relativa à análise sincrônica: flor serve de base para florista, florido e floreira, sem que isso implique ausência de história etimológica. Não se deve contar cada afixo como uma base independente. A grafia sem hífen também não elimina a composição, como se observa em passatempo e planalto."
+      ],
+      "worked": [
+        "Guarda-chuva é composto; chuva é simples.",
+        "Pedra é primitivo em relação a pedreiro, que é derivado.",
+        "Monte uma tabela com flor, florista, livraria, guarda-chuva e passatempo. Flor apresenta uma base e funciona como primitivo na família indicada; florista é simples e derivado por sufixação; livraria é simples e derivado de livro; guarda-chuva e passatempo são compostos, pois apresentam duas bases. Compare ainda deslealdade: apesar de apresentar prefixo e sufixo, possui uma base lexical principal, leal, e não se torna composto apenas pela quantidade de morfemas. Registre a estrutura de cada palavra e justifique as duas dimensões quando aplicáveis. A análise evita confundir número de letras, número de morfemas e número de bases lexicais."
+      ],
+      "warnings": [
+        "Não confunda número de bases com número de afixos."
+      ],
+      "check": [
+        "Classifique livraria quanto à composição e derivação. Resposta: simples e derivado."
+      ]
+    },
+    "Coletivos": {
+      "theory": [
+        "Substantivos coletivos designam conjuntos de seres ou elementos considerados como unidade. A forma singular pode representar uma pluralidade de integrantes.",
+        "O coletivo pode ser específico, como cardume para peixes, ou mais abrangente, como grupo. A seleção depende da natureza dos referentes e do contexto.",
+        "A concordância verbal com um coletivo singular isolado normalmente segue o singular. A presença de complementos plurais pode admitir variação em construções específicas.",
+        "O coletivo apresenta um conjunto como entidade gramaticalmente singular, embora seus integrantes sejam numerosos. Cardume designa peixes, rebanho designa animais agrupados em determinados contextos e arquipélago designa um conjunto de ilhas. Alguns coletivos têm aplicação mais ampla, como coleção, equipe e grupo. A escolha depende da natureza do conjunto e da situação comunicativa. O plural de um coletivo indica normalmente vários conjuntos, não apenas vários integrantes de um conjunto. Na concordância, o núcleo singular de um grupo coletivo costuma determinar verbo singular; construções partitivas ou especificadas podem apresentar particularidades. É importante distinguir significado plural do referente e número gramatical efetivamente expresso pelo substantivo."
+      ],
+      "worked": [
+        "O cardume atravessou o rio: cardume designa um conjunto de peixes.",
+        "A biblioteca possui um acervo: acervo designa uma coleção de bens ou obras.",
+        "Analise 'O cardume atravessou a região costeira' e 'Os cardumes atravessaram a região costeira'. Na primeira frase há um conjunto de peixes e concordância singular; na segunda, vários conjuntos e concordância plural. Em 'A equipe concluiu o projeto', equipe é núcleo singular do sujeito, embora represente várias pessoas. Compare com 'Os integrantes da equipe concluíram o projeto', em que integrantes é núcleo plural. Complete uma descrição com arquipélago, enxame e acervo, explicando respectivamente a referência a ilhas, abelhas e uma coleção de obras ou bens. Observe que o coletivo não determina quantidade exata de integrantes; ela precisa ser informada separadamente."
+      ],
+      "warnings": [
+        "Não confunda coletivo singular com substantivo flexionado no plural."
+      ],
+      "check": [
+        "Qual coletivo designa um conjunto de abelhas? Resposta: enxame."
+      ]
+    },
+    "Gênero dos substantivos": {
+      "theory": [
+        "O gênero gramatical organiza substantivos em masculino e feminino e orienta a concordância de artigos e adjetivos. Não corresponde necessariamente ao sexo biológico.",
+        "Substantivos biformes apresentam formas distintas, como menino e menina. Comuns de dois gêneros mantêm a forma e variam o determinante, como o estudante e a estudante.",
+        "Sobrecomuns possuem gênero fixo para pessoas de qualquer sexo, como a vítima. Epicenos possuem gênero fixo para animais, podendo receber macho ou fêmea para especificação.",
+        "O gênero é uma propriedade gramatical que organiza a concordância e não pode ser deduzido somente pela terminação. Problema é masculino, apesar do a final; mão é feminina, embora termine em o. Substantivos biformes podem apresentar alternância regular, como aluno e aluna, ou formas lexicalmente diferentes, como homem e mulher. Comuns de dois gêneros distinguem o gênero pelo determinante, como o intérprete e a intérprete. Sobrecomuns têm gênero gramatical fixo para pessoas, como a pessoa; epicenos têm gênero fixo para animais, como a onça, com especificação macho ou fêmea quando necessária. A escolha de artigos e adjetivos deve respeitar o núcleo nominal e o contexto referencial."
+      ],
+      "worked": [
+        "O artista e a artista exemplificam comum de dois gêneros.",
+        "A criança exemplifica sobrecomum; a cobra macho exemplifica epiceno.",
+        "Corrija 'A problema foi resolvida pela estudante atento'. A forma adequada é 'O problema foi resolvido pela estudante atenta'. Problema é masculino, e estudante admite o determinante feminino no contexto. Agora compare 'A vítima foi atendida' e 'O artista foi convidado': vítima conserva gênero feminino independentemente do sexo da pessoa, enquanto artista pode receber artigo masculino ou feminino. Em 'A onça macho foi observada', a concordância segue o substantivo feminino onça, enquanto macho especifica o sexo do animal. Classifique os exemplos e explique por que a concordância não pode ser decidida apenas pela última letra ou por características biológicas do referente."
+      ],
+      "warnings": [
+        "Não altere o gênero gramatical de sobrecomuns para indicar sexo."
+      ],
+      "check": [
+        "Classifique a palavra testemunha quanto ao gênero. Resposta: sobrecomum."
+      ]
+    },
+    "Número e plural": {
+      "theory": [
+        "A flexão de número distingue singular e plural. O padrão mais frequente acrescenta -s, mas outras terminações exigem alterações específicas.",
+        "Substantivos terminados em r e z geralmente recebem -es; os terminados em al, el, ol e ul costumam trocar l por is. Palavras terminadas em ão apresentam padrões distintos, como ões, ães e ãos.",
+        "O plural dos compostos depende da estrutura de seus elementos. A consulta lexical é importante em casos irregulares ou com variantes aceitas.",
+        "A formação do plural envolve padrões regulares e formas que precisam ser aprendidas lexicalmente. Casa passa a casas; professor, a professores; luz, a luzes; papel, a papéis; funil, a funis. Em substantivos terminados em ão, aparecem plurais como canções, pães e irmãos, sem uma regra única aplicável a todos. Alguns substantivos terminados em s permanecem invariáveis em determinados padrões de tonicidade, como lápis e ônibus. Nos compostos, a estrutura das bases influencia a flexão: guarda-chuvas e couves-flores exemplificam padrões diferentes. A flexão nominal deve ser acompanhada pela concordância dos determinantes e modificadores. Consulte fonte lexical em formas irregulares ou com mais de um plural admitido."
+      ],
+      "worked": [
+        "Flor torna-se flores; animal torna-se animais.",
+        "Pão torna-se pães; cidadão torna-se cidadãos.",
+        "Passe ao plural 'O papel importante', 'A luz intensa', 'O cidadão responsável' e 'O guarda-chuva novo'. As formas são 'Os papéis importantes', 'As luzes intensas', 'Os cidadãos responsáveis' e 'Os guarda-chuvas novos'. No primeiro caso, modifica-se a terminação de papel; no segundo, acrescenta-se -es; no terceiro, cidadão utiliza o plural em -ãos; no quarto, o elemento nominal do composto recebe a marca plural. Compare ainda 'O lápis azul' e 'Os lápis azuis': o substantivo permanece graficamente invariável, enquanto o artigo e o adjetivo indicam plural. Justifique cada alteração e revise a concordância de todo o grupo nominal."
+      ],
+      "warnings": [
+        "Não aplique uma única regra a todos os substantivos terminados em ão."
+      ],
+      "check": [
+        "Passe ao plural: papel, rapaz e irmão. Resposta: papéis, rapazes e irmãos."
+      ]
+    },
+    "Grau e efeitos de sentido": {
+      "theory": [
+        "Aumentativos e diminutivos podem ser formados por sufixos ou por construções analíticas. Eles expressam dimensão, avaliação ou atitude do falante.",
+        "O diminutivo pode indicar afeto, ironia, desprezo ou atenuação, conforme o contexto. O aumentativo também pode sugerir intensidade ou admiração.",
+        "Nem toda palavra terminada em -inho ou -ão representa grau produtivo. Algumas formas possuem significado lexical próprio, como portão em relação a porta.",
+        "Aumentativos e diminutivos não descrevem apenas dimensões mensuráveis. O contexto e a intenção comunicativa podem atribuir valor afetivo, depreciativo, irônico ou intensificador. Em 'Que livrinho interessante', o diminutivo pode indicar extensão reduzida ou apreciação; em 'Esse doutorzinho não me convence', pode sugerir depreciação. Formas analíticas, como casa pequena e livro enorme, expressam tamanho por modificadores. Formas sintéticas, como casinha e casarão, empregam sufixos e podem adquirir sentidos especializados. Portão, por exemplo, designa convencionalmente uma estrutura de acesso, não apenas uma porta aumentada. A identificação exige observar se o sentido permanece composicional ou se há lexicalização e reconhecer que o efeito avaliativo depende da situação."
+      ],
+      "worked": [
+        "Casinha pode indicar tamanho reduzido ou carinho.",
+        "Em 'Que problemão!', o aumentativo intensifica a avaliação negativa.",
+        "Compare 'A criança encontrou uma casinha de madeira' e 'Voltei para minha casinha depois de meses fora'. Na primeira frase, o diminutivo pode indicar dimensão física; na segunda, pode expressar afeto sem afirmar que a moradia é pequena. Em 'Espere um minutinho', a redução pode atenuar o pedido e produzir cortesia. Em 'Que golaço!', o aumentativo intensifica a avaliação positiva do gol, não suas dimensões. Reescreva cada exemplo com uma forma analítica, como casa pequena ou gol excelente, e observe quais efeitos permanecem e quais se perdem. A resposta deve relacionar o sufixo à intenção do falante, sem impor uma única interpretação fora de contexto."
+      ],
+      "warnings": [
+        "Não interprete diminutivos exclusivamente como indicação de tamanho."
+      ],
+      "check": [
+        "Explique 'Só um minutinho'. Resposta: diminutivo com efeito de atenuação ou cortesia."
+      ]
+    },
+    "Artigos definidos e indefinidos": {
+      "theory": [
+        "Artigos definidos o, a, os e as apresentam referentes como identificáveis no contexto. Indefinidos um, uma, uns e umas frequentemente introduzem referentes ainda não identificados.",
+        "Os artigos concordam em gênero e número com o núcleo nominal e podem substantivar palavras de outras classes. Sua presença também pode alterar a interpretação referencial.",
+        "O contraste entre artigo definido e indefinido depende da situação comunicativa. Um referente introduzido por artigo indefinido pode ser retomado por definido em frases seguintes.",
+        "O artigo organiza a interpretação referencial de um grupo nominal. Um indefinido pode introduzir uma entidade ainda não identificada pelo interlocutor; um definido pode retomá-la, indicar conhecimento compartilhado ou apresentar uma classe em leitura genérica. Em 'O ser humano precisa de água', o artigo não aponta necessariamente para um indivíduo particular. Em 'Um aluno entregou o trabalho', o indefinido pode referir-se a uma pessoa específica cuja identidade ainda não é informada. Artigos também participam de contrações com preposições, como do, na e aos. A escolha entre presença, ausência e tipo de artigo afeta a leitura, mas não deve ser reduzida à oposição absoluta entre conhecido e desconhecido."
+      ],
+      "worked": [
+        "'Vi um cachorro. O cachorro latiu': introdução e retomada do referente.",
+        "Em 'O estudar exige disciplina', o artigo substantiva o infinitivo.",
+        "Leia 'Uma pesquisadora apresentou um projeto. A pesquisadora explicou os objetivos do projeto'. Os indefinidos introduzem os referentes; os definidos retomam entidades já mencionadas. Em 'A pesquisadora entregou os documentos ao diretor', ao combina preposição a e artigo o. Compare com 'Uma pesquisadora entregou documentos a um diretor': a interpretação dos referentes é menos determinada para o leitor. Em 'O estudar requer constância', o artigo integra uma construção que substantiva o infinitivo. Escreva uma sequência de duas frases introduzindo uma entidade e retomando-a com artigo definido. Explique como essa escolha contribui para a continuidade temática, sem afirmar que todo artigo definido depende obrigatoriamente de uma menção anterior."
+      ],
+      "warnings": [
+        "Não confunda automaticamente o artigo um com o numeral um; observe o contexto."
+      ],
+      "check": [
+        "Explique a troca de 'uma professora' por 'a professora'. Resposta: o referente passa a ser apresentado como identificável."
+      ]
+    },
+    "Revisão contextualizada": {
+      "theory": [
+        "A análise nominal integra identificação do substantivo, classificação lexical, flexões e relações com determinantes. Cada dimensão deve ser examinada separadamente.",
+        "Em um texto, observe como artigos introduzem e retomam referentes e como substantivos próprios, comuns, concretos e abstratos organizam a informação.",
+        "A revisão deve verificar concordância e efeitos de sentido, justificando escolhas pela função no contexto. Classificações não substituem a interpretação do enunciado.",
+        "A leitura integrada de grupos nominais combina análise referencial, morfológica e sintática. Identifique primeiro o núcleo de cada grupo e a relação com seus determinantes; depois examine gênero, número e classificação lexical. Substantivos próprios individualizam referentes; comuns permitem categorização; coletivos apresentam conjuntos; abstratos podem nomear processos ou qualidades. Essas propriedades são independentes da função sintática. A mesma palavra pode ser sujeito em uma oração e objeto em outra. Em textos, artigos e retomadas nominais ajudam a manter a coesão, enquanto a concordância permite reconhecer vínculos entre constituintes. Uma revisão adequada deve justificar alterações de grafia e concordância sem modificar desnecessariamente a informação ou a perspectiva do autor."
+      ],
+      "worked": [
+        "'Uma equipe apresentou o projeto': equipe é coletivo singular e projeto é substantivo comum.",
+        "'A alegria das crianças contagiou a escola': alegria é abstrato e núcleo do sujeito.",
+        "Analise 'Uma equipe de estudantes visitou a biblioteca municipal. A equipe registrou a beleza do acervo e apresentou dois relatórios'. Equipe é substantivo coletivo singular, inicialmente determinado por uma e retomado por a; estudantes integra o complemento nominal do grupo coletivo; biblioteca é substantivo comum e núcleo do objeto direto da primeira oração. Beleza nomeia uma qualidade abstrata; acervo designa uma coleção; relatórios é núcleo plural do objeto direto final. Compare a reescrita 'Os estudantes visitaram a biblioteca' e explique por que o verbo passa ao plural. Identifique ainda os artigos e as contrações do e da quando presentes. A revisão demonstra a independência entre classificação lexical, referência e concordância."
+      ],
+      "warnings": [
+        "Não confunda classe gramatical com função sintática."
+      ],
+      "check": [
+        "Analise 'Os estudantes visitaram uma biblioteca'. Resposta: estudantes é núcleo do sujeito; biblioteca é núcleo do objeto direto; os é artigo definido e uma é indefinido."
+      ]
+    }
+  },
+  "Adjetivos e advérbios": {
+    "Adjetivos e caracterização": {
+      "theory": [
+        "O adjetivo atribui propriedades, estados ou classificações a um substantivo. Pode integrar o grupo nominal ou funcionar como predicativo, dependendo da estrutura da oração.",
+        "A posição do adjetivo pode modificar o sentido. Um grande homem sugere avaliação positiva, enquanto um homem grande pode indicar dimensão física.",
+        "A caracterização pode ser objetiva ou avaliativa. Em textos argumentativos, a escolha de adjetivos revela posicionamentos e contribui para a construção da imagem do referente.",
+        "Adjetivos podem classificar entidades, expressar avaliações ou atribuir estados circunstanciais. Em 'equipamento elétrico', elétrico delimita uma categoria; em 'equipamento excelente', excelente apresenta uma avaliação; em 'O equipamento ficou quente', quente funciona como predicativo e descreve um estado. A posição pode afetar interpretação, como em certo problema, que indica um problema não especificado, e problema certo, que pode indicar algo considerado correto ou inevitável, conforme o contexto. Nem todo adjetivo admite gradação em sua leitura classificatória. A análise deve distinguir a propriedade atribuída ao referente da função sintática exercida pelo adjetivo, observando também os efeitos argumentativos produzidos por escolhas avaliativas."
+      ],
+      "worked": [
+        "Em 'A estrada longa terminou', longa modifica estrada.",
+        "Em 'A estrada parecia longa', longa funciona como predicativo do sujeito.",
+        "Compare 'A antiga diretora retornou' e 'A diretora antiga retornou'. Na primeira construção, antiga tende a indicar que a pessoa anteriormente exercia o cargo; na segunda, pode indicar uma diretora de longa permanência ou outra leitura contextual. Em 'A diretora estava preocupada', preocupada funciona como predicativo do sujeito. Reescreva 'O relatório apresentou dados relevantes' como 'Os dados apresentados no relatório eram relevantes': o adjetivo mantém a atribuição de relevância, mas passa de modificador nominal a predicativo. Indique o núcleo caracterizado em cada frase e avalie se o adjetivo expressa classificação, estado ou julgamento. O exercício evidencia a relação entre estrutura e sentido."
+      ],
+      "warnings": [
+        "Não confunda classe gramatical com função sintática."
+      ],
+      "check": [
+        "Identifique o adjetivo em 'As crianças estavam felizes'. Resposta: felizes, predicativo do sujeito."
+      ]
+    },
+    "Adjetivos pátrios e relacionais": {
+      "theory": [
+        "Adjetivos pátrios indicam origem geográfica ou vínculo com uma localidade, como brasileiro, paulista e português.",
+        "Adjetivos relacionais classificam substantivos por sua associação com uma área, instituição ou matéria. Em política ambiental, ambiental estabelece relação com o meio ambiente.",
+        "Adjetivos relacionais geralmente não admitem gradação na leitura classificatória. O contexto, entretanto, pode permitir usos figurados ou avaliativos.",
+        "Adjetivos pátrios associam um referente a país, estado, cidade ou outra região, como brasileiro, mineiro e recifense. O vínculo pode expressar origem, pertencimento ou associação cultural, sem determinar necessariamente nacionalidade jurídica. Adjetivos relacionais classificam um substantivo por sua ligação a outra entidade ou domínio: energia solar relaciona-se ao Sol; política educacional, à educação; exame pulmonar, aos pulmões. Em leituras estritamente relacionais, intensificadores como muito normalmente não são adequados. Em usos figurados, entretanto, um mesmo adjetivo pode adquirir interpretação qualitativa. É importante reconhecer a relação efetivamente expressa, evitar generalizações culturais e observar que alguns gentílicos possuem formas alternativas consagradas."
+      ],
+      "worked": [
+        "Literatura brasileira indica vínculo com o Brasil.",
+        "Exame cardíaco indica relação com o coração, não intensidade de uma qualidade.",
+        "Analise 'A equipe brasileira apresentou uma pesquisa ambiental sobre energia solar'. Brasileira indica vínculo com o Brasil; ambiental relaciona pesquisa ao meio ambiente; solar relaciona energia ao Sol. Nenhum desses adjetivos, na leitura proposta, exige uma escala de intensidade. Compare 'uma atitude muito brasileira' em um contexto figurado: muito pode intensificar uma avaliação cultural feita pelo falante, mas essa expressão não mede objetivamente pertencimento nacional. Transforme 'pesquisa sobre educação' em 'pesquisa educacional' e 'doença do pulmão' em 'doença pulmonar', verificando se a relação é preservada. Identifique o núcleo modificado e explique por que o significado depende da combinação nominal."
+      ],
+      "warnings": [
+        "Não confunda paulista, relativo ao estado, com paulistano, relativo à cidade de São Paulo."
+      ],
+      "check": [
+        "Identifique a relação em 'energia solar'. Resposta: energia associada ao Sol."
+      ]
+    },
+    "Locuções adjetivas": {
+      "theory": [
+        "Locuções adjetivas são grupos de palavras que exercem função semelhante à de um adjetivo, frequentemente formados por preposição e substantivo.",
+        "A equivalência entre locução e adjetivo depende do sentido contextual. Nem toda locução possui um adjetivo correspondente que preserve exatamente a interpretação.",
+        "A análise deve verificar qual substantivo é modificado e qual relação é estabelecida. Um grupo preposicionado também pode funcionar como complemento nominal ou adjunto adverbial.",
+        "Um grupo preposicionado pode exercer função de modificador nominal e expressar origem, matéria, finalidade, posse ou relação temática. Em mesa de madeira, de madeira indica matéria; em encontro de estudantes, de estudantes caracteriza os participantes ou a vinculação do encontro; em luz do Sol, do Sol indica origem ou relação. A substituição por um adjetivo é possível em alguns casos, mas pode modificar o sentido: amor materno não equivale necessariamente a todo amor de mãe em qualquer contexto. Também existem grupos preposicionados que completam o significado de nomes, como necessidade de apoio, e grupos circunstanciais ligados ao verbo. A função deve ser determinada pela estrutura e pela interpretação."
+      ],
+      "worked": [
+        "Amor de mãe pode corresponder a amor materno.",
+        "Luz do Sol pode corresponder a luz solar.",
+        "Compare 'Compramos uma mesa de madeira' e 'Trabalhamos de manhã'. De madeira modifica mesa e indica matéria; de manhã situa temporalmente o trabalho, funcionando adverbialmente. Em 'A proteção dos dentes é importante', dos dentes pode integrar uma relação de complementação do nome proteção; a expressão proteção dentária apresenta uma reformulação possível, mas a troca não prova que toda construção preposicionada seja mero adjetivo. Analise ainda 'roupa de inverno' e 'roupa molhada': ambas caracterizam roupa, porém a primeira expressa finalidade ou adequação sazonal e a segunda atribui estado. Identifique o termo modificado e o tipo de relação antes de propor qualquer substituição."
+      ],
+      "warnings": [
+        "Não classifique toda expressão iniciada por de como locução adjetiva."
+      ],
+      "check": [
+        "Substitua 'proteção dos dentes' por expressão equivalente. Resposta possível: proteção dentária."
+      ]
+    },
+    "Concordância do adjetivo": {
+      "theory": [
+        "O adjetivo geralmente concorda em gênero e número com o substantivo a que se refere. Adjetivos uniformes apresentam a mesma forma para masculino e feminino.",
+        "Quando um adjetivo posposto modifica dois substantivos de gêneros diferentes, o masculino plural é uma possibilidade normativa; a concordância com o mais próximo também pode ocorrer em determinadas construções atributivas.",
+        "A função predicativa exige atenção à totalidade dos referentes. A interpretação deve indicar claramente se o adjetivo caracteriza um ou vários núcleos.",
+        "A concordância nominal estabelece relações de gênero e número entre o adjetivo e o substantivo caracterizado. Adjetivos biformes apresentam formas como novo e nova; uniformes, como feliz, não variam em gênero, embora possam flexionar em número. Quando há coordenação de substantivos, a concordância depende da posição do adjetivo, de sua função e da abrangência semântica. Em predicativos referentes a dois núcleos de gêneros diferentes, o masculino plural é a forma usual da norma-padrão. Na função atributiva, certas construções admitem concordância com o núcleo mais próximo, mas essa escolha pode gerar ambiguidade sobre quais elementos são caracterizados. A revisão deve favorecer clareza e respeitar a construção específica."
+      ],
+      "worked": [
+        "Meninas estudiosas: feminino plural.",
+        "O caderno e a mochila estavam novos: predicativo masculino plural.",
+        "Corrija 'As pesquisadoras ficaram satisfeito com os resultados'. A forma adequada é 'As pesquisadoras ficaram satisfeitas com os resultados', pois satisfeitas é predicativo do sujeito feminino plural. Em 'O relatório e a planilha estavam completos', completos refere-se a ambos os núcleos e apresenta masculino plural. Compare com 'O relatório estava completo e a planilha estava completa': a divisão em orações permite concordância individual e explicita a abrangência. Em 'As tarefas difíceis foram concluídas', difíceis é uniforme em gênero, mas recebe plural. Reescreva grupos ambíguos repetindo o adjetivo quando necessário. Justifique cada flexão pelo núcleo caracterizado e não pela simples proximidade de palavras."
+      ],
+      "warnings": [
+        "Não flexione advérbios como se fossem adjetivos."
+      ],
+      "check": [
+        "Corrija 'As tarefas ficaram difícil'. Resposta: As tarefas ficaram difíceis."
+      ]
+    },
+    "Grau comparativo": {
+      "theory": [
+        "O comparativo estabelece relação entre propriedades de dois referentes ou entre duas propriedades do mesmo referente.",
+        "As construções de superioridade, igualdade e inferioridade empregam, respectivamente, mais, tão e menos, associados a conectores comparativos adequados.",
+        "Alguns adjetivos apresentam comparativos sintéticos, como melhor e pior. Em certos contextos, formas analíticas são possíveis quando se comparam qualidades diferentes do mesmo referente.",
+        "O comparativo explicita uma relação de superioridade, igualdade ou inferioridade entre referentes ou propriedades. A construção precisa preservar o mesmo critério de comparação: altura pode ser comparada com altura, velocidade com velocidade. Em 'mais eficiente que', mais introduz superioridade; em 'tão eficiente quanto', tão introduz igualdade; em 'menos eficiente que', menos introduz inferioridade. Melhor, pior, maior e menor são formas sintéticas em usos consagrados. Entretanto, em comparações de duas qualidades atribuídas ao mesmo referente, construções como mais bom que rigoroso podem ser interpretáveis conforme o contexto, embora outras formulações sejam preferíveis por clareza. A interpretação também exige identificar o elemento de referência, às vezes omitido por estar recuperável."
+      ],
+      "worked": [
+        "Ana é mais alta que Pedro: superioridade.",
+        "Ana é tão alta quanto Pedro: igualdade.",
+        "Considere dois relatórios fictícios: A contém 12 páginas e B contém 18. Podemos dizer 'O relatório B é mais extenso que o A', pois comparamos a extensão pelo mesmo indicador. Se ambos tivessem 12 páginas, diríamos 'O relatório B é tão extenso quanto o A'. Em 'O relatório A é menos extenso que o B', a relação é expressa pela perspectiva inversa. Compare ainda 'Este método é melhor que o anterior': melhor é comparativo sintético de bom. Não confunda quantidade de páginas com qualidade do conteúdo, pois seriam critérios distintos. Formule uma comparação de desempenho explicitando o indicador utilizado e verifique se o segundo termo está claro."
+      ],
+      "warnings": [
+        "Evite mais melhor na comparação comum de qualidade."
+      ],
+      "check": [
+        "Transforme 'João é alto' em comparação de inferioridade com Ana. Resposta: João é menos alto que Ana."
+      ]
+    },
+    "Grau superlativo": {
+      "theory": [
+        "O superlativo intensifica uma propriedade ou destaca um referente em relação a um conjunto.",
+        "O superlativo absoluto pode ser analítico, com intensificadores como muito, ou sintético, com formas como altíssimo. O relativo compara um elemento com os demais de um grupo.",
+        "A formação sintética apresenta variantes e formas lexicalizadas, como paupérrimo e pobríssimo. A escolha depende da norma, do registro e do adjetivo empregado.",
+        "O superlativo absoluto expressa intensidade elevada sem exigir comparação explícita com um conjunto. Pode ser analítico, como muito difícil, ou sintético, como dificílimo. O relativo destaca um elemento em relação aos demais de uma classe: o mais difícil da lista ou o menos difícil da lista. A presença de artigo e de um conjunto de referência ajuda a identificar a leitura relativa. A formação sintética pode envolver alterações na base e formas eruditas consagradas, como celebérrimo e facílimo. Nem todo adjetivo apresenta uma forma sintética igualmente comum ou natural; em caso de dúvida, a construção analítica costuma oferecer clareza. O grau é uma escolha semântica e estilística, não uma medida objetiva sem critério declarado."
+      ],
+      "worked": [
+        "Muito rápido e rapidíssimo são superlativos absolutos.",
+        "A mais rápida da turma é superlativo relativo de superioridade.",
+        "Classifique 'O exercício é muito difícil', 'O exercício é dificílimo' e 'O exercício é o mais difícil do capítulo'. A primeira frase apresenta superlativo absoluto analítico; a segunda, absoluto sintético; a terceira, relativo de superioridade, pois destaca o exercício dentro do capítulo. Em 'É o menos difícil da lista', há relativo de inferioridade. Reescreva 'A tarefa é extremamente simples' com uma forma sintética possível, 'A tarefa é simplicíssima', e compare o registro. Ao avaliar uma afirmação como 'a melhor ferramenta', identifique o grupo de comparação e os critérios antes de tratá-la como conclusão verificável. A análise gramatical distingue intensificação subjetiva e comparação contextual."
+      ],
+      "warnings": [
+        "Não confunda superlativo relativo com comparação entre apenas dois referentes."
+      ],
+      "check": [
+        "Classifique 'extremamente difícil'. Resposta: superlativo absoluto analítico."
+      ]
+    },
+    "Advérbios de tempo e lugar": {
+      "theory": [
+        "Advérbios de tempo situam acontecimentos temporalmente; advérbios de lugar estabelecem referências espaciais.",
+        "Essas palavras podem modificar verbos ou incidir sobre a oração inteira. Seu sentido pode depender da situação de fala, como hoje, aqui e amanhã.",
+        "A mobilidade sintática permite deslocar muitos adjuntos adverbiais, embora a posição possa alterar a ênfase e a organização informacional.",
+        "Advérbios temporais podem localizar uma ação em relação ao momento da fala, como ontem e amanhã, ou organizar uma sequência, como depois e antes. Advérbios espaciais podem indicar localização relativa aos interlocutores, como aqui, aí e ali, ou relações de posição, como perto e longe. A referência de hoje depende da data de enunciação; a referência de aqui depende do lugar ou espaço discursivo em que a fala ocorre. Certos advérbios também contribuem para continuidade textual e contraste. Seu deslocamento pode alterar foco ou ênfase sem mudar necessariamente as condições básicas do acontecimento. É preciso distinguir advérbios de expressões preposicionadas que exercem função adverbial."
+      ],
+      "worked": [
+        "Ontem estudamos: ontem situa a ação no tempo.",
+        "Os livros estão ali: ali indica lugar.",
+        "Analise 'Ontem estudamos aqui; amanhã estudaremos lá'. Ontem e amanhã situam as ações no tempo; aqui e lá indicam referências espaciais. Se o enunciado for lido dias depois, a interpretação de ontem depende do momento original da fala. Reescreva 'Os alunos chegaram cedo à biblioteca' como 'Cedo, os alunos chegaram à biblioteca': cedo mantém valor temporal e o deslocamento destaca essa circunstância. À biblioteca é grupo preposicionado, não uma palavra pertencente à classe advérbio. Compare 'O livro está perto' e 'O livro está perto da janela', observando como a referência espacial se torna mais explícita. Identifique a circunstância e a forma linguística que a expressa."
+      ],
+      "warnings": [
+        "Não confunda advérbio com substantivo apenas porque ambos podem expressar tempo."
+      ],
+      "check": [
+        "Identifique os advérbios em 'Amanhã estaremos aqui'. Resposta: amanhã, tempo; aqui, lugar."
+      ]
+    },
+    "Advérbios de modo e intensidade": {
+      "theory": [
+        "Advérbios de modo caracterizam a maneira como uma ação ocorre. Advérbios de intensidade graduam propriedades, ações ou outros advérbios.",
+        "Muitos advérbios de modo terminam em -mente, mas essa terminação não é obrigatória. Bem e mal também podem indicar modo.",
+        "A classe depende da função contextual. Muito pode ser advérbio invariável em muito cansadas ou quantificador variável em muitas tarefas.",
+        "O advérbio de modo caracteriza a maneira de realização de uma ação, como cuidadosamente em ler cuidadosamente. O de intensidade modifica o grau de uma propriedade, ação ou outro advérbio, como muito em muito difícil e bastante em bastante longe. A distinção depende do elemento modificado, não da posição isolada. Formas terminadas em -mente podem expressar modo, avaliação, tempo ou outras relações, como provavelmente, atualmente e felizmente. Palavras como meio, bastante e muito podem apresentar funções distintas: meio cansada contém advérbio invariável, enquanto meia maçã contém numeral fracionário variável. O reconhecimento da classe exige analisar a relação sintática, o significado e a eventual flexão de gênero ou número."
+      ],
+      "worked": [
+        "Ela respondeu calmamente: modo.",
+        "As questões eram muito difíceis: intensidade.",
+        "Compare 'As estudantes estavam muito cansadas' e 'As estudantes tinham muitas tarefas'. Muito intensifica cansadas e permanece invariável; muitas quantifica tarefas e concorda com o substantivo. Em 'Elas responderam calmamente', calmamente caracteriza o modo de responder. Em 'Elas provavelmente responderão', provavelmente expressa avaliação de possibilidade, não maneira de execução. Corrija 'As funcionárias estavam meias preocupadas': meio é advérbio de intensidade, portanto a forma adequada é 'meio preocupadas'. Compare com 'Compraram meias porções', em que meias quantifica porções. Indique o elemento modificado em cada ocorrência e explique por que a terminação -mente ou a possibilidade de flexão não deve ser examinada fora do contexto."
+      ],
+      "warnings": [
+        "Não flexione muito quando modifica um adjetivo."
+      ],
+      "check": [
+        "Corrija 'Elas estavam meias cansadas'. Resposta: Elas estavam meio cansadas; meio é advérbio."
+      ]
+    },
+    "Locuções adverbiais": {
+      "theory": [
+        "Locuções adverbiais são grupos de palavras que desempenham função adverbial, expressando circunstâncias como tempo, lugar, modo ou causa.",
+        "Frequentemente apresentam preposição seguida de um grupo nominal. A classificação depende da relação semântica com o verbo ou a oração.",
+        "A posição e a extensão da locução podem influenciar a pontuação. Adjuntos adverbiais deslocados admitem ou exigem vírgula conforme a construção e a clareza.",
+        "Uma locução adverbial expressa circunstância por meio de um grupo de palavras. Em à noite, de madrugada e pela manhã, situa acontecimentos temporalmente; em com cuidado e às pressas, indica modo; em na biblioteca e junto à janela, pode indicar lugar. A mesma estrutura preposicional pode exercer função diferente conforme o termo a que se relaciona. Em livro de matemática, de matemática modifica o nome livro, enquanto em estudou de manhã, de manhã modifica a predicação verbal. A posição dos adjuntos circunstanciais pode influenciar a pontuação: expressões deslocadas e extensas costumam ser isoladas por vírgula, enquanto adjuntos curtos admitem variação conforme a estrutura e o efeito pretendido."
+      ],
+      "worked": [
+        "De manhã, estudamos: locução temporal.",
+        "Ele respondeu com cuidado: locução de modo.",
+        "Leia 'Durante a reunião, a equipe apresentou os resultados com clareza na sala principal'. Durante a reunião estabelece tempo; com clareza indica modo; na sala principal indica lugar no contexto apresentado. Reorganize a frase para 'A equipe apresentou os resultados com clareza durante a reunião, na sala principal'. A alteração da ordem pode mudar a distribuição da informação e a ênfase, sem exigir mudança de todos os significados. Compare 'A apresentação de resultados foi clara': de resultados relaciona-se ao substantivo apresentação e não desempenha automaticamente função adverbial. Classifique cada grupo indicando o termo modificado, a circunstância e a pontuação adequada. A atividade distingue locução, função sintática e organização discursiva."
+      ],
+      "warnings": [
+        "Não classifique uma locução apenas pela preposição inicial."
+      ],
+      "check": [
+        "Classifique 'às pressas' em 'Saiu às pressas'. Resposta: locução adverbial de modo."
+      ]
+    },
+    "Revisão: adjetivo ou advérbio?": {
+      "theory": [
+        "A distinção entre adjetivo e advérbio depende principalmente do termo modificado. Adjetivos caracterizam substantivos; advérbios podem modificar verbos, adjetivos, outros advérbios ou orações.",
+        "A concordância fornece uma pista importante: adjetivos geralmente variam em gênero e número, enquanto advérbios são invariáveis.",
+        "Algumas formas apresentam usos distintos sem mudança gráfica. Compare alto em muros altos e falar alto, observando a função sintática e o significado.",
+        "A diferença central está na relação estabelecida com outros elementos da oração. Adjetivos atribuem características a substantivos ou funcionam como predicativos; advérbios podem modificar verbos, adjetivos, outros advérbios ou a oração como um todo. Alguns adjetivos apresentam emprego adverbial invariável, como rápido em correr rápido e baixo em falar baixo. A concordância é uma pista, mas não resolve todos os casos: feliz é adjetivo uniforme em gênero e ainda pode variar em número. Também há palavras que mudam de classe conforme a construção, como bastante em bastantes motivos e bastante difícil. A análise deve identificar o núcleo modificado e verificar se a flexão se justifica pela função."
+      ],
+      "worked": [
+        "As atletas correram rápido: rápido funciona adverbialmente.",
+        "As atletas rápidas venceram: rápidas é adjetivo.",
+        "Compare 'As atletas rápidas chegaram' e 'As atletas correram rápido'. Rápidas modifica atletas e concorda em feminino plural; rápido modifica correram e permanece invariável no emprego adverbial. Em 'As atletas chegaram cansadas', cansadas funciona como predicativo, atribuindo um estado às atletas, apesar de ocorrer depois do verbo. Em 'As atletas chegaram muito cansadas', muito intensifica cansadas e é advérbio. Compare 'Elas tinham bastantes razões' e 'Elas estavam bastante animadas': no primeiro caso há quantificação nominal variável; no segundo, intensidade invariável. Justifique cada ocorrência pelo termo modificado e reescreva uma frase alterando a classe da palavra sem perder a coerência do enunciado."
+      ],
+      "warnings": [
+        "Não classifique palavras isoladas sem examinar o contexto."
+      ],
+      "check": [
+        "Compare 'Elas falam baixo' e 'As mesas são baixas'. Resposta: baixo tem função adverbial; baixas é adjetivo."
+      ]
+    }
   }
 };
