@@ -1,0 +1,150 @@
+{
+  "scope": "Pranchas vetoriais originais — bloco 02 urinário",
+  "status": "revisão anatômica especializada e visual em navegador pendentes",
+  "items": [
+    {
+      "id": 94,
+      "system": "urinario",
+      "original": "public/atlas-premium/urinario/03-ureteres-02.webp",
+      "schematic": "public/atlas-premium/urinario/03-ureteres-02-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-2-gross-anatomy-of-urine-transport",
+      "markers": 3
+    },
+    {
+      "id": 96,
+      "system": "urinario",
+      "original": "public/atlas-premium/urinario/03-ureteres-04.webp",
+      "schematic": "public/atlas-premium/urinario/03-ureteres-04-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-2-gross-anatomy-of-urine-transport",
+      "markers": 3
+    },
+    {
+      "id": 97,
+      "system": "urinario",
+      "original": "public/atlas-premium/urinario/04-bexiga-01.webp",
+      "schematic": "public/atlas-premium/urinario/04-bexiga-01-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-2-gross-anatomy-of-urine-transport",
+      "markers": 3
+    },
+    {
+      "id": 101,
+      "system": "urinario",
+      "original": "public/atlas-premium/urinario/05-uretra-01.webp",
+      "schematic": "public/atlas-premium/urinario/05-uretra-01-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-2-gross-anatomy-of-urine-transport",
+      "markers": 3
+    },
+    {
+      "id": 102,
+      "system": "urinario",
+      "original": "public/atlas-premium/urinario/05-uretra-02.webp",
+      "schematic": "public/atlas-premium/urinario/05-uretra-02-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-2-gross-anatomy-of-urine-transport",
+      "markers": 3
+    },
+    {
+      "id": 105,
+      "system": "urinario",
+      "original": "public/atlas-premium/urinario/06-filtracao-01.webp",
+      "schematic": "public/atlas-premium/urinario/06-filtracao-01-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-4-microscopic-anatomy-of-the-kidney",
+      "markers": 3
+    },
+    {
+      "id": 106,
+      "system": "urinario",
+      "original": "public/atlas-premium/urinario/06-filtracao-02.webp",
+      "schematic": "public/atlas-premium/urinario/06-filtracao-02-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-4-microscopic-anatomy-of-the-kidney",
+      "markers": 3
+    },
+    {
+      "id": 107,
+      "system": "urinario",
+      "original": "public/atlas-premium/urinario/06-filtracao-03.webp",
+      "schematic": "public/atlas-premium/urinario/06-filtracao-03-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-4-microscopic-anatomy-of-the-kidney",
+      "markers": 4
+    },
+    {
+      "id": 108,
+      "system": "urinario",
+      "original": "public/atlas-premium/urinario/06-filtracao-04.webp",
+      "schematic": "public/atlas-premium/urinario/06-filtracao-04-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-4-microscopic-anatomy-of-the-kidney",
+      "markers": 3
+    },
+    {
+      "id": 109,
+      "system": "urinario",
+      "original": "public/atlas-premium/urinario/07-reabsorcao-01.webp",
+      "schematic": "public/atlas-premium/urinario/07-reabsorcao-01-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-6-tubular-reabsorption",
+      "markers": 3
+    },
+    {
+      "id": 111,
+      "system": "urinario",
+      "original": "public/atlas-premium/urinario/07-reabsorcao-03.webp",
+      "schematic": "public/atlas-premium/urinario/07-reabsorcao-03-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-6-tubular-reabsorption",
+      "markers": 3
+    },
+    {
+      "id": 112,
+      "system": "urinario",
+      "original": "public/atlas-premium/urinario/07-reabsorcao-04.webp",
+      "schematic": "public/atlas-premium/urinario/07-reabsorcao-04-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-6-tubular-reabsorption",
+      "markers": 3
+    },
+    {
+      "id": 113,
+      "system": "urinario",
+      "original": "public/atlas-premium/urinario/08-equilibrio-hidrico-01.webp",
+      "schematic": "public/atlas-premium/urinario/08-equilibrio-hidrico-01-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-8-endocrine-regulation-of-kidney-function",
+      "markers": 3
+    },
+    {
+      "id": 114,
+      "system": "urinario",
+      "original": "public/atlas-premium/urinario/08-equilibrio-hidrico-02.webp",
+      "schematic": "public/atlas-premium/urinario/08-equilibrio-hidrico-02-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-8-endocrine-regulation-of-kidney-function",
+      "markers": 3
+    },
+    {
+      "id": 115,
+      "system": "urinario",
+      "original": "public/atlas-premium/urinario/08-equilibrio-hidrico-03.webp",
+      "schematic": "public/atlas-premium/urinario/08-equilibrio-hidrico-03-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-6-tubular-reabsorption",
+      "markers": 3
+    },
+    {
+      "id": 116,
+      "system": "urinario",
+      "original": "public/atlas-premium/urinario/08-equilibrio-hidrico-04.webp",
+      "schematic": "public/atlas-premium/urinario/08-equilibrio-hidrico-04-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-8-endocrine-regulation-of-kidney-function",
+      "markers": 3
+    }
+  ]
+}

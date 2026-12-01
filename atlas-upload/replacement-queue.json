@@ -9,11 +9,11 @@
   "instructions": "Enviar uma versão por ID no diretório de entrada. Não sobrescrever imagens publicadas nem desbloquear cenas retidas antes de revisão. O arquivo é uma fila de produção, não aprovação anatômica.",
   "summary": {
     "total": 276,
-    "mapped": 202,
-    "blocked": 74,
+    "mapped": 218,
+    "blocked": 58,
     "missing": 0,
     "pending": 0,
-    "markers": 608
+    "markers": 657
   },
   "by_system": {
     "cardiovascular": {
@@ -42,11 +42,11 @@
     },
     "urinario": {
       "total": 32,
-      "mapped": 16,
-      "blocked": 16,
+      "mapped": 32,
+      "blocked": 0,
       "missing": 0,
       "pending": 0,
-      "markers": 49
+      "markers": 98
     },
     "endocrino": {
       "total": 32,
@@ -136,198 +136,6 @@
       "destination": "public/atlas-premium/digestorio/07-intestino-delgado-04.webp",
       "scene": "Vilosidades e criptas intestinais em detalhe",
       "reason": "Imagem retida: projeções aparentam cavidades internas abertas; não distingue vilosidades e criptas histológicas corretamente.",
-      "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
-    },
-    {
-      "id": 94,
-      "system": "urinario",
-      "topic": "Ureteres",
-      "slug": "ureteres",
-      "status": "replacement_required",
-      "upload_name": "094.webp",
-      "destination": "public/atlas-premium/urinario/03-ureteres-02.webp",
-      "scene": "Ureter proximal e junção ureteropélvica",
-      "reason": "Imagem retida: A pelve se divide em dois ramos descendentes de maneira incompatível com a junção normal.",
-      "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
-    },
-    {
-      "id": 96,
-      "system": "urinario",
-      "topic": "Ureteres",
-      "slug": "ureteres",
-      "status": "replacement_required",
-      "upload_name": "096.webp",
-      "destination": "public/atlas-premium/urinario/03-ureteres-04.webp",
-      "scene": "Junção ureterovesical oblíqua",
-      "reason": "Imagem retida: A inserção tubular superior não demonstra a entrada posterolateral oblíqua típica do ureter na bexiga.",
-      "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
-    },
-    {
-      "id": 97,
-      "system": "urinario",
-      "topic": "Bexiga",
-      "slug": "bexiga",
-      "status": "replacement_required",
-      "upload_name": "097.webp",
-      "destination": "public/atlas-premium/urinario/04-bexiga-01.webp",
-      "scene": "Bexiga em contexto pélvico",
-      "reason": "Imagem retida: Os ureteres aparecem inseridos superiormente na bexiga, incompatíveis com a topografia dos óstios do trígono.",
-      "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
-    },
-    {
-      "id": 101,
-      "system": "urinario",
-      "topic": "Uretra",
-      "slug": "uretra",
-      "status": "replacement_required",
-      "upload_name": "101.webp",
-      "destination": "public/atlas-premium/urinario/05-uretra-01.webp",
-      "scene": "Uretra feminina em corte sagital pélvico",
-      "reason": "Imagem retida: A estrutura volumosa posterior à bexiga e as relações prostáticas não correspondem de forma confiável à anatomia masculina normal.",
-      "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
-    },
-    {
-      "id": 102,
-      "system": "urinario",
-      "topic": "Uretra",
-      "slug": "uretra",
-      "status": "replacement_required",
-      "upload_name": "102.webp",
-      "destination": "public/atlas-premium/urinario/05-uretra-02.webp",
-      "scene": "Uretra masculina e seus segmentos em corte sagital",
-      "reason": "Imagem retida: A topografia dos órgãos e o trajeto uretral aparecem deformados e não permitem delimitar os segmentos corretamente.",
-      "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
-    },
-    {
-      "id": 105,
-      "system": "urinario",
-      "topic": "Filtração",
-      "slug": "filtracao",
-      "status": "replacement_required",
-      "upload_name": "105.webp",
-      "destination": "public/atlas-premium/urinario/06-filtracao-01.webp",
-      "scene": "Corpúsculo renal e circulação glomerular",
-      "reason": "Imagem retida: A rede vascular inclui saída venosa diretamente do corpúsculo e múltiplas conexões que não demonstram a circulação glomerular normal.",
-      "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
-    },
-    {
-      "id": 106,
-      "system": "urinario",
-      "topic": "Filtração",
-      "slug": "filtracao",
-      "status": "replacement_required",
-      "upload_name": "106.webp",
-      "destination": "public/atlas-premium/urinario/06-filtracao-02.webp",
-      "scene": "Capilares glomerulares e arteríolas aferente/eferente",
-      "reason": "Imagem retida: O desenho contém vaso atravessando a região oposta ao polo vascular, comprometendo a identificação do trajeto do filtrado.",
-      "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
-    },
-    {
-      "id": 107,
-      "system": "urinario",
-      "topic": "Filtração",
-      "slug": "filtracao",
-      "status": "replacement_required",
-      "upload_name": "107.webp",
-      "destination": "public/atlas-premium/urinario/06-filtracao-03.webp",
-      "scene": "Barreira de filtração com endotélio, membrana basal e podócitos",
-      "reason": "Imagem retida: As camadas e os prolongamentos celulares são ambíguos; não se distinguem com segurança endotélio fenestrado, membrana basal e fendas de filtração.",
-      "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
-    },
-    {
-      "id": 108,
-      "system": "urinario",
-      "topic": "Filtração",
-      "slug": "filtracao",
-      "status": "replacement_required",
-      "upload_name": "108.webp",
-      "destination": "public/atlas-premium/urinario/06-filtracao-04.webp",
-      "scene": "Espaço de Bowman e continuidade com túbulo proximal",
-      "reason": "Imagem retida: A estrutura representada se assemelha a um órgão macroscópico e não a um corpúsculo renal funcional.",
-      "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
-    },
-    {
-      "id": 109,
-      "system": "urinario",
-      "topic": "Reabsorção",
-      "slug": "reabsorcao",
-      "status": "replacement_required",
-      "upload_name": "109.webp",
-      "destination": "public/atlas-premium/urinario/07-reabsorcao-01.webp",
-      "scene": "Túbulo proximal e capilares peritubulares",
-      "reason": "Imagem retida: A estrutura tubular espessada e a rede vascular não permitem reconhecer o segmento do néfron com segurança.",
-      "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
-    },
-    {
-      "id": 111,
-      "system": "urinario",
-      "topic": "Reabsorção",
-      "slug": "reabsorcao",
-      "status": "replacement_required",
-      "upload_name": "111.webp",
-      "destination": "public/atlas-premium/urinario/07-reabsorcao-03.webp",
-      "scene": "Alça de Henle em contexto medular",
-      "reason": "Imagem retida: A estrutura tubular forma um circuito fechado sem continuidade com outros segmentos, o que contraria a organização do néfron.",
-      "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
-    },
-    {
-      "id": 112,
-      "system": "urinario",
-      "topic": "Reabsorção",
-      "slug": "reabsorcao",
-      "status": "replacement_required",
-      "upload_name": "112.webp",
-      "destination": "public/atlas-premium/urinario/07-reabsorcao-04.webp",
-      "scene": "Túbulo distal e ducto coletor em contexto capilar",
-      "reason": "Imagem retida: Os tubos e vasos apresentam conexões e morfologia incompatíveis com uma representação inequívoca da rede peritubular.",
-      "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
-    },
-    {
-      "id": 113,
-      "system": "urinario",
-      "topic": "Equilíbrio hídrico",
-      "slug": "equilibrio-hidrico",
-      "status": "replacement_required",
-      "upload_name": "113.webp",
-      "destination": "public/atlas-premium/urinario/08-equilibrio-hidrico-01.webp",
-      "scene": "Rins e néfron em contexto de regulação hídrica",
-      "reason": "Imagem retida: O néfron aparece fora do rim e conectado de forma enganosa aos vasos renais macroscópicos, sem distinção dos trajetos sanguíneo e urinário.",
-      "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
-    },
-    {
-      "id": 114,
-      "system": "urinario",
-      "topic": "Equilíbrio hídrico",
-      "slug": "equilibrio-hidrico",
-      "status": "replacement_required",
-      "upload_name": "114.webp",
-      "destination": "public/atlas-premium/urinario/08-equilibrio-hidrico-02.webp",
-      "scene": "Ducto coletor e células principais",
-      "reason": "Imagem retida: O agrupamento celular não identifica glândula, receptor ou segmento tubular de forma confiável.",
-      "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
-    },
-    {
-      "id": 115,
-      "system": "urinario",
-      "topic": "Equilíbrio hídrico",
-      "slug": "equilibrio-hidrico",
-      "status": "replacement_required",
-      "upload_name": "115.webp",
-      "destination": "public/atlas-premium/urinario/08-equilibrio-hidrico-03.webp",
-      "scene": "Alça de Henle e gradiente medular ilustrado sem texto",
-      "reason": "Imagem retida: A ilustração apresenta conexões tubulares anômalas e tecido não identificável; não demonstra o mecanismo de regulação hídrica.",
-      "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
-    },
-    {
-      "id": 116,
-      "system": "urinario",
-      "topic": "Equilíbrio hídrico",
-      "slug": "equilibrio-hidrico",
-      "status": "replacement_required",
-      "upload_name": "116.webp",
-      "destination": "public/atlas-premium/urinario/08-equilibrio-hidrico-04.webp",
-      "scene": "Hipotálamo, neuro-hipófise e rins em composição anatômica única",
-      "reason": "Imagem retida: A representação liga diretamente uma estrutura semelhante à hipófise aos vasos renais, sem correspondência anatômica; requer nova ilustração.",
       "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
     },
     {
@@ -1068,6 +876,150 @@
       "schematic": "public/atlas-premium/sentidos/04-visao-03-schematic.svg",
       "previous_status": "missing",
       "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-2-central-processing",
+      "markers": 3
+    },
+    {
+      "id": 94,
+      "system": "urinario",
+      "original": "public/atlas-premium/urinario/03-ureteres-02.webp",
+      "schematic": "public/atlas-premium/urinario/03-ureteres-02-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-2-gross-anatomy-of-urine-transport",
+      "markers": 3
+    },
+    {
+      "id": 96,
+      "system": "urinario",
+      "original": "public/atlas-premium/urinario/03-ureteres-04.webp",
+      "schematic": "public/atlas-premium/urinario/03-ureteres-04-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-2-gross-anatomy-of-urine-transport",
+      "markers": 3
+    },
+    {
+      "id": 97,
+      "system": "urinario",
+      "original": "public/atlas-premium/urinario/04-bexiga-01.webp",
+      "schematic": "public/atlas-premium/urinario/04-bexiga-01-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-2-gross-anatomy-of-urine-transport",
+      "markers": 3
+    },
+    {
+      "id": 101,
+      "system": "urinario",
+      "original": "public/atlas-premium/urinario/05-uretra-01.webp",
+      "schematic": "public/atlas-premium/urinario/05-uretra-01-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-2-gross-anatomy-of-urine-transport",
+      "markers": 3
+    },
+    {
+      "id": 102,
+      "system": "urinario",
+      "original": "public/atlas-premium/urinario/05-uretra-02.webp",
+      "schematic": "public/atlas-premium/urinario/05-uretra-02-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-2-gross-anatomy-of-urine-transport",
+      "markers": 3
+    },
+    {
+      "id": 105,
+      "system": "urinario",
+      "original": "public/atlas-premium/urinario/06-filtracao-01.webp",
+      "schematic": "public/atlas-premium/urinario/06-filtracao-01-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-4-microscopic-anatomy-of-the-kidney",
+      "markers": 3
+    },
+    {
+      "id": 106,
+      "system": "urinario",
+      "original": "public/atlas-premium/urinario/06-filtracao-02.webp",
+      "schematic": "public/atlas-premium/urinario/06-filtracao-02-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-4-microscopic-anatomy-of-the-kidney",
+      "markers": 3
+    },
+    {
+      "id": 107,
+      "system": "urinario",
+      "original": "public/atlas-premium/urinario/06-filtracao-03.webp",
+      "schematic": "public/atlas-premium/urinario/06-filtracao-03-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-4-microscopic-anatomy-of-the-kidney",
+      "markers": 4
+    },
+    {
+      "id": 108,
+      "system": "urinario",
+      "original": "public/atlas-premium/urinario/06-filtracao-04.webp",
+      "schematic": "public/atlas-premium/urinario/06-filtracao-04-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-4-microscopic-anatomy-of-the-kidney",
+      "markers": 3
+    },
+    {
+      "id": 109,
+      "system": "urinario",
+      "original": "public/atlas-premium/urinario/07-reabsorcao-01.webp",
+      "schematic": "public/atlas-premium/urinario/07-reabsorcao-01-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-6-tubular-reabsorption",
+      "markers": 3
+    },
+    {
+      "id": 111,
+      "system": "urinario",
+      "original": "public/atlas-premium/urinario/07-reabsorcao-03.webp",
+      "schematic": "public/atlas-premium/urinario/07-reabsorcao-03-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-6-tubular-reabsorption",
+      "markers": 3
+    },
+    {
+      "id": 112,
+      "system": "urinario",
+      "original": "public/atlas-premium/urinario/07-reabsorcao-04.webp",
+      "schematic": "public/atlas-premium/urinario/07-reabsorcao-04-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-6-tubular-reabsorption",
+      "markers": 3
+    },
+    {
+      "id": 113,
+      "system": "urinario",
+      "original": "public/atlas-premium/urinario/08-equilibrio-hidrico-01.webp",
+      "schematic": "public/atlas-premium/urinario/08-equilibrio-hidrico-01-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-8-endocrine-regulation-of-kidney-function",
+      "markers": 3
+    },
+    {
+      "id": 114,
+      "system": "urinario",
+      "original": "public/atlas-premium/urinario/08-equilibrio-hidrico-02.webp",
+      "schematic": "public/atlas-premium/urinario/08-equilibrio-hidrico-02-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-8-endocrine-regulation-of-kidney-function",
+      "markers": 3
+    },
+    {
+      "id": 115,
+      "system": "urinario",
+      "original": "public/atlas-premium/urinario/08-equilibrio-hidrico-03.webp",
+      "schematic": "public/atlas-premium/urinario/08-equilibrio-hidrico-03-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-6-tubular-reabsorption",
+      "markers": 3
+    },
+    {
+      "id": 116,
+      "system": "urinario",
+      "original": "public/atlas-premium/urinario/08-equilibrio-hidrico-04.webp",
+      "schematic": "public/atlas-premium/urinario/08-equilibrio-hidrico-04-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-8-endocrine-regulation-of-kidney-function",
       "markers": 3
     }
   ]

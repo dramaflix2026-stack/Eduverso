@@ -1622,10 +1622,32 @@ export const sceneOverrides:Record<number,Partial<ExpandedScene>&{blocked?:boole
     ]
   },
   "94": {
-    "label": "Junção pieloureteral",
-    "description": "Imagem retida: A pelve se divide em dois ramos descendentes de maneira incompatível com a junção normal.",
-    "blocked": true,
-    "mapped": false
+    "label": "Pelve renal e ureter proximal",
+    "description": "Esquema vetorial didático original, sem escala. A pelve renal converge em um único ureter; corte simplificado do rim.",
+    "blocked": false,
+    "mapped": true,
+    "file": "03-ureteres-02-schematic.svg",
+    "ready": true,
+    "points": [
+      {
+        "name": "Pelve renal",
+        "x": 45,
+        "y": 47,
+        "description": "Recebe urina dos cálices renais."
+      },
+      {
+        "name": "Junção ureteropélvica",
+        "x": 54,
+        "y": 55,
+        "description": "Transição entre a pelve renal e o ureter."
+      },
+      {
+        "name": "Ureter proximal",
+        "x": 55,
+        "y": 74,
+        "description": "Conduz urina em direção à bexiga."
+      }
+    ]
   },
   "95": {
     "label": "Parede ureteral — esquema",
@@ -1655,16 +1677,60 @@ export const sceneOverrides:Record<number,Partial<ExpandedScene>&{blocked?:boole
     "ready": true
   },
   "96": {
-    "label": "Junção ureterovesical",
-    "description": "Imagem retida: A inserção tubular superior não demonstra a entrada posterolateral oblíqua típica do ureter na bexiga.",
-    "blocked": true,
-    "mapped": false
+    "label": "Junção ureterovesical oblíqua",
+    "description": "Esquema vetorial didático original, sem escala. Corte localizado da parede vesical com um ureter atravessando obliquamente o músculo e desembocando na luz.",
+    "blocked": false,
+    "mapped": true,
+    "file": "03-ureteres-04-schematic.svg",
+    "ready": true,
+    "points": [
+      {
+        "name": "Ureter",
+        "x": 23,
+        "y": 20,
+        "description": "Conduz a urina até a bexiga."
+      },
+      {
+        "name": "Trajeto intramural oblíquo",
+        "x": 47,
+        "y": 44,
+        "description": "O túnel oblíquo auxilia o mecanismo antirrefluxo."
+      },
+      {
+        "name": "Óstio ureteral",
+        "x": 66,
+        "y": 62,
+        "description": "Abertura do ureter para a luz vesical."
+      }
+    ]
   },
   "97": {
-    "label": "Bexiga na pelve",
-    "description": "Imagem retida: Os ureteres aparecem inseridos superiormente na bexiga, incompatíveis com a topografia dos óstios do trígono.",
-    "blocked": true,
-    "mapped": false
+    "label": "Bexiga, trígono e ureteres",
+    "description": "Esquema vetorial didático original, sem escala. Vista anterior simplificada dentro da pelve; os dois ureteres entram na região inferoposterior, projetada no corte.",
+    "blocked": false,
+    "mapped": true,
+    "file": "04-bexiga-01-schematic.svg",
+    "ready": true,
+    "points": [
+      {
+        "name": "Óstio ureteral",
+        "x": 32,
+        "y": 63,
+        "description": "Uma das aberturas dos ureteres na base da bexiga."
+      },
+      {
+        "name": "Trígono vesical",
+        "x": 50,
+        "y": 68,
+        "description": "Região triangular entre os óstios ureterais e o uretral interno."
+      },
+      {
+        "name": "Uretra",
+        "x": 50,
+        "y": 86,
+        "description": "Conduz urina para fora da bexiga."
+      }
+    ]
   },
   "98": {
     "label": "Trígono vesical",
@@ -1742,16 +1808,60 @@ export const sceneOverrides:Record<number,Partial<ExpandedScene>&{blocked?:boole
     ]
   },
   "101": {
-    "label": "Uretra masculina em corte sagital",
-    "description": "Imagem retida: A estrutura volumosa posterior à bexiga e as relações prostáticas não correspondem de forma confiável à anatomia masculina normal.",
-    "blocked": true,
-    "mapped": false
+    "label": "Uretra feminina em corte sagital",
+    "description": "Esquema vetorial didático original, sem escala. Vista sagital esquemática, anterior à esquerda. Bexiga e uretra situam-se anteriormente à vagina; reto posteriormente.",
+    "blocked": false,
+    "mapped": true,
+    "file": "05-uretra-01-schematic.svg",
+    "ready": true,
+    "points": [
+      {
+        "name": "Bexiga",
+        "x": 30,
+        "y": 42,
+        "description": "Armazena a urina anteriormente ao útero e à vagina."
+      },
+      {
+        "name": "Uretra feminina",
+        "x": 33,
+        "y": 62,
+        "description": "Canal curto que se abre no vestíbulo, anteriormente à abertura vaginal."
+      },
+      {
+        "name": "Vagina",
+        "x": 50,
+        "y": 64,
+        "description": "Canal situado posteriormente à uretra."
+      }
+    ]
   },
   "102": {
-    "label": "Trajeto uretral masculino",
-    "description": "Imagem retida: A topografia dos órgãos e o trajeto uretral aparecem deformados e não permitem delimitar os segmentos corretamente.",
-    "blocked": true,
-    "mapped": false
+    "label": "Segmentos da uretra masculina",
+    "description": "Esquema vetorial didático original, sem escala. Esquema sagital com bexiga, próstata, segmento membranáceo e trajeto esponjoso. Anterior à esquerda.",
+    "blocked": false,
+    "mapped": true,
+    "file": "05-uretra-02-schematic.svg",
+    "ready": true,
+    "points": [
+      {
+        "name": "Uretra prostática",
+        "x": 31,
+        "y": 59,
+        "description": "Atravessa a próstata."
+      },
+      {
+        "name": "Uretra membranácea",
+        "x": 31,
+        "y": 70,
+        "description": "Segmento curto que atravessa a região do esfíncter externo."
+      },
+      {
+        "name": "Uretra esponjosa",
+        "x": 19,
+        "y": 81,
+        "description": "Percorre o corpo esponjoso do pênis."
+      }
+    ]
   },
   "103": {
     "label": "Parede do canal urinário — esquema",
@@ -1806,34 +1916,150 @@ export const sceneOverrides:Record<number,Partial<ExpandedScene>&{blocked?:boole
     ]
   },
   "105": {
-    "label": "Vascularização glomerular",
-    "description": "Imagem retida: A rede vascular inclui saída venosa diretamente do corpúsculo e múltiplas conexões que não demonstram a circulação glomerular normal.",
-    "blocked": true,
-    "mapped": false
+    "label": "Corpúsculo renal e circulação glomerular",
+    "description": "Esquema vetorial didático original, sem escala. O sangue entra e sai pelo polo vascular; o filtrado segue pelo polo urinário separado.",
+    "blocked": false,
+    "mapped": true,
+    "file": "06-filtracao-01-schematic.svg",
+    "ready": true,
+    "points": [
+      {
+        "name": "Glomérulo",
+        "x": 56,
+        "y": 40,
+        "description": "Tufo de capilares envolvido pela cápsula."
+      },
+      {
+        "name": "Polo vascular",
+        "x": 34,
+        "y": 32,
+        "description": "Região das arteríolas aferente e eferente."
+      },
+      {
+        "name": "Saída tubular",
+        "x": 53,
+        "y": 74,
+        "description": "O filtrado passa do espaço capsular ao túbulo proximal."
+      }
+    ]
   },
   "106": {
-    "label": "Polos do corpúsculo renal",
-    "description": "Imagem retida: O desenho contém vaso atravessando a região oposta ao polo vascular, comprometendo a identificação do trajeto do filtrado.",
-    "blocked": true,
-    "mapped": false
+    "label": "Capilares e arteríolas glomerulares",
+    "description": "Esquema vetorial didático original, sem escala. Esquema da rede capilar; o vaso aferente entra e o eferente sai do mesmo polo. Diâmetros são ilustrativos.",
+    "blocked": false,
+    "mapped": true,
+    "file": "06-filtracao-02-schematic.svg",
+    "ready": true,
+    "points": [
+      {
+        "name": "Arteríola aferente",
+        "x": 19,
+        "y": 32,
+        "description": "Leva sangue ao glomérulo."
+      },
+      {
+        "name": "Capilares glomerulares",
+        "x": 59,
+        "y": 43,
+        "description": "Filtram parte do plasma através da barreira glomerular."
+      },
+      {
+        "name": "Arteríola eferente",
+        "x": 18,
+        "y": 48,
+        "description": "Leva sangue para fora do glomérulo."
+      }
+    ]
   },
   "107": {
     "label": "Barreira de filtração glomerular",
-    "description": "Imagem retida: As camadas e os prolongamentos celulares são ambíguos; não se distinguem com segurança endotélio fenestrado, membrana basal e fendas de filtração.",
-    "blocked": true,
-    "mapped": false
+    "description": "Esquema vetorial didático original, sem escala. Esquema ampliado da sequência sangue, endotélio fenestrado, membrana basal e pedicelos dos podócitos. Não é imagem histológica.",
+    "blocked": false,
+    "mapped": true,
+    "file": "06-filtracao-03-schematic.svg",
+    "ready": true,
+    "points": [
+      {
+        "name": "Endotélio fenestrado",
+        "x": 32,
+        "y": 35,
+        "description": "Primeira camada da barreira, voltada ao sangue."
+      },
+      {
+        "name": "Membrana basal glomerular",
+        "x": 50,
+        "y": 44,
+        "description": "Camada extracelular seletiva entre endotélio e podócitos."
+      },
+      {
+        "name": "Pedicelos dos podócitos",
+        "x": 67,
+        "y": 55,
+        "description": "Delimitam fendas de filtração entre prolongamentos."
+      },
+      {
+        "name": "Espaço urinário",
+        "x": 15,
+        "y": 77,
+        "description": "Recebe o ultrafiltrado."
+      }
+    ]
   },
   "108": {
-    "label": "Trajeto do filtrado",
-    "description": "Imagem retida: A estrutura representada se assemelha a um órgão macroscópico e não a um corpúsculo renal funcional.",
-    "blocked": true,
-    "mapped": false
+    "label": "Espaço capsular e túbulo proximal",
+    "description": "Esquema vetorial didático original, sem escala. Vista ampliada do polo urinário. A cavidade que recebe o filtrado continua com o túbulo proximal.",
+    "blocked": false,
+    "mapped": true,
+    "file": "06-filtracao-04-schematic.svg",
+    "ready": true,
+    "points": [
+      {
+        "name": "Espaço de Bowman",
+        "x": 61,
+        "y": 47,
+        "description": "Região entre o tufo capilar e a cápsula parietal que recebe o filtrado."
+      },
+      {
+        "name": "Polo urinário",
+        "x": 48,
+        "y": 58,
+        "description": "Continuidade com o túbulo proximal."
+      },
+      {
+        "name": "Túbulo proximal",
+        "x": 66,
+        "y": 76,
+        "description": "Inicia a reabsorção tubular do filtrado."
+      }
+    ]
   },
   "109": {
-    "label": "Reabsorção tubular",
-    "description": "Imagem retida: A estrutura tubular espessada e a rede vascular não permitem reconhecer o segmento do néfron com segurança.",
-    "blocked": true,
-    "mapped": false
+    "label": "Túbulo proximal e capilares peritubulares",
+    "description": "Esquema vetorial didático original, sem escala. Túbulo convoluto e rede sanguínea adjacente, sem comunicação direta entre as luzes.",
+    "blocked": false,
+    "mapped": true,
+    "file": "07-reabsorcao-01-schematic.svg",
+    "ready": true,
+    "points": [
+      {
+        "name": "Túbulo proximal",
+        "x": 57,
+        "y": 18,
+        "description": "Reabsorve a maior parte de água e solutos filtrados."
+      },
+      {
+        "name": "Capilar peritubular",
+        "x": 87,
+        "y": 40,
+        "description": "Recebe substâncias reabsorvidas pelo epitélio tubular."
+      },
+      {
+        "name": "Interstício",
+        "x": 34,
+        "y": 55,
+        "description": "Espaço entre túbulo e capilares pelo qual passam substâncias reabsorvidas."
+      }
+    ]
   },
   "110": {
     "label": "Epitélio tubular e capilares",
@@ -1861,40 +2087,172 @@ export const sceneOverrides:Record<number,Partial<ExpandedScene>&{blocked?:boole
     ]
   },
   "111": {
-    "label": "Alça de Henle e vasos",
-    "description": "Imagem retida: A estrutura tubular forma um circuito fechado sem continuidade com outros segmentos, o que contraria a organização do néfron.",
-    "blocked": true,
-    "mapped": false
+    "label": "Alça de Henle em contexto medular",
+    "description": "Esquema vetorial didático original, sem escala. Córtex acima e medula abaixo da divisão horizontal; os ramos tubulares continuam para fora da vista superior.",
+    "blocked": false,
+    "mapped": true,
+    "file": "07-reabsorcao-03-schematic.svg",
+    "ready": true,
+    "points": [
+      {
+        "name": "Ramo descendente",
+        "x": 29,
+        "y": 60,
+        "description": "Conduz fluido tubular em direção à medula."
+      },
+      {
+        "name": "Curvatura da alça",
+        "x": 42,
+        "y": 84,
+        "description": "Conecta os ramos descendente e ascendente."
+      },
+      {
+        "name": "Ramo ascendente espesso",
+        "x": 55,
+        "y": 25,
+        "description": "Transporta sais para o interstício e é pouco permeável à água."
+      }
+    ]
   },
   "112": {
-    "label": "Capilares peritubulares",
-    "description": "Imagem retida: Os tubos e vasos apresentam conexões e morfologia incompatíveis com uma representação inequívoca da rede peritubular.",
-    "blocked": true,
-    "mapped": false
+    "label": "Túbulo distal, coletor e capilares",
+    "description": "Esquema vetorial didático original, sem escala. Representação funcional do segmento distal e do coletor com capilares vizinhos; os vasos permanecem independentes.",
+    "blocked": false,
+    "mapped": true,
+    "file": "07-reabsorcao-04-schematic.svg",
+    "ready": true,
+    "points": [
+      {
+        "name": "Túbulo distal",
+        "x": 31,
+        "y": 39,
+        "description": "Ajusta a composição eletrolítica do fluido tubular."
+      },
+      {
+        "name": "Ducto coletor",
+        "x": 78,
+        "y": 63,
+        "description": "Recebe fluido tubular de néfrons."
+      },
+      {
+        "name": "Capilares peritubulares",
+        "x": 40,
+        "y": 71,
+        "description": "Participam da troca de água e solutos com o tecido renal."
+      }
+    ]
   },
   "113": {
-    "label": "Rim e néfron integrados",
-    "description": "Imagem retida: O néfron aparece fora do rim e conectado de forma enganosa aos vasos renais macroscópicos, sem distinção dos trajetos sanguíneo e urinário.",
-    "blocked": true,
-    "mapped": false
+    "label": "Rim e néfron: regulação hídrica",
+    "description": "Esquema vetorial didático original, sem escala. Composição em dois painéis separados: rim à esquerda e ampliação conceitual do néfron à direita. Não existe conexão vascular entre o rim e o desenho ampliado.",
+    "blocked": false,
+    "mapped": true,
+    "file": "08-equilibrio-hidrico-01-schematic.svg",
+    "ready": true,
+    "points": [
+      {
+        "name": "Rim",
+        "x": 25,
+        "y": 46,
+        "description": "Órgão que regula o balanço de água e eletrólitos."
+      },
+      {
+        "name": "Corpúsculo renal",
+        "x": 63,
+        "y": 29,
+        "description": "Local da filtração inicial."
+      },
+      {
+        "name": "Ducto coletor",
+        "x": 90,
+        "y": 59,
+        "description": "A permeabilidade à água pode variar com a ação hormonal."
+      }
+    ]
   },
   "114": {
-    "label": "Controle hormonal renal",
-    "description": "Imagem retida: O agrupamento celular não identifica glândula, receptor ou segmento tubular de forma confiável.",
-    "blocked": true,
-    "mapped": false
+    "label": "Célula principal do ducto coletor",
+    "description": "Esquema vetorial didático original, sem escala. Esquema de transporte de água: luz à esquerda, célula central e interstício à direita; canais representados em azul.",
+    "blocked": false,
+    "mapped": true,
+    "file": "08-equilibrio-hidrico-02-schematic.svg",
+    "ready": true,
+    "points": [
+      {
+        "name": "Luz do coletor",
+        "x": 17,
+        "y": 50,
+        "description": "Contém o fluido tubular."
+      },
+      {
+        "name": "Aquaporina apical",
+        "x": 30,
+        "y": 42,
+        "description": "A vasopressina aumenta a inserção de aquaporina-2 na membrana apical."
+      },
+      {
+        "name": "Membrana basolateral",
+        "x": 72,
+        "y": 56,
+        "description": "Aquaporinas basolaterais permitem passagem de água para o interstício."
+      }
+    ]
   },
   "115": {
-    "label": "Ducto coletor e equilíbrio hídrico",
-    "description": "Imagem retida: A ilustração apresenta conexões tubulares anômalas e tecido não identificável; não demonstra o mecanismo de regulação hídrica.",
-    "blocked": true,
-    "mapped": false
+    "label": "Alça de Henle e gradiente medular",
+    "description": "Esquema vetorial didático original, sem escala. O sombreado crescente representa qualitativamente o gradiente osmótico em direção à medula profunda; não indica valores quantitativos.",
+    "blocked": false,
+    "mapped": true,
+    "file": "08-equilibrio-hidrico-03-schematic.svg",
+    "ready": true,
+    "points": [
+      {
+        "name": "Ramo descendente",
+        "x": 24,
+        "y": 54,
+        "description": "A água pode sair do ramo descendente fino conforme o gradiente."
+      },
+      {
+        "name": "Ramo ascendente",
+        "x": 56,
+        "y": 44,
+        "description": "O transporte de sais contribui para o gradiente medular."
+      },
+      {
+        "name": "Medula profunda",
+        "x": 67,
+        "y": 82,
+        "description": "O interstício medular profundo apresenta maior osmolaridade em condições de concentração urinária."
+      }
+    ]
   },
   "116": {
-    "label": "Regulação hormonal dos rins",
-    "description": "Imagem retida: A representação liga diretamente uma estrutura semelhante à hipófise aos vasos renais, sem correspondência anatômica; requer nova ilustração.",
-    "blocked": true,
-    "mapped": false
+    "label": "Hipotálamo, neuro-hipófise e rins",
+    "description": "Esquema vetorial didático original, sem escala. Diagrama funcional do eixo da vasopressina. Estruturas encefálicas e rins são mostrados separadamente; a seta representa transporte hormonal pelo sangue, não conexão anatômica direta.",
+    "blocked": false,
+    "mapped": true,
+    "file": "08-equilibrio-hidrico-04-schematic.svg",
+    "ready": true,
+    "points": [
+      {
+        "name": "Região hipotalâmica",
+        "x": 47,
+        "y": 33,
+        "description": "Produz vasopressina em neurônios especializados."
+      },
+      {
+        "name": "Neuro-hipófise",
+        "x": 47,
+        "y": 46,
+        "description": "Libera vasopressina para a circulação."
+      },
+      {
+        "name": "Rim",
+        "x": 21,
+        "y": 75,
+        "description": "A vasopressina atua principalmente na regulação da permeabilidade à água nos ductos coletores."
+      }
+    ]
   },
   "117": {
     "label": "Região hipotalâmica no encéfalo",
