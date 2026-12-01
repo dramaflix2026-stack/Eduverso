@@ -3180,5 +3180,127 @@ export const mathDepthSupplement: Record<string, Record<string, Pick<DeepChapter
         "Para b=5, c=5 e A=60°, temos a²=25+25−2·5·5·(1/2)=25. Logo a=5, formando um triângulo equilátero. Se o ângulo fosse 90°, o resultado seria a=5√2. Para 120°, o cosseno vale −1/2 e a²=25+25+25=75, portanto a=5√3. Isso demonstra como o lado oposto cresce à medida que a abertura aumenta, mantendo os lados adjacentes fixos. Se os lados de um triângulo medem três, quatro e cinco, o cosseno do ângulo oposto ao lado cinco é (9+16−25)/(2·3·4)=0, confirmando o ângulo reto. A raiz positiva é utilizada porque o resultado representa comprimento."
       ]
     }
+  },
+  "Razões e proporções": {
+    "Conceitos e fundamentos": {
+      "theory": [
+        "Uma razão expressa a relação multiplicativa entre duas quantidades, na ordem em que foram apresentadas. Seu denominador deve ser diferente de zero. Quando as grandezas têm a mesma unidade, podemos convertê-las para uma unidade comum e simplificar a razão. Quando possuem unidades diferentes, o quociente pode produzir uma taxa, como reais por quilograma. Uma proporção é uma igualdade entre duas razões. A regra de três utiliza essa igualdade para determinar um valor desconhecido, mas exige identificar corretamente a relação entre as grandezas. Se o valor por unidade for constante, a relação será diretamente proporcional; se o produto das grandezas for constante, será inversamente proporcional."
+      ],
+      "worked": [
+        "Três cadernos custam R$ 15, supondo preço unitário constante. Divida 15 por três e encontre R$ 5 por caderno. Sete cadernos custarão 7·5=35 reais. Também podemos escrever 15/3=x/7 e resolver 3x=105, obtendo x=35. Se existir uma cobrança fixa de R$ 3 pela compra, o preço total deixa de ser diretamente proporcional à quantidade, pois a tarifa fixa não varia com o número de cadernos. Em uma situação com desconto por quantidade, o preço unitário também pode mudar. Antes de montar uma proporção, verifique se a hipótese de proporcionalidade realmente corresponde às condições descritas. Essa análise evita aplicar a regra de três a qualquer par de números apenas porque existe uma incógnita."
+      ]
+    },
+    "Proporcionalidade direta": {
+      "theory": [
+        "Duas grandezas são diretamente proporcionais quando existe uma constante k tal que y=kx. Para entradas não nulas, a razão y/x permanece igual a k. Multiplicar uma grandeza por um fator positivo multiplica a outra pelo mesmo fator. O gráfico da relação no plano cartesiano é uma reta que passa pela origem quando zero pertence ao domínio. Uma função afim com termo constante não nulo pode crescer a uma taxa constante sem apresentar proporcionalidade direta. Essa diferença é importante em tarifas que incluem uma parcela fixa, porque dobrar a quantidade não significa necessariamente dobrar o preço total."
+      ],
+      "worked": [
+        "Se quatro unidades custam R$ 20, o preço unitário é 20/4=5 reais. Sete unidades custam R$ 35 sob a mesma condição de preço. A proporção 20/4=x/7 produz 4x=140, confirmando o resultado. Se duas unidades adicionais forem compradas, o custo aumentará dez reais, independentemente da quantidade inicial. Compare com a tarifa T(n)=5n+8: quatro unidades custariam R$ 28 e oito custariam R$ 48, não R$ 56. Embora a taxa por unidade seja cinco, o quociente entre preço total e quantidade não permanece constante. Em uma tabela, teste a razão entre valores correspondentes antes de classificar o modelo. A proporcionalidade direta pressupõe que não haja componentes adicionais que alterem essa relação."
+      ]
+    },
+    "Proporcionalidade inversa": {
+      "theory": [
+        "Grandezas positivas são inversamente proporcionais quando seu produto permanece constante. A relação pode ser escrita y=k/x, com x diferente de zero. Ao multiplicar x por um fator positivo, y é dividido pelo mesmo fator. Em problemas de produtividade, esse modelo pressupõe que a produção por trabalhador ou máquina seja constante, que as contribuições possam ser somadas e que o tamanho do serviço não mude. A relação não é uma simples reta decrescente: o tempo diminui por fatores proporcionais quando a quantidade de recursos aumenta. Verifique também se existem etapas fixas ou dependências que impeçam o trabalho simultâneo."
+      ],
+      "worked": [
+        "Três máquinas iguais realizam um trabalho em doze horas. Se cada máquina opera à mesma taxa e o serviço pode ser dividido entre elas, o total necessário corresponde a 3·12=36 máquina-horas. Com seis máquinas, o tempo será 36/6=6 horas. Com nove máquinas, o modelo ideal fornece quatro horas. A constância do produto confirma os resultados. Se uma etapa de preparação consumir duas horas independentemente da quantidade de máquinas, não podemos dividir automaticamente toda a duração pelo fator de aumento dos equipamentos. É preciso separar a preparação do trabalho produtivo. O cálculo proporcional descreve uma hipótese de produtividade, não uma garantia de que qualquer sistema real terá o mesmo comportamento."
+      ]
+    },
+    "Escalas em mapas": {
+      "theory": [
+        "Uma escala numérica 1:n relaciona uma unidade de comprimento no desenho a n unidades de comprimento no objeto real, utilizando inicialmente a mesma unidade em ambos. Para calcular a distância real, multiplique a medida gráfica pelo denominador da escala. Para recuperar a distância gráfica, divida a medida real pelo denominador, depois de converter as unidades. Quanto maior o denominador, menor será a representação gráfica de um mesmo objeto. A escala é uma razão linear; áreas representadas variam com o quadrado do fator de escala, e volumes com seu cubo. Em mapas, a precisão também depende da projeção cartográfica e das condições de reprodução do documento."
+      ],
+      "worked": [
+        "Na escala 1:100.000, três centímetros no mapa correspondem a 300.000 centímetros no terreno. Como um quilômetro equivale a 100.000 centímetros, a distância real é três quilômetros. Uma distância de oito quilômetros ocuparia oito centímetros nesse mesmo mapa. Em escala 1:50.000, a mesma distância ocuparia dezesseis centímetros, porque cada centímetro representa meio quilômetro. Se um mapa for ampliado em uma impressão, sua escala numérica original pode deixar de corresponder às medidas realizadas com uma régua. Uma escala gráfica ampliada junto com o mapa pode ajudar a recuperar a relação. Não confunda três quilômetros em linha reta com a distância efetivamente percorrida por uma estrada sinuosa."
+      ]
+    },
+    "Regra de três inversa": {
+      "theory": [
+        "A regra de três inversa é adequada quando o aumento de uma grandeza reduz a outra pelo mesmo fator. Para dois pares correspondentes (x₁,y₁) e (x₂,y₂), escrevemos x₁y₁=x₂y₂. Essa igualdade expressa a constância do produto. Uma seta indicando sentidos opostos pode ajudar a organizar o raciocínio, mas o fundamento é o modelo inversamente proporcional, não apenas a aparência de uma grandeza aumentar enquanto a outra diminui. Antes do cálculo, confirme que o serviço total e a produtividade individual permanecem constantes. Em aplicações com números inteiros de máquinas ou pessoas, valores fracionários exigem interpretação adequada."
+      ],
+      "worked": [
+        "Três máquinas realizam um serviço em oito horas. O total é 3·8=24 máquina-horas. Com seis máquinas iguais, o tempo ideal será 24/6=4 horas. Se forem utilizadas quatro máquinas, o resultado será seis horas. Para verificar, multiplique quatro por seis e recupere as 24 máquina-horas. Se a pergunta solicitar quantas máquinas são necessárias para terminar em três horas, resolva n·3=24 e encontre oito máquinas. Uma regra de três direta produziria doze ou dezesseis horas em algumas dessas comparações, contradizendo a hipótese de produtividade constante. Em uma aplicação real, atrasos, capacidade limitada de trabalho simultâneo e diferenças de rendimento podem impedir a proporcionalidade inversa exata."
+      ]
+    },
+    "Razão entre grandezas": {
+      "theory": [
+        "A razão a:b pode ser representada por a/b, desde que b seja diferente de zero. Ela compara a primeira quantidade à segunda e, portanto, sua ordem não pode ser trocada sem alterar o significado. Simplificar uma razão significa dividir seus dois termos pelo mesmo fator não nulo, preservando o quociente. Quando comparamos grandezas de mesma natureza, converta suas unidades antes de simplificar. Para grandezas de naturezas diferentes, mantenha as unidades da taxa, como quilômetros por hora ou reais por litro. É importante distinguir uma razão parte a parte de uma razão parte a total, pois seus denominadores são diferentes e podem produzir interpretações percentuais distintas."
+      ],
+      "worked": [
+        "A razão de 15 para 20 é 15/20=3/4, ou 3:4. Se quinze unidades forem vermelhas e vinte azuis, a razão de vermelhas para azuis será 3:4. A proporção de vermelhas no conjunto completo será 15/(15+20)=3/7, aproximadamente 42,86%, e não 75%. A razão de azuis para vermelhas é 4:3, inversa da primeira. Para comparar 150 centímetros com dois metros, converta dois metros em 200 centímetros: 150/200=3/4. Já uma viagem de 150 quilômetros em duas horas produz taxa média de 75 km/h, cuja unidade não deve ser eliminada. Identificar o numerador e o denominador de acordo com a pergunta garante que a resposta represente a comparação solicitada."
+      ]
+    },
+    "Proporções e produto cruzado": {
+      "theory": [
+        "Uma proporção estabelece a igualdade a/b=c/d entre duas razões, com b e d não nulos. Multiplicando ambos os membros por bd, obtemos ad=bc, a propriedade fundamental das proporções. O produto cruzado é consequência de operações equivalentes sobre uma igualdade, não uma regra independente que possa ser aplicada sem condições. Quando existem incógnitas nos denominadores, registre os valores que tornam as expressões indefinidas antes de multiplicar. Uma solução algébrica que viole essas restrições não pertence à proporção original. Em problemas de medidas, verifique se cada razão utiliza grandezas correspondentes na mesma ordem, mantendo a consistência das unidades."
+      ],
+      "worked": [
+        "Se x/5=2/3, o produto cruzado fornece 3x=10, portanto x=10/3. A conferência é (10/3)/5=2/3. Em 4/6=y/15, obtemos 6y=60 e y=10. Se a relação for 6/(x−2)=3/4, devemos exigir x≠2. O produto cruzado resulta em 24=3(x−2), de onde x=10, valor permitido. Substituindo, 6/8=3/4. Uma igualdade como 2/3=4/6 é verdadeira porque 2·6=3·4=12. Contudo, 2/3=4/5 é falsa, pois os produtos cruzados são dez e doze. Esses exemplos mostram como a propriedade serve tanto para resolver uma incógnita quanto para testar a equivalência de razões."
+      ]
+    },
+    "Grandezas diretamente proporcionais": {
+      "theory": [
+        "A proporcionalidade direta mantém uma taxa unitária constante entre duas grandezas. Em uma relação de preço por massa, por exemplo, a constante pode ser expressa em reais por quilograma. Multiplicar a massa por um fator implica multiplicar o preço pelo mesmo fator, desde que não existam descontos, taxas fixas ou mudanças de preço unitário. Uma forma de verificar a relação é calcular a razão entre os valores de cada par disponível. Se todas as razões coincidirem, os dados são compatíveis com um modelo diretamente proporcional. A constante deve receber a unidade apropriada, pois isso esclarece a operação necessária para recuperar a grandeza desconhecida."
+      ],
+      "worked": [
+        "Quatro quilogramas de um produto custam R$ 28. A taxa unitária é 28/4=7 reais por quilograma. Sete quilogramas custam 7·7=49 reais. Meio quilograma custaria R$ 3,50, se a venda por frações de quilograma for permitida. Em uma tabela, os pares (2,14), (4,28) e (7,49) possuem a mesma razão preço/massa, igual a sete. Se for oferecido um desconto para compras acima de cinco quilogramas, a razão pode mudar nessa faixa e será necessário adaptar o modelo. Para a mesma taxa de sete reais por quilograma, um orçamento de R$ 70 permite adquirir dez quilogramas. O cálculo inverso usa divisão pelo preço unitário, mantendo a unidade de massa no resultado."
+      ]
+    },
+    "Grandezas inversamente proporcionais": {
+      "theory": [
+        "Em um modelo inversamente proporcional, o produto entre as grandezas correspondentes é constante. Se o tamanho de um serviço é fixo e cada pessoa contribui com a mesma produtividade, o número de pessoas multiplicado pelo tempo necessário representa a quantidade total de pessoa-dias. A duplicação da equipe reduz idealmente o tempo à metade, mas essa conclusão depende da possibilidade de distribuir o serviço. Aumentar o número de trabalhadores não elimina necessariamente etapas que devem ser realizadas em sequência. Portanto, identifique as condições do enunciado e separe componentes fixos de componentes proporcionais quando existirem."
+      ],
+      "worked": [
+        "Cinco pessoas realizam um serviço em oito dias, sob a hipótese de produtividade igual e constante. O trabalho corresponde a 5·8=40 pessoa-dias. Com dez pessoas, o tempo ideal será 40/10=4 dias. Com oito pessoas, será cinco dias. Para concluir o serviço em dois dias, o modelo exige vinte pessoas. Se apenas dez pessoas puderem trabalhar simultaneamente por limitação de espaço, o último resultado não será fisicamente realizável, embora seja matematicamente coerente com o modelo ideal. Para conferir uma resposta, multiplique o novo número de trabalhadores pelo tempo encontrado. O produto precisa reproduzir quarenta pessoa-dias. Se o tamanho do trabalho também mudar, a constante anterior não será mais suficiente."
+      ]
+    },
+    "Regra de três simples direta": {
+      "theory": [
+        "A regra de três simples direta relaciona dois pares de grandezas diretamente proporcionais, contendo três valores conhecidos e um desconhecido. Organize os pares em uma tabela conceitual com as unidades alinhadas. Em seguida, escreva a igualdade de razões mantendo a mesma ordem das grandezas. Também é possível resolver calculando a taxa unitária e multiplicando pela quantidade desejada, o que costuma oferecer uma interpretação mais clara. Se o resultado encontrado não acompanhar o sentido de variação previsto, revise a montagem. A regra de três pressupõe proporcionalidade e não se aplica automaticamente a funções com parcelas fixas."
+      ],
+      "worked": [
+        "Se seis ingressos custam R$ 90, cada ingresso custa 90/6=15 reais. Quatro ingressos custam 4·15=60 reais. Montando a proporção, 90/6=x/4 e 6x=360, encontramos o mesmo resultado. Se o preço unitário permanecer constante, dez ingressos custarão R$ 150. Para determinar quantos ingressos podem ser comprados com R$ 105, divida por quinze e obtenha sete. Quando o valor calculado para uma contagem não for inteiro, considere o maior número admissível conforme a situação, sem supor que uma fração de ingresso possa ser adquirida. Se houver uma taxa fixa de compra por pedido, inclua-a separadamente no modelo. Esse detalhe pode modificar tanto o preço total quanto a quantidade compatível com o orçamento."
+      ]
+    },
+    "Regra de três simples inversa": {
+      "theory": [
+        "Para uma regra de três inversa, organize os pares correspondentes e iguale seus produtos. Se x representa recursos disponíveis e y representa o tempo para executar um serviço fixo, a relação x₁y₁=x₂y₂ permite calcular a incógnita. Outra forma é escrever a razão entre as quantidades de recursos como a razão inversa entre os tempos. A montagem deve preservar a correspondência entre cada quantidade e sua duração. Uma relação inversa não significa apenas que uma grandeza diminui quando a outra aumenta; o produto precisa ser constante. Confirme que produtividade, jornada de trabalho e volume do serviço não foram alterados entre os cenários."
+      ],
+      "worked": [
+        "Quatro operários realizam um serviço em nove dias. O trabalho corresponde a 4·9=36 operário-dias. Com seis operários igualmente produtivos, o prazo será 36/6=6 dias. Podemos escrever 4/6=x/9, obtendo 6x=36 e x=6. Com doze operários, o modelo prevê três dias. Para concluir em quatro dias, seriam necessários nove operários. Se o problema também modificar a duração diária da jornada, será necessário trabalhar com operário-horas ou utilizar uma relação composta. O resultado de seis dias deve ser menor que nove porque a equipe aumentou, e o produto 6·6=36 confirma a proporcionalidade. Não troque apenas o sinal da operação: a inversão decorre da conservação da quantidade total de trabalho."
+      ]
+    },
+    "Regra de três composta": {
+      "theory": [
+        "A regra de três composta considera mais de duas grandezas e exige analisar a relação entre a incógnita e cada fator, mantendo os demais constantes. Em um modelo de produção, a quantidade de peças pode ser diretamente proporcional ao número de máquinas e às horas trabalhadas, quando todas operam com a mesma taxa. Para calcular o tempo necessário para um volume fixo, o número de máquinas exerce relação inversa. Uma estratégia segura consiste em identificar a taxa de produção por máquina-hora e reconstruir a quantidade desejada. Essa abordagem torna explícitas as hipóteses e facilita a verificação das unidades."
+      ],
+      "worked": [
+        "Três máquinas produzem sessenta peças em quatro horas. A taxa individual é 60/(3·4)=5 peças por máquina-hora. Seis máquinas em quatro horas produzem 6·4·5=120 peças. Se trabalharem durante cinco horas, a produção ideal será 6·5·5=150 peças. Para produzir 180 peças com seis máquinas, o tempo necessário será 180/(6·5)=6 horas. Comparando com o cenário inicial, a quantidade de peças foi triplicada e a equipe de máquinas foi duplicada, portanto o tempo é multiplicado por 3/2, passando de quatro para seis horas. Se a produtividade individual não for igual entre máquinas, utilize as taxas específicas de cada uma. A proporcionalidade composta é uma consequência do modelo adotado, não uma regra que dispense a análise das condições."
+      ]
+    },
+    "Escalas cartográficas": {
+      "theory": [
+        "A escala cartográfica expressa a razão entre uma distância medida no mapa e a distância real correspondente, utilizando unidades compatíveis. A escala 1:100.000 significa que um centímetro gráfico representa cem mil centímetros no terreno, equivalentes a um quilômetro. Uma escala de denominador menor costuma representar uma região menor com maior detalhamento, considerando o mesmo tamanho de mapa. A conversão deve ser realizada com cuidado, pois um quilômetro possui mil metros e cem mil centímetros. Além da escala numérica, mapas podem apresentar escala gráfica, que oferece uma referência visual para medir distâncias. A projeção cartográfica pode introduzir variações de escala, especialmente em representações de áreas muito extensas."
+      ],
+      "worked": [
+        "Na escala 1:100.000, três centímetros representam 300.000 centímetros reais, ou três quilômetros. Em um mapa 1:25.000, um centímetro representa 250 metros; três centímetros representam 750 metros. Se uma distância real mede cinco quilômetros, ela corresponde a vinte centímetros na segunda escala. Para obter esse valor, converta cinco quilômetros em 500.000 centímetros e divida por 25.000. Uma área quadrada de um centímetro quadrado no mapa 1:100.000 corresponderia idealmente a um quilômetro quadrado, porque o fator linear atua nas duas dimensões. A distância medida por uma régua entre dois pontos representa a distância gráfica direta; um percurso por vias pode ser maior. Identifique a grandeza pedida e as limitações do mapa antes de interpretar a medida como um trajeto real."
+      ]
+    },
+    "Divisão proporcional": {
+      "theory": [
+        "Dividir uma quantidade em partes diretamente proporcionais a pesos significa distribuir o total de maneira que a razão entre as parcelas reproduza a razão entre os pesos. Para pesos positivos w₁,w₂,…, some todos os pesos e atribua a cada parcela a fração wᵢ/soma dos pesos. Essa fração indica a participação daquela parte no total, e não uma razão entre duas parcelas isoladas. A soma das parcelas deve recuperar exatamente o valor distribuído, salvo arredondamentos necessários em unidades monetárias ou indivisíveis. A multiplicação de todos os pesos por um mesmo fator positivo não altera as frações de distribuição."
+      ],
+      "worked": [
+        "Para dividir R$ 200 na razão 1:3, a soma dos pesos é quatro. A menor parcela corresponde a 1/4 do total, ou R$ 50, enquanto a maior vale 3/4, ou R$ 150. A soma é R$ 200 e a razão 50:150 simplifica para 1:3. Para distribuir R$ 360 entre três pessoas com pesos 2,3 e 4, a soma dos pesos é nove. As parcelas serão R$ 80, R$ 120 e R$ 160. Se os pesos fossem 4,6 e 8, o resultado permaneceria igual. Em uma divisão monetária que produza frações de centavo, estabeleça um critério de arredondamento que preserve o total final. Não calcule a menor parcela como um terço do total: a razão 1:3 compara as partes, enquanto o total corresponde a quatro pesos."
+      ]
+    },
+    "Densidade e velocidade média": {
+      "theory": [
+        "Razões entre grandezas de diferentes naturezas produzem taxas com unidades próprias. A densidade relaciona massa e volume por meio da expressão ρ=m/V. Para um material homogêneo de densidade constante, aumentar o volume aumenta proporcionalmente a massa. A velocidade escalar média relaciona a distância total percorrida ao tempo total empregado, incluindo paradas quando fizerem parte do intervalo analisado. Ela não é necessariamente a média aritmética das velocidades de diferentes trechos, pois esses trechos podem ter durações diferentes. A interpretação da taxa depende da definição das grandezas e da compatibilidade entre suas unidades. Converter unidades antes do cálculo pode evitar fatores incorretos de mil ou de 3600."
+      ],
+      "worked": [
+        "Uma viagem de 240 quilômetros em quatro horas possui velocidade escalar média 240/4=60 km/h. Se o trajeto for dividido em duas etapas de 120 quilômetros, uma realizada em uma hora e outra em três horas, as velocidades médias das etapas serão 120 km/h e 40 km/h. A média aritmética simples seria 80 km/h, mas a taxa do percurso completo continua 60 km/h. Em uma medição de material, massa de 150 gramas e volume de 50 centímetros cúbicos produzem densidade de 3 g/cm³. Um volume de cem centímetros cúbicos do mesmo material homogêneo terá massa de 300 gramas, mantidas as condições. Para converter 60 km/h em metros por segundo, divida por 3,6 e obtenha aproximadamente 16,67 m/s. Em cada aplicação, mantenha a unidade do quociente e interprete corretamente o intervalo ou o volume considerado."
+      ]
+    }
   }
 };
