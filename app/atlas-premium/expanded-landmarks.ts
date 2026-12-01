@@ -5896,40 +5896,172 @@ export const sceneOverrides:Record<number,Partial<ExpandedScene>&{blocked?:boole
     "ready": true
   },
   "252": {
-    "label": "Mácula e disco óptico",
-    "description": "Imagem retida: A estrutura central lembra uma íris com pupila no interior do globo e os vasos convergem em posição distinta da saída do nervo óptico.",
-    "blocked": true,
-    "mapped": false
+    "label": "Mácula e fóvea central",
+    "description": "Esquema vetorial didático original, sem escala. Vista esquemática do fundo ocular, com disco óptico nasal e mácula temporal. Vasos principais emergem do disco e contornam a região foveal central.",
+    "blocked": false,
+    "mapped": true,
+    "file": "02-retina-04-schematic.svg",
+    "ready": true,
+    "points": [
+      {
+        "name": "Fóvea central",
+        "x": 63,
+        "y": 51,
+        "description": "Área central da mácula, especializada em visão de alta acuidade."
+      },
+      {
+        "name": "Mácula",
+        "x": 72,
+        "y": 47,
+        "description": "Região retiniana especializada na visão central detalhada."
+      },
+      {
+        "name": "Disco óptico",
+        "x": 28,
+        "y": 49,
+        "description": "Ponto de saída dos axônios das células ganglionares; não possui fotorreceptores."
+      }
+    ]
   },
   "253": {
-    "label": "Trajeto do nervo óptico",
-    "description": "Imagem retida: Um único olho apresenta feixes que percorrem sua superfície e se conectam a massas encefálicas sem representar a via óptica normal.",
-    "blocked": true,
-    "mapped": false
+    "label": "Nervos ópticos e quiasma",
+    "description": "Esquema vetorial didático original, sem escala. Vista superior conceitual da trajetória bilateral, da região posterior dos globos até o quiasma; as cores distinguem fibras por destino cerebral.",
+    "blocked": false,
+    "mapped": true,
+    "file": "03-nervo-optico-01-schematic.svg",
+    "ready": true,
+    "points": [
+      {
+        "name": "Globo ocular",
+        "x": 26,
+        "y": 18,
+        "description": "Contém a retina, onde se inicia a transdução visual."
+      },
+      {
+        "name": "Nervo óptico",
+        "x": 33,
+        "y": 43,
+        "description": "Conduz axônios de células ganglionares da retina ao quiasma."
+      },
+      {
+        "name": "Quiasma óptico",
+        "x": 50,
+        "y": 53,
+        "description": "Região de cruzamento parcial das fibras provenientes das hemirretinas nasais."
+      }
+    ]
   },
   "254": {
-    "label": "Cabeça do nervo óptico",
-    "description": "Imagem retida: O feixe nervoso aparece projetado sobre a face interna da retina como um disco elevado e desproporcional, sem relação confiável com a saída posterior do nervo.",
-    "blocked": true,
-    "mapped": false
+    "label": "Disco óptico e saída do nervo",
+    "description": "Esquema vetorial didático original, sem escala. Corte longitudinal esquemático da parede posterior ocular. Os axônios das células ganglionares convergem no disco e atravessam a parede ocular formando o nervo óptico.",
+    "blocked": false,
+    "mapped": true,
+    "file": "03-nervo-optico-02-schematic.svg",
+    "ready": true,
+    "points": [
+      {
+        "name": "Retina",
+        "x": 47,
+        "y": 27,
+        "description": "Tecido sensorial que contém células fotorreceptoras e neurônios associados."
+      },
+      {
+        "name": "Disco óptico",
+        "x": 63,
+        "y": 49,
+        "description": "Região de convergência das fibras ganglionares e de passagem dos vasos centrais."
+      },
+      {
+        "name": "Nervo óptico",
+        "x": 83,
+        "y": 54,
+        "description": "Feixe de axônios que deixa o globo ocular posteriormente."
+      }
+    ]
   },
   "255": {
-    "label": "Convergência das fibras ópticas",
-    "description": "Imagem retida: As fibras e vasos parecem convergir para dois polos opostos, sem organização coerente da retina e do disco óptico.",
-    "blocked": true,
-    "mapped": false
+    "label": "Nervo óptico e bainhas meníngeas",
+    "description": "Esquema vetorial didático original, sem escala. Corte transversal esquemático. De fora para dentro: dura-máter, aracnoide, espaço subaracnoideo e pia-máter junto ao tecido nervoso. O desenho não tem escala histológica.",
+    "blocked": false,
+    "mapped": true,
+    "file": "03-nervo-optico-03-schematic.svg",
+    "ready": true,
+    "points": [
+      {
+        "name": "Dura-máter",
+        "x": 86,
+        "y": 50,
+        "description": "Bainha conjuntiva externa do nervo óptico."
+      },
+      {
+        "name": "Espaço subaracnoideo",
+        "x": 77,
+        "y": 50,
+        "description": "Espaço entre aracnoide e pia que contém líquido cerebrospinal."
+      },
+      {
+        "name": "Fibras do nervo óptico",
+        "x": 43,
+        "y": 44,
+        "description": "Axônios de células ganglionares retinianas organizados em feixes."
+      }
+    ]
   },
   "256": {
-    "label": "Quiasma óptico",
-    "description": "Imagem retida: As fibras formam múltiplos anéis e cruzamentos que não correspondem à decussação parcial das fibras retinianas nasais.",
-    "blocked": true,
-    "mapped": false
+    "label": "Decussação no quiasma óptico",
+    "description": "Esquema vetorial didático original, sem escala. Esquema funcional em vista superior, com fibras nasais cruzando para o trato contralateral e fibras temporais mantendo-se ipsilaterais. As cores representam o lado de destino.",
+    "blocked": false,
+    "mapped": true,
+    "file": "03-nervo-optico-04-schematic.svg",
+    "ready": true,
+    "points": [
+      {
+        "name": "Quiasma óptico",
+        "x": 50,
+        "y": 53,
+        "description": "Local de decussação parcial das fibras nasais."
+      },
+      {
+        "name": "Trato óptico à esquerda da figura",
+        "x": 36,
+        "y": 66,
+        "description": "Contém fibras da retina temporal ipsilateral e nasal contralateral."
+      },
+      {
+        "name": "Trato óptico à direita da figura",
+        "x": 64,
+        "y": 66,
+        "description": "Conduz informação do hemicampo visual contralateral."
+      }
+    ]
   },
   "257": {
-    "label": "Via visual até o encéfalo",
-    "description": "Imagem retida: Os feixes formam alças externas e ramificações livres, sem representar quiasma, trato óptico, corpo geniculado lateral e radiações ópticas.",
-    "blocked": true,
-    "mapped": false
+    "label": "Via visual até o córtex occipital",
+    "description": "Esquema vetorial didático original, sem escala. Composição funcional bilateral do trajeto visual, com decussação parcial, retransmissão talâmica e projeção posterior. Os hemisférios estão estilizados.",
+    "blocked": false,
+    "mapped": true,
+    "file": "04-visao-01-schematic.svg",
+    "ready": true,
+    "points": [
+      {
+        "name": "Quiasma óptico",
+        "x": 50,
+        "y": 36,
+        "description": "Separa as informações de acordo com o hemicampo visual."
+      },
+      {
+        "name": "Corpo geniculado lateral",
+        "x": 39.1,
+        "y": 50,
+        "description": "Núcleo do tálamo que retransmite a maior parte da informação visual consciente."
+      },
+      {
+        "name": "Córtex visual primário",
+        "x": 66,
+        "y": 85,
+        "description": "Região occipital que recebe as projeções das radiações ópticas."
+      }
+    ]
   },
   "258": {
     "label": "Meios ópticos e retina",
@@ -5985,10 +6117,32 @@ export const sceneOverrides:Record<number,Partial<ExpandedScene>&{blocked?:boole
     ]
   },
   "260": {
-    "label": "Projeções centrais da visão",
-    "description": "Imagem retida: Os feixes saem de múltiplas regiões do globo, cruzam-se externamente e se ramificam livremente; não representam uma via visual reconhecível.",
-    "blocked": true,
-    "mapped": false
+    "label": "Radiações ópticas e córtex visual",
+    "description": "Esquema vetorial didático original, sem escala. Vista lateral esquemática de um hemisfério, com anterior à esquerda. Feixes superiores e inferiores seguem do corpo geniculado lateral ao córtex occipital, incluindo um trajeto temporal curvo.",
+    "blocked": false,
+    "mapped": true,
+    "file": "04-visao-04-schematic.svg",
+    "ready": true,
+    "points": [
+      {
+        "name": "Corpo geniculado lateral",
+        "x": 44,
+        "y": 48,
+        "description": "Estação talâmica de retransmissão da informação visual."
+      },
+      {
+        "name": "Radiação óptica inferior",
+        "x": 35,
+        "y": 70,
+        "description": "Fibras que passam pelo lobo temporal, incluindo a alça de Meyer."
+      },
+      {
+        "name": "Córtex visual primário",
+        "x": 77,
+        "y": 61,
+        "description": "Área occipital em torno do sulco calcarino; o desenho mostra sua projeção conceitual."
+      }
+    ]
   },
   "261": {
     "label": "Orelha externa, média e interna",
@@ -6041,10 +6195,32 @@ export const sceneOverrides:Record<number,Partial<ExpandedScene>&{blocked?:boole
     ]
   },
   "263": {
-    "label": "Ossículos da audição",
-    "description": "Imagem retida: As peças apresentam formas fundidas e ramificações incompatíveis com a cadeia martelo-bigorna-estribo, sem articulações distinguíveis.",
-    "blocked": true,
-    "mapped": false
+    "label": "Ossículos da orelha média",
+    "description": "Esquema vetorial didático original, sem escala. Corte conceitual da cadeia de transmissão entre membrana timpânica e janela oval. As três peças estão separadas visualmente, mas mantêm a sequência de articulação.",
+    "blocked": false,
+    "mapped": true,
+    "file": "05-ouvido-03-schematic.svg",
+    "ready": true,
+    "points": [
+      {
+        "name": "Martelo",
+        "x": 51,
+        "y": 33,
+        "description": "Ossículo ligado à membrana timpânica que transmite suas vibrações."
+      },
+      {
+        "name": "Bigorna",
+        "x": 65,
+        "y": 36,
+        "description": "Ossículo intermediário articulado com martelo e estribo."
+      },
+      {
+        "name": "Estribo",
+        "x": 78,
+        "y": 51,
+        "description": "Ossículo cuja base transmite vibrações à janela oval."
+      }
+    ]
   },
   "264": {
     "label": "Labirinto da orelha interna",
@@ -6099,10 +6275,32 @@ export const sceneOverrides:Record<number,Partial<ExpandedScene>&{blocked?:boole
     "ready": true
   },
   "266": {
-    "label": "Corte dos compartimentos cocleares",
-    "description": "Imagem retida: As cavidades e alças não permitem distinguir escala vestibular, ducto coclear, escala timpânica ou membranas separadoras.",
-    "blocked": true,
-    "mapped": false
+    "label": "Rampas cocleares em corte",
+    "description": "Esquema vetorial didático original, sem escala. Corte esquemático de uma volta da cóclea. A rampa média (ducto coclear) separa-se da vestibular pela membrana vestibular e da timpânica pela membrana basilar.",
+    "blocked": false,
+    "mapped": true,
+    "file": "06-coclea-02-schematic.svg",
+    "ready": true,
+    "points": [
+      {
+        "name": "Rampa vestibular",
+        "x": 54,
+        "y": 34,
+        "description": "Compartimento preenchido por perilinfa, superior ao ducto coclear."
+      },
+      {
+        "name": "Ducto coclear (rampa média)",
+        "x": 61,
+        "y": 53,
+        "description": "Compartimento com endolinfa e órgão de Corti."
+      },
+      {
+        "name": "Rampa timpânica",
+        "x": 53,
+        "y": 71,
+        "description": "Compartimento inferior preenchido por perilinfa."
+      }
+    ]
   },
   "267": {
     "label": "Células ciliadas em modelo do órgão de Corti",
@@ -6130,10 +6328,32 @@ export const sceneOverrides:Record<number,Partial<ExpandedScene>&{blocked?:boole
     ]
   },
   "268": {
-    "label": "Inervação coclear",
-    "description": "Imagem retida: O aglomerado celular e os feixes dentro de uma cavidade não demonstram o gânglio espiral no modíolo ou a distribuição das fibras até o órgão de Corti.",
-    "blocked": true,
-    "mapped": false
+    "label": "Membrana basilar e gânglio espiral",
+    "description": "Esquema vetorial didático original, sem escala. Ampliação conceitual de uma volta coclear com região medial à esquerda. As células do gânglio espiral estão no modíolo; fibras dirigem-se às células sensoriais sobre a membrana basilar.",
+    "blocked": false,
+    "mapped": true,
+    "file": "06-coclea-04-schematic.svg",
+    "ready": true,
+    "points": [
+      {
+        "name": "Gânglio espiral",
+        "x": 30,
+        "y": 54,
+        "description": "Conjunto de corpos celulares dos neurônios aferentes cocleares."
+      },
+      {
+        "name": "Órgão de Corti",
+        "x": 53,
+        "y": 58,
+        "description": "Estrutura sensorial apoiada na membrana basilar, contendo células ciliadas."
+      },
+      {
+        "name": "Membrana basilar",
+        "x": 67,
+        "y": 60,
+        "description": "Suporte mecânico do órgão de Corti, com propriedades que variam ao longo da cóclea."
+      }
+    ]
   },
   "269": {
     "label": "Aparelho vestibular em modelo conceitual",
@@ -6188,10 +6408,32 @@ export const sceneOverrides:Record<number,Partial<ExpandedScene>&{blocked?:boole
     "ready": true
   },
   "271": {
-    "label": "Ampola vestibular",
-    "description": "Imagem retida: A cavidade aberta não demonstra a crista ampular e a cúpula gelatinosa; não permite localizar as estruturas responsáveis pela transdução.",
-    "blocked": true,
-    "mapped": false
+    "label": "Crista ampular e cúpula",
+    "description": "Esquema vetorial didático original, sem escala. Corte conceitual da ampola de um ducto semicircular, com cúpula gelatinosa projetada na endolinfa sobre as células sensoriais da crista.",
+    "blocked": false,
+    "mapped": true,
+    "file": "07-vestibular-03-schematic.svg",
+    "ready": true,
+    "points": [
+      {
+        "name": "Cúpula",
+        "x": 50,
+        "y": 40,
+        "description": "Estrutura gelatinosa deslocada pelo movimento relativo da endolinfa durante aceleração angular."
+      },
+      {
+        "name": "Crista ampular",
+        "x": 50,
+        "y": 71,
+        "description": "Epitélio sensorial com células ciliadas associado à percepção de rotação."
+      },
+      {
+        "name": "Fibra vestibular",
+        "x": 50,
+        "y": 86,
+        "description": "Via aferente que conduz informação ao sistema nervoso central."
+      }
+    ]
   },
   "272": {
     "label": "Mácula vestibular — modelo conceitual",
@@ -6221,10 +6463,32 @@ export const sceneOverrides:Record<number,Partial<ExpandedScene>&{blocked?:boole
     "ready": true
   },
   "273": {
-    "label": "Região olfatória e bulbo",
-    "description": "Imagem retida: A rede nervosa estende-se amplamente pela cavidade nasal, sem individualizar a região olfatória superior, a lâmina cribriforme ou o bulbo.",
-    "blocked": true,
-    "mapped": false
+    "label": "Epitélio e bulbo olfatórios",
+    "description": "Esquema vetorial didático original, sem escala. Corte sagital simplificado da região nasal, com anterior à esquerda. A mucosa olfatória é destacada no teto nasal; seus axônios atravessam a lâmina cribriforme e chegam ao bulbo.",
+    "blocked": false,
+    "mapped": true,
+    "file": "08-olfato-e-paladar-01-schematic.svg",
+    "ready": true,
+    "points": [
+      {
+        "name": "Epitélio olfatório",
+        "x": 43,
+        "y": 33,
+        "description": "Região sensorial superior da cavidade nasal, com neurônios receptores olfatórios."
+      },
+      {
+        "name": "Lâmina cribriforme",
+        "x": 42,
+        "y": 25,
+        "description": "Parte do etmoide com aberturas para a passagem dos axônios olfatórios."
+      },
+      {
+        "name": "Bulbo olfatório",
+        "x": 44,
+        "y": 20,
+        "description": "Recebe e organiza sinais provenientes dos receptores olfatórios."
+      }
+    ]
   },
   "274": {
     "label": "Epitélio olfatório e fibras — esquema",
@@ -6254,10 +6518,32 @@ export const sceneOverrides:Record<number,Partial<ExpandedScene>&{blocked?:boole
     "ready": true
   },
   "275": {
-    "label": "Papilas linguais",
-    "description": "Imagem retida: A figura combina superfície papilar posterior com vasos superficiais e pregas incompatíveis com uma vista dorsal ou ventral coerente; os tipos de papilas não são distinguíveis.",
-    "blocked": true,
-    "mapped": false
+    "label": "Papilas linguais em vista dorsal",
+    "description": "Esquema vetorial didático original, sem escala. Vista dorsal conceitual com ápice inferior. Papilas fungiformes dispersas, foliadas nas margens posterolaterais e circunvaladas em V. Não representa zonas exclusivas de sabores.",
+    "blocked": false,
+    "mapped": true,
+    "file": "08-olfato-e-paladar-03-schematic.svg",
+    "ready": true,
+    "points": [
+      {
+        "name": "Papila fungiforme",
+        "x": 37,
+        "y": 55,
+        "description": "Papilas arredondadas dispersas principalmente na porção anterior da língua; podem conter botões gustativos."
+      },
+      {
+        "name": "Papilas foliadas",
+        "x": 20,
+        "y": 40,
+        "description": "Pregas posterolaterais que podem abrigar botões gustativos."
+      },
+      {
+        "name": "Papilas circunvaladas",
+        "x": 50,
+        "y": 35,
+        "description": "Papilas maiores organizadas anteriormente ao sulco terminal, contendo botões gustativos."
+      }
+    ]
   },
   "276": {
     "label": "Botão gustativo ampliado — esquema",

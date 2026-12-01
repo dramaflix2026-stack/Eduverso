@@ -9,11 +9,11 @@
   "instructions": "Enviar uma versão por ID no diretório de entrada. Não sobrescrever imagens publicadas nem desbloquear cenas retidas antes de revisão. O arquivo é uma fila de produção, não aprovação anatômica.",
   "summary": {
     "total": 276,
-    "mapped": 263,
-    "blocked": 13,
+    "mapped": 276,
+    "blocked": 0,
     "missing": 0,
     "pending": 0,
-    "markers": 792
+    "markers": 831
   },
   "by_system": {
     "cardiovascular": {
@@ -82,171 +82,14 @@
     },
     "sentidos": {
       "total": 32,
-      "mapped": 19,
-      "blocked": 13,
+      "mapped": 32,
+      "blocked": 0,
       "missing": 0,
       "pending": 0,
-      "markers": 57
+      "markers": 96
     }
   },
-  "items": [
-    {
-      "id": 252,
-      "system": "sentidos",
-      "topic": "Retina",
-      "slug": "retina",
-      "status": "replacement_required",
-      "upload_name": "252.webp",
-      "destination": "public/atlas-premium/sentidos/02-retina-04.webp",
-      "scene": "Fóvea central e região macular",
-      "reason": "Imagem retida: A estrutura central lembra uma íris com pupila no interior do globo e os vasos convergem em posição distinta da saída do nervo óptico.",
-      "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
-    },
-    {
-      "id": 253,
-      "system": "sentidos",
-      "topic": "Nervo óptico",
-      "slug": "nervo-optico",
-      "status": "replacement_required",
-      "upload_name": "253.webp",
-      "destination": "public/atlas-premium/sentidos/03-nervo-optico-01.webp",
-      "scene": "Nervo óptico desde o globo até o quiasma",
-      "reason": "Imagem retida: Um único olho apresenta feixes que percorrem sua superfície e se conectam a massas encefálicas sem representar a via óptica normal.",
-      "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
-    },
-    {
-      "id": 254,
-      "system": "sentidos",
-      "topic": "Nervo óptico",
-      "slug": "nervo-optico",
-      "status": "replacement_required",
-      "upload_name": "254.webp",
-      "destination": "public/atlas-premium/sentidos/03-nervo-optico-02.webp",
-      "scene": "Disco óptico e emergência do nervo",
-      "reason": "Imagem retida: O feixe nervoso aparece projetado sobre a face interna da retina como um disco elevado e desproporcional, sem relação confiável com a saída posterior do nervo.",
-      "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
-    },
-    {
-      "id": 255,
-      "system": "sentidos",
-      "topic": "Nervo óptico",
-      "slug": "nervo-optico",
-      "status": "replacement_required",
-      "upload_name": "255.webp",
-      "destination": "public/atlas-premium/sentidos/03-nervo-optico-03.webp",
-      "scene": "Corte transversal do nervo óptico e bainhas",
-      "reason": "Imagem retida: As fibras e vasos parecem convergir para dois polos opostos, sem organização coerente da retina e do disco óptico.",
-      "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
-    },
-    {
-      "id": 256,
-      "system": "sentidos",
-      "topic": "Nervo óptico",
-      "slug": "nervo-optico",
-      "status": "replacement_required",
-      "upload_name": "256.webp",
-      "destination": "public/atlas-premium/sentidos/03-nervo-optico-04.webp",
-      "scene": "Quiasma óptico e tratos ópticos",
-      "reason": "Imagem retida: As fibras formam múltiplos anéis e cruzamentos que não correspondem à decussação parcial das fibras retinianas nasais.",
-      "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
-    },
-    {
-      "id": 257,
-      "system": "sentidos",
-      "topic": "Visão",
-      "slug": "visao",
-      "status": "replacement_required",
-      "upload_name": "257.webp",
-      "destination": "public/atlas-premium/sentidos/04-visao-01.webp",
-      "scene": "Via óptica do olho ao córtex visual em composição anatômica",
-      "reason": "Imagem retida: Os feixes formam alças externas e ramificações livres, sem representar quiasma, trato óptico, corpo geniculado lateral e radiações ópticas.",
-      "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
-    },
-    {
-      "id": 260,
-      "system": "sentidos",
-      "topic": "Visão",
-      "slug": "visao",
-      "status": "replacement_required",
-      "upload_name": "260.webp",
-      "destination": "public/atlas-premium/sentidos/04-visao-04.webp",
-      "scene": "Radiações ópticas e córtex visual occipital",
-      "reason": "Imagem retida: Os feixes saem de múltiplas regiões do globo, cruzam-se externamente e se ramificam livremente; não representam uma via visual reconhecível.",
-      "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
-    },
-    {
-      "id": 263,
-      "system": "sentidos",
-      "topic": "Ouvido",
-      "slug": "ouvido",
-      "status": "replacement_required",
-      "upload_name": "263.webp",
-      "destination": "public/atlas-premium/sentidos/05-ouvido-03.webp",
-      "scene": "Ossículos da orelha média e membrana timpânica",
-      "reason": "Imagem retida: As peças apresentam formas fundidas e ramificações incompatíveis com a cadeia martelo-bigorna-estribo, sem articulações distinguíveis.",
-      "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
-    },
-    {
-      "id": 266,
-      "system": "sentidos",
-      "topic": "Cóclea",
-      "slug": "coclea",
-      "status": "replacement_required",
-      "upload_name": "266.webp",
-      "destination": "public/atlas-premium/sentidos/06-coclea-02.webp",
-      "scene": "Corte mostrando rampas vestibular, média e timpânica",
-      "reason": "Imagem retida: As cavidades e alças não permitem distinguir escala vestibular, ducto coclear, escala timpânica ou membranas separadoras.",
-      "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
-    },
-    {
-      "id": 268,
-      "system": "sentidos",
-      "topic": "Cóclea",
-      "slug": "coclea",
-      "status": "replacement_required",
-      "upload_name": "268.webp",
-      "destination": "public/atlas-premium/sentidos/06-coclea-04.webp",
-      "scene": "Membrana basilar e gânglio espiral",
-      "reason": "Imagem retida: O aglomerado celular e os feixes dentro de uma cavidade não demonstram o gânglio espiral no modíolo ou a distribuição das fibras até o órgão de Corti.",
-      "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
-    },
-    {
-      "id": 271,
-      "system": "sentidos",
-      "topic": "Vestibular",
-      "slug": "vestibular",
-      "status": "replacement_required",
-      "upload_name": "271.webp",
-      "destination": "public/atlas-premium/sentidos/07-vestibular-03.webp",
-      "scene": "Crista ampular e cúpula em corte",
-      "reason": "Imagem retida: A cavidade aberta não demonstra a crista ampular e a cúpula gelatinosa; não permite localizar as estruturas responsáveis pela transdução.",
-      "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
-    },
-    {
-      "id": 273,
-      "system": "sentidos",
-      "topic": "Olfato e paladar",
-      "slug": "olfato-e-paladar",
-      "status": "replacement_required",
-      "upload_name": "273.webp",
-      "destination": "public/atlas-premium/sentidos/08-olfato-e-paladar-01.webp",
-      "scene": "Corte sagital nasal com epitélio e bulbo olfatórios",
-      "reason": "Imagem retida: A rede nervosa estende-se amplamente pela cavidade nasal, sem individualizar a região olfatória superior, a lâmina cribriforme ou o bulbo.",
-      "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
-    },
-    {
-      "id": 275,
-      "system": "sentidos",
-      "topic": "Olfato e paladar",
-      "slug": "olfato-e-paladar",
-      "status": "replacement_required",
-      "upload_name": "275.webp",
-      "destination": "public/atlas-premium/sentidos/08-olfato-e-paladar-03.webp",
-      "scene": "Língua em vista dorsal com distinção visual das papilas fungiformes, foliadas e circunvaladas, enfatizando estruturas relacionadas à gustação, sem mapa de zonas de sabor",
-      "reason": "Imagem retida: A figura combina superfície papilar posterior com vasos superficiais e pregas incompatíveis com uma vista dorsal ou ventral coerente; os tipos de papilas não são distinguíveis.",
-      "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
-    }
-  ],
+  "items": [],
   "schematic_upgrades": [
     {
       "id": 7,
@@ -885,6 +728,123 @@
       "schematic": "public/atlas-premium/reprodutor/08-desenvolvimento-inicial-04-schematic.svg",
       "previous_status": "replacement_required",
       "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/28-2-embryonic-development",
+      "markers": 3
+    },
+    {
+      "id": 252,
+      "system": "sentidos",
+      "original": "public/atlas-premium/sentidos/02-retina-04.webp",
+      "schematic": "public/atlas-premium/sentidos/02-retina-04-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+      "markers": 3
+    },
+    {
+      "id": 253,
+      "system": "sentidos",
+      "original": "public/atlas-premium/sentidos/03-nervo-optico-01.webp",
+      "schematic": "public/atlas-premium/sentidos/03-nervo-optico-01-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-2-central-processing",
+      "markers": 3
+    },
+    {
+      "id": 254,
+      "system": "sentidos",
+      "original": "public/atlas-premium/sentidos/03-nervo-optico-02.webp",
+      "schematic": "public/atlas-premium/sentidos/03-nervo-optico-02-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+      "markers": 3
+    },
+    {
+      "id": 255,
+      "system": "sentidos",
+      "original": "public/atlas-premium/sentidos/03-nervo-optico-03.webp",
+      "schematic": "public/atlas-premium/sentidos/03-nervo-optico-03-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/16-3-the-cranial-nerve-exam",
+      "markers": 3
+    },
+    {
+      "id": 256,
+      "system": "sentidos",
+      "original": "public/atlas-premium/sentidos/03-nervo-optico-04.webp",
+      "schematic": "public/atlas-premium/sentidos/03-nervo-optico-04-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-2-central-processing",
+      "markers": 3
+    },
+    {
+      "id": 257,
+      "system": "sentidos",
+      "original": "public/atlas-premium/sentidos/04-visao-01.webp",
+      "schematic": "public/atlas-premium/sentidos/04-visao-01-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-2-central-processing",
+      "markers": 3
+    },
+    {
+      "id": 260,
+      "system": "sentidos",
+      "original": "public/atlas-premium/sentidos/04-visao-04.webp",
+      "schematic": "public/atlas-premium/sentidos/04-visao-04-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-2-central-processing",
+      "markers": 3
+    },
+    {
+      "id": 263,
+      "system": "sentidos",
+      "original": "public/atlas-premium/sentidos/05-ouvido-03.webp",
+      "schematic": "public/atlas-premium/sentidos/05-ouvido-03-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+      "markers": 3
+    },
+    {
+      "id": 266,
+      "system": "sentidos",
+      "original": "public/atlas-premium/sentidos/06-coclea-02.webp",
+      "schematic": "public/atlas-premium/sentidos/06-coclea-02-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+      "markers": 3
+    },
+    {
+      "id": 268,
+      "system": "sentidos",
+      "original": "public/atlas-premium/sentidos/06-coclea-04.webp",
+      "schematic": "public/atlas-premium/sentidos/06-coclea-04-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+      "markers": 3
+    },
+    {
+      "id": 271,
+      "system": "sentidos",
+      "original": "public/atlas-premium/sentidos/07-vestibular-03.webp",
+      "schematic": "public/atlas-premium/sentidos/07-vestibular-03-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+      "markers": 3
+    },
+    {
+      "id": 273,
+      "system": "sentidos",
+      "original": "public/atlas-premium/sentidos/08-olfato-e-paladar-01.webp",
+      "schematic": "public/atlas-premium/sentidos/08-olfato-e-paladar-01-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+      "markers": 3
+    },
+    {
+      "id": 275,
+      "system": "sentidos",
+      "original": "public/atlas-premium/sentidos/08-olfato-e-paladar-03.webp",
+      "schematic": "public/atlas-premium/sentidos/08-olfato-e-paladar-03-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
       "markers": 3
     }
   ]
