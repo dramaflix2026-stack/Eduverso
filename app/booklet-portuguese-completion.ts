@@ -648,10 +648,12 @@ export const portugueseCompletionEditorial: Record<string, Record<string, DeepCh
   "Redação": {
     "Tema e recorte": {
       "theory": [
-        "O tema estabelece o assunto solicitado e o recorte delimita a questão específica a desenvolver. A leitura cuidadosa do comando identifica limites, gênero e abordagem esperada."
+        "O tema estabelece o assunto solicitado e o recorte delimita a questão específica a desenvolver. A leitura cuidadosa do comando identifica limites, gênero e abordagem esperada.",
+        "A leitura do comando precede qualquer planejamento. Identifique o assunto, o problema delimitado, a população ou contexto mencionado, o gênero solicitado e as restrições de extensão. Textos motivadores podem fornecer perspectivas e informações, mas não substituem a formulação própria da argumentação. Um recorte produtivo seleciona aspectos que podem ser aprofundados sem abandonar elementos essenciais do tema. Tangenciar significa desenvolver questão relacionada, porém sem enfrentar adequadamente o problema solicitado. A tese deve manter relação com o recorte durante todo o texto. Antes de começar, formule uma pergunta que sintetize o desafio e verifique se cada argumento responde a essa pergunta."
       ],
       "worked": [
-        "Tema amplo: mobilidade urbana. Recorte: dificuldades de acesso ao transporte público em periferias. A redação deve discutir esse problema, evitando desviar para trânsito em geral."
+        "Tema amplo: mobilidade urbana. Recorte: dificuldades de acesso ao transporte público em periferias. A redação deve discutir esse problema, evitando desviar para trânsito em geral.",
+        "Considere a proposta fictícia 'Desafios para ampliar o acesso de estudantes a espaços públicos de leitura'. O assunto geral é leitura; o problema delimitado é acesso estudantil a espaços públicos. Um texto dedicado exclusivamente à interpretação de romances não enfrenta o acesso. Uma tese possível é 'Horários incompatíveis e distância dos equipamentos podem limitar o acesso, exigindo planejamento adequado dos serviços'. Desenvolva um argumento sobre cada barreira, sem afirmar sua frequência nacional sem evidência. Compare com a tese genérica 'A educação é fundamental', que não delimita o problema. Destaque os termos obrigatórios da proposta e explique como cada parágrafo contribuirá para abordá-los."
       ],
       "warnings": [
         "Tangenciar o recorte pode comprometer a pertinência mesmo com texto bem escrito."
@@ -662,10 +664,12 @@ export const portugueseCompletionEditorial: Record<string, Record<string, DeepCh
     },
     "Tese e posicionamento": {
       "theory": [
-        "Tese é uma afirmação discutível que organiza o posicionamento do texto argumentativo. Deve responder ao recorte e permitir desenvolvimento por razões pertinentes."
+        "Tese é uma afirmação discutível que organiza o posicionamento do texto argumentativo. Deve responder ao recorte e permitir desenvolvimento por razões pertinentes.",
+        "A tese orienta a seleção e a organização dos argumentos. Em um texto dissertativo-argumentativo, deve apresentar uma posição discutível e delimitada, não apenas repetir o tema nem anunciar que o assunto será discutido. Pode explicar fatores de um problema, defender uma medida ou estabelecer uma avaliação fundamentada. Uma tese excessivamente absoluta exige evidências que talvez não estejam disponíveis; uma formulação proporcional permite reconhecer condições e limites. O desenvolvimento precisa demonstrar as razões da posição, e a conclusão deve manter coerência com ela. A clareza da tese não exige utilizar uma fórmula fixa, mas o leitor precisa reconhecer o posicionamento central."
       ],
       "worked": [
-        "Para o recorte acesso à leitura, uma tese possível é «A desigualdade de acesso a livros exige políticas de distribuição e fortalecimento de bibliotecas públicas»."
+        "Para o recorte acesso à leitura, uma tese possível é «A desigualdade de acesso a livros exige políticas de distribuição e fortalecimento de bibliotecas públicas».",
+        "Tema hipotético: dificuldades de acesso a materiais digitais. Compare 'A internet é importante' com 'A ampliação do acesso a materiais digitais exige conectividade e alternativas para estudantes sem acesso regular'. A primeira frase é ampla; a segunda define uma posição e orienta dois eixos. Planeje um parágrafo sobre infraestrutura e outro sobre alternativas de consulta. Evite afirmar que a distribuição de dispositivos resolverá todos os problemas, pois a tese reconhece condições distintas. Formule uma conclusão que sintetize a necessidade de combinar medidas. Identifique o que seria evidência pertinente para cada eixo e explique como a tese controla a seleção dos argumentos."
       ],
       "warnings": [
         "Evite tese vaga, circular ou que apenas repete o tema sem posicionamento."
@@ -676,10 +680,12 @@ export const portugueseCompletionEditorial: Record<string, Record<string, DeepCh
     },
     "Introdução": {
       "theory": [
-        "Introdução apresenta a questão e orienta a leitura para o posicionamento e o desenvolvimento. Contextualização é útil quando conduz ao tema, não quando funciona como ornamento desconectado."
+        "Introdução apresenta a questão e orienta a leitura para o posicionamento e o desenvolvimento. Contextualização é útil quando conduz ao tema, não quando funciona como ornamento desconectado.",
+        "A introdução apresenta ao leitor o problema e estabelece a direção do texto. Pode iniciar com contextualização histórica, definição, contraste, exemplo ou apresentação direta da questão, desde que a estratégia conduza à tese. Uma referência cultural isolada não melhora a introdução se não houver relação argumentativa. Também é importante evitar afirmações universais sem sustentação e explicações longas que consumam o espaço destinado ao desenvolvimento. A passagem da contextualização para a tese deve ser explícita, permitindo reconhecer o recorte e o posicionamento. Em propostas com extensão limitada, a concisão favorece o equilíbrio entre introdução, desenvolvimento e conclusão."
       ],
       "worked": [
-        "«Embora recursos digitais ampliem a circulação de textos, o acesso desigual à internet limita seus benefícios. Por isso, inclusão digital e bibliotecas públicas devem integrar políticas de leitura.» A passagem contextualiza e apresenta tese."
+        "«Embora recursos digitais ampliem a circulação de textos, o acesso desigual à internet limita seus benefícios. Por isso, inclusão digital e bibliotecas públicas devem integrar políticas de leitura.» A passagem contextualiza e apresenta tese.",
+        "Para o tema fictício de acesso à leitura, escreva: 'O empréstimo de livros permite consultar obras sem compra individual. Entretanto, a existência de acervos não garante acesso quando os horários e a localização dificultam sua utilização. Ampliar oportunidades de leitura exige considerar essas barreiras na organização dos serviços'. A primeira frase contextualiza; a segunda delimita o problema; a terceira apresenta a direção argumentativa. Compare com 'Desde os primórdios da humanidade, a leitura sempre foi importante', abertura genérica que não introduz o recorte com precisão. Revise a introdução, verificando se cada frase prepara o argumento seguinte e se a tese pode ser desenvolvida nos parágrafos disponíveis."
       ],
       "warnings": [
         "Não anuncie argumentos que não serão desenvolvidos posteriormente."
@@ -690,10 +696,12 @@ export const portugueseCompletionEditorial: Record<string, Record<string, DeepCh
     },
     "Argumentos e evidências": {
       "theory": [
-        "Argumentos articulam razões para sustentar tese; evidências, exemplos e referências qualificadas ajudam a justificar as razões. Avalie fontes e explique como os dados se relacionam à proposição."
+        "Argumentos articulam razões para sustentar tese; evidências, exemplos e referências qualificadas ajudam a justificar as razões. Avalie fontes e explique como os dados se relacionam à proposição.",
+        "A qualidade argumentativa depende da ligação entre razão, evidência e conclusão. Um argumento pode indicar mecanismo, consequência, comparação ou princípio pertinente. Dados devem ser identificáveis, contextualizados e interpretados dentro de seus limites. Exemplos hipotéticos podem esclarecer o mecanismo, desde que não sejam apresentados como fatos reais. Uma referência não substitui a explicação de como contribui para a tese. Quando não houver estatística verificada, é preferível desenvolver uma justificativa conceitual consistente a inventar números. A revisão deve reconhecer se os argumentos são complementares ou apenas repetem o mesmo conteúdo. Uma conclusão proporcional evita transformar possibilidade em certeza."
       ],
       "worked": [
-        "Para defender acesso a bibliotecas, utilize levantamento verificável sobre distância e horários, explicando como essas barreiras restringem oportunidades de leitura."
+        "Para defender acesso a bibliotecas, utilize levantamento verificável sobre distância e horários, explicando como essas barreiras restringem oportunidades de leitura.",
+        "Tese fictícia: horários flexíveis podem ampliar oportunidades de leitura. Razão: estudantes que trabalham durante o dia podem não conseguir utilizar serviços que funcionam apenas no mesmo período. A evidência adequada seria informação verificável sobre horários e demanda desse público; a explicação liga incompatibilidade temporal à dificuldade de acesso. Não invente um percentual de trabalhadores beneficiados. Para um segundo argumento, examine distância ou disponibilidade de transporte, distinguindo-o da questão do horário. Escreva um parágrafo que apresente uma razão, explique seu mecanismo e delimite sua conclusão. Depois indique que evidência adicional fortaleceria a análise e verifique se ela está realmente disponível."
       ],
       "warnings": [
         "Não invente pesquisas, percentuais ou citações para aparentar autoridade."
@@ -704,10 +712,12 @@ export const portugueseCompletionEditorial: Record<string, Record<string, DeepCh
     },
     "Desenvolvimento e coesão": {
       "theory": [
-        "O desenvolvimento articula argumentos em sequência inteligível, com unidades temáticas e relações explícitas. Coesão utiliza referências, conectivos e retomadas; coerência exige compatibilidade lógica entre ideias."
+        "O desenvolvimento articula argumentos em sequência inteligível, com unidades temáticas e relações explícitas. Coesão utiliza referências, conectivos e retomadas; coerência exige compatibilidade lógica entre ideias.",
+        "O desenvolvimento transforma a tese em uma linha argumentativa sustentada por parágrafos com funções reconhecíveis. Cada unidade pode apresentar ideia central, explicação, evidência e vínculo com a tese, sem exigir ordem rígida. Conectivos explicitam relações de adição, contraste, causa ou conclusão; retomadas nominais e pronominais preservam referências. Coerência exige que as informações sejam compatíveis e que as inferências decorram das premissas. A transição deve mostrar como um parágrafo amplia ou complementa o anterior. Evite repetir a tese com sinônimos em todos os períodos. A revisão pode mapear a contribuição de cada frase antes de ajustar a linguagem."
       ],
       "worked": [
-        "Um parágrafo explica barreiras econômicas; outro aborda obstáculos territoriais. A transição «Além do custo, a localização dos serviços restringe o acesso» conecta e diferencia os argumentos."
+        "Um parágrafo explica barreiras econômicas; outro aborda obstáculos territoriais. A transição «Além do custo, a localização dos serviços restringe o acesso» conecta e diferencia os argumentos.",
+        "Planeje dois parágrafos sobre acesso à leitura. No primeiro, explique como horários coincidentes com jornadas de trabalho restringem oportunidades de consulta. No segundo, desenvolva a dificuldade de deslocamento quando o serviço está distante. Uma transição é 'Além da incompatibilidade de horários, a localização dos equipamentos pode limitar o acesso'. O segundo argumento acrescenta uma dimensão espacial, em vez de repetir a temporal. Compare com 'Além disso, os horários são um problema', que apenas reitera o eixo anterior. Identifique a ideia central de cada parágrafo e acrescente uma justificativa distinta. Verifique se as retomadas são inequívocas e se a conclusão responde aos fatores efetivamente discutidos."
       ],
       "warnings": [
         "Não substitua raciocínio por repetição mecânica de conectivos."
@@ -718,10 +728,12 @@ export const portugueseCompletionEditorial: Record<string, Record<string, DeepCh
     },
     "Conclusão e revisão": {
       "theory": [
-        "Conclusão retoma a direção argumentativa e apresenta fechamento coerente com o desenvolvimento. Conforme o gênero e a proposta, pode sintetizar resultados, discutir implicações ou formular encaminhamentos."
+        "Conclusão retoma a direção argumentativa e apresenta fechamento coerente com o desenvolvimento. Conforme o gênero e a proposta, pode sintetizar resultados, discutir implicações ou formular encaminhamentos.",
+        "A conclusão encerra a direção argumentativa e pode sintetizar resultados, apresentar implicações ou propor encaminhamentos conforme o gênero solicitado. Em uma redação com proposta de intervenção, a medida deve enfrentar o diagnóstico desenvolvido e respeitar direitos humanos. Não introduza na última frase uma causa central que não tenha sido examinada, nem apresente promessa de efeito garantido sem sustentação. Retomar a tese significa recuperar seu sentido de maneira integrada, não copiá-la mecanicamente. A revisão final verifica cumprimento do comando, coerência entre argumentos e fechamento, clareza das referências e correção linguística. A conclusão deve ser compatível com o grau de certeza das premissas."
       ],
       "worked": [
-        "Após discutir exclusão digital e distância de bibliotecas, conclua pela integração de infraestrutura e serviços de acesso; não introduza causa inteiramente nova sem desenvolvimento."
+        "Após discutir exclusão digital e distância de bibliotecas, conclua pela integração de infraestrutura e serviços de acesso; não introduza causa inteiramente nova sem desenvolvimento.",
+        "Suponha que o desenvolvimento tenha discutido horários restritos e distância de bibliotecas. Uma conclusão possível é 'Portanto, ampliar oportunidades de leitura requer avaliar a distribuição dos serviços e os horários de atendimento. A gestão responsável pode estudar a demanda e testar alternativas acessíveis, com acompanhamento da utilização'. Essa versão retoma os dois fatores e propõe avaliação, sem garantir aumento de desempenho. Compare 'Assim, todos os problemas educacionais serão resolvidos com a compra de computadores', que introduz medida desconectada e conclusão exagerada. Identifique a relação de cada frase conclusiva com o desenvolvimento. Revise a pontuação, os referentes e os verbos para preservar a clareza do fechamento."
       ],
       "warnings": [
         "Nem todo gênero exige proposta de intervenção; siga o comando específico."
@@ -732,10 +744,12 @@ export const portugueseCompletionEditorial: Record<string, Record<string, DeepCh
     },
     "Planejamento do texto": {
       "theory": [
-        "Planejamento organiza tema, tese, argumentos, evidências, sequência e fechamento antes da escrita. Um esquema breve reduz repetição e ajuda a respeitar limites de extensão."
+        "Planejamento organiza tema, tese, argumentos, evidências, sequência e fechamento antes da escrita. Um esquema breve reduz repetição e ajuda a respeitar limites de extensão.",
+        "O planejamento permite distribuir o espaço e ordenar as ideias antes da redação. Comece pela leitura do comando e pela formulação de tese delimitada. Selecione argumentos complementares e identifique quais evidências ou explicações podem sustentá-los. Em seguida, estabeleça a função dos parágrafos e uma conclusão compatível com o gênero. Um esquema curto pode registrar palavras-chave, relações causais e exemplos, sem escrever antecipadamente todas as frases. Planejar não significa impedir ajustes durante a escrita: uma razão insuficiente pode exigir reformulação da tese. Reserve tempo para revisar conteúdo, estrutura e convenções formais, evitando concentrar toda a atenção apenas na introdução."
       ],
       "worked": [
-        "Roteiro: tese sobre evasão escolar; argumento 1, obstáculos econômicos; argumento 2, necessidade de apoio pedagógico; conclusão, articulação de medidas correspondentes."
+        "Roteiro: tese sobre evasão escolar; argumento 1, obstáculos econômicos; argumento 2, necessidade de apoio pedagógico; conclusão, articulação de medidas correspondentes.",
+        "Exemplo de roteiro para a proposta fictícia 'Barreiras ao acesso de estudantes a bibliotecas': introdução com recorte e tese sobre condições de acesso; desenvolvimento 1 sobre disponibilidade temporal; desenvolvimento 2 sobre distância e deslocamento; conclusão com encaminhamentos associados aos fatores. Para cada desenvolvimento, escreva a razão e explique o mecanismo em uma frase. Se não houver evidência sobre custos locais, não crie valores. Compare esse roteiro com uma lista de cinco ideias sem hierarquia, em que transporte, redes sociais, qualidade de ensino e tecnologia aparecem sem conexão. Organize o plano selecionando somente elementos pertinentes e estabeleça uma sequência que favoreça progressão."
       ],
       "warnings": [
         "Não trate planejamento como roteiro rígido que impeça melhorias durante a escrita."
@@ -746,10 +760,12 @@ export const portugueseCompletionEditorial: Record<string, Record<string, DeepCh
     },
     "Adequação ao gênero": {
       "theory": [
-        "Gêneros possuem finalidades, convenções composicionais e expectativas de linguagem. Carta, artigo de opinião, relato e texto dissertativo-argumentativo podem exigir diferentes estratégias."
+        "Gêneros possuem finalidades, convenções composicionais e expectativas de linguagem. Carta, artigo de opinião, relato e texto dissertativo-argumentativo podem exigir diferentes estratégias.",
+        "O gênero solicitado define expectativas de composição, interlocução e finalidade. Um artigo de opinião sustenta posição para público definido; uma carta de solicitação explicita destinatário e pedido; um relatório apresenta procedimentos e resultados; uma dissertação argumentativa articula tese e argumentos. A mesma informação pode exigir formas distintas de apresentação. Observe o comando quanto a título, assinatura, registro e estrutura, evitando acrescentar dados pessoais quando não solicitados. A formalidade deve favorecer precisão e não rebuscamento. A revisão verifica se o texto efetivamente realiza a ação comunicativa prevista, pois uma argumentação bem escrita pode estar inadequada se substituir o gênero pedido por outro."
       ],
       "worked": [
-        "Carta de solicitação identifica destinatário e pedido; artigo de opinião sustenta posição pública; relatório apresenta procedimentos e resultados conforme contexto."
+        "Carta de solicitação identifica destinatário e pedido; artigo de opinião sustenta posição pública; relatório apresenta procedimentos e resultados conforme contexto.",
+        "Imagine um pedido de ampliação do horário de uma biblioteca. Em uma carta institucional, a redação identifica o destinatário e apresenta solicitação fundamentada: 'Solicitamos a avaliação de horários alternativos para atender estudantes que trabalham'. Em artigo de opinião, o autor defende publicamente a medida e desenvolve suas razões. Em notícia, informa eventual mudança com data e fonte, sem tratar proposta como decisão concluída. Reescreva a mesma ideia nos dois primeiros gêneros, mantendo o problema e adaptando a interlocução. Identifique marcas de tratamento, finalidade e estrutura. Explique por que uma conclusão genérica não substitui o pedido explícito quando o comando solicita uma carta."
       ],
       "warnings": [
         "Não aplique a estrutura de redação do ENEM automaticamente a toda proposta textual."
@@ -760,10 +776,12 @@ export const portugueseCompletionEditorial: Record<string, Record<string, DeepCh
     },
     "Parágrafo argumentativo": {
       "theory": [
-        "Um parágrafo argumentativo pode conter proposição local, explicação, evidência e interpretação que a relaciona à tese. A ordem varia conforme estratégia, mas a unidade temática deve ser clara."
+        "Um parágrafo argumentativo pode conter proposição local, explicação, evidência e interpretação que a relaciona à tese. A ordem varia conforme estratégia, mas a unidade temática deve ser clara.",
+        "Um parágrafo argumentativo desenvolve uma ideia local que contribui para a tese geral. Pode iniciar com uma proposição central, apresentar explicação, incluir evidência e interpretar seu alcance. A ordem varia, mas o leitor deve compreender por que a informação sustenta a conclusão. Um exemplo isolado não é suficiente para generalizar; uma sequência de afirmações sem justificativa também não constitui desenvolvimento consistente. A unidade temática exige evitar mudanças abruptas de assunto. Quando uma ideia complementar demanda explicação própria, pode ser melhor organizá-la em outro parágrafo. Revise a presença de mecanismos, condições e vínculos lógicos, eliminando frases que apenas repetem a proposição inicial."
       ],
       "worked": [
-        "«Horários restritos dificultam o acesso de trabalhadores às bibliotecas. Quando o expediente coincide com a jornada profissional, usuários ficam sem alternativa presencial; ampliar períodos de atendimento pode reduzir a barreira.»"
+        "«Horários restritos dificultam o acesso de trabalhadores às bibliotecas. Quando o expediente coincide com a jornada profissional, usuários ficam sem alternativa presencial; ampliar períodos de atendimento pode reduzir a barreira.»",
+        "Construa um parágrafo sobre horários de leitura: 'A incompatibilidade de horários pode restringir o acesso presencial às bibliotecas. Quando o expediente coincide com a jornada de trabalho de um usuário, torna-se difícil utilizar o serviço sem reorganizar compromissos. Por isso, avaliar horários alternativos pode ampliar oportunidades de consulta para esse grupo'. A primeira frase apresenta a razão, a segunda explica o mecanismo e a terceira estabelece implicação proporcional. Se houver dados verificados sobre demanda, integre-os explicando sua pertinência. Compare com 'As bibliotecas são importantes porque são essenciais', formulação circular. Identifique o papel de cada período e reescreva a conclusão parcial sem extrapolar o argumento."
       ],
       "warnings": [
         "Não encerre o parágrafo com um dado sem explicar sua relevância."
@@ -774,10 +792,12 @@ export const portugueseCompletionEditorial: Record<string, Record<string, DeepCh
     },
     "Exemplificação": {
       "theory": [
-        "Exemplos tornam conceitos concretos e ilustram mecanismos ou situações. Para sustentar generalizações, é preciso considerar representatividade e evidências adicionais."
+        "Exemplos tornam conceitos concretos e ilustram mecanismos ou situações. Para sustentar generalizações, é preciso considerar representatividade e evidências adicionais.",
+        "A exemplificação transforma ideias abstratas em situações que permitem compreender um mecanismo ou uma consequência. Um exemplo pode ser hipotético, real ou extraído de fonte identificada. É necessário distinguir ilustração de evidência representativa: um único caso mostra possibilidade, mas normalmente não demonstra frequência ou universalidade. A escolha deve corresponder ao argumento e permitir explicar a relação com a tese. Exemplos muito longos ou afastados do recorte podem dispersar o texto. Em redações formais, apresente o caso com informações suficientes para compreensão e depois interprete seu significado, evitando depender apenas de impacto emocional ou de detalhes sem relevância."
       ],
       "worked": [
-        "Para explicar barreiras de acessibilidade, descreva uma plataforma sem legendas em vídeos. O exemplo esclarece como determinada interface pode excluir usuários."
+        "Para explicar barreiras de acessibilidade, descreva uma plataforma sem legendas em vídeos. O exemplo esclarece como determinada interface pode excluir usuários.",
+        "Para discutir acessibilidade digital, considere o exemplo hipotético de uma aula em vídeo sem legendas. A situação permite explicar por que um recurso pode dificultar a compreensão de usuários que dependem de informação textual. Não conclua que todas as plataformas possuem essa falha. Uma medida coerente seria prever recursos de acessibilidade e avaliar sua adequação ao público. Compare com um exemplo de dificuldade de deslocamento até uma biblioteca, que sustenta argumento diferente. Escreva uma frase que introduza cada caso por 'por exemplo' e outra que explicite sua relação com a tese. Verifique se as situações são claramente hipotéticas e se a conclusão permanece proporcional."
       ],
       "warnings": [
         "Um caso individual não prova frequência de um problema em toda população."
@@ -788,10 +808,12 @@ export const portugueseCompletionEditorial: Record<string, Record<string, DeepCh
     },
     "Citação e repertório": {
       "theory": [
-        "Repertório sociocultural reúne conhecimentos mobilizados para contextualizar e sustentar raciocínios. Citações devem ser atribuídas corretamente e integradas à argumentação, evitando referências fictícias ou meramente decorativas."
+        "Repertório sociocultural reúne conhecimentos mobilizados para contextualizar e sustentar raciocínios. Citações devem ser atribuídas corretamente e integradas à argumentação, evitando referências fictícias ou meramente decorativas.",
+        "O repertório sociocultural torna-se produtivo quando contribui efetivamente para interpretar o tema ou sustentar uma razão. Pode mobilizar conceitos, processos históricos, obras literárias, princípios jurídicos e informações científicas pertinentes. A referência deve ser fiel e verificável; não invente frases atribuídas a autores nem utilize um nome conhecido como argumento de autoridade isolado. Uma paráfrase correta pode ser preferível a uma citação literal decorada. Distinga uma obra de ficção de evidência empírica e um princípio normativo da comprovação de sua realização. Explique a conexão entre a referência e o problema, de maneira que o desenvolvimento continue compreensível sem depender do prestígio do autor."
       ],
       "worked": [
-        "Ao discutir acesso à cultura, use o conceito de desigualdade de oportunidades e explique como localização e renda influenciam acesso a equipamentos culturais, sem inventar frases de autores."
+        "Ao discutir acesso à cultura, use o conceito de desigualdade de oportunidades e explique como localização e renda influenciam acesso a equipamentos culturais, sem inventar frases de autores.",
+        "Tema fictício: acesso a materiais de aprendizagem. A noção de exclusão digital pode contextualizar dificuldades de participação em atividades que dependem de conexão. Defina o conceito no contexto e explique como a falta de acesso regular restringe determinadas oportunidades de estudo. Se utilizar a educação como direito social, estabeleça a relação entre princípio e barreiras analisadas, sem afirmar que o direito está integralmente garantido na prática. Compare com uma introdução que apenas menciona um filósofo sem explicar sua contribuição. Revise uma referência própria verificando pertinência, exatidão e produtividade argumentativa. Retire a citação se ela não alterar nem fortalecer o raciocínio."
       ],
       "warnings": [
         "Não atribua uma frase a pensador sem confirmação nem use referência desconectada do argumento."
@@ -802,10 +824,12 @@ export const portugueseCompletionEditorial: Record<string, Record<string, DeepCh
     },
     "Contra-argumentação": {
       "theory": [
-        "Contra-argumentar é considerar uma objeção pertinente e responder a ela com razões, limites ou distinções. Isso pode fortalecer a tese quando reconhece argumentos rivais de forma justa."
+        "Contra-argumentar é considerar uma objeção pertinente e responder a ela com razões, limites ou distinções. Isso pode fortalecer a tese quando reconhece argumentos rivais de forma justa.",
+        "Contra-argumentar consiste em considerar objeção relevante e responder de forma fundamentada, preservando a representação fiel da posição alternativa. Uma concessão pode reconhecer uma dificuldade real sem abandonar necessariamente a tese. A resposta pode delimitar condições, propor adaptação ou comparar evidências, em vez de simplesmente negar o argumento contrário. Ataques pessoais e distorções enfraquecem a análise. Também não é obrigatório tratar posições com sustentação muito diferente como equivalentes. O espaço dedicado à objeção precisa contribuir para a direção argumentativa e não deslocar o texto do tema. Caso a objeção revele limitação importante, reformule a tese de modo proporcional."
       ],
       "worked": [
-        "«Embora ampliar horários gere custos, planejamento por demanda e integração entre unidades podem tornar a medida mais eficiente.» A objeção financeira é reconhecida e respondida."
+        "«Embora ampliar horários gere custos, planejamento por demanda e integração entre unidades podem tornar a medida mais eficiente.» A objeção financeira é reconhecida e respondida.",
+        "Tese: horários alternativos podem favorecer o acesso à biblioteca. Objeção: ampliar o expediente pode exigir mais recursos humanos e financeiros. Resposta: 'Embora existam custos, uma experiência piloto em períodos de demanda identificada permitiria avaliar utilização e viabilidade antes de eventual expansão'. A concessão reconhece a dificuldade e a resposta oferece encaminhamento, sem assegurar que o programa será viável. Compare com 'Quem discorda não gosta de estudar', ataque pessoal sem resposta à questão financeira. Formule outra objeção pertinente e responda com condições explícitas. Identifique o ponto concedido, a razão da resposta e o limite que precisa ser preservado na tese."
       ],
       "warnings": [
         "Não distorça a posição oposta para facilitar a refutação."
@@ -816,10 +840,12 @@ export const portugueseCompletionEditorial: Record<string, Record<string, DeepCh
     },
     "Progressão temática": {
       "theory": [
-        "Progressão temática assegura continuidade do assunto e introdução ordenada de informações novas. Retomadas e desenvolvimento de subtemas devem evitar circularidade ou mudanças abruptas."
+        "Progressão temática assegura continuidade do assunto e introdução ordenada de informações novas. Retomadas e desenvolvimento de subtemas devem evitar circularidade ou mudanças abruptas.",
+        "A progressão temática permite desenvolver o assunto introduzindo informações novas relacionadas ao eixo central. Um parágrafo pode manter tema constante, desenvolver elemento mencionado anteriormente ou explorar uma dimensão de uma questão ampla. Retomadas linguísticas ajudam o leitor a reconhecer continuidade, mas repetir a mesma ideia não constitui avanço. A organização deve estabelecer ordem compreensível entre diagnóstico, explicações e implicações. Conectivos de adição ou conclusão precisam representar contribuições efetivas. Em revisão, resuma cada período em poucas palavras e verifique se sua função é distinta. Elimine desvios sem vínculo e reorganize informações que aparecem antes de seus pressupostos necessários."
       ],
       "worked": [
-        "Parágrafo 1 apresenta o problema de acesso; parágrafo 2 explica custos; parágrafo 3 desenvolve a distância física. Cada unidade mantém o eixo e acrescenta uma dimensão."
+        "Parágrafo 1 apresenta o problema de acesso; parágrafo 2 explica custos; parágrafo 3 desenvolve a distância física. Cada unidade mantém o eixo e acrescenta uma dimensão.",
+        "Considere o esquema 'Acesso à leitura; horários restritos; dificuldades de deslocamento; medidas correspondentes'. A introdução estabelece o problema; os dois desenvolvimentos aprofundam fatores diferentes; a conclusão articula encaminhamentos. Em um parágrafo, escreva 'O horário pode limitar o atendimento de quem trabalha. Essa incompatibilidade reduz oportunidades de visita durante a semana. Um horário alternativo poderia atender parte desse público'. Cada frase recupera uma informação e acrescenta explicação ou implicação. Compare com 'Os horários são importantes. A importância dos horários é grande', que não avança. Identifique tema e informação nova em cada período e reordene um trecho para evitar circularidade."
       ],
       "warnings": [
         "Repetir a tese com palavras diferentes não constitui avanço argumentativo."
@@ -830,10 +856,12 @@ export const portugueseCompletionEditorial: Record<string, Record<string, DeepCh
     },
     "Conectivos de causa": {
       "theory": [
-        "Conectivos causais introduzem justificativas ou causas, como porque, visto que e uma vez que. A construção deve distinguir relação causal de mera associação."
+        "Conectivos causais introduzem justificativas ou causas, como porque, visto que e uma vez que. A construção deve distinguir relação causal de mera associação.",
+        "Conectivos causais relacionam um acontecimento ou proposição a um motivo apresentado. Porque, visto que, já que e uma vez que podem desempenhar esse papel em construções pertinentes. A seleção depende da estrutura e do registro; não basta variar palavras para melhorar a argumentação. Uma conexão causal exige mecanismo plausível e evidência proporcional, sobretudo quando se afirma que determinado fator produziu um resultado. A sequência temporal ou coexistência de fatos não comprova causalidade por si só. Distinga causas de justificativas para recomendações e de condições hipotéticas. Na revisão, identifique o evento explicado, o fator causal e os limites da conclusão."
       ],
       "worked": [
-        "«A participação diminuiu porque o serviço passou a funcionar em horário incompatível com a jornada dos usuários», se a relação estiver sustentada por evidências."
+        "«A participação diminuiu porque o serviço passou a funcionar em horário incompatível com a jornada dos usuários», se a relação estiver sustentada por evidências.",
+        "Compare 'A participação diminuiu porque o atendimento mudou de horário' e 'A participação diminuiu após a mudança de horário'. A primeira atribui causa; a segunda informa sequência temporal. Se houver apenas registros de datas, a formulação temporal é mais cautelosa. Em 'A gestão deve avaliar a demanda, pois a mudança pode afetar usuários', o segundo segmento justifica a recomendação. Reescreva 'Como o transporte ficou indisponível, a atividade foi adiada' mantendo a relação causal com porque. Identifique a causa e o efeito, verificando se o texto realmente fornece evidência. Quando a causa for hipótese, empregue linguagem como pode contribuir, sem apresentá-la como confirmação."
       ],
       "warnings": [
         "Não utilize conectivo causal para transformar coincidência em prova de causa."
@@ -844,10 +872,12 @@ export const portugueseCompletionEditorial: Record<string, Record<string, DeepCh
     },
     "Conectivos de conclusão": {
       "theory": [
-        "Conectivos conclusivos, como portanto, logo e assim, orientam o leitor para resultado lógico ou síntese. O conteúdo conclusivo precisa decorrer das premissas apresentadas."
+        "Conectivos conclusivos, como portanto, logo e assim, orientam o leitor para resultado lógico ou síntese. O conteúdo conclusivo precisa decorrer das premissas apresentadas.",
+        "Conectivos conclusivos, como portanto, logo e por conseguinte, sinalizam que uma proposição decorre de informações anteriores. Eles orientam o leitor, mas não criam sustentação lógica quando as premissas são insuficientes. A conclusão deve preservar o alcance e o grau de certeza do desenvolvimento. Uma medida defendida precisa corresponder aos fatores analisados; uma inferência sobre dados não deve generalizar além da população observada. Também é possível concluir sem conectivo explícito, desde que a relação seja clara. A revisão deve examinar se a última frase sintetiza, infere ou propõe encaminhamento, evitando usar marcadores conclusivos apenas para encerrar qualquer parágrafo."
       ],
       "worked": [
-        "«O acesso exige conectividade e muitos estudantes não dispõem dela. Portanto, políticas digitais precisam considerar infraestrutura.» A conclusão retoma a relação estabelecida."
+        "«O acesso exige conectividade e muitos estudantes não dispõem dela. Portanto, políticas digitais precisam considerar infraestrutura.» A conclusão retoma a relação estabelecida.",
+        "Leia 'O serviço funciona apenas durante o expediente comercial, e alguns estudantes trabalham nesse período. Portanto, avaliar horários alternativos pode favorecer o acesso desse grupo'. A conclusão é proporcional às premissas. Compare 'Portanto, todos os estudantes passarão a frequentar a biblioteca', resultado não demonstrado. Em um argumento sobre falta de conexão, uma conclusão pertinente pode defender alternativas de consulta sem internet, mas não afirmar que dispositivos resolverão toda desigualdade educacional. Substitua portanto por assim, ajustando a pontuação se necessário, e verifique se a relação se mantém. Identifique as premissas e explique por que o conectivo não dispensa a justificativa."
       ],
       "warnings": [
         "Portanto não torna válida uma conclusão sem sustentação."
@@ -858,10 +888,12 @@ export const portugueseCompletionEditorial: Record<string, Record<string, DeepCh
     },
     "Clareza e objetividade": {
       "theory": [
-        "Clareza depende de referentes identificáveis, estrutura sintática legível, precisão vocabular e relações lógicas. Objetividade evita redundâncias e afirmações vagas sem eliminar complexidade necessária."
+        "Clareza depende de referentes identificáveis, estrutura sintática legível, precisão vocabular e relações lógicas. Objetividade evita redundâncias e afirmações vagas sem eliminar complexidade necessária.",
+        "A clareza depende de referentes identificáveis, relações sintáticas legíveis e vocabulário adequado ao conteúdo. A objetividade evita formulações vagas, redundâncias e desvios, sem eliminar qualificações indispensáveis. Frases extensas podem ser claras se bem estruturadas; frases curtas podem ser ambíguas quando omitem informação. Em textos argumentativos, explicite o mecanismo que liga razão e conclusão. Substitua expressões genéricas como essa questão, quando houver múltiplos antecedentes, por denominação específica. Evite intensificadores que não acrescentem precisão e termos técnicos sem definição para o público pretendido. A revisão deve preservar o sentido e o grau de certeza, em vez de simplificar até deformar a informação."
       ],
       "worked": [
-        "Em vez de «A situação das coisas faz com que isso seja um problema», escreva «A falta de transporte noturno limita o acesso dos trabalhadores ao curso»."
+        "Em vez de «A situação das coisas faz com que isso seja um problema», escreva «A falta de transporte noturno limita o acesso dos trabalhadores ao curso».",
+        "Revise 'A situação dos problemas faz com que isso seja algo bastante complicado para todos'. Sem contexto, não é possível saber quais problemas ou pessoas estão envolvidos. Se o texto anterior tratar de horários de bibliotecas e trabalhadores, uma versão precisa é 'A incompatibilidade de horários pode dificultar o acesso de trabalhadores à biblioteca'. A reformulação identifica fator, grupo e efeito possível. Compare com 'A incompatibilidade de horários impede todo acesso', que altera o grau de certeza. Divida uma frase excessivamente longa em períodos articulados e verifique se os pronomes continuam identificáveis. Explique quais palavras foram removidas por redundância e quais condições foram preservadas."
       ],
       "warnings": [
         "Frases longas não são automaticamente sofisticadas; termos técnicos devem ter função."
@@ -872,10 +904,12 @@ export const portugueseCompletionEditorial: Record<string, Record<string, DeepCh
     },
     "Norma-padrão": {
       "theory": [
-        "A norma-padrão orienta convenções de escrita formal, incluindo ortografia, concordância, regência e pontuação. Seu emprego deve considerar gênero e situação comunicativa, reconhecendo diversidade linguística."
+        "A norma-padrão orienta convenções de escrita formal, incluindo ortografia, concordância, regência e pontuação. Seu emprego deve considerar gênero e situação comunicativa, reconhecendo diversidade linguística.",
+        "A escrita formal utiliza convenções de ortografia, acentuação, concordância, regência, colocação pronominal e pontuação. A revisão deve considerar a estrutura real das orações, evitando corrigir pela proximidade de palavras ou por pausas da fala. Identifique núcleos de sujeito, verbos impessoais, relações regenciais e determinantes. Diferencie formas invariáveis de adjetivos flexionáveis e verifique a referência dos relativos. A norma-padrão é um recurso de adequação institucional, não medida de valor ou competência individual. Em redações, a correção linguística precisa coexistir com a consistência argumentativa: uma frase gramaticalmente correta pode apresentar conclusão insuficiente ou informação falsa."
       ],
       "worked": [
-        "Revise «Houveram muitas mudanças» para «Houve muitas mudanças» em texto formal, pois haver com sentido de existir é impessoal."
+        "Revise «Houveram muitas mudanças» para «Houve muitas mudanças» em texto formal, pois haver com sentido de existir é impessoal.",
+        "Revise 'Fazem dois anos que os estudantes tem acesso as bibliotecas, porém houveram dificuldades'. Uma versão adequada é 'Faz dois anos que os estudantes têm acesso às bibliotecas, porém houve dificuldades'. Fazer temporal e haver existencial permanecem singulares; têm concorda com estudantes; acesso a exige preposição, que se funde com as. Em 'As bibliotecas, oferecem materiais', retire a vírgula entre sujeito e verbo. Compare 'As bibliotecas, segundo a gestão, oferecem materiais', com intercalação legítima. Explique cada ajuste pela regra pertinente e depois revise a coerência do argumento, sem presumir quais dificuldades ocorreram se o texto não as identifica."
       ],
       "warnings": [
         "Não confunda adequação à norma em uma avaliação com julgamento da capacidade de falantes de outras variedades."
@@ -886,10 +920,12 @@ export const portugueseCompletionEditorial: Record<string, Record<string, DeepCh
     },
     "Título e apresentação": {
       "theory": [
-        "Título pode sintetizar enfoque, despertar interesse ou orientar leitura, de acordo com as exigências do gênero. Apresentação envolve legibilidade, organização de parágrafos e respeito às instruções da proposta."
+        "Título pode sintetizar enfoque, despertar interesse ou orientar leitura, de acordo com as exigências do gênero. Apresentação envolve legibilidade, organização de parágrafos e respeito às instruções da proposta.",
+        "O título sintetiza ou sugere o enfoque conforme as expectativas do gênero. Pode informar diretamente o recorte ou utilizar linguagem expressiva que será esclarecida pelo texto. Deve evitar promessas que o desenvolvimento não sustenta e não precisa repetir literalmente o comando. A necessidade de título depende das instruções da atividade. A apresentação também envolve organização de parágrafos, legibilidade, respeito à extensão e distinção entre partes quando o gênero exige. Não acrescente assinatura, identificação ou outros elementos se forem proibidos ou desnecessários. O título deve ser revisado após a escrita para verificar sua compatibilidade com a tese efetivamente desenvolvida."
       ],
       "worked": [
-        "Para um artigo sobre barreiras de acesso a livros, «Leitura além das estantes» pode funcionar se o desenvolvimento esclarecer o recorte."
+        "Para um artigo sobre barreiras de acesso a livros, «Leitura além das estantes» pode funcionar se o desenvolvimento esclarecer o recorte.",
+        "Para um artigo fictício sobre horários e acesso à leitura, compare 'Acesso à leitura além do horário comercial' e 'A revolução que resolverá a educação'. O primeiro delimita o eixo; o segundo promete resultado muito mais amplo do que o argumento pode sustentar. 'Portas abertas para a leitura' pode funcionar como título figurado se o texto explicar a relação com disponibilidade dos serviços. Em uma proposta que dispense título, não gaste espaço com elemento não solicitado. Revise a divisão dos parágrafos e verifique se cada um possui unidade temática. Escolha um título somente conforme o comando e explique como ele se relaciona à tese."
       ],
       "warnings": [
         "Não inclua título quando a instrução o proibir nem conte sua extensão sem verificar as regras."
@@ -900,10 +936,12 @@ export const portugueseCompletionEditorial: Record<string, Record<string, DeepCh
     },
     "Revisão estrutural": {
       "theory": [
-        "Revisão estrutural avalia se o texto cumpre o comando, sustenta a tese, organiza argumentos, evita contradições e conclui de forma coerente. Deve preceder ou acompanhar correções linguísticas."
+        "Revisão estrutural avalia se o texto cumpre o comando, sustenta a tese, organiza argumentos, evita contradições e conclui de forma coerente. Deve preceder ou acompanhar correções linguísticas.",
+        "A revisão estrutural analisa primeiro a adequação ao comando, a tese, a sustentação e a sequência de ideias. Depois examina a contribuição de cada parágrafo, a relação entre premissas e conclusões e a presença de elementos exigidos pelo gênero. Correções de ortografia e pontuação podem ser realizadas em seguida, mas não resolvem falhas de raciocínio. Uma técnica consiste em resumir cada parágrafo em uma frase e comparar o roteiro resultante com o problema original. Identifique redundâncias, desvios, lacunas e conclusões exageradas. Reorganize argumentos antes de polir períodos que talvez precisem ser substituídos. Preserve informações verificadas e sinalize pontos que ainda exigem fundamentação."
       ],
       "worked": [
-        "Se o segundo parágrafo repete o primeiro sem nova razão, reorganize-o em torno de outro aspecto pertinente ou reúna os trechos redundantes."
+        "Se o segundo parágrafo repete o primeiro sem nova razão, reorganize-o em torno de outro aspecto pertinente ou reúna os trechos redundantes.",
+        "Considere o roteiro: introdução defende ampliar acesso a livros; primeiro desenvolvimento discute horários; segundo repete que horários são importantes; conclusão propõe compra de computadores sem explicar sua relação com o problema. A revisão deve desenvolver um segundo fator pertinente, como distância dos serviços, e ajustar a conclusão aos eixos abordados. Se o acesso digital for escolhido, precisa ser explicado no desenvolvimento. Compare a versão revisada com o comando e identifique onde cada argumento sustenta a tese. Só depois examine concordância, conectivos e pontuação. Explique por que melhorar o estilo do segundo parágrafo sem eliminar a repetição não resolve a deficiência estrutural."
       ],
       "warnings": [
         "Corrigir ortografia não resolve falta de argumentação ou inadequação ao gênero."
@@ -914,10 +952,12 @@ export const portugueseCompletionEditorial: Record<string, Record<string, DeepCh
     },
     "Reescrita orientada": {
       "theory": [
-        "Reescrita modifica o texto a partir de objetivos definidos, feedback e evidências de problemas. Pode envolver reorganização, ampliação de justificativas, eliminação de ambiguidades e ajustes de estilo."
+        "Reescrita modifica o texto a partir de objetivos definidos, feedback e evidências de problemas. Pode envolver reorganização, ampliação de justificativas, eliminação de ambiguidades e ajustes de estilo.",
+        "A reescrita utiliza critérios e feedback para transformar um texto em versão mais adequada. Pode alterar planejamento, aprofundar justificativas, delimitar afirmações, esclarecer referências e corrigir convenções linguísticas. Primeiro identifique a dificuldade concreta: tese vaga, argumento insuficiente, desvio de tema, ambiguidade ou problema gramatical. Em seguida, proponha alteração que ataque essa causa e verifique se preserva o conteúdo válido. Não confunda reescrever com substituir palavras por sinônimos sofisticados. Uma versão revisada precisa tornar o raciocínio mais claro e sustentado, sem inventar evidências. Compare as duas versões e explique o efeito das mudanças para consolidar aprendizagem."
       ],
       "worked": [
-        "Versão inicial: «A educação é importante e deve melhorar». Reescrita: «Ampliar apoio pedagógico e acesso a materiais pode reduzir barreiras à permanência escolar», se esse for o recorte discutido."
+        "Versão inicial: «A educação é importante e deve melhorar». Reescrita: «Ampliar apoio pedagógico e acesso a materiais pode reduzir barreiras à permanência escolar», se esse for o recorte discutido.",
+        "Versão inicial: 'A leitura é muito importante e a falta dela é um problema para todos. Portanto, o governo deve resolver isso'. Se o recorte for acesso a bibliotecas, uma reescrita possível é 'A incompatibilidade entre horários de atendimento e jornadas de trabalho pode restringir oportunidades de leitura. A gestão dos serviços deve avaliar a demanda por horários alternativos'. A nova versão delimita fator, grupo e ação, mas ainda pode exigir evidência e detalhamento conforme o gênero. Identifique as mudanças e acrescente uma justificativa sobre o mecanismo de acesso. Revise a nova versão contra o comando e explique quais informações não foram inventadas."
       ],
       "warnings": [
         "Não altere apenas palavras quando o problema está na relação entre argumentos."
