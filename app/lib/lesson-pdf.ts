@@ -173,8 +173,8 @@ export async function downloadStudyPdf(request:PdfDocumentRequest):Promise<void>
  type TocRow={kind:"theme";theme:Theme;continued:boolean}|{kind:"chapter";index:number;heading:string};
  const tocGroups:TocRow[][]=[];
  const numberedSections=bookletToc?request.sections.filter(sec=>sec.kind==="chapter"&&/^\d{2,}\s{2}/.test(sec.heading)):[];
- const tocRowHeight=(heading:string)=>Math.max(34,wrap(heading,11,bold,WIDTH-55).length*13+8);
- const tocThemeHeight=(t:Theme,continued=false)=>Math.max(39,wrap(themeLabel(t)+(continued?" (continuação)":""),10,bold,WIDTH-90).length*13+18);
+ const tocRowHeight=(heading:string)=>Math.max(collection?28:34,wrap(heading,11,bold,WIDTH-55).length*13+8);
+ const tocThemeHeight=(t:Theme,continued=false)=>Math.max(34,wrap(themeLabel(t)+(continued?" (continuação)":""),10,bold,WIDTH-90).length*13+16);
  let tocUsed=0;
  let previousTheme:Theme|undefined;
  const startTocPage=()=>{tocGroups.push([]);tocUsed=0;};
@@ -184,7 +184,10 @@ export async function downloadStudyPdf(request:PdfDocumentRequest):Promise<void>
   const height=tocRowHeight(sec.heading);
   const isNewTheme=!!t&&t!==previousTheme;
   const extra=isNewTheme?tocThemeHeight(t!):0;
-  if(!tocGroups.length||tocUsed+height+extra>612){
+  // Keep short themes together when feasible; long themes may continue on another page.
+  const wholeTheme=isNewTheme?extra+t!.headings.reduce((sum,h)=>sum+tocRowHeight(h),0):0;
+  const keepTogether=isNewTheme&&wholeTheme<=612&&tocUsed>0&&tocUsed+wholeTheme>612;
+  if(!tocGroups.length||tocUsed+height+extra>612||keepTogether){
    startTocPage();
    if(t&&!isNewTheme)appendToc({kind:"theme",theme:t,continued:true},tocThemeHeight(t,true));
   }
@@ -202,40 +205,47 @@ export async function downloadStudyPdf(request:PdfDocumentRequest):Promise<void>
   textBlock("Organize seu estudo por assunto. Cada bloco tem uma abertura própria e uma sequência de capítulos.",11,{color:muted,after:16});
   for(const t of themes){
    const titleRows=wrap(t.name,14,bold,WIDTH-90);
-   const cardH=Math.max(78,titleRows.length*18+49);
+   const cardH=Math.max(76,titleRows.length*18+46);
    ensure(cardH+12);
    page.drawRectangle({x:LEFT,y:y-cardH,width:WIDTH,height:cardH,color:subtle,borderColor:line,borderWidth:.7});
    page.drawRectangle({x:LEFT,y:y-cardH,width:5,height:cardH,color:themeColor(t)});
    page.drawText(String(t.number).padStart(2,"0"),{x:LEFT+18,y:y-29,font:bold,size:18,color:themeColor(t)});
    titleRows.forEach((row,j)=>page.drawText(row,{x:LEFT+65,y:y-24-j*18,font:bold,size:14,color:navy}));
-   page.drawText(rangeLabel(t)+"  |  "+t.headings.length+" capítulos",{x:LEFT+65,y:y-cardH+15,font,size:10,color:muted});
-   y-=cardH+12;
+   page.drawText(rangeLabel(t)+"  |  "+t.headings.length+" capítulos",{x:LEFT+65,y:y-cardH+18,font,size:10,color:muted});
+   const barWidth=WIDTH-85;
+   const allChapters=themes.reduce((sum,theme)=>sum+theme.headings.length,0);
+   page.drawRectangle({x:LEFT+65,y:y-cardH+9,width:barWidth,height:3,color:line});
+   page.drawRectangle({x:LEFT+65,y:y-cardH+9,width:barWidth*t.headings.length/allChapters,height:3,color:themeColor(t)});
+   y-=cardH+14;
   }
  }
  function drawThemeDivider(t:Theme){
   currentLabel=themeLabel(t);
   newPage();t.page=doc.getPageCount();
   const accent=themeColor(t);
-  page.drawRectangle({x:LEFT,y:443,width:WIDTH,height:280,color:navy});
-  page.drawRectangle({x:LEFT,y:443,width:7,height:280,color:accent});
+  page.drawRectangle({x:LEFT,y:499,width:WIDTH,height:224,color:navy});
+  page.drawRectangle({x:LEFT,y:499,width:7,height:224,color:accent});
   page.drawText("BLOCO DE ESTUDO  "+String(t.number).padStart(2,"0")+" / "+String(themes.length).padStart(2,"0"),{x:LEFT+28,y:678,font:bold,size:11,color:rgb(.81,.73,.96)});
-  let dy=633;
-  const titleRows=wrap(t.name,30,bold,WIDTH-56);
-  const titleSize=titleRows.length>4?22:30;
-  for(const row of wrap(t.name,titleSize,bold,WIDTH-56)){page.drawText(row,{x:LEFT+28,y:dy,font:bold,size:titleSize,color:white});dy-=titleSize+8;}
-  page.drawText(rangeLabel(t)+"  |  "+t.headings.length+" capítulos",{x:LEFT+28,y:470,font:bold,size:11,color:rgb(.85,.79,.95)});
-  y=404;
+  let titleSize=30;
+  while(titleSize>14&&wrap(t.name,titleSize,bold,WIDTH-56).length*(titleSize+6)>112)titleSize--;
+  let dy=632;
+  for(const row of wrap(t.name,titleSize,bold,WIDTH-56)){page.drawText(row,{x:LEFT+28,y:dy,font:bold,size:titleSize,color:white});dy-=titleSize+6;}
+  page.drawLine({start:{x:LEFT+28,y:548},end:{x:RIGHT-28,y:548},color:rgb(.38,.30,.51),thickness:.7});
+  page.drawText(rangeLabel(t)+"  |  "+t.headings.length+" capítulos",{x:LEFT+28,y:523,font:bold,size:11,color:rgb(.85,.79,.95)});
+  y=462;
   page.drawText("Neste bloco",{x:LEFT,y,font:bold,size:17,color:navy});y-=34;
-  for(const heading of t.headings.slice(0,5)){
+  let shown=0;
+  for(const heading of t.headings.slice(0,7)){
    const title=heading.replace(/^\d{2,}\s{2}/,"");
-   const rows=wrap(title,11.5,font,WIDTH-30);
-   const height=rows.length*16+13;
-   if(y-height<125)break;
-   page.drawRectangle({x:LEFT,y:y-1,width:6,height:6,color:accent});
-   rows.forEach((row,j)=>page.drawText(row,{x:LEFT+18,y:y-j*16,font,size:11.5,color:ink}));
-   y-=height;
+   const rows=wrap(title,11.5,font,WIDTH-45);
+   const height=Math.max(38,rows.length*16+18);
+   if(y-height<137)break;
+   page.drawRectangle({x:LEFT,y:y-height+12,width:WIDTH,height:height-5,color:subtle});
+   page.drawRectangle({x:LEFT+12,y:y-3,width:6,height:6,color:accent});
+   rows.forEach((row,j)=>page.drawText(row,{x:LEFT+27,y:y-1-j*16,font,size:11.5,color:ink}));
+   y-=height;shown++;
   }
-  if(t.headings.length>5){page.drawText("Mais "+(t.headings.length-5)+" capítulos neste bloco. Confira o sumário.",{x:LEFT,y:y-3,font,size:10,color:muted});y-=23;}
+  if(t.headings.length>shown){page.drawText("Mais "+(t.headings.length-shown)+" capítulos neste bloco. Confira o sumário.",{x:LEFT,y:y-3,font,size:10,color:muted});y-=23;}
   page.drawLine({start:{x:LEFT,y:104},end:{x:RIGHT,y:104},color:line,thickness:.8});
   page.drawText("TEORIA  /  EXEMPLOS  /  REVISÃO",{x:LEFT,y:86,font:bold,size:9,color:accent});
   newPage();
@@ -340,13 +350,13 @@ export async function downloadStudyPdf(request:PdfDocumentRequest):Promise<void>
   for(const row of tocGroups[i]){
    if(row.kind==="theme"){
     const t=row.theme,h=tocThemeHeight(t,row.continued),color=themeColor(t);
-    p.drawRectangle({x:LEFT,y:ty-h+12,width:WIDTH,height:h-6,color:subtle});
-    p.drawRectangle({x:LEFT,y:ty-h+12,width:4,height:h-6,color});
+    p.drawRectangle({x:LEFT,y:ty-h+13,width:WIDTH,height:h-9,color:subtle});
+    p.drawRectangle({x:LEFT,y:ty-h+13,width:4,height:h-9,color});
     const title=themeLabel(t)+(row.continued?" (continuação)":"");
-    wrap(title,10,bold,WIDTH-90).forEach((v,j)=>p.drawText(v,{x:LEFT+12,y:ty-3-j*13,font:bold,size:10,color}));
+    wrap(title,10,bold,WIDTH-90).forEach((v,j)=>p.drawText(v,{x:LEFT+12,y:ty-5-j*13,font:bold,size:10,color}));
     if(!row.continued){
      const pageLabel=String(t.page);
-     p.drawText(pageLabel,{x:RIGHT-9-bold.widthOfTextAtSize(pageLabel,10),y:ty-3,font:bold,size:10,color});
+     p.drawText(pageLabel,{x:RIGHT-9-bold.widthOfTextAtSize(pageLabel,10),y:ty-5,font:bold,size:10,color});
     }
     ty-=h;continue;
    }
