@@ -14406,10 +14406,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
   "Introdução à Química": {
     "Matéria e energia": {
       "theory": [
-        "Matéria possui massa e ocupa espaço; energia é uma grandeza associada ao estado e às transformações de sistemas. A energia total se conserva em sistemas isolados."
+        "Matéria possui massa e ocupa espaço; energia é uma grandeza associada ao estado e às transformações de sistemas. A energia total se conserva em sistemas isolados.",
+        "Matéria e energia são conceitos relacionados, mas desempenham funções diferentes na descrição química. Uma amostra de matéria é caracterizada por composição, quantidade, estado físico e propriedades. Energia é uma grandeza que permite contabilizar transformações físicas e químicas. Em um sistema fechado, pode haver troca de energia mesmo sem transferência de matéria. Em um sistema isolado ideal, a energia total permanece constante. Calor designa transferência de energia motivada por diferença de temperatura; trabalho representa outra modalidade de transferência. A energia interna de uma amostra inclui contribuições microscópicas, como movimentos e interações de suas partículas. Em reações químicas comuns, a conservação de massa é uma aproximação extremamente precisa para os balanços escolares."
       ],
       "worked": [
-        "Ao aquecer 200 g de água em 10 °C, Q≈200×4,18×10=8360 J; a água recebe energia sem que calor seja uma substância."
+        "Ao aquecer 200 g de água em 10 °C, Q≈200×4,18×10=8360 J; a água recebe energia sem que calor seja uma substância.",
+        "Considere um recipiente hipotético fechado contendo 400 g de água. Uma fonte fornece 16720 J de energia por aquecimento, sem perdas nem mudança de fase. Adotando calor específico de 4,18 J/(g·K), a variação de temperatura é 16720/(400×4,18)=10 K. Se a temperatura inicial era 20 °C, a final é 30 °C. A massa continua 400 g, embora o estado térmico tenha mudado. Se uma segunda amostra de 800 g receber a mesma energia nas mesmas condições, sua temperatura aumentará apenas 5 K. Compare as duas situações e explique a distinção entre quantidade de matéria e energia transferida. Em um recipiente aberto com evaporação, a massa de água remanescente poderia diminuir, exigindo balanço que inclua a água transferida ao ambiente."
       ],
       "warnings": [
         "Não confunda calor com matéria."
@@ -14420,10 +14422,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Propriedades gerais": {
       "theory": [
-        "Massa e volume são extensivos: dependem da quantidade de matéria. Densidade é intensiva em condições fixas e vale ρ=m/V."
+        "Massa e volume são extensivos: dependem da quantidade de matéria. Densidade é intensiva em condições fixas e vale ρ=m/V.",
+        "Propriedades extensivas dependem da quantidade de material analisada, como massa, volume e energia interna. Propriedades intensivas não são multiplicadas simplesmente ao duplicar a amostra homogênea nas mesmas condições, como densidade e temperatura. A densidade média é ρ=m/V e pode variar com temperatura, pressão, composição e presença de vazios. Nem toda propriedade intensiva identifica exclusivamente uma substância; diferentes materiais podem ter valores semelhantes. Uma identificação confiável combina propriedades independentes e condições de medição. A incerteza experimental precisa ser considerada ao comparar dados próximos, especialmente quando o volume é obtido por diferença de leituras. Massa e peso não são sinônimos: peso representa uma força gravitacional."
       ],
       "worked": [
-        "Um sólido de 54 g ocupa 20 cm³: ρ=2,7 g/cm³. Dividir a amostra ao meio mantém a densidade."
+        "Um sólido de 54 g ocupa 20 cm³: ρ=2,7 g/cm³. Dividir a amostra ao meio mantém a densidade.",
+        "Uma amostra de massa 135 g ocupa 50 cm³, resultando em densidade de 2,70 g/cm³. Dividida em duas porções homogêneas iguais, cada uma terá massa de 67,5 g, volume de 25 cm³ e a mesma densidade. Se uma estrutura oca feita do mesmo material tiver massa de 135 g e volume externo de 100 cm³, sua densidade média será 1,35 g/cm³, diferente da densidade do material maciço. Para uma segunda amostra de massa 81 g mergulhada completamente em líquido, o nível passa de 80 para 110 mL. Seu volume é 30 cm³ e a densidade também vale 2,70 g/cm³. Isso sugere compatibilidade com a primeira amostra, mas não demonstra identidade química. Explique quais grandezas mudaram e quais permaneceram constantes."
       ],
       "warnings": [
         "Massa não é peso; volume não identifica sozinho a substância."
@@ -14434,10 +14438,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Estados físicos": {
       "theory": [
-        "Sólidos mantêm forma aproximadamente fixa; líquidos têm volume aproximadamente fixo e adaptam a forma; gases expandem-se para ocupar o recipiente. O modelo de partículas explica mobilidade e interações."
+        "Sólidos mantêm forma aproximadamente fixa; líquidos têm volume aproximadamente fixo e adaptam a forma; gases expandem-se para ocupar o recipiente. O modelo de partículas explica mobilidade e interações.",
+        "Os estados sólido, líquido e gasoso podem ser compreendidos pela organização, mobilidade e interações entre partículas. Sólidos geralmente mantêm forma e volume macroscópicos em condições definidas; líquidos apresentam volume aproximadamente definido e adaptam-se ao recipiente; gases expandem-se para ocupar o volume disponível. Essas descrições são aproximações e não esgotam os estados possíveis da matéria. A temperatura relaciona-se à distribuição de energia microscópica, e a pressão influencia o equilíbrio entre fases. Uma mudança de estado não implica alteração da identidade química das partículas. O plasma apresenta populações de partículas carregadas e comportamento coletivo característico. Evite imaginar moléculas de uma mesma substância aumentando individualmente de tamanho durante uma expansão."
       ],
       "worked": [
-        "Ao comprimir um gás em recipiente fechado à temperatura constante, o volume diminui e a pressão aumenta, pois as partículas colidem mais frequentemente com as paredes."
+        "Ao comprimir um gás em recipiente fechado à temperatura constante, o volume diminui e a pressão aumenta, pois as partículas colidem mais frequentemente com as paredes.",
+        "Um gás ideal fechado ocupa 2 L a 300 K sob pressão de 150 kPa. Se o volume aumentar lentamente para 4 L mantendo a temperatura constante, a pressão passa a 75 kPa pela relação P₁V₁=P₂V₂. O número de moléculas permanece constante e a concentração de partículas por volume cai à metade. Compare com uma amostra líquida de 2 L: sob mudanças moderadas de pressão, sua variação volumétrica costuma ser muito menor que a de um gás. Uma porção sólida pode mudar de recipiente sem assumir espontaneamente a forma de todo o espaço disponível. Represente esquematicamente as partículas nos três estados, conservando sua quantidade em uma transformação ideal fechada. Explique por que a distância média entre partículas pode mudar sem que cada molécula cresça."
       ],
       "warnings": [
         "Partículas de sólidos não estão imóveis: vibram."
@@ -14448,10 +14454,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Mudanças de estado": {
       "theory": [
-        "Fusão, vaporização e sublimação absorvem energia; solidificação, condensação e deposição liberam energia. Em substância pura, a temperatura de transição depende da pressão."
+        "Fusão, vaporização e sublimação absorvem energia; solidificação, condensação e deposição liberam energia. Em substância pura, a temperatura de transição depende da pressão.",
+        "Fusão, solidificação, vaporização, condensação, sublimação e deposição descrevem transições entre fases físicas. Para uma substância pura em equilíbrio sob pressão fixa, coexistência de fases pode ocorrer a temperatura constante durante a transferência de calor latente. O aquecimento dentro de uma fase utiliza Q=mcΔT como aproximação; a transição utiliza Q=mL. A evaporação superficial pode ocorrer abaixo da temperatura de ebulição. A ebulição envolve formação de vapor no interior do líquido quando as condições de pressão permitem. O ponto de ebulição depende da pressão externa. Misturas podem apresentar intervalos de transição, de acordo com sua composição e condições. Não interprete todo patamar experimental como mudança de fase sem verificar a situação."
       ],
       "worked": [
-        "Para fundir 100 g de gelo a 0 °C, usando L=334 J/g, Q=33,4 kJ."
+        "Para fundir 100 g de gelo a 0 °C, usando L=334 J/g, Q=33,4 kJ.",
+        "Uma amostra ideal de 100 g de gelo a 0 °C é fundida completamente e depois aquecida até 25 °C, sob pressão atmosférica padrão. Adote Lf=334 J/g e c da água=4,18 J/(g·K). A fusão exige 33400 J; o aquecimento do líquido exige 100×4,18×25=10450 J. O total é 43850 J. Durante a primeira etapa, a temperatura permanece aproximadamente constante nas condições ideais; na segunda, aumenta. Com potência térmica útil constante de 100 W, o tempo estimado é 438,5 s. Se apenas metade do gelo for fundida, o calor latente recebido será 16700 J. Esboce temperatura em função da energia fornecida e diferencie o patamar de fusão do trecho de aquecimento sensível."
       ],
       "warnings": [
         "Mudança física não implica transformação química."
@@ -14462,10 +14470,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Substâncias puras": {
       "theory": [
-        "Uma substância pura possui composição química definida. Substâncias simples contêm um elemento; compostas contêm dois ou mais elementos quimicamente combinados."
+        "Uma substância pura possui composição química definida. Substâncias simples contêm um elemento; compostas contêm dois ou mais elementos quimicamente combinados.",
+        "Uma substância pura apresenta composição química definida, embora possa existir em diferentes estados físicos. Substância simples é constituída por um único elemento químico, como O₂; substância composta contém mais de um elemento, como H₂O. A quantidade de elementos não equivale à quantidade de átomos em uma molécula. Uma amostra de água pura pode conter simultaneamente gelo e água líquida, formando sistema heterogêneo com uma única substância. Por outro lado, uma solução homogênea pode conter várias substâncias. Propriedades características, como temperatura de transição sob pressão definida, ajudam na caracterização, mas sua medida isolada não comprova pureza absoluta. Impurezas e incertezas experimentais podem alterar os resultados."
       ],
       "worked": [
-        "O₂ é substância simples; H₂O é composta. A água pura apresenta proporção fixa de H e O."
+        "O₂ é substância simples; H₂O é composta. A água pura apresenta proporção fixa de H e O.",
+        "Classifique quatro sistemas: oxigênio molecular O₂, água H₂O, água pura com gelo e solução de NaCl em água. O₂ é substância simples e H₂O é composta. A água com gelo possui um componente químico e duas fases; a solução de sal completamente dissolvido apresenta dois componentes de preparação e uma fase macroscópica. Dissolver sal não transforma toda a água em nova substância pura. Compare O₂ com O₃: ambos são constituídos apenas de oxigênio, mas são formas alotrópicas distintas. Se uma amostra apresentar temperatura de ebulição diferente da esperada para água pura sob a mesma pressão, investigue composição, condições e incerteza antes de atribuir a diferença exclusivamente a impurezas. Monte uma tabela separando elemento, substância, componente e fase."
       ],
       "warnings": [
         "Substância simples não significa necessariamente átomo isolado."
@@ -14476,10 +14486,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Misturas homogêneas": {
       "theory": [
-        "Misturas homogêneas apresentam uma fase macroscópica e composição variável dentro dos limites de miscibilidade ou solubilidade."
+        "Misturas homogêneas apresentam uma fase macroscópica e composição variável dentro dos limites de miscibilidade ou solubilidade.",
+        "Uma mistura homogênea apresenta uma única fase macroscópica nas condições observadas. A composição pode variar de uma preparação para outra, ao contrário da composição definida de uma substância pura. Soluções podem ser líquidas, gasosas ou sólidas; a classificação não depende apenas de conter água. Em soluções, soluto e solvente descrevem os papéis dos componentes conforme a preparação e a convenção utilizada. A homogeneidade depende da escala de observação e das condições de temperatura e pressão. A dissolução não implica necessariamente reação química nem desaparecimento do soluto. Concentração expressa quantidade de componente em relação a determinada quantidade de mistura ou solvente, devendo a base ser declarada."
       ],
       "worked": [
-        "Dissolver 5 g de NaCl em 100 g de água produz solução com fração mássica de sal 5/105≈4,76%."
+        "Dissolver 5 g de NaCl em 100 g de água produz solução com fração mássica de sal 5/105≈4,76%.",
+        "Uma solução hipotética é preparada com 15 g de sal completamente dissolvido em 135 g de água, sem perdas. A massa total é 150 g, e a fração mássica de sal é 15/150=0,10, ou 10%. Retirando 30 g de uma porção representativa da solução homogênea, espera-se retirar 3 g de sal e 27 g de água. A concentração mássica percentual permanece 10%, enquanto a massa restante cai para 120 g. Se forem adicionados 150 g de água à preparação inicial, a massa total passa a 300 g, e a fração de sal cai para 5%. O sal não desapareceu: sua proporção diminuiu. Explique por que uma solução transparente pode conter quantidade significativa de soluto e por que não se deve presumir aditividade exata dos volumes."
       ],
       "warnings": [
         "Uma fase não significa uma única substância."
@@ -14490,10 +14502,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Misturas heterogêneas": {
       "theory": [
-        "Misturas heterogêneas apresentam duas ou mais fases distinguíveis pelas propriedades e interfaces. O número de fases não precisa coincidir com o número de componentes."
+        "Misturas heterogêneas apresentam duas ou mais fases distinguíveis pelas propriedades e interfaces. O número de fases não precisa coincidir com o número de componentes.",
+        "Uma mistura heterogênea apresenta duas ou mais fases distinguíveis na escala macroscópica adotada. Uma fase é uma região com propriedades aproximadamente uniformes, separada de outras por interfaces. O número de fases não coincide necessariamente com o número de componentes: água e gelo representam duas fases de uma única substância, enquanto água e óleo representam fases de componentes distintos. Suspensões podem apresentar partículas que sedimentam; coloides exigem consideração da escala e das propriedades de dispersão. A classificação pode mudar com temperatura, composição e tempo. Uma mistura aparentemente uniforme a olho nu pode apresentar estrutura dispersa em escala menor. A escolha do método de separação depende das propriedades das fases."
       ],
       "worked": [
-        "Água líquida, gelo e óleo podem formar três fases; água e gelo representam o mesmo componente químico H₂O."
+        "Água líquida, gelo e óleo podem formar três fases; água e gelo representam o mesmo componente químico H₂O.",
+        "Considere um sistema hipotético contendo água, sal totalmente dissolvido, óleo imiscível e areia sedimentada. Em condições ideais, distinguem-se uma fase aquosa, uma fase oleosa e uma fase sólida de areia: três fases, apesar de quatro materiais adicionados. Se a massa inicial for 200 g de água, 10 g de sal, 40 g de óleo e 50 g de areia, o total é 300 g. Retirando idealmente toda a fase de óleo e a areia sem arrastar água, restam 210 g de solução aquosa, com fração mássica de sal 10/210≈4,76%. A separação das fases não elimina o sal dissolvido. Identifique as interfaces e explique por que filtração comum não separa necessariamente soluto dissolvido. O exemplo é um balanço conceitual, não um procedimento experimental."
       ],
       "warnings": [
         "Não conte componentes como se fossem fases."
@@ -14504,10 +14518,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Filtração": {
       "theory": [
-        "Filtração separa partículas suspensas usando meio poroso. O tamanho de poros, a pressão e as propriedades do material influenciam a separação."
+        "Filtração separa partículas suspensas usando meio poroso. O tamanho de poros, a pressão e as propriedades do material influenciam a separação.",
+        "A filtração separa uma fase dispersa de outra pela passagem através de um meio poroso adequado. Partículas maiores que os caminhos efetivos do filtro podem ficar retidas, enquanto fluido e espécies dissolvidas atravessam. O desempenho depende de tamanho e forma de partículas, características do meio filtrante, viscosidade e outras condições. O material retido é chamado resíduo ou retentado, e o material que atravessa constitui o filtrado. Uma filtração comum não garante remoção de sais dissolvidos, microrganismos ou contaminantes específicos. Para avaliar eficiência, é necessário conhecer as quantidades de entrada e saída e distinguir recuperação de pureza. Perdas podem ocorrer por retenção de líquido junto ao sólido."
       ],
       "worked": [
-        "Em água com areia, o filtro retém a areia e permite a passagem da água; sal dissolvido atravessa filtros comuns."
+        "Em água com areia, o filtro retém a areia e permite a passagem da água; sal dissolvido atravessa filtros comuns.",
+        "Uma suspensão hipotética possui 20 g de sólido insolúvel e 180 g de líquido. Um filtro retém 18 g de sólido, permitindo que 2 g atravessem. A recuperação do sólido no filtro é 18/20=90%. Se 10 g de líquido também ficarem retidos no material úmido, a massa do resíduo úmido será 28 g, enquanto o filtrado total terá 172 g. A fração de sólido no resíduo úmido é 18/28≈64,3%, diferente da recuperação de 90%. Se houver sal dissolvido no líquido, ele pode continuar presente no filtrado. Compare os balanços de massa e explique por que uma medida de massa úmida não representa diretamente a massa de sólido recuperado. O cálculo não demonstra potabilidade nem eficiência real de um filtro."
       ],
       "warnings": [
         "Filtração comum não remove todos os contaminantes dissolvidos."
@@ -14518,10 +14534,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Destilação simples": {
       "theory": [
-        "Destilação explora diferenças de volatilidade por vaporização e condensação. É adequada para recuperar solvente de soluto pouco volátil ou separar líquidos com volatilidades suficientemente distintas."
+        "Destilação explora diferenças de volatilidade por vaporização e condensação. É adequada para recuperar solvente de soluto pouco volátil ou separar líquidos com volatilidades suficientemente distintas.",
+        "A destilação simples utiliza diferenças de volatilidade para promover separação por vaporização e condensação. É particularmente útil, no modelo escolar, para recuperar um solvente volátil de uma solução com soluto pouco volátil, ou separar componentes com comportamentos de volatilidade suficientemente diferentes. O vapor pode ter composição distinta da fase líquida, e sua condensação forma o destilado. Misturas de líquidos voláteis podem exigir destilação fracionada ou outras estratégias, e azeótropos limitam separações baseadas somente no equilíbrio vapor-líquido. A temperatura de ebulição depende da pressão e da composição. Não se deve assumir que o primeiro vapor seja automaticamente uma substância absolutamente pura. A análise requer balanços de componentes."
       ],
       "worked": [
-        "Ao destilar solução aquosa de NaCl em condições controladas, o vapor rico em água é condensado, deixando sal concentrado no recipiente."
+        "Ao destilar solução aquosa de NaCl em condições controladas, o vapor rico em água é condensado, deixando sal concentrado no recipiente.",
+        "Uma solução aquosa hipotética contém 180 g de água e 20 g de soluto não volátil. Suponha que 120 g de água sejam recuperados idealmente no destilado, sem perdas e sem arraste de soluto. O resíduo contém 60 g de água e 20 g de soluto, totalizando 80 g. Sua fração mássica de soluto é 25%, enquanto a inicial era 10%. A recuperação de água é 120/180≈66,7%. Se o destilado contivesse 1 g de soluto arrastado, sua pureza seria diferente e ambos os balanços precisariam ser corrigidos. Explique por que o soluto se concentra no resíduo e por que recuperação de solvente não é sinônimo de pureza comprovada. O exemplo é conceitual e não estabelece instruções para realizar destilação em casa."
       ],
       "warnings": [
         "Nem toda mistura de líquidos é separada completamente por destilação simples."
@@ -14532,10 +14550,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Separação por decantação": {
       "theory": [
-        "Decantação usa diferença de densidade e separação gravitacional de fases. Sedimentação precede a retirada do sobrenadante em suspensões."
+        "Decantação usa diferença de densidade e separação gravitacional de fases. Sedimentação precede a retirada do sobrenadante em suspensões.",
+        "A decantação explora diferenças de densidade e a formação de fases separadas sob gravidade. Em uma suspensão, partículas suficientemente densas podem sedimentar, deixando uma região superior com menor concentração de sólidos. Em líquidos imiscíveis, podem formar-se camadas distintas. A densidade determina tendências de posição em equilíbrio, mas a velocidade da separação depende também do tamanho de partículas, viscosidade, emulsões e condições de repouso. Uma decantação incompleta pode deixar material disperso ou arrastar parte de outra fase. O método não separa diretamente substâncias que permanecem dissolvidas em uma única fase. Diferencie sedimentação, remoção da fase superior e separação ideal completa."
       ],
       "worked": [
-        "Em mistura de água e óleo menos denso, formam-se camadas; em funil apropriado, a fase aquosa inferior pode ser separada."
+        "Em mistura de água e óleo menos denso, formam-se camadas; em funil apropriado, a fase aquosa inferior pode ser separada.",
+        "Um sistema hipotético contém 160 g de fase aquosa de densidade 1,0 g/cm³ e 80 g de óleo imiscível de densidade 0,8 g/cm³. Os volumes estimados são 160 cm³ e 100 cm³. O óleo tende a ocupar a camada superior sob gravidade, nas condições descritas. Se forem recuperados apenas 76 g de óleo, a recuperação dessa fase é 76/80=95%; os 4 g restantes permanecem no sistema ou são perdidos, dependendo do balanço. Se a porção recuperada também contiver 2 g de água, sua massa total será 78 g e a fração mássica de óleo será 76/78≈97,4%. Compare recuperação e pureza. Explique por que a diferença de densidade favorece separação, mas não garante ausência de arraste ou emulsão."
       ],
       "warnings": [
         "Líquidos miscíveis não se separam por simples decantação."
