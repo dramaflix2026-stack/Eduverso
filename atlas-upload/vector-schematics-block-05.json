@@ -1,0 +1,141 @@
+{
+  "scope": "Pranchas vetoriais originais — bloco 05 linfático",
+  "status": "revisão especializada e visual em navegador pendentes; referências bibliográficas indicadas, não certificação",
+  "items": [
+    {
+      "id": 156,
+      "system": "linfatico",
+      "original": "public/atlas-premium/linfatico/02-linfonodos-04.webp",
+      "schematic": "public/atlas-premium/linfatico/02-linfonodos-04-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems",
+      "markers": 3
+    },
+    {
+      "id": 157,
+      "system": "linfatico",
+      "original": "public/atlas-premium/linfatico/03-baco-01.webp",
+      "schematic": "public/atlas-premium/linfatico/03-baco-01-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems",
+      "markers": 3
+    },
+    {
+      "id": 158,
+      "system": "linfatico",
+      "original": "public/atlas-premium/linfatico/03-baco-02.webp",
+      "schematic": "public/atlas-premium/linfatico/03-baco-02-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems",
+      "markers": 3
+    },
+    {
+      "id": 159,
+      "system": "linfatico",
+      "original": "public/atlas-premium/linfatico/03-baco-03.webp",
+      "schematic": "public/atlas-premium/linfatico/03-baco-03-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems",
+      "markers": 3
+    },
+    {
+      "id": 160,
+      "system": "linfatico",
+      "original": "public/atlas-premium/linfatico/03-baco-04.webp",
+      "schematic": "public/atlas-premium/linfatico/03-baco-04-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems",
+      "markers": 3
+    },
+    {
+      "id": 161,
+      "system": "linfatico",
+      "original": "public/atlas-premium/linfatico/04-timo-01.webp",
+      "schematic": "public/atlas-premium/linfatico/04-timo-01-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems",
+      "markers": 3
+    },
+    {
+      "id": 163,
+      "system": "linfatico",
+      "original": "public/atlas-premium/linfatico/04-timo-03.webp",
+      "schematic": "public/atlas-premium/linfatico/04-timo-03-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems",
+      "markers": 3
+    },
+    {
+      "id": 164,
+      "system": "linfatico",
+      "original": "public/atlas-premium/linfatico/04-timo-04.webp",
+      "schematic": "public/atlas-premium/linfatico/04-timo-04-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems",
+      "markers": 3
+    },
+    {
+      "id": 166,
+      "system": "linfatico",
+      "original": "public/atlas-premium/linfatico/05-medula-ossea-02.webp",
+      "schematic": "public/atlas-premium/linfatico/05-medula-ossea-02-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/6-3-bone-structure",
+      "markers": 3
+    },
+    {
+      "id": 167,
+      "system": "linfatico",
+      "original": "public/atlas-premium/linfatico/05-medula-ossea-03.webp",
+      "schematic": "public/atlas-premium/linfatico/05-medula-ossea-03-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/6-3-bone-structure",
+      "markers": 3
+    },
+    {
+      "id": 168,
+      "system": "linfatico",
+      "original": "public/atlas-premium/linfatico/05-medula-ossea-04.webp",
+      "schematic": "public/atlas-premium/linfatico/05-medula-ossea-04-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/6-3-bone-structure",
+      "markers": 3
+    },
+    {
+      "id": 174,
+      "system": "linfatico",
+      "original": "public/atlas-premium/linfatico/07-circulacao-linfatica-02.webp",
+      "schematic": "public/atlas-premium/linfatico/07-circulacao-linfatica-02-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems",
+      "markers": 3
+    },
+    {
+      "id": 176,
+      "system": "linfatico",
+      "original": "public/atlas-premium/linfatico/07-circulacao-linfatica-04.webp",
+      "schematic": "public/atlas-premium/linfatico/07-circulacao-linfatica-04-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems",
+      "markers": 3
+    },
+    {
+      "id": 177,
+      "system": "linfatico",
+      "original": "public/atlas-premium/linfatico/08-resposta-imune-01.webp",
+      "schematic": "public/atlas-premium/linfatico/08-resposta-imune-01-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-2-barrier-defenses-and-the-innate-immune-response",
+      "markers": 3
+    },
+    {
+      "id": 180,
+      "system": "linfatico",
+      "original": "public/atlas-premium/linfatico/08-resposta-imune-04.webp",
+      "schematic": "public/atlas-premium/linfatico/08-resposta-imune-04-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-3-the-adaptive-immune-response-t-lymphocytes-and-their-functional-types",
+      "markers": 3
+    }
+  ]
+}

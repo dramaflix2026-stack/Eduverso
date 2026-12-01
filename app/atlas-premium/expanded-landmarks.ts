@@ -3376,39 +3376,171 @@ export const sceneOverrides:Record<number,Partial<ExpandedScene>&{blocked?:boole
   },
   "156": {
     "label": "Seios e folículos linfáticos",
-    "description": "Imagem retida: Os vasos verdes aparentam penetrar diretamente no parênquima como uma árvore tubular; os seios e folículos não são individualizados.",
-    "blocked": true,
-    "mapped": false
+    "description": "Esquema vetorial didático original, sem escala. Corte esquemático com folículos corticais periféricos, seio subcapsular e região medular junto ao hilo. O fluxo linfático é representado de modo simplificado.",
+    "blocked": false,
+    "mapped": true,
+    "file": "02-linfonodos-04-schematic.svg",
+    "ready": true,
+    "points": [
+      {
+        "name": "Seio subcapsular",
+        "x": 22,
+        "y": 36,
+        "description": "Espaço imediatamente abaixo da cápsula que recebe linfa dos vasos aferentes."
+      },
+      {
+        "name": "Folículo cortical",
+        "x": 43,
+        "y": 24,
+        "description": "Agregado de linfócitos B; pode desenvolver centro germinativo."
+      },
+      {
+        "name": "Seio medular",
+        "x": 58,
+        "y": 54,
+        "description": "Via de circulação da linfa em direção ao hilo."
+      }
+    ]
   },
   "157": {
-    "label": "Face visceral do baço",
-    "description": "Imagem retida: A forma reniforme e a distribuição dos vasos não permitem distinguir o hilo esplênico com segurança; o desenho sugere um rim.",
-    "blocked": true,
-    "mapped": false
+    "label": "Baço: face visceral e hilo",
+    "description": "Esquema vetorial didático original, sem escala. Face visceral esquemática do baço, com vasos que entram e saem pelo hilo. O contorno não representa um rim.",
+    "blocked": false,
+    "mapped": true,
+    "file": "03-baco-01-schematic.svg",
+    "ready": true,
+    "points": [
+      {
+        "name": "Parênquima esplênico",
+        "x": 33,
+        "y": 46,
+        "description": "Tecido linfoide e vascular que participa da filtragem do sangue."
+      },
+      {
+        "name": "Hilo esplênico",
+        "x": 61,
+        "y": 48,
+        "description": "Região de passagem de vasos e nervos na face visceral."
+      },
+      {
+        "name": "Veia esplênica",
+        "x": 83,
+        "y": 54,
+        "description": "Drena sangue do baço em direção ao sistema porta hepático."
+      }
+    ]
   },
   "158": {
-    "label": "Relações viscerais do baço",
-    "description": "Imagem retida: O tubo digestivo aparenta conectar-se diretamente ao rim, o que é anatomicamente incorreto.",
-    "blocked": true,
-    "mapped": false
+    "label": "Relações do baço com estômago e rim esquerdo",
+    "description": "Esquema vetorial didático original, sem escala. Projeção oblíqua esquemática de órgãos do quadrante superior esquerdo. A região posterior é parcialmente exposta para demonstrar o rim; os órgãos não apresentam comunicação tubular entre si.",
+    "blocked": false,
+    "mapped": true,
+    "file": "03-baco-02-schematic.svg",
+    "ready": true,
+    "points": [
+      {
+        "name": "Estômago",
+        "x": 37,
+        "y": 46,
+        "description": "Relaciona-se com a face visceral do baço."
+      },
+      {
+        "name": "Baço",
+        "x": 72,
+        "y": 24,
+        "description": "Localiza-se no hipocôndrio esquerdo, lateral ao estômago."
+      },
+      {
+        "name": "Rim esquerdo",
+        "x": 82,
+        "y": 68,
+        "description": "Órgão posterior relacionado à face renal do baço."
+      }
+    ]
   },
   "159": {
-    "label": "Polpas esplênicas",
-    "description": "Imagem retida: O corte simula um órgão reniforme com estrutura coletora ramificada; não representa adequadamente a organização da polpa branca e vermelha.",
-    "blocked": true,
-    "mapped": false
+    "label": "Polpas vermelha e branca",
+    "description": "Esquema vetorial didático original, sem escala. Corte esquemático do baço. A polpa vermelha é o fundo vascular avermelhado; os nódulos linfoides claros representam polpa branca associada a arteríolas.",
+    "blocked": false,
+    "mapped": true,
+    "file": "03-baco-03-schematic.svg",
+    "ready": true,
+    "points": [
+      {
+        "name": "Polpa vermelha",
+        "x": 42,
+        "y": 43,
+        "description": "Contém cordões e sinusoides que participam da remoção de células sanguíneas envelhecidas."
+      },
+      {
+        "name": "Polpa branca",
+        "x": 46,
+        "y": 55,
+        "description": "Tecido linfoide associado aos vasos arteriais."
+      },
+      {
+        "name": "Cápsula",
+        "x": 24,
+        "y": 20,
+        "description": "Envoltório conjuntivo do baço."
+      }
+    ]
   },
   "160": {
     "label": "Polpa branca e arteríola central",
-    "description": "Imagem retida: A arteríola central não está identificável e os vasos externos com linfonodos sugerem arquitetura incompatível com a histologia esplênica.",
-    "blocked": true,
-    "mapped": false
+    "description": "Esquema vetorial didático original, sem escala. Ampliação conceitual da polpa branca, distinguindo bainha linfoide periarteriolar e folículo B adjacente; a posição da arteríola pode ser excêntrica ao folículo.",
+    "blocked": false,
+    "mapped": true,
+    "file": "03-baco-04-schematic.svg",
+    "ready": true,
+    "points": [
+      {
+        "name": "Arteríola central",
+        "x": 40,
+        "y": 52,
+        "description": "Vaso arterial associado à organização da polpa branca."
+      },
+      {
+        "name": "Bainha linfoide periarteriolar",
+        "x": 31,
+        "y": 49,
+        "description": "Região predominantemente ocupada por linfócitos T."
+      },
+      {
+        "name": "Folículo linfoide",
+        "x": 64,
+        "y": 52,
+        "description": "Região predominantemente ocupada por linfócitos B."
+      }
+    ]
   },
   "161": {
-    "label": "Timo no mediastino",
-    "description": "Imagem retida: A figura apresenta duas massas semelhantes a pulmões conectadas a um tubo central; não demonstra a posição tímica anterior.",
-    "blocked": true,
-    "mapped": false
+    "label": "Timo no mediastino anterior",
+    "description": "Esquema vetorial didático original, sem escala. Vista frontal esquemática com esterno omitido. O timo aparece superiormente ao coração, anterior aos grandes vasos e entre os pulmões.",
+    "blocked": false,
+    "mapped": true,
+    "file": "04-timo-01-schematic.svg",
+    "ready": true,
+    "points": [
+      {
+        "name": "Lobo tímico",
+        "x": 43,
+        "y": 30,
+        "description": "Um dos lobos do órgão linfoide primário em que amadurecem linfócitos T."
+      },
+      {
+        "name": "Coração",
+        "x": 51,
+        "y": 67,
+        "description": "Referência inferior à região tímica nesta projeção."
+      },
+      {
+        "name": "Pulmão",
+        "x": 25,
+        "y": 49,
+        "description": "Referência lateral do mediastino."
+      }
+    ]
   },
   "162": {
     "label": "Timo bilobado esquemático",
@@ -3436,16 +3568,60 @@ export const sceneOverrides:Record<number,Partial<ExpandedScene>&{blocked?:boole
     ]
   },
   "163": {
-    "label": "Córtex e medula do lóbulo tímico",
-    "description": "Imagem retida: A estrutura interna não apresenta delimitação histológica confiável das regiões cortical e medular.",
-    "blocked": true,
-    "mapped": false
+    "label": "Lóbulo tímico em corte",
+    "description": "Esquema vetorial didático original, sem escala. Modelo conceitual de lóbulo com córtex mais densamente celular e medula mais clara. O tecido não corresponde a uma lâmina histológica.",
+    "blocked": false,
+    "mapped": true,
+    "file": "04-timo-03-schematic.svg",
+    "ready": true,
+    "points": [
+      {
+        "name": "Córtex tímico",
+        "x": 23,
+        "y": 49,
+        "description": "Região periférica rica em timócitos em desenvolvimento."
+      },
+      {
+        "name": "Medula tímica",
+        "x": 45,
+        "y": 50,
+        "description": "Região central relativamente menos densa, associada à maturação e seleção dos linfócitos T."
+      },
+      {
+        "name": "Corpúsculo de Hassall",
+        "x": 60,
+        "y": 56,
+        "description": "Estrutura epitelial característica da medula do timo."
+      }
+    ]
   },
   "164": {
-    "label": "Corpúsculos de Hassall",
-    "description": "Imagem retida: Aglomerados esféricos não demonstram as lamelas concêntricas características dos corpúsculos tímicos.",
-    "blocked": true,
-    "mapped": false
+    "label": "Corpúsculo tímico de Hassall",
+    "description": "Esquema vetorial didático original, sem escala. Ampliação conceitual das lamelas concêntricas de células epiteliais reticulares na medula tímica.",
+    "blocked": false,
+    "mapped": true,
+    "file": "04-timo-04-schematic.svg",
+    "ready": true,
+    "points": [
+      {
+        "name": "Corpúsculo de Hassall",
+        "x": 50,
+        "y": 50,
+        "description": "Estrutura formada por células epiteliais reticulares organizadas em camadas concêntricas."
+      },
+      {
+        "name": "Lamelas epiteliais",
+        "x": 63,
+        "y": 51,
+        "description": "Camadas de células epiteliais, frequentemente com queratinização central."
+      },
+      {
+        "name": "Tecido medular adjacente",
+        "x": 23,
+        "y": 33,
+        "description": "Contém células de suporte e linfócitos T em diferentes estados de maturação."
+      }
+    ]
   },
   "165": {
     "label": "Medula óssea em osso longo",
@@ -3473,22 +3649,88 @@ export const sceneOverrides:Record<number,Partial<ExpandedScene>&{blocked?:boole
     ]
   },
   "166": {
-    "label": "Medula vermelha trabecular",
-    "description": "Imagem retida: Os linfonodos verdes aparecem no interior do osso e a medula é desenhada como massa central isolada, sem ocupar adequadamente os espaços trabeculares.",
-    "blocked": true,
-    "mapped": false
+    "label": "Medula vermelha em osso esponjoso",
+    "description": "Esquema vetorial didático original, sem escala. Corte conceitual com trabéculas ósseas claras e tecido hematopoético nos espaços entre elas. Não contém linfonodos.",
+    "blocked": false,
+    "mapped": true,
+    "file": "05-medula-ossea-02-schematic.svg",
+    "ready": true,
+    "points": [
+      {
+        "name": "Trabécula óssea",
+        "x": 31,
+        "y": 37,
+        "description": "Estrutura mineralizada que compõe a rede do osso esponjoso."
+      },
+      {
+        "name": "Medula vermelha",
+        "x": 45,
+        "y": 48,
+        "description": "Tecido hematopoético localizado nos espaços intertrabeculares."
+      },
+      {
+        "name": "Espaço intertrabecular",
+        "x": 76,
+        "y": 47,
+        "description": "Compartimento ocupado por medula e vasos."
+      }
+    ]
   },
   "167": {
-    "label": "Nicho hematopoético",
-    "description": "Imagem retida: As estruturas verdes sugerem linfonodos no interior do compartimento medular; os sinusoides e células hematopoéticas não são distinguíveis.",
-    "blocked": true,
-    "mapped": false
+    "label": "Nicho hematopoético e sinusoide",
+    "description": "Esquema vetorial didático original, sem escala. Modelo conceitual microscópico com células hematopoéticas, sinusoide vascular e superfície óssea. Cores não identificam linhagens celulares específicas.",
+    "blocked": false,
+    "mapped": true,
+    "file": "05-medula-ossea-03-schematic.svg",
+    "ready": true,
+    "points": [
+      {
+        "name": "Células hematopoéticas",
+        "x": 44,
+        "y": 28,
+        "description": "População de células em desenvolvimento que origina os elementos figurados do sangue."
+      },
+      {
+        "name": "Sinusoide medular",
+        "x": 56,
+        "y": 52,
+        "description": "Canal vascular especializado que participa da entrada das células sanguíneas maduras na circulação."
+      },
+      {
+        "name": "Superfície óssea",
+        "x": 40,
+        "y": 84,
+        "description": "Componente estrutural do ambiente medular."
+      }
+    ]
   },
   "168": {
-    "label": "Medula amarela",
-    "description": "Imagem retida: O desenho apresenta linfonodos dentro da cavidade medular, associação incompatível com a organização normal.",
-    "blocked": true,
-    "mapped": false
+    "label": "Medula amarela na cavidade medular",
+    "description": "Esquema vetorial didático original, sem escala. Corte longitudinal parcial esquemático de osso longo, com adipócitos na cavidade medular da diáfise. Não representa tecido linfoide.",
+    "blocked": false,
+    "mapped": true,
+    "file": "05-medula-ossea-04-schematic.svg",
+    "ready": true,
+    "points": [
+      {
+        "name": "Cavidade medular",
+        "x": 50,
+        "y": 54,
+        "description": "Espaço interno da diáfise que pode conter medula amarela no adulto."
+      },
+      {
+        "name": "Adipócitos medulares",
+        "x": 39,
+        "y": 43.4,
+        "description": "Células armazenadoras de lipídios, abundantes na medula amarela."
+      },
+      {
+        "name": "Osso compacto",
+        "x": 29,
+        "y": 63,
+        "description": "Parede cortical que delimita a cavidade medular."
+      }
+    ]
   },
   "169": {
     "label": "Neutrófilo esquemático",
@@ -3618,10 +3860,32 @@ export const sceneOverrides:Record<number,Partial<ExpandedScene>&{blocked?:boole
     "ready": true
   },
   "174": {
-    "label": "Capilar e líquido intersticial",
-    "description": "Imagem retida: As cavidades alongadas e o linfonodo lateral não demonstram fundo cego, sobreposição endotelial ou entrada de líquido intersticial.",
-    "blocked": true,
-    "mapped": false
+    "label": "Capilar linfático inicial",
+    "description": "Esquema vetorial didático original, sem escala. Corte esquemático de capilar em fundo cego. Abas de células endoteliais sobrepostas e filamentos de ancoragem são representados de forma ampliada.",
+    "blocked": false,
+    "mapped": true,
+    "file": "07-circulacao-linfatica-02-schematic.svg",
+    "ready": true,
+    "points": [
+      {
+        "name": "Fundo cego",
+        "x": 19,
+        "y": 49,
+        "description": "Extremidade inicial do capilar linfático."
+      },
+      {
+        "name": "Sobreposição endotelial",
+        "x": 55,
+        "y": 34,
+        "description": "As abas endoteliais favorecem a entrada do líquido intersticial quando a pressão externa aumenta."
+      },
+      {
+        "name": "Luz linfática",
+        "x": 73,
+        "y": 49,
+        "description": "Compartimento que recebe líquido intersticial, agora denominado linfa."
+      }
+    ]
   },
   "175": {
     "label": "Coletor linfático com válvulas",
@@ -3649,16 +3913,60 @@ export const sceneOverrides:Record<number,Partial<ExpandedScene>&{blocked?:boole
     ]
   },
   "176": {
-    "label": "Ducto torácico e ângulo venoso",
-    "description": "Imagem retida: O ramo verde termina próximo ao coração e não demonstra a junção entre as veias jugular interna e subclávia esquerdas.",
-    "blocked": true,
-    "mapped": false
+    "label": "Ducto torácico e ângulo venoso esquerdo",
+    "description": "Esquema vetorial didático original, sem escala. Esquema localizado da confluência da jugular interna esquerda com a subclávia esquerda, com terminação típica do ducto torácico. A anatomia terminal apresenta variações.",
+    "blocked": false,
+    "mapped": true,
+    "file": "07-circulacao-linfatica-04-schematic.svg",
+    "ready": true,
+    "points": [
+      {
+        "name": "Veia jugular interna esquerda",
+        "x": 69,
+        "y": 20,
+        "description": "Veia que drena principalmente estruturas da cabeça e pescoço."
+      },
+      {
+        "name": "Ângulo venoso esquerdo",
+        "x": 69,
+        "y": 48,
+        "description": "Confluência da jugular interna com a subclávia, próxima à desembocadura usual do ducto torácico."
+      },
+      {
+        "name": "Ducto torácico",
+        "x": 41,
+        "y": 66,
+        "description": "Transporta a linfa de grande parte do corpo até a circulação venosa."
+      }
+    ]
   },
   "177": {
-    "label": "Macrófago fagocitando em tecido",
-    "description": "Imagem retida: A figura funde a membrana celular a estruturas verdes semelhantes a vasos e não distingue núcleo, alvo e compartimento fagocítico.",
-    "blocked": true,
-    "mapped": false
+    "label": "Fagocitose por macrófago",
+    "description": "Esquema vetorial didático original, sem escala. Esquema conceitual de macrófago com pseudópodes envolvendo uma partícula e um fagossomo já internalizado.",
+    "blocked": false,
+    "mapped": true,
+    "file": "08-resposta-imune-01-schematic.svg",
+    "ready": true,
+    "points": [
+      {
+        "name": "Pseudópodes",
+        "x": 75,
+        "y": 41,
+        "description": "Prolongamentos celulares que envolvem partículas durante a fagocitose."
+      },
+      {
+        "name": "Partícula extracelular",
+        "x": 80,
+        "y": 50,
+        "description": "Material a ser englobado pelo fagócito."
+      },
+      {
+        "name": "Fagossomo",
+        "x": 60,
+        "y": 63,
+        "description": "Compartimento intracelular que contém material fagocitado."
+      }
+    ]
   },
   "178": {
     "label": "Apresentação de antígeno em modelo conceitual",
@@ -3711,10 +4019,32 @@ export const sceneOverrides:Record<number,Partial<ExpandedScene>&{blocked?:boole
     ]
   },
   "180": {
-    "label": "Linfócito citotóxico e célula-alvo",
-    "description": "Imagem retida: Os prolongamentos verdes parecem conectar as células como vasos; não demonstram contato de membranas ou uma sinapse imunológica confiável.",
-    "blocked": true,
-    "mapped": false
+    "label": "Linfócito T citotóxico e célula-alvo",
+    "description": "Esquema vetorial didático original, sem escala. Representação de contato celular direto, com região de sinapse imunológica e grânulos citotóxicos na célula efetora. Não há conexão vascular entre as células.",
+    "blocked": false,
+    "mapped": true,
+    "file": "08-resposta-imune-04-schematic.svg",
+    "ready": true,
+    "points": [
+      {
+        "name": "Linfócito T citotóxico",
+        "x": 29,
+        "y": 47,
+        "description": "Célula T CD8 efetora que reconhece antígenos apresentados em MHC I."
+      },
+      {
+        "name": "Sinapse imunológica",
+        "x": 50,
+        "y": 50,
+        "description": "Interface de contato entre o linfócito e a célula-alvo, associada ao reconhecimento e à ação efetora."
+      },
+      {
+        "name": "Célula-alvo",
+        "x": 76,
+        "y": 51,
+        "description": "Célula reconhecida pelo linfócito; pode sofrer morte celular programada."
+      }
+    ]
   },
   "181": {
     "label": "Útero, tubas e ovários",

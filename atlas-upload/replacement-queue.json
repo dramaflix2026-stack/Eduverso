@@ -9,11 +9,11 @@
   "instructions": "Enviar uma versão por ID no diretório de entrada. Não sobrescrever imagens publicadas nem desbloquear cenas retidas antes de revisão. O arquivo é uma fila de produção, não aprovação anatômica.",
   "summary": {
     "total": 276,
-    "mapped": 239,
-    "blocked": 37,
+    "mapped": 254,
+    "blocked": 22,
     "missing": 0,
     "pending": 0,
-    "markers": 720
+    "markers": 765
   },
   "by_system": {
     "cardiovascular": {
@@ -58,11 +58,11 @@
     },
     "linfatico": {
       "total": 32,
-      "mapped": 17,
-      "blocked": 15,
+      "mapped": 32,
+      "blocked": 0,
       "missing": 0,
       "pending": 0,
-      "markers": 51
+      "markers": 96
     },
     "reprodutor": {
       "total": 32,
@@ -90,186 +90,6 @@
     }
   },
   "items": [
-    {
-      "id": 156,
-      "system": "linfatico",
-      "topic": "Linfonodos",
-      "slug": "linfonodos",
-      "status": "replacement_required",
-      "upload_name": "156.webp",
-      "destination": "public/atlas-premium/linfatico/02-linfonodos-04.webp",
-      "scene": "Seios linfáticos e folículos em detalhe",
-      "reason": "Imagem retida: Os vasos verdes aparentam penetrar diretamente no parênquima como uma árvore tubular; os seios e folículos não são individualizados.",
-      "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
-    },
-    {
-      "id": 157,
-      "system": "linfatico",
-      "topic": "Baço",
-      "slug": "baco",
-      "status": "replacement_required",
-      "upload_name": "157.webp",
-      "destination": "public/atlas-premium/linfatico/03-baco-01.webp",
-      "scene": "Baço em face visceral com hilo",
-      "reason": "Imagem retida: A forma reniforme e a distribuição dos vasos não permitem distinguir o hilo esplênico com segurança; o desenho sugere um rim.",
-      "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
-    },
-    {
-      "id": 158,
-      "system": "linfatico",
-      "topic": "Baço",
-      "slug": "baco",
-      "status": "replacement_required",
-      "upload_name": "158.webp",
-      "destination": "public/atlas-premium/linfatico/03-baco-02.webp",
-      "scene": "Relações com estômago e rim esquerdo",
-      "reason": "Imagem retida: O tubo digestivo aparenta conectar-se diretamente ao rim, o que é anatomicamente incorreto.",
-      "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
-    },
-    {
-      "id": 159,
-      "system": "linfatico",
-      "topic": "Baço",
-      "slug": "baco",
-      "status": "replacement_required",
-      "upload_name": "159.webp",
-      "destination": "public/atlas-premium/linfatico/03-baco-03.webp",
-      "scene": "Corte com polpa vermelha e branca",
-      "reason": "Imagem retida: O corte simula um órgão reniforme com estrutura coletora ramificada; não representa adequadamente a organização da polpa branca e vermelha.",
-      "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
-    },
-    {
-      "id": 160,
-      "system": "linfatico",
-      "topic": "Baço",
-      "slug": "baco",
-      "status": "replacement_required",
-      "upload_name": "160.webp",
-      "destination": "public/atlas-premium/linfatico/03-baco-04.webp",
-      "scene": "Polpa branca ao redor de arteríola central",
-      "reason": "Imagem retida: A arteríola central não está identificável e os vasos externos com linfonodos sugerem arquitetura incompatível com a histologia esplênica.",
-      "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
-    },
-    {
-      "id": 161,
-      "system": "linfatico",
-      "topic": "Timo",
-      "slug": "timo",
-      "status": "replacement_required",
-      "upload_name": "161.webp",
-      "destination": "public/atlas-premium/linfatico/04-timo-01.webp",
-      "scene": "Timo bilobado no mediastino anterior",
-      "reason": "Imagem retida: A figura apresenta duas massas semelhantes a pulmões conectadas a um tubo central; não demonstra a posição tímica anterior.",
-      "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
-    },
-    {
-      "id": 163,
-      "system": "linfatico",
-      "topic": "Timo",
-      "slug": "timo",
-      "status": "replacement_required",
-      "upload_name": "163.webp",
-      "destination": "public/atlas-premium/linfatico/04-timo-03.webp",
-      "scene": "Corte de lóbulo com córtex e medula",
-      "reason": "Imagem retida: A estrutura interna não apresenta delimitação histológica confiável das regiões cortical e medular.",
-      "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
-    },
-    {
-      "id": 164,
-      "system": "linfatico",
-      "topic": "Timo",
-      "slug": "timo",
-      "status": "replacement_required",
-      "upload_name": "164.webp",
-      "destination": "public/atlas-premium/linfatico/04-timo-04.webp",
-      "scene": "Corpúsculos tímicos em detalhe medular",
-      "reason": "Imagem retida: Aglomerados esféricos não demonstram as lamelas concêntricas características dos corpúsculos tímicos.",
-      "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
-    },
-    {
-      "id": 166,
-      "system": "linfatico",
-      "topic": "Medula óssea",
-      "slug": "medula-ossea",
-      "status": "replacement_required",
-      "upload_name": "166.webp",
-      "destination": "public/atlas-premium/linfatico/05-medula-ossea-02.webp",
-      "scene": "Medula vermelha em osso esponjoso",
-      "reason": "Imagem retida: Os linfonodos verdes aparecem no interior do osso e a medula é desenhada como massa central isolada, sem ocupar adequadamente os espaços trabeculares.",
-      "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
-    },
-    {
-      "id": 167,
-      "system": "linfatico",
-      "topic": "Medula óssea",
-      "slug": "medula-ossea",
-      "status": "replacement_required",
-      "upload_name": "167.webp",
-      "destination": "public/atlas-premium/linfatico/05-medula-ossea-03.webp",
-      "scene": "Corte de nicho hematopoético com sinusoides",
-      "reason": "Imagem retida: As estruturas verdes sugerem linfonodos no interior do compartimento medular; os sinusoides e células hematopoéticas não são distinguíveis.",
-      "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
-    },
-    {
-      "id": 168,
-      "system": "linfatico",
-      "topic": "Medula óssea",
-      "slug": "medula-ossea",
-      "status": "replacement_required",
-      "upload_name": "168.webp",
-      "destination": "public/atlas-premium/linfatico/05-medula-ossea-04.webp",
-      "scene": "Medula amarela adiposa em cavidade medular",
-      "reason": "Imagem retida: O desenho apresenta linfonodos dentro da cavidade medular, associação incompatível com a organização normal.",
-      "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
-    },
-    {
-      "id": 174,
-      "system": "linfatico",
-      "topic": "Circulação linfática",
-      "slug": "circulacao-linfatica",
-      "status": "replacement_required",
-      "upload_name": "174.webp",
-      "destination": "public/atlas-premium/linfatico/07-circulacao-linfatica-02.webp",
-      "scene": "Capilar linfático e fluido intersticial",
-      "reason": "Imagem retida: As cavidades alongadas e o linfonodo lateral não demonstram fundo cego, sobreposição endotelial ou entrada de líquido intersticial.",
-      "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
-    },
-    {
-      "id": 176,
-      "system": "linfatico",
-      "topic": "Circulação linfática",
-      "slug": "circulacao-linfatica",
-      "status": "replacement_required",
-      "upload_name": "176.webp",
-      "destination": "public/atlas-premium/linfatico/07-circulacao-linfatica-04.webp",
-      "scene": "Ducto torácico e ângulo venoso esquerdo",
-      "reason": "Imagem retida: O ramo verde termina próximo ao coração e não demonstra a junção entre as veias jugular interna e subclávia esquerdas.",
-      "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
-    },
-    {
-      "id": 177,
-      "system": "linfatico",
-      "topic": "Resposta imune",
-      "slug": "resposta-imune",
-      "status": "replacement_required",
-      "upload_name": "177.webp",
-      "destination": "public/atlas-premium/linfatico/08-resposta-imune-01.webp",
-      "scene": "Macrófago fagocitando partícula em tecido",
-      "reason": "Imagem retida: A figura funde a membrana celular a estruturas verdes semelhantes a vasos e não distingue núcleo, alvo e compartimento fagocítico.",
-      "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
-    },
-    {
-      "id": 180,
-      "system": "linfatico",
-      "topic": "Resposta imune",
-      "slug": "resposta-imune",
-      "status": "replacement_required",
-      "upload_name": "180.webp",
-      "destination": "public/atlas-premium/linfatico/08-resposta-imune-04.webp",
-      "scene": "Linfócito citotóxico em contato com célula-alvo",
-      "reason": "Imagem retida: Os prolongamentos verdes parecem conectar as células como vasos; não demonstram contato de membranas ou uma sinapse imunológica confiável.",
-      "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
-    },
     {
       "id": 183,
       "system": "reprodutor",
@@ -957,6 +777,141 @@
       "schematic": "public/atlas-premium/endocrino/08-gonadas-03-schematic.svg",
       "previous_status": "replacement_required",
       "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-2-anatomy-and-physiology-of-the-female-reproductive-system",
+      "markers": 3
+    },
+    {
+      "id": 156,
+      "system": "linfatico",
+      "original": "public/atlas-premium/linfatico/02-linfonodos-04.webp",
+      "schematic": "public/atlas-premium/linfatico/02-linfonodos-04-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems",
+      "markers": 3
+    },
+    {
+      "id": 157,
+      "system": "linfatico",
+      "original": "public/atlas-premium/linfatico/03-baco-01.webp",
+      "schematic": "public/atlas-premium/linfatico/03-baco-01-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems",
+      "markers": 3
+    },
+    {
+      "id": 158,
+      "system": "linfatico",
+      "original": "public/atlas-premium/linfatico/03-baco-02.webp",
+      "schematic": "public/atlas-premium/linfatico/03-baco-02-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems",
+      "markers": 3
+    },
+    {
+      "id": 159,
+      "system": "linfatico",
+      "original": "public/atlas-premium/linfatico/03-baco-03.webp",
+      "schematic": "public/atlas-premium/linfatico/03-baco-03-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems",
+      "markers": 3
+    },
+    {
+      "id": 160,
+      "system": "linfatico",
+      "original": "public/atlas-premium/linfatico/03-baco-04.webp",
+      "schematic": "public/atlas-premium/linfatico/03-baco-04-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems",
+      "markers": 3
+    },
+    {
+      "id": 161,
+      "system": "linfatico",
+      "original": "public/atlas-premium/linfatico/04-timo-01.webp",
+      "schematic": "public/atlas-premium/linfatico/04-timo-01-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems",
+      "markers": 3
+    },
+    {
+      "id": 163,
+      "system": "linfatico",
+      "original": "public/atlas-premium/linfatico/04-timo-03.webp",
+      "schematic": "public/atlas-premium/linfatico/04-timo-03-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems",
+      "markers": 3
+    },
+    {
+      "id": 164,
+      "system": "linfatico",
+      "original": "public/atlas-premium/linfatico/04-timo-04.webp",
+      "schematic": "public/atlas-premium/linfatico/04-timo-04-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems",
+      "markers": 3
+    },
+    {
+      "id": 166,
+      "system": "linfatico",
+      "original": "public/atlas-premium/linfatico/05-medula-ossea-02.webp",
+      "schematic": "public/atlas-premium/linfatico/05-medula-ossea-02-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/6-3-bone-structure",
+      "markers": 3
+    },
+    {
+      "id": 167,
+      "system": "linfatico",
+      "original": "public/atlas-premium/linfatico/05-medula-ossea-03.webp",
+      "schematic": "public/atlas-premium/linfatico/05-medula-ossea-03-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/6-3-bone-structure",
+      "markers": 3
+    },
+    {
+      "id": 168,
+      "system": "linfatico",
+      "original": "public/atlas-premium/linfatico/05-medula-ossea-04.webp",
+      "schematic": "public/atlas-premium/linfatico/05-medula-ossea-04-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/6-3-bone-structure",
+      "markers": 3
+    },
+    {
+      "id": 174,
+      "system": "linfatico",
+      "original": "public/atlas-premium/linfatico/07-circulacao-linfatica-02.webp",
+      "schematic": "public/atlas-premium/linfatico/07-circulacao-linfatica-02-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems",
+      "markers": 3
+    },
+    {
+      "id": 176,
+      "system": "linfatico",
+      "original": "public/atlas-premium/linfatico/07-circulacao-linfatica-04.webp",
+      "schematic": "public/atlas-premium/linfatico/07-circulacao-linfatica-04-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems",
+      "markers": 3
+    },
+    {
+      "id": 177,
+      "system": "linfatico",
+      "original": "public/atlas-premium/linfatico/08-resposta-imune-01.webp",
+      "schematic": "public/atlas-premium/linfatico/08-resposta-imune-01-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-2-barrier-defenses-and-the-innate-immune-response",
+      "markers": 3
+    },
+    {
+      "id": 180,
+      "system": "linfatico",
+      "original": "public/atlas-premium/linfatico/08-resposta-imune-04.webp",
+      "schematic": "public/atlas-premium/linfatico/08-resposta-imune-04-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-3-the-adaptive-immune-response-t-lymphocytes-and-their-functional-types",
       "markers": 3
     }
   ]
