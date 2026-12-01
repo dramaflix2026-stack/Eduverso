@@ -13007,10 +13007,12 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Referencial e movimento": {
       "theory": [
         "Movimento e repouso descrevem a variação da posição em relação a um referencial escolhido. A trajetória depende desse referencial.",
-        "Em cinemática, defina origem, eixo e sentido antes de atribuir coordenadas."
+        "Em cinemática, defina origem, eixo e sentido antes de atribuir coordenadas.",
+        "Um referencial reúne origem, eixos orientados e um relógio. A condição de repouso ou movimento depende da escolha desse referencial. Para dois referenciais inerciais em translação uniforme, com origens coincidentes no instante inicial, a transformação unidimensional de Galileu é x'=x−ut, em que u é a velocidade da origem móvel em relação à origem fixa. As velocidades obedecem v'=v−u e as acelerações permanecem iguais. Essas relações pressupõem o modelo clássico e não se aplicam diretamente a referenciais em rotação ou a velocidades próximas à da luz. O sinal das coordenadas depende da orientação adotada."
       ],
       "worked": [
-        "Uma mala no trem tem posição constante em relação ao vagão, mas varia em relação à estação."
+        "Uma mala no trem tem posição constante em relação ao vagão, mas varia em relação à estação.",
+        "Um ônibus segue a 18 m/s em relação à estrada. Uma passageira está inicialmente 5 m à frente da origem do ônibus e caminha para trás a 1,5 m/s em relação a ele. Após 2 s, sua posição interna é x'=5−1,5×2=2 m. Com origens inicialmente coincidentes, sua posição terrestre é x=x'+ut=2+18×2=38 m. O deslocamento terrestre é 38−5=33 m e a velocidade média vale 16,5 m/s. Dentro do ônibus, o deslocamento foi −3 m e a velocidade média foi −1,5 m/s. Os resultados são compatíveis. Desenhe os eixos e explique como a velocidade da origem móvel contribui para a transformação. Se a passageira parar de caminhar, continuará em movimento em relação à estrada."
       ],
       "warnings": [
         "Repouso não é propriedade absoluta."
@@ -13022,10 +13024,12 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Velocidade média": {
       "theory": [
         "A velocidade vetorial média é a razão entre deslocamento e intervalo de tempo. Em uma dimensão, v=Δx/Δt.",
-        "A rapidez média utiliza distância total, não deslocamento."
+        "A rapidez média utiliza distância total, não deslocamento.",
+        "A velocidade média vetorial corresponde ao deslocamento dividido pelo intervalo de tempo. Em uma dimensão, seu sinal representa a orientação do deslocamento líquido. Em várias dimensões, calcule cada componente a partir das diferenças de coordenadas. A rapidez média utiliza a distância efetivamente percorrida e não pode ser negativa. Paradas integram o intervalo quando a pergunta se refere ao percurso completo. A média aritmética de velocidades de trechos só corresponde à média temporal quando os intervalos são iguais e todas as fases foram incluídas. O retorno ao ponto inicial produz velocidade média nula, mesmo com movimento durante todo o percurso."
       ],
       "worked": [
-        "Um móvel vai de x=10 m a x=−20 m em 5 s: Δx=−30 m e v=−6 m/s."
+        "Um móvel vai de x=10 m a x=−20 m em 5 s: Δx=−30 m e v=−6 m/s.",
+        "Um carrinho parte de x=12 m, alcança x=42 m em 6 s, permanece parado 4 s e retorna até x=18 m em outros 8 s. O intervalo total é 18 s. O deslocamento líquido vale 6 m e vm=6/18≈0,333 m/s no sentido positivo. A distância é 30+24=54 m e a rapidez média é 3 m/s. Nos trechos em movimento, as velocidades foram +5 m/s e −3 m/s. A média ponderada confirma o resultado: (5×6+0×4−3×8)/18=0,333 m/s. Não use a média aritmética dos dois valores, pois os intervalos diferem. Compare a rapidez média com o módulo da velocidade média. Se a parada fosse excluída, o denominador passaria a 14 s e as duas médias mudariam."
       ],
       "warnings": [
         "Não elimine o sinal do deslocamento."
@@ -13037,10 +13041,12 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Aceleração": {
       "theory": [
         "A aceleração média é a variação vetorial da velocidade por unidade de tempo, a=Δv/Δt.",
-        "Pode ocorrer alteração de direção mesmo quando o módulo da velocidade é constante."
+        "Pode ocorrer alteração de direção mesmo quando o módulo da velocidade é constante.",
+        "A aceleração representa a taxa de variação do vetor velocidade. Em movimento retilíneo, seu sinal depende da orientação do eixo, enquanto aumento ou diminuição da rapidez depende da relação entre os sinais da velocidade e da aceleração instantânea. Em trajetórias curvas, a direção da velocidade pode variar mesmo que a rapidez permaneça constante. A aceleração média caracteriza apenas os extremos do intervalo e pode ocultar mudanças intermediárias. A unidade m/s² indica a variação de metros por segundo a cada segundo. A inclinação local de um gráfico velocidade-tempo corresponde à aceleração instantânea, enquanto a inclinação da secante representa a média."
       ],
       "worked": [
-        "De 4 para 16 m/s em 3 s: a=(16−4)/3=4 m/s²."
+        "De 4 para 16 m/s em 3 s: a=(16−4)/3=4 m/s².",
+        "Um carrinho possui velocidade v=4+3t em m/s durante os primeiros quatro segundos. A velocidade passa de 4 para 16 m/s e a aceleração é 3 m/s². Depois, v=16−4(t−4), para t a partir de 4 s. A aceleração é agora −4 m/s². O carrinho para quando 16−4(t−4)=0, em t=8 s. Mantendo o modelo até t=10 s, v=−8 m/s e a rapidez cresce no sentido negativo depois da inversão. Entre zero e oito segundos, a aceleração média é (0−4)/8=−0,5 m/s², embora os valores instantâneos sejam diferentes. Esboce as retas, identifique suas inclinações e diferencie aceleração média de constante. O instante de velocidade zero não implica aceleração zero."
       ],
       "warnings": [
         "Aceleração negativa não implica sempre redução da rapidez."
@@ -13052,10 +13058,12 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Leis de Newton": {
       "theory": [
         "Em referenciais inerciais, a primeira lei descreve a inércia, a segunda estabelece ΣF=ma para massa constante e a terceira estabelece pares de interação.",
-        "A resultante é a soma vetorial das forças externas sobre o corpo analisado."
+        "A resultante é a soma vetorial das forças externas sobre o corpo analisado.",
+        "A primeira lei caracteriza referenciais inerciais e estabelece conservação da velocidade quando a força externa resultante é nula. A segunda relaciona a força externa à variação da quantidade de movimento e, para massa constante, fornece ΣF=ma. A terceira descreve pares de interação com módulos iguais e sentidos opostos que atuam em corpos distintos. Para resolver problemas com vários corpos, escolha o sistema, desenhe as interações externas e escreva as equações por eixo. Interações internas cancelam-se na soma das forças sobre o conjunto, mas continuam relevantes para calcular esforços individuais. A velocidade não precisa apontar no sentido da força resultante."
       ],
       "worked": [
-        "Forças de 12 N e 4 N em sentidos opostos sobre 2 kg produzem a=4 m/s² no sentido da maior."
+        "Forças de 12 N e 4 N em sentidos opostos sobre 2 kg produzem a=4 m/s² no sentido da maior.",
+        "Dois carrinhos de 2 kg e 4 kg estão ligados por fio ideal em trilho horizontal sem atrito. Uma força externa de 18 N puxa o carrinho de 4 kg. A massa total é 6 kg, então a aceleração conjunta vale 3 m/s². Isolando o carrinho de 2 kg, a tração necessária é T=2×3=6 N. No outro, a resultante é 18−6=12 N, igual a 4×3. No conjunto, as trações internas cancelam-se. Se a força externa for retirada e o atrito permanecer desprezível, a velocidade será conservada. Identifique os pares de interação entre fio e carrinhos, sem confundi-los com forças equilibradas sobre um único objeto. O cálculo pressupõe fio de massa desprezível e movimento conjunto."
       ],
       "warnings": [
         "Ação e reação atuam em corpos diferentes."
@@ -13067,10 +13075,12 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Referencial e posição": {
       "theory": [
         "Posição é uma coordenada medida em relação à origem de um sistema de referência.",
-        "A coordenada pode ser negativa sem indicar necessariamente movimento para trás."
+        "A coordenada pode ser negativa sem indicar necessariamente movimento para trás.",
+        "A posição é uma coordenada ou vetor definido relativamente a uma origem. A escolha do sentido positivo é convencional e precisa ser mantida durante o cálculo. Alterar a origem modifica as coordenadas, mas não a diferença entre posições quando o novo referencial permanece fixo em relação ao anterior. Em duas dimensões, a distância até a origem é o módulo do vetor posição, calculável por Pitágoras para eixos ortogonais. A trajetória é o conjunto de posições sucessivas e deve ser descrita no referencial apropriado. Coordenadas negativas não representam comprimentos negativos: indicam posição em sentido oposto ao eixo positivo."
       ],
       "worked": [
-        "Se a origem está no portão, um objeto 3 m à esquerda tem x=−3 m quando a direita é positiva."
+        "Se a origem está no portão, um objeto 3 m à esquerda tem x=−3 m quando a direita é positiva.",
+        "Um corredor é representado por eixo orientado para a direita, com origem na bancada A. Um carrinho parte de x=−4 m e termina em x=7 m. Seu deslocamento é +11 m. A bancada B está em x=3 m. Transferindo a origem para B, a transformação é x'=x−3: posição inicial −7 m e final +4 m. A diferença continua +11 m. Se o sentido do eixo também for invertido, as novas coordenadas serão +7 m e −4 m, e o deslocamento será −11 m, com módulo inalterado. Em uma planta bidimensional, o ponto (3,4) m dista 5 m da origem. Desenhe os sistemas, marque as posições e explique a diferença entre coordenada, distância à origem e deslocamento."
       ],
       "warnings": [
         "Posição não equivale a distância percorrida."
@@ -13082,10 +13092,12 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Deslocamento e distância": {
       "theory": [
         "Deslocamento é a diferença entre posições final e inicial; distância é o comprimento da trajetória.",
-        "O módulo do deslocamento nunca supera a distância total."
+        "O módulo do deslocamento nunca supera a distância total.",
+        "O deslocamento conecta posição inicial e final, independentemente dos detalhes intermediários da trajetória no referencial escolhido. A distância percorrida soma os comprimentos efetivamente realizados e é escalar não negativa. Em uma dimensão, mudanças de sentido exigem separar os trechos antes de somar distâncias. Em duas dimensões, diferenças de coordenadas definem as componentes do deslocamento; seu módulo resulta de uma relação geométrica. O comprimento percorrido nunca é menor que o módulo do deslocamento. Essa distinção aparece em leituras de odômetro, trajetórias fechadas e comparação entre rotas. Uma representação gráfica auxilia a identificação de direções."
       ],
       "worked": [
-        "Percorrer 8 m para leste e 3 m para oeste resulta em distância 11 m e deslocamento 5 m para leste."
+        "Percorrer 8 m para leste e 3 m para oeste resulta em distância 11 m e deslocamento 5 m para leste.",
+        "Uma pessoa caminha 30 m para norte, 40 m para leste e 10 m para sul. A distância total é 80 m. Com leste como eixo x positivo e norte como eixo y positivo, o deslocamento possui componentes (40,20) m e módulo √2000≈44,7 m. Se retornar em linha reta à origem, acrescentará 44,7 m à distância, totalizando aproximadamente 124,7 m, com deslocamento acumulado zero. Se refizer o percurso original em ordem inversa, a distância total será 160 m, mas o deslocamento final também será nulo. Compare as duas rotas e determine quais grandezas permanecem iguais. Não some diretamente as componentes perpendiculares como números escalares; utilize a geometria vetorial. A distância total depende do caminho escolhido, mesmo entre os mesmos pontos."
       ],
       "warnings": [
         "Não some módulos para calcular deslocamento."
@@ -13097,10 +13109,12 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Velocidade escalar média": {
       "theory": [
         "A velocidade escalar média, entendida como rapidez média neste contexto, é a distância total dividida pelo tempo total.",
-        "Em trajetos com durações diferentes, não use automaticamente a média aritmética das velocidades."
+        "Em trajetos com durações diferentes, não use automaticamente a média aritmética das velocidades.",
+        "Em materiais escolares, velocidade escalar média pode designar a variação da coordenada ao longo da trajetória dividida pelo tempo; quando o numerador é a distância percorrida, a grandeza corresponde à rapidez média. Verifique a definição do enunciado. Para obter a rapidez global, some distâncias e intervalos, incluindo paradas quando fazem parte da viagem. Para etapas de igual duração, a média aritmética das rapidez é apropriada; para etapas de igual distância sem paradas, a média harmônica é adequada. A etapa mais lenta ocupa maior tempo quando as distâncias são iguais. Converta minutos para horas antes de combinar dados."
       ],
       "worked": [
-        "60 km em 1 h e 60 km em 2 h: rapidez média=120/3=40 km/h."
+        "60 km em 1 h e 60 km em 2 h: rapidez média=120/3=40 km/h.",
+        "Um ciclista percorre 12 km a 24 km/h e mais 12 km a 12 km/h, com parada intermediária de 15 minutos. O primeiro trecho dura 0,5 h, o segundo 1 h e a parada 0,25 h. O tempo total é 1,75 h; a rapidez média vale 24/1,75≈13,71 km/h. Considerando somente o tempo em movimento, seria 24/1,5=16 km/h, igual à média harmônica 2×24×12/(24+12). A média aritmética de 18 km/h não representa o percurso completo. Caso o segundo trecho retorne ao ponto inicial em linha reta, a velocidade vetorial média será zero, mas a rapidez média permanecerá 13,71 km/h. Diferencie os intervalos e explique o efeito da parada sobre o resultado."
       ],
       "warnings": [
         "Inclua paradas se fazem parte do intervalo observado."
@@ -13112,10 +13126,12 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Conversão de velocidade": {
       "theory": [
         "Um quilômetro equivale a 1000 m e uma hora a 3600 s; assim 1 m/s=3,6 km/h.",
-        "Divida por 3,6 para passar de km/h a m/s; multiplique para a conversão inversa."
+        "Divida por 3,6 para passar de km/h a m/s; multiplique para a conversão inversa.",
+        "A conversão entre km/h e m/s resulta de 1 km=1000 m e 1 h=3600 s. Portanto, 1 km/h=1000/3600 m/s=1/3,6 m/s. Para converter km/h em m/s, divida por 3,6; para o sentido contrário, multiplique. O método de fatores de conversão também resolve unidades menos comuns: escreva fatores equivalentes à unidade e cancele os símbolos de dimensão. Distâncias, velocidades e tempos devem estar em unidades coerentes antes de aplicar fórmulas. Para obter energia cinética em joules com massa em quilogramas, a rapidez deve ser expressa em metros por segundo."
       ],
       "worked": [
-        "90 km/h=90/3,6=25 m/s; em 4 s à mesma velocidade percorrem-se 100 m."
+        "90 km/h=90/3,6=25 m/s; em 4 s à mesma velocidade percorrem-se 100 m.",
+        "Um móvel viaja a 54 km/h durante 12 s com rapidez constante. Convertendo, 54/3,6=15 m/s, e a distância é 15×12=180 m. Outra solução transforma 12 s em 12/3600 h; multiplicando por 54 km/h, obtém-se 0,18 km, equivalentes a 180 m. Uma esteira avança a 90 cm/min. Sua rapidez em SI é 0,90/60=0,015 m/s, equivalente a 0,054 km/h. Em cinco minutos, percorre 4,5 m. Para uma massa de 2 kg a 54 km/h, a energia cinética vale 2×15²/2=225 J. Substituir diretamente 54 na fórmula produziria resultado incompatível com o SI. Confira os cancelamentos e compare as ordens de grandeza. Uma conversão deve alterar apenas a representação numérica, não a grandeza física."
       ],
       "warnings": [
         "Não converta somente a unidade de comprimento."
@@ -13127,10 +13143,12 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Aceleração média": {
       "theory": [
         "A aceleração média em um eixo é (vf−vi)/(tf−ti), com unidade m/s².",
-        "A inclinação da secante no gráfico v×t fornece a aceleração média no intervalo."
+        "A inclinação da secante no gráfico v×t fornece a aceleração média no intervalo.",
+        "A aceleração média em um eixo é am=(vf−vi)/(tf−ti), incluindo os sinais das velocidades. Quando a velocidade atravessa zero, a variação algébrica pode ser maior que a diferença entre os módulos inicial e final. Uma aceleração média nula indica velocidades inicial e final iguais, sem garantir ausência de aceleração nos instantes intermediários. A inclinação da secante entre dois pontos de um gráfico velocidade-tempo representa essa média. Somente quando a aceleração é constante pode-se reconstruir diretamente a função linear da velocidade e utilizar as relações do MRUV. Converta unidades e mantenha o sentido positivo definido."
       ],
       "worked": [
-        "Uma frenagem de 20 a 5 m/s em 3 s produz a=−5 m/s²."
+        "Uma frenagem de 20 a 5 m/s em 3 s produz a=−5 m/s².",
+        "Um móvel possui velocidade inicial de −18 km/h e, após 8 s, velocidade de +36 km/h no mesmo eixo. Convertendo, vi=−5 m/s e vf=10 m/s. A variação vale 10−(−5)=15 m/s e am=15/8=1,875 m/s². Se a aceleração for constante, o instante de inversão resulta de −5+1,875t=0, aproximadamente 2,67 s. O deslocamento nessa hipótese é (−5+10)×8/2=20 m. Sem a constância, o valor médio permanece determinado, mas o deslocamento não pode ser deduzido apenas dos extremos. Explique por que a velocidade positiva ao final não implica avanço durante todo o intervalo. Distinga os resultados incondicionais daqueles que dependem do modelo. O sinal positivo da média indica a direção da variação da velocidade."
       ],
       "warnings": [
         "Use velocidades com sinal coerente."
@@ -13142,10 +13160,12 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Movimento uniforme": {
       "theory": [
         "Em movimento uniforme retilíneo, v é constante e x=x₀+vt.",
-        "O gráfico x×t é uma reta cuja inclinação representa v."
+        "O gráfico x×t é uma reta cuja inclinação representa v.",
+        "No movimento retilíneo uniforme, a posição varia linearmente com o tempo e a velocidade vetorial permanece constante. A função x=x₀+vt deve ser interpretada dentro do intervalo em que o movimento atende ao modelo. A inclinação do gráfico posição-tempo fornece a velocidade e o intercepto representa a posição inicial. Para dois móveis no mesmo eixo, o encontro ocorre quando suas posições coincidem simultaneamente. Se os movimentos começarem em instantes diferentes, utilize um relógio comum e escreva separadamente o tempo de movimento de cada corpo. Confira se a solução corresponde a um instante em que as funções escolhidas são válidas."
       ],
       "worked": [
-        "Com x₀=12 m e v=−2 m/s, após 5 s x=2 m; a origem é atingida em 6 s."
+        "Com x₀=12 m e v=−2 m/s, após 5 s x=2 m; a origem é atingida em 6 s.",
+        "Um carrinho A parte de x=0 em t=0 com velocidade de 2 m/s. B está em x=20 m e parte apenas em t=5 s, em sentido contrário, a −3 m/s. Para t≥5 s, xA=2t e xB=20−3(t−5)=35−3t. Igualando, 2t=35−3t, obtém-se t=7 s e x=14 m. B moveu-se por 2 s e percorreu 6 m, enquanto A percorreu 14 m. Antes de t=5 s, B permanecia parado, se essa condição inicial for assumida. A equação xB=20−3t ignoraria o atraso e forneceria encontro incorreto. Esboce os gráficos e identifique o trecho horizontal inicial de B e a interseção das retas. Confira as posições por substituição no instante encontrado."
       ],
       "warnings": [
         "Não confunda posição inicial com distância percorrida."
