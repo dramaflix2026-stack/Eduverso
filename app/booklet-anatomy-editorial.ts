@@ -1948,7 +1948,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
   "Sistema ósseo": {
     "Funções do esqueleto": {
       "theory": [
-        "O esqueleto fornece suporte, proteção de órgãos, alavancas para movimento, reserva mineral e ambiente para hematopoese. A matriz óssea é continuamente remodelada por células especializadas."
+        "O esqueleto fornece suporte, proteção de órgãos, alavancas para movimento, reserva mineral e ambiente para hematopoese. A matriz óssea é continuamente remodelada por células especializadas.",
+        "O tecido ósseo combina uma matriz orgânica, composta principalmente por colágeno tipo I, e uma fase mineral que contribui para a rigidez. Essa composição permite resistir a diferentes forças sem que o tecido seja uma estrutura inerte. A organização do esqueleto protege o encéfalo no crânio, a medula espinal no canal vertebral e parte das vísceras torácicas na caixa formada por costelas e esterno. A proteção ocorre juntamente com espaços que permitem passagem de vasos, nervos e outras estruturas.",
+        "A medula vermelha ocupa espaços internos de determinados ossos e sustenta a formação de células sanguíneas. O tecido mineralizado também participa da regulação do cálcio e do fosfato mediante mecanismos celulares e hormonais. Em uma atividade, compare a função de uma vértebra, que transmite cargas e protege estruturas neurais, com a do fêmur, que atua na sustentação e na mecânica da locomoção. Identifique duas funções adicionais compartilhadas por esses ossos. A arquitetura óssea adapta-se a condições mecânicas e metabólicas por remodelação. Não confunda resistência com ausência de renovação: a manutenção da estrutura depende de atividade celular, vascularização e disponibilidade de nutrientes."
       ],
       "worked": [
         "Costelas protegem estruturas torácicas e, articuladas com vértebras e esterno, participam da mecânica ventilatória. A medula vermelha de diversos ossos produz células sanguíneas."
@@ -1962,7 +1964,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Tipos de ossos": {
       "theory": [
-        "A classificação morfológica distingue ossos longos, curtos, planos, irregulares e sesamoides. A forma relaciona-se à função, mas não determina sozinha a composição histológica."
+        "A classificação morfológica distingue ossos longos, curtos, planos, irregulares e sesamoides. A forma relaciona-se à função, mas não determina sozinha a composição histológica.",
+        "Ossos longos apresentam comprimento predominante sobre outras dimensões, como fêmur, úmero e falanges, mesmo quando estas possuem pequeno tamanho absoluto. Ossos curtos incluem diversos elementos do carpo e do tarso. Ossos planos, como muitos componentes da calvária e a escápula, apresentam superfícies amplas. Vértebras exemplificam ossos irregulares, com partes cuja configuração atende a necessidades mecânicas e de proteção. Sesamoides desenvolvem-se associados a tendões, sendo a patela um exemplo importante.",
+        "Em uma atividade, classifique uma falange, uma vértebra e um osso do carpo utilizando a forma, e não o tamanho. Depois, compare a distribuição de tecido cortical e trabecular em um osso longo e em um osso plano. A presença desses dois tipos de arquitetura não depende exclusivamente da classificação morfológica, pois diferentes ossos podem apresentar ambos. A forma externa também se relaciona a superfícies articulares, inserções musculares e trajetos neurovasculares. Alguns ossos apresentam cavidades pneumáticas, como determinados ossos cranianos, uma característica adicional que não anula sua classificação por forma. Evite interpretar as categorias como uma medida direta de resistência, função única ou composição histológica."
       ],
       "worked": [
         "Fêmur é longo, ossos do carpo são predominantemente curtos, esterno é plano, vértebras são irregulares e patela é sesamoide."
@@ -1976,7 +1980,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Articulações": {
       "theory": [
-        "Articulações são conexões entre elementos do esqueleto. A classificação estrutural inclui fibrosas, cartilagíneas e sinoviais; a mobilidade depende de superfícies, tecidos associados e geometria."
+        "Articulações são conexões entre elementos do esqueleto. A classificação estrutural inclui fibrosas, cartilagíneas e sinoviais; a mobilidade depende de superfícies, tecidos associados e geometria.",
+        "As articulações fibrosas unem elementos por tecido conjuntivo fibroso, como ocorre em suturas cranianas e sindesmoses. Articulações cartilagíneas apresentam união por cartilagem, incluindo sincondroses e sínfises. As sinoviais possuem uma cavidade articular e estruturas associadas que permitem diferentes padrões de movimento. A classificação funcional considera a mobilidade, distinguindo articulações pouco móveis, imóveis ou amplamente móveis. A correspondência entre classificações deve considerar a anatomia de cada exemplo.",
+        "Em uma atividade, compare uma sutura da calvária com a sínfise púbica e a articulação do cotovelo. Identifique o tecido ou espaço que separa ou conecta as superfícies ósseas em cada caso. No cotovelo, a geometria articular favorece principalmente flexão e extensão em suas articulações correspondentes, enquanto outras estruturas do complexo permitem rotação do antebraço. Cápsulas, ligamentos, músculos e controle nervoso contribuem para estabilidade. A presença de mobilidade não implica ausência de sustentação. Uma articulação não é necessariamente uma conexão entre dois ossos separados por líquido sinovial, pois as classes fibrosa e cartilagínea apresentam organização diferente."
       ],
       "worked": [
         "Suturas cranianas são fibrosas; sínfise púbica é cartilagínea; articulação glenoumeral é sinovial."
@@ -1990,7 +1996,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Medula óssea": {
       "theory": [
-        "Medula ocupa cavidades internas de ossos. Medula vermelha contém tecido hematopoético; medula amarela apresenta maior proporção adiposa. A distribuição modifica-se ao longo da vida."
+        "Medula ocupa cavidades internas de ossos. Medula vermelha contém tecido hematopoético; medula amarela apresenta maior proporção adiposa. A distribuição modifica-se ao longo da vida.",
+        "A medula óssea ocupa espaços internos dos ossos e apresenta composição que varia conforme idade e região esquelética. A medula vermelha possui células hematopoéticas em diferentes estágios, vasos sinusoidais e componentes estromais que sustentam diferenciação e renovação. A medula amarela contém maior proporção de adipócitos. Em adultos, a hematopoese ocorre principalmente em ossos do esqueleto axial e em determinadas regiões proximais dos ossos longos. Essa distribuição pode sofrer alterações conforme condições fisiológicas.",
+        "Células-tronco hematopoéticas apresentam capacidade de autorrenovação e originam progenitores comprometidos com diferentes linhagens. A maturação de células sanguíneas depende de sinais locais e sistêmicos, como fatores de crescimento. Em uma atividade, represente a diferenciação de um precursor em linhagens mieloide e linfoide, distinguindo a produção de hemácias e granulócitos da formação de linfócitos. Linfócitos B desenvolvem-se em grande parte na medula, enquanto precursores de linfócitos T seguem para o timo. O tecido ósseo mineralizado oferece suporte estrutural, mas não corresponde ao próprio tecido hematopoético. A medula integra o sistema imunológico por fornecer células que posteriormente circulam ou ocupam diferentes órgãos."
       ],
       "worked": [
         "Em adultos, esterno, pelve e vértebras são locais importantes de medula hematopoética. Células-tronco dão origem a linhagens sanguíneas."
@@ -2004,7 +2012,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Esqueleto axial": {
       "theory": [
-        "Esqueleto axial compreende crânio, coluna vertebral, caixa torácica, osso hioide e ossículos auditivos na contagem anatômica usual. Forma o eixo central do corpo e protege estruturas vitais."
+        "Esqueleto axial compreende crânio, coluna vertebral, caixa torácica, osso hioide e ossículos auditivos na contagem anatômica usual. Forma o eixo central do corpo e protege estruturas vitais.",
+        "A coluna vertebral organiza-se em regiões cervical, torácica, lombar, sacral e coccígea. Vértebras e discos intervertebrais participam da transmissão de cargas, enquanto a sucessão de forames vertebrais delimita o canal que abriga a medula e estruturas relacionadas. O crânio reúne ossos associados à proteção encefálica e à formação das cavidades da face. A caixa torácica inclui costelas, esterno e vértebras torácicas, compondo uma estrutura que protege vísceras e participa dos movimentos respiratórios.",
+        "Em uma atividade, identifique em uma figura a calvária, a mandíbula, o esterno, uma costela e uma vértebra lombar. Classifique-os como componentes axiais e explique como cada região contribui para sustentação ou proteção. O osso hioide apresenta relações musculares com língua, faringe e laringe, apesar de não se articular diretamente com outros ossos. A mandíbula possui mobilidade relacionada à mastigação, mostrando que a função axial não se limita à proteção estática. A contagem convencional de ossos depende de critérios e da fusão de determinadas estruturas ao longo do desenvolvimento. Não confunda esqueleto axial com um conjunto de ossos exclusivamente planos."
       ],
       "worked": [
         "A coluna vertebral sustenta o tronco e delimita o canal vertebral que abriga a medula espinal e estruturas associadas."
@@ -2018,7 +2028,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Esqueleto apendicular": {
       "theory": [
-        "Esqueleto apendicular inclui ossos dos membros e suas cinturas. Cintura escapular conecta membros superiores ao eixo corporal; cintura pélvica transfere cargas entre tronco e membros inferiores."
+        "Esqueleto apendicular inclui ossos dos membros e suas cinturas. Cintura escapular conecta membros superiores ao eixo corporal; cintura pélvica transfere cargas entre tronco e membros inferiores.",
+        "A cintura escapular compreende clavículas e escápulas e estabelece conexão dos membros superiores com o tronco. O membro superior livre inclui úmero, rádio, ulna, carpo, metacarpos e falanges. A cintura pélvica é formada pelos ossos do quadril, que se articulam com o sacro pertencente ao esqueleto axial. Nos membros inferiores encontram-se fêmur, patela, tíbia, fíbula, tarso, metatarsos e falanges. As duas cinturas apresentam diferentes características de mobilidade e transmissão de carga.",
+        "Em uma atividade, acompanhe a continuidade estrutural entre o tronco e a mão, identificando a clavícula, a escápula e o úmero antes dos ossos do antebraço. Compare esse trajeto com a transferência de carga do sacro ao osso do quadril e ao fêmur. A cintura escapular favorece grande amplitude de movimento, enquanto a organização pélvica contribui fortemente para estabilidade e sustentação. Os dois conjuntos dependem também de articulações, músculos e ligamentos. A pelve óssea inclui componentes axiais e apendiculares, portanto não deve ser confundida integralmente com a cintura pélvica. A divisão anatômica utiliza a relação com os membros, não apenas a localização superficial."
       ],
       "worked": [
         "Clavícula e escápula compõem a cintura escapular; os ossos do quadril articulam-se com o sacro na pelve óssea."
@@ -2032,7 +2044,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Ossos longos": {
       "theory": [
-        "Ossos longos apresentam diáfise, epífises e regiões metafisárias. A diáfise costuma ter cortical espessa e cavidade medular; extremidades possuem importante componente trabecular."
+        "Ossos longos apresentam diáfise, epífises e regiões metafisárias. A diáfise costuma ter cortical espessa e cavidade medular; extremidades possuem importante componente trabecular.",
+        "A diáfise constitui a região alongada do osso e apresenta uma parede cortical em torno da cavidade medular. As epífises correspondem às extremidades e relacionam-se frequentemente a superfícies articulares recobertas por cartilagem. As metáfises constituem regiões de transição entre diáfise e epífises. Durante o crescimento, placas epifisárias cartilagíneas permitem aumento longitudinal por mecanismos de ossificação endocondral. Após sua substituição por tecido ósseo, pode permanecer uma linha epifisária como referência estrutural.",
+        "Em uma atividade, observe uma representação longitudinal do fêmur e identifique a diáfise, as metáfises e as extremidades. Compare a cortical espessa do corpo ósseo com a organização trabecular de uma epífise. Essa distribuição permite adaptar resistência e massa à transmissão de forças. A vascularização ocorre por diferentes fontes, incluindo vasos nutrícios e contribuições regionais, e sustenta a manutenção celular. O endósteo reveste superfícies internas e o periósteo recobre grande parte das superfícies externas. O crescimento em espessura envolve deposição e remodelação, distinguindo-se do crescimento longitudinal. Não use comprimento absoluto como critério de identificação, pois falanges também são classificadas como ossos longos."
       ],
       "worked": [
         "Na infância, placas epifisárias permitem crescimento longitudinal. Após maturação, são substituídas por tecido ósseo e podem deixar linhas epifisárias."
@@ -2046,7 +2060,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Ossos planos": {
       "theory": [
-        "Ossos planos apresentam dimensões superficiais relativamente amplas e espessura menor. Podem proteger órgãos e oferecer extensa área para inserção muscular."
+        "Ossos planos apresentam dimensões superficiais relativamente amplas e espessura menor. Podem proteger órgãos e oferecer extensa área para inserção muscular.",
+        "O esterno, as costelas, as escápulas e diversos ossos da calvária apresentam configuração relativamente achatada ou curva. A forma permite estabelecer superfícies de proteção e inserção de músculos, embora cada elemento possua geometria própria. Nos ossos da calvária, a descrição clássica inclui tábuas compactas separadas por uma região trabecular denominada díploe. Esse arranjo varia conforme o osso e a região, e não representa uma estrutura idêntica em todos os ossos planos.",
+        "Em uma atividade, compare uma secção de um osso da calvária com uma representação da escápula. Identifique a função protetora do primeiro e a participação da segunda na mecânica do membro superior. Reconheça que ambas também possuem superfícies para fixação de tecidos moles. Espaços medulares podem abrigar tecido hematopoético, e a vascularização mantém as células da matriz. A forma plana não significa ausência de tecido trabecular, nem ausência de relevos ósseos. A escápula possui, por exemplo, espinha, acrômio e processo coracoide relacionados a inserções e articulações. A classificação morfológica descreve a configuração predominante, mas o estudo anatômico detalhado exige reconhecer particularidades de cada osso."
       ],
       "worked": [
         "Ossos da calvária apresentam, em regiões típicas, duas tábuas compactas separadas por osso trabecular chamado díploe."
@@ -2060,7 +2076,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Ossos curtos e irregulares": {
       "theory": [
-        "Ossos curtos possuem dimensões relativamente semelhantes; ossos irregulares apresentam morfologia complexa que não se enquadra nas categorias mais simples."
+        "Ossos curtos possuem dimensões relativamente semelhantes; ossos irregulares apresentam morfologia complexa que não se enquadra nas categorias mais simples.",
+        "O carpo e o tarso contêm vários ossos relativamente compactos em suas dimensões externas, envolvidos por articulações que distribuem forças e permitem movimentos coordenados. Muitos apresentam interior trabecular recoberto por cortical, com superfícies adaptadas às articulações vizinhas. Ossos irregulares incluem vértebras e determinados elementos cranianos, cuja forma incorpora processos, arcos, cavidades ou outras características específicas. A complexidade externa relaciona-se à disposição de músculos, ligamentos, vasos, nervos e superfícies articulares.",
+        "Em uma atividade, compare um osso do carpo com uma vértebra torácica. No primeiro, observe as superfícies de contato com elementos adjacentes; na segunda, identifique corpo vertebral, arco e processos. Explique como a configuração vertebral contribui para formar o canal vertebral e estabelecer articulações com vértebras vizinhas. A classificação como irregular não significa ausência de organização geométrica ou função definida. Nem todo osso do tarso apresenta forma cúbica perfeita, e alguns possuem características mecânicas particulares, como o calcâneo. A descrição por forma é uma ferramenta inicial de orientação. Para compreender a função, é necessário relacionar a arquitetura interna às cargas e às estruturas que interagem com o osso."
       ],
       "worked": [
         "Ossos do carpo permitem distribuição de carga e mobilidade do punho; vértebras possuem corpo, arco e processos relacionados à sustentação, proteção e inserção muscular."
@@ -2074,7 +2092,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Tecido ósseo compacto": {
       "theory": [
-        "Osso compacto ou cortical forma a camada densa externa de muitos ossos. Em osso lamelar cortical, osteóns podem organizar lamelas ao redor de canais vasculares longitudinais, conectados por canais perfurantes."
+        "Osso compacto ou cortical forma a camada densa externa de muitos ossos. Em osso lamelar cortical, osteóns podem organizar lamelas ao redor de canais vasculares longitudinais, conectados por canais perfurantes.",
+        "O osso cortical apresenta matriz mineralizada densamente organizada, com lamelas cuja orientação contribui para suas propriedades mecânicas. Em muitas regiões, osteóns secundários formam unidades aproximadamente cilíndricas ao redor de canais centrais, também chamados canais de Havers. Canais perfurantes estabelecem conexões com outros vasos e superfícies internas e externas. Entre os osteóns podem existir lamelas intersticiais, remanescentes de remodelações anteriores, e lamelas circunferenciais próximas às superfícies ósseas. Osteócitos ocupam lacunas conectadas por canalículos.",
+        "Em uma lâmina transversal, identifique lamelas concêntricas ao redor de um canal vascular e diferencie o canal central de uma lacuna ocupada por osteócito. Os vasos não atravessam diretamente toda a matriz mineralizada de maneira difusa; a rede de canais e a comunicação celular contribuem para trocas locais. Compare uma diáfise cortical espessa com uma extremidade óssea contendo trabéculas. A cortical oferece resistência importante a forças de flexão e outras cargas, mas sua arquitetura e espessura variam. Nem toda região compacta é composta exclusivamente por osteóns perfeitamente definidos. A remodelação permite substituir regiões de matriz e modificar sua organização ao longo do tempo."
       ],
       "worked": [
         "Em corte histológico de diáfise, osteóns aparecem como estruturas lamelares concêntricas; osteócitos ocupam lacunas conectadas por canalículos."
@@ -2088,7 +2108,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Tecido ósseo esponjoso": {
       "theory": [
-        "Osso trabecular é organizado em trabéculas com espaços medulares. Sua arquitetura responde a condições mecânicas e metabólicas, oferecendo resistência com menor massa relativa."
+        "Osso trabecular é organizado em trabéculas com espaços medulares. Sua arquitetura responde a condições mecânicas e metabólicas, oferecendo resistência com menor massa relativa.",
+        "As trabéculas formam uma rede tridimensional de placas e hastes de matriz óssea, separadas por espaços preenchidos por medula e vasos. A disposição e a espessura desses elementos influenciam a transmissão de cargas e podem sofrer alterações em resposta a condições mecânicas e metabólicas. Diferentemente de muitas regiões corticais espessas, as trabéculas normalmente não necessitam da mesma organização em osteóns completos, pois suas células se relacionam a superfícies próximas dos espaços medulares. Osteoblastos, osteoclastos e osteócitos participam da manutenção dessa arquitetura.",
+        "Em uma atividade, compare uma secção de epífise femoral com uma secção da diáfise. Identifique onde predominam espaços medulares entre trabéculas e onde se encontra uma parede cortical espessa. A presença de espaços não significa que a matriz trabecular seja desmineralizada ou mole: suas propriedades resultam de material ósseo organizado em uma geometria diferente. Uma rede com orientação adaptada às cargas pode oferecer resistência com massa relativamente menor. O tecido trabecular apresenta grande área de superfície disponível para processos de remodelação. Sua qualidade depende de fatores como conectividade, espessura e propriedades da matriz, não somente da quantidade total de tecido mineralizado."
       ],
       "worked": [
         "Nas epífises de ossos longos, trabéculas distribuem cargas entre superfícies articulares e cortical. Espaços intertrabeculares podem conter medula."
@@ -2102,7 +2124,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Osteoblastos": {
       "theory": [
-        "Osteoblastos derivam de linhagens mesenquimais e sintetizam osteoide, matriz orgânica que posteriormente mineraliza. Alguns tornam-se osteócitos ou células de revestimento."
+        "Osteoblastos derivam de linhagens mesenquimais e sintetizam osteoide, matriz orgânica que posteriormente mineraliza. Alguns tornam-se osteócitos ou células de revestimento.",
+        "Osteoblastos ativos situam-se junto a superfícies de formação óssea e apresentam características celulares associadas à síntese e secreção de proteínas. Produzem osteoide, composto principalmente por colágeno tipo I e outras moléculas da matriz orgânica. A mineralização posterior envolve deposição de cristais minerais em associação com a matriz, processo dependente de condições celulares e disponibilidade adequada de componentes. Parte dos osteoblastos torna-se incorporada à matriz como osteócitos; outros permanecem em superfícies como células de revestimento ou seguem diferentes destinos celulares.",
+        "Em uma atividade, observe uma região hipotética de crescimento ósseo e identifique a sequência entre produção de osteoide e mineralização. Diferencie a deposição de matriz da remoção realizada por osteoclastos. Os osteoblastos também produzem sinais que influenciam a diferenciação e atividade de células reabsortivas, contribuindo para o acoplamento da remodelação. A formação óssea não equivale apenas a depositar cálcio: requer uma matriz organizada, vascularização e mecanismos celulares regulados. Durante desenvolvimento e reparação, novas superfícies podem ser formadas em condições diferentes da remodelação habitual. O equilíbrio entre formação e reabsorção determina alterações de quantidade e arquitetura do tecido ao longo do tempo."
       ],
       "worked": [
         "Na formação óssea, osteoblastos depositam matriz rica em colágeno tipo I; a mineralização adequada depende de condições químicas e regulação celular."
@@ -2116,7 +2140,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Osteoclastos": {
       "theory": [
-        "Osteoclastos são células multinucleadas da linhagem hematopoética mieloide especializadas em reabsorção óssea. Acidificação de compartimentos de reabsorção e enzimas permitem remoção de componentes minerais e orgânicos."
+        "Osteoclastos são células multinucleadas da linhagem hematopoética mieloide especializadas em reabsorção óssea. Acidificação de compartimentos de reabsorção e enzimas permitem remoção de componentes minerais e orgânicos.",
+        "Osteoclastos desenvolvem-se por diferenciação e fusão de precursores da linhagem monocítica e macrofágica. Ao aderirem à superfície óssea, organizam uma região de contato especializada que delimita o compartimento de reabsorção. A borda pregueada amplia a interface ativa, e mecanismos de acidificação favorecem dissolução da fase mineral. Enzimas participam da degradação de componentes orgânicos. A diferenciação osteoclástica depende de sinais celulares, entre eles vias relacionadas a RANK, RANKL e osteoprotegerina, que contribuem para a regulação entre formação e reabsorção.",
+        "Em uma atividade, compare a superfície ocupada por um osteoclasto multinucleado com outra recoberta por osteoblastos. Identifique os processos predominantes em cada região e represente como a remoção de matriz pode ser seguida por nova formação. A reabsorção não representa necessariamente doença, pois constitui uma etapa fisiológica da remodelação e contribui para adaptação do esqueleto e regulação mineral. Alterações excessivas ou insuficientes desse processo podem modificar propriedades ósseas. Não confunda osteoclastos com osteócitos, que permanecem inseridos na matriz, nem com osteoblastos produtores de osteoide. O reconhecimento histológico combina localização, morfologia e relação da célula com a superfície."
       ],
       "worked": [
         "Na remodelação, osteoclastos removem tecido em uma superfície; osteoblastos podem preencher posteriormente a região, em processo coordenado."
@@ -2130,7 +2156,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Osteócitos": {
       "theory": [
-        "Osteócitos derivam de osteoblastos incorporados à matriz. Ocupam lacunas e comunicam-se por prolongamentos em canalículos, participando de mecanossensibilidade e regulação da remodelação."
+        "Osteócitos derivam de osteoblastos incorporados à matriz. Ocupam lacunas e comunicam-se por prolongamentos em canalículos, participando de mecanossensibilidade e regulação da remodelação.",
+        "Os osteócitos são células derivadas de osteoblastos que ficaram incorporados à matriz durante sua formação. Seus corpos ocupam lacunas, e prolongamentos percorrem pequenos canalículos, estabelecendo comunicação com células vizinhas e regiões próximas a superfícies vasculares. A rede lacunocanalicular permite trocas de substâncias e transmissão de sinais no interior da matriz mineralizada. Os osteócitos detectam condições mecânicas relacionadas à deformação do tecido e ao movimento de fluido, contribuindo para modificar sinais regulatórios destinados a outras populações ósseas.",
+        "Em uma atividade, represente um conjunto de lacunas interligadas e identifique a diferença entre a cavidade que abriga o corpo celular e os canais que contêm prolongamentos. Compare essa organização com a localização superficial de um osteoblasto ativo. A produção de mediadores, como esclerostina, relaciona osteócitos à regulação de vias de formação óssea. As células não atuam isoladamente, mas em comunicação com osteoblastos, osteoclastos e outros componentes do tecido. A presença de matriz rígida não significa ausência de metabolismo celular. A rede de osteócitos é importante para manutenção e adaptação mecânica do esqueleto, e não constitui apenas um conjunto de restos celulares presos na matriz."
       ],
       "worked": [
         "Alterações de carga mecânica podem modificar sinais produzidos por osteócitos e influenciar atividade de osteoblastos e osteoclastos."
@@ -2144,7 +2172,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Periósteo": {
       "theory": [
-        "Periósteo é membrana conjuntiva que recobre superfícies ósseas externas, exceto regiões como cartilagens articulares. Possui camada fibrosa e componente celular com potencial osteogênico variável."
+        "Periósteo é membrana conjuntiva que recobre superfícies ósseas externas, exceto regiões como cartilagens articulares. Possui camada fibrosa e componente celular com potencial osteogênico variável.",
+        "A camada fibrosa externa do periósteo contém tecido conjuntivo que se relaciona à inserção de tendões e ligamentos em determinadas regiões. Fibras podem estabelecer conexão com a matriz óssea, contribuindo para fixação. A região interna possui células com potencial de diferenciação osteogênica, particularmente relevantes durante crescimento e reparação. Vasos e fibras nervosas relacionam-se ao periósteo e a estruturas adjacentes. Nas superfícies cobertas por cartilagem articular, a continuidade periosteal típica é interrompida, de modo que não se deve representar o periósteo envolvendo uniformemente todas as faces.",
+        "Em uma atividade, compare a superfície de uma diáfise com uma região articular recoberta por cartilagem. Identifique onde se encontra o periósteo e onde o revestimento possui organização diferente. O endósteo, por sua vez, reveste superfícies internas relacionadas à cavidade medular, trabéculas e canais ósseos. Diferencie essas membranas por localização e relações celulares. Durante a reparação de uma fratura, células periosteais podem participar da formação de tecido reparador, conforme as condições mecânicas e vasculares. O periósteo não é equivalente à cortical mineralizada: constitui um revestimento conjuntivo associado à nutrição, fixação e atividade osteogênica."
       ],
       "worked": [
         "Vasos periosteais contribuem para nutrição óssea; células associadas ao periósteo participam do reparo após fratura."
@@ -2158,7 +2188,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Cartilagem articular": {
       "theory": [
-        "Cartilagem articular hialina recobre muitas superfícies de articulações sinoviais. Matriz rica em colágeno tipo II e proteoglicanos suporta compressão e favorece baixo atrito; é avascular e não possui pericôndrio típico."
+        "Cartilagem articular hialina recobre muitas superfícies de articulações sinoviais. Matriz rica em colágeno tipo II e proteoglicanos suporta compressão e favorece baixo atrito; é avascular e não possui pericôndrio típico.",
+        "A cartilagem hialina articular contém condrócitos inseridos em matriz rica em água, colágeno tipo II e proteoglicanos. Sua organização varia com a profundidade: regiões superficiais relacionam-se à resistência ao cisalhamento, enquanto camadas mais profundas apresentam arranjos que contribuem para transmissão de cargas ao osso subcondral. A matriz permite distribuição de forças compressivas e recuperação de forma em condições apropriadas. A ausência de vasos sanguíneos próprios implica dependência de mecanismos de transporte de nutrientes, relacionados ao líquido sinovial e às condições locais.",
+        "Em uma atividade, compare duas superfícies ósseas de uma articulação sinovial e identifique a cartilagem que as recobre. Diferencie a cartilagem articular da membrana sinovial, responsável por revestir regiões internas da cápsula que não correspondem às superfícies cartilaginosas. O líquido sinovial contribui para lubrificação, mas as propriedades da matriz também são importantes para reduzir atrito. A capacidade de reparação espontânea é limitada em comparação com tecidos bem vascularizados. Não confunda cartilagem articular com fibrocartilagem de estruturas como meniscos, cuja composição e organização apresentam diferenças. A função articular emerge da interação entre cartilagem, osso subcondral, líquido sinovial e demais tecidos."
       ],
       "worked": [
         "A carga comprime a matriz hidratada e modifica a distribuição de fluido; a recuperação depende das propriedades viscoelásticas do tecido."
@@ -2172,7 +2204,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Articulações sinoviais": {
       "theory": [
-        "Articulações sinoviais possuem superfícies articulares, cavidade com líquido sinovial e cápsula com componentes fibroso e sinovial. Ligamentos, discos, meniscos e outros elementos podem modificar estabilidade e movimento."
+        "Articulações sinoviais possuem superfícies articulares, cavidade com líquido sinovial e cápsula com componentes fibroso e sinovial. Ligamentos, discos, meniscos e outros elementos podem modificar estabilidade e movimento.",
+        "A cápsula articular possui uma camada fibrosa externa e uma membrana sinovial que reveste superfícies internas apropriadas, sem recobrir tipicamente a cartilagem articular. O líquido sinovial ocupa a cavidade e participa da lubrificação e nutrição de tecidos articulares. As articulações podem ser classificadas conforme a configuração das superfícies e os movimentos permitidos, incluindo formas planas, gínglimos, trocoides, condilares, selares e esferoides. A amplitude real depende também de tecidos moles, controle muscular e postura.",
+        "Em uma atividade, compare a articulação do ombro com a interfalângica. Identifique como a geometria esferoide do ombro permite movimentos em múltiplos eixos, enquanto a configuração interfalângica favorece predominantemente flexão e extensão. Estruturas como lábios articulares, discos e meniscos podem ampliar congruência ou distribuir cargas em articulações específicas, mas não estão presentes em todas. A estabilidade pode depender de mecanismos passivos e ativos, incluindo ligamentos e musculatura. Diferencie cavidade articular de uma bursa, que constitui uma estrutura relacionada à redução de atrito em determinadas interfaces. Não interprete a classificação de uma articulação como descrição completa de sua biomecânica."
       ],
       "worked": [
         "Joelho apresenta articulações femorotibiais e femoropatelar, com meniscos que contribuem para distribuição de carga e congruência."
@@ -2186,7 +2220,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Reparação de fraturas": {
       "theory": [
-        "Reparo ósseo envolve resposta inflamatória, formação de tecido reparador e remodelação. Na consolidação indireta, podem formar-se calo fibrocartilaginoso e calo ósseo; estabilidade mecânica e vascularização influenciam o processo."
+        "Reparo ósseo envolve resposta inflamatória, formação de tecido reparador e remodelação. Na consolidação indireta, podem formar-se calo fibrocartilaginoso e calo ósseo; estabilidade mecânica e vascularização influenciam o processo.",
+        "Após uma fratura, alterações vasculares e inflamatórias iniciam processos de reparação. Células e mediadores organizam a remoção de tecidos danificados e a formação de um ambiente reparador. Quando a estabilidade permite consolidação indireta, tecido conjuntivo e componentes cartilaginosos podem formar um calo inicial, posteriormente substituído por tecido ósseo. O osso inicialmente produzido pode apresentar organização imatura, sendo remodelado progressivamente em resposta a necessidades estruturais. Em condições de elevada estabilidade, mecanismos de consolidação direta podem ocorrer sem um calo externo exuberante.",
+        "Em uma atividade, ordene os eventos gerais de inflamação, formação de tecido reparador, deposição óssea e remodelação. Identifique por que vascularização e condições mecânicas influenciam o resultado. O tamanho do calo não constitui medida isolada e suficiente de recuperação funcional. A reorganização das superfícies ósseas e das relações com tecidos moles pode exigir períodos distintos. Diferencie reparação, que busca restabelecer continuidade estrutural, da remodelação fisiológica contínua de um osso íntegro. A consolidação depende de fatores locais e sistêmicos, e sua avaliação clínica não pode ser feita somente pelo esquema das etapas. Este conteúdo descreve mecanismos anatômicos e fisiológicos, sem orientar tratamentos individuais."
       ],
       "worked": [
         "Uma fratura com consolidação secundária pode evoluir de hematoma inicial a calo mineralizado e remodelação progressiva. Consolidação direta pode ocorrer sob condições de estabilidade distintas."
