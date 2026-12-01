@@ -328,7 +328,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
   "Sistema Digestório": {
     "Cavidade oral": {
       "theory": [
-        "A cavidade oral inclui vestíbulo e cavidade oral propriamente dita, delimitada por lábios, bochechas, palatos e assoalho. Dentes, língua e saliva participam de mastigação, formação do bolo e início da digestão."
+        "A cavidade oral inclui vestíbulo e cavidade oral propriamente dita, delimitada por lábios, bochechas, palatos e assoalho. Dentes, língua e saliva participam de mastigação, formação do bolo e início da digestão.",
+        "O vestíbulo oral é o espaço entre lábios e bochechas, externamente, e dentes e gengivas, internamente. A cavidade propriamente dita estende-se para dentro das arcadas dentárias e comunica-se com a orofaringe. O palato duro possui sustentação óssea; o palato mole é móvel e participa da separação temporária entre oro e nasofaringe. A língua contém músculos intrínsecos que alteram sua forma e extrínsecos que modificam sua posição. A mucosa varia segundo as exigências de proteção, mobilidade e sensibilidade de cada região.",
+        "Na mastigação, movimentos mandibulares e linguais fragmentam e reposicionam o alimento, enquanto a saliva lubrifica as partículas. Incisivos, caninos, pré-molares e molares apresentam formas relacionadas a diferentes funções mecânicas. Em um esquema, trace o percurso do alimento entre a entrada oral e o istmo das fauces, distinguindo a transformação mecânica da hidrólise enzimática iniciada pela amilase. A maior parte da absorção de nutrientes ocorre posteriormente no intestino delgado; a boca prepara o material para transporte e digestão."
       ],
       "worked": [
         "A língua manipula o alimento durante mastigação e o conduz posteriormente na fase oral da deglutição. Amilase salivar inicia hidrólise de parte do amido."
@@ -342,7 +344,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Glândulas salivares": {
       "theory": [
-        "Glândulas parótidas, submandibulares e sublinguais são as principais glândulas salivares. Suas secreções contêm água, eletrólitos e componentes como mucinas e enzimas; composição varia conforme glândula e estímulo."
+        "Glândulas parótidas, submandibulares e sublinguais são as principais glândulas salivares. Suas secreções contêm água, eletrólitos e componentes como mucinas e enzimas; composição varia conforme glândula e estímulo.",
+        "A parótida situa-se principalmente na região anteroinferior à orelha e apresenta secreção predominantemente serosa. A submandibular relaciona-se ao assoalho da boca e produz secreção mista com predomínio seroso. A sublingual ocupa posição superficial no assoalho oral e apresenta predomínio mucoso. Pequenas glândulas distribuídas pela mucosa complementam a produção de saliva. A estrutura secretora inclui ácinos e ductos, cujos epitélios modificam a composição iônica do fluido durante seu percurso.",
+        "A estimulação autonômica regula volume e características da secreção. A saliva contém substâncias que participam de lubrificação, proteção local e digestão inicial, e facilita a formação de um bolo coeso. Em uma figura da face, siga o ducto parotídeo sobre o masseter e identifique sua comunicação com o vestíbulo oral. Compare esse trajeto com a abertura do ducto submandibular no assoalho da boca. Uma glândula exócrina libera seu produto por ductos em uma superfície ou cavidade, ao contrário de uma glândula endócrina, cujos produtos alcançam o meio interno sem ductos excretores."
       ],
       "worked": [
         "O ducto parotídeo abre-se geralmente no vestíbulo oral próximo ao segundo molar superior; o ducto submandibular abre-se junto ao frênulo lingual."
@@ -356,7 +360,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Faringe e deglutição": {
       "theory": [
-        "Deglutição envolve fases oral, faríngea e esofágica coordenadas. Músculos da língua e faringe impulsionam o bolo, enquanto mecanismos de proteção reduzem entrada de alimento na laringe."
+        "Deglutição envolve fases oral, faríngea e esofágica coordenadas. Músculos da língua e faringe impulsionam o bolo, enquanto mecanismos de proteção reduzem entrada de alimento na laringe.",
+        "A fase oral começa com preparação e propulsão do bolo pela língua em direção à orofaringe. A musculatura faríngea organiza o deslocamento posterior e inferior, enquanto a elevação do palato mole ajuda a separar a nasofaringe. A laringe desloca-se superior e anteriormente e mecanismos de fechamento laríngeo contribuem para proteção respiratória. O relaxamento coordenado do segmento faringoesofágico permite que o bolo prossiga para o esôfago. A sequência depende de integração neural sensitiva e motora, envolvendo circuitos do tronco encefálico.",
+        "Na fase esofágica, ondas peristálticas promovem transporte em direção ao estômago. Em uma atividade de revisão, desenhe a faringe entre a cavidade oral, a laringe e o esôfago. Marque o trajeto respiratório habitual e o trajeto alimentar durante a deglutição. Identifique como a coordenação muscular modifica temporariamente as comunicações entre esses espaços. Diferencie preparação voluntária inicial e componentes predominantemente automáticos posteriores. A epiglote participa da proteção da entrada laríngea, mas não atua isoladamente como uma tampa responsável por toda a segurança da deglutição."
       ],
       "worked": [
         "Elevação do palato mole ajuda a impedir passagem do bolo à nasofaringe; o esfíncter esofágico superior relaxa de forma coordenada para permitir trânsito."
@@ -370,7 +376,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Esôfago": {
       "theory": [
-        "Esôfago é tubo muscular que conduz bolo da faringe ao estômago. Possui porções cervical, torácica e abdominal, atravessa o diafragma pelo hiato esofágico e apresenta esfíncteres funcionais."
+        "Esôfago é tubo muscular que conduz bolo da faringe ao estômago. Possui porções cervical, torácica e abdominal, atravessa o diafragma pelo hiato esofágico e apresenta esfíncteres funcionais.",
+        "A parede esofágica apresenta mucosa revestida por epitélio estratificado pavimentoso não queratinizado, submucosa e camadas musculares. A musculatura da porção superior possui maior participação de fibras estriadas; segmentos inferiores apresentam predomínio de músculo liso, com transição intermediária. No tórax, o esôfago passa posteriormente à traqueia e relaciona-se a estruturas mediastinais, antes de atravessar o diafragma e alcançar a cárdia gástrica. A maioria de seu trajeto apresenta adventícia, em vez de cobertura serosa completa.",
+        "A propulsão depende da coordenação entre contração atrás do bolo e relaxamento à frente. O esfíncter esofágico inferior é uma zona de pressão funcional, auxiliada pela relação com o diafragma. Em uma atividade, compare uma onda peristáltica com a simples queda de líquido pela gravidade: o transporte esofágico permanece possível em posições nas quais a gravidade não favorece o movimento. Localize os segmentos cervical, torácico e abdominal em uma vista sagital. O esôfago não é o principal local de digestão química, mas um órgão de condução com mecanismos que protegem sua mucosa e regulam o trânsito alimentar."
       ],
       "worked": [
         "Ondas peristálticas coordenadas transportam o bolo mesmo sem auxílio da gravidade. A barreira antirrefluxo envolve o esfíncter inferior e estruturas diafragmáticas."
@@ -384,7 +392,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Estômago": {
       "theory": [
-        "O estômago apresenta cárdia, fundo, corpo e região pilórica, com curvaturas maior e menor. Sua parede muscular mistura alimentos; glândulas da mucosa produzem componentes como ácido, pepsinogênio e fator intrínseco."
+        "O estômago apresenta cárdia, fundo, corpo e região pilórica, com curvaturas maior e menor. Sua parede muscular mistura alimentos; glândulas da mucosa produzem componentes como ácido, pepsinogênio e fator intrínseco.",
+        "A cárdia corresponde à região de entrada esofágica, o fundo forma uma cúpula superior e o corpo constitui grande parte do reservatório gástrico. A região pilórica comunica-se com o duodeno. A parede muscular apresenta camadas longitudinal, circular e oblíqua, cuja atividade contribui para mistura do conteúdo. Pregas da mucosa e submucosa permitem acomodar variações de volume. A mucosa possui fossetas e glândulas com composição celular diferente entre regiões, incluindo células produtoras de muco, ácido, precursores enzimáticos e mediadores regulatórios.",
+        "A secreção ácida favorece desnaturação de proteínas e ativação de pepsinogênio, enquanto a barreira mucosa limita o contato lesivo com ácido e enzimas. A musculatura mistura alimento e secreções, formando quimo, e a região pilórica controla sua entrega ao intestino. Em uma atividade, associe células parietais ao ácido e fator intrínseco e células principais ao pepsinogênio; diferencie secreção de absorção. O fator intrínseco produzido no estômago participa da absorção de vitamina B12 no íleo terminal, ilustrando a cooperação funcional entre órgãos distantes."
       ],
       "worked": [
         "Células parietais secretam HCl e fator intrínseco; células principais secretam pepsinogênio. O piloro regula passagem do quimo ao duodeno."
@@ -398,7 +408,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Duodeno": {
       "theory": [
-        "Duodeno é a primeira porção do intestino delgado e possui quatro partes na descrição anatômica usual. Recebe quimo gástrico, bile e secreções pancreáticas, desempenhando papel central na digestão."
+        "Duodeno é a primeira porção do intestino delgado e possui quatro partes na descrição anatômica usual. Recebe quimo gástrico, bile e secreções pancreáticas, desempenhando papel central na digestão.",
+        "O duodeno forma uma curva relacionada à cabeça do pâncreas e divide-se em partes superior, descendente, horizontal e ascendente. A maior parte possui posição secundariamente retroperitoneal, com diferenças na região inicial. A mucosa contém vilosidades e criptas, enquanto glândulas submucosas duodenais contribuem com secreção alcalina. A papila duodenal maior relaciona-se à entrada da bile e da secreção pancreática principal, com variações anatômicas na união dos ductos.",
+        "A chegada de conteúdo ácido e nutrientes estimula sinais hormonais e neurais que regulam secreções digestivas. A secretina favorece secreção rica em bicarbonato, enquanto a colecistocinina participa da regulação da secreção enzimática pancreática e da contração vesicular. Em uma atividade, represente três fluxos convergentes: quimo vindo do estômago, bile proveniente do sistema biliar e suco pancreático. Identifique qual secreção contribui para emulsificação de lipídios e qual fornece enzimas digestivas. A neutralização do conteúdo ácido favorece a atividade de enzimas intestinais e pancreáticas. O duodeno constitui uma interface funcional entre a condução gástrica e a digestão e absorção intestinais."
       ],
       "worked": [
         "Ductos biliar e pancreático principal frequentemente desembocam na papila duodenal maior, na porção descendente. Bicarbonato pancreático ajuda a neutralizar conteúdo ácido."
@@ -412,7 +424,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Jejuno e íleo": {
       "theory": [
-        "Jejuno e íleo constituem as porções móveis principais do intestino delgado, suspensas pelo mesentério. Pregas circulares, vilosidades e microvilosidades ampliam a área absortiva; características regionais variam gradualmente."
+        "Jejuno e íleo constituem as porções móveis principais do intestino delgado, suspensas pelo mesentério. Pregas circulares, vilosidades e microvilosidades ampliam a área absortiva; características regionais variam gradualmente.",
+        "O jejuno ocupa predominantemente regiões superiores e esquerdas do abdome, enquanto alças ileais frequentemente se distribuem em regiões inferiores e direitas, embora sua posição seja variável. Ambos apresentam suspensão por mesentério, que conduz artérias, veias, linfáticos e nervos. Em geral, o jejuno possui pregas circulares mais pronunciadas e arcadas arteriais menos numerosas que o íleo. O íleo apresenta agregados linfoides mais evidentes, conhecidos como placas de Peyer, e termina na junção ileocecal.",
+        "Enterócitos apresentam microvilosidades que ampliam a superfície de absorção, e as vilosidades contêm capilares sanguíneos e um vaso linfático central. Monossacarídeos e aminoácidos seguem predominantemente para a circulação porta, enquanto muitos lipídios de cadeia longa são transportados inicialmente pela linfa. Em uma atividade, diferencie pregas circulares, vilosidades e microvilosidades pela escala anatômica: as primeiras são estruturas macroscópicas, as segundas são projeções mucosas e as últimas pertencem à superfície celular. A divisão entre jejuno e íleo é gradual, não delimitada por um esfíncter."
       ],
       "worked": [
         "Jejuno costuma apresentar pregas mais desenvolvidas; íleo terminal participa da absorção de sais biliares e vitamina B12 ligada ao fator intrínseco."
@@ -426,7 +440,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Intestino grosso": {
       "theory": [
-        "Intestino grosso inclui ceco, apêndice, cólon ascendente, transverso, descendente, sigmoide, reto e canal anal. Participa da absorção de água e eletrólitos, interação com microbiota e formação de fezes."
+        "Intestino grosso inclui ceco, apêndice, cólon ascendente, transverso, descendente, sigmoide, reto e canal anal. Participa da absorção de água e eletrólitos, interação com microbiota e formação de fezes.",
+        "O ceco recebe o conteúdo do íleo pela junção ileocecal e relaciona-se ao apêndice vermiforme. O cólon forma uma moldura ao redor de parte das alças delgadas e continua no reto. O cólon ascendente e o descendente são habitualmente secundariamente retroperitoneais; transverso e sigmoide apresentam mesocólons que lhes conferem mobilidade. A mucosa colônica possui criptas e numerosas células caliciformes, sem as vilosidades típicas do intestino delgado. Haustra e tênias resultam de características da organização da musculatura longitudinal.",
+        "A recuperação de água e eletrólitos modifica a consistência do conteúdo, enquanto a microbiota participa da fermentação de substratos não completamente digeridos. Movimentos de mistura e propulsão contribuem para o armazenamento e trânsito até o reto. Em um esquema, acompanhe conteúdo desde o ceco até o canal anal, identificando flexuras e segmentos. Compare uma vilosidade intestinal delgada com a superfície da mucosa colônica e relacione suas diferenças às funções predominantes. O apêndice possui tecido linfoide e não deve ser considerado uma estrutura completamente desprovida de função."
       ],
       "worked": [
         "Tênias do cólon e haustra caracterizam grande parte do cólon; no reto, as tênias se expandem em camada longitudinal mais contínua."
@@ -440,7 +456,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Fígado e vesícula": {
       "theory": [
-        "Fígado possui lobos anatômicos e segmentação funcional baseada em sua vascularização. Recebe sangue pela veia porta e artéria hepática, produz bile e realiza múltiplas funções metabólicas. Vesícula armazena e concentra bile."
+        "Fígado possui lobos anatômicos e segmentação funcional baseada em sua vascularização. Recebe sangue pela veia porta e artéria hepática, produz bile e realiza múltiplas funções metabólicas. Vesícula armazena e concentra bile.",
+        "O fígado ocupa principalmente o hipocôndrio direito e o epigástrio, relacionando-se ao diafragma e a vísceras abdominais. A veia porta transporta sangue proveniente de grande parte do sistema digestório, enquanto a artéria hepática fornece sangue arterial. Os fluxos encontram-se nos sinusoides hepáticos e seguem pelas veias centrais e hepáticas à veia cava inferior. A organização em segmentos funcionais considera a distribuição de ramos vasculares e biliares, e não apenas divisões superficiais por ligamentos.",
+        "Hepatócitos produzem bile, que percorre canalículos e ductos progressivamente maiores. Os ductos hepáticos convergem para a via biliar extra-hepática, e o ducto cístico comunica-se com a vesícula. A contração vesicular favorece liberação de bile ao duodeno; a vesícula não sintetiza a bile. Em uma atividade, desenhe dois percursos distintos: sangue da veia porta até a veia cava e bile dos hepatócitos até o intestino. Essa separação ajuda a compreender por que a função metabólica hepática e a secreção biliar utilizam sistemas anatômicos diferentes."
       ],
       "worked": [
         "A bile produzida no fígado percorre ductos biliares; pode ser armazenada na vesícula e liberada ao duodeno em resposta a sinais digestivos."
@@ -454,7 +472,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Pâncreas exócrino": {
       "theory": [
-        "Pâncreas possui cabeça, processo uncinado, colo, corpo e cauda. Porção exócrina inclui ácinos produtores de enzimas e ductos que fornecem secreção rica em bicarbonato."
+        "Pâncreas possui cabeça, processo uncinado, colo, corpo e cauda. Porção exócrina inclui ácinos produtores de enzimas e ductos que fornecem secreção rica em bicarbonato.",
+        "A cabeça pancreática relaciona-se à curva duodenal, enquanto o corpo atravessa a região posterior do abdome e a cauda dirige-se ao hilo esplênico. A maior parte do órgão é secundariamente retroperitoneal. Os ácinos exócrinos sintetizam proteínas digestivas e descarregam seus produtos em pequenos ductos. Células ductais acrescentam água e bicarbonato, formando secreção conduzida pelo ducto principal e, quando presente, por um ducto acessório. A anatomia das desembocaduras apresenta variações.",
+        "Amilase, lipase e precursores de proteases contribuem para digestão de carboidratos, lipídios e proteínas. A ativação de tripsinogênio no intestino inicia uma cascata de ativação de outros zimogênios, ajudando a separar produção de atividade proteolítica. Em uma atividade, compare um ácino, cuja secreção segue para uma luz ductal, com uma ilhota pancreática, que libera hormônios no meio interno. O bicarbonato ductal contribui para ajustar o pH do quimo recebido pelo duodeno. O pâncreas apresenta, portanto, porções exócrina e endócrina integradas no mesmo órgão, mas com diferentes destinos para seus produtos."
       ],
       "worked": [
         "Secreções pancreáticas chegam ao duodeno por ductos, auxiliando hidrólise de nutrientes e neutralização de ácido. Enzimas proteolíticas são frequentemente secretadas como precursores inativos."
@@ -470,7 +490,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
   "Sistema Urinário": {
     "Rins": {
       "theory": [
-        "Rins são órgãos retroperitoneais situados na parede posterior do abdome, com hilo medial por onde passam vasos, nervos e pelve renal. Filtram plasma e regulam volume, eletrólitos, equilíbrio ácido-base e funções endócrinas."
+        "Rins são órgãos retroperitoneais situados na parede posterior do abdome, com hilo medial por onde passam vasos, nervos e pelve renal. Filtram plasma e regulam volume, eletrólitos, equilíbrio ácido-base e funções endócrinas.",
+        "Cada rim apresenta uma cápsula fibrosa e parênquima dividido em córtex e medula. Gordura perirrenal e fáscia renal contribuem para suas relações com estruturas posteriores. Na margem medial, o hilo comunica-se com o seio renal, que contém vasos, cálices e pelve. A artéria renal distribui sangue por ramos progressivamente menores, até arteríolas que irrigam glomérulos. O sangue retorna por vasos venosos renais à veia cava inferior. As vias urinárias constituem um sistema diferente da circulação sanguínea.",
+        "A função renal inclui remoção de produtos metabólicos e manutenção do meio interno por mecanismos seletivos de filtração, reabsorção e secreção. Os rins também participam da produção de eritropoietina, da ativação da vitamina D e da regulação da pressão arterial por renina. Em uma atividade, trace o percurso do filtrado desde o corpúsculo renal até a pelve. Compare-o com o percurso arterial até o glomérulo. A urina final representa o resultado de processamento tubular e não uma simples amostra de plasma. A anatomia retroperitoneal e as relações com vísceras vizinhas orientam a localização dos rins."
       ],
       "worked": [
         "O rim direito situa-se geralmente um pouco inferior ao esquerdo devido à relação com o fígado. Urina segue de papilas para cálices, pelve renal e ureter."
@@ -484,7 +506,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Córtex renal": {
       "theory": [
-        "Córtex é região externa do parênquima renal, contendo corpúsculos renais e segmentos tubulares convolutos. Raios medulares incluem segmentos retilíneos e ductos que se projetam na região cortical."
+        "Córtex é região externa do parênquima renal, contendo corpúsculos renais e segmentos tubulares convolutos. Raios medulares incluem segmentos retilíneos e ductos que se projetam na região cortical.",
+        "A região cortical situa-se imediatamente sob a cápsula renal e prolonga-se entre as pirâmides medulares na forma de colunas renais. No labirinto cortical encontram-se corpúsculos renais e segmentos convolutos dos túbulos. Os raios medulares são feixes de segmentos retilíneos e ductos coletores que se estendem dentro do córtex. Essa organização permite distinguir componentes histológicos mesmo quando todos aparecem em uma região macroscópica semelhante. A vascularização cortical inclui arteríolas glomerulares e capilares peritubulares.",
+        "Em uma lâmina histológica, procure estruturas arredondadas contendo um tufo capilar envolvido pela cápsula glomerular. Em seguida, compare perfis de túbulos proximais, com borda em escova evidente, e distais, geralmente com luz mais definida. Essas características dependem da orientação e da qualidade do corte. Em uma atividade, relacione o corpúsculo à filtração e os segmentos tubulares ao processamento do filtrado. A região cortical não é funcionalmente homogênea, e a continuidade dos túbulos em direção à medula integra etapas diferentes da formação urinária. Ductos coletores também podem ser encontrados em regiões corticais."
       ],
       "worked": [
         "O glomérulo e a cápsula de Bowman formam o corpúsculo renal situado no córtex; túbulos proximais e distais convolutos também se localizam predominantemente nele."
@@ -498,7 +522,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Medula renal": {
       "theory": [
-        "Medula organiza-se em pirâmides renais contendo alças de Henle, ductos coletores e vasos associados. Papilas projetam-se para cálices menores; a arquitetura medular contribui para concentração urinária."
+        "Medula organiza-se em pirâmides renais contendo alças de Henle, ductos coletores e vasos associados. Papilas projetam-se para cálices menores; a arquitetura medular contribui para concentração urinária.",
+        "As pirâmides medulares possuem bases orientadas para o córtex e ápices chamados papilas, que drenam o conteúdo dos ductos papilares para cálices menores. A medula pode ser dividida em regiões externa e interna com composição tubular distinta. Néfrons justamedulares possuem alças longas que se estendem profundamente e participam da criação de gradientes osmóticos. Vasos retos acompanham segmentos medulares e contribuem para preservar esses gradientes por intercâmbio em contracorrente.",
+        "O transporte de solutos nos segmentos ascendentes e a permeabilidade variável à água em outros segmentos permitem estabelecer diferenças de osmolaridade entre córtex e medula. A ureia contribui especialmente para a osmolaridade da medula interna. Em uma atividade, represente uma alça tubular descendo e retornando em direção ao córtex, ao lado de um ducto coletor que segue até a papila. Diferencie a geração do gradiente da utilização desse gradiente para reabsorção de água. O aumento da permeabilidade do coletor depende de regulação hormonal. A medula não contém corpúsculos renais típicos; a filtração inicial ocorre no córtex."
       ],
       "worked": [
         "Alças longas de néfrons justamedulares e vasos retos participam do sistema de contracorrente que sustenta gradiente osmótico medular."
@@ -512,7 +538,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Néfron": {
       "theory": [
-        "Néfron é unidade funcional renal composta por corpúsculo renal e segmentos tubulares, incluindo túbulo proximal, alça de Henle e túbulo distal. O sistema coletor recebe fluido de múltiplos néfrons."
+        "Néfron é unidade funcional renal composta por corpúsculo renal e segmentos tubulares, incluindo túbulo proximal, alça de Henle e túbulo distal. O sistema coletor recebe fluido de múltiplos néfrons.",
+        "O corpúsculo renal contém o glomérulo e a cápsula de Bowman, cujo espaço recebe o ultrafiltrado. O fluido segue ao túbulo proximal, passa pela alça de Henle e alcança o túbulo distal. Segmentos conectores encaminham o conteúdo para o sistema coletor, que recebe fluido de vários néfrons. A extensão das alças e as relações vasculares permitem distinguir néfrons corticais e justamedulares. Essa diversidade contribui para as capacidades renais de processamento e concentração urinária.",
+        "Filtração é a passagem de componentes do plasma para o espaço capsular; reabsorção é o retorno de substâncias do lúmen tubular ao sangue; secreção é o transporte em sentido oposto. Em um exemplo hipotético, se uma substância apresenta filtração de 100 unidades por minuto, reabsorção de 80 e secreção de 5, sua excreção corresponde a 25 unidades por minuto. O cálculo pressupõe balanço estável da substância. Em um esquema, marque a direção dos três processos e o fluxo urinário final. A unidade funcional deve ser estudada em associação com seus vasos, pois o transporte tubular depende da troca com o meio intersticial e a circulação."
       ],
       "worked": [
         "Excreção líquida de uma substância corresponde a filtração menos reabsorção mais secreção, considerando quantidades por tempo."
@@ -526,7 +554,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Glomérulo": {
       "theory": [
-        "Glomérulo é rede capilar entre arteríolas aferente e eferente, associada à cápsula de Bowman. Barreira de filtração inclui endotélio fenestrado, membrana basal glomerular e diafragmas de fenda entre processos de podócitos."
+        "Glomérulo é rede capilar entre arteríolas aferente e eferente, associada à cápsula de Bowman. Barreira de filtração inclui endotélio fenestrado, membrana basal glomerular e diafragmas de fenda entre processos de podócitos.",
+        "As arteríolas aferente e eferente delimitam a entrada e a saída sanguínea do tufo glomerular. O endotélio fenestrado, a membrana basal e as fendas de filtração entre pedicelos dos podócitos formam uma interface especializada. Células mesangiais oferecem suporte estrutural e participam da regulação local. A cápsula glomerular apresenta uma lâmina visceral associada aos podócitos e uma lâmina parietal, entre as quais o filtrado é coletado. O polo vascular distingue-se do polo urinário, onde começa o túbulo proximal.",
+        "A força efetiva de filtração resulta de pressões hidrostáticas e oncóticas e das propriedades da barreira. Água e pequenos solutos passam mais facilmente que células ou grandes proteínas, embora a seletividade seja complexa. Em uma atividade, siga o trajeto da água do capilar ao espaço capsular e depois ao túbulo. Compare-o com o percurso de uma hemácia, que normalmente permanece na circulação e sai pela arteríola eferente. A taxa de filtração depende também de mecanismos hemodinâmicos e regulatórios. Filtração glomerular não equivale à produção final de urina, pois grande parte do filtrado é reabsorvida."
       ],
       "worked": [
         "Água e pequenos solutos podem atravessar a barreira sob forças de filtração; células sanguíneas e grande parte das proteínas plasmáticas são normalmente retidas."
@@ -540,7 +570,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Túbulo proximal": {
       "theory": [
-        "O túbulo proximal apresenta epitélio cúbico com borda em escova e grande capacidade de transporte. Reabsorve parcela majoritária do fluido filtrado e muitos solutos, além de secretar determinadas substâncias."
+        "O túbulo proximal apresenta epitélio cúbico com borda em escova e grande capacidade de transporte. Reabsorve parcela majoritária do fluido filtrado e muitos solutos, além de secretar determinadas substâncias.",
+        "A porção convoluta do túbulo proximal encontra-se no córtex, e segmentos retilíneos estendem-se em direção à medula externa. As células epiteliais apresentam microvilosidades apicais, mitocôndrias e especializações de membrana associadas ao transporte. A bomba de sódio e potássio na membrana basolateral sustenta gradientes utilizados por transportadores apicais. O segmento recupera grande parte do sódio, água, bicarbonato, glicose e aminoácidos filtrados, com mecanismos específicos para diferentes solutos.",
+        "A água acompanha o transporte de solutos por vias osmóticas, de modo que a reabsorção proximal é aproximadamente iso-osmótica em condições habituais. Algumas substâncias orgânicas são secretadas para o lúmen. Em uma atividade, desenhe uma célula tubular entre o filtrado e o capilar peritubular. Marque a entrada apical de sódio e glicose e a saída basolateral dos componentes, distinguindo transporte primário e secundário ativo. A capacidade de transporte é limitada; quantidades filtradas que excedam a capacidade de reabsorção podem permanecer no fluido tubular. Não confunda a borda em escova com cílios móveis destinados à propulsão do filtrado."
       ],
       "worked": [
         "Glicose filtrada é normalmente reabsorvida em grande parte por cotransportadores dependentes de gradiente de Na⁺, até os limites de transporte."
@@ -554,7 +586,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Alça de Henle": {
       "theory": [
-        "Alça de Henle apresenta ramos descendentes e ascendentes com permeabilidades distintas. Segmento ascendente espesso reabsorve Na⁺, K⁺ e Cl⁻ e é pouco permeável à água, contribuindo para gradiente medular."
+        "Alça de Henle apresenta ramos descendentes e ascendentes com permeabilidades distintas. Segmento ascendente espesso reabsorve Na⁺, K⁺ e Cl⁻ e é pouco permeável à água, contribuindo para gradiente medular.",
+        "A alça tubular conecta segmentos proximais e distais e assume trajetos de extensão variável conforme o tipo de néfron. Os segmentos finos possuem epitélio pavimentoso simples, enquanto a porção ascendente espessa apresenta epitélio cúbico especializado em transporte iônico. A porção descendente fina possui permeabilidade à água geralmente elevada, embora existam diferenças regionais. O ramo ascendente apresenta baixa permeabilidade à água; seu segmento espesso utiliza mecanismos de reabsorção de solutos, incluindo cotransporte de sódio, potássio e cloreto.",
+        "O arranjo em contracorrente permite que diferenças locais de osmolaridade sejam distribuídas ao longo da medula. A reabsorção de sal sem água no ramo ascendente contribui para diluir o fluido que segue ao túbulo distal e para estabelecer o gradiente intersticial. Em uma atividade, desenhe setas de saída de água no ramo descendente e de sais no ascendente espesso. Compare esse sistema com os vasos retos, que auxiliam na manutenção do gradiente mediante troca em contracorrente. O mecanismo não significa que toda água seja retirada da alça; a concentração final depende também da atividade do sistema coletor."
       ],
       "worked": [
         "O ramo descendente fino é frequentemente permeável à água; a separação entre transporte de sal e água auxilia multiplicação por contracorrente."
@@ -568,7 +602,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Ducto coletor": {
       "theory": [
-        "Ductos coletores recebem fluido de vários néfrons e atravessam córtex e medula. Células principais e intercaladas participam da regulação de água, sódio, potássio e equilíbrio ácido-base."
+        "Ductos coletores recebem fluido de vários néfrons e atravessam córtex e medula. Células principais e intercaladas participam da regulação de água, sódio, potássio e equilíbrio ácido-base.",
+        "O sistema coletor inicia-se em regiões corticais e converge em ductos medulares progressivamente maiores, que desembocam nas papilas renais. Células principais regulam transporte de sódio, potássio e água, enquanto células intercaladas desempenham funções relacionadas ao equilíbrio ácido-base. A aldosterona influencia transportadores envolvidos na reabsorção de sódio e secreção de potássio em segmentos distais. A vasopressina atua sobre receptores que regulam a presença de aquaporinas na membrana apical das células principais.",
+        "Na presença de um gradiente osmótico medular e de maior permeabilidade à água, o fluido tubular pode perder água para o interstício e tornar-se mais concentrado. Quando a permeabilidade é menor, uma proporção maior de água permanece no lúmen. Em uma atividade, compare dois ductos coletores hipotéticos, submetidos ao mesmo gradiente externo, porém com permeabilidades distintas. Identifique em qual situação ocorre maior reabsorção de água. As células intercaladas podem modificar o transporte de íons hidrogênio ou bicarbonato conforme necessidades do equilíbrio ácido-base. O ducto coletor não é um conduto passivo: participa do ajuste final da composição urinária."
       ],
       "worked": [
         "ADH aumenta inserção de aquaporina-2 na membrana apical de células principais, favorecendo reabsorção de água quando há gradiente osmótico adequado."
@@ -582,7 +618,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Ureteres": {
       "theory": [
-        "Ureteres são tubos musculares retroperitoneais que conduzem urina da pelve renal à bexiga por peristaltismo. Possuem urotélio e segmentos de estreitamento anatômico relativo."
+        "Ureteres são tubos musculares retroperitoneais que conduzem urina da pelve renal à bexiga por peristaltismo. Possuem urotélio e segmentos de estreitamento anatômico relativo.",
+        "Cada ureter começa na junção com a pelve renal, desce pela parede abdominal posterior e segue para a pelve até alcançar a bexiga. A parede possui urotélio, tecido conjuntivo e camadas de músculo liso que promovem ondas peristálticas. Sua vascularização é segmentar, fornecida por ramos de vasos vizinhos ao longo do trajeto. As relações pélvicas variam conforme a anatomia dos órgãos reprodutivos e vasos da região. A trajetória intramural oblíqua na bexiga participa da limitação do refluxo urinário.",
+        "A propulsão da urina não depende apenas da gravidade, pois contrações musculares coordenadas conduzem pequenas porções de fluido. Em um esquema, marque a transição da pelve renal para o ureter, a passagem para a pelve e a junção ureterovesical. Esses locais são frequentemente descritos como regiões de estreitamento relativo, mas o calibre varia individualmente. Compare o revestimento ureteral com o epitélio tubular renal: o urotélio protege a via de condução e permite acomodar mudanças de distensão, enquanto os túbulos renais realizam transporte seletivo. Não confunda ureter, que conecta rim e bexiga, com uretra, que comunica a bexiga com o exterior."
       ],
       "worked": [
         "A entrada oblíqua do ureter na parede vesical contribui para mecanismo antirrefluxo durante aumento da pressão intravesical."
@@ -596,7 +634,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Bexiga e uretra": {
       "theory": [
-        "Bexiga é órgão muscular distensível revestido por urotélio; músculo detrusor participa do esvaziamento. Trígono vesical situa-se entre os óstios ureterais e o óstio uretral interno. Uretra conduz urina ao exterior."
+        "Bexiga é órgão muscular distensível revestido por urotélio; músculo detrusor participa do esvaziamento. Trígono vesical situa-se entre os óstios ureterais e o óstio uretral interno. Uretra conduz urina ao exterior.",
+        "A bexiga localiza-se na pelve e modifica sua forma e extensão conforme o volume armazenado. O detrusor é formado por feixes de músculo liso organizados para reduzir o volume vesical durante o esvaziamento. O urotélio apresenta células superficiais especializadas que acomodam a distensão e constituem barreira ao conteúdo urinário. O trígono é uma região relativamente lisa delimitada pelos dois óstios ureterais e pelo óstio uretral interno. A uretra possui extensão e relações anatômicas diferentes conforme a configuração pélvica e reprodutiva.",
+        "O armazenamento e o esvaziamento dependem da coordenação autonômica e somática, incluindo mecanismos de controle do esfíncter uretral externo. Sinais sensitivos relacionados ao enchimento são integrados em circuitos espinais e encefálicos. Em uma atividade, diferencie a chegada contínua de urina pelos ureteres do esvaziamento intermitente pela uretra. Identifique quando a resistência de saída deve aumentar ou diminuir em relação à atividade do detrusor. A bexiga armazena urina, mas não realiza filtração glomerular. Continência e micção dependem da integração entre paredes musculares, estruturas uretrais, assoalho pélvico e controle nervoso."
       ],
       "worked": [
         "Durante armazenamento, mecanismos neurais favorecem relaxamento do detrusor e continência; micção requer contração coordenada do detrusor e redução da resistência uretral."
@@ -612,7 +652,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
   "Sistema Endócrino": {
     "Hipotálamo": {
       "theory": [
-        "Hipotálamo localiza-se no diencéfalo e integra sinais neurais, metabólicos e endócrinos. Núcleos hipotalâmicos produzem fatores reguladores da adeno-hipófise e hormônios transportados à neuro-hipófise."
+        "Hipotálamo localiza-se no diencéfalo e integra sinais neurais, metabólicos e endócrinos. Núcleos hipotalâmicos produzem fatores reguladores da adeno-hipófise e hormônios transportados à neuro-hipófise.",
+        "O hipotálamo constitui a região inferior do diencéfalo, relacionando-se ao terceiro ventrículo, quiasma óptico e infundíbulo hipofisário. Possui grupos neuronais envolvidos na regulação de temperatura, balanço hídrico, comportamento alimentar, ritmos circadianos e atividade endócrina. Neurônios parvocelulares liberam fatores reguladores na eminência mediana, onde vasos do sistema porta conduzem essas substâncias à adeno-hipófise. Neurônios magnocelulares de núcleos como supraóptico e paraventricular projetam axônios à neuro-hipófise.",
+        "Essa organização permite comunicação hormonal por duas vias anatômicas diferentes. Em uma atividade, represente um fator liberador que entra na circulação porta hipofisária e estimula células glandulares anteriores. Compare com a vasopressina, sintetizada em neurônios hipotalâmicos e transportada ao longo de axônios até a região posterior. A concentração de hormônios periféricos pode modificar a atividade de componentes do eixo por retroalimentação. O hipotálamo não atua exclusivamente como glândula endócrina: integra informações do sistema nervoso e do meio interno. Seus núcleos possuem funções interligadas, e as fronteiras funcionais não são absolutamente independentes."
       ],
       "worked": [
         "CRH hipotalâmico estimula secreção de ACTH pela adeno-hipófise, que por sua vez estimula o córtex suprarrenal. Cortisol participa do feedback negativo desse eixo."
@@ -626,7 +668,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Hipófise anterior": {
       "theory": [
-        "Adeno-hipófise ocupa porção anterior da hipófise na sela túrcica e deriva embriologicamente do ectoderma oral. Produz GH, prolactina, TSH, ACTH, FSH e LH em populações celulares especializadas."
+        "Adeno-hipófise ocupa porção anterior da hipófise na sela túrcica e deriva embriologicamente do ectoderma oral. Produz GH, prolactina, TSH, ACTH, FSH e LH em populações celulares especializadas.",
+        "A adeno-hipófise inclui principalmente a pars distalis e outras regiões relacionadas à haste hipofisária. Células glandulares organizam-se em cordões associados a capilares, permitindo liberação hormonal para o sangue. Somatotrofos produzem GH; lactotrofos, prolactina; tireotrofos, TSH; corticotrofos, ACTH; e gonadotrofos, LH e FSH. Fatores hipotalâmicos chegam por vasos do sistema porta e regulam essas populações, com diferentes padrões de estímulo e inibição. A dopamina exerce importante influência inibitória sobre a secreção de prolactina.",
+        "Em uma atividade, trace o eixo hipotálamo, adeno-hipófise e tireoide. Diferencie TRH, TSH e hormônios tireoidianos quanto à origem e alvo. Nem todo hormônio hipofisário atua sobre outra glândula: prolactina participa da regulação mamária, e GH exerce ações diretas e mediadas por fatores como IGF-1. A secreção pode variar com ritmos biológicos, pulsos, sono e condições fisiológicas. A hipótese de um distúrbio hormonal exige interpretação conjunta de dados e contexto clínico, não apenas localização anatômica. O capítulo descreve organização e fisiologia geral, sem estabelecer critérios diagnósticos."
       ],
       "worked": [
         "TSH estimula a tireoide; hormônios tireoidianos exercem feedback regulatório sobre hipófise e hipotálamo. GH possui efeitos diretos e mediados por IGF-1."
@@ -640,7 +684,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Hipófise posterior": {
       "theory": [
-        "Neuro-hipófise constitui extensão neural do hipotálamo e inclui terminações axonais que armazenam e liberam vasopressina (ADH) e ocitocina produzidas em núcleos hipotalâmicos."
+        "Neuro-hipófise constitui extensão neural do hipotálamo e inclui terminações axonais que armazenam e liberam vasopressina (ADH) e ocitocina produzidas em núcleos hipotalâmicos.",
+        "A neuro-hipófise relaciona-se ao hipotálamo pelo infundíbulo e é formada principalmente por axônios, terminações neuronais, capilares e células de suporte denominadas pituícitos. Vasopressina e ocitocina são sintetizadas em corpos celulares hipotalâmicos, associadas a proteínas transportadoras e conduzidas ao longo dos axônios. Estímulos elétricos promovem liberação das substâncias a partir das terminações neurosecretoras. Essa organização diferencia a região posterior da adeno-hipófise, formada por células glandulares produtoras de seus próprios hormônios.",
+        "A vasopressina participa da regulação do balanço hídrico e também pode exercer ações vasculares por receptores distintos. A ocitocina participa de contrações uterinas e ejeção do leite; a produção láctea possui importante regulação pela prolactina. Em uma atividade, diferencie síntese, transporte, armazenamento e liberação hormonal no sistema hipotálamo-neuro-hipofisário. Represente a ação da vasopressina sobre células renais e observe que o efeito depende de receptores e condições do tecido-alvo. Não confunda esse trajeto axonal com o sistema porta que regula a região anterior. As duas divisões hipofisárias integram mecanismos neuroendócrinos diferentes."
       ],
       "worked": [
         "ADH contribui para conservação renal de água; ocitocina participa de contrações uterinas e ejeção do leite em contextos fisiológicos apropriados."
@@ -654,7 +700,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Tireoide": {
       "theory": [
-        "Tireoide localiza-se anteriormente à traqueia cervical, com lobos unidos por istmo na anatomia usual. Folículos tireoidianos armazenam coloide rico em tireoglobulina; células foliculares produzem T4 e T3."
+        "Tireoide localiza-se anteriormente à traqueia cervical, com lobos unidos por istmo na anatomia usual. Folículos tireoidianos armazenam coloide rico em tireoglobulina; células foliculares produzem T4 e T3.",
+        "A glândula tireoide situa-se na região anterior do pescoço, envolvendo lateralmente parte da laringe e da traqueia. Os lobos unem-se habitualmente por um istmo, e pode existir um lobo piramidal. Sua vascularização é abundante, com relações importantes com vasos cervicais e nervos laríngeos. A unidade histológica característica é o folículo, revestido por células epiteliais que delimitam um espaço preenchido por coloide. A tireoglobulina armazenada nessa região participa da síntese de hormônios iodados.",
+        "A produção de T4 e T3 depende de captação de iodeto, transformação enzimática e processamento de tireoglobulina. T4 pode ser convertido em T3 em tecidos periféricos, e esses hormônios influenciam metabolismo, desenvolvimento e outras funções. O controle envolve TSH e retroalimentação sobre hipotálamo e hipófise. Em uma atividade, identifique a luz folicular e as células foliculares em uma representação histológica. Compare a síntese hormonal com a das células parafoliculares, que produzem calcitonina e não utilizam a mesma organização de armazenamento. A localização cervical não significa que os efeitos tireoidianos sejam locais, pois os produtos alcançam tecidos distantes pelo sangue."
       ],
       "worked": [
         "TSH estimula atividade folicular. Células parafoliculares produzem calcitonina, distinta dos hormônios tireoidianos produzidos pelas células foliculares."
@@ -668,7 +716,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Paratireoides": {
       "theory": [
-        "Paratireoides são pequenas glândulas geralmente situadas junto à face posterior da tireoide, com número e posição variáveis. Células principais produzem PTH, importante na homeostase do cálcio."
+        "Paratireoides são pequenas glândulas geralmente situadas junto à face posterior da tireoide, com número e posição variáveis. Células principais produzem PTH, importante na homeostase do cálcio.",
+        "Habitualmente existem quatro glândulas paratireoides, pequenas e relacionadas à superfície posterior da tireoide, embora variações de número e localização ocorram. Sua origem embrionária e migração explicam parte dessa variabilidade. O tecido contém células principais, responsáveis pela produção de paratormônio, além de outras populações celulares e capilares. Diferentemente da tireoide, a organização não se baseia em grandes folículos contendo coloide. Essa distinção histológica facilita identificar as glândulas em preparações anatômicas.",
+        "A secreção de PTH responde à concentração de cálcio ionizado por mecanismos sensores presentes nas células glandulares. O hormônio contribui para aumentar a reabsorção renal de cálcio, modificar o manejo de fosfato e regular a formação de calcitriol. Seus efeitos sobre o tecido ósseo envolvem interação entre diferentes populações celulares. Em uma atividade, organize uma resposta fisiológica à redução do cálcio ionizado, distinguindo o estímulo, a glândula e os tecidos-alvo. O aumento da disponibilidade de cálcio tende a reduzir o estímulo secretor inicial. Não confunda PTH com calcitonina nem paratireoides com lobos da tireoide; a proximidade topográfica não torna suas funções idênticas."
       ],
       "worked": [
         "Queda do cálcio ionizado estimula secreção de PTH, que atua em osso e rim e influencia produção renal de calcitriol, favorecendo ajuste do balanço de cálcio."
@@ -682,7 +732,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Suprarrenais": {
       "theory": [
-        "Glândulas suprarrenais situam-se junto aos polos superiores renais. Córtex apresenta zonas glomerulosa, fasciculada e reticular, relacionadas principalmente a mineralocorticoides, glicocorticoides e andrógenos; medula produz catecolaminas."
+        "Glândulas suprarrenais situam-se junto aos polos superiores renais. Córtex apresenta zonas glomerulosa, fasciculada e reticular, relacionadas principalmente a mineralocorticoides, glicocorticoides e andrógenos; medula produz catecolaminas.",
+        "As glândulas suprarrenais possuem cápsula conjuntiva, córtex periférico e medula central. A direita apresenta frequentemente forma piramidal, enquanto a esquerda tende a ser semilunar. O córtex contém três zonas organizadas de fora para dentro: glomerulosa, fasciculada e reticular. As populações celulares apresentam especializações enzimáticas relacionadas à síntese de diferentes esteroides. A medula contém células cromafins associadas ao sistema nervoso simpático, capazes de liberar catecolaminas na circulação.",
+        "A regulação da aldosterona depende principalmente de angiotensina II e concentração extracelular de potássio. A secreção de cortisol é regulada pelo eixo hipotálamo-hipófise-suprarrenal, envolvendo CRH e ACTH. A medula recebe estímulos neurais simpáticos pré-ganglionares. Em uma atividade, compare as três zonas corticais e a medula quanto à origem do estímulo e ao tipo de produto secretado. Relacione a aldosterona à regulação de sódio e potássio, o cortisol a funções metabólicas e adaptativas e as catecolaminas à integração de respostas simpáticas. Não atribua todos os produtos da glândula ao mesmo mecanismo de controle. O córtex e a medula diferem tanto em desenvolvimento embrionário quanto em função."
       ],
       "worked": [
         "A zona glomerulosa secreta aldosterona sob influência do sistema renina-angiotensina e do potássio; ACTH regula especialmente funções da fasciculada e reticular."
@@ -696,7 +748,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Pâncreas endócrino": {
       "theory": [
-        "Ilhotas pancreáticas contêm células endócrinas, incluindo beta produtoras de insulina, alfa de glucagon e delta de somatostatina. Distribuem-se pelo pâncreas e possuem vascularização adequada à liberação hormonal."
+        "Ilhotas pancreáticas contêm células endócrinas, incluindo beta produtoras de insulina, alfa de glucagon e delta de somatostatina. Distribuem-se pelo pâncreas e possuem vascularização adequada à liberação hormonal.",
+        "As ilhotas pancreáticas são agrupamentos celulares dispersos entre os ácinos exócrinos, com capilares que facilitam comunicação entre células e circulação sistêmica. Células beta secretam insulina, células alfa secretam glucagon e células delta produzem somatostatina; outras populações também participam da regulação local. A disposição das células dentro das ilhotas apresenta diferenças entre espécies e variações humanas. A atividade secretora responde a nutrientes, sinais gastrointestinais, inervação e comunicação parácrina.",
+        "A insulina favorece utilização e armazenamento de nutrientes em diversos tecidos, enquanto o glucagon estimula mecanismos de disponibilização de glicose, especialmente hepáticos. Em uma atividade, compare as respostas habituais a uma refeição e ao período entre refeições, identificando mudanças relativas nos sinais hormonais. Evite considerar os hormônios como interruptores totalmente ligados ou desligados, pois a secreção é contínua e regulada dinamicamente. A somatostatina modula secreções locais e outras funções. Em uma representação histológica, diferencie uma ilhota de um ácino pelo destino da secreção: hormônios entram no meio interno, enquanto enzimas digestivas percorrem ductos até o intestino."
       ],
       "worked": [
         "Após ingestão de nutrientes, elevação de glicose e outros sinais estimula secreção de insulina; glucagon contribui para disponibilização de glicose em contextos de jejum."
@@ -710,7 +764,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Pineal": {
       "theory": [
-        "Glândula pineal localiza-se no epitálamo e contém pinealócitos produtores de melatonina. Sua atividade relaciona-se a informações luminosas integradas por circuitos circadianos."
+        "Glândula pineal localiza-se no epitálamo e contém pinealócitos produtores de melatonina. Sua atividade relaciona-se a informações luminosas integradas por circuitos circadianos.",
+        "A glândula pineal situa-se posteriormente na região do terceiro ventrículo, como componente do epitálamo. Seu parênquima contém pinealócitos e células de suporte, além de vascularização que possibilita a distribuição de melatonina. Calcificações podem ocorrer ao longo da vida, com variabilidade individual. O controle da secreção relaciona-se ao núcleo supraquiasmático do hipotálamo, que recebe informações sobre luminosidade por vias retinianas e integra sinais do relógio circadiano.",
+        "A comunicação entre o relógio central e a pineal utiliza uma sequência de conexões neurais, incluindo componentes simpáticos. A melatonina tende a aumentar durante a noite biológica e sinaliza condições temporais aos tecidos que expressam receptores apropriados. Em uma atividade, represente uma sequência que começa na detecção luminosa retiniana, passa pela integração circadiana e termina na regulação da secreção pineal. Diferencie a informação temporal fornecida pela melatonina da produção imediata de sono, que envolve redes nervosas e mecanismos homeostáticos adicionais. A pineal não constitui o único relógio do organismo nem controla isoladamente todos os ritmos fisiológicos. O ambiente luminoso e a sincronização comportamental podem modificar esses padrões."
       ],
       "worked": [
         "Em condições habituais, secreção de melatonina aumenta durante a noite biológica e pode ser modulada pela exposição luminosa."
@@ -724,7 +780,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Gônadas": {
       "theory": [
-        "Ovários e testículos possuem funções gametogênicas e endócrinas. Ovários produzem esteroides sexuais e outros sinais; células de Leydig testiculares produzem testosterona. A regulação envolve GnRH, LH e FSH."
+        "Ovários e testículos possuem funções gametogênicas e endócrinas. Ovários produzem esteroides sexuais e outros sinais; células de Leydig testiculares produzem testosterona. A regulação envolve GnRH, LH e FSH.",
+        "Os testículos contêm túbulos seminíferos e tecido intersticial, onde células de Leydig participam da produção de testosterona. Células de Sertoli sustentam o desenvolvimento germinativo e produzem sinais regulatórios como inibina B. Nos ovários, folículos em diferentes estágios contêm células germinativas e populações somáticas que participam da síntese de esteroides. Após a ovulação, o corpo lúteo exerce funções endócrinas temporárias. Ambas as gônadas possuem vascularização e receptores relacionados ao eixo hipotalâmico-hipofisário.",
+        "A secreção pulsátil de GnRH regula a liberação hipofisária de LH e FSH. Nos testículos, LH estimula principalmente células de Leydig, e FSH participa da regulação das células de Sertoli. Nos ovários, gonadotrofinas coordenam etapas de desenvolvimento folicular e função lútea. Em uma atividade, compare os efeitos de LH nos dois órgãos, observando que o mesmo sinal possui alvos e consequências dependentes do contexto celular. A produção de gametas e a produção hormonal são funções interligadas, porém distintas. Hormônios sexuais também são produzidos ou metabolizados em outros tecidos; a gônada não é a única fonte de todos os esteroides circulantes."
       ],
       "worked": [
         "LH estimula células de Leydig; no ovário, sinais gonadotróficos coordenam desenvolvimento folicular, ovulação e função do corpo lúteo."
@@ -738,7 +796,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Feedback hormonal": {
       "theory": [
-        "Feedback negativo ocorre quando uma resposta reduz o estímulo regulatório inicial. Feedback positivo pode amplificar temporariamente um processo específico. Eixos hormonais também apresentam ritmos, pulsos e modulação por outros sinais."
+        "Feedback negativo ocorre quando uma resposta reduz o estímulo regulatório inicial. Feedback positivo pode amplificar temporariamente um processo específico. Eixos hormonais também apresentam ritmos, pulsos e modulação por outros sinais.",
+        "A retroalimentação negativa estabiliza variáveis reguladas ao reduzir o estímulo inicial quando a resposta se torna suficiente. Em um eixo com três níveis, um sinal hipotalâmico atua sobre a hipófise, que estimula uma glândula periférica, e o produto final pode modular os níveis superiores. Esses circuitos coexistem com ritmos circadianos, secreção pulsátil, alterações de sensibilidade de receptores e sinais neurais. A manutenção do equilíbrio não significa que as concentrações hormonais permaneçam absolutamente constantes.",
+        "Em uma atividade, desenhe o eixo hipotálamo-hipófise-tireoide com setas estimuladoras entre seus componentes e setas inibitórias retornando dos hormônios tireoidianos aos níveis reguladores. Compare com o feedback positivo temporário relacionado ao pico ovulatório de LH, que amplifica uma resposta sob condições fisiológicas específicas. O circuito positivo precisa de condições de encerramento e não representa a regra geral dos eixos. Diferencie ainda concentração hormonal de efeito biológico, pois disponibilidade de receptores e metabolismo periférico influenciam a resposta. A interpretação clínica de exames exige considerar contexto, horários, medicamentos e outros fatores; o esquema tem finalidade didática."
       ],
       "worked": [
         "No eixo tireoidiano, elevação de T3/T4 tende a reduzir estímulos de TRH e TSH. No ciclo ovulatório, estradiol sustentado pode favorecer pico de LH em contexto apropriado."
