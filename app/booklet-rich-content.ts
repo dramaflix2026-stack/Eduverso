@@ -13177,10 +13177,12 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Movimento uniformemente variado": {
       "theory": [
         "Para aceleração constante, v=v₀+at, x=x₀+v₀t+at²/2 e v²=v₀²+2aΔx.",
-        "A área algébrica sob v×t fornece o deslocamento."
+        "A área algébrica sob v×t fornece o deslocamento.",
+        "O MRUV pressupõe aceleração constante e movimento retilíneo. As relações v=v₀+at, Δx=v₀t+at²/2 e v²=v₀²+2aΔx permitem escolher a expressão que contém as grandezas conhecidas. A velocidade média algébrica é (v₀+v)/2 nesse modelo. A posição varia quadraticamente com o tempo, e o sinal da aceleração determina a concavidade da curva. Quando a aceleração muda, divida o movimento em etapas e transfira as condições finais de uma para as condições iniciais da seguinte. Em caso de inversão de sentido, calcule a distância separando os trechos, embora a fórmula de deslocamento continue válida. Não extrapole uma aceleração constante para além do intervalo em que ela foi estabelecida."
       ],
       "worked": [
-        "Partindo do repouso com a=3 m/s², após 4 s v=12 m/s e Δx=24 m."
+        "Partindo do repouso com a=3 m/s², após 4 s v=12 m/s e Δx=24 m.",
+        "Um móvel parte de x=2 m com v₀=6 m/s e a=2 m/s². Após 5 s, v=6+2×5=16 m/s e Δx=6×5+2×25/2=55 m. A posição final da etapa é 57 m. Pela velocidade média, (6+16)/2=11 m/s, obtém-se o mesmo deslocamento. Em seguida, a aceleração muda para −4 m/s². O tempo para parar é 16/4=4 s e o deslocamento nessa fase é 16×4−4×16/2=32 m. A posição final vale 89 m e o deslocamento acumulado é 87 m. O intervalo total foi 9 s, mas não se pode aplicar uma única aceleração a todo ele. Compare as duas inclinações do gráfico velocidade-tempo e as áreas sob os segmentos, que fornecem respectivamente 55 e 32 metros."
       ],
       "warnings": [
         "As fórmulas exigem aceleração constante."
@@ -13192,10 +13194,12 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Queda livre": {
       "theory": [
         "Desprezando resistência do ar, corpos próximos à superfície caem com aceleração gravitacional aproximadamente constante.",
-        "Com eixo positivo para baixo, g≈9,8 m/s² e, partindo do repouso, h=gt²/2."
+        "Com eixo positivo para baixo, g≈9,8 m/s² e, partindo do repouso, h=gt²/2.",
+        "A queda livre ideal considera a gravidade como única força atuante após a liberação de um objeto. Perto da superfície terrestre, para pequenas variações de altitude, a aceleração gravitacional pode ser aproximada por constante. Escolhendo eixo positivo para cima, a=−g tanto na subida quanto na descida. A massa não aparece nas equações cinemáticas ideais, embora a resistência do ar possa modificar trajetórias reais de objetos com formas e massas diferentes. Um lançamento para baixo possui velocidade inicial não nula, que precisa ser incluída. A raiz temporal escolhida deve corresponder ao intervalo posterior à liberação."
       ],
       "worked": [
-        "Adotando g=10 m/s², uma queda de 45 m dura 3 s e termina com rapidez 30 m/s."
+        "Adotando g=10 m/s², uma queda de 45 m dura 3 s e termina com rapidez 30 m/s.",
+        "Uma esfera é solta do repouso a 80 m do solo, adotando g=10 m/s² e eixo positivo para cima. A função é y=80−5t². No impacto, 0=80−5t², logo t=4 s; a velocidade é −40 m/s. Após dois segundos, a altura vale 60 m, indicando que apenas 20 m foram percorridos na primeira metade do tempo. Nos dois segundos finais, são percorridos 60 m. Uma segunda esfera lançada para baixo a 10 m/s da mesma altura obedece y=80−10t−5t²; a raiz positiva é −1+√17≈3,12 s. A aceleração é igual nas duas situações, mas as condições iniciais diferem. Compare tempos e rapidez de impacto e descarte a raiz negativa que antecede a liberação."
       ],
       "warnings": [
         "A massa não determina o tempo de queda no modelo ideal."
@@ -13207,10 +13211,12 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Primeira lei de Newton": {
       "theory": [
         "Um corpo mantém repouso ou movimento retilíneo uniforme quando a resultante externa é nula em referencial inercial.",
-        "Inércia é a resistência à mudança do estado de movimento e depende da massa."
+        "Inércia é a resistência à mudança do estado de movimento e depende da massa.",
+        "A primeira lei afirma que um corpo em referencial inercial mantém seu vetor velocidade quando a resultante das forças externas é zero. Repouso é um caso particular dessa condição. A existência de forças não implica aceleração se elas se equilibram. Na presença de atrito, uma força motora pode compensar a resistência e manter velocidade constante, sem contrariar o princípio. Inércia é associada à massa e não à quantidade de força supostamente armazenada pelo corpo. Em um referencial acelerado, pode ser necessário introduzir forças inerciais aparentes. Distinga o estado de movimento da soma das interações responsáveis por modificá-lo."
       ],
       "worked": [
-        "Quando um ônibus freia, um passageiro tende a conservar sua velocidade anterior em relação ao solo."
+        "Quando um ônibus freia, um passageiro tende a conservar sua velocidade anterior em relação ao solo.",
+        "Um bloco de 6 kg desliza a 4 m/s em piso horizontal, sofrendo atrito de 9 N para trás. Uma força aplicada de 9 N para frente mantém a resultante horizontal nula. Peso e normal equilibram-se verticalmente. Em 3 s, o bloco percorre 12 m sem alterar a velocidade. Retirada a força aplicada, o atrito gera aceleração de −9/6=−1,5 m/s² durante o deslizamento. O tempo até parar vale 4/1,5≈2,67 s e a distância de frenagem é 4²/(2×1,5)≈5,33 m. Depois do repouso, não continue aplicando atrito cinético como se o bloco invertesse espontaneamente seu movimento. Identifique as forças de cada fase e explique por que a velocidade constante inicial é compatível com forças individuais diferentes de zero."
       ],
       "warnings": [
         "Não é necessária força resultante para manter velocidade constante."
@@ -13222,10 +13228,12 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Segunda lei de Newton": {
       "theory": [
         "Para massa constante em referencial inercial, ΣF=ma; a aceleração tem a direção da resultante.",
-        "Desenhe um diagrama de corpo livre e decomponha as forças nos eixos."
+        "Desenhe um diagrama de corpo livre e decomponha as forças nos eixos.",
+        "A segunda lei, para massa constante e referencial inercial, relaciona resultante externa e aceleração por ΣF=ma. É uma igualdade vetorial: cada componente da força resultante determina a componente correspondente da aceleração. A direção da aceleração coincide com a resultante, mas pode ser diferente da direção da velocidade. Antes de calcular, desenhe o diagrama de corpo livre e identifique quais forças atuam no objeto escolhido. Forças de apoio e tração podem precisar ser determinadas pelas equações, em vez de assumidas. Para conjuntos de corpos, forças internas cancelam-se no balanço total. O newton equivale a kg·m/s²."
       ],
       "worked": [
-        "Sobre 5 kg atuam 30 N para direita e 10 N para esquerda: a=20/5=4 m/s²."
+        "Sobre 5 kg atuam 30 N para direita e 10 N para esquerda: a=20/5=4 m/s².",
+        "Um bloco de 12 kg recebe força de 50 N para a direita, 14 N para a esquerda e 24 N para cima, permanecendo sobre superfície horizontal sem aceleração vertical. Com g=10 m/s², o peso vale 120 N e a normal satisfaz N+24−120=0, portanto N=96 N. A resultante horizontal é 36 N e a aceleração vale 3 m/s². Partindo do repouso, após 4 s a rapidez será 12 m/s e o deslocamento horizontal será 24 m, supondo forças constantes e ausência de outras interações. A componente vertical aplicada modifica a normal, mesmo sem provocar aceleração nesse eixo. Confira as equações de ambos os eixos. Não some os módulos das forças como se todas apontassem na mesma direção."
       ],
       "warnings": [
         "Use resultante, não uma força isolada."
@@ -13237,10 +13245,12 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Terceira lei de Newton": {
       "theory": [
         "Forças de interação ocorrem em pares simultâneos de mesmo módulo e sentidos opostos, aplicadas a corpos distintos.",
-        "Pares de ação e reação não se cancelam no diagrama de um único corpo."
+        "Pares de ação e reação não se cancelam no diagrama de um único corpo.",
+        "Quando um corpo A exerce força sobre B, B exerce simultaneamente força de mesmo módulo e sentido oposto sobre A. O par pertence à mesma interação e atua em corpos distintos, por isso não se cancela no diagrama de um único corpo. Em um sistema que contém os dois corpos, as forças internas podem cancelar-se na soma vetorial total. A igualdade de forças não implica igualdade de acelerações: cada corpo possui massa própria e pode sofrer outras interações. Peso e normal de um objeto apoiado não constituem par da terceira lei. O par do peso envolve a força gravitacional exercida pelo objeto sobre a Terra."
       ],
       "worked": [
-        "Um nadador empurra água para trás; a água exerce força para frente sobre o nadador."
+        "Um nadador empurra água para trás; a água exerce força para frente sobre o nadador.",
+        "Dois carrinhos de 1,5 kg e 4,5 kg estão em repouso sobre trilho ideal. Durante uma interação de 0,2 s, exercem forças horizontais constantes de 30 N um sobre o outro. O primeiro possui aceleração de módulo 20 m/s², e o segundo aproximadamente 6,67 m/s², em sentido oposto. Ao final, as velocidades têm módulos 4 m/s e 1,33 m/s. As quantidades de movimento valem +6 e −6 kg·m/s, mantendo soma nula. A energia cinética adquirida resulta de energia transferida pelo mecanismo interno da interação, e não da criação de energia pela terceira lei. Identifique a direção e o corpo receptor de cada força e explique por que o carrinho de menor massa apresenta maior aceleração."
       ],
       "warnings": [
         "Peso e normal do mesmo objeto não são par de terceira lei."
@@ -13252,10 +13262,12 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Peso e massa": {
       "theory": [
         "Massa é medida de inércia em kg; peso é força gravitacional, P=mg, em N.",
-        "O peso depende da aceleração gravitacional local."
+        "O peso depende da aceleração gravitacional local.",
+        "Massa caracteriza a inércia de um objeto e é medida em quilogramas. Peso é a força gravitacional e, próximo à superfície de um astro, vale P=mg em newtons. Alterar a localização pode modificar o campo g sem alterar a massa no modelo clássico. Uma balança de apoio mede a interação normal, que pode ser diferente de mg em movimentos acelerados. Escolhendo eixo vertical para cima, N−mg=ma. O sinal de a depende da aceleração, não diretamente da velocidade. Em queda livre ideal, a normal se anula enquanto a força gravitacional permanece presente."
       ],
       "worked": [
-        "Uma pessoa de 60 kg pesa 600 N com g=10 m/s² e 96 N com g=1,6 m/s²."
+        "Uma pessoa de 60 kg pesa 600 N com g=10 m/s² e 96 N com g=1,6 m/s².",
+        "Uma caixa de 30 kg está sobre balança ideal dentro de elevador, adotando g=10 m/s². Em repouso, N=300 N. Quando a aceleração é 1,5 m/s² para cima, N=30(10+1,5)=345 N. Quando o elevador ainda sobe, mas desacelera a 1,5 m/s², a aceleração aponta para baixo e N=30(10−1,5)=255 N. Nos dois casos a velocidade pode apontar para cima, mas as leituras diferem. Ao atingir velocidade constante, a leitura volta a 300 N. Em um astro com campo de 4 m/s², o peso gravitacional da mesma caixa será 120 N. Compare o peso em cada astro e o peso aparente em cada fase do elevador. Explique por que massa e leitura de força não são sinônimos."
       ],
       "warnings": [
         "Quilograma não é unidade de força."
@@ -13267,10 +13279,12 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Atrito": {
       "theory": [
         "Atrito estático ajusta-se até o limite μeN; o cinético pode ser modelado por μcN durante deslizamento.",
-        "O atrito se opõe ao deslizamento relativo ou à tendência de deslizamento entre superfícies."
+        "O atrito se opõe ao deslizamento relativo ou à tendência de deslizamento entre superfícies.",
+        "O atrito estático opõe-se à tendência de deslizamento relativo e ajusta seu módulo até o limite aproximado μeN. O atrito cinético, durante deslizamento, é modelado por μcN. A força normal depende da geometria e das demais forças, de modo que nem sempre é igual ao peso. Os coeficientes são adimensionais e dependem das condições de contato. Para resolver problemas, verifique primeiro se a condição estática é possível; se a força necessária superar o limite, analise o regime de deslizamento. O sentido do atrito é determinado pelo movimento relativo ou sua tendência, e não necessariamente pela velocidade do centro de massa."
       ],
       "worked": [
-        "Com N=50 N e μe=0,4, uma força horizontal de 12 N é equilibrada por 12 N de atrito estático; o limite é 20 N."
+        "Com N=50 N e μe=0,4, uma força horizontal de 12 N é equilibrada por 12 N de atrito estático; o limite é 20 N.",
+        "Um bloco de 5 kg sobre mesa horizontal possui μe=0,5 e μc=0,3, com g=10 m/s². A normal vale 50 N, e o atrito estático máximo é 25 N. Com força horizontal de 20 N, o bloco permanece em repouso e o atrito vale 20 N. Aplicando 35 N, supera-se o limite estático; durante o deslizamento, o atrito cinético vale 15 N, e a aceleração é (35−15)/5=4 m/s². Depois de atingir 8 m/s, retire a força aplicada: a aceleração torna-se −3 m/s² e a distância até parar é 64/6≈10,67 m. Quando o bloco para, não existe tendência horizontal de deslizamento e o atrito estático pode ser zero. Identifique a mudança de regime e justifique o uso de cada coeficiente."
       ],
       "warnings": [
         "Não suponha que atrito estático sempre vale μeN."
@@ -13282,10 +13296,12 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Trabalho mecânico": {
       "theory": [
         "Para força constante, W=Fd cosθ; o trabalho resultante é igual à variação da energia cinética.",
-        "Trabalho é escalar e pode ser positivo, negativo ou nulo."
+        "Trabalho é escalar e pode ser positivo, negativo ou nulo.",
+        "Para força constante, o trabalho é o produto escalar W=Fd cosθ, com θ entre a força e o deslocamento. Trabalho positivo ocorre quando há componente de força no sentido do deslocamento; trabalho negativo, quando a componente aponta no sentido contrário. Uma força perpendicular ao deslocamento não realiza trabalho naquele trecho. Se a força variar, o trabalho pode ser calculado pela integral da componente na trajetória ou pela área algébrica do gráfico apropriado. A unidade joule equivale a N·m. O trabalho resultante é igual à variação da energia cinética, e não necessariamente ao trabalho de uma força isolada."
       ],
       "worked": [
-        "Uma força de 20 N atua a 60° sobre deslocamento de 4 m: W=20×4×0,5=40 J."
+        "Uma força de 20 N atua a 60° sobre deslocamento de 4 m: W=20×4×0,5=40 J.",
+        "Uma caixa de 8 kg desloca-se 10 m em piso horizontal. A força aplicada é 40 N a 60° acima da direção do movimento e o atrito vale 12 N. O trabalho aplicado é 40×10×cos60°=200 J. O do atrito é −120 J, enquanto peso e normal têm trabalho nulo. O total é 80 J. Partindo do repouso, Ec final=80 J e v=√(2×80/8)≈4,47 m/s. Pela segunda lei, a componente horizontal aplicada vale 20 N, a resultante é 8 N e a aceleração é 1 m/s², confirmando v²=2×1×10. Compare os dois métodos e explique a diferença entre energia transferida pela força aplicada e variação da energia cinética."
       ],
       "warnings": [
         "Uma força perpendicular ao deslocamento realiza trabalho nulo."
@@ -13297,10 +13313,12 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Quantidade de movimento": {
       "theory": [
         "O momento linear é p=mv, grandeza vetorial. Em sistema com impulso externo resultante nulo, o momento total se conserva.",
-        "Para colisões, fixe um eixo e atribua sinais antes de somar momentos."
+        "Para colisões, fixe um eixo e atribua sinais antes de somar momentos.",
+        "A quantidade de movimento linear é p=mv no modelo clássico, com direção e sentido da velocidade. Sua unidade kg·m/s equivale a N·s. Para um sistema de partículas, some vetorialmente as quantidades individuais. Quando o impulso externo resultante é desprezível, a quantidade total de movimento permanece constante; forças internas podem redistribuí-la entre componentes. Energia cinética e quantidade de movimento são propriedades distintas: duas partículas em sentidos opostos podem ter soma vetorial de momento nula e energia cinética positiva. Antes de usar conservação, delimite o sistema e verifique os impulsos externos nas direções consideradas."
       ],
       "worked": [
-        "Dois corpos de 2 kg a +3 m/s e 1 kg a −4 m/s têm ptotal=6−4=2 kg·m/s."
+        "Dois corpos de 2 kg a +3 m/s e 1 kg a −4 m/s têm ptotal=6−4=2 kg·m/s.",
+        "Um carrinho de 3 kg move-se para leste a 4 m/s e outro de 2 kg para norte a 5 m/s. O momento total possui componentes (12,10) kg·m/s, com módulo √244≈15,62 kg·m/s. Se os carrinhos aderirem após uma interação e o impulso externo horizontal for desprezível, a velocidade conjunta terá componentes (12/5,10/5)=(2,4;2,0) m/s e módulo aproximado de 3,12 m/s. A energia cinética inicial é 3×16/2+2×25/2=49 J. A final é 5×(2,4²+2²)/2=24,4 J. A redução de 24,6 J corresponde à transformação de energia cinética macroscópica em outras formas, sem perda de momento total. Explique por que somar os módulos 12+10 não fornece o módulo da soma vetorial."
       ],
       "warnings": [
         "Energia cinética não se conserva em toda colisão."
@@ -13312,10 +13330,12 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Impulso e colisões": {
       "theory": [
         "O impulso de uma força é a integral temporal da força e equivale à variação do momento linear. Para força constante, I=FΔt.",
-        "Em colisão perfeitamente inelástica, os corpos permanecem unidos; o momento conserva-se se o impulso externo for desprezível."
+        "Em colisão perfeitamente inelástica, os corpos permanecem unidos; o momento conserva-se se o impulso externo for desprezível.",
+        "O impulso é a integral da força no tempo e equivale à variação da quantidade de movimento. Para força constante, J=FΔt; para força variável, corresponde à área algébrica no gráfico força-tempo. Em colisões, se o impulso externo sobre o sistema for desprezível, a quantidade de movimento total é conservada. Colisões elásticas também conservam energia cinética; nas inelásticas, parte dela é convertida em outras formas. Quando os corpos aderem, a colisão é perfeitamente inelástica. As equações de momento exigem sinais ou componentes vetoriais. A conservação do momento não implica conservação da energia cinética total."
       ],
       "worked": [
-        "Um corpo de 2 kg a 6 m/s colide e adere a outro de 4 kg parado: vf=12/6=2 m/s."
+        "Um corpo de 2 kg a 6 m/s colide e adere a outro de 4 kg parado: vf=12/6=2 m/s.",
+        "Um carrinho de 2 kg possui velocidade +5 m/s e colide com outro de 3 kg a −2 m/s. Eles aderem, com impulso externo desprezível. O momento inicial é 2×5+3×(−2)=4 kg·m/s. A velocidade comum vale 4/5=0,8 m/s. O impulso no primeiro carrinho é 2(0,8−5)=−8,4 N·s; no segundo, 3(0,8+2)=+8,4 N·s. Os impulsos internos somam zero. A energia cinética inicial é 25+6=31 J, e a final é 5×0,8²/2=1,6 J, com redução de 29,4 J. Se a interação durar 0,1 s, a força média em módulo será 84 N sobre cada carrinho. Diferencie impulso, força média, momento e energia e identifique as hipóteses de conservação."
       ],
       "warnings": [
         "Não imponha conservação da energia cinética em colisão inelástica."
