@@ -2445,6 +2445,118 @@ export const mathDepthSupplement: Record<string, Record<string, Pick<DeepChapter
       "worked": [
         "Para P(x)=x²+3 dividido por x−1, calcule P(1)=4. A identidade x²+3=(x−1)(x+1)+4 confirma o resultado. Para P(x)=2x³−x+5 dividido por x+1, avalie em −1: −2+1+5=4. Se P(x)=x²−4 e o divisor é x−2, o resto vale zero, coerentemente com a fatoração (x−2)(x+2). Para um divisor de grau dois, o resto pode ser linear; uma única substituição não determina em geral seus dois coeficientes."
       ]
+    },
+    "Conceitos e fundamentos": {
+      "theory": [
+        "Um polinômio em uma variável é uma soma finita de monômios cujos expoentes da variável são inteiros não negativos. Cada parcela possui um coeficiente, que pode ser positivo, negativo ou nulo. Depois de reunir termos semelhantes, o maior expoente com coeficiente não nulo determina o grau do polinômio. Uma constante não nula tem grau zero, enquanto o polinômio nulo não possui grau usual definido no ensino médio. A avaliação de um polinômio consiste em substituir a variável por um valor e realizar as operações na ordem correta. Essa estrutura permite modelar áreas, volumes e relações algébricas sem exigir que todos os graus intermediários estejam presentes."
+      ],
+      "worked": [
+        "Para P(x)=2x²+1, temos P(2)=2·4+1=9. O termo quadrático possui coeficiente dois, o termo linear possui coeficiente zero e a constante vale um. Considere Q(x)=3x³−3x³+5x−2: após o cancelamento dos termos cúbicos, obtemos Q(x)=5x−2, de grau um. Já 1/x e √x não são polinômios em x, pois correspondem a expoentes −1 e 1/2. Em uma área retangular com lados x+2 e x+3, o produto fornece x²+5x+6, válido geometricamente quando os comprimentos são positivos. Para x=4, a área mede 42 unidades quadradas, confirmada por 6·7. O domínio físico do modelo pode ser mais restrito que o domínio algébrico da expressão."
+      ]
+    },
+    "Grau de um polinômio": {
+      "theory": [
+        "O grau de um polinômio não nulo depende do maior expoente cujo coeficiente permanece diferente de zero após a simplificação. A ordem visual das parcelas não determina esse grau. É conveniente organizar os termos em potências decrescentes para identificar o coeficiente líder e a constante. Na soma de polinômios, o grau do resultado pode ser inferior ao maior grau dos operandos quando os termos líderes se cancelam. Na multiplicação de polinômios não nulos com coeficientes reais, o grau do produto é a soma dos graus, porque o produto dos coeficientes líderes é não nulo. Essa propriedade permite prever o comportamento de uma expressão antes de desenvolvê-la."
+      ],
+      "worked": [
+        "O polinômio 5x³+2x²−7 possui grau três e coeficiente líder cinco. Escrevendo 8−4x²+6x⁴, identificamos grau quatro, apesar de o termo de maior grau aparecer no final. Em (3x²+x)+(−3x²+2x), os termos de grau dois se cancelam e o resultado é 3x, de grau um. O produto (2x³+1)(x²−4) possui grau cinco, com coeficiente líder dois. Se P(x)=ax⁴+3x²+1, seu grau é quatro quando a≠0 e dois quando a=0. Para o polinômio identicamente nulo, obtido por x²−x², não se deve afirmar automaticamente que o grau é zero. Uma constante não nula, como sete, possui grau zero porque pode ser escrita 7x⁰."
+      ]
+    },
+    "Valor numérico": {
+      "theory": [
+        "Calcular o valor numérico de um polinômio significa avaliar a função em uma entrada específica. Substitua todas as ocorrências da variável pelo valor fornecido e conserve os parênteses, sobretudo quando a entrada é negativa. As potências devem ser calculadas antes das multiplicações pelos coeficientes e das somas finais. Uma avaliação resulta em um número, enquanto a simplificação algébrica pode continuar produzindo uma expressão com variáveis. Quando vários valores precisam ser avaliados, uma tabela organizada ajuda a verificar regularidades e detectar erros de sinais. O método de Horner também permite reorganizar polinômios em multiplicações sucessivas, reduzindo a quantidade de operações."
+      ],
+      "worked": [
+        "Para P(x)=x²+3, a avaliação P(4) é 4²+3=19. Se x=−4, P(−4) também vale 19, porque o quadrado de −4 é positivo. Em Q(x)=2x³−3x+1, calcule Q(−2)=2·(−8)−3·(−2)+1=−9. Uma escrita equivalente por Horner é Q(x)=((2x+0)x−3)x+1; substituindo −2, obtemos ((−4)(−2)−3)(−2)+1=−9. Esse formato explicita as etapas e pode facilitar a avaliação de polinômios de grau maior. Não confunda P(4) com P(x)=4: no primeiro caso a entrada é conhecida, no segundo buscamos possíveis entradas que produzam saída quatro."
+      ]
+    },
+    "Adição de polinômios": {
+      "theory": [
+        "A adição de polinômios reúne termos que possuem a mesma potência da variável. Somamos os respectivos coeficientes e preservamos o expoente. Quando uma potência não aparece em um dos polinômios, seu coeficiente pode ser considerado zero para facilitar a organização. A operação é comutativa e associativa, permitindo reagrupar parcelas sem alterar o resultado. Não se deve adicionar os expoentes durante uma soma: essa regra pertence à multiplicação de potências de mesma base. O grau do polinômio resultante pode diminuir se os coeficientes dos termos de maior grau se anularem. A conferência por avaliação em valores específicos ajuda a identificar erros, embora não substitua uma demonstração algébrica."
+      ],
+      "worked": [
+        "Para (x²+2x)+(2x²+3x), reunimos os termos quadráticos e obtemos 3x²; os termos lineares somam 5x. Portanto o resultado é 3x²+5x. Em x=2, os polinômios iniciais valem oito e quatorze, totalizando 22, igual a 3·4+5·2. Considere A=4x³−2x+1 e B=−4x³+5x²+2x−3. Os termos cúbicos e lineares se cancelam, restando 5x²−2. Ao alinhar os termos por grau, é possível escrever coeficiente zero para as potências ausentes e somar cada coluna separadamente. Essa organização é especialmente útil quando existem muitos termos. O resultado deve ser apresentado na forma reduzida, sem repetir parcelas que possam ser reunidas."
+      ]
+    },
+    "Teorema do resto": {
+      "theory": [
+        "A divisão euclidiana de um polinômio P(x) pelo binômio x−a fornece uma identidade P(x)=(x−a)Q(x)+R. Como o divisor tem grau um, o resto é constante. Substituindo x=a, o produto que contém x−a se anula e obtemos P(a)=R. Esse é o teorema do resto, que permite calcular o resto sem determinar o quociente. A escolha do valor substituído depende da raiz do divisor: para x+3, utilizamos a=−3. Quando o resto encontrado é zero, o divisor é fator do polinômio. A regra também se estende a divisores lineares não mônicos utilizando sua raiz, desde que os coeficientes pertençam a um corpo como os reais."
+      ],
+      "worked": [
+        "Para P(x)=x²−3x+2 dividido por x−2, o resto é P(2)=4−6+2=0. A fatoração (x−1)(x−2) confirma a divisibilidade. Em Q(x)=x³+2x−1 dividido por x+2, calcule Q(−2)=−8−4−1=−13. Para verificar um resto não nulo por reconstrução, considere x²+1 dividido por x−3. O quociente é x+3 e o resto é dez, pois (x−3)(x+3)+10=x²+1. O teorema fornece o mesmo resultado: P(3)=9+1=10. Não use o valor três quando o divisor for x+3: nesse caso, sua raiz é −3. Para um divisor quadrático, uma única avaliação não determina necessariamente todo o resto, que pode ter grau um."
+      ]
+    },
+    "Termos e grau de polinômios": {
+      "theory": [
+        "Cada monômio de um polinômio contém um coeficiente multiplicado por uma potência inteira não negativa da variável. A forma reduzida apresenta no máximo um termo para cada expoente, pois parcelas semelhantes são reunidas. Um polinômio completo possui termos não nulos em todos os graus desde o maior até zero; um incompleto pode ter algumas potências ausentes. Essas ausências equivalem a coeficientes zero e devem ser lembradas em operações como divisão sintética. O grau indica a maior potência efetiva, e não o número de parcelas ou o maior coeficiente numérico. A identificação dos termos permite prever a estrutura de somas e produtos."
+      ],
+      "worked": [
+        "Em 7x⁵+x²−3, o grau é cinco, o coeficiente líder é sete e o termo independente vale −3. As potências quatro, três e um possuem coeficientes zero. Para representar o polinômio por uma lista de coeficientes decrescentes, escrevemos (7,0,0,1,0,−3). Em 4x³+2x³−6x³+x−9, as parcelas cúbicas se cancelam e obtemos x−9, de grau um. Já 100x+2x² tem grau dois, apesar de o maior coeficiente numérico ser cem. Em P(x)=3x⁴−x², a constante é zero e podemos extrair x² em evidência, obtendo x²(3x²−1). Isso mostra como a leitura dos expoentes ajuda a reconhecer fatores e possíveis raízes. Nenhum expoente negativo ou fracionário da variável é permitido na definição usual de polinômio."
+      ]
+    },
+    "Valor numérico de polinômio": {
+      "theory": [
+        "A avaliação P(a) corresponde à aplicação da expressão polinomial ao valor a. Para entradas negativas, escrever cada substituição entre parênteses impede confundir o quadrado de um número negativo com um sinal negativo externo à potência. As constantes permanecem inalteradas e cada coeficiente multiplica a potência correspondente. Se o valor fornecido for zero, todos os termos de expoente positivo desaparecem, restando somente a constante. Caso os coeficientes e a entrada sejam reais, o resultado será real; para entradas complexas, é necessário utilizar as regras desse conjunto. A avaliação também serve para testar se determinado número é raiz de um polinômio."
+      ],
+      "worked": [
+        "Para P(x)=2x²−1, calculamos P(2)=2·4−1=7. Em P(−2), o quadrado também vale quatro, produzindo sete. Para Q(x)=x³−2x²+3, a avaliação Q(−1) resulta em −1−2+3=0. Assim −1 é uma raiz de Q. Em R(x)=3x²+4x−8, temos R(0)=−8, que coincide com o termo independente. Para P(i)=i²+1, tomando agora P(x)=x²+1 e i²=−1, o resultado é zero, mostrando uma raiz complexa. Ao avaliar um polinômio de grau elevado, organize as potências da entrada antes de multiplicá-las pelos coeficientes. Essa sequência facilita a verificação da conta e evita alterar o sinal de uma parcela indevidamente."
+      ]
+    },
+    "Adição e subtração": {
+      "theory": [
+        "Somar ou subtrair polinômios consiste em combinar os coeficientes das potências correspondentes. Na subtração, o sinal negativo antes do segundo polinômio precisa ser distribuído a todos os seus termos, inclusive aos que já possuem sinal negativo. A operação pode ser interpretada como adição do oposto do segundo polinômio. Para organizar a conta verticalmente, alinhe os graus e use coeficientes zero nas posições ausentes. O grau do resultado pode diminuir quando termos líderes se cancelam. Somar ou subtrair coeficientes não altera por si só os expoentes dos termos, pois as potências iguais funcionam como fatores comuns."
+      ],
+      "worked": [
+        "Em (3x²+x)−(x²−2x), distribuímos o sinal e obtemos 3x²+x−x²+2x=2x²+3x. Avaliando em x=1, o primeiro polinômio vale quatro e o segundo vale −1; sua diferença é cinco, igual ao resultado reduzido. Em A=5x³−2x²+4 e B=5x³+x²−7x+1, a diferença A−B é −3x²+7x+3. Os termos cúbicos se anulam, de modo que o grau final é dois. Se invertermos a ordem e calcularmos B−A, todos os sinais do resultado anterior serão invertidos. Esse comportamento mostra por que a subtração não é comutativa. Ao conferir uma expressão, avalie se cada potência que aparece no resultado corresponde a pelo menos uma potência presente nos operandos."
+      ]
+    },
+    "Multiplicação de polinômios": {
+      "theory": [
+        "A multiplicação utiliza a propriedade distributiva: cada termo do primeiro polinômio deve multiplicar todos os termos do segundo. Ao multiplicar dois monômios de mesma variável, multiplicam-se os coeficientes e somam-se os expoentes. Depois de desenvolver todos os produtos, reúna os termos semelhantes. Para polinômios não nulos com coeficientes reais, o termo líder do produto surge do produto dos termos líderes dos fatores, portanto os graus são somados. Produtos notáveis constituem casos particulares dessa mesma operação, como a diferença de quadrados. A organização em uma tabela de produtos pode ajudar quando os fatores possuem muitas parcelas."
+      ],
+      "worked": [
+        "Para (x+1)(x−1), os produtos são x², −x, x e −1. Os termos lineares se cancelam e o resultado é x²−1. Em (2x+3)(x²−x+4), desenvolvemos 2x³−2x²+8x+3x²−3x+12, obtendo 2x³+x²+5x+12. O grau três coincide com a soma dos graus um e dois. Para x=1, os fatores valem cinco e quatro, cujo produto vinte coincide com 2+1+5+12. Em (x²+2)², a expressão correta é x⁴+4x²+4, não x⁴+4, porque existem dois produtos cruzados. Prever o grau e o termo independente antes da expansão oferece verificações úteis. O termo independente do produto é o produto dos termos independentes dos fatores."
+      ]
+    },
+    "Divisão por monômio": {
+      "theory": [
+        "Ao dividir uma soma por um monômio não nulo, podemos distribuir a divisão entre as parcelas do numerador. Para termos com a mesma variável, dividimos os coeficientes e subtraímos os expoentes. Se algum expoente resultante for negativo, a parcela obtida não será um monômio polinomial, mas continuará podendo representar uma expressão racional no domínio permitido. É indispensável preservar as restrições de existência da expressão original. Se o denominador contém x elevado a uma potência positiva, o valor x=0 fica excluído mesmo quando a simplificação posterior produz um polinômio definido em zero. Cancelar fatores não autoriza ampliar silenciosamente o domínio da expressão."
+      ],
+      "worked": [
+        "Para (8x³+4x²)/(4x), com x≠0, dividimos as parcelas e obtemos 2x²+x. Em x=2, a expressão original vale (64+16)/8=10, e a reduzida vale 8+2=10. Para (12x⁵−6x³)/(3x²), o resultado é 4x³−2x, mantendo x≠0. Já (x²+1)/x produz x+1/x, que não é polinômio em x. Não podemos cancelar x com uma soma inteira quando nem todas as parcelas contêm esse fator. Para conferir uma divisão exata por monômio, multiplique o quociente pelo divisor e verifique se o numerador original é recuperado. No primeiro exemplo, (2x²+x)·4x=8x³+4x². A igualdade entre as expressões racionais continua condicionada ao denominador não nulo."
+      ]
+    },
+    "Divisão euclidiana": {
+      "theory": [
+        "Na divisão euclidiana de polinômios, buscamos um quociente Q e um resto R que satisfaçam P=DQ+R, com D não nulo e o resto nulo ou de grau inferior ao divisor. O algoritmo compara os termos líderes do dividendo atual e do divisor, divide esses monômios para obter uma parcela do quociente, multiplica essa parcela pelo divisor e subtrai o produto. Repete-se o procedimento até que o grau do restante seja inferior ao grau do divisor. Para organizar potências ausentes, podemos inserir coeficientes zero. O processo termina porque cada subtração bem executada elimina o termo de maior grau. A reconstrução da identidade permite verificar simultaneamente quociente e resto."
+      ],
+      "worked": [
+        "Para x²−4 dividido por x−2, a fatoração (x−2)(x+2) fornece quociente x+2 e resto zero. Considere agora P=x³+2x+1 e D=x−1. O primeiro termo do quociente é x²; subtraindo x²(x−1), resta x²+2x+1. O próximo termo é x; subtraindo x(x−1), resta 3x+1. Finalmente, subtraia 3(x−1), deixando resto quatro. Portanto Q=x²+x+3 e R=4. Verifique que (x−1)(x²+x+3)+4=x³+2x+1. Pelo teorema do resto, P(1)=1+2+1=4, confirmando a conta. Quando o divisor possui grau dois, o resto pode ser linear; não interrompa o algoritmo enquanto o restante tiver grau igual ou superior ao do divisor."
+      ]
+    },
+    "Teorema do fator": {
+      "theory": [
+        "O teorema do fator estabelece a equivalência entre ser raiz de um polinômio e possuir o binômio correspondente como fator. Para um polinômio P e um número a, o divisor x−a é fator exatamente quando P(a)=0. Essa conclusão decorre do teorema do resto, pois a divisibilidade ocorre quando o resto da divisão é zero. A propriedade permite verificar candidatos a raízes sem desenvolver toda a divisão. Depois de identificar um fator, podemos dividir o polinômio por ele e investigar as raízes do quociente. A presença de uma raiz real não implica que todas as outras raízes sejam reais; isso depende da estrutura do polinômio restante."
+      ],
+      "worked": [
+        "Em P(x)=x²−16, tanto P(4) quanto P(−4) valem zero. Assim x−4 e x+4 são fatores e P=(x−4)(x+4). Considere Q(x)=x³−4x²+x+6. Avaliando Q(2), obtemos 8−16+2+6=0, portanto x−2 é fator. A divisão fornece x²−2x−3, que se fatora em (x−3)(x+1). Logo Q=(x−2)(x−3)(x+1), com raízes 2, 3 e −1. A expansão recupera os coeficientes originais. Para verificar se x+5 divide um polinômio, avalie em −5, e não em cinco. Quando a avaliação produz um número diferente de zero, esse número é o resto e o binômio não divide exatamente o polinômio. O sinal do candidato deve acompanhar a forma x−a."
+      ]
+    },
+    "Raízes e multiplicidade": {
+      "theory": [
+        "Uma raiz possui multiplicidade k quando o fator linear correspondente aparece exatamente k vezes na fatoração do polinômio. Em P(x)=(x−a)ᵏQ(x), com Q(a)≠0, a raiz a tem multiplicidade k. A multiplicidade influencia o comportamento local do gráfico real: como Q mantém seu sinal em uma vizinhança suficientemente pequena de a, um expoente par não altera o sinal do fator ao atravessar a raiz, enquanto um expoente ímpar altera. Por isso raízes de multiplicidade par geralmente são descritas como pontos em que o gráfico toca o eixo horizontal, e raízes de multiplicidade ímpar como pontos em que o atravessa. O número de raízes distintas não deve ser confundido com a soma das multiplicidades."
+      ],
+      "worked": [
+        "Em P(x)=(x−3)³(x+2), a raiz três possui multiplicidade três, pois o fator restante vale cinco nesse ponto. A raiz −2 possui multiplicidade um. O polinômio tem grau quatro e duas raízes reais distintas. Para Q(x)=(x−1)²(x+4), a raiz um tem multiplicidade dois e não provoca mudança de sinal nas proximidades. Em x=0 e x=2, por exemplo, Q possui valores positivos, embora Q(1)=0. Já a raiz −4 possui multiplicidade um e muda o sinal da expressão localmente. Se a expressão fosse (x−3)³(x−3)(x+2), seria necessário reunir os fatores iguais: a multiplicidade de três passaria a quatro. Antes de classificar uma raiz, confirme que o fator restante não se anula no mesmo ponto."
+      ]
+    },
+    "Relações entre coeficientes e raízes": {
+      "theory": [
+        "As relações de Viète conectam os coeficientes de um polinômio quadrático às suas duas raízes, contadas com multiplicidade. Para a≠0, escrevemos ax²+bx+c=a(x−r₁)(x−r₂). Expandindo o produto, obtemos ax²−a(r₁+r₂)x+ar₁r₂. Comparando os coeficientes, concluímos que a soma das raízes é −b/a e o produto é c/a. Essas relações valem também para raízes complexas e permitem verificar soluções encontradas por outros métodos. Conhecer somente a soma ou somente o produto geralmente não determina ambas as raízes; as duas informações juntas permitem construir um polinômio mônico que as possui."
+      ],
+      "worked": [
+        "Para x²−7x+10, a soma das raízes é sete e o produto é dez. Os números dois e cinco satisfazem ambas as condições, e a fatoração (x−2)(x−5) confirma a solução. Em 2x²−3x−2, a soma é 3/2 e o produto é −1. As raízes são dois e −1/2, que apresentam exatamente essas relações. Para construir um polinômio mônico com raízes −3 e quatro, calcule a soma um e o produto −12, obtendo x²−x−12. Se as duas raízes forem iguais a três, a soma será seis e o produto nove, resultando em (x−3)². O sinal negativo na fórmula da soma deriva da expansão dos fatores; não deve ser aplicado também ao produto. Conferir ambas as relações é mais informativo do que verificar somente uma delas."
+      ]
     }
   },
   "Estatística": {
