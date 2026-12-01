@@ -2544,7 +2544,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
   "Sistema nervoso": {
     "Neurônios": {
       "theory": [
-        "Neurônios são células especializadas em processamento e comunicação de sinais. Soma contém núcleo, dendritos recebem muitos sinais e axônio conduz informações a terminais, embora a organização varie."
+        "Neurônios são células especializadas em processamento e comunicação de sinais. Soma contém núcleo, dendritos recebem muitos sinais e axônio conduz informações a terminais, embora a organização varie.",
+        "O corpo celular, ou soma, contém núcleo e organelas responsáveis pela manutenção da célula. Dendritos apresentam especializações que recebem e integram sinais de outras células. O axônio origina-se geralmente em região associada ao cone axonal e segmento inicial, onde a integração de sinais pode desencadear potenciais de ação. Terminais axonais estabelecem contatos com outros neurônios ou células efetoras. A morfologia varia conforme função: neurônios multipolares, bipolares e pseudounipolares possuem relações estruturais diferentes, e a extensão dos prolongamentos pode variar amplamente.",
+        "Em uma atividade, represente um neurônio motor e um neurônio sensorial pseudounipolar. Identifique a posição do soma e a direção predominante de transmissão de sinais em cada exemplo. Diferencie o sinal elétrico propagado pela membrana da comunicação química que ocorre em muitas sinapses. O transporte axonal de proteínas e organelas utiliza componentes do citoesqueleto e permite comunicação entre soma e terminações. Neurônios dependem de células gliais e suporte metabólico para manter suas funções. A presença de um axônio longo não determina por si só a velocidade de condução, que também depende de diâmetro e mielinização. A anatomia neuronal deve ser relacionada à organização dos circuitos dos quais a célula participa."
       ],
       "worked": [
         "Um neurônio motor recebe entradas sinápticas, integra alterações de potencial e pode gerar potencial de ação que percorre o axônio até fibras musculares."
@@ -2558,7 +2560,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Sistema nervoso central": {
       "theory": [
-        "Sistema nervoso central (SNC) compreende encéfalo e medula espinal, protegidos por estruturas ósseas, meninges e líquido cerebrospinal. Integra informações e organiza respostas sensoriais, motoras e autonômicas."
+        "Sistema nervoso central (SNC) compreende encéfalo e medula espinal, protegidos por estruturas ósseas, meninges e líquido cerebrospinal. Integra informações e organiza respostas sensoriais, motoras e autonômicas.",
+        "O encéfalo inclui hemisférios cerebrais, diencéfalo, tronco encefálico e cerebelo, enquanto a medula espinal percorre o canal vertebral. A substância cinzenta contém corpos celulares, dendritos e outros elementos associados ao processamento neural; a branca apresenta grande quantidade de axônios, muitos mielinizados. A distribuição desses componentes varia entre regiões. As meninges, denominadas dura-máter, aracnoide e pia-máter, estabelecem revestimentos protetores e relações com espaços de circulação do líquido cerebrospinal. A vascularização e interfaces especializadas regulam o ambiente neural.",
+        "Em uma atividade, compare uma secção do hemisfério cerebral com uma secção da medula espinal. No cérebro, observe o córtex superficial e a substância branca profunda; na medula, identifique a substância cinzenta central envolvida pela branca. Reconheça também a existência de núcleos profundos encefálicos. O SNC recebe informações de diferentes modalidades e envia comandos por circuitos conectados ao sistema periférico. Algumas respostas são integradas em níveis espinais ou do tronco, enquanto outras envolvem redes corticais amplas. Não confunda encéfalo com cérebro em sentido restrito, pois o primeiro inclui estruturas como cerebelo e tronco encefálico. A organização anatômica permite combinar processamento local, comunicação de longa distância e regulação do meio interno."
       ],
       "worked": [
         "Um reflexo medular pode produzir resposta motora antes da percepção consciente, enquanto vias ascendentes encaminham informação ao encéfalo."
@@ -2572,7 +2576,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Sistema nervoso periférico": {
       "theory": [
-        "Sistema nervoso periférico compreende estruturas neurais externas ao SNC, incluindo nervos, gânglios e terminações. Fibras aferentes conduzem informação sensorial e eferentes conduzem sinais a efetores."
+        "Sistema nervoso periférico compreende estruturas neurais externas ao SNC, incluindo nervos, gânglios e terminações. Fibras aferentes conduzem informação sensorial e eferentes conduzem sinais a efetores.",
+        "O sistema periférico inclui nervos cranianos e espinais, gânglios e terminações sensoriais ou motoras, considerando as particularidades de algumas estruturas cranianas. Os nervos são feixes de axônios associados a células de suporte e envoltórios conjuntivos. Endoneuro, perineuro e epineuro organizam fibras, fascículos e nervos completos, respectivamente. Gânglios contêm corpos celulares neuronais situados fora do sistema nervoso central. Gânglios sensitivos das raízes dorsais apresentam organização diferente daquela dos gânglios autonômicos, onde podem ocorrer sinapses entre neurônios.",
+        "Em uma atividade, siga um estímulo tátil da pele até a raiz dorsal da medula e represente um comando motor que sai pela raiz ventral em direção ao músculo. Identifique o nervo espinal misto formado pela união das raízes e diferencie direção funcional de localização anatômica. Um nervo misto pode conter axônios sensitivos e motores, mas cada fibra possui propriedades e conexões específicas. A mielina periférica é produzida por células de Schwann, que também participam de relações com axônios não mielinizados. O sistema periférico permite comunicação entre centros neurais, receptores e efetores, e não constitui apenas uma extensão motora. A função depende da integridade das fibras e de suas conexões centrais e periféricas."
       ],
       "worked": [
         "Um nervo espinal misto pode conter fibras sensoriais e motoras após união de raízes dorsal e ventral."
@@ -2586,7 +2592,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Arco reflexo": {
       "theory": [
-        "Arco reflexo inclui receptor, via aferente, integração central, via eferente e efetor. Pode ser monossináptico ou envolver múltiplas sinapses e interneurônios."
+        "Arco reflexo inclui receptor, via aferente, integração central, via eferente e efetor. Pode ser monossináptico ou envolver múltiplas sinapses e interneurônios.",
+        "Um reflexo corresponde a uma resposta organizada por circuitos neurais diante de determinados estímulos. Receptores transformam alterações físicas ou químicas em sinais, que seguem por fibras aferentes a regiões de integração. A resposta eferente alcança músculos ou outros efetores. No reflexo de estiramento muscular, aferências provenientes de fusos neuromusculares podem estabelecer conexões diretas com neurônios motores que inervam o músculo correspondente. Interneurônios também participam de componentes associados, como a coordenação de grupos antagonistas. Outros reflexos utilizam circuitos polissinápticos mais complexos.",
+        "Em uma atividade, identifique receptor, fibra aferente, centro de integração, fibra eferente e efetor em um exemplo de estiramento muscular. Compare essa organização com a retirada reflexa de um segmento diante de um estímulo potencialmente lesivo, que envolve integração de diferentes populações neuronais. A rapidez de uma resposta não significa ausência de processamento central. Vias descendentes podem modular reflexos espinais, e informações sensitivas podem alcançar níveis superiores simultaneamente. Diferencie um reflexo de um movimento deliberado, reconhecendo que ambos podem interagir durante a atividade cotidiana. A anatomia do circuito permite compreender como informações sensoriais são convertidas em respostas sem depender necessariamente de decisão consciente."
       ],
       "worked": [
         "No reflexo patelar, estiramento do quadríceps ativa fusos musculares; aferências podem excitar diretamente neurônios motores do músculo e circuitos associados coordenam antagonistas."
@@ -2600,7 +2608,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Organização do sistema nervoso": {
       "theory": [
-        "A divisão anatômica separa SNC e SNP; a funcional distingue componentes sensoriais e motores, incluindo sistemas somático e autonômico. Circuitos integram informação em diferentes níveis."
+        "A divisão anatômica separa SNC e SNP; a funcional distingue componentes sensoriais e motores, incluindo sistemas somático e autonômico. Circuitos integram informação em diferentes níveis.",
+        "A divisão estrutural identifica encéfalo e medula como componentes centrais e nervos, gânglios e terminações como componentes periféricos, com particularidades em determinadas vias. A divisão funcional considera o sentido da transmissão e o tipo de alvo. Informações aferentes chegam a circuitos integradores a partir de receptores, enquanto sinais eferentes alcançam efetores. A atividade motora somática relaciona-se principalmente a músculos esqueléticos, e a autonômica a funções viscerais, incluindo controle de músculo liso, cardíaco e glândulas. Circuitos entéricos participam da regulação gastrointestinal e interagem com vias autonômicas.",
+        "Em uma atividade, classifique quatro situações: percepção de pressão na pele, flexão voluntária de um dedo, ajuste da frequência cardíaca e propulsão intestinal. Identifique quais envolvem predominantemente informações sensitivas, controle somático ou visceral, sem supor que os componentes sejam independentes. Uma mesma tarefa pode integrar sinais aferentes e eferentes de diferentes modalidades. Por exemplo, a locomoção utiliza informação proprioceptiva, comandos motores e ajustes cardiovasculares. A distinção entre sistema central e periférico é anatômica, enquanto somático e autonômico representam classificações funcionais. Não confunda essas duas formas de organização; vias autonômicas incluem componentes centrais e periféricos, assim como circuitos relacionados à sensibilidade e ao movimento."
       ],
       "worked": [
         "Informação de estiramento muscular entra na medula por aferências, pode participar de reflexos e alcançar estruturas encefálicas por vias ascendentes."
@@ -2614,7 +2624,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Células da glia": {
       "theory": [
-        "Glia compreende populações como astrócitos, oligodendrócitos, micróglia e células ependimárias no SNC, além de células de Schwann e satélites no SNP. Participa de manutenção, defesa, mielinização e regulação neural."
+        "Glia compreende populações como astrócitos, oligodendrócitos, micróglia e células ependimárias no SNC, além de células de Schwann e satélites no SNP. Participa de manutenção, defesa, mielinização e regulação neural.",
+        "Astrócitos participam da regulação do ambiente extracelular, suporte metabólico e relações entre neurônios e vasos. Oligodendrócitos formam mielina no sistema central, podendo mielinizar segmentos de diferentes axônios. A micróglia constitui uma população imune residente com funções de vigilância e remoção de material. Células ependimárias revestem cavidades ventriculares e o canal central; especializações associadas aos plexos coroides participam da produção do líquido cerebrospinal. No sistema periférico, células de Schwann relacionam-se aos axônios, e células satélites envolvem corpos neuronais em gânglios.",
+        "Em uma atividade, compare um oligodendrócito com uma célula de Schwann mielinizante, identificando sua localização e o modo de associação a segmentos axonais. Em seguida, diferencie astrócitos de micróglia quanto às funções predominantes. A barreira hematoencefálica envolve principalmente propriedades especializadas do endotélio vascular, sustentadas por interações com outras células, incluindo astrócitos e pericitos. Não atribua toda a barreira exclusivamente aos prolongamentos astrocitários. As células gliais são diversas e não funcionam apenas como preenchimento entre neurônios; participam da manutenção de gradientes, regulação de circuitos e respostas a alterações do tecido. O funcionamento neural depende da integração entre essas populações e a vascularização."
       ],
       "worked": [
         "Astrócitos influenciam ambiente extracelular e funções sinápticas; micróglia participa da vigilância imune; oligodendrócitos produzem mielina no SNC."
@@ -2628,7 +2640,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Potencial de repouso": {
       "theory": [
-        "Potencial de repouso decorre de gradientes iônicos e permeabilidade seletiva da membrana, com contribuição importante de canais de K⁺ em muitos neurônios. Bombas mantêm gradientes ao longo do tempo."
+        "Potencial de repouso decorre de gradientes iônicos e permeabilidade seletiva da membrana, com contribuição importante de canais de K⁺ em muitos neurônios. Bombas mantêm gradientes ao longo do tempo.",
+        "A membrana neuronal separa compartimentos com concentrações distintas de íons, especialmente sódio, potássio e ânions. Canais de vazamento permitem passagem seletiva, e a permeabilidade relativa a diferentes íons influencia a diferença de potencial entre interior e exterior. Em muitos neurônios em repouso, a permeabilidade ao potássio exerce contribuição importante. A bomba de sódio e potássio utiliza ATP para manter gradientes ao longo do tempo e apresenta contribuição eletrogênica. O potencial de membrana representa resultado dessas propriedades, não uma separação absoluta de todas as cargas celulares.",
+        "Em uma atividade, represente uma membrana com maior concentração de potássio no interior e maior concentração de sódio no exterior. Considere como o gradiente químico e a força elétrica podem atuar em sentidos diferentes para determinado íon. Diferencie potencial de equilíbrio de um íon e potencial real de repouso, que depende da permeabilidade a várias espécies. Um valor próximo de menos 70 milivolts constitui exemplo didático frequente, mas não é universal. Alterações de permeabilidade podem despolarizar ou hiperpolarizar a célula em relação ao seu estado inicial. A manutenção do repouso não significa ausência de atividade metabólica, pois os gradientes precisam ser sustentados e a membrana permanece sujeita a fluxos iônicos."
       ],
       "worked": [
         "Um neurônio pode apresentar potencial de repouso próximo de −70 mV, com interior negativo em relação ao exterior; valores variam por tipo celular."
@@ -2642,7 +2656,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Potencial de ação": {
       "theory": [
-        "Potencial de ação é alteração regenerativa do potencial de membrana em células excitáveis. Em muitos axônios, abertura de canais de Na⁺ dependentes de voltagem promove despolarização e mecanismos de K⁺ contribuem para repolarização."
+        "Potencial de ação é alteração regenerativa do potencial de membrana em células excitáveis. Em muitos axônios, abertura de canais de Na⁺ dependentes de voltagem promove despolarização e mecanismos de K⁺ contribuem para repolarização.",
+        "Em muitos neurônios, uma despolarização suficiente no segmento inicial ativa canais de sódio dependentes de voltagem, produzindo aumento rápido do potencial de membrana. A inativação desses canais e a abertura de canais de potássio contribuem para repolarização. Pode ocorrer hiperpolarização transitória conforme as propriedades dos canais envolvidos. Períodos refratários relacionam-se aos estados dos canais e influenciam a possibilidade de gerar novos potenciais. A propagação regenerativa ocorre pela ativação sucessiva de regiões excitáveis da membrana, sem depender de transporte físico de um mesmo conjunto de íons por todo o comprimento axonal.",
+        "Em uma atividade, desenhe uma curva de potencial de membrana ao longo do tempo e identifique despolarização, repolarização e recuperação. Compare um estímulo sub-limiar, que pode gerar alteração local graduada, com outro capaz de desencadear potencial de ação. O princípio de tudo ou nada aplica-se ao disparo individual em condições definidas, enquanto a intensidade da informação pode ser representada por frequência de disparos e atividade de populações neuronais. Nem todas as células excitáveis apresentam a mesma forma de potencial de ação; cardiomiócitos e diferentes neurônios utilizam conjuntos de canais específicos. A propagação neural deve ser diferenciada da transmissão sináptica entre células."
       ],
       "worked": [
         "Após atingir limiar, o evento propaga-se por regiões adjacentes da membrana. Períodos refratários influenciam frequência máxima e propagação."
@@ -2656,7 +2672,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Mielina": {
       "theory": [
-        "Mielina é envoltório multilamelar especializado produzido por oligodendrócitos no SNC e células de Schwann no SNP. Aumenta resistência e reduz capacitância efetiva da membrana internodal, favorecendo condução rápida."
+        "Mielina é envoltório multilamelar especializado produzido por oligodendrócitos no SNC e células de Schwann no SNP. Aumenta resistência e reduz capacitância efetiva da membrana internodal, favorecendo condução rápida.",
+        "A mielina forma camadas de membrana glial ao redor de segmentos axonais, modificando propriedades elétricas da interface. Entre segmentos mielinizados existem regiões denominadas nós de Ranvier, onde se concentram canais relevantes para regeneração do potencial de ação. Em axônios mielinizados, correntes locais propagam-se pelos segmentos internodais e a atividade regenerativa ocorre principalmente nos nós, caracterizando a condução saltatória. No sistema central, oligodendrócitos podem mielinizar porções de vários axônios; no periférico, uma célula de Schwann mielinizante associa-se tipicamente a um segmento de um axônio.",
+        "Em uma atividade, compare dois axônios de diâmetro semelhante, um mielinizado e outro sem mielina. Identifique diferenças na distribuição da atividade regenerativa e nas propriedades da membrana. A velocidade depende também do diâmetro axonal e de outras características, portanto a presença de mielina não constitui o único determinante. Células de Schwann podem envolver axônios periféricos sem formar bainhas mielínicas compactas. A mielina é produzida por células gliais e não é uma secreção isolante sintetizada exclusivamente pelo neurônio. A integridade dos segmentos internodais e nodais permite comunicação eficiente entre regiões distantes, enquanto alterações estruturais podem comprometer a condução."
       ],
       "worked": [
         "Em axônio mielinizado, potenciais de ação são regenerados principalmente nos nós de Ranvier; correntes locais propagam alterações elétricas entre nós."
@@ -2670,7 +2688,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Sinapses químicas": {
       "theory": [
-        "Sinapses químicas transmitem sinais por liberação de neurotransmissores e ativação de receptores pós-sinápticos. A entrada pré-sináptica de cálcio frequentemente promove exocitose vesicular."
+        "Sinapses químicas transmitem sinais por liberação de neurotransmissores e ativação de receptores pós-sinápticos. A entrada pré-sináptica de cálcio frequentemente promove exocitose vesicular.",
+        "Uma sinapse química apresenta terminal pré-sináptico, fenda e membrana pós-sináptica com receptores e estruturas associadas. A despolarização do terminal pode ativar canais de cálcio, favorecendo fusão de vesículas e liberação de neurotransmissores. As moléculas difundem-se por pequena distância e interagem com receptores, que podem controlar canais diretamente ou ativar vias intracelulares. O efeito depende das propriedades do receptor, dos gradientes iônicos e das condições da célula-alvo. A remoção do neurotransmissor envolve mecanismos como recaptação, degradação enzimática ou difusão.",
+        "Em uma atividade, organize a sequência desde a chegada de um potencial de ação ao terminal até a alteração de atividade pós-sináptica. Diferencie um potencial pós-sináptico graduado de um potencial de ação, que depende da integração de sinais e das condições de excitabilidade. Entradas de diferentes sinapses podem somar-se no tempo e no espaço. Sinapses elétricas, por sua vez, utilizam comunicação direta por junções especializadas e apresentam propriedades distintas. Não confunda transmissão química com a condução de um potencial ao longo do mesmo axônio. A eficácia sináptica pode sofrer modificação, contribuindo para adaptação de circuitos. O processo depende da organização anatômica e molecular dos dois lados da conexão."
       ],
       "worked": [
         "Neurotransmissor pode abrir canais ionotrópicos ou ativar vias metabotrópicas; recaptação, degradação e difusão contribuem para encerramento do sinal."
@@ -2684,7 +2704,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Neurotransmissores": {
       "theory": [
-        "Neurotransmissores incluem aminoácidos, aminas, acetilcolina e neuropeptídeos. Seus efeitos dependem de receptores, distribuição anatômica, vias de sinalização e mecanismos de remoção."
+        "Neurotransmissores incluem aminoácidos, aminas, acetilcolina e neuropeptídeos. Seus efeitos dependem de receptores, distribuição anatômica, vias de sinalização e mecanismos de remoção.",
+        "Glutamato e GABA exercem funções importantes na comunicação do sistema nervoso central, enquanto acetilcolina participa de junções neuromusculares e de circuitos centrais e autonômicos. Dopamina, noradrenalina e serotonina atuam em populações de receptores e redes diversas. Neuropeptídeos também participam de comunicação e modulação celular, com formas próprias de síntese e liberação. Uma mesma célula pode utilizar mais de uma substância sinalizadora. O efeito de um neurotransmissor depende do tipo de receptor e do contexto, e não exclusivamente da identidade da molécula.",
+        "Em uma atividade, compare a acetilcolina em um receptor nicotínico da placa motora com sua ação em receptores muscarínicos de determinados órgãos. Identifique como a mesma substância pode desencadear respostas diferentes. Receptores ionotrópicos alteram diretamente a passagem de íons, enquanto receptores metabotrópicos atuam por mecanismos de sinalização intracelular. A duração do efeito depende também da remoção e do processamento do mediador. Evite associar um neurotransmissor a uma única emoção ou função psicológica; circuitos e receptores variam amplamente. A sinalização química constitui componente de redes que incluem atividade elétrica, anatomia das conexões e mecanismos regulatórios. A descrição de mediadores não permite inferir concentrações ou estados clínicos de uma pessoa."
       ],
       "worked": [
         "Glutamato é importante transmissor excitatório em muitas sinapses do SNC; GABA exerce inibição em numerosos circuitos maduros, conforme os gradientes iônicos envolvidos."
@@ -2698,7 +2720,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Córtex cerebral": {
       "theory": [
-        "Córtex cerebral é camada superficial de substância cinzenta dos hemisférios, com organização laminar variável. Áreas primárias e associativas interagem por redes locais e conexões de substância branca."
+        "Córtex cerebral é camada superficial de substância cinzenta dos hemisférios, com organização laminar variável. Áreas primárias e associativas interagem por redes locais e conexões de substância branca.",
+        "A superfície dos hemisférios apresenta giros e sulcos que ampliam a área cortical e auxiliam a localização anatômica. Grande parte do córtex humano corresponde ao neocórtex, cuja organização típica inclui seis camadas com variações regionais. Diferentes populações neuronais e conexões locais participam do processamento de informações. Áreas motoras e sensoriais primárias apresentam características relacionadas à execução ou recepção de sinais específicos, enquanto regiões associativas integram informações de múltiplas fontes. Fibras de substância branca conectam regiões corticais entre si e a estruturas profundas.",
+        "Em uma atividade, localize os giros pré-central e pós-central em lados opostos do sulco central. Compare suas funções predominantes e identifique como o processamento motor e somatossensorial pode cooperar na manipulação de objetos. A representação corporal nessas áreas não corresponde proporcionalmente ao tamanho físico das partes do corpo. As funções cognitivas complexas dependem de redes que atravessam limites anatômicos e incluem estruturas subcorticais. Nem toda região cortical apresenta a mesma organização laminar, pois formações corticais como a hipocampal possuem características diferentes. O córtex não é equivalente à totalidade do encéfalo; constitui uma parte do telencéfalo. Sua organização deve ser interpretada em conjunto com os circuitos e vias que estabelecem comunicação."
       ],
       "worked": [
         "O córtex motor primário no giro pré-central contribui para comandos motores; o somatossensorial primário no giro pós-central recebe informação corporal organizada."
@@ -2712,7 +2736,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Cerebelo": {
       "theory": [
-        "Cerebelo contém córtex com organização laminar característica, substância branca e núcleos profundos. Recebe informações sensoriais e motoras e participa de coordenação, temporização e aprendizagem."
+        "Cerebelo contém córtex com organização laminar característica, substância branca e núcleos profundos. Recebe informações sensoriais e motoras e participa de coordenação, temporização e aprendizagem.",
+        "O cerebelo possui uma região mediana denominada vermis e hemisférios laterais, com superfície organizada em folhas e fissuras. Seu córtex apresenta camadas molecular, de células de Purkinje e granulosa, relacionadas a circuitos especializados de processamento. As células de Purkinje constituem a principal via de saída do córtex cerebelar e influenciam núcleos profundos e determinadas estruturas vestibulares. Os pedúnculos cerebelares superior, médio e inferior conectam o cerebelo ao tronco encefálico, transportando conjuntos diferentes de fibras aferentes e eferentes.",
+        "A organização funcional inclui circuitos associados ao equilíbrio, à regulação postural e à coordenação de movimentos. Informações sobre o estado corporal e comandos motores permitem ajustes durante a execução e aprendizagem de ações. Em uma atividade, compare a intenção de alcançar um objeto com as pequenas correções necessárias para que a mão chegue ao alvo. Essas correções dependem de redes que incluem o cerebelo, mas não significam que ele seja o único responsável pelo movimento voluntário. Identifique a diferença entre gerar força muscular e ajustar sua intensidade e temporização. Funções cognitivas também apresentam relações com circuitos cerebelares. A anatomia cerebelar deve ser compreendida como integração de entradas, processamento cortical e saídas, e não como simples centro isolado de equilíbrio."
       ],
       "worked": [
         "Ao ajustar a trajetória de um movimento após erro, circuitos cerebelares podem contribuir para atualização de padrões motores com base em sinais sensoriais."
@@ -2726,7 +2752,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Tronco encefálico": {
       "theory": [
-        "Tronco encefálico inclui mesencéfalo, ponte e bulbo. Abriga núcleos de diversos nervos cranianos, vias ascendentes e descendentes e circuitos envolvidos em vigília e funções autonômicas."
+        "Tronco encefálico inclui mesencéfalo, ponte e bulbo. Abriga núcleos de diversos nervos cranianos, vias ascendentes e descendentes e circuitos envolvidos em vigília e funções autonômicas.",
+        "O mesencéfalo conecta regiões superiores à ponte, que se continua inferiormente com o bulbo. O tronco encefálico reúne vias de comunicação de longa distância e núcleos que participam de processamento local. Vias motoras descendentes e sensitivas ascendentes atravessam diferentes porções, enquanto núcleos associados a nervos cranianos relacionam-se a funções como movimentos oculares, sensibilidade facial, mastigação e deglutição. Redes da formação reticular participam da organização de estados de vigília e modulação de atividades motoras e autonômicas. A região também estabelece conexões extensas com o cerebelo.",
+        "Em uma atividade, identifique em uma vista sagital as três divisões do tronco e suas relações com o diencéfalo, a medula espinal e o quarto ventrículo. Diferencie um trato, conjunto de fibras com relações de trajeto, de um núcleo, agrupamento de corpos neuronais no sistema central. Circuitos respiratórios e cardiovasculares distribuem-se por regiões conectadas, especialmente na ponte e no bulbo. Não atribua todas essas funções a um ponto anatômico único. O cerebelo não integra o tronco encefálico, embora seus pedúnculos estabeleçam conexão direta com ele. A proximidade entre estruturas sensitivas, motoras e regulatórias demonstra a importância da organização tridimensional para o estudo neuroanatômico."
       ],
       "worked": [
         "Vias motoras descem pelo tronco em direção à medula; circuitos pontinos e bulbares integram ajustes respiratórios e outros reflexos."
@@ -2740,7 +2768,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Medula espinal": {
       "theory": [
-        "Medula espinal ocupa o canal vertebral e contém substância cinzenta central e branca periférica. Segmentos dão origem a raízes de nervos espinais; vias longas conectam regiões corporais ao encéfalo."
+        "Medula espinal ocupa o canal vertebral e contém substância cinzenta central e branca periférica. Segmentos dão origem a raízes de nervos espinais; vias longas conectam regiões corporais ao encéfalo.",
+        "A medula espinal estende-se do bulbo pelo canal vertebral e termina habitualmente na região lombar superior no adulto, com variações individuais. Abaixo do cone medular, raízes nervosas percorrem o canal formando a cauda equina. A medula apresenta intumescências relacionadas à inervação dos membros. Em corte transversal, a substância cinzenta forma regiões dorsais e ventrais, além de componentes intermediários; a substância branca contém vias ascendentes e descendentes. Raízes dorsais associam-se à entrada de informação sensitiva e raízes ventrais à saída de sinais motores, formando nervos espinais mistos.",
+        "Em uma atividade, represente uma secção medular e identifique cornos dorsais, ventrais, canal central e colunas de substância branca. Trace uma aferência sensorial e uma eferência motora, distinguindo a localização do gânglio sensitivo do corpo celular de um neurônio motor. Compare nível vertebral com segmento medular: durante o desenvolvimento, o crescimento diferencial modifica a correspondência entre ambos. A medula participa de reflexos e da comunicação entre encéfalo e regiões corporais. Nem todas as informações seguem diretamente a uma área cortical sem processamento intermediário. A organização segmentar integra circuitos locais e vias longas, permitindo respostas coordenadas em diferentes escalas."
       ],
       "worked": [
         "Corno dorsal recebe muitas aferências sensitivas; corno ventral contém neurônios motores somáticos. A disposição de substância branca difere da organização cortical cerebral."
@@ -2754,7 +2784,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Sistema somático": {
       "theory": [
-        "Sistema somático relaciona-se a sensibilidade corporal e controle motor de músculos esqueléticos. A via motora periférica típica utiliza neurônio motor que alcança diretamente fibras musculares."
+        "Sistema somático relaciona-se a sensibilidade corporal e controle motor de músculos esqueléticos. A via motora periférica típica utiliza neurônio motor que alcança diretamente fibras musculares.",
+        "O componente sensitivo somático recebe informações de receptores cutâneos, musculares, articulares e outras estruturas. Sinais táteis, térmicos, proprioceptivos e nociceptivos seguem por vias com organizações distintas até circuitos centrais. O componente motor somático utiliza neurônios motores que inervam fibras musculares esqueléticas por junções neuromusculares. Seus corpos celulares situam-se em regiões centrais, como cornos ventrais da medula ou determinados núcleos de nervos cranianos. Vias descendentes e circuitos locais modulam a atividade desses neurônios conforme as exigências funcionais.",
+        "Em uma atividade, compare a percepção da posição de uma articulação com a produção de um movimento voluntário. Identifique o sentido aferente da primeira informação e o sentido eferente do comando muscular. A propriocepção também contribui para ajustes reflexos durante ações conscientes. A classificação somática não significa que todas as respostas sejam voluntárias: reflexos e padrões posturais podem ocorrer automaticamente. Compare a via motora esquelética com uma via autonômica típica, na qual frequentemente existem neurônios pré e pós-ganglionares. O sistema somático depende de integração sensorial, planejamento motor e atividade de efetores, e não constitui apenas um conjunto de nervos que transportam ordens sem retorno de informações."
       ],
       "worked": [
         "Um comando de movimento voluntário pode recrutar neurônios motores espinais, que liberam acetilcolina nas junções neuromusculares."
@@ -2768,7 +2800,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Sistema autônomo": {
       "theory": [
-        "Sistema nervoso autônomo regula funções viscerais por componentes simpático, parassimpático e circuitos entéricos. Muitas vias eferentes apresentam neurônios pré e pós-ganglionares."
+        "Sistema nervoso autônomo regula funções viscerais por componentes simpático, parassimpático e circuitos entéricos. Muitas vias eferentes apresentam neurônios pré e pós-ganglionares.",
+        "As vias autonômicas relacionam regiões regulatórias centrais a órgãos viscerais. Em muitas vias simpáticas e parassimpáticas, um neurônio pré-ganglionar estabelece sinapse com outro neurônio em um gânglio periférico, e a fibra pós-ganglionar alcança o efetor. A organização varia entre territórios e existem exceções, como a medula suprarrenal, cujas células cromafins recebem estimulação pré-ganglionar. O sistema entérico contém circuitos capazes de organizar atividades gastrointestinais locais e recebe influências de vias extrínsecas. Informações viscerais aferentes contribuem para o controle reflexo.",
+        "Em uma atividade, compare o trajeto de uma via motora somática até um músculo esquelético com o de uma via autonômica típica até músculo liso. Identifique a presença de um gânglio na segunda e considere as diferenças de receptores nos tecidos-alvo. O sistema autônomo regula funções como frequência cardíaca, diâmetro vascular, secreções e atividade digestória. Sua atividade não é necessariamente oposta em todos os órgãos entre os dois componentes principais; alguns tecidos possuem predomínio de uma forma de inervação. A regulação visceral também depende de mecanismos hormonais e locais. O termo autônomo descreve características funcionais, mas não significa independência em relação ao sistema nervoso central."
       ],
       "worked": [
         "A modulação autonômica do coração altera frequência e condução; no sistema digestório, circuitos autonômicos e entéricos influenciam motilidade e secreção."
@@ -2782,7 +2816,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Simpático e parassimpático": {
       "theory": [
-        "Simpático possui origem pré-ganglionar toracolombar e parassimpático, craniossacral na descrição convencional. A organização ganglionar e os efeitos variam por órgão e receptor."
+        "Simpático possui origem pré-ganglionar toracolombar e parassimpático, craniossacral na descrição convencional. A organização ganglionar e os efeitos variam por órgão e receptor.",
+        "As fibras simpáticas pré-ganglionares originam-se principalmente em segmentos torácicos e lombares superiores da medula e alcançam gânglios paravertebrais ou pré-vertebrais, entre outros destinos. Fibras parassimpáticas pré-ganglionares relacionam-se a determinados nervos cranianos e segmentos sacrais, com gânglios frequentemente próximos ou no interior dos órgãos-alvo. As duas divisões utilizam acetilcolina em sinapses ganglionares típicas. Na maioria das terminações simpáticas pós-ganglionares, a noradrenalina exerce importante papel, enquanto terminações parassimpáticas utilizam predominantemente acetilcolina. Existem exceções, como parte da inervação simpática das glândulas sudoríparas.",
+        "Em uma atividade, compare o controle da frequência cardíaca por vias simpáticas e vagais. Identifique diferenças de trajeto, organização ganglionar e receptores nos tecidos. A expressão repouso e digestão ou luta e fuga constitui simplificação didática e não descreve todos os padrões de ativação. A atividade autonômica pode variar entre órgãos simultaneamente, conforme necessidades fisiológicas. Muitos vasos sanguíneos apresentam controle neural predominantemente simpático, portanto não se deve pressupor inervação dupla equivalente em toda estrutura. A resposta depende do receptor e do tecido, e a mesma substância pode produzir efeitos diferentes em locais distintos. As divisões cooperam com circuitos centrais e mecanismos locais para regular funções viscerais."
       ],
       "worked": [
         "No coração, influência simpática geralmente aumenta frequência, enquanto influência vagal parassimpática tende a reduzi-la. Em muitos vasos, predomina controle simpático."
