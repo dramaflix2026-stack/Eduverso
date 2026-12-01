@@ -22,6 +22,8 @@ const {createServer}=require('./server');
       assert.equal(await page.locator('main>section').count(),12);
       assert.equal(await page.locator('[data-atlas-system]').count(),12);
       assert.equal(await page.locator('.acad-art').count(),4);
+      assert.equal(await page.locator('.lab-art').count(),4);
+      assert.equal(await page.locator('main img:not([width]),main img:not([height])').count(),0);
       if(width<=760){
         await page.locator('.demo-device').evaluate(el=>{window.scrollTo(0,el.getBoundingClientRect().top+scrollY-120)});
         await page.waitForFunction(()=>document.getElementById('mobile-buy-bar').hidden);

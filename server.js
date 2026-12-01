@@ -6,8 +6,7 @@ const crypto=require('node:crypto');
 const {pipeline}=require('node:stream');
 const root=__dirname;
 const mime=Object.freeze({'.webp':'image/webp','.png':'image/png','.svg':'image/svg+xml','.glb':'model/gltf-binary','.css':'text/css; charset=utf-8'});
-const html=fs.readFileSync(path.join(root,'index.html'));
-const gzipHtml=require('node:zlib').gzipSync(html,{level:6});
+const htmlSource=fs.readFileSync(path.join(root,'index.html'),'utf8');
 const routes=new Map();
 function register(url,file,type){
   const full=path.join(root,file);
@@ -25,10 +24,12 @@ for(const entry of fs.readdirSync(path.join(root,'assets'),{withFileTypes:true})
 }
 register('/assets/model-viewer.min.js','node_modules/@google/model-viewer/dist/model-viewer.min.js','text/javascript; charset=utf-8');
 // Originals remain intact; generated derivatives are preferred only when they exist.
-for(const name of ["muscular","heart","visual-skull","visual-skeleton","visual-nervous","catalog-respiratorio","catalog-digestorio","catalog-urinario","catalog-endocrino","catalog-linfatico","catalog-reprodutor","catalog-tegumentar","catalog-sentidos"]){const optimized=routes.get('/assets/'+name+'-optimized.webp');if(optimized)routes.set('/assets/'+name+'.webp',optimized);}
+for(const name of ["muscular","heart","visual-skull","visual-skeleton","visual-nervous","catalog-respiratorio","catalog-digestorio","catalog-urinario","catalog-endocrino","catalog-linfatico","catalog-reprodutor","catalog-tegumentar","catalog-sentidos","heart-anterior","heart-cut","kidney-bilateral","kidney-hilum","trachea-front","trachea-wall","academic-histology","academic-biochemistry"] ){const optimized=routes.get('/assets/'+name+'-optimized.webp');if(optimized)routes.set('/assets/'+name+'.webp',optimized);}
 if(!routes.has('/assets/brain-poster.webp'))routes.set('/assets/brain-poster.webp',routes.get('/assets/brain.png'));
 // Require verified transparent art; never serve the purple-backed originals in its place.
 for(const name of ['feature-skull-transparent.webp','feature-alveoli-transparent.webp'])if(!routes.has('/assets/'+name))throw Error('Required transparent art missing: '+name);
+const html=Buffer.from(require('./image-dimensions').enrichImages(htmlSource,routes),'utf8');
+const gzipHtml=require('node:zlib').gzipSync(html,{level:6});
 function createServer(){
   return http.createServer((req,res)=>{
     res.setHeader('X-Robots-Tag','noindex, nofollow');
