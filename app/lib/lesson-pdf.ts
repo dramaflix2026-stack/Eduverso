@@ -140,7 +140,17 @@ export async function downloadStudyPdf(request:PdfDocumentRequest):Promise<void>
  const bookletToc=!!request.coverPage&&request.expectedContentPages===undefined;
  const chapterEntries:{heading:string;page:number}[]=[];
  const tocPages:typeof page[]=[];
- if(bookletToc){const count=request.sections.filter(s=>s.kind==="chapter"&&/^\d{2,}\s/.test(s.heading)).length;if(count){for(let i=0;i<Math.ceil(count/18);i++){tocPages.push(page);newPage();}}}
+ // Reserve contents pages using actual wrapped title heights, not a fixed row count.
+ const tocGroups:number[][]=[];
+ const tocHeadings=bookletToc?request.sections.filter(s=>s.kind==="chapter"&&/^\d{2,}\s{2}/.test(s.heading)).map(s=>s.heading):[];
+ const tocRowHeight=(heading:string)=>Math.max(34,wrap(heading,11,bold,WIDTH-55).length*13+8);
+ let tocUsed=0;
+ for(const [i,heading] of tocHeadings.entries()){
+  const height=tocRowHeight(heading);
+  if(!tocGroups.length||tocUsed+height>612){tocGroups.push([]);tocUsed=0;}
+  tocGroups[tocGroups.length-1].push(i);tocUsed+=height;
+ }
+ for(const _group of tocGroups){tocPages.push(page);newPage();}
  if(request.responseFields){
   ensure(140);
   textBlock(request.title,22,{bold:true,leading:27,after:8});
@@ -227,7 +237,20 @@ export async function downloadStudyPdf(request:PdfDocumentRequest):Promise<void>
   textBlock("NOTA EDITORIAL",10,{bold:true,color:purple,after:7});
   textBlock(request.note,9.5,{color:muted,leading:14.5,after:5});
  }
- tocPages.forEach((p,i)=>{p.drawText(i===0?"Sumário":"Sumário - continuação",{x:LEFT,y:735,font:bold,size:25,color:navy});let ty=690;chapterEntries.slice(i*18,(i+1)*18).forEach(entry=>{const rows=wrap(entry.heading,11,bold,WIDTH-55).slice(0,2);rows.forEach((row,j)=>p.drawText(row,{x:LEFT,y:ty-j*13,font:bold,size:11,color:ink}));const number=String(entry.page);p.drawText(number,{x:RIGHT-bold.widthOfTextAtSize(number,11),y:ty,font:bold,size:11,color:purple});p.drawLine({start:{x:LEFT,y:ty-19},end:{x:RIGHT,y:ty-19},color:line,thickness:.5});ty-=34;});});
+ tocPages.forEach((p,i)=>{
+  p.drawText(i===0?"Sumário":"Sumário - continuação",{x:LEFT,y:735,font:bold,size:25,color:navy});
+  let ty=690;
+  for(const entryIndex of tocGroups[i]){
+   const entry=chapterEntries[entryIndex];
+   if(!entry)throw new Error("Sumário incompatível com os capítulos.");
+   const rows=wrap(entry.heading,11,bold,WIDTH-55);
+   rows.forEach((row,j)=>p.drawText(row,{x:LEFT,y:ty-j*13,font:bold,size:11,color:ink}));
+   const number=String(entry.page);
+   p.drawText(number,{x:RIGHT-bold.widthOfTextAtSize(number,11),y:ty,font:bold,size:11,color:purple});
+   p.drawLine({start:{x:LEFT,y:ty-(rows.length-1)*13-6},end:{x:RIGHT,y:ty-(rows.length-1)*13-6},color:line,thickness:.5});
+   ty-=tocRowHeight(entry.heading);
+  }
+ });
  const pages=doc.getPages();
  // Never quietly export a thin or padded document when the user asked for
  // a precise number of substantive theory pages. The cover is excluded.
