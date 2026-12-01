@@ -4776,5 +4776,773 @@ export const portugueseCompletionEditorial: Record<string, Record<string, DeepCh
         "Analise 'Li Camões enquanto o vento cantava'. Resposta: metonímia em li Camões e personificação em o vento cantava."
       ]
     }
+  },
+  "Coesão e coerência": {
+    "Coesão e coerência: diferenças": {
+      "theory": [
+        "A coesão corresponde aos mecanismos linguísticos que estabelecem ligações entre segmentos do texto, como pronomes, conectivos e retomadas lexicais.",
+        "A coerência diz respeito à construção de sentido global, considerando a compatibilidade das informações, a situação comunicativa e os conhecimentos mobilizados pelo leitor.",
+        "Um texto pode apresentar conectivos adequados formalmente e ainda conter contradições. A revisão deve avaliar tanto as ligações locais quanto a unidade temática e lógica.",
+        "A coesão atua na superfície linguística e ajuda a reconhecer vínculos de referência, sequência e conexão entre enunciados. A coerência é construída pela compatibilidade das informações, pelo propósito comunicativo e pelas relações que o leitor consegue estabelecer. Um texto pode ser coerente sem apresentar conectivos em todas as frases, como um diálogo curto em situação compartilhada. Inversamente, uma sequência de conectivos pode encobrir uma contradição ou um raciocínio sem fundamento. Avaliar as duas dimensões exige distinguir problemas de ligação formal de problemas de sentido."
+      ],
+      "worked": [
+        "Ana comprou um livro. Ela começou a leitura: coesão referencial.",
+        "Chovia intensamente; por isso, o passeio foi cancelado: relação causal coerente.",
+        "Compare 'O laboratório fechou às oito. Os técnicos voltaram para casa' e 'O laboratório fechou às oito; portanto, permaneceu aberto durante toda a noite'. Na primeira sequência, a continuidade temática permite inferir uma relação temporal plausível, embora não haja conjunção. Na segunda, portanto conecta os períodos formalmente, mas a conclusão contradiz a premissa na leitura habitual. Reescreva a segunda versão como 'O laboratório fechou às oito; por isso, o atendimento terminou naquele horário'. Explique qual informação foi modificada e por que a nova relação é compatível."
+      ],
+      "warnings": [
+        "Não confunda presença de conectivos com garantia de coerência."
+      ],
+      "check": [
+        "Analise 'Estava sem dinheiro; portanto, comprou tudo à vista', sem contexto adicional. Resposta: há ligação formal, mas a conclusão não é sustentada pela premissa."
+      ]
+    },
+    "Referência anafórica": {
+      "theory": [
+        "A anáfora retoma uma informação anteriormente apresentada no texto. Pode ser realizada por pronomes, expressões nominais ou outros mecanismos referenciais.",
+        "A retomada permite manter o referente acessível sem repetir integralmente sua denominação. O leitor precisa identificar um antecedente compatível com a expressão utilizada.",
+        "A concordância e a continuidade temática auxiliam na identificação, mas não eliminam todas as ambiguidades. Quando existem vários antecedentes possíveis, explicitar o referente melhora a clareza.",
+        "A retomada anafórica pode recuperar uma pessoa, objeto, grupo ou proposição inteira previamente apresentada. Pronomes, expressões nominais definidas e demonstrativos cumprem essa função. O antecedente deve ser identificado por concordância, compatibilidade semântica e continuidade temática; escolher sempre a palavra mais próxima pode levar a erro. Uma retomada pode adicionar caracterização ao referente, como o pesquisador em referência a uma pessoa mencionada pelo nome, desde que essa identidade esteja estabelecida. Em textos extensos, a repetição do nome pode ser necessária para restabelecer uma referência distante."
+      ],
+      "worked": [
+        "Lia comprou um caderno. Ela começou a escrever: ela retoma Lia.",
+        "O relatório chegou. Esse documento será analisado: retomada nominal.",
+        "Leia 'Marina apresentou o relatório a Clara. A pesquisadora explicou os dados e ela fez perguntas'. Não há informação suficiente para atribuir inequivocamente cada ação a Marina ou Clara. Se Marina explicou e Clara perguntou, escreva 'Marina explicou os dados, e Clara fez perguntas'. Compare 'O relatório apresentou resultados inéditos. Isso despertou interesse', em que isso recupera a proposição anterior, e não apenas o substantivo resultados. Marque as expressões anafóricas e seus antecedentes; se houver alternativas plausíveis, explicite a ambiguidade e proponha uma versão inequívoca."
+      ],
+      "warnings": [
+        "Evite pronomes com antecedentes concorrentes quando a interpretação precisa ser inequívoca."
+      ],
+      "check": [
+        "Identifique a retomada em 'Os livros chegaram. Eles serão catalogados'. Resposta: eles retoma os livros."
+      ]
+    },
+    "Referência catafórica": {
+      "theory": [
+        "A catáfora antecipa uma informação que será apresentada posteriormente. O leitor interpreta a expressão inicial plenamente após encontrar o segmento anunciado.",
+        "Pronomes demonstrativos e expressões como o seguinte podem introduzir informações posteriores. A pontuação frequentemente auxilia na delimitação do conteúdo antecipado.",
+        "O mecanismo pode organizar explicações, enumerações e argumentos. A informação anunciada deve aparecer de modo suficientemente claro para completar a referência.",
+        "A catáfora antecipa uma informação que será especificada posteriormente. Demonstrativos, expressões nominais e certas construções pronominais podem orientar o leitor para um esclarecimento seguinte. Diferentemente da anáfora, a referência não se resolve integralmente no segmento anterior; o leitor precisa avançar no texto. Dois-pontos podem anunciar o conteúdo antecipado, embora não sejam condição indispensável. O recurso é útil para introduzir explicações, criar expectativa ou organizar uma enumeração. Em instruções técnicas, a antecipação precisa ser resolvida sem demora excessiva para evitar que o leitor execute uma etapa sem saber seu objeto."
+      ],
+      "worked": [
+        "Só desejo isto: tranquilidade. Isto antecipa tranquilidade.",
+        "O problema era o seguinte: faltavam recursos. A expressão anuncia a explicação.",
+        "Compare 'O procedimento exige isto: conferir todas as unidades' com 'Conferimos todas as unidades. Isso evitou erros'. Isto antecipa uma instrução; isso retoma a ação já apresentada. Em 'Quando ela chegou, Marina apresentou os documentos', ela pode antecipar Marina, se o contexto estabelecer a identidade. Em 'São estas as etapas: medir, anotar e conferir', estas aponta para a enumeração seguinte. Reescreva o último exemplo usando referência anafórica, apresentando primeiro as etapas. Identifique a direção da referência em cada versão e avalie se a reorganização melhora a clareza."
+      ],
+      "warnings": [
+        "Não confunda antecipação catafórica com retomada de informação anterior."
+      ],
+      "check": [
+        "Identifique a catáfora em 'Lembre-se disto: revise antes de entregar'. Resposta: disto antecipa a recomendação seguinte."
+      ]
+    },
+    "Substituição lexical": {
+      "theory": [
+        "A substituição lexical retoma referentes por palavras ou expressões relacionadas semanticamente, contribuindo para a continuidade textual.",
+        "Sinônimos contextuais, hiperônimos e descrições podem realizar essa função. Um hiperônimo apresenta uma categoria mais abrangente, como animal em relação a cachorro.",
+        "A escolha da expressão deve preservar a identidade do referente e o sentido pertinente. Variações lexicais podem acrescentar avaliações ou alterar o nível de especificidade.",
+        "A coesão lexical utiliza relações de repetição, sinonímia contextual, hiperônimo e outras associações para manter um tema ou referente. Um hiperônimo apresenta categoria mais abrangente, como veículo em relação a ônibus. A substituição só funciona se o contexto permitir recuperar a entidade correta. Alterar uma denominação pode acrescentar avaliação ou mudar a extensão da referência. Em textos científicos, repetir um termo técnico é frequentemente mais preciso do que alterná-lo com palavras apenas aproximadamente equivalentes. A variedade lexical deve atender ao propósito comunicativo, não a uma proibição absoluta de repetir palavras."
+      ],
+      "worked": [
+        "O cachorro fugiu. O animal foi encontrado: retomada por hiperônimo.",
+        "A pesquisadora apresentou o estudo. A cientista explicou os resultados: retomada descritiva.",
+        "Leia 'O ônibus atrasou. O veículo chegou vinte minutos depois do horário previsto'. Veículo retoma ônibus por categoria mais abrangente. Compare 'O ônibus atrasou. O transporte público precisa de melhorias': transporte público remete a domínio mais amplo, não necessariamente àquele mesmo veículo. Em 'A técnica revisou a amostra. A especialista registrou a alteração', a substituição exige que o contexto permita identificar a mesma pessoa e sua qualificação. Reescreva um parágrafo sobre um relatório usando documento apenas quando a referência permanecer inequívoca. Explique quais substituições preservam o referente e quais introduzem generalização."
+      ],
+      "warnings": [
+        "Não substitua termos técnicos por palavras imprecisas apenas para evitar repetição."
+      ],
+      "check": [
+        "Retome 'bicicleta' por um hiperônimo. Resposta possível: veículo."
+      ]
+    },
+    "Elipse e repetição funcional": {
+      "theory": [
+        "A elipse consiste na omissão de um elemento recuperável pela estrutura ou pelo contexto. A omissão pode evitar redundância sem prejudicar a compreensão.",
+        "A repetição funcional mantém referentes ou conceitos em destaque, especialmente quando a precisão terminológica é importante. Nem toda repetição constitui defeito de estilo.",
+        "A revisão deve equilibrar economia e clareza. Quando a omissão cria dúvida sobre o sujeito, o objeto ou outra informação, a explicitação pode ser preferível.",
+        "A elipse permite omitir um constituinte recuperável pela estrutura ou pelo contexto, evitando redundância. Quando a omissão recupera termo já mencionado, a gramática escolar também pode empregar o nome zeugma. A repetição, por sua vez, pode manter um referente acessível, reforçar uma tese ou assegurar precisão terminológica. Não há oposição absoluta entre repetir e escrever bem: em certos textos, a omissão gera ambiguidade e a repetição é necessária. Em enumerações paralelas, uma estrutura elíptica deve preservar a interpretação de cada item e deixar claros os elementos compartilhados."
+      ],
+      "worked": [
+        "Ana estudou física; Pedro, química: elipse de estudou.",
+        "A água é essencial. A água também participa da regulação térmica: repetição temática.",
+        "Compare 'Ana revisou a teoria; Rui, os exercícios' e 'Ana revisou a teoria; Rui revisou os exercícios'. Na primeira, o segundo verbo está omitido e pode ser recuperado. Em 'O técnico conferiu a peça e o supervisor, o relatório', a estrutura paralela indica duas ações com objetos diferentes. Já 'Ana informou Clara de que deveria retornar' pode exigir explicitação de quem retornaria. Em uma instrução sobre dois equipamentos, repita o nome de cada equipamento se a omissão puder gerar troca de referência. Explique quando a elipse economiza palavras sem comprometer o sentido e quando a repetição é funcional."
+      ],
+      "warnings": [
+        "Não elimine palavras cuja recuperação pelo leitor seja incerta."
+      ],
+      "check": [
+        "Identifique o termo omitido em 'Lia comprou pão; Rui, leite'. Resposta: comprou."
+      ]
+    },
+    "Conectivos de causa e consequência": {
+      "theory": [
+        "Conectivos causais introduzem motivos ou condições explicativas de acontecimentos. Entre eles estão porque, visto que e uma vez que, conforme o contexto.",
+        "Conectivos consecutivos e conclusivos apresentam efeitos ou conclusões, mas essas relações não são necessariamente equivalentes: um efeito é um acontecimento decorrente de outro; uma conclusão resulta de uma inferência.",
+        "A escolha deve refletir a direção da relação lógica. Verifique qual informação funciona como causa, qual constitui efeito e se há evidência suficiente para estabelecer essa conexão.",
+        "Causa e consequência organizam relações de explicação entre eventos ou proposições. Porque pode apresentar motivo de um acontecimento, enquanto por isso e consequentemente podem introduzir um resultado ou uma conclusão discursiva. A ordem das informações pode ser invertida desde que a relação permaneça clara. É necessário distinguir relação causal afirmada pelo texto de causalidade comprovada no mundo: um conectivo não demonstra sozinho a validade da explicação. A sequência temporal também não comprova causa, pois dois fatos podem ocorrer sucessivamente sem relação causal. A revisão argumentativa precisa verificar a sustentação do vínculo."
+      ],
+      "worked": [
+        "O jogo foi cancelado porque choveu: causa introduzida por porque.",
+        "Choveu tanto que a rua alagou: consequência introduzida por que na construção correlativa.",
+        "Compare 'O teste foi interrompido porque faltou energia' e 'Faltou energia; por isso, o teste foi interrompido'. As duas versões apresentam a falta como causa e a interrupção como consequência, com ordem distinta. Em 'O sistema foi atualizado e apresentou falha no dia seguinte', existe sucessão temporal, mas não está estabelecido que a atualização causou a falha. Uma reformulação cautelosa seria 'A falha ocorreu após a atualização; a causa ainda precisa ser investigada'. Identifique premissa, resultado e evidência disponível. Explique por que adicionar portanto a uma sequência não transforma mera coincidência em demonstração causal."
+      ],
+      "warnings": [
+        "Não apresente simples sucessão temporal como prova de causalidade."
+      ],
+      "check": [
+        "Complete 'O equipamento falhou; ___, o teste foi interrompido'. Resposta possível: por isso."
+      ]
+    },
+    "Conectivos de contraste e concessão": {
+      "theory": [
+        "Conectivos adversativos estabelecem oposição ou quebra de expectativa entre segmentos coordenados. Mas, porém e contudo são exemplos frequentes.",
+        "Conectivos concessivos introduzem uma circunstância que poderia impedir determinado resultado, mas não o impede. Embora e ainda que são exemplos de conjunções concessivas.",
+        "A reformulação entre contraste e concessão pode exigir mudança na estrutura e no modo verbal. Preserve a relação de sentido e a informação enfatizada.",
+        "Conectivos adversativos e concessivos permitem relacionar informações que contrariam uma expectativa. Mas articula contraste entre segmentos coordenados; embora introduz circunstância subordinada que não impede a ocorrência principal. A reescrita de uma estrutura em outra pode manter o contraste central, mas exige ajustes de modo verbal, posição e pontuação. Nem toda oposição representa contradição lógica: duas propriedades podem coexistir em uma mesma situação. A análise deve identificar a expectativa construída e o acontecimento que a contraria, evitando presumir que o primeiro fato deveria necessariamente impedir o segundo."
+      ],
+      "worked": [
+        "Estudou muito, mas não passou: contraste.",
+        "Embora estivesse cansada, continuou estudando: concessão.",
+        "Compare 'A equipe tinha poucos recursos, mas concluiu o projeto' com 'Embora tivesse poucos recursos, a equipe concluiu o projeto'. Na primeira há coordenação adversativa; na segunda, subordinação concessiva com subjuntivo. A limitação de recursos cria expectativa de dificuldade, contrariada pela conclusão. Em 'A equipe não concluiu o projeto porque tinha poucos recursos', a relação passa a ser causal e o sentido muda. Reescreva uma concessiva iniciada por ainda que como construção adversativa. Identifique o que o texto afirma e a expectativa inferida, sem transformar o contraste em prova de impossibilidade."
+      ],
+      "warnings": [
+        "Não substitua embora por mas sem ajustar a estrutura sintática."
+      ],
+      "check": [
+        "Reescreva 'Estava frio, mas saímos' com embora. Resposta: Embora estivesse frio, saímos."
+      ]
+    },
+    "Progressão temática": {
+      "theory": [
+        "A progressão temática organiza a introdução de novas informações em relação ao assunto já estabelecido. Cada segmento deve contribuir para o desenvolvimento do texto.",
+        "Uma estratégia consiste em retomar parte da informação anterior e acrescentar um dado novo. Outra mantém um tema constante enquanto desenvolve aspectos diferentes.",
+        "Parágrafos podem organizar definição, explicação, evidência e conclusão. A ordem deve atender ao objetivo comunicativo e evitar mudanças bruscas de assunto.",
+        "A progressão temática articula informação já acessível ao leitor e informação nova. Um texto pode manter um tema constante, desenvolver sucessivamente elementos introduzidos ou dividir um tópico amplo em aspectos menores. A escolha depende da finalidade do parágrafo. Repetir o mesmo enunciado com sinônimos não produz necessariamente avanço informativo. Introduzir informações novas sem ligação com o tópico, por outro lado, pode gerar dispersão. O leitor precisa reconhecer o fio condutor e compreender como cada período contribui para a explicação ou argumento. A revisão pode mapear o tema central e a contribuição de cada frase."
+      ],
+      "worked": [
+        "A fotossíntese produz açúcares. Esses açúcares armazenam energia química: retomada seguida de informação nova.",
+        "Um parágrafo sobre transporte público pode desenvolver custo, acessibilidade e impacto ambiental sob um tema comum.",
+        "Leia 'A biblioteca ampliou o acervo. Os novos livros incluem materiais de ciências. Esses materiais serão utilizados em atividades de leitura orientada'. O segundo período desenvolve um elemento do primeiro, e o terceiro retoma um referente recém-introduzido para acrescentar finalidade. Compare 'A biblioteca ampliou o acervo. A quadra é azul. Os livros são importantes': a sequência perde foco por inserir informação sem vínculo explicado. Reorganize um parágrafo com tema principal, detalhamento e consequência. Em cada período, destaque a informação recuperada e a informação nova; explique se há avanço ou repetição improdutiva."
+      ],
+      "warnings": [
+        "Não confunda repetição da mesma ideia com desenvolvimento temático."
+      ],
+      "check": [
+        "Continue 'A leitura amplia o vocabulário' acrescentando informação relacionada. Resposta possível: Esse repertório facilita a compreensão de textos complexos."
+      ]
+    },
+    "Contradições e inferências": {
+      "theory": [
+        "Uma contradição ocorre quando informações incompatíveis são afirmadas sob as mesmas condições relevantes. Diferenças de tempo, perspectiva ou contexto podem explicar aparentes incompatibilidades.",
+        "Inferências são conclusões construídas pelo leitor a partir de informações textuais e conhecimentos pertinentes. Algumas são fortemente sustentadas; outras permanecem apenas possíveis.",
+        "A revisão exige distinguir o que foi afirmado, o que pode ser inferido e o que não possui sustentação suficiente. Essa distinção evita conclusões indevidas.",
+        "Uma contradição ocorre quando informações incompatíveis são atribuídas à mesma situação sob condições equivalentes. Diferenças de tempo, lugar, referente ou perspectiva podem eliminar incompatibilidades aparentes. Uma inferência, por sua vez, é uma conclusão obtida com base nas informações expressas e em conhecimentos pertinentes. Ela pode ser necessária, plausível ou insuficientemente sustentada. O leitor deve distinguir o que está declarado daquilo que apenas parece provável. Na revisão, verifique quantificadores, datas, negações e referências antes de classificar duas proposições como contraditórias. Evite resolver lacunas inventando acontecimentos não informados."
+      ],
+      "worked": [
+        "A loja estava fechada às oito e aberta às dez: não há contradição, pois os horários diferem.",
+        "O chão estava molhado: pode sugerir chuva, mas não comprova sua ocorrência.",
+        "Compare 'Todos os arquivos estavam disponíveis às nove' e 'Nenhum arquivo estava disponível às nove', referentes ao mesmo conjunto e sistema. As proposições são incompatíveis. Se a segunda indicar dez horas, a incompatibilidade desaparece, pois as condições mudaram. Em 'A sala ficou escura depois que a luz apagou', é plausível inferir relação entre os fatos, mas o texto pode não informar a causa do apagamento. Reescreva um par de frases aparentemente contraditórias explicitando seus diferentes referentes ou horários, quando essa informação estiver disponível. Classifique separadamente afirmações, inferências sustentadas e pontos indeterminados."
+      ],
+      "warnings": [
+        "Não transforme uma hipótese plausível em certeza textual."
+      ],
+      "check": [
+        "Analise 'Todos entregaram a prova, mas dois alunos não a entregaram', no mesmo grupo e ocasião. Resposta: há contradição."
+      ]
+    },
+    "Revisão de parágrafo": {
+      "theory": [
+        "A revisão de um parágrafo começa pela identificação de sua ideia central e da função de cada frase. Informações secundárias devem desenvolver ou sustentar o tema.",
+        "Examine retomadas referenciais, conectivos, progressão e compatibilidade lógica. Corrija ambiguidades e elimine informações redundantes que não cumpram função relevante.",
+        "Por fim, revise pontuação e concordância sem perder a unidade de sentido. Compare a versão inicial e a final para verificar se as alterações preservaram a intenção comunicativa.",
+        "A revisão de um parágrafo examina unidade temática, sequência lógica, referências, conectivos e contribuição de cada período. Primeiro identifique a ideia principal; depois verifique se exemplos, explicações e dados efetivamente a desenvolvem. A ligação formal entre frases precisa corresponder a uma relação semanticamente adequada. Retomadas ambíguas devem ser esclarecidas, e repetições sem função podem ser eliminadas. A revisão não exige começar sempre com a tese, pois a organização depende do gênero e da finalidade. O objetivo é preservar o conteúdo válido e melhorar a compreensão sem introduzir fatos inexistentes."
+      ],
+      "worked": [
+        "A biblioteca ampliou o acervo. Os novos livros atendem a diferentes disciplinas: continuidade temática.",
+        "O transporte atrasou; por isso, a reunião começou mais tarde: relação explicitada.",
+        "Revise 'A escola comprou livros. Eles são importantes. Portanto, a escola possui livros. Isso melhorou todas as notas'. Uma versão cautelosa é 'A escola adquiriu livros para ampliar o acervo. Os materiais poderão apoiar atividades de leitura e pesquisa'. A primeira versão repete informação e conclui melhora de notas sem evidência. A segunda explicita uma finalidade plausível como possibilidade, não resultado comprovado. Se a finalidade da compra não estiver estabelecida, use apenas 'A aquisição ampliou o acervo'. Identifique a ideia principal, elimine a redundância e justifique cada conectivo e inferência preservados."
+      ],
+      "warnings": [
+        "Não acrescente conectivos artificialmente quando a relação entre ideias não está estabelecida."
+      ],
+      "check": [
+        "Revise 'Ana entregou o trabalho. O trabalho estava completo. Ana recebeu a nota'. Resposta possível: Ana entregou o trabalho completo e recebeu a nota."
+      ]
+    }
+  },
+  "Gêneros textuais": {
+    "Gênero textual e situação comunicativa": {
+      "theory": [
+        "Gêneros textuais são formas relativamente estáveis de comunicação, constituídas socialmente em função de objetivos, interlocutores e contextos de circulação.",
+        "A identificação de um gênero considera sua finalidade, composição e estilo. Um mesmo gênero pode combinar sequências narrativas, descritivas, expositivas e argumentativas.",
+        "Os gêneros se transformam com as práticas sociais e tecnologias. Uma notícia impressa e uma notícia digital compartilham funções, mas podem apresentar recursos composicionais distintos.",
+        "Gêneros textuais são formas de ação comunicativa reconhecidas socialmente, associadas a propósitos, interlocutores, suportes e convenções relativamente estáveis. Uma receita orienta uma atividade, uma notícia informa acontecimentos e uma carta aberta busca interlocução pública. As características não constituem moldes imutáveis: gêneros podem incorporar recursos de outros gêneros e mudar com o suporte. É importante diferenciar gênero, que envolve a prática comunicativa, de tipo textual, que descreve formas de organização linguística. Para identificar um gênero, examine o contexto de circulação, a finalidade e a composição, em vez de usar apenas um elemento visual."
+      ],
+      "worked": [
+        "Uma receita orienta o preparo de um alimento por meio de ingredientes e instruções.",
+        "Uma carta de reclamação apresenta um problema e solicita providências a um destinatário.",
+        "Compare uma mensagem privada pedindo ajuda e uma carta aberta solicitando melhorias a uma escola. Ambas podem argumentar, mas a segunda apresenta destinatário institucional e circulação pública. Uma receita pode aparecer em livro, vídeo ou página digital, mantendo o propósito de orientar o preparo. Analise um comunicado fictício sobre mudança de horário: título, informação principal, destinatários e instruções permitem reconhecer sua função. Reescreva o mesmo conteúdo como conversa informal e explique quais mudanças de registro e estrutura são necessárias. Identifique o gênero com base na situação comunicativa, não somente no assunto."
+      ],
+      "warnings": [
+        "Não confunda gênero textual com tipologia textual."
+      ],
+      "check": [
+        "Identifique o gênero de um texto com ingredientes e modo de preparo. Resposta: receita culinária."
+      ]
+    },
+    "Notícia": {
+      "theory": [
+        "A notícia informa sobre acontecimentos considerados relevantes para determinado público. Sua produção envolve seleção, verificação e contextualização de informações.",
+        "O título sintetiza o acontecimento; o lide costuma apresentar informações essenciais, como o que aconteceu, quem participou, quando e onde. O desenvolvimento acrescenta circunstâncias e fontes.",
+        "A objetividade jornalística exige distinguir fatos verificáveis, declarações atribuídas e interpretações. A organização das informações pode variar conforme o veículo e o acontecimento.",
+        "A notícia informa um acontecimento considerado relevante para determinado público. Pode organizar informações essenciais no título e no lide, desenvolvendo detalhes, contexto e fontes nos parágrafos seguintes. A estrutura da pirâmide invertida é frequente, mas não obrigatória em todas as publicações. A redação deve distinguir acontecimentos verificados, declarações atribuídas e estimativas. A data, o local e os participantes ajudam a situar o fato, enquanto a indicação de fonte permite avaliar a informação. Um título não deve apresentar conclusão mais forte do que o conteúdo sustenta, e uma notícia não se confunde com texto publicitário ou opinião editorial."
+      ],
+      "worked": [
+        "Título fictício: Município inaugura biblioteca pública. O lide informa data, local e responsáveis.",
+        "A frase 'Segundo a prefeitura, serão oferecidas oficinas' atribui a informação à fonte.",
+        "Produza uma notícia fictícia: 'Escola inaugura sala de leitura'. Lide: 'A Escola Horizonte inaugurou, na segunda-feira, uma sala destinada a atividades de leitura, segundo a direção'. Desenvolva apenas os dados hipotéticos fornecidos e não invente número de livros, investimento ou efeitos de aprendizagem. Compare 'A melhor sala de leitura da cidade', título avaliativo sem evidência, com o título informativo. Se a direção afirmar que espera ampliar a participação, atribua essa previsão à direção, sem apresentá-la como resultado. Identifique título, lide, fonte e informações que exigiriam apuração adicional."
+      ],
+      "warnings": [
+        "Não confunda uma declaração citada com um fato independentemente confirmado."
+      ],
+      "check": [
+        "Qual a função do lide? Resposta: apresentar as informações essenciais do acontecimento."
+      ]
+    },
+    "Reportagem": {
+      "theory": [
+        "A reportagem desenvolve um tema ou acontecimento com maior contextualização, investigação e diversidade de fontes. Pode combinar dados, entrevistas, descrições e explicações.",
+        "Sua estrutura é flexível: títulos, subtítulos, fotografias, gráficos e relatos podem organizar diferentes dimensões do assunto. A abertura nem sempre segue o modelo tradicional do lide.",
+        "A qualidade da reportagem depende da verificação das evidências, da atribuição das informações e da distinção entre testemunhos e conclusões sustentadas.",
+        "A reportagem amplia a investigação de um tema ou acontecimento, articulando contexto, fontes, dados, experiências e explicações. Pode apresentar narrativas, entrevistas, gráficos e descrições, conforme o suporte. Sua extensão não é o único critério de distinção em relação à notícia: importa o tratamento aprofundado do assunto e a organização da apuração. Diversidade de fontes pode revelar perspectivas relevantes, mas não exige tratar afirmações sem evidência como equivalentes a dados verificados. É necessário distinguir testemunhos individuais de resultados representativos, registrar datas e atribuir informações. A reportagem pode levantar questões ainda abertas sem concluir além do material apurado."
+      ],
+      "worked": [
+        "Uma reportagem sobre evasão escolar pode combinar estatísticas, entrevistas com estudantes e análise de políticas públicas.",
+        "Uma matéria sobre enchentes pode investigar causas ambientais e consequências sociais, além de relatar o evento.",
+        "Planeje uma reportagem sobre acesso a bibliotecas escolares. Defina perguntas: quais escolas possuem acervo, como os horários são organizados e que obstáculos são relatados pelos estudantes? Consulte registros institucionais e entreviste participantes com perspectivas diferentes. Uma experiência individual pode ilustrar dificuldade, mas não permite estimar sua frequência em toda a rede. Estruture abertura, contexto, dados, depoimentos atribuídos e conclusão compatível com as evidências. Compare com uma notícia que apenas informa a inauguração de uma biblioteca. Explique por que aprofundamento exige novas fontes e relações contextualizadas, e não simplesmente acrescentar opiniões ou aumentar a quantidade de palavras."
+      ],
+      "warnings": [
+        "Não defina reportagem apenas pelo comprimento do texto."
+      ],
+      "check": [
+        "Diferencie notícia e reportagem. Resposta: a notícia prioriza informar o acontecimento; a reportagem tende a aprofundar seu contexto e desdobramentos."
+      ]
+    },
+    "Artigo de opinião": {
+      "theory": [
+        "O artigo de opinião apresenta uma posição autoral sobre questão relevante e procura sustentá-la por meio de argumentos. Geralmente possui autoria identificada.",
+        "A tese orienta a seleção de evidências, exemplos e justificativas. O desenvolvimento pode considerar posições contrárias e responder a elas sem distorcer seus fundamentos.",
+        "A conclusão retoma ou desenvolve a posição defendida. A força argumentativa depende da pertinência das razões apresentadas, não apenas da intensidade das afirmações.",
+        "O artigo de opinião apresenta um posicionamento de autoria identificável sobre uma questão discutível e procura sustentá-lo com razões, evidências e análise. A tese precisa delimitar o problema e indicar a posição defendida, não apenas anunciar o tema. Argumentos podem mobilizar exemplos, dados e relações causais, desde que sejam pertinentes e verificáveis quando apresentados como fatos. O gênero admite marcas avaliativas, mas exige distinguir opinião de informação. Considerar objeções relevantes fortalece a argumentação quando a resposta enfrenta a questão efetiva, sem distorcer a posição contrária. A organização depende do público e do veículo de circulação."
+      ],
+      "worked": [
+        "Tese: bibliotecas públicas devem ampliar seus horários. Argumento: horários mais extensos favorecem trabalhadores que estudam à noite.",
+        "Contra-argumento: a ampliação exige recursos; uma resposta pode propor implantação gradual.",
+        "Tema fictício: horário de bibliotecas públicas. Tese: 'A ampliação gradual dos horários pode favorecer leitores que trabalham durante o dia'. Desenvolva a razão: horários coincidentes com jornadas de trabalho restringem oportunidades de visita. Apresente uma objeção pertinente, como custo de pessoal, e proponha avaliar demanda e recursos antes de ampliar o atendimento. Não declare que todos os trabalhadores seriam beneficiados sem dados. Compare o texto com uma notícia sobre alteração já realizada: a notícia informa, enquanto o artigo defende uma proposta. Identifique tese, razão, justificativa e eventual objeção, verificando a ligação de cada elemento com o posicionamento."
+      ],
+      "warnings": [
+        "Não confunda opinião pessoal sem justificativa com argumentação desenvolvida."
+      ],
+      "check": [
+        "Identifique a tese em 'As escolas devem ampliar o acesso à leitura porque ele favorece a aprendizagem'. Resposta: as escolas devem ampliar o acesso à leitura."
+      ]
+    },
+    "Editorial": {
+      "theory": [
+        "O editorial expressa uma posição institucional de um veículo de comunicação sobre determinado assunto. Diferencia-se do artigo de opinião pela responsabilidade enunciativa institucional.",
+        "Sua composição frequentemente apresenta contextualização do problema, posicionamento, argumentos e conclusão. Pode defender medidas ou avaliar decisões de interesse coletivo.",
+        "A leitura crítica deve identificar a instituição responsável, as evidências mobilizadas e os valores que orientam o posicionamento. Ausência de assinatura individual não implica neutralidade.",
+        "O editorial expressa a posição institucional de um veículo ou organização sobre tema de interesse público. Diferencia-se de um artigo assinado principalmente pela instância que assume o posicionamento, embora ambos possam utilizar argumentação. A seleção de fatos e argumentos deve sustentar a posição com transparência, evitando apresentar avaliação institucional como informação neutra. Editoriais podem propor medidas, criticar decisões ou defender princípios, conforme a linha do veículo. A identificação do gênero depende da circulação, da atribuição de autoria e da função comunicativa, não apenas da presença de linguagem formal ou de opinião. Um texto institucional informativo não é necessariamente editorial."
+      ],
+      "worked": [
+        "Um jornal publica texto institucional defendendo melhorias no transporte público: exemplo de editorial.",
+        "Um texto assinado por colaborador defendendo a mesma proposta pode ser artigo de opinião.",
+        "Imagine um jornal estudantil que publica texto defendendo a ampliação do horário de leitura. O editorial apresenta a posição do conselho editorial, explica a dificuldade observada e sugere avaliar a demanda. Se uma estudante escrever sua própria defesa assinada, trata-se de artigo de opinião individual, mesmo com argumentos semelhantes. Compare com uma notícia do jornal que informa o horário atual sem defendê-lo. Reescreva um argumento individual em voz institucional, sem fingir representar uma organização real. Identifique a instância enunciadora, a tese, as evidências necessárias e a finalidade do texto, distinguindo opinião institucional de relato factual."
+      ],
+      "warnings": [
+        "Não trate editorial como notícia neutra nem suponha que todo texto sem assinatura seja editorial."
+      ],
+      "check": [
+        "Quem assume a posição de um editorial jornalístico? Resposta: o veículo ou sua direção editorial, institucionalmente."
+      ]
+    },
+    "Crônica": {
+      "theory": [
+        "A crônica é um gênero frequentemente associado a situações cotidianas, observações e reflexões sobre a experiência social. Pode combinar recursos literários e jornalísticos.",
+        "Sua linguagem pode ser coloquial, humorística, lírica ou crítica. Narradores, personagens e acontecimentos breves são recursos possíveis, mas não obrigatórios.",
+        "O cotidiano pode funcionar como ponto de partida para uma reflexão mais ampla. A interpretação considera o tom, o ponto de vista e os efeitos produzidos pela seleção de detalhes.",
+        "A crônica frequentemente parte de situações cotidianas para construir reflexão, humor, crítica ou observação sensível. Pode combinar narração, descrição e comentário, sem apresentar obrigatoriamente um acontecimento extraordinário. A perspectiva do narrador organiza a seleção de detalhes e o efeito final. Em contextos de circulação jornalística ou literária, a crônica pode apresentar recursos ficcionais e linguagem subjetiva. Não se deve confundir a primeira pessoa narrativa com a identidade biográfica do autor. A brevidade é característica frequente, mas não exclusiva; a identificação depende do modo de tratar a experiência e da construção expressiva."
+      ],
+      "worked": [
+        "Uma crônica sobre uma fila de ônibus pode refletir sobre a pressa urbana.",
+        "Uma cena doméstica pode servir de ponto de partida para discutir relações familiares.",
+        "Considere o início fictício: 'Na fila do ônibus, todos olhavam o relógio. Um menino observava as nuvens, como se a cidade pudesse esperar'. A cena comum permite refletir sobre a pressa urbana por contraste entre comportamentos. Uma notícia sobre atraso no transporte exigiria horários, fontes e informações verificadas; a crônica pode transformar a situação em observação literária. Desenvolva um final que retome o contraste, sem acrescentar uma moral explícita obrigatória. Identifique narrador, situação cotidiana, detalhe expressivo e tema sugerido. Explique como a perspectiva narrativa produz sentido além do simples relato de acontecimentos."
+      ],
+      "warnings": [
+        "Não suponha que toda crônica seja autobiográfica ou necessariamente humorística."
+      ],
+      "check": [
+        "Explique por que um relato breve de uma cena cotidiana com reflexão pode ser crônica. Resposta: articula observação do cotidiano e elaboração expressiva ou reflexiva."
+      ]
+    },
+    "Resenha": {
+      "theory": [
+        "A resenha apresenta e avalia uma obra, como livro, filme ou produção acadêmica. Combina contextualização, síntese e apreciação fundamentada.",
+        "A síntese seleciona informações relevantes sem substituir integralmente a obra. A avaliação explicita critérios, como consistência argumentativa, composição narrativa ou adequação ao público.",
+        "Uma resenha crítica distingue descrição e julgamento, sustentando avaliações com elementos da obra. Seu formato varia conforme a finalidade acadêmica, cultural ou jornalística.",
+        "A resenha apresenta uma obra, produto cultural ou produção intelectual e desenvolve avaliação fundamentada segundo critérios pertinentes. Pode contextualizar autoria e tema, resumir elementos essenciais e analisar estrutura, linguagem ou contribuição. O resumo não substitui a avaliação, e uma opinião genérica não basta sem evidências da obra. O nível de detalhamento depende do público e da finalidade; em resenhas de ficção, convém evitar revelar desfechos quando isso prejudicaria a experiência pretendida. Uma avaliação crítica pode reconhecer méritos e limitações simultaneamente. A argumentação deve distinguir características observadas, interpretação e preferência pessoal."
+      ],
+      "worked": [
+        "Uma resenha de romance apresenta sua premissa e avalia a construção das personagens.",
+        "Uma resenha acadêmica sintetiza a tese de um livro e discute a consistência de suas evidências.",
+        "Considere um romance fictício em que duas personagens investigam uma memória familiar. Uma resenha pode apresentar a premissa, analisar a alternância entre narradores e explicar como essa estrutura revela perspectivas distintas. Evite afirmar 'É uma obra perfeita' sem justificativa. Uma avaliação mais fundamentada seria 'A alternância de vozes enriquece os conflitos, embora certas mudanças de tempo exijam atenção do leitor', se essas características estiverem efetivamente presentes. Compare com uma sinopse que apenas apresenta o enredo. Escreva uma avaliação usando um critério explícito e uma evidência da obra analisada, sem inventar conteúdo."
+      ],
+      "warnings": [
+        "Não reduza a resenha a um resumo ou a uma nota sem justificativa."
+      ],
+      "check": [
+        "Qual elemento diferencia uma resenha crítica de um resumo simples? Resposta: a avaliação fundamentada da obra."
+      ]
+    },
+    "Entrevista": {
+      "theory": [
+        "A entrevista organiza uma interação comunicativa voltada à obtenção de informações, opiniões ou relatos de um entrevistado. Pode circular em texto, áudio ou vídeo.",
+        "Perguntas abertas favorecem respostas desenvolvidas; perguntas fechadas podem esclarecer informações específicas. A preparação inclui pesquisa e organização de temas pertinentes.",
+        "Na edição, é necessário preservar o sentido das declarações e identificar adequadamente os participantes. Uma resposta atribuída ao entrevistado não equivale automaticamente a uma informação verificada.",
+        "A entrevista organiza interação entre entrevistador e entrevistado para obter informações, opiniões ou relatos. Perguntas abertas favorecem desenvolvimento; perguntas fechadas podem esclarecer dados específicos. A ordem das questões deve considerar tema, contexto e respostas anteriores. Perguntas que pressupõem fatos não confirmados ou induzem determinada resposta podem comprometer a qualidade da informação. Na publicação, a edição pode melhorar legibilidade, mas não deve alterar o sentido das declarações. É importante distinguir fala atribuída, paráfrase e comentário do entrevistador, além de preservar o contexto necessário para interpretar respostas. Entrevistas podem circular em texto, áudio ou vídeo."
+      ],
+      "worked": [
+        "Pergunta aberta: Quais dificuldades você encontrou durante a pesquisa?",
+        "Pergunta fechada: O projeto começou em março?",
+        "Planeje uma entrevista fictícia com responsável por uma biblioteca. Comece com 'Como funciona o atendimento atualmente?'; depois pergunte 'Quais obstáculos dificultam a ampliação do horário?' e solicite dados específicos, quando disponíveis. Evite 'Por que a direção não se importa com os leitores?', que pressupõe uma intenção não demonstrada. Se o entrevistado disser que espera ampliar o horário, registre como expectativa atribuída, não como medida concluída. Organize perguntas e respostas distinguindo o que foi dito de sua própria análise. Explique como uma pergunta de acompanhamento pode esclarecer uma informação vaga sem direcionar a resposta."
+      ],
+      "warnings": [
+        "Não formule perguntas que pressupõem fatos não estabelecidos como se fossem verdadeiros."
+      ],
+      "check": [
+        "Transforme 'Você gostou do projeto?' em pergunta aberta. Resposta possível: Como você avalia o projeto e por quê?"
+      ]
+    },
+    "Carta aberta e manifesto": {
+      "theory": [
+        "A carta aberta dirige-se a um destinatário identificável, mas é publicada para alcançar uma audiência mais ampla. Pode apresentar reivindicações, críticas ou propostas.",
+        "O manifesto declara publicamente princípios, posições ou objetivos, frequentemente associados a uma causa coletiva. Pode convocar adesão ou mobilização.",
+        "Ambos podem utilizar argumentos e recursos persuasivos. A distinção considera a situação comunicativa, a forma de endereçamento e o propósito predominante.",
+        "A carta aberta dirige-se explicitamente a um destinatário, mas circula publicamente para mobilizar leitores ou tornar uma demanda conhecida. O manifesto apresenta princípios, posicionamentos ou reivindicações, frequentemente com intenção coletiva de mobilização. Os gêneros podem compartilhar argumentação e linguagem convocatória, mas suas formas de interlocução são diferentes. Uma carta aberta pode apresentar vocativo, exposição do problema, pedidos e assinatura; um manifesto pode enfatizar compromissos e adesão. A autoria e o público devem ser identificados com honestidade, sem atribuir representatividade não autorizada. Demandas concretas precisam ser sustentadas por razões e informações pertinentes."
+      ],
+      "worked": [
+        "Carta aberta à direção escolar solicitando melhorias na biblioteca.",
+        "Manifesto de um coletivo estudantil em defesa do acesso à cultura.",
+        "Imagine estudantes que desejam solicitar ampliação do acervo. A carta aberta pode dirigir-se à direção escolar, descrever a necessidade observada e pedir análise de uma lista de livros prioritários. Um manifesto pode defender o acesso à leitura como princípio e convidar a comunidade a apoiar ações coletivas. Compare com uma solicitação privada encaminhada apenas à direção: a circulação pública distingue a carta aberta. Escreva uma reivindicação específica, identifique quem a apresenta e evite falar em nome de toda a comunidade sem autorização. Justifique a demanda e indique o destinatário capaz de examiná-la."
+      ],
+      "warnings": [
+        "Não confunda publicação pública com ausência de destinatário específico."
+      ],
+      "check": [
+        "Um texto público dirigido ao prefeito e solicitando providências caracteriza qual gênero? Resposta provável: carta aberta."
+      ]
+    },
+    "Gêneros digitais e revisão": {
+      "theory": [
+        "Gêneros digitais desenvolvem-se em ambientes mediados por tecnologias, como fóruns, blogs, publicações em redes sociais e mensagens instantâneas.",
+        "A multimodalidade permite combinar escrita, imagem, áudio, vídeo e hiperlinks. A interação, a circulação e a possibilidade de atualização influenciam a composição dos textos.",
+        "Para identificar um gênero, examine finalidade, interlocutores, suporte e organização. O meio digital não elimina as diferenças entre notícia, opinião, publicidade e outras práticas comunicativas.",
+        "Ambientes digitais abrigam gêneros como postagem informativa, comentário, mensagem, tutorial, boletim e publicação multimodal. O suporte permite combinar texto, imagem, áudio, hiperlinks e interação, mas não determina sozinho o gênero. Uma postagem pode funcionar como anúncio, notícia ou relato pessoal conforme sua finalidade. A revisão deve considerar público, legibilidade em tela, acessibilidade e atribuição de fontes. Títulos curtos não dispensam precisão, e imagens podem complementar ou alterar a interpretação. Informações apresentadas em elementos visuais devem permanecer coerentes com a legenda. A circulação rápida torna especialmente importante distinguir conteúdo verificado de afirmações ainda não confirmadas."
+      ],
+      "worked": [
+        "Uma publicação de divulgação científica pode combinar explicação breve, infográfico e referência.",
+        "Um comentário em fórum responde a uma discussão e pode apresentar argumentos ou dúvidas.",
+        "Compare uma postagem fictícia que divulga novo horário de estudo e um comentário que expressa opinião sobre esse horário. A primeira informa serviço; o segundo avalia a medida. Em um tutorial, organize instruções em sequência, usando imagens apenas quando ajudam a identificar ações. Se uma publicação apresentar gráfico, indique o que os valores representam, sua origem e período. Reescreva um comunicado longo em formato digital breve, preservando data, condição e destinatários. Verifique se um leitor consegue compreender a mensagem mesmo sem acessar elementos decorativos. Identifique gênero, propósito e suporte antes de adaptar a estrutura."
+      ],
+      "warnings": [
+        "Não classifique todo texto publicado na internet como um único gênero."
+      ],
+      "check": [
+        "Diferencie uma notícia digital de um comentário de leitor. Resposta: a notícia informa acontecimentos; o comentário reage ou contribui para uma discussão."
+      ]
+    }
+  },
+  "Tipologia textual": {
+    "Tipos textuais e gêneros": {
+      "theory": [
+        "Tipos textuais são categorias de organização linguística definidas por propriedades predominantes, como narrar acontecimentos, descrever características, expor conhecimentos, argumentar ou orientar ações.",
+        "Gêneros são práticas comunicativas socialmente reconhecidas, como notícia, receita e artigo de opinião. Um gênero pode reunir várias sequências tipológicas, conforme sua finalidade.",
+        "Para identificar a sequência predominante, examine a função dos segmentos, os tempos verbais, os conectivos e a organização das informações. O suporte de publicação não determina sozinho a tipologia.",
+        "Os tipos textuais descrevem modos de organização linguística, como narração, descrição, exposição, argumentação e injunção. Os gêneros são práticas comunicativas socialmente reconhecidas, que podem incorporar várias dessas sequências. Uma notícia pode narrar acontecimentos e explicar contexto; uma receita pode combinar descrição de ingredientes e instruções; uma resenha pode resumir e argumentar. A classificação predominante depende do propósito e da organização central do texto. Não se deve exigir exclusividade de um tipo em todo o gênero, pois textos reais frequentemente são híbridos. A análise pode distinguir a função global do documento e a função de um trecho específico."
+      ],
+      "worked": [
+        "Uma receita é um gênero predominantemente injuntivo, embora possa conter descrições.",
+        "Uma reportagem pode combinar exposição de dados e narração de acontecimentos.",
+        "Compare uma receita que lista ingredientes e orienta seu preparo com uma reportagem que descreve o modo de preparar determinado alimento. A primeira tem predominância injuntiva; a segunda pode apresentar exposição e descrição, mesmo tratando do mesmo assunto. Em uma resenha, a apresentação do enredo pode ser narrativa, mas a avaliação constitui sequência argumentativa. Classifique separadamente gênero e sequência predominante de um comunicado que informa mudança de horário e orienta os leitores sobre acesso. Explique quais marcas linguísticas sustentam a escolha e por que o tema isolado não identifica tipo nem gênero."
+      ],
+      "warnings": [
+        "Não confunda gênero socialmente reconhecido com categoria de organização textual."
+      ],
+      "check": [
+        "Classifique a sequência 'Misture os ingredientes e leve ao forno'. Resposta: injuntiva."
+      ]
+    },
+    "Narração: enredo e acontecimentos": {
+      "theory": [
+        "A narração organiza acontecimentos envolvendo personagens ou agentes em determinado tempo e espaço. O enredo estabelece relações entre eventos, podendo incluir conflitos e transformações.",
+        "Uma narrativa pode apresentar situação inicial, complicação, desenvolvimento e desfecho, mas essa estrutura não é obrigatória. Narrativas experimentais podem alterar a ordem ou deixar conflitos sem resolução.",
+        "Os verbos de ação e marcadores temporais contribuem para a progressão narrativa. A interpretação deve distinguir a sucessão dos fatos da ordem em que o narrador decide apresentá-los.",
+        "A narração organiza acontecimentos relacionados a participantes, tempo e espaço, construindo transformações de uma situação. O enredo pode seguir ordem cronológica ou apresentar antecipações e retrospectivas. Conflitos e objetivos podem orientar a sequência, mas nem toda narrativa exige estrutura dramática complexa. Verbos de ação, marcadores temporais e relações causais ajudam a articular episódios. A voz narrativa seleciona informações e pode omitir aspectos conhecidos por determinadas personagens. É importante distinguir a ordem em que os fatos ocorrem da ordem em que são narrados. A interpretação deve reconstruir os vínculos sustentados pelo texto, sem inventar acontecimentos ausentes."
+      ],
+      "worked": [
+        "Lia perdeu o ônibus, procurou outra rota e chegou à escola: sequência de acontecimentos.",
+        "Uma narrativa pode começar pelo desfecho e recuperar posteriormente suas causas.",
+        "Leia a narrativa fictícia: 'Lia chegou atrasada. Naquela manhã, perdera o ônibus e precisara encontrar outra rota. Ao entrar na sala, explicou o ocorrido'. A abertura apresenta a consequência; a segunda frase recupera acontecimentos anteriores; a última retoma a sequência. Reorganize em ordem cronológica: perda do ônibus, busca de rota, chegada e explicação. Identifique personagem, situação inicial, dificuldade e mudança. Compare com 'O ônibus era azul e tinha bancos estreitos', sequência predominantemente descritiva que poderia integrar a narrativa. Explique como a seleção e a ordenação dos acontecimentos influenciam a compreensão do enredo."
+      ],
+      "warnings": [
+        "Não considere toda narrativa necessariamente fictícia."
+      ],
+      "check": [
+        "Identifique a complicação em 'Rui saiu cedo, mas perdeu a chave e precisou voltar'. Resposta: a perda da chave."
+      ]
+    },
+    "Narrador e foco narrativo": {
+      "theory": [
+        "O narrador é a instância textual que apresenta os acontecimentos. Não deve ser automaticamente identificado com o autor real, mesmo quando emprega a primeira pessoa.",
+        "O foco narrativo diz respeito à perspectiva pela qual as informações são apresentadas. Um narrador pode participar da história ou narrá-la externamente, com diferentes graus de acesso aos pensamentos das personagens.",
+        "A análise considera marcas de pessoa gramatical, limites do conhecimento e avaliações do narrador. A terceira pessoa, por si só, não garante onisciência.",
+        "O narrador é a instância que apresenta a história e não deve ser automaticamente identificado com o autor real. Pode participar dos acontecimentos, observar eventos externamente ou apresentar informações de diferentes personagens, conforme o foco narrativo. A primeira pessoa frequentemente indica narrador participante, mas não garante confiabilidade nem acesso aos pensamentos alheios. Na terceira pessoa, a perspectiva pode ser restrita a uma personagem ou mais abrangente. A escolha do foco controla quais informações estão disponíveis ao leitor e pode produzir suspense, dúvida ou contraste de interpretações. A classificação exige examinar evidências do trecho, não somente os pronomes."
+      ],
+      "worked": [
+        "Entrei na sala e senti medo: narrador participante em primeira pessoa.",
+        "Lia entrou na sala; ninguém sabia o que pensava: terceira pessoa sem acesso explícito à interioridade.",
+        "Compare 'Entrei na sala e imaginei que Clara estivesse preocupada' e 'Clara estava preocupada, embora Rui não percebesse'. O primeiro narrador relata sua experiência e apresenta o estado de Clara como hipótese; o segundo pode oferecer acesso mais amplo, dependendo da construção narrativa. Reescreva um acontecimento visto por duas personagens, mantendo o evento e alterando as informações acessíveis. Identifique a diferença entre observar um gesto e conhecer diretamente um pensamento. Se o texto apresenta apenas uma frase em terceira pessoa, não conclua automaticamente que o narrador é onisciente. Fundamente a classificação nos limites de conhecimento demonstrados."
+      ],
+      "warnings": [
+        "Não confunda narrador com autor biográfico."
+      ],
+      "check": [
+        "Identifique a pessoa narrativa em 'Observei a chuva pela janela'. Resposta: primeira pessoa."
+      ]
+    },
+    "Tempo e espaço narrativos": {
+      "theory": [
+        "O tempo narrativo envolve a duração, a ordem e a localização temporal dos acontecimentos. A apresentação pode ser cronológica ou incluir antecipações e retrospectivas.",
+        "O espaço corresponde aos ambientes físicos e sociais em que a ação ocorre. Sua descrição pode influenciar conflitos, comportamentos e atmosferas.",
+        "Marcadores temporais e espaciais ajudam a orientar o leitor. A análise distingue o tempo dos acontecimentos do tempo empregado para narrá-los, pois anos podem ser resumidos em poucas linhas.",
+        "O tempo narrativo envolve a ordem dos acontecimentos, sua duração representada e o ritmo com que são apresentados. Uma retrospectiva recupera eventos anteriores; uma antecipação anuncia possíveis acontecimentos posteriores. A narrativa pode condensar anos em uma frase ou desenvolver minutos em vários parágrafos. O espaço inclui ambientes físicos e dimensões sociais que influenciam ações e relações entre personagens. Nem toda descrição de lugar constitui simples cenário decorativo: determinados espaços podem reforçar conflitos, desigualdades ou estados emocionais. A análise distingue tempo da história, tempo do relato e marcas linguísticas que orientam a reconstrução cronológica."
+      ],
+      "worked": [
+        "Dez anos antes, ela havia deixado a cidade: retrospectiva.",
+        "Na estação deserta, o personagem aguardava o último trem: espaço que contribui para a atmosfera.",
+        "Leia 'Ao retornar à biblioteca, Ana lembrou-se de quando ali estudava dez anos antes. Agora as salas estavam diferentes'. O retorno constitui o momento de referência, enquanto a lembrança recupera um período passado. O espaço permanece reconhecível, mas mudou ao longo do tempo. Compare 'Dez anos se passaram' com uma descrição detalhada de poucos segundos: o ritmo narrativo é diferente. Reconstrua a sequência temporal e indique os elementos espaciais que conectam passado e presente. Reescreva uma cena em outro ambiente e avalie como isso pode modificar possibilidades de ação, sem confundir mudança de cenário com mudança obrigatória do enredo."
+      ],
+      "warnings": [
+        "Não suponha que toda narrativa siga ordem cronológica."
+      ],
+      "check": [
+        "Identifique o recurso em 'Ao abrir a carta, lembrou-se da infância'. Resposta: retrospectiva ou analepse."
+      ]
+    },
+    "Descrição objetiva e subjetiva": {
+      "theory": [
+        "A descrição apresenta características de pessoas, objetos, ambientes ou fenômenos. Pode organizar informações por posição espacial, relevância ou percepção sensorial.",
+        "A descrição objetiva privilegia propriedades observáveis e verificáveis. A subjetiva incorpora avaliações, impressões e escolhas expressivas associadas a uma perspectiva.",
+        "Essas modalidades podem coexistir no mesmo texto. Adjetivos, medidas, comparações e detalhes sensoriais ajudam a construir a imagem do referente.",
+        "A descrição apresenta características de pessoas, objetos, ambientes ou situações. Uma descrição predominantemente objetiva privilegia propriedades observáveis e critérios explícitos, como medidas e materiais. A subjetiva incorpora impressões, avaliações ou efeitos sensoriais associados a determinada perspectiva. A distinção não é absoluta: uma descrição técnica seleciona informações conforme seu propósito, e uma descrição literária pode incluir dados mensuráveis. Adjetivos, grupos nominais, verbos de estado e referências espaciais ajudam a organizar características. A revisão precisa reconhecer quais propriedades são verificáveis e quais dependem da interpretação ou experiência do observador."
+      ],
+      "worked": [
+        "A sala mede quatro metros de largura: descrição objetiva.",
+        "A sala parecia acolhedora e silenciosa: descrição com avaliação subjetiva.",
+        "Compare 'A sala possui quatro mesas e duas janelas' com 'A sala parecia acolhedora, banhada por uma luz tranquila'. A primeira apresenta características contáveis; a segunda expressa impressões por linguagem avaliativa. Em um relatório de inspeção, substitua 'A sala é péssima' por características observadas, se disponíveis, como iluminação insuficiente segundo critério definido. Em uma narrativa, a mesma avaliação pode caracterizar o olhar da personagem. Produza duas descrições do mesmo ambiente, uma voltada a inventário e outra a efeito literário. Identifique as escolhas lexicais e explique por que a objetividade depende também de evidências e critérios."
+      ],
+      "warnings": [
+        "Não suponha que toda descrição com adjetivos seja subjetiva."
+      ],
+      "check": [
+        "Classifique 'A caixa pesa dois quilogramas'. Resposta: descrição objetiva."
+      ]
+    },
+    "Exposição e explicação": {
+      "theory": [
+        "A exposição apresenta conhecimentos de maneira organizada, recorrendo a definições, classificações, exemplos e dados. A explicação desenvolve relações que ajudam a compreender como ou por que um fenômeno ocorre.",
+        "A organização pode partir de um conceito geral para casos específicos ou de exemplos para uma generalização. Conectivos e reformulações auxiliam a compreensão.",
+        "Em textos didáticos, a precisão conceitual deve ser acompanhada de exemplos pertinentes e distinções entre conceitos próximos. Explicar não equivale necessariamente a defender uma posição controversa.",
+        "A sequência expositiva organiza informações para tornar um conceito, processo ou tema compreensível. Pode empregar definições, classificações, exemplos, comparações e explicações causais. Uma exposição não precisa defender uma tese controversa, embora possa integrar um texto argumentativo. A qualidade depende da precisão conceitual, da progressão das informações e da adequação ao conhecimento do público. Exemplos devem esclarecer a regra, sem substituir a definição ou criar generalizações indevidas. Em materiais didáticos, é útil distinguir conceito, mecanismo e aplicação. A exposição de fenômenos científicos deve indicar condições relevantes e evitar afirmações absolutas que não sejam sustentadas."
+      ],
+      "worked": [
+        "Evaporação é a passagem gradual do líquido para o estado gasoso: definição.",
+        "O aumento da temperatura pode acelerar a evaporação porque favorece a energia cinética das moléculas: explicação.",
+        "Explique o conceito de evaporação em uma sequência didática: apresente a passagem de líquido para vapor pela superfície e diferencie-a da ebulição, que ocorre em condições específicas com formação de vapor no interior do líquido. Depois utilize o exemplo de roupas secando para relacionar o conceito à observação cotidiana. Não afirme que toda evaporação exige atingir a temperatura de ebulição. Compare com uma instrução que manda estender roupas e com um argumento a favor de determinada prática de secagem. Identifique definição, explicação e exemplo; avalie se cada etapa contribui para esclarecer o fenômeno."
+      ],
+      "warnings": [
+        "Não apresente uma simples repetição da definição como explicação causal."
+      ],
+      "check": [
+        "Identifique a função de 'Mamíferos alimentam seus filhotes com leite'. Resposta: exposição de característica biológica."
+      ]
+    },
+    "Argumentação e tese": {
+      "theory": [
+        "A argumentação busca sustentar uma posição por meio de razões, evidências e relações inferenciais. A tese é a proposição central que o texto pretende defender.",
+        "Argumentos podem mobilizar dados, exemplos, princípios ou relações causais. Sua qualidade depende da pertinência das premissas e da conexão lógica com a conclusão.",
+        "Uma argumentação consistente considera possíveis objeções e evita generalizações indevidas. A tese deve ser distinguida do tema, que designa o assunto mais amplo.",
+        "A sequência argumentativa procura sustentar uma posição diante de questão discutível. A tese apresenta a proposição defendida; argumentos fornecem razões e evidências que estabelecem vínculo com ela. Um texto pode conter informações expositivas que servem de fundamento, mas a simples presença de dados não constitui defesa articulada. É necessário explicar como cada evidência contribui para a conclusão. Contra-argumentos podem revelar limites ou condições da proposta, permitindo uma resposta mais precisa. A argumentação deve evitar generalizações excessivas, falsa causalidade e conclusões que ultrapassem as premissas. A finalidade é convencer por sustentação adequada, não apenas por linguagem enfática."
+      ],
+      "worked": [
+        "Tema: mobilidade urbana. Tese: a cidade deve ampliar o transporte coletivo.",
+        "Argumento: maior capacidade de transporte por veículo pode reduzir a ocupação viária, dependendo das condições de operação.",
+        "Tema fictício: acesso a materiais de estudo. Tese: 'A escola deve avaliar a ampliação do empréstimo de livros'. Razão: estudantes sem acesso próprio podem enfrentar barreiras de consulta. Uma justificativa precisa explicar como o empréstimo reduz a necessidade de compra, sem prometer aumento automático de desempenho. Considere a objeção de que o acervo é limitado e proponha avaliar demanda e disponibilidade. Compare com 'A escola possui uma biblioteca', enunciado informativo que não defende medida. Identifique tese, argumento e justificativa, verificando se a conclusão é proporcional ao conteúdo apresentado e se a objeção recebe resposta pertinente."
+      ],
+      "warnings": [
+        "Não confunda afirmação enfática com evidência."
+      ],
+      "check": [
+        "Identifique a tese em 'A escola deve ampliar a biblioteca para favorecer o acesso à leitura'. Resposta: a escola deve ampliar a biblioteca."
+      ]
+    },
+    "Injunção e orientação": {
+      "theory": [
+        "A sequência injuntiva orienta comportamentos ou ações, apresentando instruções, recomendações, ordens ou procedimentos. É frequente em manuais, receitas e regulamentos.",
+        "Verbos no imperativo, infinitivos e expressões de obrigação são recursos comuns. A ordem das etapas deve respeitar dependências práticas e condições de execução.",
+        "Instruções claras identificam materiais, ações, condições e resultados esperados quando pertinentes. Recomendações e obrigações devem ser distinguidas para evitar interpretações equivocadas.",
+        "A sequência injuntiva orienta ações, indicando procedimentos, recomendações, ordens ou condições. Pode utilizar imperativos, infinitivos, construções impessoais e marcadores de ordem. O gênero e a situação determinam o grau de obrigatoriedade: uma recomendação não equivale a uma exigência legal ou técnica. Instruções precisam especificar o objeto da ação, as condições e a sequência relevante. Ambiguidades de referência ou unidades podem comprometer a execução. Em procedimentos com riscos, devem ser utilizadas orientações oficiais apropriadas, e não improvisadas. A clareza não exige sempre frases curtas, mas cada etapa precisa ser compreensível e verificável."
+      ],
+      "worked": [
+        "Desligue o aparelho antes da limpeza: instrução.",
+        "Preencher todos os campos obrigatórios: orientação expressa no infinitivo.",
+        "Elabore uma instrução simples para organizar arquivos de estudo: 'Crie uma pasta por matéria. Nomeie os arquivos com assunto e data. Confira se todos os documentos foram guardados na pasta correspondente'. Cada verbo orienta uma ação e a ordem possui finalidade prática. Compare com 'As pastas ajudam a localizar materiais', sequência expositiva que explica utilidade sem instruir diretamente. Em 'Coloque-o na pasta', a referência de o precisa estar estabelecida. Reescreva a instrução explicitando o objeto quando houver dois arquivos possíveis. Identifique ações, ordem, condições e resultado esperado, sem apresentar recomendação como obrigação universal."
+      ],
+      "warnings": [
+        "Não omita condições necessárias para executar uma etapa corretamente."
+      ],
+      "check": [
+        "Classifique 'Leia o enunciado e marque uma alternativa'. Resposta: sequência injuntiva."
+      ]
+    },
+    "Diálogo e sequências híbridas": {
+      "theory": [
+        "O diálogo organiza a alternância de falas entre interlocutores. Pode ser representado por discurso direto, com marcas gráficas, ou incorporado por outras formas de relato.",
+        "Textos reais frequentemente combinam sequências tipológicas. Uma narrativa pode interromper a ação para descrever um ambiente ou inserir uma discussão argumentativa entre personagens.",
+        "A classificação deve considerar a finalidade predominante do texto e a função local de cada segmento. A presença de diálogo não elimina automaticamente a predominância narrativa.",
+        "O diálogo organiza alternância entre vozes e pode reproduzir interações diretas, perguntas, respostas ou conflitos. Na narrativa, pode caracterizar personagens e fazer avançar acontecimentos; em entrevista, pode constituir estrutura central; em texto didático, pode apresentar dúvidas e explicações. Sequências híbridas combinam diferentes modos de organização, como uma narrativa interrompida por descrição ou argumentação. A classificação deve considerar tanto o trecho específico quanto a função predominante do conjunto. Marcas de pontuação, verbos de elocução e identificação dos interlocutores ajudam a distinguir vozes. Nem toda troca de frases possui a mesma finalidade comunicativa."
+      ],
+      "worked": [
+        "— Você chegou cedo? — Sim, o trânsito estava livre: sequência dialogal.",
+        "Um manual pode explicar o funcionamento de um aparelho antes de apresentar instruções: exposição e injunção.",
+        "Leia: '— Por que o arquivo não abriu? — O formato é incompatível com este programa — explicou a técnica. Em seguida, ela abriu uma versão diferente'. As falas formam sequência dialogal; a explicação possui caráter expositivo; o último período narra ação. Identifique quem formula a pergunta e quem responde. Reescreva a informação em discurso indireto, preservando a atribuição: a técnica explicou que o formato era incompatível. Compare com uma entrevista que utiliza perguntas e respostas para investigar um tema. Explique por que o diálogo pode integrar gêneros diferentes e por que a presença de fala não transforma todo o texto em entrevista."
+      ],
+      "warnings": [
+        "Não force uma classificação única para todos os segmentos de um texto híbrido."
+      ],
+      "check": [
+        "Uma história descreve uma praça antes de narrar um encontro. Resposta: combina descrição e narração."
+      ]
+    },
+    "Revisão de tipologia textual": {
+      "theory": [
+        "A revisão integrada identifica a finalidade predominante e as propriedades linguísticas de cada sequência. Observe se o texto apresenta acontecimentos, características, explicações, argumentos ou instruções.",
+        "Em seguida, relacione as sequências ao gênero e à situação comunicativa. Um artigo de opinião pode usar narração como exemplo sem deixar de ser predominantemente argumentativo.",
+        "Justifique a classificação com marcas concretas, como verbos de ação, atributos, definições, teses e comandos. Reconheça combinações tipológicas quando elas forem relevantes à interpretação.",
+        "Para classificar uma sequência textual, examine sua função principal e as marcas linguísticas pertinentes. A narração organiza acontecimentos; a descrição apresenta propriedades; a exposição esclarece informações; a argumentação sustenta posição; a injunção orienta ações. O diálogo pode articular vozes e combinar outros modos de organização. Um texto real pode apresentar várias sequências, por isso a pergunta deve delimitar se deseja o tipo predominante ou a classificação de um segmento. Não se deve confundir assunto, gênero e tipologia. A interpretação precisa justificar a classificação por elementos efetivamente observáveis, considerando finalidade e estrutura."
+      ],
+      "worked": [
+        "A água ferve em condições determinadas de pressão: exposição.",
+        "Economize água e feche a torneira durante a escovação: injunção.",
+        "Analise quatro enunciados: 'A biblioteca abriu às oito'; 'A biblioteca possui três salas'; 'O empréstimo permite consultar livros fora do espaço'; 'Devolva o livro na data indicada'. O primeiro pode integrar narração de acontecimento, o segundo descrição, o terceiro exposição e o quarto injunção. Acrescente 'A biblioteca deveria ampliar o horário porque parte dos leitores trabalha durante o dia': há sequência argumentativa. Organize as frases em um comunicado fictício e identifique a finalidade predominante do conjunto. Explique por que a classificação de cada segmento pode diferir da classificação global e por que a presença de verbo não determina sozinha a tipologia."
+      ],
+      "warnings": [
+        "Não classifique um texto exclusivamente por um verbo isolado."
+      ],
+      "check": [
+        "Classifique 'A praça era ampla. Ao anoitecer, os músicos chegaram'. Resposta: descrição seguida de narração."
+      ]
+    }
+  },
+  "Variação linguística": {
+    "Língua e diversidade": {
+      "theory": [
+        "A língua é um sistema de comunicação compartilhado por comunidades, mas não constitui um conjunto homogêneo de formas. Seus usos variam conforme fatores sociais, históricos e situacionais.",
+        "As variedades linguísticas possuem regularidades próprias de pronúncia, vocabulário e gramática. A diversidade não significa ausência de organização.",
+        "A análise sociolinguística investiga essas regularidades e as condições de uso, distinguindo descrição científica de prescrições destinadas a determinados contextos formais.",
+        "As línguas naturais apresentam diversidade interna e mudam conforme comunidades, situações e períodos históricos. A variação pode envolver vocabulário, pronúncia, construções gramaticais e formas de interação. Diferentes variedades possuem regularidades próprias e permitem comunicação entre seus falantes. A existência de convenções de escrita formal não elimina a legitimidade dos usos cotidianos. O estudo da variação deve distinguir descrição linguística, adequação a uma situação e julgamento social sobre grupos. As diferenças não permitem inferir inteligência, escolaridade ou competência individual apenas pela maneira de falar. Uma pessoa pode mobilizar vários registros ao longo do dia."
+      ],
+      "worked": [
+        "Mandioca e aipim podem designar o mesmo alimento em diferentes comunidades.",
+        "Nós vamos e a gente vai apresentam estruturas de concordância distintas.",
+        "Compare as denominações mandioca, aipim e macaxeira, empregadas em diferentes comunidades para referentes relacionados, considerando que usos locais podem distinguir variedades do alimento. Em uma conversa familiar, uma forma regional pode ser perfeitamente adequada; em um material destinado a leitores de várias regiões, mencionar denominações alternativas pode favorecer compreensão. Compare uma apresentação acadêmica com uma conversa entre amigos sobre o mesmo tema. Identifique mudanças de registro sem classificar uma comunidade como linguisticamente inferior. Explique por que diversidade de formas e convenções de escrita podem coexistir."
+      ],
+      "warnings": [
+        "Não confunda diversidade linguística com ausência de regras."
+      ],
+      "check": [
+        "Por que diferentes comunidades empregam palavras distintas para o mesmo referente? Resposta: porque os usos linguísticos se desenvolvem em contextos sociais e históricos diversos."
+      ]
+    },
+    "Variação regional": {
+      "theory": [
+        "A variação regional, também denominada diatópica, envolve diferenças associadas à distribuição geográfica dos falantes.",
+        "Pode manifestar-se no léxico, na pronúncia e em construções gramaticais. As fronteiras linguísticas não coincidem necessariamente com limites administrativos.",
+        "Migrações, contatos entre comunidades e circulação de conteúdos influenciam a distribuição das variantes. Uma expressão regional não identifica de maneira inequívoca a origem de um indivíduo.",
+        "A variação regional está relacionada à distribuição geográfica de usos linguísticos, embora fronteiras não sejam rígidas. Migração, contato entre comunidades, mídia e trajetórias individuais favorecem circulação de palavras e pronúncias. Uma mesma região abriga diversidade de registros e grupos, de modo que não se deve presumir que todos os habitantes empreguem a mesma variedade. A variação pode ocorrer em escolhas lexicais, ritmo, realização de sons e expressões idiomáticas. O reconhecimento de diferenças regionais deve evitar caricaturas e estereótipos. Em comunicação ampla, a contextualização de regionalismos pode facilitar o entendimento sem exigir sua eliminação."
+      ],
+      "worked": [
+        "Mexerica e bergamota são denominações regionais de frutos cítricos.",
+        "A realização do r em final de sílaba apresenta diferenças entre variedades brasileiras.",
+        "Compare o uso de mexerica, tangerina e bergamota em contextos regionais, considerando que as denominações e variedades de frutos podem ser distinguidas localmente. Uma receita destinada a várias comunidades pode explicar qual ingrediente pretende indicar, em vez de declarar uma única palavra universalmente correta. Em um relato ficcional, expressões regionais podem caracterizar o ambiente ou a voz de uma personagem. Identifique quais evidências seriam necessárias para atribuir um uso a determinada região, evitando generalização baseada em um único falante. Explique como a diversidade lexical contribui para o repertório linguístico."
+      ],
+      "warnings": [
+        "Não atribua uma variante exclusivamente a todos os habitantes de um estado."
+      ],
+      "check": [
+        "Classifique a alternância regional entre aipim e macaxeira. Resposta: variação diatópica de natureza lexical."
+      ]
+    },
+    "Variação social": {
+      "theory": [
+        "A variação social ou diastrática relaciona usos linguísticos a redes de convivência, gerações, grupos profissionais e outras dimensões da organização social.",
+        "As diferenças podem envolver vocabulário especializado, pronúncia e estruturas gramaticais. Um falante participa de múltiplos grupos e pode mobilizar repertórios diferentes.",
+        "A descrição dessas variedades não estabelece uma hierarquia de capacidade intelectual. O prestígio atribuído a determinadas formas depende de processos sociais e históricos.",
+        "A variação social pode relacionar-se a redes de convivência, práticas profissionais, gerações, escolarização e outras condições de participação social. Essas associações são tendências contextuais, não classificações fixas de indivíduos. Vocabulários técnicos permitem precisão entre especialistas, mas podem exigir explicação para leitores não familiarizados. Formas de interação também mudam conforme vínculos e expectativas do grupo. A linguagem não deve servir de fundamento isolado para atribuir identidade ou capacidade a uma pessoa. O estudo sociolinguístico utiliza observação contextual e evita confundir diferença de repertório com deficiência linguística. Um mesmo falante pode participar de múltiplas comunidades."
+      ],
+      "worked": [
+        "Profissionais de informática empregam termos como depuração em contextos técnicos.",
+        "Grupos de estudantes podem compartilhar expressões próprias de sua convivência.",
+        "Compare uma conversa entre programadores que emprega 'depurar o código' com uma orientação a iniciantes que explica 'identificar e corrigir problemas no programa'. A primeira utiliza vocabulário especializado, a segunda adapta a explicação ao público. Uma pessoa que desconhece o termo técnico pode dominar outros repertórios igualmente complexos. Analise uma conversa entre colegas e uma comunicação institucional da mesma pessoa, identificando mudanças situacionais e sociais sem atribuir estereótipos. Reescreva uma mensagem especializada para leitores iniciantes e explique quais termos precisam de definição. A adequação depende da finalidade e do conhecimento compartilhado."
+      ],
+      "warnings": [
+        "Não deduza escolaridade ou competência individual a partir de uma expressão isolada."
+      ],
+      "check": [
+        "Classifique o vocabulário especializado compartilhado por uma profissão. Resposta: manifestação de variação social."
+      ]
+    },
+    "Variação histórica": {
+      "theory": [
+        "A variação histórica ou diacrônica corresponde às transformações linguísticas observadas ao longo do tempo. Pode atingir sons, grafias, significados e estruturas gramaticais.",
+        "Mudanças surgem e se difundem por processos de interação social. Formas antigas podem coexistir com formas novas durante períodos prolongados.",
+        "A análise histórica deve distinguir mudanças efetivas na língua de reformas ortográficas, que alteram convenções de escrita sem necessariamente modificar a fala.",
+        "A língua muda ao longo do tempo por transformações sonoras, gramaticais, lexicais e discursivas. Formas antigas podem desaparecer, adquirir novos sentidos ou permanecer em gêneros específicos. A mudança linguística não constitui simples deterioração: resulta de usos e transmissões entre gerações e comunidades. É preciso distinguir mudanças na língua de reformas ortográficas, que alteram convenções de escrita sem necessariamente modificar a pronúncia. Textos históricos devem ser interpretados considerando o contexto de produção e as acepções disponíveis naquele período. Modernizar a grafia para fins didáticos é diferente de reproduzir fielmente uma fonte."
+      ],
+      "worked": [
+        "Vossa mercê passou por transformações históricas que contribuíram para a formação de você.",
+        "Pharmacia e farmácia ilustram mudanças nas convenções ortográficas.",
+        "Compare o desenvolvimento histórico de vossa mercê até formas como você, observando que mudanças de uso e pronúncia participam do processo. Já a passagem de idéia para ideia decorre de convenção ortográfica atual e não exige alteração correspondente na pronúncia. Em uma edição de documento antigo, preserve a forma original quando a finalidade for análise documental; em adaptação didática, informe a modernização realizada. Identifique palavras antigas cujo significado precise de contextualização antes da leitura. Explique por que julgar um texto de outra época exclusivamente pelas convenções atuais pode produzir interpretação inadequada."
+      ],
+      "warnings": [
+        "Não interprete toda mudança ortográfica como mudança de pronúncia."
+      ],
+      "check": [
+        "Qual dimensão da variação explica a transformação histórica de vossa mercê em você? Resposta: diacrônica."
+      ]
+    },
+    "Variação situacional e registro": {
+      "theory": [
+        "A variação situacional ou diafásica decorre da adaptação do repertório linguístico à finalidade, aos interlocutores e às circunstâncias comunicativas.",
+        "O registro pode variar em formalidade, grau de especialização e planejamento. Uma mesma pessoa pode utilizar formas diferentes em uma conversa familiar e em um relatório profissional.",
+        "A adequação não depende exclusivamente da formalidade: instruções técnicas exigem precisão, enquanto uma conversa informal pode favorecer espontaneidade e proximidade.",
+        "O registro resulta de escolhas linguísticas relacionadas à finalidade, aos interlocutores, ao canal e às expectativas da situação. Conversas familiares, documentos administrativos e apresentações acadêmicas podem exigir graus diferentes de formalidade e explicitação. Não há correspondência absoluta entre formalidade e escrita, nem entre informalidade e fala. Uma mensagem escrita entre amigos pode ser informal, enquanto uma comunicação oral institucional pode ser altamente planejada. Adequar o registro implica selecionar vocabulário, tratamento e estrutura apropriados, preservando conteúdo e respeito. A formalidade excessiva também pode dificultar a compreensão quando o público necessita de linguagem direta."
+      ],
+      "worked": [
+        "Oi, tudo bem? pode ser adequado em uma conversa entre amigos.",
+        "Solicito informações sobre o prazo de entrega pode ser adequado em uma comunicação administrativa.",
+        "Compare 'Oi, pode me mandar o arquivo?' e 'Solicito o envio do arquivo até o horário combinado'. As duas mensagens podem realizar pedido, mas diferem em registro e explicitação. Em uma comunicação profissional cordial, 'Por favor, envie o arquivo até as 15h' pode ser mais claro do que fórmula cerimoniosa. Reescreva um pedido de ajuda informal para um atendimento institucional, indicando o objeto e o prazo somente se fornecidos. Identifique interlocutores, finalidade e canal. Explique por que adaptar o registro não significa apagar a identidade linguística do falante nem utilizar linguagem rebuscada obrigatoriamente."
+      ],
+      "warnings": [
+        "Não suponha que o registro mais formal seja sempre o mais adequado."
+      ],
+      "check": [
+        "Adapte 'Me manda o arquivo' a um e-mail profissional. Resposta possível: Por favor, envie-me o arquivo."
+      ]
+    },
+    "Oralidade e escrita": {
+      "theory": [
+        "Oralidade e escrita são modalidades de realização linguística com recursos e condições de produção distintos. Ambas podem apresentar diferentes graus de planejamento e formalidade.",
+        "Na fala, entonação, gestos e interação imediata podem contribuir para o sentido. Na escrita, pontuação, organização gráfica e explicitação de referências desempenham funções importantes.",
+        "As modalidades formam um contínuo de práticas: uma palestra pode ser cuidadosamente planejada, enquanto uma mensagem escrita pode ser espontânea.",
+        "Oralidade e escrita são modalidades de comunicação com recursos e condições de produção diferentes. A fala pode utilizar entonação, gestos, pausas e interação imediata, enquanto a escrita recorre a organização gráfica, pontuação e contextualização explícita. Entretanto, há fala planejada e escrita espontânea, como palestras e mensagens instantâneas. A transcrição de fala pode registrar hesitações, repetições e marcas de interação relevantes à análise. Editar uma transcrição para publicação exige preservar o sentido e informar o tratamento quando necessário. A presença de marcas de oralidade em texto literário pode ser escolha estilística, não erro involuntário."
+      ],
+      "worked": [
+        "Uma palestra acadêmica é oral e pode apresentar registro formal.",
+        "Uma mensagem instantânea entre amigos é escrita e pode apresentar registro informal.",
+        "Compare uma explicação oral acompanhada de gesto, 'Coloque isso aqui', com uma instrução escrita que especifica objeto e posição: 'Coloque o formulário na pasta azul'. A escrita precisa recuperar referências que o gesto esclarecia. Em uma entrevista transcrita, hesitações podem ser mantidas se forem relevantes à análise; em publicação editada, pequenas repetições podem ser retiradas sem mudar o conteúdo. Compare uma palestra formal e uma conversa escrita informal para demonstrar que modalidade e registro são dimensões distintas. Reescreva uma instrução oral dependente do ambiente tornando-a compreensível para leitor ausente."
+      ],
+      "warnings": [
+        "Não associe automaticamente oralidade a informalidade e escrita a formalidade."
+      ],
+      "check": [
+        "Uma conferência científica preparada previamente é exemplo de quê? Resposta: oralidade planejada, geralmente formal."
+      ]
+    },
+    "Norma-padrão e norma culta": {
+      "theory": [
+        "A norma-padrão é um modelo de referência codificado em gramáticas, dicionários e convenções de escrita, utilizado especialmente em contextos institucionais e escolares.",
+        "A norma culta corresponde a usos efetivos de falantes escolarizados em determinadas situações, podendo apresentar diferenças em relação às prescrições tradicionais.",
+        "Distinguir os conceitos permite ensinar convenções formais sem ignorar a realidade linguística. A adequação textual considera o gênero e as exigências comunicativas.",
+        "A norma-padrão é uma referência codificada para usos formais, sobretudo na escrita, ensinada por gramáticas e práticas escolares. Norma culta, em estudos sociolinguísticos, pode designar usos efetivos de falantes com determinados perfis de escolarização, não necessariamente idênticos ao modelo codificado. A terminologia varia conforme a abordagem. Reconhecer essa diferença permite explicar por que construções comuns na fala brasileira podem divergir de prescrições tradicionais. O ensino de convenções formais amplia possibilidades de participação comunicativa, mas não implica que outras variedades sejam desprovidas de gramática. A avaliação deve explicitar qual convenção está sendo solicitada."
+      ],
+      "worked": [
+        "A tradição normativa recomenda Avisaram-me no início da oração.",
+        "Me avisaram ocorre amplamente no português brasileiro, inclusive entre falantes escolarizados.",
+        "Compare 'Me avisaram sobre a reunião', construção corrente no português brasileiro, com 'Avisaram-me sobre a reunião', opção tradicional de colocação pronominal em início de oração. Uma atividade de norma-padrão pode solicitar a segunda sem negar a existência e regularidade da primeira. Em um relatório, também seria possível escrever 'A equipe me avisou sobre a reunião', solução clara e compatível com registro formal. Identifique a diferença entre descrever os usos e prescrever uma convenção. Reescreva um exemplo conforme o padrão solicitado e explique por que a adequação não permite julgar a capacidade linguística de seus falantes."
+      ],
+      "warnings": [
+        "Não trate norma-padrão e norma culta como conceitos necessariamente idênticos."
+      ],
+      "check": [
+        "Qual conceito designa o modelo codificado de referência? Resposta: norma-padrão."
+      ]
+    },
+    "Preconceito linguístico": {
+      "theory": [
+        "Preconceito linguístico consiste na desvalorização de pessoas ou grupos com base em seus modos de falar. Frequentemente se associa a desigualdades sociais e regionais.",
+        "A sociolinguística reconhece que variedades possuem padrões estruturais. O ensino da norma-padrão amplia possibilidades comunicativas, mas não exige desqualificar repertórios de origem.",
+        "É possível orientar uma adequação textual de maneira respeitosa, explicando as convenções exigidas pelo contexto sem atribuir inferioridade ao falante.",
+        "Preconceito linguístico ocorre quando diferenças de uso são empregadas para desqualificar pessoas ou comunidades, frequentemente em associação com hierarquias sociais. É distinto de explicar convenções de determinado gênero ou corrigir uma redação segundo critérios previamente definidos. A análise linguística reconhece que variedades possuem padrões próprios, ainda que algumas tenham maior prestígio institucional. O ensino pode promover acesso à escrita formal sem ridicularizar falares, sotaques ou expressões locais. A avaliação deve incidir sobre o objetivo comunicativo e os critérios pertinentes, não sobre suposta inteligência ou valor pessoal do falante. Contextualizar diferenças favorece participação e aprendizagem."
+      ],
+      "worked": [
+        "Orientar a revisão de um relatório segundo convenções formais é ensino de adequação.",
+        "Ridicularizar alguém por seu sotaque é manifestação de preconceito linguístico.",
+        "Compare duas devolutivas a um estudante: 'Nesta redação formal, revise a concordância do verbo com o sujeito' e 'Quem fala assim não sabe português'. A primeira identifica um critério e oferece oportunidade de adequação; a segunda desqualifica a pessoa com base no uso linguístico. Elabore uma explicação respeitosa sobre uma construção regional que difere do padrão solicitado, apresentando a variante formal como recurso adicional. Em uma narrativa, considere se as marcas de fala contribuem para caracterizar a personagem. Explique por que ensinar convenções não exige eliminar diversidade nem associar sotaque a capacidade intelectual."
+      ],
+      "warnings": [
+        "Não confunda correção contextual de um texto com julgamento do valor de uma pessoa."
+      ],
+      "check": [
+        "Como orientar uma variante em uma redação formal sem preconceito? Resposta: explicar a convenção exigida pelo gênero, respeitando o repertório do estudante."
+      ]
+    },
+    "Gírias e linguagens de grupos": {
+      "theory": [
+        "Gírias são expressões associadas a práticas informais e redes de convivência, podendo marcar pertencimento, identidade e proximidade entre interlocutores.",
+        "Linguagens de grupos também incluem jargões profissionais e vocabulários especializados. Diferentemente de muitas gírias, termos técnicos podem ser necessários em situações formais.",
+        "A circulação de expressões pode ampliar seu alcance e modificar seu significado. A adequação depende do público, da finalidade e da possibilidade de compreensão.",
+        "Gírias e expressões de grupo podem marcar proximidade, identidade, humor, pertencimento ou distanciamento. Seus sentidos podem mudar rapidamente e variar entre comunidades, gerações e situações. Nem toda linguagem de grupo é gíria: terminologias profissionais também apresentam vocabulário especializado, mas cumprem funções diferentes. A escolha de uma expressão depende do conhecimento compartilhado entre interlocutores e da finalidade. Em comunicação pública, termos pouco conhecidos podem exigir contextualização. Evite atribuir automaticamente idade, origem ou grupo social a uma pessoa pelo uso de uma palavra, pois expressões circulam amplamente e podem adquirir novos significados."
+      ],
+      "worked": [
+        "Dar um rolê é uma expressão informal associada a passeio ou saída.",
+        "Hemograma é um termo técnico empregado na área da saúde.",
+        "Compare 'Vamos dar um rolê depois da aula' e 'Vamos passear depois da aula'. A primeira utiliza expressão informal que pode sinalizar proximidade; a segunda apresenta vocabulário mais amplamente compreensível. Em um documento institucional, a reformulação pode ser adequada ao público, sem que o uso informal seja inadequado em conversa entre colegas. Em 'O programa precisa de uma correção no código', a terminologia técnica cumpre função de precisão, não necessariamente de gíria. Identifique a finalidade e o público de cada enunciado. Explique quando manter uma expressão de grupo e quando apresentar uma paráfrase favorece compreensão."
+      ],
+      "warnings": [
+        "Não classifique todo vocabulário especializado como gíria."
+      ],
+      "check": [
+        "Diferencie gíria e jargão técnico. Resposta: a primeira costuma marcar usos informais e pertencimento; o segundo atende a necessidades comunicativas especializadas."
+      ]
+    },
+    "Revisão de adequação": {
+      "theory": [
+        "A revisão de adequação começa pela identificação do gênero, do público, da finalidade e do suporte. Esses elementos orientam escolhas de vocabulário, estrutura e registro.",
+        "Examine se expressões regionais, técnicas ou informais contribuem para o objetivo ou dificultam a compreensão. Preserve marcas de identidade quando forem pertinentes ao gênero.",
+        "Em textos escolares formais, revise as convenções solicitadas sem confundir diferenças de variedade com incapacidade linguística. Justifique cada alteração por sua função comunicativa.",
+        "A revisão de adequação considera gênero, destinatário, finalidade, modalidade e convenções pertinentes. Primeiro determine o que o texto precisa comunicar; depois examine registro, vocabulário, referências e estrutura. Diferencie problemas que impedem compreensão de escolhas legítimas associadas à variedade do falante. Em citações e entrevistas, preservar marcas de oralidade pode ser essencial; em instruções institucionais, explicitar termos e condições costuma ser prioritário. A reescrita deve manter o sentido, sem inventar fatos nem eliminar marcas expressivas relevantes ao gênero. Quando houver uma norma específica de avaliação, indique qual convenção orienta a alteração."
+      ],
+      "worked": [
+        "Uma entrevista pode preservar marcas de oralidade relevantes à voz do entrevistado.",
+        "Um relatório técnico deve privilegiar terminologia precisa e referências inequívocas.",
+        "Adapte a mensagem fictícia 'Oi, manda aí o trabalho quando der' para solicitação institucional: 'Por favor, envie o trabalho quando estiver disponível'. Se houver prazo definido, inclua-o; se não houver, não invente uma data. Em uma entrevista, a fala original pode ser preservada quando o objetivo for analisar interação espontânea. Compare uma versão técnica de instrução e uma versão voltada a iniciantes, explicando termos especializados na segunda. Identifique o propósito, o interlocutor e o que foi alterado na forma sem modificar o conteúdo. Justifique a adequação por critérios comunicativos, não por juízo sobre o falante."
+      ],
+      "warnings": [
+        "Não elimine automaticamente marcas de variedade de todos os gêneros."
+      ],
+      "check": [
+        "Adapte 'A gente terminou o teste e deu tudo certo' a um relatório. Resposta possível: A equipe concluiu o teste, que apresentou resultados satisfatórios."
+      ]
+    }
   }
 };
