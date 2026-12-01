@@ -2752,37 +2752,11 @@ export const historyEditorial: Record<string, Record<string, DeepChapter>> = {
     }
   },
   "História moderna": {
-    "Renascimento": {
-      "theory": [
-        "O Renascimento reuniu movimentos intelectuais e artísticos desenvolvidos em diferentes regiões europeias entre os séculos XIV e XVI, relacionados ao humanismo, releitura de tradições clássicas, patronagem e mudanças culturais."
-      ],
-      "worked": [
-        "A perspectiva geométrica em determinadas pinturas italianas exemplifica investigação de técnicas de representação espacial. A imprensa ampliou a circulação de textos em contextos específicos."
-      ],
-      "warnings": [
-        "Não descreva a Idade Média como período sem produção intelectual ou artística."
-      ],
-      "check": [
-        "O Renascimento envolveu continuidades e transformações, não ruptura absoluta com a cultura medieval."
-      ]
-    },
-    "Reforma protestante": {
-      "theory": [
-        "A Reforma Protestante reuniu movimentos de transformação religiosa no século XVI que questionaram aspectos da autoridade e das práticas da Igreja latina. Divergências teológicas, circulação de textos, apoio político e conflitos sociais influenciaram sua expansão."
-      ],
-      "worked": [
-        "As proposições de Martinho Lutero em 1517 tornaram-se marco convencional; outras reformas, como as associadas a João Calvino e ao contexto inglês, seguiram trajetórias distintas."
-      ],
-      "warnings": [
-        "Não reduza a Reforma exclusivamente à questão das indulgências nem trate todas as correntes protestantes como iguais."
-      ],
-      "check": [
-        "A imprensa e disputas políticas contribuíram para a circulação e institucionalização de ideias reformistas."
-      ]
-    },
     "Expansão marítima": {
       "theory": [
-        "A expansão marítima europeia dos séculos XV e XVI articulou navegação, interesses comerciais, formação de poderes imperiais, conhecimentos técnicos e relações com sociedades africanas, asiáticas e americanas."
+        "A expansão marítima europeia dos séculos XV e XVI articulou navegação, interesses comerciais, formação de poderes imperiais, conhecimentos técnicos e relações com sociedades africanas, asiáticas e americanas.",
+        "As navegações ibéricas foram favorecidas por investimentos monárquicos e mercantis, experiências náuticas acumuladas e interesses na circulação de produtos africanos e asiáticos. Portugal estabeleceu contatos e entrepostos ao longo de rotas atlânticas e do oceano Índico; a expedição de Vasco da Gama chegou à Índia em 1498. Castela apoiou viagens pelo Atlântico ocidental, iniciando novos processos de conquista e colonização. Instrumentos de navegação e conhecimentos cartográficos contribuíram para os deslocamentos, mas dependiam da experiência prática dos navegadores e de intercâmbios de saberes.",
+        "O Tratado de Tordesilhas de 1494 expressou pretensões territoriais de Portugal e Castela, sem reconhecer os direitos dos povos que habitavam as regiões disputadas. A expansão estabeleceu relações comerciais, diplomáticas e coercivas com diferentes sociedades. Em uma atividade, compare a instalação de uma feitoria comercial com a conquista de um território destinado à produção colonial. A primeira busca controlar pontos de intercâmbio; a segunda pode exigir apropriação de terras e organização prolongada do trabalho. Essas estratégias coexistiram e mudaram conforme as circunstâncias. Evite explicar as navegações exclusivamente por descobertas técnicas: interesses econômicos, poder político e violência colonial também foram decisivos."
       ],
       "worked": [
         "A chegada portuguesa à Índia por via marítima em 1498 conectou novas rotas europeias a redes comerciais do Índico que já existiam havia séculos."
@@ -2796,7 +2770,9 @@ export const historyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Iluminismo": {
       "theory": [
-        "Iluminismo reúne movimentos intelectuais dos séculos XVII e XVIII que debateram razão, investigação, liberdade, autoridade e reforma das instituições. Seus autores divergiam quanto a religião, governo, economia e extensão dos direitos."
+        "Iluminismo reúne movimentos intelectuais dos séculos XVII e XVIII que debateram razão, investigação, liberdade, autoridade e reforma das instituições. Seus autores divergiam quanto a religião, governo, economia e extensão dos direitos.",
+        "Os debates iluministas circularam por livros, periódicos, correspondências, academias, salões e redes de sociabilidade. A crítica a autoridades estabelecidas relacionou-se ao desenvolvimento de métodos de investigação, à discussão da tolerância religiosa e à busca de princípios para organizar governo e economia. Locke discutiu direitos e limites do governo; Voltaire defendeu a tolerância em diferentes intervenções; Diderot e colaboradores organizaram a Enciclopédia como empreendimento de sistematização e circulação de conhecimentos. Esses autores não constituíam uma doutrina política única.",
+        "O despotismo esclarecido demonstra que certas reformas administrativas e educacionais puderam ser adotadas por monarcas sem instaurar soberania popular. A crítica dos privilégios também coexistiu com restrições de participação política e posições contraditórias sobre escravidão e colonialismo. Em uma questão, compare a defesa da separação e equilíbrio entre poderes com a teoria da soberania popular: a primeira trata da organização institucional da autoridade; a segunda, de sua legitimidade. As revoluções atlânticas reelaboraram ideias iluministas em situações de conflito próprias. Evite atribuir a um único filósofo a origem de todas as instituições contemporâneas. Analise como argumentos foram apropriados, disputados e transformados por grupos sociais concretos."
       ],
       "worked": [
         "Montesquieu discutiu relações entre poderes e limites à autoridade; Rousseau analisou soberania e vontade geral. Essas propostas influenciaram debates políticos posteriores de maneiras diferentes."
@@ -2810,7 +2786,9 @@ export const historyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Renascimento cultural": {
       "theory": [
-        "O Renascimento reuniu movimentos intelectuais e artísticos desenvolvidos em diferentes regiões europeias entre os séculos XIV e XVI, relacionados ao humanismo, releitura de tradições clássicas, patronagem e mudanças culturais."
+        "O Renascimento reuniu movimentos intelectuais e artísticos desenvolvidos em diferentes regiões europeias entre os séculos XIV e XVI, relacionados ao humanismo, releitura de tradições clássicas, patronagem e mudanças culturais.",
+        "O humanismo renascentista valorizou o estudo de textos antigos, línguas clássicas, retórica e questões relativas à experiência humana. Cidades italianas desenvolveram centros de produção artística ligados à riqueza mercantil, às cortes e às instituições religiosas. A patronagem permitia financiar obras e estudos, mas também vinculava artistas e intelectuais a interesses de seus protetores. A investigação da perspectiva geométrica, da anatomia e das proporções modificou técnicas de representação visual. Essas transformações não constituíram uma rejeição uniforme da religião cristã.",
+        "Em diferentes regiões europeias, o Renascimento adquiriu características próprias, relacionadas à circulação de livros, artistas e ideias. Em uma atividade, compare uma pintura que utiliza perspectiva linear com uma obra produzida segundo outra convenção visual. A diferença indica escolhas de representação e conhecimentos técnicos, não superioridade cultural absoluta. A recuperação de textos gregos e latinos dependeu de tradições anteriores de conservação e tradução, incluindo contribuições bizantinas e islâmicas. Evite afirmar que a Idade Média desconhecia investigação intelectual ou que o Renascimento iniciou toda a ciência moderna. O movimento deve ser estudado por suas continuidades, inovações e relações com mudanças econômicas e políticas."
       ],
       "worked": [
         "A perspectiva geométrica em determinadas pinturas italianas exemplifica investigação de técnicas de representação espacial. A imprensa ampliou a circulação de textos em contextos específicos."
@@ -2824,7 +2802,9 @@ export const historyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Reforma Protestante": {
       "theory": [
-        "A Reforma Protestante reuniu movimentos de transformação religiosa no século XVI que questionaram aspectos da autoridade e das práticas da Igreja latina. Divergências teológicas, circulação de textos, apoio político e conflitos sociais influenciaram sua expansão."
+        "A Reforma Protestante reuniu movimentos de transformação religiosa no século XVI que questionaram aspectos da autoridade e das práticas da Igreja latina. Divergências teológicas, circulação de textos, apoio político e conflitos sociais influenciaram sua expansão.",
+        "No início do século XVI, debates sobre salvação, autoridade e práticas eclesiásticas ganharam intensidade em diferentes territórios europeus. As críticas de Martinho Lutero à comercialização de indulgências, divulgadas em 1517, integraram uma controvérsia mais ampla sobre doutrina e autoridade religiosa. A circulação de textos impressos favoreceu a disseminação dos debates, enquanto autoridades políticas locais assumiram posições relacionadas a interesses religiosos e institucionais. As tradições luterana e reformada, associada também a João Calvino, desenvolveram concepções próprias; a Reforma inglesa seguiu uma trajetória vinculada à monarquia.",
+        "Os conflitos confessionais envolveram comunidades, governantes e instituições, com consequências distintas para a vida política. A Paz de Augsburgo de 1555 estabeleceu um arranjo limitado de coexistência religiosa no Sacro Império, reconhecendo determinadas escolhas confessionais de governantes. Em uma atividade, compare uma crítica teológica à autoridade eclesiástica com uma decisão política de reorganizar instituições religiosas em um território. Embora relacionadas, as duas ações não possuem necessariamente os mesmos objetivos. A Reforma não estabeleceu liberdade religiosa universal nem criou uma única igreja protestante. A análise deve considerar diversidade doutrinária, interesses políticos e transformação das relações entre religião e sociedade."
       ],
       "worked": [
         "As proposições de Martinho Lutero em 1517 tornaram-se marco convencional; outras reformas, como as associadas a João Calvino e ao contexto inglês, seguiram trajetórias distintas."
@@ -2838,7 +2818,9 @@ export const historyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Contrarreforma": {
       "theory": [
-        "A Reforma Católica e a chamada Contrarreforma envolveram renovação interna, reafirmação doutrinária e respostas à expansão protestante. Concílio de Trento, novas ordens e instituições disciplinares participaram do processo."
+        "A Reforma Católica e a chamada Contrarreforma envolveram renovação interna, reafirmação doutrinária e respostas à expansão protestante. Concílio de Trento, novas ordens e instituições disciplinares participaram do processo.",
+        "A Reforma Católica incluiu iniciativas de renovação religiosa anteriores e posteriores à expansão das tradições protestantes. O Concílio de Trento, realizado em diferentes sessões entre 1545 e 1563, reafirmou posições doutrinárias e estabeleceu medidas de reforma disciplinar do clero. A formação de sacerdotes em seminários procurou modificar práticas e fortalecer a instrução religiosa. A Companhia de Jesus, reconhecida em 1540, desempenhou funções educacionais, missionárias e intelectuais em diversos territórios. Instituições de censura e investigação religiosa também foram utilizadas para controlar a circulação de ideias.",
+        "As respostas católicas não se limitaram à repressão de adversários: envolveram renovação espiritual, produção artística, ensino e reorganização institucional. Em uma atividade, compare uma norma conciliar sobre formação clerical com a atuação de uma escola jesuíta em território colonial. A primeira estabelece diretrizes institucionais; a segunda mostra uma aplicação educacional condicionada pelo contexto local. A atividade missionária relacionou-se ainda a projetos imperiais e a conflitos com populações submetidas à colonização. O termo Contrarreforma destaca a reação ao protestantismo, enquanto Reforma Católica permite considerar iniciativas internas mais amplas. Nenhuma dessas expressões implica homogeneidade de todas as práticas católicas do período."
       ],
       "worked": [
         "O Concílio de Trento, reunido entre 1545 e 1563, reafirmou doutrinas e promoveu reformas eclesiásticas. A Companhia de Jesus desenvolveu atividades educacionais e missionárias."
@@ -2852,7 +2834,9 @@ export const historyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Absolutismo": {
       "theory": [
-        "Absolutismo é conceito usado para analisar formas de centralização monárquica na Europa moderna, com ampliação de competências régias e administração fiscal e militar. Autoridade real coexistia com privilégios, instituições locais e limites práticos."
+        "Absolutismo é conceito usado para analisar formas de centralização monárquica na Europa moderna, com ampliação de competências régias e administração fiscal e militar. Autoridade real coexistia com privilégios, instituições locais e limites práticos.",
+        "A consolidação de monarquias europeias modernas esteve relacionada ao fortalecimento de administrações fiscais, tribunais, diplomacia e estruturas militares. A autoridade régia foi legitimada por diferentes argumentos, incluindo teorias sobre soberania e direito divino. Na França, Luís XIV tornou-se referência histórica de centralização, associada à organização da corte e ao exercício de amplas competências monárquicas. A construção do palácio de Versalhes e a vida cortesã também integraram relações de prestígio e negociação com setores da nobreza.",
+        "A noção de poder absoluto não significa ausência de limites materiais, jurídicos ou sociais. Monarcas dependiam de arrecadação, agentes administrativos, crédito, cooperação de elites e instituições territoriais. Em uma atividade, compare uma ordem régia sobre tributação com a capacidade efetiva de recolher recursos em diferentes províncias. A primeira revela uma pretensão de autoridade; a segunda depende da organização administrativa e de relações políticas. A trajetória inglesa, marcada por conflitos entre Coroa e Parlamento, mostra que a centralização assumiu resultados distintos. Não confunda absolutismo com totalitarismo contemporâneo, pois os contextos institucionais e os instrumentos de controle são diferentes. O conceito deve ser utilizado para analisar relações históricas entre soberania, administração e sociedade."
       ],
       "worked": [
         "Luís XIV da França representa uma referência histórica da centralização monárquica, sustentada por redes de nobres, burocracias e recursos fiscais."
@@ -2866,7 +2850,9 @@ export const historyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Mercantilismo": {
       "theory": [
-        "Mercantilismo designa retrospectivamente políticas e ideias econômicas da Europa moderna associadas à regulação comercial, proteção de atividades produtivas, arrecadação e competição entre Estados. As práticas variaram segundo contexto."
+        "Mercantilismo designa retrospectivamente políticas e ideias econômicas da Europa moderna associadas à regulação comercial, proteção de atividades produtivas, arrecadação e competição entre Estados. As práticas variaram segundo contexto.",
+        "O mercantilismo reúne políticas adotadas por monarquias e governos europeus em contextos de competição comercial e fiscal. A proteção de manufaturas por tarifas, o estabelecimento de monopólios, a regulamentação da navegação e a valorização da disponibilidade de metais preciosos constituíram estratégias utilizadas em diferentes combinações. Na França, iniciativas associadas a Colbert buscaram estimular atividades manufatureiras e ampliar receitas estatais. Na Inglaterra, atos de navegação procuraram favorecer determinados circuitos comerciais e marítimos. Não existiu uma política mercantilista única aplicada de maneira idêntica por todos os governos.",
+        "A organização do comércio colonial favoreceu relações de exclusividade e transferência de recursos, frequentemente apoiadas em trabalho escravizado e coerção. Em uma atividade, diferencie uma tarifa sobre mercadorias importadas de um monopólio comercial concedido a uma companhia. A primeira altera condições de concorrência e arrecadação; o segundo restringe o direito de participar de determinado mercado. Ambos podem integrar políticas de fortalecimento estatal, embora tenham efeitos distintos. Uma balança comercial favorável não demonstra automaticamente bem-estar generalizado da população. A análise do mercantilismo exige considerar instituições, interesses de comerciantes, produção, tributação e relações imperiais, sem confundi-lo com toda atividade comercial da Idade Moderna."
       ],
       "worked": [
         "Monarquias podiam conceder monopólios a companhias e estabelecer restrições comerciais coloniais para direcionar recursos e fortalecer interesses imperiais."
@@ -2880,7 +2866,9 @@ export const historyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Revolução Industrial": {
       "theory": [
-        "Industrialização envolve transformação de técnicas produtivas, fontes de energia, organização do trabalho, transportes e mercados. Começou de forma marcante na Grã-Bretanha e expandiu-se por trajetórias nacionais e regionais diferentes."
+        "Industrialização envolve transformação de técnicas produtivas, fontes de energia, organização do trabalho, transportes e mercados. Começou de forma marcante na Grã-Bretanha e expandiu-se por trajetórias nacionais e regionais diferentes.",
+        "A industrialização britânica articulou mudanças agrárias, disponibilidade de carvão, investimentos, mercados internos e externos e desenvolvimento de tecnologias de produção. A expansão da fábrica modificou a distribuição das tarefas e o controle do tempo de trabalho. A máquina a vapor ampliou possibilidades de mecanização e transporte, mas sua adoção ocorreu em ritmos distintos. Ferrovias e navegação a vapor reduziram determinados custos de circulação e conectaram centros produtores a mercados mais amplos.",
+        "Na segunda metade do século XIX, aço, eletricidade, química industrial e novos sistemas de comunicação transformaram setores produtivos. Países como Alemanha e Estados Unidos seguiram trajetórias próprias, com diferentes papéis de bancos, empresas e Estados. A urbanização acelerada produziu problemas de moradia e saneamento, enquanto trabalhadores organizaram associações, sindicatos e movimentos por direitos. Em um exercício, compare a produtividade de uma oficina com a de uma fábrica mecanizada: o aumento da quantidade produzida não demonstra, por si só, melhoria das condições de trabalho ou da distribuição da renda. Investigue jornada, salários, segurança e organização coletiva. Industrialização é transformação econômica e social, não apenas substituição de ferramentas por máquinas."
       ],
       "worked": [
         "A mecanização têxtil e o uso crescente do vapor contribuíram para fábricas e urbanização; trabalhadores enfrentaram novas disciplinas laborais e desenvolveram formas de organização coletiva."
@@ -2894,7 +2882,9 @@ export const historyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Independência dos EUA": {
       "theory": [
-        "A independência das treze colônias britânicas resultou de disputas sobre tributação, representação, autonomia e autoridade imperial. A Declaração de 1776 expressou princípios políticos que conviveram com escravidão, exclusão indígena e restrições de cidadania."
+        "A independência das treze colônias britânicas resultou de disputas sobre tributação, representação, autonomia e autoridade imperial. A Declaração de 1776 expressou princípios políticos que conviveram com escravidão, exclusão indígena e restrições de cidadania.",
+        "Após a Guerra dos Sete Anos, a Coroa britânica buscou ampliar arrecadação e reorganizar sua administração colonial. Medidas tributárias, como a Lei do Selo de 1765, mobilizaram oposição de setores coloniais. Assembleias, boicotes e congressos articularam reivindicações de autonomia e representação. A resistência evoluiu para ruptura política e guerra, embora parte da população permanecesse leal à Coroa ou buscasse objetivos diferentes dos dirigentes independentistas.",
+        "A Declaração de Independência de 1776 formulou princípios de direitos e legitimidade do governo, enquanto a organização efetiva do novo Estado passou pela experiência dos Artigos da Confederação e pela Constituição de 1787. O federalismo distribuiu competências entre instituições nacionais e estaduais. A Declaração de Direitos, ratificada em 1791, acrescentou garantias constitucionais. Em uma questão, compare a afirmação de igualdade política com a continuidade da escravidão e das restrições à participação feminina e indígena. Essa contradição revela os limites da aplicação histórica de princípios universalistas, sem negar sua importância para reivindicações posteriores. A independência transformou relações de soberania e criou instituições republicanas, mas não representou emancipação social imediata de todas as populações do território."
       ],
       "worked": [
         "O lema de oposição à tributação sem representação sintetiza uma reivindicação colonial. A Constituição de 1787 estruturou instituições federais após a independência reconhecida em 1783."
@@ -2908,7 +2898,9 @@ export const historyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Revolução Francesa": {
       "theory": [
-        "Revolução Francesa iniciou-se em 1789 em contexto de crise fiscal, disputas políticas e mobilização social. Transformou instituições do Antigo Regime e passou por experiências constitucionais, republicanas e conflitos sobre cidadania e soberania."
+        "Revolução Francesa iniciou-se em 1789 em contexto de crise fiscal, disputas políticas e mobilização social. Transformou instituições do Antigo Regime e passou por experiências constitucionais, republicanas e conflitos sobre cidadania e soberania.",
+        "No Antigo Regime francês, os privilégios jurídicos e fiscais das ordens coexistiam com endividamento estatal, conflitos políticos e crises de abastecimento. A convocação dos Estados Gerais em 1789 abriu uma disputa sobre representação e soberania. A formação da Assembleia Nacional transformou a discussão de reformas fiscais em questionamento da autoridade monárquica. A mobilização popular urbana e rural contribuiu para medidas de supressão de privilégios e para a elaboração de novos princípios constitucionais.",
+        "A Constituição de 1791 estabeleceu uma monarquia constitucional com participação política limitada. A queda da monarquia em 1792 abriu a experiência republicana, marcada por guerra externa, conflitos internos e disputas entre grupos políticos. O período do Terror deve ser contextualizado nessas circunstâncias, sem confundir toda a revolução com uma única fase. A Declaração dos Direitos da Mulher e da Cidadã, publicada por Olympe de Gouges em 1791, expôs exclusões das formulações universalistas. Compare as declarações de direitos com as regras efetivas de participação: a igualdade enunciada não garantia inclusão imediata. O golpe de 1799 marcou nova reorganização política. A revolução produziu rupturas jurídicas duradouras, mas suas consequências sociais e políticas foram desiguais e disputadas."
       ],
       "worked": [
         "A Declaração dos Direitos do Homem e do Cidadão afirmou princípios de liberdade e igualdade jurídica, mas a extensão efetiva dos direitos permaneceu disputada, inclusive por mulheres e populações escravizadas."
@@ -2922,7 +2914,9 @@ export const historyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Era Napoleônica": {
       "theory": [
-        "Após o golpe de 1799, Napoleão Bonaparte consolidou poder no Consulado e depois no Império. Reformas administrativas e jurídicas coexistiram com centralização autoritária, guerras e expansão territorial."
+        "Após o golpe de 1799, Napoleão Bonaparte consolidou poder no Consulado e depois no Império. Reformas administrativas e jurídicas coexistiram com centralização autoritária, guerras e expansão territorial.",
+        "O Consulado surgiu após a crise do Diretório e concentrou progressivamente a autoridade em Napoleão. A administração reorganizou estruturas territoriais, financeiras e educacionais, enquanto o Código Civil consolidou regras sobre propriedade, contratos e família. A Concordata de 1801 redefiniu relações entre o Estado francês e a Igreja católica. A coroação imperial em 1804 evidenciou a combinação entre instituições reformadas e centralização pessoal do poder, com controle sobre imprensa e oposição política.",
+        "As guerras napoleônicas alteraram fronteiras, sistemas políticos e relações comerciais europeias. O Bloqueio Continental buscou limitar o comércio britânico por meio de restrições em territórios europeus, mas encontrou resistências e dificuldades de fiscalização. A pressão sobre Portugal contribuiu para a transferência da corte portuguesa ao Brasil em 1807–1808. Após sucessivas derrotas, a reorganização negociada no Congresso de Viena buscou estabelecer equilíbrio entre potências. Em um exercício, compare uma disposição de igualdade civil diante da lei com as restrições políticas do Império: a transformação jurídica pode coexistir com autoritarismo. A análise deve distinguir reformas internas, projetos de expansão e reações de diferentes populações, evitando interpretar toda a Europa como receptora passiva de decisões francesas."
       ],
       "worked": [
         "O Código Civil de 1804 sistematizou normas de propriedade e relações civis, preservando certas conquistas jurídicas revolucionárias enquanto mantinha desigualdades, especialmente de gênero."
@@ -2936,7 +2930,9 @@ export const historyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Independências latino-americanas": {
       "theory": [
-        "Independências na América espanhola envolveram crise da monarquia ibérica, juntas locais, conflitos militares, interesses regionais e mobilização de diferentes grupos sociais. Projetos de unidade e autonomias regionais coexistiram."
+        "Independências na América espanhola envolveram crise da monarquia ibérica, juntas locais, conflitos militares, interesses regionais e mobilização de diferentes grupos sociais. Projetos de unidade e autonomias regionais coexistiram.",
+        "A invasão napoleônica da Espanha em 1808 abriu uma crise de legitimidade monárquica que repercutiu nas instituições americanas. Juntas locais e movimentos políticos apresentaram posições variadas sobre autonomia e independência. Criollos, autoridades peninsulares, grupos indígenas, populações mestiças e pessoas escravizadas participaram dos conflitos com interesses heterogêneos. As relações entre regiões dependiam de redes econômicas, estruturas administrativas e capacidades políticas específicas.",
+        "No México, a mobilização iniciada em 1810 por Miguel Hidalgo precedeu a independência de 1821, alcançada em condições políticas distintas. Na América do Sul, campanhas de Bolívar e San Martín contribuíram para a ruptura em diferentes territórios; a criação e dissolução da Grã-Colômbia evidenciaram dificuldades de integração institucional. Em uma atividade, compare a independência jurídica de um território com a transformação de suas relações de propriedade, trabalho e cidadania. O fim da autoridade metropolitana não extingue necessariamente desigualdades sociais herdadas da colonização. A fragmentação política posterior relacionou-se a projetos regionais, disputas de autoridade e condições econômicas variadas. Não utilize a trajetória brasileira como padrão para toda a América Latina: a independência hispano-americana envolveu múltiplos processos e formas de construção estatal."
       ],
       "worked": [
         "A crise de 1808 abriu disputas sobre legitimidade e soberania; lideranças como Simón Bolívar e José de San Martín atuaram em processos distintos de emancipação."
@@ -2950,7 +2946,9 @@ export const historyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Imperialismo do século XIX": {
       "theory": [
-        "Imperialismo moderno refere-se à expansão de controle político, econômico ou territorial de potências sobre outras sociedades, especialmente marcante no século XIX e início do XX. Envolveu interesses estratégicos, econômicos e discursos de legitimação racial e civilizatória."
+        "Imperialismo moderno refere-se à expansão de controle político, econômico ou territorial de potências sobre outras sociedades, especialmente marcante no século XIX e início do XX. Envolveu interesses estratégicos, econômicos e discursos de legitimação racial e civilizatória.",
+        "No século XIX, a expansão de potências industriais relacionou-se à busca de matérias-primas, mercados, oportunidades de investimento e posições estratégicas. A concorrência entre Estados, as tecnologias de comunicação e transporte e capacidades militares favoreceram a imposição de diferentes formas de domínio. Teorias raciais e discursos sobre civilização foram utilizados para legitimar hierarquias coloniais, mas não constituem explicações neutras das diferenças entre sociedades. Administrações coloniais frequentemente reorganizaram terras, tributação e trabalho de acordo com interesses externos.",
+        "Nem toda relação imperialista resultou em anexação formal. Protetorados, concessões econômicas e imposições comerciais podiam limitar a autonomia de governos locais. As guerras do Ópio na China exemplificam pressão sobre relações comerciais e soberania; a partilha colonial africana envolveu decisões internacionais e resistências locais. Em uma questão, compare uma concessão portuária imposta a um Estado com a administração direta de um território colonial. Ambas podem integrar relações imperiais, embora possuam mecanismos institucionais diferentes. Investigue também como populações afetadas negociaram, resistiram ou reorganizaram suas instituições. O imperialismo não deve ser apresentado como consequência automática da industrialização: fatores políticos, econômicos e ideológicos combinaram-se de modo variável."
       ],
       "worked": [
         "A Conferência de Berlim de 1884–1885 estabeleceu regras entre potências europeias relacionadas à ocupação e ao comércio na África, sem participação representativa das populações africanas afetadas."
@@ -2964,7 +2962,9 @@ export const historyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Primeira Guerra Mundial": {
       "theory": [
-        "A Primeira Guerra Mundial (1914–1918) resultou de rivalidades imperiais, sistemas de alianças, militarização, nacionalismos e crises diplomáticas. O conflito mobilizou sociedades e economias em escala global e alterou fronteiras e regimes políticos."
+        "A Primeira Guerra Mundial (1914–1918) resultou de rivalidades imperiais, sistemas de alianças, militarização, nacionalismos e crises diplomáticas. O conflito mobilizou sociedades e economias em escala global e alterou fronteiras e regimes políticos.",
+        "As alianças europeias anteriores a 1914 coexistiam com disputas coloniais, corrida armamentista, nacionalismos e instabilidade nos Bálcãs. As crises diplomáticas resultantes do enfraquecimento do Império Otomano e da concorrência entre potências dificultaram soluções negociadas. O atentado de Sarajevo desencadeou uma crise em um sistema internacional já tensionado. A mobilização de recursos industriais e humanos transformou o conflito em experiência de guerra de grande escala, com efeitos sobre sociedades europeias e territórios coloniais.",
+        "A economia de guerra ampliou a intervenção estatal na produção, no abastecimento e no trabalho. A entrada dos Estados Unidos em 1917 e as revoluções russas do mesmo ano alteraram o contexto internacional. Os tratados de paz reorganizaram fronteiras, criaram mandatos e impuseram condições aos países derrotados; a Liga das Nações expressou uma tentativa de construir mecanismos multilaterais. Em uma questão, separe causas de longa duração, crise diplomática imediata e consequências do conflito. Uma cláusula do Tratado de Versalhes não explica a origem da guerra de 1914, mas ajuda a compreender disputas posteriores. Evite apresentar o conflito como exclusivamente europeu: impérios, colônias, circulação econômica e participação de populações de outros continentes conferiram dimensão mundial à guerra."
       ],
       "worked": [
         "O assassinato do arquiduque Francisco Ferdinando em Sarajevo funcionou como estopim de uma crise internacional, em contexto de tensões anteriores. Tratados do pós-guerra reorganizaram partes da Europa e do Oriente Médio."
@@ -2978,7 +2978,9 @@ export const historyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Segunda Guerra Mundial": {
       "theory": [
-        "A Segunda Guerra Mundial (1939–1945, na cronologia europeia usual) envolveu expansão militarista, regimes fascistas, conflitos imperiais e fracassos da ordem internacional do entreguerras. Na Ásia, guerras relevantes já ocorriam antes de 1939. O conflito teve consequências políticas, humanitárias e econômicas globais."
+        "A Segunda Guerra Mundial (1939–1945, na cronologia europeia usual) envolveu expansão militarista, regimes fascistas, conflitos imperiais e fracassos da ordem internacional do entreguerras. Na Ásia, guerras relevantes já ocorriam antes de 1939. O conflito teve consequências políticas, humanitárias e econômicas globais.",
+        "A crise econômica iniciada em 1929 agravou tensões sociais e políticas em diferentes países, contribuindo para condições favoráveis a projetos autoritários, sem determinar automaticamente seus resultados. O expansionismo japonês na Ásia, o fascismo italiano e o nazismo alemão desafiaram mecanismos internacionais de segurança. A política de apaziguamento adotada por potências europeias em certos momentos não impediu novas agressões. A guerra adquiriu dimensão global por envolver impérios, alianças e economias interligadas.",
+        "A mobilização industrial, os deslocamentos forçados e a violência contra populações civis marcaram a experiência do conflito. O Holocausto foi um genocídio resultante de políticas antissemitas de perseguição e extermínio conduzidas pelo regime nazista e seus colaboradores; outros grupos também foram vítimas de perseguição e assassinato. O encerramento da guerra alterou o equilíbrio internacional, fortaleceu Estados Unidos e União Soviética e impulsionou debates sobre direitos humanos e responsabilização por crimes internacionais. Em uma questão, diferencie a crise do entreguerras, as políticas expansionistas e os resultados institucionais posteriores a 1945. A análise deve reconhecer responsabilidades históricas documentadas e não tratar todas as experiências de violência como equivalentes."
       ],
       "worked": [
         "A invasão alemã da Polônia em 1939 desencadeou a entrada britânica e francesa na guerra. O genocídio perpetrado pelo regime nazista e seus colaboradores evidencia a centralidade das políticas raciais de perseguição e extermínio."
@@ -2992,7 +2994,9 @@ export const historyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Guerra Fria": {
       "theory": [
-        "Após 1945, Estados Unidos e União Soviética emergiram como potências centrais, com projetos políticos e econômicos rivais e disputas por influência. A bipolaridade não eliminou a autonomia de outros Estados ou movimentos."
+        "Após 1945, Estados Unidos e União Soviética emergiram como potências centrais, com projetos políticos e econômicos rivais e disputas por influência. A bipolaridade não eliminou a autonomia de outros Estados ou movimentos.",
+        "A derrota das potências do Eixo modificou a distribuição do poder internacional. Estados Unidos e União Soviética possuíam recursos militares, influência diplomática e projetos políticos distintos, enquanto países europeus enfrentavam reconstrução e reorganização de suas instituições. Divergências sobre o futuro da Alemanha e da Europa oriental revelaram tensões entre antigos aliados. A formação de áreas de influência combinou acordos econômicos, relações diplomáticas, alianças e disputas internas em diferentes países. O antagonismo foi intensificado pela capacidade nuclear e pelo temor de confronto direto.",
+        "O conceito de bipolaridade descreve a concentração relativa de poder em dois polos, mas não implica controle absoluto das demais sociedades. A ruptura entre China e União Soviética e as iniciativas do Movimento dos Não Alinhados exemplificam limites dessa interpretação. Em uma atividade, compare um acordo de segurança europeu com uma declaração de cooperação de países afro-asiáticos. O primeiro pode revelar a organização dos blocos; a segunda, projetos de autonomia internacional. A Guerra Fria também envolveu conflitos regionais e competições científicas, culturais e econômicas. O estudo de suas origens precisa distinguir divergências ideológicas, interesses estratégicos e decisões concretas dos governos."
       ],
       "worked": [
         "A divisão da Alemanha e as divergências sobre a reorganização europeia exemplificaram tensões entre antigos aliados. Outros países buscaram alternativas de alinhamento."
@@ -3002,6 +3006,70 @@ export const historyEditorial: Record<string, Record<string, DeepChapter>> = {
       ],
       "check": [
         "A Guerra Fria combinou rivalidade ideológica, estratégica, econômica e tecnológica."
+      ]
+    },
+    "Imprensa e circulação de ideias": {
+      "theory": [
+        "A expansão da impressão com tipos móveis na Europa do século XV modificou a produção e circulação de livros, sem substituir imediatamente as tradições manuscritas.",
+        "A impressão europeia com tipos móveis, associada à oficina de Gutenberg no século XV, combinou técnicas de fabricação de caracteres, composição de páginas e reprodução de exemplares. Tradições de impressão já existiam anteriormente em sociedades asiáticas. Na Europa, o crescimento das oficinas relacionou-se à disponibilidade de papel, ao comércio livreiro e à demanda de leitores, instituições religiosas e universidades. A produção de múltiplos exemplares favoreceu a circulação de traduções, obras literárias, tratados científicos e debates políticos, embora os custos e o acesso à alfabetização continuassem desiguais.",
+        "A expansão do impresso também criou disputas sobre autoridade, censura e controle editorial. Governos e instituições religiosas utilizaram licenças, privilégios e mecanismos de proibição de livros. Em uma atividade, compare um manuscrito produzido para uma instituição específica com um panfleto impresso destinado a circular entre leitores de diferentes cidades. A diferença de escala de reprodução pode ampliar a difusão de ideias, mas não determina a forma como serão interpretadas. A leitura em voz alta também permitia que textos alcançassem pessoas que não sabiam ler. A imprensa não explica sozinha o Renascimento ou a Reforma; sua importância resulta da interação entre tecnologia, redes comerciais, instituições e práticas de leitura."
+      ],
+      "worked": [
+        "A reprodução de panfletos durante a Reforma ampliou a circulação de controvérsias religiosas."
+      ],
+      "warnings": [
+        "Não atribua à imprensa a criação da escrita nem suponha alfabetização universal imediatamente após sua expansão."
+      ],
+      "check": [
+        "Explique por que multiplicar exemplares de um texto não garante que todos tenham acesso a ele: distribuição, preço e alfabetização também interferem."
+      ]
+    },
+    "Revolução Científica": {
+      "theory": [
+        "Entre os séculos XVI e XVII, mudanças na investigação da natureza envolveram observação, matematização, experimentação e debate sobre modelos explicativos.",
+        "A investigação da natureza na Europa moderna passou por mudanças que incluíram novas relações entre matemática, instrumentos de observação e explicações físicas. Copérnico apresentou um modelo heliocêntrico no século XVI, enquanto Kepler formulou relações matemáticas sobre os movimentos planetários. Galileu utilizou observações telescópicas e estudos de movimento para discutir concepções estabelecidas. Newton sistematizou relações entre movimento e gravitação no final do século XVII. Esses trabalhos dependeram de conhecimentos anteriores e de redes de comunicação, financiamento e circulação de instrumentos.",
+        "O desenvolvimento científico não ocorreu mediante adoção imediata de um método único. Hipóteses concorrentes foram discutidas por meio de observações, cálculos e argumentos, e instituições religiosas e políticas exerceram influências variadas. Em uma atividade, compare a descrição de uma observação astronômica com a formulação de um modelo matemático que procura explicá-la. A observação constitui evidência; o modelo organiza relações e permite formular previsões a serem examinadas. Academias e correspondências entre pesquisadores favoreceram a divulgação e crítica de resultados. O termo Revolução Científica destaca mudanças relevantes, mas não implica ausência de ciência antes desse período. Reconheça contribuições de tradições anteriores e de diferentes regiões para evitar uma narrativa de invenção isolada."
+      ],
+      "worked": [
+        "A comparação entre modelos astronômicos exige avaliar sua capacidade de explicar observações."
+      ],
+      "warnings": [
+        "Não confunda observação com comprovação automática de qualquer hipótese, nem atribua a um único autor toda a ciência moderna."
+      ],
+      "check": [
+        "Qual a diferença entre dado observado e modelo explicativo? O dado registra uma observação; o modelo propõe relações capazes de explicá-la e gerar previsões."
+      ]
+    },
+    "Formação dos Estados modernos": {
+      "theory": [
+        "A construção de poderes estatais modernos envolveu centralização administrativa, tributação, negociação com elites e delimitação de competências territoriais.",
+        "A formação dos Estados modernos europeus ocorreu por trajetórias distintas, envolvendo mudanças nas relações entre monarquias, aristocracias, cidades e instituições religiosas. A ampliação de sistemas de arrecadação, tribunais e serviços diplomáticos favoreceu a concentração de determinadas competências. A administração de territórios dependia de agentes locais e de mecanismos de negociação, pois a autoridade central não controlava todas as práticas cotidianas. Casamentos dinásticos, guerras e acordos internacionais também influenciaram a composição territorial de diferentes monarquias.",
+        "A consolidação de poderes estatais não equivale à formação imediata de uma identidade nacional homogênea. Monarquias compostas podiam reunir territórios com leis, línguas e instituições próprias. Em uma atividade, compare a criação de um sistema comum de arrecadação com a formação de um sentimento de pertencimento nacional. O primeiro corresponde à organização administrativa; o segundo envolve processos culturais e políticos mais amplos. A Paz de Vestfália de 1648 constitui marco importante nas relações europeias, mas não deve ser tratada como criação instantânea de todos os princípios atuais de soberania. O estudo dos Estados modernos exige analisar capacidade institucional, relações sociais e transformações regionais. Evite apresentar a centralização como processo inevitável e uniforme em todos os territórios."
+      ],
+      "worked": [
+        "A formação de administrações fiscais permitia ampliar receitas, mas dependia de agentes e acordos locais."
+      ],
+      "warnings": [
+        "Estado e nação são conceitos relacionados, mas não equivalentes; centralização também não significa poder ilimitado."
+      ],
+      "check": [
+        "Por que uma monarquia pode centralizar tributos sem unificar todas as leis regionais? A centralização pode atingir determinadas competências enquanto outras instituições conservam autonomia."
+      ]
+    },
+    "Comércio atlântico e colonização": {
+      "theory": [
+        "A expansão atlântica articulou mercados, impérios coloniais, deslocamentos forçados de pessoas e circulação desigual de produtos e recursos.",
+        "A expansão de circuitos atlânticos a partir dos séculos XV e XVI integrou regiões da Europa, África e Américas por meio de comércio, migrações e formação de impérios. Açúcar, tabaco, metais preciosos e produtos manufaturados circularam por rotas variadas, organizadas por comerciantes, autoridades e companhias. O tráfico transatlântico de pessoas escravizadas constituiu uma dimensão central dessas relações, sustentando economias coloniais mediante violência e coerção. Os circuitos comerciais não correspondiam sempre a uma rota triangular fixa: mercadorias e pessoas eram transportadas segundo relações econômicas e trajetórias específicas.",
+        "A colonização transformou paisagens, regimes de propriedade e relações de trabalho, produzindo concentração de recursos e desigualdades duradouras. Populações indígenas e africanas submetidas à exploração desenvolveram formas de resistência e organização comunitária. Em uma atividade, compare a função de um porto exportador de açúcar com a de uma região que fornece alimentos às áreas produtoras. Ambos integram cadeias econômicas, embora suas atividades não sejam equivalentes. A análise de registros mercantis deve reconhecer a violência ocultada por categorias contábeis que tratavam seres humanos como mercadorias. A história atlântica conecta sociedades sem pressupor igualdade de poder entre elas. Investigue fluxos comerciais, instituições coloniais e consequências sociais de forma articulada."
+      ],
+      "worked": [
+        "A produção açucareira americana dependia de crédito, transporte, comércio e trabalho escravizado."
+      ],
+      "warnings": [
+        "Não reduza o comércio atlântico a um circuito triangular único nem descreva o tráfico de pessoas como migração voluntária."
+      ],
+      "check": [
+        "Por que o aumento das exportações não demonstra desenvolvimento social igualitário? A riqueza pode concentrar-se em determinados grupos e depender de relações coercivas de trabalho."
       ]
     }
   }
