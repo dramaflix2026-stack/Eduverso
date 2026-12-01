@@ -1320,5 +1320,389 @@ export const portugueseCompletionEditorial: Record<string, Record<string, DeepCh
         "Corrija 'Não sei porque eles viagem tanto'. Resposta: Não sei por que eles viajam tanto."
       ]
     }
+  },
+  "Acentuação gráfica": {
+    "Sílaba tônica": {
+      "theory": [
+        "A tonicidade é a proeminência de uma sílaba na pronúncia. Em palavras com várias sílabas, a posição dessa proeminência permite classificá-las em oxítonas, paroxítonas e proparoxítonas.",
+        "O acento gráfico é uma convenção escrita, não uma representação obrigatória de toda sílaba tônica. Papel e casa têm tonicidade definida, embora não apresentem acento gráfico.",
+        "Para classificar uma palavra, pronuncie-a naturalmente, separe suas sílabas e conte a posição tônica a partir do final. Só depois aplique a regra ortográfica.",
+        "A tonicidade lexical não depende de elevar artificialmente a voz: ela organiza a percepção da palavra em relação às sílabas vizinhas. Compare sábia, sabia e sabiá. A primeira palavra pode indicar uma mulher dotada de sabedoria; a segunda é uma forma do verbo saber; a terceira nomeia uma ave. A mudança de posição do destaque sonoro ajuda a distinguir essas formas. Em palavras monossilábicas, por sua vez, convém distinguir autonomia tônica e dependência de outra palavra na cadeia da fala. Artigos e certas preposições costumam ser átonos, sem que isso signifique que deixem de possuir vogais."
+      ],
+      "worked": [
+        "Ca-fé: última sílaba tônica, oxítona.",
+        "Ca-dei-ra: penúltima sílaba tônica, paroxítona.",
+        "Leia a frase 'O médico afirmou que a paciente sabia identificar o canto do sabiá'. Separe médico em mé-di-co e identifique a antepenúltima sílaba; sabia em sa-bi-a e identifique a penúltima; sabiá em sa-bi-á e identifique a última. Compare com 'A sábia explicou o fenômeno', em que a tonicidade recai em sá na divisão escolar sá-bia. Registre a categoria de cada palavra antes de examinar a regra gráfica. Essa ordem impede que a classificação seja deduzida exclusivamente pela presença de um sinal escrito. Em seguida, procure uma palavra sem acento de cada classe possível."
+      ],
+      "warnings": [
+        "Não confunda ausência de acento gráfico com ausência de tonicidade."
+      ],
+      "check": [
+        "Classifique médico e jardim. Resposta: proparoxítona e oxítona, respectivamente."
+      ]
+    },
+    "Oxítonas": {
+      "theory": [
+        "Oxítonas apresentam tonicidade na última sílaba. Acentuam-se as terminadas em a, e, o, seguidas ou não de s, e em em ou ens.",
+        "Outras regras também podem justificar acentos em oxítonas, como os ditongos abertos e determinados hiatos. Por isso, a terminação não deve ser examinada isoladamente.",
+        "O acento agudo ou circunflexo pode distinguir timbres vocálicos, como em café e avô. A escolha depende da pronúncia lexical consagrada.",
+        "Na aplicação da regra geral, o segmento final deve ser examinado depois da identificação da sílaba tônica. Café, cafés, avó, avós, cajá, cajás, armazém e parabéns ilustram terminações que recebem acento nessa classe. Já funil, rapaz, hotel e abacaxi não o recebem pela regra geral. As palavras também podem receber acento por uma regra independente da terminação, como país e baú, nas quais há hiato com vogal tônica. Herói e chapéu ilustram ditongos abertos. É necessário diferenciar a justificativa pela terminação da justificativa pela estrutura vocálica. A presença de s no plural não elimina automaticamente o acento que a norma exige."
+      ],
+      "worked": [
+        "Sofá recebe acento por terminar em a tônico.",
+        "Também recebe acento por ser oxítona terminada em em; papel não recebe pela regra geral.",
+        "Corrija o aviso 'O armazem vende cafe, caju, aneis e pasteis'. Escreva 'O armazém vende café, caju, anéis e pastéis'. Armazém tem tonicidade final e termina em em; café termina em e tônico; caju não se enquadra na regra geral de terminação. Anéis e pastéis apresentam ditongo aberto na última sílaba. Compare com anel, que termina em l e não recebe acento. Para verificar a análise, pronuncie as formas singular e plural, faça a divisão silábica e indique separadamente o motivo de cada acento. A correção não se resume a acentuar palavras cujo final soa forte."
+      ],
+      "warnings": [
+        "Não acentue toda oxítona automaticamente."
+      ],
+      "check": [
+        "Corrija 'jaca, cafe, amor'. Resposta: jaca, café, amor."
+      ]
+    },
+    "Paroxítonas": {
+      "theory": [
+        "Paroxítonas apresentam a penúltima sílaba tônica e constituem um padrão frequente no português.",
+        "Acentuam-se, entre outras, as terminadas em l, n, r, x, ps, i(s), us, um, uns, ã(s), ão(s) e ditongos, observadas as regras específicas.",
+        "A classificação depende da pronúncia e da divisão silábica. Compare palavras semelhantes para perceber como a terminação modifica a necessidade do acento.",
+        "A regra das paroxítonas não deve ser interpretada como simples inversão de todas as regras das oxítonas. A terminação importa, mas existem tratamentos próprios para hiatos e ditongos. Exemplos como hífen, caráter, lápis, vírus, álbum, órfã e órgão ilustram diferentes finais acentuados. Em palavras como mesa, parede e livro, a terminação coincide com um padrão frequente de paroxítonas não acentuadas. Ideia e jiboia não recebem o antigo acento sobre o ditongo aberto, de acordo com a norma vigente. A análise escolar pode classificar palavras terminadas em certas sequências vocálicas como paroxítonas terminadas em ditongo ou proparoxítonas aparentes."
+      ],
+      "worked": [
+        "Fácil termina em l e recebe acento; casa termina em a e não recebe.",
+        "Tórax termina em x; júri termina em i.",
+        "Revise 'O album contem uma imagem facil de reconhecer e uma ideia original'. A versão correta é 'O álbum contém uma imagem fácil de reconhecer e uma ideia original'. Álbum é paroxítona terminada em um; fácil é paroxítona terminada em l. Contém, embora esteja no mesmo trecho, é oxítona e segue outra regra. Ideia permanece sem acento pelo tratamento atual do ditongo aberto em paroxítona. Compare álbum e álbuns: ambos mantêm acento. Crie uma tabela com a palavra, a divisão silábica, a posição tônica, a terminação e a justificativa. Assim, fica evidente por que as quatro palavras exigem decisões distintas."
+      ],
+      "warnings": [
+        "Não transfira mecanicamente a regra das oxítonas para as paroxítonas."
+      ],
+      "check": [
+        "Justifique o acento de açúcar. Resposta: paroxítona terminada em r."
+      ]
+    },
+    "Proparoxítonas": {
+      "theory": [
+        "Proparoxítonas têm a antepenúltima sílaba tônica. Todas recebem acento gráfico na norma ortográfica.",
+        "O acento pode ser agudo ou circunflexo conforme o timbre da vogal. Música e lâmpada exemplificam essas duas possibilidades.",
+        "A posição do acento pode alterar a classe ou o significado de uma palavra. A leitura contextual ajuda a distinguir formas como público e publico.",
+        "Uma palavra é proparoxítona quando a terceira sílaba contada a partir do fim é tônica. Em te-le-fô-ni-co, por exemplo, o destaque recai em fô, antes das sílabas ni e co. A regra geral determina a acentuação de todas as proparoxítonas, independentemente de terminarem em vogal ou consoante. A escolha entre agudo e circunflexo segue a grafia consagrada e a qualidade da vogal. Há ainda casos de sequências vocálicas finais que admitem análise como proparoxítonas aparentes, sem que a grafia acentuada mude. Diferencie a regra ortográfica da classificação fonética, sobretudo quando o material didático adota uma divisão silábica específica."
+      ],
+      "worked": [
+        "Mú-si-ca: tonicidade na antepenúltima sílaba.",
+        "Pú-bli-co é substantivo ou adjetivo; pu-bli-co pode ser verbo.",
+        "Considere 'O publico leu o relatório técnico sobre o transito'. A correção depende da função de cada palavra. Em 'O público leu', público é substantivo proparoxítono; em 'Eu publico notícias', publico é verbo paroxítono. Técnico é proparoxítona, assim como trânsito quando designa circulação. Em 'Eu transito pela cidade', transito é verbo sem acento gráfico. Compare também número e numero, distinguindo o substantivo da forma verbal de numerar. A atividade consiste em produzir pares de frases, pronunciar as formas e localizar a tonicidade. O significado confirma a leitura adequada antes da aplicação da regra de acentuação."
+      ],
+      "warnings": [
+        "Não classifique a palavra apenas pela quantidade de sílabas."
+      ],
+      "check": [
+        "Acentue 'matematica'. Resposta: matemática, proparoxítona."
+      ]
+    },
+    "Monossílabos tônicos": {
+      "theory": [
+        "Monossílabos tônicos possuem autonomia prosódica, ao contrário de muitos artigos, preposições e pronomes átonos.",
+        "Acentuam-se os monossílabos tônicos terminados em a, e, o, com ou sem s, além dos casos de ditongos abertos previstos na norma.",
+        "A função sintática ajuda a distinguir formas de grafia semelhante, como de, preposição, e dê, forma verbal.",
+        "A análise dos monossílabos exige distinguir uma palavra de uma sílaba isolada dentro de outra palavra. Um monossílabo tônico possui destaque prosódico próprio; palavras funcionais como me, te e se normalmente se apoiam prosodicamente em outra palavra. A regra geral acentua monossílabos tônicos terminados em a, e e o, seguidos ou não de s, como má, pás, mês e nós. Ditongos abertos em céu, réis e dói também recebem acento segundo sua regra específica. Por outro lado, luz, paz, vez e flor não recebem acento pela regra de terminação. Formas verbais e pronomes exigem atenção ao significado e à função sintática."
+      ],
+      "worked": [
+        "Pá, pé e pó recebem acento.",
+        "'Espero que ele dê notícias': dê é forma do verbo dar; de em 'casa de pedra' é preposição.",
+        "Compare 'De manhã, espero que você dê notícias de nós' e 'Nos avisaram cedo'. Na primeira frase, de funciona como preposição sem acento; dê é forma tônica do verbo dar; nós é pronome pessoal tônico. Na segunda, nos é pronome oblíquo átono, normalmente ligado ao verbo. Em 'Ele pôs o livro sobre a mesa', pôs é monossílabo tônico terminado em os, com circunflexo. Em 'O sol apareceu', sol não recebe acento, embora seja tônico. Justifique cada forma pela combinação entre autonomia prosódica, terminação e função gramatical. Não se deve utilizar o comprimento da palavra como único critério."
+      ],
+      "warnings": [
+        "Não acentue todos os monossílabos tônicos: sol e mar não recebem acento."
+      ],
+      "check": [
+        "Complete 'Ele tem ___ no chão'. Resposta: pé."
+      ]
+    },
+    "Ditongos abertos": {
+      "theory": [
+        "Ditongos abertos éi, éu e ói recebem acento em oxítonas e monossílabos tônicos, como herói, chapéu e céu.",
+        "O Acordo Ortográfico eliminou o acento dos ditongos abertos ei e oi em paroxítonas, como ideia e jiboia.",
+        "A posição da sílaba tônica é decisiva: a mesma sequência de letras pode receber tratamento diferente em palavras distintas.",
+        "Um ditongo reúne uma vogal e uma semivogal dentro da mesma sílaba; a abertura da vogal nuclear é uma propriedade da pronúncia. Na norma atual, os ditongos abertos éi, éu e ói são acentuados em palavras oxítonas e monossílabos tônicos nos casos previstos. Em paroxítonas, os antigos acentos de ei e oi abertos foram retirados, como em plateia, estreia, geleia e boia. A mudança gráfica não exige modificar a pronúncia da palavra. Convém não confundir esse fenômeno com o hiato de saída ou com a regra geral de uma paroxítona terminada em ditongo, como história. Cada acento deve ser explicado pela estrutura pertinente."
+      ],
+      "worked": [
+        "Herói é oxítona e conserva o acento; heroico é paroxítona e não o recebe.",
+        "Anéis recebe acento; assembleia não.",
+        "Revise o cartaz 'A estréia da peça reuniu uma platéia animada, com herois e chapéus no cenário'. A grafia vigente é 'A estreia da peça reuniu uma plateia animada, com heróis e chapéus no cenário'. Estreia e plateia são paroxítonas e perderam o antigo acento no ditongo aberto ei; heróis e chapéus são oxítonas e conservam o acento. Compare heroico com herói e assembleia com anéis. Registre a posição tônica e observe que as sequências semelhantes não são tratadas da mesma forma em todas as palavras. Uma atividade complementar consiste em atualizar um trecho antigo sem alterar as marcas que continuam obrigatórias."
+      ],
+      "warnings": [
+        "Não elimine o acento de herói por analogia com heroico."
+      ],
+      "check": [
+        "Corrija 'idéia e chapéu'. Resposta: ideia e chapéu."
+      ]
+    },
+    "Hiatos com I e U": {
+      "theory": [
+        "Hiato ocorre quando vogais adjacentes pertencem a sílabas diferentes. I e U tônicos recebem acento em certas condições quando precedidos de vogal.",
+        "A regra geral exige que i ou u forme sílaba sozinho ou acompanhado de s. Há exceções, como antes de nh e em determinadas paroxítonas após ditongo.",
+        "A divisão silábica permite distinguir hiato de ditongo e evita aplicar a regra a vogais que não estão em posição tônica.",
+        "O hiato apresenta dois núcleos vocálicos em sílabas distintas. A regra de acentuação do i e do u tônicos aplica-se quando esses sons são precedidos de vogal com a qual não formam ditongo e constituem sílaba sozinhos ou seguidos de s, observadas as exceções. Em saída, baú, juízes e saúde, a estrutura justifica o acento. Em juiz, o i está acompanhado de z na sílaba e não recebe acento por essa regra. Em rainha, o encontro com nh impede o acento previsto para outros hiatos. A norma atual também trata de modo específico i e u tônicos após ditongo em paroxítonas; por isso, feiura não se acentua."
+      ],
+      "worked": [
+        "Sa-ú-de e pa-ís recebem acento.",
+        "Ra-i-nha não recebe acento antes de nh; feiura não recebe pela regra atual após ditongo.",
+        "Analise juiz e juízes: na forma singular ju-iz, o i tônico é acompanhado de z; na forma plural ju-í-zes, o i passa a constituir sílaba sozinho, justificando o acento. Compare ainda bai-u-ca, cuja grafia atual é baiuca sem acento, com Pi-au-í, que conserva o acento no i tônico final. Em saúde, sa-ú-de separa as vogais a e u; em saudade, sau-da-de apresenta ditongo na primeira sílaba. Em uma questão de prova, escreva a divisão silábica antes de julgar a grafia. Identificar somente duas vogais consecutivas não basta para concluir que há hiato acentuado."
+      ],
+      "warnings": [
+        "Não acentue todo encontro de vogais."
+      ],
+      "check": [
+        "Corrija 'saida'. Resposta: saída, i tônico em hiato."
+      ]
+    },
+    "Acentos diferenciais": {
+      "theory": [
+        "Acentos diferenciais distinguem determinadas formas que teriam a mesma grafia. Pôde indica passado e pode indica presente; pôr é verbo e por é preposição.",
+        "Também se mantém a distinção de número em tem/têm e vem/vêm, incluindo formas derivadas conforme suas regras próprias.",
+        "O Acordo Ortográfico suprimiu diversos acentos antigos, como o de pára. O contexto passa a distinguir essas formas.",
+        "Os acentos diferenciais conservados na norma atual possuem funções específicas. Pôde é a terceira pessoa do singular do pretérito perfeito do verbo poder; pode corresponde ao presente do indicativo. Pôr é infinitivo verbal e por pode ser preposição. A distinção entre tem e têm, vem e vêm indica número do sujeito; nos derivados, aparecem mantém e mantêm, intervém e intervêm, conforme a concordância. A grafia fôrma é facultativa quando usada para distinguir o recipiente ou molde de forma. Antigas distinções como pára e para deixaram de exigir acento. A interpretação do contexto tornou-se indispensável nesses casos."
+      ],
+      "worked": [
+        "Ontem ela pôde viajar; hoje ela pode viajar.",
+        "Ele tem livros; eles têm livros.",
+        "Complete o relato 'Ontem a diretora não ___ assinar o documento; hoje ela ___ fazê-lo. Os coordenadores ___ as cópias e ___ à reunião'. As respostas são pôde, pode, têm e vêm. A referência temporal ontem determina o pretérito, enquanto hoje determina o presente. Coordenadores é sujeito plural, exigindo as marcas de plural dos verbos ter e vir. Em 'Vou pôr os arquivos por ordem', o primeiro termo é verbo e o segundo é preposição. Compare ainda 'Ele mantém a rotina' e 'Eles mantêm a rotina'. A justificativa deve mencionar tempo verbal, classe gramatical ou concordância, conforme cada caso."
+      ],
+      "warnings": [
+        "Não restaure acentos diferenciais abolidos."
+      ],
+      "check": [
+        "Complete 'Eles ___ cedo todos os dias'. Resposta: vêm, plural de vem."
+      ]
+    },
+    "Revisão após o Acordo Ortográfico": {
+      "theory": [
+        "O Acordo Ortográfico modificou regras específicas de acentuação, sem eliminar a necessidade de distinguir tonicidade e estrutura silábica.",
+        "Entre as mudanças estão a retirada do acento em ditongos abertos de paroxítonas e em sequências como oo e ee de certas formas verbais.",
+        "Na revisão de materiais antigos, compare a grafia com a norma vigente e preserve os acentos que continuam obrigatórios, como em pôde e herói.",
+        "A atualização ortográfica deve ser seletiva: o acordo alterou determinadas convenções, não toda a lógica de acentuação do português. Paroxítonas com ditongos abertos ei e oi perderam o acento correspondente, como ideia e joia. Sequências oo e ee em formas como voo, enjoo, leem e veem também deixaram de apresentar os antigos circunflexos. Mantêm-se a acentuação de proparoxítonas, as regras pertinentes de oxítonas, os hiatos previstos e os diferenciais obrigatórios como pôr e pôde. O trema foi suprimido em palavras portuguesas como frequência, sem eliminar a pronúncia do u quando ela ocorre; permanece em certos nomes próprios estrangeiros e seus derivados."
+      ],
+      "worked": [
+        "Vôo passou a voo; crêem passou a creem.",
+        "Idéia passou a ideia, mas céu permanece céu.",
+        "Atualize o texto 'A assembléia crê que o vôo será tranquilo, mas o piloto não pôde confirmar o horário'. A versão vigente é 'A assembleia crê que o voo será tranquilo, mas o piloto não pôde confirmar o horário'. Assembleia perdeu o acento do ditongo aberto em paroxítona; voo perdeu o circunflexo sobre a sequência oo. Crê permanece acentuado como monossílabo tônico, e pôde distingue o pretérito de pode. Compare crê com creem, que não recebe o antigo circunflexo. Ao revisar um documento antigo, registre quais alterações decorrem do acordo e quais seriam simples correções de erros já existentes."
+      ],
+      "warnings": [
+        "Não retire indiscriminadamente todos os acentos de textos antigos."
+      ],
+      "check": [
+        "Atualize 'assembléia, enjôo, herói'. Resposta: assembleia, enjoo, herói."
+      ]
+    },
+    "Desafio integrado de acentuação": {
+      "theory": [
+        "Uma análise integrada começa pela identificação da sílaba tônica e da divisão silábica.",
+        "Em seguida, examine terminações, ditongos, hiatos e possíveis acentos diferenciais. Justifique cada grafia com a regra pertinente.",
+        "A comparação entre palavras próximas permite verificar se a regra foi compreendida em vez de apenas memorizada. Revise também a função gramatical quando houver formas homógrafas.",
+        "Um roteiro de resolução reúne quatro etapas: pronunciar a palavra em seu contexto, localizar a sílaba tônica, verificar a estrutura e aplicar a norma específica. A terminação explica muitos casos, mas não substitui a análise dos ditongos e hiatos. Palavras homógrafas ou próximas, como público e publico, requerem reconhecimento da função gramatical. Formas de ter e vir pedem identificação do sujeito. Um texto antigo pode trazer acentos hoje suprimidos sem que a palavra tenha mudado de pronúncia. Em questões com alternativas, compare cada justificativa com a regra efetivamente aplicável; a conclusão correta acompanhada de uma regra incorreta também constitui erro de análise."
+      ],
+      "worked": [
+        "Médico é proparoxítona; país recebe acento por hiato; herói por ditongo aberto em oxítona.",
+        "Fácil é paroxítona terminada em l; café é oxítona terminada em e.",
+        "Revise 'Ontem os alunos não puderam explicar porque o heroi tinha uma ideia tão util; hoje eles tem a resposta'. Uma versão adequada é 'Ontem os alunos não puderam explicar por que o herói tinha uma ideia tão útil; hoje eles têm a resposta'. Herói tem ditongo aberto em oxítona; ideia permanece sem acento; útil é paroxítona terminada em l; têm concorda com o sujeito plural. Por que é uma questão de grafia associada à interrogativa indireta, não de acentuação tônica. Compare ainda país, pais e páis: país tem hiato, pais tem ditongo e páis não é a grafia dessas palavras. Separe as justificativas para não misturar regras."
+      ],
+      "warnings": [
+        "Não atribua a mesma justificativa a todas as palavras acentuadas."
+      ],
+      "check": [
+        "Justifique lâmpada, saúde e avó. Resposta: proparoxítona, hiato com u tônico e oxítona terminada em o."
+      ]
+    }
+  },
+  "Fonética e fonologia": {
+    "Fonema e letra": {
+      "theory": [
+        "Fonemas são unidades contrastivas do sistema sonoro. A troca de /p/ por /b/ distingue pato de bato, demonstrando que a oposição sonora pode alterar o significado.",
+        "Letras são unidades gráficas. A correspondência entre grafia e fonema não é biunívoca: CH representa um fonema, enquanto X pode representar dois em táxi.",
+        "Para analisar uma palavra, identifique sua pronúncia e compare os segmentos sonoros com a grafia, considerando as convenções da análise escolar e a variação regional.",
+        "A fonética descreve propriedades físicas e articulatórias dos sons; a fonologia investiga como esses sons se organizam e distinguem significados dentro de uma língua. O par faca e vaca mostra que a oposição entre /f/ e /v/ é contrastiva. Sons diferentes também podem representar variantes de uma mesma unidade fonológica, conforme a variedade regional. A escrita, por outro lado, emprega um sistema convencional de letras. Em hora, o h inicial não corresponde a fonema independente; em massa, ss representa uma única unidade consonantal. Na contagem escolar, considere a pronúncia indicada, pois certas realizações regionais e convenções analíticas podem modificar a segmentação."
+      ],
+      "worked": [
+        "Chave possui cinco letras e quatro fonemas na análise usual.",
+        "Táxi possui quatro letras e cinco fonemas, pois X representa /ks/.",
+        "Compare pato, bato e mato, alterando o segmento inicial e mantendo o restante da palavra. Cada troca resulta em outro significado, evidenciando unidades contrastivas. Depois compare chuva e chave: ambas apresentam ch como duas letras associadas a um fonema consonantal. Chuva tem cinco letras e quatro fonemas na análise escolar usual; chave apresenta a mesma relação. Em fixo, x costuma representar /ks/, de modo que a palavra possui quatro letras e cinco fonemas. Finalmente, anote uma diferença de pronúncia regional de uma palavra conhecida sem tratá-la automaticamente como diferença de significado. O exercício separa contraste fonológico, variação sonora e grafia."
+      ],
+      "warnings": [
+        "Não conte letras como se fossem necessariamente sons independentes."
+      ],
+      "check": [
+        "Quantas letras e fonemas há em massa? Resposta: cinco letras e quatro fonemas."
+      ]
+    },
+    "Dígrafos consonantais": {
+      "theory": [
+        "Dígrafo consonantal é a sequência de duas letras que representa um único fonema consonantal. CH, LH e NH são exemplos frequentes.",
+        "RR e SS também funcionam como dígrafos entre vogais. QU e GU são dígrafos quando o U não é pronunciado, como em queijo e guerra.",
+        "A análise depende da realização sonora, e não apenas da presença de duas letras consecutivas. Em palavras como água, o U é pronunciado.",
+        "Os dígrafos são definidos pela correspondência entre uma sequência de duas letras e uma unidade sonora na análise adotada. Ch, lh e nh são frequentes em palavras como chave, folha e banho. Rr e ss representam sons consonantais entre vogais, como em carro e massa. Qu e gu exigem atenção à pronúncia do u: em quilo e guitarra, ele não é pronunciado, enquanto em quarto e aguentar há realização do u. O estudo dos dígrafos consonantais não deve ser confundido com o tratamento escolar dos dígrafos vocálicos associados à nasalização. A separação gráfica de rr e ss em sílabas não significa que representem dois fonemas."
+      ],
+      "worked": [
+        "Chuva contém CH; palha contém LH.",
+        "Queijo contém QU com U não pronunciado; quase não apresenta esse dígrafo.",
+        "Faça uma tabela para guerra, palha, passo e quase. Guerra apresenta gu com u não pronunciado e rr, ambos dígrafos; palha apresenta lh; passo apresenta ss. Em quase, o u participa da realização sonora, por isso a sequência qu não corresponde a um único fonema consonantal na análise escolar usual. Compare ainda massa, separada mas-sa, com malha, separada ma-lha. Embora ss seja separado na divisão gráfica e lh permaneça unido, ambos são dígrafos. O critério principal é a relação entre letras e sons; a divisão silábica segue convenções complementares. Explique por que dois caracteres gráficos consecutivos não bastam para identificar um dígrafo."
+      ],
+      "warnings": [
+        "Não classifique todo QU ou GU como dígrafo."
+      ],
+      "check": [
+        "Identifique os dígrafos em 'guerra'. Resposta: GU e RR."
+      ]
+    },
+    "Encontros consonantais": {
+      "theory": [
+        "Encontro consonantal é a sequência de dois ou mais fonemas consonantais. Cada consoante conserva seu valor sonoro na análise.",
+        "Os encontros podem ocorrer na mesma sílaba, como PR em prato, ou em sílabas diferentes, como RT em carta.",
+        "A distinção entre encontro e dígrafo exige observar se há dois sons ou apenas um. A separação silábica também ajuda a compreender a estrutura.",
+        "Os encontros consonantais podem ocorrer no início, no interior ou no fim de sílabas. Em branco, br integra o início da primeira sílaba; em atleta, tl integra o início da segunda na divisão escolar a-tle-ta; em apto, p e t pertencem a sílabas diferentes na divisão ap-to. As combinações com r ou l após certas consoantes, como pr, br, pl e cl, são frequentes no início de sílaba. A realização de grupos menos comuns pode variar na fala, inclusive com inserção de vogais em algumas variedades. A análise escolar deve respeitar a convenção proposta, sem transformar diferenças de pronúncia em julgamentos de competência linguística."
+      ],
+      "worked": [
+        "Pra-to apresenta PR na mesma sílaba.",
+        "Car-ta apresenta R e T em sílabas distintas.",
+        "Examine 'prato', 'planta', 'ritmo' e 'chave'. Prato contém pr na primeira sílaba, planta contém pl, e ritmo apresenta a sequência tm, dividida rit-mo. Chave apresenta ch, que representa um fonema, e portanto não constitui encontro consonantal. Agora compare bra-ço e car-ta: no primeiro, as consoantes do encontro br pertencem à mesma sílaba; no segundo, r e t estão em sílabas distintas. Para consolidar o procedimento, destaque as letras consonantais, indique os sons e só depois marque os limites silábicos. Não classifique uma palavra pela aparência de suas letras sem examinar a correspondência fonológica."
+      ],
+      "warnings": [
+        "Não confunda NH com encontro consonantal."
+      ],
+      "check": [
+        "Classifique BR em braço e CH em chão. Resposta: encontro consonantal e dígrafo."
+      ]
+    },
+    "Vogais e semivogais": {
+      "theory": [
+        "Vogais constituem o núcleo silábico. Semivogais acompanham uma vogal na mesma sílaba, com menor proeminência.",
+        "Os sons representados por I e U podem funcionar como vogais ou semivogais, dependendo da estrutura silábica. Outras letras também podem representar sons semivocálicos.",
+        "A identificação deve partir da pronúncia e da divisão silábica. Em pai, A é núcleo e I funciona como semivogal; em país, I é núcleo de outra sílaba.",
+        "A vogal exerce a função de núcleo da sílaba; a semivogal apresenta menor proeminência e integra a margem do mesmo núcleo complexo. Em pai e mau, as letras i e u representam semivogais na análise escolar, enquanto em país e baú representam vogais de sílabas próprias. A posição do segmento importa mais do que sua identidade gráfica. Em água, a análise usual identifica u como semivogal antes do a nuclear na última sílaba. Em céu, o u representa uma semivogal após a vogal. A nasalidade também pode afetar a representação: em certas palavras, letras finais como m ou n não equivalem a uma consoante independente na análise escolar."
+      ],
+      "worked": [
+        "Em mau, A é vogal e U é semivogal.",
+        "Em ba-ú, A e U são núcleos de sílabas diferentes.",
+        "Compare 'pai', 'país', 'mau' e 'baú'. Pai tem uma sílaba e o núcleo a é acompanhado pela semivogal i. País tem duas sílabas, pa-ís, com núcleos a e i. Mau apresenta uma sílaba cujo núcleo é a e cuja semivogal é u. Baú divide-se em ba-ú, com dois núcleos. Em seguida, analise água, a-gua, identificando na última sílaba a como núcleo e u como semivogal na convenção escolar. Registre os resultados numa tabela que distinga letra, função sonora e posição silábica. Essa comparação explica por que duas vogais escritas não implicam duas sílabas obrigatoriamente."
+      ],
+      "warnings": [
+        "Não atribua função fixa às letras I e U."
+      ],
+      "check": [
+        "Identifique a semivogal em céu. Resposta: U."
+      ]
+    },
+    "Ditongo crescente e decrescente": {
+      "theory": [
+        "Ditongo é o encontro de uma vogal e uma semivogal na mesma sílaba. Pode ser oral ou nasal.",
+        "No ditongo decrescente, a vogal antecede a semivogal, como em pai. No crescente, a semivogal antecede a vogal, como na análise escolar de água.",
+        "Algumas sequências crescentes admitem variação de pronúncia e análise silábica. Em exercícios, observe a convenção adotada e a realização proposta.",
+        "O núcleo vocálico permite determinar a direção do ditongo. Se a semivogal antecede a vogal, a sequência é classificada como crescente; se a segue, é decrescente. Em quase e água, a análise escolar usual identifica sequências crescentes envolvendo u semivocálico. Em pai, leite, noite e céu, as sequências são decrescentes. Ditongos podem apresentar nasalidade, como em mão e mãe. Não se deve confundir as letras que representam os sons com o número de núcleos silábicos. Certas sequências finais, especialmente as crescentes, podem ser analisadas de maneiras diferentes dependendo da pronúncia e da tradição gramatical. Em provas, é importante observar a divisão silábica adotada."
+      ],
+      "worked": [
+        "Pai apresenta ditongo decrescente.",
+        "Água apresenta ditongo crescente na análise escolar usual.",
+        "Classifique os encontros em pai, céu, mão e água. Pai apresenta a seguido de i semivocálico; céu apresenta é seguido de u semivocálico; ambos são decrescentes e orais na análise usual. Mão apresenta ditongo nasal decrescente. Água apresenta sequência crescente na última sílaba, com u antecedendo o a nuclear. Compare agora com país e saúde: nessas palavras, as vogais pertencem a sílabas diferentes, portanto há hiatos e não ditongos. Uma estratégia de resolução é contar os núcleos antes de classificar a direção. Se o enunciado especificar uma pronúncia ou uma divisão silábica, utilize-a como referência para evitar conclusões incompatíveis."
+      ],
+      "warnings": [
+        "Não confunda sequência de letras vocálicas com ditongo obrigatório."
+      ],
+      "check": [
+        "Classifique o ditongo de céu. Resposta: decrescente."
+      ]
+    },
+    "Hiato": {
+      "theory": [
+        "Hiato é a sequência de sons vocálicos que pertencem a sílabas diferentes, cada qual com seu núcleo.",
+        "A divisão silábica distingue hiato de ditongo: saída possui sa-í-da, enquanto caixa possui cai-xa.",
+        "A acentuação de I e U tônicos em hiato depende de regras específicas e exceções. A presença de hiato não implica necessariamente acento gráfico.",
+        "A identificação do hiato decorre da estrutura silábica, não simplesmente da sequência gráfica de vogais. Em teatro, te-a-tro, as vogais e e a integram núcleos distintos; em moeda, mo-e-da, também se encontram núcleos separados. Em caixa, cai-xa, a sequência ai ocupa a primeira sílaba, configurando ditongo. O acento gráfico pode fornecer uma pista em palavras como saída e saúde, mas não é condição necessária para haver hiato. Poeta e cooperar, por exemplo, ilustram encontros vocálicos separados sem acento obrigatório nessas vogais. Algumas sequências podem sofrer alterações na fala rápida, mas a divisão escolar segue as convenções previstas para cada vocábulo."
+      ],
+      "worked": [
+        "Sa-ú-de apresenta hiato entre A e U.",
+        "Po-e-ta apresenta hiato sem acento gráfico.",
+        "Separe 'saída', 'saudade', 'poeta', 'caixa' e 'baú'. Em sa-í-da, a e i pertencem a sílabas diferentes; em sau-da-de, a e u formam ditongo na primeira sílaba. Po-e-ta contém hiato entre o e e, embora não apresente acento gráfico. Cai-xa possui ditongo ai. Ba-ú tem hiato com u tônico acentuado. Depois explique por que a grafia poeta não deve receber acento apenas porque apresenta hiato. A regra de acentuação e a classificação dos encontros vocálicos são questões relacionadas, porém distintas. A análise correta registra separadamente a divisão, os núcleos vocálicos e a justificativa da grafia."
+      ],
+      "warnings": [
+        "Não acentue todos os hiatos automaticamente."
+      ],
+      "check": [
+        "Separe 'país'. Resposta: pa-ís, com hiato."
+      ]
+    },
+    "Tritongo": {
+      "theory": [
+        "Tritongo é a sequência de semivogal, vogal e semivogal na mesma sílaba, segundo a classificação escolar.",
+        "O núcleo é a vogal central. O tritongo pode ser oral ou nasal, conforme a realização dos sons.",
+        "Três letras vocálicas consecutivas não garantem um tritongo: é necessário verificar se os três segmentos integram a mesma sílaba.",
+        "O tritongo exige uma sequência de semivogal, vogal e semivogal pertencentes à mesma sílaba. A vogal central forma o núcleo, enquanto os segmentos laterais apresentam menor proeminência. Em Uruguai e Paraguai, a última sílaba guai constitui exemplo oral na classificação tradicional. Em saguão e quão, a sequência final é tratada como tritongo nasal pela análise escolar. A identificação de três caracteres vocálicos consecutivos não é suficiente: alguns podem integrar sílabas distintas ou representar letras sem realização sonora própria em certos grupos. Por isso, é preciso partir da pronúncia e da divisão silábica, mantendo coerência com a convenção adotada no exercício."
+      ],
+      "worked": [
+        "U-ru-guai apresenta tritongo oral em guai.",
+        "Em sa-guão, a última sílaba apresenta tritongo nasal na análise escolar.",
+        "Analise U-ru-guai: a última sílaba reúne u semivocálico, a nuclear e i semivocálico. Em Pa-ra-guai ocorre a mesma estrutura. Compare com sa-guão, cuja última sílaba apresenta nasalidade na análise tradicional. Já em sa-í-a, os segmentos vocálicos estão distribuídos em núcleos distintos, de modo que não constituem tritongo. Examine também quais, palavra monossilábica cuja sequência uai é classificada como tritongo oral. Para resolver a atividade, circule o núcleo da sílaba, marque as duas semivogais e indique se existe nasalidade. Se um dos segmentos constitui núcleo independente, a classificação como tritongo não se sustenta."
+      ],
+      "warnings": [
+        "Não classifique quaisquer três vogais escritas como tritongo."
+      ],
+      "check": [
+        "Identifique o encontro em Paraguai. Resposta: tritongo oral em guai."
+      ]
+    },
+    "Divisão silábica": {
+      "theory": [
+        "A sílaba organiza os sons em torno de um núcleo vocálico. A divisão silábica segue convenções que refletem essa estrutura.",
+        "Dígrafos CH, LH e NH permanecem unidos; RR e SS são separados na divisão gráfica. Ditongos permanecem juntos, enquanto hiatos se separam.",
+        "Encontros consonantais podem permanecer unidos ou ser separados conforme sua estrutura. A análise deve respeitar a formação silábica da palavra.",
+        "A divisão silábica escrita representa a organização da palavra em unidades pronunciáveis, seguindo convenções ortográficas. Ch, lh e nh permanecem juntos, como em cha-ve, fo-lha e ba-nho; rr e ss separam-se graficamente, como em ter-ra e pas-so. Ditongos e tritongos permanecem numa mesma sílaba, enquanto hiatos se separam, como em po-e-ta. Grupos consonantais que constituem início de sílaba costumam permanecer unidos, como br em a-bra-ço; outros se distribuem entre sílabas, como em ap-to. A segmentação gráfica não implica que cada parte de um dígrafo tenha um som independente. Ela é útil para reconhecer tonicidade, translineação e regras de acentuação."
+      ],
+      "worked": [
+        "Car-ro separa RR; ni-nho mantém NH.",
+        "Sa-í-da separa o hiato; cai-xa mantém o ditongo.",
+        "Divida as palavras 'carro', 'passarinho', 'saúde', 'queijo', 'apto' e 'Paraguai'. As divisões escolares são car-ro, pas-sa-ri-nho, sa-ú-de, quei-jo, ap-to e Pa-ra-guai. Em carro e passarinho, rr e ss são separados, mas nh permanece unido. Saúde separa o hiato, queijo mantém o ditongo ei e Paraguai conserva o tritongo na última sílaba. Apto separa as consoantes p e t. Depois identifique a sílaba tônica de cada palavra e compare sua posição com o fim da palavra. Esse procedimento evita confundir separação gráfica de letras, quantidade de fonemas e quantidade de sílabas."
+      ],
+      "warnings": [
+        "Não aplique a mesma regra a todos os dígrafos."
+      ],
+      "check": [
+        "Separe 'passarinho'. Resposta: pas-sa-ri-nho."
+      ]
+    },
+    "Tonicidade e classificação": {
+      "theory": [
+        "A sílaba tônica é a sílaba de maior destaque prosódico na palavra. Sua posição determina a classificação das palavras polissilábicas.",
+        "Oxítonas têm tonicidade final, paroxítonas na penúltima sílaba e proparoxítonas na antepenúltima. A tonicidade existe independentemente de acento escrito.",
+        "Mudanças na posição tônica podem distinguir formas lexicais e gramaticais. A análise deve considerar a pronúncia e o contexto.",
+        "O destaque prosódico de uma sílaba está relacionado a propriedades como duração, intensidade e frequência fundamental, que variam conforme o contexto da fala. Na análise escolar, identifica-se a posição da sílaba tônica em relação ao fim da palavra. Abacaxi, papel e café apresentam tonicidade final; janela, mesa e fácil, penúltima; lâmpada, música e médico, antepenúltima. O acento escrito não é requisito para que a palavra seja tônica. A tonicidade também pode distinguir formas lexicais, como fábrica, substantivo, e fabrica, verbo. Em sequências de fala, palavras gramaticais átonas frequentemente se apoiam em palavras vizinhas, fenômeno diferente da classificação de oxítonas e paroxítonas."
+      ],
+      "worked": [
+        "Papel é oxítona; mesa é paroxítona.",
+        "Médico é proparoxítona; medico, forma verbal, é paroxítona.",
+        "Compare 'A fábrica produz peças' e 'A empresa fabrica peças'. No primeiro trecho, fá-bri-ca apresenta tonicidade antepenúltima, sendo proparoxítona; no segundo, fa-bri-ca apresenta tonicidade penúltima, sendo paroxítona. Faça a mesma análise com 'O público aplaudiu' e 'Eu publico textos'. Depois classifique papel, janela e música, mesmo que nem todas apresentem sinal gráfico. O resultado é oxítona, paroxítona e proparoxítona, respectivamente. Para fixar, leia cada palavra em frase natural antes de marcar a sílaba mais proeminente. A leitura contextual permite reconhecer a forma gramatical correta e impede a aplicação automática da acentuação apenas com base na grafia isolada."
+      ],
+      "warnings": [
+        "Não confunda acento gráfico com tonicidade."
+      ],
+      "check": [
+        "Classifique abacaxi, janela e lâmpada. Resposta: oxítona, paroxítona e proparoxítona."
+      ]
+    },
+    "Desafio integrado de fonologia": {
+      "theory": [
+        "A análise fonológica integra a identificação de fonemas, letras, encontros vocálicos e consonantais, estrutura silábica e tonicidade.",
+        "Comece pela pronúncia, identifique os núcleos silábicos e examine as correspondências entre letras e sons. Depois classifique os encontros e a posição tônica.",
+        "Justifique cada conclusão separadamente, pois uma palavra pode apresentar simultaneamente dígrafo, encontro vocálico e determinada classificação tônica.",
+        "A análise integrada exige distinguir níveis que se relacionam sem serem idênticos: grafemas, segmentos sonoros, núcleos silábicos, encontros vocálicos, encontros consonantais, dígrafos e tonicidade. Uma palavra pode ter um dígrafo e um ditongo simultaneamente, como queijo. Outra pode apresentar um hiato e um dígrafo, como rainha. Comece pela pronúncia indicada, compare as letras com os sons, faça a divisão silábica e classifique os encontros. Só depois identifique a sílaba tônica e, quando necessário, explique a acentuação. A contagem fonêmica depende da convenção de análise e pode exigir atenção à nasalidade e a variações regionais; as respostas devem explicitar essa convenção quando relevante."
+      ],
+      "worked": [
+        "Queijo: QU é dígrafo, EI é ditongo e a palavra é paroxítona.",
+        "Chapéu: CH é dígrafo, ÉU é ditongo e a palavra é oxítona.",
+        "Resolva uma questão com chave, táxi, saída e chapéu. Chave possui cinco letras e quatro fonemas na análise escolar usual, com dígrafo ch; táxi possui quatro letras e cinco fonemas, pois x representa /ks/. Saída apresenta hiato entre a e i, com divisão sa-í-da e tonicidade penúltima. Chapéu contém dígrafo ch e ditongo aberto decrescente éu; a palavra é oxítona. Em seguida, compare queijo e quase para determinar quando qu representa um único som consonantal. A resposta deve justificar cada característica separadamente. Uma classificação correta de tonicidade não comprova, por si só, que o estudante identificou corretamente os fonemas e os encontros."
+      ],
+      "warnings": [
+        "Não use apenas a contagem de letras para classificar a estrutura sonora."
+      ],
+      "check": [
+        "Analise 'rainha'. Resposta: ra-i-nha, hiato A-I, dígrafo NH e palavra paroxítona."
+      ]
+    }
   }
 };
