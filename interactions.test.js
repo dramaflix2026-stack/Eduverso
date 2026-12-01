@@ -10,11 +10,11 @@ function create(t){
   t.after(()=>w.close());
   const observers=[];
   w.matchMedia=()=>({matches:false,addEventListener(){},removeEventListener(){}});
-  w.IntersectionObserver=class{constructor(callback){this.callback=callback;observers.push(this)}observe(target){this.target=target}disconnect(){}};
+  w.IntersectionObserver=class{constructor(callback){this.callback=callback;this.targets=new Set();observers.push(this)}observe(target){this.targets.add(target)}unobserve(target){this.targets.delete(target)}disconnect(){this.targets.clear()}};
   w.ResizeObserver=class{constructor(callback){this.callback=callback}observe(){}disconnect(){}};
   d.getElementById('brain-model').model={materials:[]};
   for(const script of d.querySelectorAll('script:not([src])'))w.eval(script.textContent);
-  return {w,d,$:id=>d.getElementById(id),show:id=>{const el=d.getElementById(id);for(const o of observers)if(o.target===el)o.callback([{target:el,isIntersecting:true,intersectionRatio:1}])}};
+  return {w,d,$:id=>d.getElementById(id),show:id=>{const el=d.getElementById(id);for(const o of observers)if(o.targets.has(el))o.callback([{target:el,isIntersecting:true,intersectionRatio:1}])}};
 }
 test('actual inline JS: hero model state and fallback',t=>{
  const {w,$}=create(t);const model=$('brain-model'),stage=$('visual'),button=$('brain-motion');

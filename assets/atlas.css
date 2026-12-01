@@ -806,3 +806,49 @@ main{background:var(--premium-bg)}
 .lab-controls #lab-play{min-width:100px}
 @media(max-width:760px){.atlas-benefits .feature-float img,.atlas-benefits .feature-float-alveoli img{width:min(86%,285px)}.lab-slide.is-prev{transform:translateX(-36%) translateZ(-34px) rotateY(12deg) rotateZ(-7deg) scale(.86)}.lab-slide.is-next{transform:translateX(36%) translateZ(-34px) rotateY(-12deg) rotateZ(7deg) scale(.86)}.lab-controls #lab-play{min-width:91px;font-size:13px}.catalog-system-card{box-shadow:0 6px 18px #0002}.catalog-system-meta h3{font-size:14px;line-height:1.25}.catalog-system-meta p{line-height:1.45}}
 @media(prefers-reduced-motion:reduce){.lab-slide{transition:none!important}.atlas-motion-visible .lab-slide.is-active img,.atlas-motion-visible .brain-aura{animation:none!important}}
+
+/* Final mobile finish: matte model, protected interactions and editorial art frames. */
+.brain-stage model-viewer{filter:drop-shadow(0 13px 21px #0004)}
+.atlas-academic .acad-card{display:flex;flex-direction:column;justify-content:flex-start;min-height:0;background:#171020}
+.atlas-academic .acad-card:after{content:none}
+.atlas-academic .acad-art{position:relative;isolation:isolate;aspect-ratio:1.28;overflow:hidden;background:radial-gradient(ellipse at 50% 48%,#4e32664a,#171020 78%);border-bottom:1px solid #b99bea20}
+.atlas-academic .acad-art img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:center;z-index:0;background:transparent;padding:7px;transition:none}
+.atlas-academic .acad-card:nth-child(n+3) .acad-art img{object-fit:cover;object-position:center top;padding:0}
+.atlas-academic .acad-card:hover img{transform:none}
+.atlas-academic .acad-caption{flex:1;min-height:0;justify-content:flex-start;padding:13px 14px 15px}
+.atlas-academic .acad-caption h3{margin:5px 0 6px}
+.atlas-academic .acad-caption p{font-size:13px}
+.atlas-lab .lab-slide{display:flex;flex-direction:column;justify-content:center;background:radial-gradient(ellipse at center,#39214d,#181120 74%)}
+.atlas-lab .lab-slide img{position:relative;flex:1;min-height:0;width:100%;height:100%;padding:0;object-fit:contain;object-position:center}
+.atlas-lab .lab-slide.lab-cutout img{padding:12px}
+.atlas-lab .lab-slide figcaption{position:relative;flex:none;min-height:44px;display:grid;place-items:center;padding:10px 7px;background:#1b1327;border-top:1px solid #b99bea23;font-size:13px;line-height:1.3}
+.atlas-lab .lab-slide:not(.lab-cutout) img{border-radius:12px 12px 0 0}
+@media(max-width:760px){
+ .atlas-sec{padding-block:35px}
+ .atlas-demo,.atlas-benefits,.atlas-lab,.atlas-exams,.atlas-acervo,.atlas-academic,.atlas-tools,.atlas-offer{padding-block:38px}
+ .atlas-sec .sec-head{margin-bottom:18px}
+ .atlas-benefits .feature{padding-block:15px;gap:10px}
+ .atlas-benefits .feature-float{aspect-ratio:1.18}
+ .atlas-benefits .feature-copy h3{margin-top:7px;margin-bottom:8px}
+ .catalog-system-meta{padding:9px 9px 5px}
+ .catalog-system-meta h3{min-height:0;margin:7px 0 5px}
+ .catalog-system-meta p{min-height:0;margin:0 0 6px;line-height:1.4}
+ .catalog-system-meta .catalog-topics{margin-top:auto}
+ .catalog-system-meta .catalog-topics summary{min-height:44px}
+ .catalog-system-visual img{padding:5px}
+ .atlas-academic .acad-art{aspect-ratio:1.18}
+ .atlas-academic .acad-caption{padding:10px 10px 11px}
+ .atlas-academic .acad-caption p{font-size:12px;line-height:1.45}
+ .atlas-academic .acad-caption h3{font-size:15px;line-height:1.2}
+ .atlas-lab .lab-slide img{padding:0}
+ .atlas-lab .lab-slide.lab-cutout img{padding:9px}
+ .atlas-lab .lab-slide figcaption{font-size:12px;min-height:38px;padding:8px 5px}
+ .atlas-lab .lab-stack{margin-bottom:10px}
+ .atlas-lab .lab-copy{margin-top:0}
+ .mobile-buy-bar:not([hidden]){padding:4px 16px calc(4px + env(safe-area-inset-bottom,0px));background:#171120;box-shadow:0 -4px 18px #0005;gap:9px}
+ .mobile-buy-price{gap:1px}
+ .mobile-buy-price strong{font-size:20px}
+ .mobile-buy-bar .cta{min-height:44px;padding:7px 14px}
+ html.atlas-mobile-bar-enabled{scroll-padding-bottom:68px}
+}
+@media(max-width:350px){.mobile-buy-bar:not([hidden]){padding-inline:10px}.mobile-buy-price strong{font-size:18px}.atlas-academic .acad-caption{padding-inline:8px}}

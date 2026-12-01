@@ -21,6 +21,16 @@ const {createServer}=require('./server');
       await page.locator('#demo-organs button').first().waitFor();
       assert.equal(await page.locator('main>section').count(),12);
       assert.equal(await page.locator('[data-atlas-system]').count(),12);
+      assert.equal(await page.locator('.acad-art').count(),4);
+      if(width<=760){
+        await page.locator('.demo-device').evaluate(el=>{window.scrollTo(0,el.getBoundingClientRect().top+scrollY-120)});
+        await page.waitForFunction(()=>document.getElementById('mobile-buy-bar').hidden);
+        assert.equal(await page.locator('#mobile-buy-bar').isVisible(),false);
+      }
+      for(const im of await page.locator('.feature-float img').all()){
+        await im.scrollIntoViewIfNeeded();await im.evaluate(el=>el.decode());
+        assert.ok(await im.evaluate(el=>{const c=document.createElement('canvas');c.width=el.naturalWidth;c.height=el.naturalHeight;const ctx=c.getContext('2d');ctx.drawImage(el,0,0);const d=ctx.getImageData(0,0,c.width,c.height).data;let n=0;for(let j=3;j<d.length;j+=4)if(d[j]===0)n++;return n/(d.length/4)>.2;}),'real transparent pixels required');
+      }
       for(const img of await page.locator('main img:visible').all()){
        await img.scrollIntoViewIfNeeded();
        await img.evaluate(el=>el.decode());

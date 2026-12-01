@@ -44,6 +44,11 @@ test('preview HTML, assets, cache, access controls and script syntax',async t=>{
   assert.ok((html+css).includes('Final premium pass — continuous visual system'));
   assert.ok((html+css).includes('premium-metric-in'));
   assert.ok(css.includes('Atlas motion and cutout final'));
+  assert.ok(css.includes('Final mobile finish'));
+  assert.equal([...html.matchAll(/class="acad-art"/g)].length,4);
+  assert.ok(html.includes('nearControls'));
+  assert.ok(html.includes('p.setRoughnessFactor(.95)'));
+  assert.ok(!html.includes('src="/assets/academic-physiology.webp"'));
   assert.ok(css.includes('animation:premium-soft-scale'));
   assert.ok(html.includes('confirme a liberação do Atlas antes da compra.'));
   assert.equal([...html.matchAll(/href="https:\/\/pay\.kiwify\.com\.br\/[^"]+"/g)].length,1);
