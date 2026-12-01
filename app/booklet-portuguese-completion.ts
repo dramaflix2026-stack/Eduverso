@@ -4008,5 +4008,773 @@ export const portugueseCompletionEditorial: Record<string, Record<string, DeepCh
         "Corrija 'Fui a escola à pé e entreguei o trabalho à ela'. Resposta: Fui à escola a pé e entreguei o trabalho a ela."
       ]
     }
+  },
+  "Pontuação": {
+    "Ponto-final e organização": {
+      "theory": [
+        "O ponto-final delimita períodos declarativos e organiza a progressão das informações. Sua função não se reduz à representação de uma pausa na fala.",
+        "A divisão em períodos permite distribuir ideias principais e secundárias, evitando construções excessivamente longas. Cada período deve apresentar uma estrutura sintática completa no contexto.",
+        "A mudança de período pode exigir a retomada explícita de referentes ou a inclusão de conectivos para preservar a coesão.",
+        "O ponto-final encerra uma unidade sintática e discursiva, mas não exige mudança de assunto. Períodos consecutivos podem desenvolver uma mesma ideia, apresentar evidências ou introduzir contraste. A divisão de uma construção longa deve preservar as relações de sentido: separar uma oração subordinada de seu núcleo pode produzir um fragmento inadequado em escrita expositiva. Em certos gêneros, frases nominais isoladas são recursos legítimos de destaque. A revisão deve avaliar extensão, legibilidade, retomada de referentes e progressão temática, em vez de estabelecer uma quantidade arbitrária de palavras por período."
+      ],
+      "worked": [
+        "A aula terminou. Os estudantes saíram: dois acontecimentos em períodos distintos.",
+        "O resultado foi positivo. Entretanto, novos testes serão necessários: contraste preservado pelo conectivo.",
+        "Compare 'A equipe analisou os dados, identificou uma falha e decidiu repetir o teste porque o resultado era inconclusivo' com 'A equipe analisou os dados e identificou uma falha. Como o resultado era inconclusivo, decidiu repetir o teste'. A segunda versão distribui informações em dois períodos completos e preserva a relação causal. Evite escrever apenas 'Porque o resultado era inconclusivo.' como período independente nesse contexto formal, pois a dependência fica sem apoio explícito. Reescreva uma sequência longa em dois períodos e verifique se pronomes, sujeitos recuperáveis e conectivos continuam identificáveis. Explique o efeito da divisão na organização da informação."
+      ],
+      "warnings": [
+        "Evite separar uma oração subordinada necessária de sua principal sem intenção estilística."
+      ],
+      "check": [
+        "Pontue 'A prova terminou os alunos entregaram as folhas'. Resposta possível: A prova terminou. Os alunos entregaram as folhas."
+      ]
+    },
+    "Vírgula em enumerações": {
+      "theory": [
+        "A vírgula separa elementos coordenados de uma enumeração quando não estão unidos por conjunção. Os elementos podem ser palavras, grupos nominais ou orações.",
+        "Em enumerações simples, normalmente não se emprega vírgula antes do e que introduz o último elemento. Construções com repetição de conjunções ou intercalações podem seguir outras convenções.",
+        "O paralelismo facilita a leitura: os itens devem apresentar funções equivalentes. Em enumerações complexas que já contêm vírgulas internas, o ponto e vírgula pode delimitar os grupos.",
+        "A enumeração reúne elementos que ocupam posição sintática equivalente. Uma lista de materiais pode coordenar substantivos, enquanto uma sequência de procedimentos coordena verbos ou orações. O uso de vírgulas evidencia os limites entre os itens sem romper internamente um grupo nominal. Antes da conjunção e que encerra uma enumeração simples, a vírgula geralmente é dispensada; em estruturas com intercalações, repetição enfática ou outras relações entre orações, a pontuação pode exigir tratamento diferente. O paralelismo gramatical facilita identificar o que pertence a cada item. Quando elementos possuem vírgulas internas, o ponto e vírgula favorece a organização hierárquica."
+      ],
+      "worked": [
+        "Comprou livros, cadernos e lápis: enumeração nominal.",
+        "Leu o texto, destacou as ideias e respondeu às questões: enumeração de ações.",
+        "Revise 'Para o ensaio, separe uma régua um cronômetro três folhas de papel e um lápis'. A redação adequada é 'Para o ensaio, separe uma régua, um cronômetro, três folhas de papel e um lápis'. A primeira vírgula delimita a circunstância anteposta, e as demais separam itens. Compare 'Medir a peça, registrar o valor e conferir a unidade': os três infinitivos formam sequência paralela. Em uma lista de participantes com cargos, escreva 'Ana, coordenadora; Rui, técnico; e Clara, analista'. Explique por que as vírgulas internas não devem ser confundidas com os limites dos itens principais e preserve a unidade de cada grupo."
+      ],
+      "warnings": [
+        "Não separe por vírgula elementos que formam uma única unidade sintática."
+      ],
+      "check": [
+        "Pontue 'Trouxe mapas revistas jornais e livros'. Resposta: Trouxe mapas, revistas, jornais e livros."
+      ]
+    },
+    "Vírgula e vocativo": {
+      "theory": [
+        "O vocativo é um termo de chamamento dirigido ao interlocutor. Não integra o sujeito nem os complementos do verbo.",
+        "Na escrita, deve ser isolado por vírgula ou vírgulas conforme sua posição inicial, medial ou final. Essa marcação pode distinguir o chamamento de outras funções sintáticas.",
+        "Em diálogos e mensagens, a ausência da vírgula pode modificar a interpretação. Identifique quem fala, a quem se dirige e qual é a estrutura da oração.",
+        "O vocativo estabelece contato direto com o destinatário do enunciado, podendo expressar chamamento, pedido, advertência ou identificação do interlocutor. Sua presença não determina o sujeito gramatical da oração. Em uma ordem dirigida a você, por exemplo, o sujeito pode estar subentendido, e o nome chamado permanece fora dessa relação sintática. A posição do vocativo modifica a distribuição da informação, mas exige isolamento adequado: inicial com vírgula posterior, medial com duas vírgulas e final com vírgula anterior. A omissão do sinal pode produzir interpretação diferente, sobretudo em mensagens curtas e diálogos."
+      ],
+      "worked": [
+        "Ana, entregue o relatório: Ana é vocativo.",
+        "Entregue, Ana, o relatório: vocativo intercalado.",
+        "Compare 'João, revise o relatório' e 'João revisa o relatório'. Na primeira, João é vocativo e o verbo revise expressa pedido; na segunda, João é sujeito da declaração. Em 'Por favor, Clara, confira a unidade', Clara está intercalado e precisa de isolamento. Reescreva a ordem com vocativo final: 'Confira a unidade, Clara'. Compare ainda 'Vamos estudar, pessoal' com 'O pessoal vai estudar': apenas a primeira se dirige diretamente ao grupo. Identifique o verbo, seu sujeito expresso ou recuperável e o destinatário do enunciado. Explique por que não se deve inserir vírgula entre sujeito e verbo ao confundir sujeito com chamamento."
+      ],
+      "warnings": [
+        "Não confunda vocativo com sujeito expresso."
+      ],
+      "check": [
+        "Pontue 'Professor posso entrar?'. Resposta: Professor, posso entrar?"
+      ]
+    },
+    "Vírgula e aposto explicativo": {
+      "theory": [
+        "O aposto explicativo acrescenta informação sobre um termo nominal já identificado. Normalmente é isolado por vírgulas, travessões ou parênteses.",
+        "O aposto especificativo, por sua vez, delimita ou identifica o referente e geralmente não recebe vírgulas, como em rio Amazonas.",
+        "A distinção depende da relação entre os termos. Quando o aposto explicativo aparece no interior da oração, os dois limites da intercalação precisam ser marcados.",
+        "O aposto explicativo estabelece relação de esclarecimento ou identificação adicional com um termo nominal. Pode apresentar uma profissão, uma caracterização ou outra informação sobre referente já delimitado. Quando intercalado, seus dois limites devem ser indicados, permitindo que a estrutura principal permaneça legível. O aposto especificativo, por sua vez, integra a identificação do referente e geralmente não recebe isolamento, como em cidade de Santos na análise escolar pertinente. Travessões e parênteses também podem marcar informações explicativas, com diferentes efeitos de destaque. A distinção depende da função referencial da expressão, não apenas de sua posição ao lado de outro substantivo."
+      ],
+      "worked": [
+        "Machado de Assis, escritor brasileiro, nasceu no Rio de Janeiro: aposto explicativo.",
+        "O rio Amazonas atravessa uma extensa região: aposto especificativo.",
+        "Analise 'A coordenadora, responsável pelo projeto, apresentou o relatório'. A expressão responsável pelo projeto acrescenta esclarecimento e está isolada por duas vírgulas. Retire-a: 'A coordenadora apresentou o relatório', preservando a estrutura central. Em 'O pesquisador Paulo apresentou os dados', Paulo pode especificar qual pesquisador está sendo mencionado, sem vírgulas. Compare 'Paulo, pesquisador do laboratório, apresentou os dados', em que a caracterização é adicional. Reescreva a última frase com travessões, mantendo o isolamento. Explique por que deixar somente a primeira vírgula da intercalação comprometeria a leitura e por que não se deve isolar automaticamente todo nome colocado após outro."
+      ],
+      "warnings": [
+        "Não use somente uma vírgula para abrir um aposto intercalado sem fechá-lo."
+      ],
+      "check": [
+        "Pontue 'Brasília capital do Brasil foi inaugurada em 1960'. Resposta: Brasília, capital do Brasil, foi inaugurada em 1960."
+      ]
+    },
+    "Vírgula e adjunto adverbial": {
+      "theory": [
+        "Adjuntos adverbiais expressam circunstâncias como tempo, lugar, modo e causa. Sua posição e extensão influenciam o emprego da vírgula.",
+        "Adjuntos longos deslocados para o início da oração são normalmente separados por vírgula. Com adjuntos curtos antepostos, a vírgula pode ser facultativa, conforme a clareza e a ênfase.",
+        "Adjuntos intercalados podem ser isolados por duas vírgulas. Na posição final habitual, a vírgula geralmente é dispensada, salvo razões específicas de sentido ou destaque.",
+        "Adjuntos adverbiais podem indicar quando, onde, como ou em que circunstâncias ocorre uma ação. A pontuação considera a posição, a extensão e o efeito discursivo desses constituintes. Expressões longas antepostas costumam ser delimitadas por vírgula, facilitando a identificação do núcleo da oração. Com adjuntos curtos, como ontem, a pontuação pode ser facultativa em muitas construções. Uma intercalação marcada precisa ter limites claros, enquanto o adjunto final em posição habitual geralmente não exige vírgula. A leitura deve distinguir adjuntos de complementos selecionados pelo verbo, pois separar um complemento por simples pausa pode contrariar a estrutura."
+      ],
+      "worked": [
+        "Durante a última semana de aulas, os alunos revisaram o conteúdo.",
+        "Ontem estudamos ou Ontem, estudamos: duas possibilidades para adjunto curto.",
+        "Compare 'Durante a primeira etapa da pesquisa, a equipe conferiu as amostras' e 'A equipe conferiu as amostras durante a primeira etapa da pesquisa'. Na primeira, o adjunto longo anteposto é delimitado; na segunda, ocupa posição final habitual. Em 'A equipe, durante a primeira etapa, conferiu as amostras', duas vírgulas marcam a intercalação. Com ontem, as versões 'Ontem a equipe trabalhou' e 'Ontem, a equipe trabalhou' são possíveis conforme o destaque. Analise 'A equipe precisa de recursos': de recursos é complemento regencial, não simples circunstância deslocável. Identifique a função antes de justificar a pontuação e preserve os vínculos sintáticos."
+      ],
+      "warnings": [
+        "Não estabeleça uma quantidade fixa de palavras como critério universal."
+      ],
+      "check": [
+        "Pontue 'Após a conclusão de todas as atividades os estudantes saíram'. Resposta: Após a conclusão de todas as atividades, os estudantes saíram."
+      ]
+    },
+    "Vírgula entre sujeito e verbo": {
+      "theory": [
+        "Na ordem sintática regular, não se emprega vírgula para separar diretamente o sujeito de seu verbo. A extensão do sujeito não altera essa regra.",
+        "Também não se separa normalmente o verbo de seus complementos por vírgula. A pontuação deve respeitar as relações sintáticas fundamentais.",
+        "Uma intercalação entre sujeito e verbo pode exigir duas vírgulas, sem que isso represente separação indevida dos constituintes. Identifique o segmento intercalado.",
+        "O sujeito e o predicado mantêm uma relação estrutural que não deve ser rompida por vírgula isolada na ordem regular. Mesmo grupos nominais extensos, com complementos e modificadores, continuam ligados ao verbo. Uma pausa respiratória durante a leitura não autoriza automaticamente a separação gráfica. Entretanto, elementos parentéticos, apostos e explicativas podem aparecer entre sujeito e verbo, sendo delimitados por dois sinais. Nesse caso, as vírgulas não separam diretamente sujeito e verbo, mas marcam os limites da intercalação. O mesmo cuidado vale para o vínculo entre verbo e complemento, que normalmente não recebe uma vírgula isolada."
+      ],
+      "worked": [
+        "Os resultados dos testes foram divulgados: sem vírgula.",
+        "Os resultados, segundo a equipe, foram divulgados: intercalação isolada.",
+        "Corrija 'Os resultados das análises realizadas durante a semana, foram publicados'. A forma adequada é 'Os resultados das análises realizadas durante a semana foram publicados', pois todo o grupo nominal constitui sujeito. Compare 'Os resultados, segundo a coordenadora, foram publicados': as duas vírgulas isolam uma informação intercalada. Retire esse segmento e verifique que sujeito e verbo ficam juntos. Em 'A equipe revisou, os documentos', a vírgula separa indevidamente o verbo do objeto direto. Reescreva 'A equipe revisou, com atenção, os documentos', se a intenção for destacar o adjunto intercalado. Explique cada escolha pela estrutura, e não pela extensão ou pausa."
+      ],
+      "warnings": [
+        "Não insira vírgula apenas porque o sujeito é longo."
+      ],
+      "check": [
+        "Corrija 'A maioria dos participantes da pesquisa, respondeu ao formulário'. Resposta: A maioria dos participantes da pesquisa respondeu ao formulário."
+      ]
+    },
+    "Vírgula e orações adjetivas": {
+      "theory": [
+        "Orações adjetivas restritivas delimitam o conjunto referido pelo antecedente e não são isoladas por vírgulas. Orações explicativas acrescentam informação sobre referente já identificado e são isoladas.",
+        "A pontuação altera o alcance da afirmação. Uma oração restritiva seleciona um subconjunto; uma explicativa apresenta a propriedade como informação adicional sobre o conjunto referido.",
+        "Para decidir, identifique o antecedente e interprete se a propriedade é necessária à delimitação do referente. Não escolha a pontuação apenas pela presença do pronome relativo.",
+        "A pontuação das orações relativas interfere diretamente na referência. A restritiva integra a descrição necessária à delimitação dos referentes; a explicativa acrescenta uma informação sobre um conjunto já identificado. A presença de vírgulas pode alterar quais elementos estão abrangidos por uma afirmação, o que é especialmente relevante em avisos, contratos e instruções. A interpretação deve partir da intenção sustentada pelo contexto. Não se presume que toda oração introduzida por que seja adjetiva: que também pode introduzir oração substantiva. Identifique o antecedente e a função do relativo antes de decidir entre isolamento e integração."
+      ],
+      "worked": [
+        "Os candidatos que estudaram passaram: referência restrita aos que estudaram.",
+        "Os candidatos, que estudaram, passaram: informação adicional sobre todos os candidatos referidos.",
+        "Compare 'Os equipamentos que passaram na inspeção serão liberados' e 'Os equipamentos, que passaram na inspeção, serão liberados'. A primeira restringe a liberação aos equipamentos aprovados; a segunda apresenta a aprovação como informação sobre o conjunto referido. Em uma instrução, inserir vírgulas pode modificar a abrangência da autorização. Em 'A coordenadora afirmou que os equipamentos passaram na inspeção', que introduz complemento substantivo, sem antecedente relativo. Reescreva uma regra de acesso usando restritiva e uma descrição do grupo usando explicativa. Identifique o antecedente, marque os limites da oração e explique o efeito semântico da pontuação escolhida."
+      ],
+      "warnings": [
+        "Não trate as duas construções como semanticamente equivalentes."
+      ],
+      "check": [
+        "Explique 'Os livros que estavam danificados foram retirados'. Resposta: somente os livros identificados como danificados são abrangidos pela afirmação."
+      ]
+    },
+    "Ponto e vírgula": {
+      "theory": [
+        "O ponto e vírgula delimita segmentos relacionados dentro de um período, especialmente quando há enumerações complexas ou orações extensas.",
+        "Pode separar grupos que já contêm vírgulas internas, tornando visível a hierarquia da enumeração. Também pode separar orações coordenadas cuja relação se deseja manter explícita.",
+        "Sua escolha depende da organização sintática e discursiva. Não substitui automaticamente qualquer vírgula ou ponto-final.",
+        "O ponto e vírgula permite delimitar unidades relativamente extensas mantendo sua associação dentro de um período. É especialmente útil em enumerações cujos itens possuem explicações internas separadas por vírgulas. Também pode estabelecer divisão entre orações coordenadas relacionadas, sobretudo quando cada uma já apresenta pontuação interna. O sinal não substitui uma vírgula exigida para vocativo ou aposto, nem deve ser inserido entre sujeito e verbo. Em prosa expositiva, sua escolha em vez de ponto-final depende da proximidade discursiva entre os segmentos. O leitor deve perceber a hierarquia entre os constituintes e o vínculo lógico que permanece."
+      ],
+      "worked": [
+        "Participaram Ana, da direção; Paulo, da secretaria; e Clara, da biblioteca.",
+        "A primeira etapa terminou; a segunda ainda depende de aprovação.",
+        "Organize 'Na primeira etapa, coletamos dados, na segunda, revisamos registros, na terceira, publicamos o relatório'. Uma versão clara é 'Na primeira etapa, coletamos dados; na segunda, revisamos registros; na terceira, publicamos o relatório'. As vírgulas internas delimitam adjuntos; os pontos e vírgulas separam etapas. Compare 'A coleta terminou; entretanto, a revisão continua' e 'A coleta terminou. Entretanto, a revisão continua'. Ambas organizam o contraste, com diferente divisão do período. Monte uma enumeração de setores acompanhados de responsáveis, utilizando vírgulas dentro de cada item e ponto e vírgula entre eles. Justifique a hierarquia sem tratar o sinal como mera pausa de duração intermediária."
+      ],
+      "warnings": [
+        "Não empregue ponto e vírgula entre verbo e objeto apenas para produzir uma pausa."
+      ],
+      "check": [
+        "Pontue 'Vieram Ana de Recife Paulo de Salvador e Clara de Natal'. Resposta possível: Vieram Ana, de Recife; Paulo, de Salvador; e Clara, de Natal."
+      ]
+    },
+    "Dois-pontos, travessão e aspas": {
+      "theory": [
+        "Os dois-pontos introduzem frequentemente explicações, enumerações e citações anunciadas. A relação entre o segmento introdutório e o conteúdo seguinte deve ser clara.",
+        "O travessão pode marcar fala direta ou delimitar uma intercalação. As aspas delimitam citações, palavras mencionadas como objetos de análise e determinados usos especiais.",
+        "A escolha dos sinais depende do gênero textual e da intenção comunicativa. Em citações, preserve a distinção entre a voz do autor e a voz citada.",
+        "Os dois-pontos anunciam informação relacionada ao segmento anterior, como uma explicação, exemplificação, lista ou fala direta. O travessão pode indicar mudança de interlocutor em diálogos ou delimitar comentário intercalado. Aspas assinalam citação, menção linguística ou uso especial, devendo preservar a distinção entre formulação própria e conteúdo citado. Em citações reais, é necessário respeitar a redação original e identificar a fonte conforme o gênero textual. Os sinais não são intercambiáveis em todas as situações: a escolha depende de sua função sintática e discursiva. A pontuação interna e externa de citações exige observar o alcance de cada enunciado."
+      ],
+      "worked": [
+        "Precisamos de três itens: papel, lápis e régua.",
+        "A professora afirmou: “A revisão será amanhã.”",
+        "Considere este diálogo fictício: a professora anunciou: “A atividade será entregue amanhã.” Os dois-pontos introduzem a fala, e as aspas delimitam o enunciado citado. Em narrativa dialogada, pode-se escrever '— A atividade será entregue amanhã — informou a professora.' O travessão organiza a passagem entre fala e comentário narrativo. Compare 'O termo “sujeito” designa uma função sintática', em que as aspas destacam a palavra mencionada, não uma fala alheia. Em 'O relatório — ainda incompleto — foi devolvido', os travessões marcam intercalação. Reescreva uma enumeração anunciada por dois-pontos e explique a função de cada sinal empregado."
+      ],
+      "warnings": [
+        "Não utilize aspas para atribuir a alguém uma fala não comprovada."
+      ],
+      "check": [
+        "Pontue 'O aviso dizia entrada proibida'. Resposta possível: O aviso dizia: “Entrada proibida.”"
+      ]
+    },
+    "Revisão de pontuação": {
+      "theory": [
+        "A revisão começa pela delimitação dos períodos e pela identificação de sujeitos, verbos, complementos e orações. Depois são examinados os elementos deslocados ou intercalados.",
+        "Verifique enumerações, vocativos, apostos e relações entre orações. A pontuação deve preservar tanto a estrutura sintática quanto o sentido pretendido.",
+        "Leia novamente o texto para avaliar clareza, progressão e possíveis ambiguidades. A leitura em voz alta auxilia na revisão, mas não substitui os critérios gramaticais.",
+        "A revisão de pontuação começa pelo reconhecimento dos limites dos períodos e das relações internas das orações. Identifique sujeito, verbo, complementos, elementos coordenados e segmentos subordinados. Em seguida, examine chamamentos, esclarecimentos intercalados, circunstâncias deslocadas e enumerações. Uma pontuação gramaticalmente possível pode ainda gerar ambiguidade referencial ou organização pouco clara. A revisão deve verificar o sentido que o autor pretende sustentar, especialmente quando vírgulas distinguem restrição de explicação. Não se deve inserir sinais somente para reproduzir pausas da fala. A leitura final precisa confirmar a coesão entre períodos e a delimitação adequada das intercalações."
+      ],
+      "worked": [
+        "Alunos, entreguem os trabalhos: vocativo isolado.",
+        "Os trabalhos, que estavam completos, foram avaliados: oração explicativa intercalada.",
+        "Revise 'Alunos entreguem os relatórios que foram revisados. Os resultados dos testes, serão divulgados amanhã segundo a coordenação'. Uma versão é 'Alunos, entreguem os relatórios que foram revisados. Os resultados dos testes serão divulgados amanhã, segundo a coordenação'. A primeira vírgula isola o vocativo; a relativa restritiva permanece integrada; elimina-se a vírgula indevida entre sujeito e verbo. O segmento final pode ser delimitado para destacar a fonte. Compare com 'Os relatórios, que foram revisados, devem ser entregues', em que a explicativa altera o alcance. Justifique as decisões e registre leituras alternativas quando a intenção original não estiver determinada."
+      ],
+      "warnings": [
+        "Não fundamente todas as decisões exclusivamente em pausas da fala."
+      ],
+      "check": [
+        "Pontue 'Durante a reunião Ana apresentou os resultados mas o diretor solicitou revisão'. Resposta: Durante a reunião, Ana apresentou os resultados, mas o diretor solicitou revisão."
+      ]
+    }
+  },
+  "Colocação pronominal": {
+    "Pronomes átonos e posições": {
+      "theory": [
+        "Pronomes oblíquos átonos como me, te, se, o, a, lhe e nos associam-se ao verbo e desempenham funções sintáticas distintas.",
+        "Próclise é a posição anterior ao verbo; ênclise, a posterior; mesóclise, a inserção entre o radical verbal e a terminação do futuro.",
+        "A colocação depende da estrutura sintática e do registro. A tradição normativa escrita apresenta convenções diferentes de muitos usos espontâneos brasileiros.",
+        "Os pronomes oblíquos átonos dependem prosodicamente de formas verbais e podem representar diferentes complementos ou participar de construções reflexivas e pronominais. Próclise, ênclise e mesóclise descrevem sua posição relativamente ao verbo, não sua função sintática. Um mesmo pronome pode ocupar posições diferentes mantendo a referência. A norma-padrão tradicional considera fatores como negação, subordinação, modo e tempo verbal. No português brasileiro contemporâneo, a próclise possui distribuição mais ampla, especialmente na fala. A adequação deve considerar o gênero textual, sem confundir a escolha da posição com a seleção do pronome exigido pela regência."
+      ],
+      "worked": [
+        "Não me avisou: próclise.",
+        "Avisou-me: ênclise.",
+        "Compare 'Não me avisou', 'Avisou-me' e 'Avisar-me-á'. Me representa o participante informado nas três frases, mas ocupa respectivamente posição anterior, posterior e interna à forma de futuro. Em 'Entregou-lhe o formulário', lhe representa o destinatário; em 'Entregou-o ao responsável', o representa o formulário. A posição posterior não torna os dois pronomes equivalentes em função. Reescreva 'Informaram-me sobre o prazo' introduzindo negação: 'Não me informaram sobre o prazo'. Identifique o verbo de apoio, a função do pronome e o fator que determina a posição em cada construção. Explique por que regência e colocação são análises complementares."
+      ],
+      "warnings": [
+        "Não confunda posição do pronome com sua função sintática."
+      ],
+      "check": [
+        "Classifique 'Dir-lhe-ei'. Resposta: mesóclise."
+      ]
+    },
+    "Próclise com negação": {
+      "theory": [
+        "Palavras negativas como não, nunca e jamais favorecem a próclise na norma-padrão quando integram a mesma oração do verbo.",
+        "O pronome aparece antes do verbo ao qual se associa. A negação deve efetivamente incidir sobre a construção verbal analisada.",
+        "Em locuções verbais, existem possibilidades adicionais de colocação. Convém distinguir essas construções dos casos com um único verbo.",
+        "Palavras negativas ligadas à oração, como não, nunca, jamais e ninguém em construções pertinentes, favorecem a posição anterior do pronome na tradição normativa. A regra precisa ser aplicada ao verbo pertencente ao mesmo domínio sintático: uma negação situada em oração anterior não determina automaticamente a colocação em outra oração. Em locuções, a presença de auxiliar e forma nominal amplia as possibilidades e exige análise específica. A próclise mantém o pronome separado graficamente do verbo. Antes de corrigir, verifique se a palavra negativa realmente exerce incidência sobre a construção em que se encontra o pronome."
+      ],
+      "worked": [
+        "Não me disseram a verdade.",
+        "Nunca se esqueceu do compromisso.",
+        "Corrija 'Não disseram-me o resultado' para 'Não me disseram o resultado', conforme a norma-padrão escolar. Em 'Nunca se esqueceram do prazo', nunca favorece próclise e se integra à construção pronominal. Compare 'Não recebi resposta. Informaram-me posteriormente', em que a negação do primeiro período não atrai o pronome da oração independente seguinte. Em 'Não me tinham enviado o arquivo', o pronome aparece antes do auxiliar. Reescreva 'Comunique-lhe a decisão' como ordem negativa: 'Não lhe comunique a decisão'. Identifique a palavra negativa, o verbo associado e os limites da oração antes de justificar a alteração."
+      ],
+      "warnings": [
+        "Evite 'Não disseram-me' na escrita formal."
+      ],
+      "check": [
+        "Corrija 'Jamais contou-me isso'. Resposta: Jamais me contou isso."
+      ]
+    },
+    "Próclise com relativos": {
+      "theory": [
+        "Pronomes relativos introduzem orações subordinadas adjetivas e favorecem a próclise na norma-padrão.",
+        "Identifique o verbo da oração relativa e o pronome átono associado a ele. O relativo pode exercer função sintática diferente da desempenhada pelo pronome átono.",
+        "A presença de um antecedente ajuda a distinguir o relativo que da conjunção integrante. Ambos podem introduzir contextos de próclise.",
+        "Pronomes relativos introduzem orações subordinadas que modificam um antecedente e constituem fatores tradicionais de próclise. O relativo pode exercer função interna de sujeito, objeto ou outro constituinte, independentemente da função do pronome oblíquo átono. Em 'A pessoa a quem me referi', a quem representa complemento regencial e me integra o verbo referir-se. É importante preservar a preposição exigida pelo relativo e posicionar o átono de acordo com a estrutura da oração subordinada. O que relativo distingue-se do que integrante pela retomada de antecedente, embora ambos possam introduzir construções que favorecem a próclise."
+      ],
+      "worked": [
+        "O aluno que me ajudou chegou.",
+        "A pessoa a quem se referiu saiu.",
+        "Revise 'O documento que entregaram-me chegou' para 'O documento que me entregaram chegou'. Que retoma documento como objeto direto, enquanto me representa destinatário da entrega. Em 'A professora que nos orientou chegou', que exerce função de sujeito e nos representa o grupo orientado. Compare 'A professora afirmou que nos orientaria': nesse caso, que introduz uma oração substantiva sem antecedente relativo. Em 'A questão à qual me referi foi resolvida', à qual preserva a regência e me antecede o verbo. Identifique o antecedente quando houver, delimite a subordinada e explique por que os dois pronomes desempenham funções distintas."
+      ],
+      "warnings": [
+        "Não desloque o pronome para depois do verbo em uma relativa formal simples."
+      ],
+      "check": [
+        "Corrija 'O livro que entregaram-me chegou'. Resposta: O livro que me entregaram chegou."
+      ]
+    },
+    "Próclise com conjunções subordinativas": {
+      "theory": [
+        "Conjunções subordinativas introduzem orações dependentes e geralmente determinam próclise na norma-padrão.",
+        "Conectivos como quando, embora, se e porque podem estabelecer relações temporais, concessivas, condicionais ou causais. O pronome átono precede o verbo da subordinada.",
+        "Delimite a oração subordinada antes de aplicar a regra, pois a posição pronominal da oração principal pode seguir critérios diferentes.",
+        "Conjunções subordinativas delimitam orações dependentes e, na norma-padrão tradicional, geralmente favorecem a próclise do pronome ligado ao verbo subordinado. Se, quando, embora e porque podem introduzir relações diversas, cuja interpretação deve ser examinada no contexto. A presença do conectivo não altera automaticamente a posição pronominal de verbos da oração principal. A análise começa pela separação das orações e identificação do pronome e de seu verbo. Em construções com locução, devem ser consideradas também as regras de colocação junto ao auxiliar e à forma nominal, evitando aplicar mecanicamente o padrão de verbo simples."
+      ],
+      "worked": [
+        "Quando me chamaram, entrei.",
+        "Embora se esforçasse, não terminou.",
+        "Compare 'Quando me chamarem, responderei' e 'Embora se esforçasse, não conseguiu concluir'. Quando e embora introduzem subordinadas e favorecem a posição anterior dos átonos. Corrija 'Se avisarem-nos, poderemos comparecer' para 'Se nos avisarem, poderemos comparecer'. Em 'Quando me chamaram, apresentei-me', me precede o verbo da subordinada e aparece depois do verbo da principal em construção tradicional possível. Reescreva uma oração causal contendo pronome átono: 'Saí porque me chamaram'. Identifique o conectivo, a relação semântica e o verbo ao qual o pronome pertence. Explique por que a regra não deve atravessar indiscriminadamente os limites oracionais."
+      ],
+      "warnings": [
+        "Não estenda automaticamente a influência do conectivo ao verbo de outra oração."
+      ],
+      "check": [
+        "Corrija 'Se avisarem-me, comparecerei'. Resposta: Se me avisarem, comparecerei."
+      ]
+    },
+    "Ênclise em início de oração formal": {
+      "theory": [
+        "Na tradição normativa, evita-se iniciar uma oração independente com pronome oblíquo átono. A ênclise é uma solução quando não há fator de próclise.",
+        "No português brasileiro falado e em textos informais, a próclise inicial é frequente e natural. A adequação depende do gênero e do registro solicitado.",
+        "A regra formal não deve ser aplicada indiscriminadamente aos futuros do indicativo, que apresentam condições próprias para mesóclise ou próclise.",
+        "A tradição normativa da escrita recomenda evitar pronome átono em início absoluto de oração independente, empregando ênclise quando a construção não apresenta fator de próclise e admite a posição posterior. Essa convenção não descreve integralmente a fala brasileira, em que construções como me avise são amplamente utilizadas. A adaptação ao registro formal deve distinguir preferência normativa e uso linguístico efetivo. Futuros simples apresentam tratamento tradicional próprio, e imperativos negativos favorecem próclise. A ênclise é marcada por hífen entre verbo e pronome; certas combinações exigem alterações gráficas na forma verbal ou pronominal."
+      ],
+      "worked": [
+        "Informaram-me sobre a reunião.",
+        "Entregou-se o documento ao responsável.",
+        "Transforme a mensagem informal 'Me informe quando terminar' em 'Informe-me quando terminar', se o exercício exigir o padrão tradicional formal. Compare 'Não me informe antes da conferência': a negação exige posição anterior. Em 'Informaram-me sobre a alteração', o pronome aparece depois do verbo no início da oração. Já em 'Informar-me-ão sobre a alteração', o futuro simples admite mesóclise no registro tradicional. Reescreva um pedido administrativo usando ênclise e outro usando construção sem pronome átono inicial, como 'Peço que me informe'. Explique as diferenças de registro e por que não se deve condenar automaticamente a construção coloquial."
+      ],
+      "warnings": [
+        "Não trate a próclise inicial cotidiana como sinal de incapacidade linguística."
+      ],
+      "check": [
+        "Reescreva formalmente 'Me avisaram ontem'. Resposta: Avisaram-me ontem."
+      ]
+    },
+    "Ênclise com imperativo afirmativo": {
+      "theory": [
+        "No imperativo afirmativo, a tradição normativa geralmente posiciona o pronome átono depois do verbo.",
+        "O imperativo negativo apresenta comportamento diferente, pois a palavra negativa favorece a próclise.",
+        "A combinação com o pronome pode exigir alterações gráficas, sobretudo com o, a, os e as após formas terminadas em r, s ou z.",
+        "O imperativo afirmativo, segundo a convenção tradicional, favorece a colocação posterior do pronome átono quando não há fator de próclise aplicável. Em pedidos e instruções, formas como diga-me e ajude-me exemplificam essa posição. No imperativo negativo, a palavra não favorece a próclise. A ligação de o, a, os e as a formas terminadas em r, s ou z pode envolver supressão da consoante e uso de lo, la, los ou las, conforme a construção. A grafia exige hífen e eventual ajuste de acentuação. A escolha do pronome deve preservar a função de complemento."
+      ],
+      "worked": [
+        "Ajude-me com a tarefa.",
+        "Não me interrompa: imperativo negativo.",
+        "Compare 'Ajude-me a conferir os dados' e 'Não me ajude durante a avaliação'. A primeira apresenta imperativo afirmativo com ênclise; a segunda, imperativo negativo com próclise. Em 'Entregue-o ao responsável', o retoma um objeto masculino singular; em 'Entregue-lhe o formulário', lhe indica destinatário. Compare com o infinitivo 'entregá-lo', em que o r final é suprimido e a forma verbal recebe acento conforme as regras. Reescreva 'Mostre-me a solução' como instrução negativa: 'Não me mostre a solução'. Identifique modo verbal, presença de negação, função do pronome e ajustes gráficos necessários."
+      ],
+      "warnings": [
+        "Não aplique a ênclise afirmativa automaticamente ao imperativo negativo."
+      ],
+      "check": [
+        "Reescreva 'Me explique o exercício' segundo a colocação tradicional. Resposta: Explique-me o exercício."
+      ]
+    },
+    "Mesóclise com futuro": {
+      "theory": [
+        "A mesóclise ocorre tradicionalmente com o futuro do presente ou do pretérito do indicativo, quando não há fator que determine próclise.",
+        "O pronome é inserido entre a base verbal e a terminação do futuro, com hífens. É uma construção característica de registros formais e hoje pouco frequente na fala brasileira.",
+        "Quando existe palavra atrativa, emprega-se a próclise. A ênclise diretamente após a forma simples do futuro não corresponde à convenção tradicional.",
+        "Na tradição normativa, a mesóclise é empregada com futuros simples do presente ou do pretérito quando não há elemento que exija próclise. A construção insere o pronome entre a base do futuro e a desinência, com hífens. Exemplos incluem comunicar-lhe-ei e comunicar-lhe-ia. Com negação ou outro fator atrativo, emprega-se a posição anterior: não lhe comunicarei. A mesóclise é rara na comunicação cotidiana brasileira e pode soar excessivamente cerimoniosa. Em textos profissionais, uma reformulação com futuro perifrástico ou outra construção pode oferecer naturalidade sem abandonar a clareza. O exercício escolar, entretanto, pode solicitar especificamente a forma tradicional."
+      ],
+      "worked": [
+        "Enviar-lhe-ei o relatório.",
+        "Não lhe enviarei o relatório: próclise por negação.",
+        "Compare 'Enviar-lhe-ei o relatório' e 'Não lhe enviarei o relatório'. A primeira apresenta mesóclise em futuro do presente; a segunda, próclise motivada pela negação. Em 'Enviar-lhe-ia o relatório se pudesse', a mesóclise aparece no futuro do pretérito, sem fator atrativo na oração principal. Uma reformulação possível é 'Vou lhe enviar o relatório', construção corrente no português brasileiro, ou 'Vou enviar o relatório a você'. Identifique a base verbal e a desinência em cada futuro simples. Corrija a forma tradicional inadequada 'Enviarei-lhe o relatório' para 'Enviar-lhe-ei o relatório', se o exercício exigir a convenção normativa clássica."
+      ],
+      "warnings": [
+        "Não escreva 'Enviarei-lhe' em exercício de colocação tradicional."
+      ],
+      "check": [
+        "Reescreva com mesóclise 'Eu lhe contaria a verdade', omitindo o sujeito. Resposta: Contar-lhe-ia a verdade."
+      ]
+    },
+    "Colocação em locuções verbais": {
+      "theory": [
+        "Locuções verbais combinam um auxiliar e um verbo principal em forma nominal. A colocação do pronome admite possibilidades condicionadas pela estrutura e pelo registro.",
+        "Com infinitivo ou gerúndio, pode ocorrer ênclise ao verbo principal ou colocação junto ao auxiliar, conforme a construção. Com particípio, não se emprega ênclise ao particípio na norma-padrão.",
+        "Fatores de próclise influenciam a posição junto ao auxiliar. No português brasileiro, a posição entre os verbos sem hífen também é frequente.",
+        "Nas locuções, o pronome pode associar-se ao auxiliar ou ao verbo principal conforme a estrutura, a forma nominal e a convenção de registro. Com infinitivo, a ênclise ao verbo principal é frequente na escrita formal: quero ajudá-lo. Em construções com particípio, não se recomenda ligar o pronome diretamente ao particípio por ênclise. A próclise ao auxiliar pode ser exigida por fatores atrativos, como em não me tinham avisado. No português brasileiro, a posição do pronome entre os verbos sem hífen é amplamente empregada. O exame deve distinguir formas admitidas, variantes de registro e construções inadequadas à norma solicitada."
+      ],
+      "worked": [
+        "Quero ajudá-lo: ênclise ao infinitivo.",
+        "Não me tinham avisado: próclise ao auxiliar.",
+        "Compare 'Quero ajudá-lo', 'Posso lhe explicar o procedimento' e 'Não me tinham avisado'. A primeira liga o pronome ao infinitivo; a segunda representa colocação corrente no português brasileiro entre auxiliar e verbo principal; a terceira apresenta próclise ao auxiliar em tempo composto. Corrija 'Tinham avisado-me' para 'Tinham-me avisado', conforme a construção tradicional sem fator atrativo, ou reformule com sujeito expresso e próclise adequada ao registro. Em 'Não quero ajudá-lo', a ênclise ao infinitivo permanece possível. Identifique auxiliar e forma nominal e explique por que a regra de particípio não deve ser aplicada ao infinitivo."
+      ],
+      "warnings": [
+        "Evite 'tinham avisado-me' na escrita formal."
+      ],
+      "check": [
+        "Corrija 'Ela tinha explicado-me o assunto'. Resposta: Ela tinha-me explicado o assunto, ou Ela me tinha explicado o assunto."
+      ]
+    },
+    "Variação entre fala e escrita": {
+      "theory": [
+        "A colocação pronominal varia entre registros, regiões e variedades do português. A próclise é particularmente produtiva no português brasileiro.",
+        "A norma-padrão escolar conserva convenções de ênclise e mesóclise que podem divergir da fala cotidiana. Textos jurídicos, acadêmicos e informais apresentam diferentes expectativas.",
+        "A competência linguística inclui reconhecer essas diferenças e adaptar a escrita à situação comunicativa, sem desvalorizar variedades legítimas.",
+        "A distribuição dos clíticos varia historicamente, regionalmente e conforme a situação comunicativa. No português brasileiro, a próclise inicial e a posição entre verbos são comuns em interações espontâneas, enquanto materiais escolares frequentemente ensinam convenções tradicionais de ênclise e mesóclise. Uma descrição linguística reconhece os padrões efetivamente utilizados; uma atividade normativa solicita adequação a determinada convenção. Os dois objetivos não devem ser confundidos. Em mensagens formais, clareza e naturalidade também podem ser obtidas por reformulação, sem necessidade de construções excessivamente rebuscadas. A seleção de registro não implica hierarquizar a capacidade linguística dos falantes."
+      ],
+      "worked": [
+        "Me conta depois: uso coloquial brasileiro.",
+        "Conte-me depois: colocação tradicional formal.",
+        "Compare 'Me avisa quando chegar', comum na conversa informal, e 'Avise-me quando chegar', opção tradicional de escrita formal. Outra reformulação é 'Por favor, avise quando chegar', se o destinatário da informação estiver claro. Em 'Não me avise durante a reunião', a posição anterior é compatível com a norma tradicional. Analise 'Vou te explicar agora' como uso frequente no português brasileiro e compare com 'Vou explicar-te agora', construção com ênclise ao infinitivo. Indique o contexto em que cada versão seria adequada, sem atribuir maior inteligência ou competência ao falante. Reescreva um diálogo informal como comunicado institucional, preservando a intenção."
+      ],
+      "warnings": [
+        "Não confunda adequação de registro com superioridade de uma variedade."
+      ],
+      "check": [
+        "Adapte 'Me informe o horário' ao padrão tradicional formal. Resposta: Informe-me o horário."
+      ]
+    },
+    "Revisão de colocação pronominal": {
+      "theory": [
+        "Identifique o pronome átono, o verbo associado e os limites da oração. Em seguida, verifique palavras negativas, relativos e conjunções subordinativas.",
+        "Observe o tempo e o modo verbal, especialmente futuros simples e imperativos. Nas locuções, examine a forma nominal do verbo principal e as alternativas normativas.",
+        "Revise também hífens e alterações na forma dos pronomes. A escolha deve considerar o gênero textual e a convenção exigida pela atividade.",
+        "A revisão integrada identifica os pronomes átonos, seus verbos de apoio e as funções desempenhadas. Depois, delimita as orações e examina fatores de próclise, como negação, relativos e conjunções subordinativas. Verifica também imperativos, futuros simples e locuções, distinguindo infinitivo, gerúndio e particípio. A grafia precisa respeitar hífens e mudanças nas formas de o, a, os e as quando pertinentes. É importante não modificar a regência ao corrigir apenas a posição. O registro solicitado orienta a escolha entre variantes e reformulações, evitando transformar toda construção espontânea brasileira em erro absoluto."
+      ],
+      "worked": [
+        "Não se preocupe: próclise por negação.",
+        "Entregar-lhe-ei o documento: mesóclise no futuro sem fator atrativo.",
+        "Revise 'Não informe-me antes da reunião; quando chamarem-nos, apresente os dados e envie-me o resultado'. Na norma tradicional, escreva 'Não me informe antes da reunião; quando nos chamarem, apresente os dados e envie-me o resultado'. A negação e a subordinativa favorecem próclise; o imperativo afirmativo admite ênclise. Compare 'O relatório que entregaram-me' com 'O relatório que me entregaram', corrigindo o átono da relativa. Em 'Tinham me informado', reconheça a colocação corrente brasileira e, se a atividade exigir padrão tradicional, considere 'Tinham-me informado'. Justifique cada decisão pela estrutura e pela convenção solicitada, preservando os referentes."
+      ],
+      "warnings": [
+        "Não aplique uma regra única a todos os contextos."
+      ],
+      "check": [
+        "Corrija 'Nunca disseram-me a verdade; explique-me o motivo'. Resposta: Nunca me disseram a verdade; explique-me o motivo."
+      ]
+    }
+  },
+  "Semântica": {
+    "Significado e contexto": {
+      "theory": [
+        "O significado de uma palavra depende de suas possibilidades lexicais e da situação em que é empregada. O contexto verbal e a situação comunicativa ajudam a selecionar a interpretação pertinente.",
+        "Elementos como o gênero textual, os interlocutores e o assunto fornecem pistas para interpretar expressões que isoladamente admitem diferentes leituras.",
+        "A análise semântica deve distinguir o significado convencional das inferências produzidas em determinado contexto. Uma interpretação precisa ser sustentada por evidências textuais.",
+        "O significado lexical fornece possibilidades convencionais, enquanto o contexto seleciona a interpretação pertinente e pode acrescentar inferências. O contexto inclui palavras vizinhas, gênero textual, situação de comunicação e conhecimento compartilhado relevante. Uma frase isolada pode permanecer ambígua mesmo quando todas as palavras são conhecidas. A interpretação não deve depender de associações arbitrárias do leitor: é preciso localizar evidências linguísticas que sustentem determinada leitura. A distinção entre o que está afirmado e o que pode ser inferido é essencial em questões de compreensão, especialmente quando alternativas acrescentam motivos, avaliações ou fatos que o trecho não fornece."
+      ],
+      "worked": [
+        "A raiz da planta absorve água: sentido botânico.",
+        "A raiz do problema é financeira: origem ou causa.",
+        "Compare 'O técnico encontrou a origem da falha' e 'A origem da palavra é discutida pelos estudiosos'. Origem designa ponto de início em domínios diferentes, determinados pelos complementos. Em 'A raiz estava danificada', o contexto pode ser botânico, odontológico ou outro, sem que a frase isolada decida. Acrescente 'A planta não absorvia água adequadamente' e observe como a leitura botânica se fortalece. Em uma questão de interpretação, destaque as palavras que restringem as acepções e elimine alternativas incompatíveis. Explique o que permanece incerto quando o texto não oferece informação suficiente para selecionar uma leitura."
+      ],
+      "warnings": [
+        "Não escolha automaticamente a primeira definição do dicionário."
+      ],
+      "check": [
+        "Interprete 'A rede caiu' em uma aula online. Resposta: houve interrupção da conexão, conforme o contexto."
+      ]
+    },
+    "Denotação e conotação": {
+      "theory": [
+        "Denotação corresponde ao emprego de uma expressão em seu sentido referencial convencional. Conotação envolve associações expressivas, culturais ou figuradas ativadas pelo contexto.",
+        "Um mesmo termo pode apresentar usos denotativos e conotativos. A escolha contribui para produzir efeitos como valorização, crítica ou intensidade.",
+        "Textos científicos tendem a privilegiar precisão referencial, enquanto textos literários e publicitários frequentemente exploram associações. Essa distinção não é absoluta.",
+        "A distinção entre denotação e conotação ajuda a examinar o funcionamento referencial e expressivo da linguagem. Uma expressão pode nomear diretamente um objeto ou evento e, em outro contexto, evocar valores afetivos, culturais ou figurados. Conotação não significa ausência de significado nem necessariamente falsidade; ela permite comunicar avaliações e associações que ultrapassam a referência imediata. Textos técnicos também podem utilizar metáforas convencionais, desde que preservem precisão, enquanto textos literários podem empregar descrições literais. O gênero oferece pistas, mas a interpretação deve partir do emprego específico da expressão e de sua relação com o restante do texto."
+      ],
+      "worked": [
+        "A pedra caiu no chão: sentido literal.",
+        "Ele tem um coração de pedra: expressão figurada de insensibilidade.",
+        "Compare 'A ponte atravessa o rio' e 'O diálogo foi uma ponte entre as equipes'. Na primeira, ponte designa uma estrutura física; na segunda, representa figuradamente um meio de aproximação. Em 'A notícia abriu uma ferida antiga', ferida pode remeter a sofrimento emocional, dependendo do contexto. Reescreva a segunda frase em termos referenciais: 'O diálogo facilitou a aproximação entre as equipes'. Observe que a reformulação preserva a ideia central, mas reduz a imagem expressiva. Analise uma expressão semelhante em um anúncio fictício e identifique a avaliação sugerida, sem atribuir ao produto propriedades que não foram efetivamente demonstradas."
+      ],
+      "warnings": [
+        "Não suponha que toda expressão conotativa seja necessariamente poética."
+      ],
+      "check": [
+        "Classifique 'A notícia foi um balde de água fria'. Resposta: conotação, indicando frustração."
+      ]
+    },
+    "Sinonímia contextual": {
+      "theory": [
+        "Sinonímia é a relação de proximidade de significado entre expressões. A equivalência costuma ser parcial e dependente do contexto.",
+        "Palavras próximas podem diferir em intensidade, registro, avaliação ou combinações habituais. Substituir uma palavra exige verificar essas propriedades.",
+        "A sinonímia contextual contribui para a coesão lexical, mas a substituição não deve modificar informações essenciais nem introduzir ambiguidades.",
+        "A proximidade semântica raramente implica intercambialidade em todos os usos. Sinônimos podem diferir em formalidade, intensidade, distribuição gramatical e combinações habituais. Iniciar e começar são próximos em iniciar uma atividade, mas a substituição deve respeitar construções como começar a estudar. Casa, residência e lar podem referir-se ao mesmo local, porém lar frequentemente evoca vínculos afetivos. A coesão lexical utiliza reformulações para evitar repetições desnecessárias, sem que toda repetição seja defeito. Em textos técnicos, conservar o mesmo termo pode ser preferível quando sinônimos sugerem categorias diferentes ou comprometem a precisão."
+      ],
+      "worked": [
+        "Iniciar e começar são próximos em iniciar uma reunião.",
+        "Casa e residência podem designar o mesmo imóvel, mas diferem em registro.",
+        "Compare 'A reunião começou às nove' e 'A reunião teve início às nove': a informação temporal permanece, com alteração de registro e estrutura. Em 'A criança voltou para casa', substituir casa por residência pode preservar o referente, enquanto lar pode acrescentar valor afetivo. Compare 'O resultado foi satisfatório' e 'O resultado foi excelente': não são equivalentes em intensidade avaliativa. Reescreva um trecho repetitivo substituindo apenas palavras cuja referência permaneça estável. Depois revise se houve mudança de regência, grau ou significado. Justifique a substituição pelo contexto e explique por que um sinônimo de dicionário nem sempre é adequado à frase específica."
+      ],
+      "warnings": [
+        "Não trate todos os sinônimos de dicionário como intercambiáveis."
+      ],
+      "check": [
+        "Substitua 'O prazo terminou' sem mudar o sentido central. Resposta possível: O prazo acabou."
+      ]
+    },
+    "Antonímia": {
+      "theory": [
+        "Antonímia estabelece oposição semântica entre expressões. A oposição pode ser gradual, complementar ou relacional.",
+        "Pares graduais, como quente e frio, admitem estados intermediários. Pares complementares, em contextos específicos, dividem possibilidades; pares relacionais descrevem perspectivas inversas de uma relação.",
+        "A oposição depende da acepção ativada. Uma palavra polissêmica pode apresentar antônimos diferentes em construções distintas.",
+        "A oposição semântica assume diferentes formas. Pares graduais, como alto e baixo, permitem valores intermediários e dependem de escala e referência. Pares complementares podem dividir possibilidades em um contexto delimitado, como aprovado e reprovado em um sistema que reconheça somente esses resultados; se houver situação pendente, a divisão deixa de ser exaustiva. Pares relacionais, como comprar e vender, apresentam perspectivas inversas da mesma relação. O antônimo pertinente depende da acepção da palavra: claro pode opor-se a escuro quando descreve iluminação, ou a obscuro quando caracteriza uma explicação. A análise deve declarar o contexto e o tipo de oposição."
+      ],
+      "worked": [
+        "Alto e baixo: oposição gradual de altura.",
+        "Comprar e vender: perspectivas inversas de uma transação.",
+        "Compare 'A sala estava clara' e 'A explicação estava clara'. Na primeira frase, escura pode funcionar como antônimo; na segunda, confusa ou obscura é mais pertinente. Em 'O equipamento estava quente', a negação de quente não implica necessariamente frio, pois pode estar morno. Já 'Ana vendeu o livro a Rui' e 'Rui comprou o livro de Ana' descrevem a mesma transação por perspectivas inversas. Classifique cada oposição como gradual, relacional ou complementar quando aplicável. Crie um par de frases em que uma palavra polissêmica tenha antônimos diferentes e justifique a escolha pelo sentido contextual, não pela forma isolada."
+      ],
+      "warnings": [
+        "Não confunda ausência de uma propriedade com seu extremo oposto."
+      ],
+      "check": [
+        "Qual é o antônimo contextual de leve em 'uma mala leve'? Resposta: pesada."
+      ]
+    },
+    "Polissemia": {
+      "theory": [
+        "Polissemia é a existência de sentidos relacionados associados a uma mesma unidade lexical. Esses sentidos podem surgir por extensão metafórica ou metonímica.",
+        "O contexto seleciona a acepção pertinente. A relação entre sentidos permite distinguir muitos casos de polissemia de casos de homonímia.",
+        "A fronteira entre polissemia e homonímia pode depender de critérios históricos e lexicográficos. Em atividades escolares, examine a conexão semântica entre as acepções.",
+        "Uma unidade lexical pode desenvolver acepções relacionadas por semelhança, associação funcional ou extensão abstrata. Rede pode designar objeto entrelaçado, sistema de conexões ou conjunto de instituições, conforme o contexto. A polissemia permite ampliar o vocabulário sem criar necessariamente novas formas gráficas. A relação entre os sentidos deve ser examinada, pois coincidência de forma não basta para decidir entre polissemia e homonímia. Critérios históricos e lexicográficos podem produzir classificações distintas em casos limítrofes. Em exercícios escolares, utilize exemplos cuja conexão semântica seja reconhecível e explicite o mecanismo que aproxima as acepções."
+      ],
+      "worked": [
+        "Cabeça do corpo e cabeça da equipe: extensão para liderança.",
+        "Braço humano e braço de uma cadeira: semelhança funcional ou formal.",
+        "Compare 'A cabeça do paciente foi examinada' e 'Ela é a cabeça do projeto'. Cabeça designa parte do corpo na primeira e liderança na segunda, com extensão figurada relacionada à posição de comando. Em 'A rede de pesca foi reparada' e 'A rede de computadores foi ampliada', a ideia de elementos interligados aproxima as acepções. Já manga de camisa e manga como fruta são exemplos tradicionais de homonímia. Identifique as pistas contextuais que selecionam cada leitura e proponha uma reformulação sem a palavra polissêmica. Explique por que o uso de um sentido figurado não constitui, por si só, erro lexical."
+      ],
+      "warnings": [
+        "Não classifique toda coincidência gráfica como polissemia."
+      ],
+      "check": [
+        "Explique 'pé da mesa' e 'pé humano'. Resposta: sentidos relacionados pela ideia de apoio, exemplo de polissemia."
+      ]
+    },
+    "Homonímia": {
+      "theory": [
+        "Homonímia ocorre quando unidades lexicais distintas apresentam coincidência de forma escrita, sonora ou ambas, sem relação semântica relevante na análise adotada.",
+        "Homófonos compartilham pronúncia; homógrafos compartilham grafia. Homônimos perfeitos compartilham grafia e pronúncia.",
+        "O contexto e a classe gramatical auxiliam na identificação da unidade lexical. A origem histórica pode esclarecer casos cuja classificação não é evidente.",
+        "A homonímia reúne unidades lexicais distintas que coincidem em algum aspecto formal. Homófonos apresentam a mesma pronúncia na variedade considerada, mas podem ter grafias diferentes; homógrafos apresentam grafia idêntica, ainda que a pronúncia possa variar; homônimos perfeitos coincidem em grafia e pronúncia. A classificação depende das convenções fonológicas e lexicográficas utilizadas. O contexto e a categoria gramatical permitem selecionar a unidade pretendida. Em revisão ortográfica, palavras homófonas exigem particular atenção porque um corretor automático pode reconhecer ambas como grafias válidas, mesmo quando apenas uma é compatível com o significado do trecho."
+      ],
+      "worked": [
+        "Sessão e seção: homófonos na pronúncia brasileira usual.",
+        "Manga da camisa e manga fruta: homônimos de mesma grafia e pronúncia.",
+        "Complete 'A ___ de treinamento ocorreu na ___ administrativa' com sessão e seção. Sessão designa reunião ou período de atividade; seção designa divisão ou setor. Acrescente 'A cessão dos direitos foi formalizada', em que cessão significa transferência. As três formas podem ser homófonas na pronúncia brasileira usual, mas não são intercambiáveis. Compare 'A manga da camisa rasgou' e 'A manga estava madura': os complementos e predicados identificam unidades distintas de mesma forma. Crie uma frase para cada acepção e destaque a evidência contextual. Explique por que a pronúncia isolada não permite resolver todas as escolhas ortográficas."
+      ],
+      "warnings": [
+        "Não confunda homonímia com mera semelhança entre palavras."
+      ],
+      "check": [
+        "Classifique cela e sela na pronúncia usual. Resposta: homófonos com grafias distintas."
+      ]
+    },
+    "Paronímia": {
+      "theory": [
+        "Parônimos são palavras semelhantes na forma gráfica ou sonora, mas com significados distintos. A proximidade formal pode provocar trocas indevidas.",
+        "A revisão deve considerar a acepção exigida pelo contexto e as combinações lexicais habituais. Consultar um dicionário é útil quando a distinção não é familiar.",
+        "Em textos técnicos e administrativos, confundir parônimos pode alterar instruções ou informações relevantes. Aprenda cada termo associado a exemplos de uso.",
+        "Parônimos possuem semelhança formal suficiente para favorecer confusão, mas representam significados distintos. A proximidade pode envolver poucas letras, sons semelhantes ou terminações parecidas. Em textos administrativos, ratificar uma decisão significa confirmá-la, enquanto retificar significa corrigi-la. A escolha inadequada pode alterar uma instrução, ainda que a palavra esteja ortograficamente correta. Para estudar parônimos, associe cada forma à sua definição, a uma combinação frequente e a um exemplo contrastivo. Em caso de dúvida, consulte referência lexical confiável. A memorização apenas das diferenças gráficas não é suficiente sem a compreensão da acepção exigida."
+      ],
+      "worked": [
+        "Ratificar significa confirmar; retificar significa corrigir.",
+        "Descrição apresenta características; discrição indica reserva ou prudência.",
+        "Revise 'A comissão decidiu ratificar o erro de digitação'. Se a intenção é corrigir o erro, a forma pertinente é retificar. Se a intenção é confirmar uma decisão, ratificar é adequado. Compare 'O relatório descreveu o equipamento com precisão' e 'A profissional agiu com discrição': descrição se relaciona à apresentação de características; discrição, à reserva. Em 'O perigo era iminente', iminente indica proximidade de ocorrência; eminente pode caracterizar destaque ou posição elevada. Complete novas frases utilizando os pares e justifique pela situação descrita. Verifique se o sentido escolhido corresponde à ação ou propriedade realmente afirmada."
+      ],
+      "warnings": [
+        "Não escolha uma palavra apenas pela semelhança sonora."
+      ],
+      "check": [
+        "Complete 'Foi necessário ___ o erro no cadastro'. Resposta: retificar."
+      ]
+    },
+    "Ambiguidade lexical e sintática": {
+      "theory": [
+        "Ambiguidade lexical ocorre quando uma palavra admite mais de uma interpretação pertinente. Ambiguidade sintática decorre de diferentes possibilidades de organização dos constituintes.",
+        "A ambiguidade pode ser intencional em humor e literatura ou indesejada em instruções e textos informativos. O contexto pode eliminar uma das leituras.",
+        "Para revisar, formule as interpretações possíveis e altere o vocabulário ou a ordem dos constituintes de modo a explicitar o sentido pretendido.",
+        "Uma expressão ambígua admite interpretações alternativas sustentadas pela língua e pelo contexto disponível. Na ambiguidade lexical, uma palavra possui mais de uma leitura possível; na sintática, os constituintes podem estabelecer relações diferentes. A ambiguidade pronominal também pode envolver antecedentes concorrentes. Em textos humorísticos, a dupla leitura pode constituir recurso expressivo; em documentos técnicos, pode comprometer instruções e atribuição de responsabilidades. A revisão deve apresentar as leituras plausíveis antes de escolher uma reformulação. Se a intenção do autor não estiver determinada, é necessário sinalizar a dúvida em vez de introduzir uma informação arbitrária."
+      ],
+      "worked": [
+        "O banco estava fechado: instituição ou assento, conforme contexto.",
+        "Vi o rapaz com o binóculo: o instrumento pode pertencer ao observador ou ao rapaz.",
+        "Analise 'Vi o técnico com o binóculo'. Uma leitura atribui o instrumento ao observador; outra caracteriza o técnico como portador do binóculo. Para a primeira, escreva 'Usando o binóculo, vi o técnico'; para a segunda, 'Vi o técnico que carregava o binóculo'. Em 'O banco estava ocupado', banco pode referir-se a assento ou instituição, conforme o contexto. Compare ainda 'Rui avisou Ana de que seu prazo terminava': seu pode indicar possuidores distintos. Reformule cada possibilidade explicitando o referente ou vínculo sintático. Explique por que corrigir a gramática sem conhecer a leitura pretendida pode modificar a informação."
+      ],
+      "warnings": [
+        "Não confunda ambiguidade com qualquer informação incompleta."
+      ],
+      "check": [
+        "Reescreva 'Vi o rapaz com o binóculo' indicando o instrumento do observador. Resposta: Usando o binóculo, vi o rapaz."
+      ]
+    },
+    "Pressupostos e implícitos": {
+      "theory": [
+        "Pressupostos são informações apresentadas como já admitidas por determinadas construções linguísticas. Verbos de mudança de estado e expressões iterativas podem ativá-los.",
+        "Implicaturas são inferências que dependem do contexto e de expectativas comunicativas, sem necessariamente constituírem conteúdo explicitamente afirmado.",
+        "A negação pode ajudar a identificar pressupostos que permanecem mesmo quando a afirmação principal é negada. Inferências contextuais, por sua vez, podem ser canceláveis.",
+        "A interpretação distingue conteúdo explicitamente afirmado, pressupostos associados a certas construções e inferências contextuais. Verbos como parar, voltar e continuar podem apresentar estados ou ações anteriores como informação de fundo. A negação da afirmação principal frequentemente preserva parte desse conteúdo, embora o teste não seja absoluto em todos os contextos. Implicaturas dependem de expectativas comunicativas e podem ser canceladas ou revistas por informações adicionais. Não se deve transformar uma sugestão plausível em fato declarado pelo texto. Em questões de compreensão, identifique a expressão responsável pela inferência e verifique se a conclusão é necessária, provável ou apenas possível."
+      ],
+      "worked": [
+        "Ela voltou a estudar: pressupõe que estudava antes.",
+        "Está frio aqui, dito perto de uma janela aberta, pode sugerir um pedido para fechá-la.",
+        "Compare 'Ana parou de estudar à noite' e 'Ana não parou de estudar à noite'. Ambas normalmente pressupõem que ela estudava à noite anteriormente; diferem quanto à interrupção. Em 'Alguns alunos entregaram o trabalho', pode surgir a inferência de que nem todos entregaram, mas o enunciado pode ser continuado com 'na verdade, todos entregaram', cancelando essa leitura. Em 'Está quente aqui', dito perto de uma janela fechada, pode haver pedido indireto para abri-la, mas isso não é afirmado literalmente. Classifique cada conteúdo e explique quais evidências sustentam a inferência sem inventar intenções ou acontecimentos."
+      ],
+      "warnings": [
+        "Não apresente uma inferência contextual como fato explicitamente declarado."
+      ],
+      "check": [
+        "Identifique o pressuposto de 'Pedro parou de fumar'. Resposta: Pedro fumava anteriormente."
+      ]
+    },
+    "Revisão de relações de sentido": {
+      "theory": [
+        "A revisão semântica integra significado contextual, relações lexicais, linguagem figurada e informações implícitas. Comece pela leitura integral do enunciado.",
+        "Compare interpretações possíveis com as pistas linguísticas disponíveis. Distinga oposição, proximidade de sentido, coincidência formal e extensão semântica.",
+        "Em questões de interpretação, justifique a resposta com elementos do texto. Evite atribuir ao autor intenções que não possam ser sustentadas pela passagem analisada.",
+        "Uma revisão semântica completa considera acepções, relações lexicais, organização sintática e inferências. Identifique se a expressão apresenta sentido literal ou figurado e se a escolha de um termo próximo preserva intensidade, registro e referência. Examine oposições graduais ou relacionais, coincidências formais e possíveis ambiguidades. Em seguida, diferencie afirmações, pressupostos e implicaturas. A resposta a questões interpretativas deve citar elementos relevantes do trecho e evitar generalizações que ultrapassem o conteúdo disponível. Em textos informativos, uma formulação aparentemente mais expressiva pode comprometer precisão; em textos literários, a ambiguidade pode ser intencional e contribuir para o efeito pretendido."
+      ],
+      "worked": [
+        "A empresa cresceu: expansão econômica, não necessariamente aumento físico.",
+        "Ela ainda trabalha aqui: ainda sugere continuidade de uma situação anterior.",
+        "Leia 'A equipe voltou a crescer depois de um período difícil; o novo projeto abriu portas'. Voltou a sugere crescimento anterior; crescer pode indicar expansão em dimensão econômica, pessoal ou operacional, não determinada isoladamente; abriu portas pode representar criação de oportunidades. A frase não informa valores ou garante sucesso futuro. Reescreva em linguagem referencial, explicitando somente informações sustentadas: 'A equipe retomou seu crescimento após dificuldades, e o projeto criou oportunidades'. Compare ainda 'O resultado não foi ruim' com 'O resultado foi excelente': a primeira não implica necessariamente a segunda. Justifique a acepção, o efeito figurado e os limites da inferência."
+      ],
+      "warnings": [
+        "Não confunda interpretação plausível com conclusão obrigatória."
+      ],
+      "check": [
+        "Analise 'O diretor ratificou a decisão'. Resposta: confirmou a decisão; retificar significaria corrigi-la."
+      ]
+    }
+  },
+  "Figuras de linguagem": {
+    "Linguagem figurada e efeitos de sentido": {
+      "theory": [
+        "A linguagem figurada explora relações de semelhança, associação, contraste e intensidade para produzir sentidos que ultrapassam a leitura literal.",
+        "As figuras de linguagem podem atuar no significado, na organização sintática ou na sonoridade. Sua identificação deve estar associada à interpretação do efeito produzido no contexto.",
+        "Em textos publicitários, literários e cotidianos, uma mesma expressão pode cumprir funções diferentes. Analise o referente, a situação comunicativa e as pistas do enunciado antes de classificar a figura.",
+        "A linguagem figurada constrói efeitos por relações que vão além da interpretação literal imediata. Figuras semânticas podem explorar semelhança, associação, exagero e contraste; figuras sonoras organizam repetições e imitações; outras atuam na estrutura sintática. Uma mesma passagem pode combinar mecanismos, e o reconhecimento do nome da figura não substitui a explicação do efeito. A leitura precisa identificar o referente caracterizado, a expressão empregada e a propriedade ou associação ativada. Textos cotidianos utilizam muitas figuras convencionais, enquanto textos literários podem produzir imagens menos previsíveis. O gênero e o contexto ajudam a distinguir uso figurado de descrição literal."
+      ],
+      "worked": [
+        "A cidade acordou: atribuição de comportamento humano à cidade, sugerindo o início das atividades.",
+        "Estou morrendo de fome: exagero que intensifica a sensação de fome.",
+        "Compare 'A cidade acordou lentamente' e 'Os moradores acordaram lentamente'. Na primeira, a cidade recebe comportamento humano e pode representar a retomada de atividades; na segunda, o despertar pode ser literal. Em 'Esperei uma eternidade', a expressão intensifica a percepção da demora sem indicar duração infinita. Reescreva as duas figuras em linguagem referencial e observe o que se perde em expressividade. Analise ainda 'O projeto ganhou asas': a interpretação pode sugerir expansão ou autonomia, sem afirmar transformação física. Identifique o mecanismo predominante e explique seu efeito com evidências da passagem, evitando atribuir uma única classificação obrigatória quando houver sobreposição."
+      ],
+      "warnings": [
+        "Não basta nomear a figura sem explicar sua contribuição para o texto."
+      ],
+      "check": [
+        "Interprete 'A esperança iluminou o caminho'. Resposta: a luz representa figuradamente orientação e perspectiva positiva."
+      ]
+    },
+    "Metáfora": {
+      "theory": [
+        "A metáfora estabelece uma associação entre domínios de significado com base em uma semelhança percebida, sem necessariamente explicitar um conectivo comparativo.",
+        "A interpretação exige identificar o elemento caracterizado e a propriedade transferida de outro domínio. A expressão pode destacar uma qualidade física, emocional ou abstrata.",
+        "Metáforas podem ser convencionais ou inovadoras. Expressões cristalizadas são frequentes na comunicação cotidiana, enquanto construções literárias podem exigir interpretação mais elaborada.",
+        "A metáfora aproxima domínios de significado e atribui ao referente propriedades associadas a outro domínio. A relação não exige identidade literal nem necessariamente conectivo comparativo. Em 'O conhecimento é uma chave', a chave pode representar um recurso que permite acesso ou solução. A interpretação depende da característica relevante, não de todas as propriedades do objeto mencionado. Metáforas convencionais podem tornar-se tão familiares que sua origem figurada deixa de chamar atenção. Em textos argumentativos, a escolha metafórica pode orientar avaliações e destacar certos aspectos enquanto omite outros. É preciso identificar o domínio de origem, o referente e a associação construída."
+      ],
+      "worked": [
+        "Aquele professor é uma enciclopédia: destaca seu amplo conhecimento.",
+        "O tempo voa: representa figuradamente a percepção de passagem rápida do tempo.",
+        "Analise 'A disciplina é a ponte para o aprendizado'. Ponte pertence ao domínio de passagem entre lugares; aplicada à disciplina, sugere meio de alcançar um objetivo. A frase não afirma que a disciplina isoladamente garanta aprendizagem. Compare 'A disciplina funciona como uma ponte para o aprendizado', com comparação explícita. Em 'O prazo é um inimigo', o tempo disponível recebe características associadas a oposição ou pressão. Reescreva a primeira metáfora como 'A disciplina pode facilitar o aprendizado' e avalie a perda de imagem. Explique quais propriedades são transferidas e quais não devem ser interpretadas literalmente."
+      ],
+      "warnings": [
+        "Não interprete a identidade metafórica como equivalência literal entre os elementos."
+      ],
+      "check": [
+        "Explique 'Sua voz era música'. Resposta: metáfora que associa a voz à musicalidade ou ao efeito agradável da música."
+      ]
+    },
+    "Comparação ou símile": {
+      "theory": [
+        "A comparação figurada aproxima elementos de domínios diferentes mediante uma característica compartilhada, frequentemente explicitada por como, tal qual ou semelhante a.",
+        "A estrutura comparativa permite identificar os dois elementos relacionados e a propriedade destacada. O efeito pode ser expressivo, descritivo ou argumentativo.",
+        "Nem toda comparação constitui figura de linguagem: comparações quantitativas ou literais podem apenas apresentar relações objetivas. O contexto determina se existe construção figurada.",
+        "A comparação figurada aproxima referentes por uma característica comum, normalmente sinalizada por conectivo ou expressão comparativa, como como, tal qual ou parece. O símile pode intensificar uma descrição, criar imagem visual ou orientar uma avaliação. É necessário distinguir comparação figurada de comparação literal baseada em medidas ou categorias equivalentes. 'A peça é mais longa que a outra' pode apresentar relação objetiva, enquanto 'A peça brilhava como uma estrela' evoca semelhança expressiva. A presença da palavra como não garante figura, pois ela também pode introduzir outras relações gramaticais. A interpretação deve identificar os elementos aproximados e a propriedade selecionada."
+      ],
+      "worked": [
+        "Correu como um raio: enfatiza a velocidade.",
+        "O lago parecia um espelho: destaca a superfície lisa e reflexiva.",
+        "Compare 'O estudante correu como um raio' e 'O estudante correu mais rápido que o colega'. A primeira aproxima a velocidade da corrida à imagem do raio, produzindo intensificação figurada; a segunda pode ser comparação mensurável. Em 'O lago parecia um espelho', a propriedade relevante é a aparência lisa e reflexiva. Reescreva 'A voz era suave como uma brisa' em linguagem referencial e compare com 'A voz era uma brisa', metáfora sem conectivo explícito. Identifique os referentes, o elemento comparativo e o traço de semelhança. Explique o efeito em vez de classificar apenas pela ocorrência de como."
+      ],
+      "warnings": [
+        "Não classifique automaticamente qualquer ocorrência de como como símile."
+      ],
+      "check": [
+        "Transforme 'Ela é uma rocha' em comparação figurada. Resposta possível: Ela é firme como uma rocha."
+      ]
+    },
+    "Metonímia": {
+      "theory": [
+        "A metonímia substitui uma expressão por outra associada a ela por uma relação de contiguidade, como autor e obra, recipiente e conteúdo ou instituição e seus representantes.",
+        "Ao contrário da metáfora, a associação metonímica não depende principalmente de semelhança. Ela se apoia em uma conexão reconhecível entre referentes.",
+        "A interpretação recupera o referente pretendido a partir do contexto. A metonímia pode condensar informações e destacar determinados aspectos de uma situação.",
+        "A metonímia desloca a referência entre entidades associadas por contiguidade ou vínculo reconhecível. Pode ocorrer entre autor e obra, recipiente e conteúdo, instituição e representantes, lugar e atividade, entre outras relações. O contexto permite recuperar aquilo que se pretende mencionar. Diferentemente da metáfora, a associação não depende principalmente de semelhança entre domínios. Algumas classificações tratam relações entre parte e todo como sinédoque, enquanto outras as incluem na metonímia; a convenção adotada deve ser explicitada quando relevante. A figura pode condensar a expressão, mas também ocultar detalhes, como quais pessoas tomaram uma decisão institucional."
+      ],
+      "worked": [
+        "Li Machado de Assis: li uma obra do autor.",
+        "Bebeu dois copos de água: copos indica a quantidade de conteúdo.",
+        "Analise 'O laboratório publicou os resultados'. Laboratório pode representar a equipe ou a instituição responsável pela publicação, não o espaço físico realizando uma ação humana. Em 'Li Machado de Assis', o nome do autor representa uma ou mais obras. Em 'A criança tomou um copo de leite', copo indica quantidade de conteúdo, e não ingestão do recipiente. Compare 'Aquela pesquisadora é uma enciclopédia', metáfora baseada em semelhança de conhecimento amplo. Reescreva os exemplos metonímicos explicitando os referentes recuperáveis. Explique qual relação permite a substituição e não deduza, por exemplo, a identidade dos responsáveis quando o texto não a fornece."
+      ],
+      "warnings": [
+        "Não confunda associação entre referentes com comparação por semelhança."
+      ],
+      "check": [
+        "Explique 'O estádio aplaudiu'. Resposta: o local representa metonimicamente o público presente."
+      ]
+    },
+    "Personificação": {
+      "theory": [
+        "A personificação, também chamada prosopopeia, atribui características ou comportamentos humanos a seres não humanos, objetos ou conceitos abstratos.",
+        "Essa atribuição pode criar imagens expressivas, aproximar o leitor de fenômenos naturais ou representar sentimentos por meio de elementos concretos.",
+        "A identificação depende da propriedade atribuída. Nem toda ação de um animal ou objeto constitui personificação: é preciso reconhecer a projeção de uma característica humana.",
+        "A personificação atribui traços especificamente humanos, como intenção, fala ou comportamento social, a seres não humanos, objetos ou abstrações. A figura pode tornar fenômenos mais próximos do leitor, dramatizar conflitos ou expressar emoções indiretamente. Nem toda descrição de movimento constitui personificação: uma árvore balançar ao vento pode ser descrição literal. O efeito surge quando o texto projeta comportamento ou atitude humana sobre o referente. Algumas expressões também admitem análise metafórica, pois a personificação pode ser compreendida como uma modalidade de transferência figurada. A resposta deve identificar o traço humano projetado e explicar a imagem produzida."
+      ],
+      "worked": [
+        "O vento sussurrava entre as árvores: atribuição de comportamento humano ao vento.",
+        "A saudade bateu à porta: conceito abstrato apresentado como visitante.",
+        "Compare 'O vento moveu as folhas' e 'O vento cochichou segredos às folhas'. A primeira frase descreve fenômeno físico; a segunda atribui fala e comunicação intencional ao vento, construindo personificação. Em 'A esperança bateu à porta', um conceito abstrato assume o comportamento de visitante. Reescreva a última frase como 'Surgiu uma nova possibilidade esperançosa' e observe a diferença de expressividade. Em 'O cachorro correu pelo quintal', correr é comportamento real do animal e não implica personificação. Crie uma descrição figurada da noite atribuindo-lhe uma ação humana e explique o efeito pretendido, sem confundir toda ação de ser não humano com figura."
+      ],
+      "warnings": [
+        "Não classifique um comportamento natural de um animal como personificação apenas por envolver um verbo de ação."
+      ],
+      "check": [
+        "Identifique a figura em 'As estrelas sorriam no céu'. Resposta: personificação, pela atribuição de sorriso às estrelas."
+      ]
+    },
+    "Hipérbole e eufemismo": {
+      "theory": [
+        "A hipérbole intensifica uma ideia mediante exagero expressivo, sem exigir que o leitor interprete literalmente a quantidade ou intensidade apresentada.",
+        "O eufemismo suaviza uma informação considerada desagradável, delicada ou socialmente sensível. Pode expressar cortesia, mas também atenuar responsabilidades em determinados discursos.",
+        "As duas figuras modificam a intensidade percebida do enunciado em direções diferentes. A análise deve considerar o contexto e a intenção comunicativa sustentada pelo texto.",
+        "A hipérbole amplia expressivamente uma quantidade, duração, intensidade ou qualidade, produzindo ênfase sem pretensão de literalidade. O eufemismo suaviza a formulação de conteúdo delicado, desagradável ou socialmente sensível. A interpretação depende do contexto: um número elevado pode ser dado factual, e uma expressão aparentemente neutra pode funcionar como atenuação. Eufemismos podem atender a cortesia ou reduzir a percepção de gravidade, razão pela qual textos informativos exigem cuidado com transparência. As duas figuras podem alterar a maneira como o leitor percebe uma situação, sem necessariamente mudar a proposição central. A análise precisa indicar qual aspecto foi intensificado ou suavizado."
+      ],
+      "worked": [
+        "Esperei uma eternidade: hipérbole que enfatiza a demora.",
+        "Ele faleceu: formulação eufemística em relação a morreu, conforme o contexto.",
+        "Compare 'Esperei vinte minutos' e 'Esperei uma eternidade'. A primeira apresenta duração quantificada; a segunda exagera para destacar a sensação de demora. Em 'O funcionário foi desligado da empresa', desligado pode suavizar a informação de demissão, conforme o contexto; não permite inferir automaticamente suas circunstâncias. Compare 'Ele faleceu' com 'Ele morreu', observando diferença de registro e possível atenuação. Reescreva uma hipérbole como declaração verificável e um eufemismo como formulação explícita, preservando somente o que está informado. Explique o efeito das escolhas e por que intensificação ou suavização não equivale necessariamente a falsificação intencional."
+      ],
+      "warnings": [
+        "Não confunda exagero figurado com informação quantitativa comprovada."
+      ],
+      "check": [
+        "Classifique 'Já expliquei isso mil vezes'. Resposta: hipérbole que intensifica a repetição."
+      ]
+    },
+    "Ironia": {
+      "theory": [
+        "A ironia produz um contraste entre o conteúdo aparentemente expresso e o sentido sugerido pelo contexto. Pode manifestar crítica, humor ou distanciamento.",
+        "Sua interpretação depende de pistas como contradições, circunstâncias, escolhas lexicais e, na fala, entonação. A leitura literal isolada pode não revelar o efeito irônico.",
+        "Nem toda ironia consiste em afirmar exatamente o contrário do que se pretende comunicar. O efeito pode surgir de uma discrepância mais ampla entre expectativa e realidade.",
+        "A ironia depende da discrepância entre a expressão apresentada e a avaliação sugerida por circunstâncias, expectativas ou outros elementos do enunciado. Pode envolver elogio aparente que comunica crítica, mas também formas mais complexas de distanciamento. Na escrita, marcas de contexto, contradição e organização narrativa ajudam a interpretar a figura; na fala, entonação pode contribuir. Sem pistas suficientes, a leitura literal pode permanecer possível. É necessário evitar presumir intenção irônica apenas porque uma afirmação parece improvável. Em questões interpretativas, identifique a evidência que torna incompatível ou inadequada a leitura superficial e explique o efeito crítico ou humorístico."
+      ],
+      "worked": [
+        "Que pontualidade!, dito a alguém que chegou muito atrasado: crítica irônica.",
+        "Excelente planejamento!, diante de uma atividade desorganizada: avaliação aparentemente positiva que sugere crítica.",
+        "Considere o diálogo fictício: um participante chega quarenta minutos depois do horário combinado, e outro comenta 'Que pontualidade!'. A situação contradiz o elogio literal e sustenta leitura irônica de crítica ao atraso. Compare com a mesma expressão dita a alguém que chegou exatamente na hora: nesse contexto, pode constituir elogio genuíno. Em 'Excelente organização!', após a descoberta de materiais perdidos, a discrepância também pode sugerir crítica. Reescreva a interpretação não figurada como 'A organização foi insuficiente', se as pistas sustentarem essa leitura. Explique por que a expressão isolada não basta para afirmar ironia e indique o contexto necessário."
+      ],
+      "warnings": [
+        "Não atribua ironia sem evidências contextuais."
+      ],
+      "check": [
+        "Interprete 'Que dia perfeito!', dito após sucessivos contratempos. Resposta: possível ironia que expressa insatisfação."
+      ]
+    },
+    "Antítese e paradoxo": {
+      "theory": [
+        "A antítese aproxima ideias ou palavras opostas para destacar um contraste. Os elementos podem coexistir sem produzir contradição lógica.",
+        "O paradoxo reúne ideias aparentemente incompatíveis em uma construção que pode adquirir sentido figurado ou reflexivo quando interpretada no contexto.",
+        "A distinção depende da relação entre os termos. A mera presença de antônimos não caracteriza necessariamente paradoxo; examine se há incompatibilidade aparente na proposição.",
+        "A antítese coloca elementos contrastantes em relação, como luz e sombra, alegria e tristeza ou início e fim, sem exigir incompatibilidade lógica. O paradoxo combina ideias que parecem contraditórias, mas podem produzir sentido interpretável em nível figurado ou reflexivo. A diferença não decorre simplesmente da presença de antônimos. Em certos contextos, um paradoxo pode também conter antítese, mas seu efeito central envolve tensão entre propriedades aparentemente inconciliáveis. A análise deve considerar a proposição inteira e a possibilidade de resolução contextual. Uma contradição factual acidental não constitui automaticamente figura expressiva intencional."
+      ],
+      "worked": [
+        "Entre risos e lágrimas, terminou a cerimônia: antítese.",
+        "O silêncio gritava: paradoxo associado à personificação, sugerindo intensidade expressiva da ausência de fala.",
+        "Compare 'A cerimônia reuniu alegria e tristeza' e 'A ausência tornou-se uma presença constante'. A primeira aproxima sentimentos opostos que podem coexistir, exemplificando antítese. A segunda apresenta tensão aparentemente contraditória e pode sugerir que a lembrança de alguém ausente permanece influente. Em 'Quanto mais aprendo, mais reconheço o que desconheço', a relação pode produzir efeito paradoxal sem afirmar contradição lógica insolúvel. Reescreva as imagens em linguagem explicativa e identifique o contraste ou a incompatibilidade aparente. Explique por que listar pares antônimos não basta para reconhecer paradoxo e por que o contexto determina a classificação."
+      ],
+      "warnings": [
+        "Não trate qualquer contraste como contradição paradoxal."
+      ],
+      "check": [
+        "Classifique 'Quanto mais aprendo, mais percebo que sei pouco'. Resposta: formulação paradoxal aparente que expressa consciência dos limites do conhecimento."
+      ]
+    },
+    "Aliteração, assonância e onomatopeia": {
+      "theory": [
+        "A aliteração explora a repetição expressiva de sons consonantais. A assonância explora a recorrência de sons vocálicos.",
+        "A onomatopeia representa ou evoca sons por meio de formas linguísticas, como ruídos, batidas e vocalizações. Sua realização varia conforme a língua e a convenção escrita.",
+        "As figuras sonoras podem produzir ritmo, reforçar imagens ou contribuir para a musicalidade. A análise considera os fonemas efetivamente pronunciados, não apenas letras repetidas.",
+        "As figuras sonoras exploram padrões de pronúncia e ritmo. A aliteração repete sons consonantais de modo expressivo; a assonância destaca recorrências vocálicas; a onomatopeia utiliza formas convencionais que evocam ruídos ou vocalizações. A análise deve considerar sons, não apenas letras idênticas, porque grafias iguais podem apresentar realizações diferentes e grafias diferentes podem representar o mesmo fonema. Uma repetição ocasional não demonstra necessariamente intenção estilística. Em poesia, publicidade e narrativas, padrões sonoros podem reforçar imagens, criar musicalidade ou imitar movimentos. A interpretação precisa relacionar a recorrência ao efeito percebido, sem afirmar intenção autoral sem evidência."
+      ],
+      "worked": [
+        "O rato roeu a roupa: repetição expressiva de sons consonantais.",
+        "Tic-tac: representação convencional do som de um relógio.",
+        "Leia o exemplo original 'Sopra o vento sobre as sombras'. A recorrência de sons sibilantes pode produzir efeito de continuidade associado ao vento, constituindo possível aliteração. Em 'A vaga clara banha a praia', a repetição de vogais abertas pode contribuir para assonância e ritmo, conforme a pronúncia. Compare 'Toc, toc' como representação convencional de batidas à porta. Identifique os sons recorrentes e diferencie repetição de fonemas de repetição gráfica. Crie uma frase curta com aliteração e outra com onomatopeia. Explique de que maneira os recursos sonoros podem apoiar a imagem, sem reduzir toda repetição involuntária a uma figura deliberada."
+      ],
+      "warnings": [
+        "Não confunda repetição gráfica com repetição sonora quando as letras têm pronúncias diferentes."
+      ],
+      "check": [
+        "Identifique a figura em 'A mala clara balança na sala'. Resposta: assonância pela recorrência expressiva do som vocálico a."
+      ]
+    },
+    "Revisão integrada de figuras": {
+      "theory": [
+        "A análise integrada começa pela distinção entre sentido literal e figurado. Identifique os elementos relacionados e determine se a relação envolve semelhança, contiguidade, contraste, intensidade ou sonoridade.",
+        "Uma passagem pode apresentar mais de uma figura simultaneamente. A classificação deve reconhecer os mecanismos presentes e priorizar aquele relevante para a pergunta.",
+        "Em questões interpretativas, fundamente a resposta em palavras do texto e explique o efeito de sentido. Evite limitar a análise à memorização de definições.",
+        "A análise de figuras começa pelo contraste entre interpretação literal e figurada, seguido da identificação dos mecanismos presentes. Semelhança pode indicar metáfora ou comparação; contiguidade, metonímia; projeção de comportamento humano, personificação; exagero, hipérbole; suavização, eufemismo. Contraste e incompatibilidade aparente orientam antítese e paradoxo; discrepância contextual pode sustentar ironia. Figuras sonoras exigem atenção à pronúncia. Uma passagem pode combinar categorias, e a resposta precisa indicar a mais pertinente à questão, justificando eventuais sobreposições. A classificação deve estar vinculada ao efeito construído, em vez de funcionar como lista de nomes memorizados."
+      ],
+      "worked": [
+        "A notícia caiu como uma bomba: comparação figurada que destaca o impacto.",
+        "A floresta chorava sob a chuva: personificação que pode sugerir tristeza.",
+        "Analise o trecho original 'A manhã sorriu, e a notícia correu como um raio. Esperei uma eternidade pela resposta'. Sorriu atribui comportamento humano à manhã; como um raio estabelece comparação figurada de velocidade; uma eternidade intensifica a espera por hipérbole. Em 'A notícia correu', também se pode reconhecer extensão figurada do movimento. Reescreva o trecho como 'O dia começou de maneira agradável, a notícia se espalhou rapidamente e a resposta pareceu demorar muito'. Compare a informação central e a expressividade das versões. Identifique cada mecanismo com base nas palavras empregadas e explique por que várias figuras podem coexistir no mesmo período."
+      ],
+      "warnings": [
+        "Não force uma classificação exclusiva quando mecanismos figurativos coexistem."
+      ],
+      "check": [
+        "Analise 'Li Camões enquanto o vento cantava'. Resposta: metonímia em li Camões e personificação em o vento cantava."
+      ]
+    }
   }
 };
