@@ -6519,7 +6519,7 @@ export const sceneOverrides:Record<number,Partial<ExpandedScene>&{blocked?:boole
   },
   "275": {
     "label": "Papilas linguais em vista dorsal",
-    "description": "Esquema vetorial didático original, sem escala. Vista dorsal conceitual com ápice inferior. Papilas fungiformes dispersas, foliadas nas margens posterolaterais e circunvaladas em V. Não representa zonas exclusivas de sabores.",
+    "description": "Esquema vetorial didático original, sem escala. Vista dorsal conceitual com ápice inferior. Papilas fungiformes dispersas, foliadas nas margens posterolaterais e circunvaladas em V com vértice posterior. Não representa zonas exclusivas de sabores.",
     "blocked": false,
     "mapped": true,
     "file": "08-olfato-e-paladar-03-schematic.svg",
@@ -6540,7 +6540,7 @@ export const sceneOverrides:Record<number,Partial<ExpandedScene>&{blocked?:boole
       {
         "name": "Papilas circunvaladas",
         "x": 50,
-        "y": 35,
+        "y": 25,
         "description": "Papilas maiores organizadas anteriormente ao sulco terminal, contendo botões gustativos."
       }
     ]
