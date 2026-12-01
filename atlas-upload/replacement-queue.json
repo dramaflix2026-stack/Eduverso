@@ -9,11 +9,11 @@
   "instructions": "Enviar uma versão por ID no diretório de entrada. Não sobrescrever imagens publicadas nem desbloquear cenas retidas antes de revisão. O arquivo é uma fila de produção, não aprovação anatômica.",
   "summary": {
     "total": 276,
-    "mapped": 175,
-    "blocked": 95,
+    "mapped": 192,
+    "blocked": 78,
     "missing": 6,
     "pending": 0,
-    "markers": 525
+    "markers": 576
   },
   "by_system": {
     "cardiovascular": {
@@ -58,35 +58,35 @@
     },
     "linfatico": {
       "total": 32,
-      "mapped": 15,
-      "blocked": 17,
+      "mapped": 17,
+      "blocked": 15,
       "missing": 0,
       "pending": 0,
-      "markers": 45
+      "markers": 51
     },
     "reprodutor": {
       "total": 32,
-      "mapped": 18,
-      "blocked": 11,
+      "mapped": 20,
+      "blocked": 9,
       "missing": 3,
       "pending": 0,
-      "markers": 54
+      "markers": 60
     },
     "tegumentar": {
       "total": 32,
-      "mapped": 22,
-      "blocked": 10,
+      "mapped": 28,
+      "blocked": 4,
       "missing": 0,
       "pending": 0,
-      "markers": 66
+      "markers": 84
     },
     "sentidos": {
       "total": 32,
-      "mapped": 11,
-      "blocked": 20,
+      "mapped": 18,
+      "blocked": 13,
       "missing": 1,
       "pending": 0,
-      "markers": 33
+      "markers": 54
     }
   },
   "items": [
@@ -559,18 +559,6 @@
       "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
     },
     {
-      "id": 155,
-      "system": "linfatico",
-      "topic": "Linfonodos",
-      "slug": "linfonodos",
-      "status": "replacement_required",
-      "upload_name": "155.webp",
-      "destination": "public/atlas-premium/linfatico/02-linfonodos-03.webp",
-      "scene": "Corte com córtex, paracórtex e medula",
-      "reason": "Imagem retida: A estrutura central ramificada e os compartimentos periféricos não distinguem córtex, paracórtex e medula com segurança.",
-      "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
-    },
-    {
       "id": 156,
       "system": "linfatico",
       "topic": "Linfonodos",
@@ -703,18 +691,6 @@
       "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
     },
     {
-      "id": 173,
-      "system": "linfatico",
-      "topic": "Circulação linfática",
-      "slug": "circulacao-linfatica",
-      "status": "replacement_required",
-      "upload_name": "173.webp",
-      "destination": "public/atlas-premium/linfatico/07-circulacao-linfatica-01.webp",
-      "scene": "Rede linfática regional até ducto torácico",
-      "reason": "Imagem retida: A rede central simétrica e superficial não representa o curso profundo do ducto torácico nem a drenagem venosa assimétrica.",
-      "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
-    },
-    {
       "id": 174,
       "system": "linfatico",
       "topic": "Circulação linfática",
@@ -784,18 +760,6 @@
       "destination": "public/atlas-premium/reprodutor/01-anatomia-feminina-04.webp",
       "scene": "Vulva em representação médica não sexualizada",
       "reason": "Arquivo original não recebido.",
-      "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
-    },
-    {
-      "id": 188,
-      "system": "reprodutor",
-      "topic": "Útero",
-      "slug": "utero",
-      "status": "replacement_required",
-      "upload_name": "188.webp",
-      "destination": "public/atlas-premium/reprodutor/02-utero-04.webp",
-      "scene": "Colo uterino e fórnices vaginais",
-      "reason": "Imagem retida: As tubas formam anéis fechados fundidos aos ovários, sem fímbrias ou abertura peritoneal demonstráveis.",
       "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
     },
     {
@@ -871,18 +835,6 @@
       "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
     },
     {
-      "id": 207,
-      "system": "reprodutor",
-      "topic": "Próstata",
-      "slug": "prostata",
-      "status": "replacement_required",
-      "upload_name": "207.webp",
-      "destination": "public/atlas-premium/reprodutor/07-prostata-03.webp",
-      "scene": "Corte axial com zonas prostáticas",
-      "reason": "Imagem retida: A presença de múltiplos orifícios vesicais sem correspondência com os dois óstios ureterais impede identificação segura do trígono.",
-      "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
-    },
-    {
       "id": 208,
       "system": "reprodutor",
       "topic": "Próstata",
@@ -931,66 +883,6 @@
       "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
     },
     {
-      "id": 215,
-      "system": "tegumentar",
-      "topic": "Epiderme",
-      "slug": "epiderme",
-      "status": "replacement_required",
-      "upload_name": "215.webp",
-      "destination": "public/atlas-premium/tegumentar/01-epiderme-03.webp",
-      "scene": "Junção dermoepidérmica e camada basal",
-      "reason": "Imagem retida: A figura associa uma camada córnea muito espessa a um pelo e não distingue derme de tecido adiposo; a disposição dos anexos é ambígua.",
-      "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
-    },
-    {
-      "id": 216,
-      "system": "tegumentar",
-      "topic": "Epiderme",
-      "slug": "epiderme",
-      "status": "replacement_required",
-      "upload_name": "216.webp",
-      "destination": "public/atlas-premium/tegumentar/01-epiderme-04.webp",
-      "scene": "Camada córnea e queratinócitos em detalhe",
-      "reason": "Imagem retida: As grandes estruturas arredondadas abaixo da camada superficial e o ducto glandular interrompido não representam uma organização histológica confiável.",
-      "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
-    },
-    {
-      "id": 228,
-      "system": "tegumentar",
-      "topic": "Pelos",
-      "slug": "pelos",
-      "status": "replacement_required",
-      "upload_name": "228.webp",
-      "destination": "public/atlas-premium/tegumentar/04-pelos-04.webp",
-      "scene": "Folículo com glândula sebácea e músculo eretor",
-      "reason": "Imagem retida: O feixe muscular aparece separado do folículo e prolongado até o tecido profundo, sem inserções anatômicas coerentes.",
-      "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
-    },
-    {
-      "id": 230,
-      "system": "tegumentar",
-      "topic": "Unhas",
-      "slug": "unhas",
-      "status": "replacement_required",
-      "upload_name": "230.webp",
-      "destination": "public/atlas-premium/tegumentar/05-unhas-02.webp",
-      "scene": "Corte longitudinal com matriz e leito",
-      "reason": "Imagem retida: A orientação da borda livre e a organização das camadas profundas do dedo são ambíguas; matriz e falange não são demonstradas.",
-      "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
-    },
-    {
-      "id": 234,
-      "system": "tegumentar",
-      "topic": "Glândulas",
-      "slug": "glandulas",
-      "status": "replacement_required",
-      "upload_name": "234.webp",
-      "destination": "public/atlas-premium/tegumentar/06-glandulas-02.webp",
-      "scene": "Glândula sudorípara écrina e ducto",
-      "reason": "Imagem retida: O ducto se prolonga muito acima da superfície da pele como um tubo externo; não representa a abertura normal de um poro sudoríparo.",
-      "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
-    },
-    {
       "id": 235,
       "system": "tegumentar",
       "topic": "Glândulas",
@@ -1015,18 +907,6 @@
       "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
     },
     {
-      "id": 239,
-      "system": "tegumentar",
-      "topic": "Receptores",
-      "slug": "receptores",
-      "status": "replacement_required",
-      "upload_name": "239.webp",
-      "destination": "public/atlas-premium/tegumentar/07-receptores-03.webp",
-      "scene": "Corpúsculo de Pacini na derme profunda",
-      "reason": "Imagem retida: O receptor ocupa a epiderme e ultrapassa a superfície, em vez de situar-se predominantemente na derme profunda ou hipoderme.",
-      "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
-    },
-    {
       "id": 240,
       "system": "tegumentar",
       "topic": "Receptores",
@@ -1048,30 +928,6 @@
       "destination": "public/atlas-premium/tegumentar/08-cicatrizacao-01.webp",
       "scene": "Ferida superficial com coágulo inicial ilustrativo não gráfico",
       "reason": "Imagem retida: A massa elevada não permite distinguir coágulo, crosta ou tecido de granulação; a arquitetura da ferida não é demonstrada.",
-      "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
-    },
-    {
-      "id": 247,
-      "system": "sentidos",
-      "topic": "Olho",
-      "slug": "olho",
-      "status": "replacement_required",
-      "upload_name": "247.webp",
-      "destination": "public/atlas-premium/sentidos/01-olho-03.webp",
-      "scene": "Segmento anterior com íris e câmara anterior",
-      "reason": "Imagem retida: A íris com pupila aparece sobre a face do cristalino em uma perspectiva incompatível com o corte apresentado; as relações do segmento anterior ficam ambíguas.",
-      "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
-    },
-    {
-      "id": 251,
-      "system": "sentidos",
-      "topic": "Retina",
-      "slug": "retina",
-      "status": "replacement_required",
-      "upload_name": "251.webp",
-      "destination": "public/atlas-premium/sentidos/02-retina-03.webp",
-      "scene": "Cones e bastonetes em detalhe",
-      "reason": "Imagem retida: Os grupos coloridos têm praticamente a mesma forma tubular e conexões neuronais indistintas; não demonstram diferenças morfológicas confiáveis entre cones e bastonetes.",
       "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
     },
     {
@@ -1183,18 +1039,6 @@
       "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
     },
     {
-      "id": 265,
-      "system": "sentidos",
-      "topic": "Cóclea",
-      "slug": "coclea",
-      "status": "replacement_required",
-      "upload_name": "265.webp",
-      "destination": "public/atlas-premium/sentidos/06-coclea-01.webp",
-      "scene": "Cóclea espiral isolada",
-      "reason": "Imagem retida: O modelo espiral plano não demonstra o modíolo nem a organização dos três compartimentos cocleares; os feixes nervosos parecem ocupar o lúmen.",
-      "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
-    },
-    {
       "id": 266,
       "system": "sentidos",
       "topic": "Cóclea",
@@ -1219,18 +1063,6 @@
       "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
     },
     {
-      "id": 270,
-      "system": "sentidos",
-      "topic": "Vestibular",
-      "slug": "vestibular",
-      "status": "replacement_required",
-      "upload_name": "270.webp",
-      "destination": "public/atlas-premium/sentidos/07-vestibular-02.webp",
-      "scene": "Utrículo e sáculo",
-      "reason": "Imagem retida: As massas esféricas desproporcionais e as alças fundidas não permitem identificar de forma confiável os órgãos otolíticos e suas máculas.",
-      "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
-    },
-    {
       "id": 271,
       "system": "sentidos",
       "topic": "Vestibular",
@@ -1240,18 +1072,6 @@
       "destination": "public/atlas-premium/sentidos/07-vestibular-03.webp",
       "scene": "Crista ampular e cúpula em corte",
       "reason": "Imagem retida: A cavidade aberta não demonstra a crista ampular e a cúpula gelatinosa; não permite localizar as estruturas responsáveis pela transdução.",
-      "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
-    },
-    {
-      "id": 272,
-      "system": "sentidos",
-      "topic": "Vestibular",
-      "slug": "vestibular",
-      "status": "replacement_required",
-      "upload_name": "272.webp",
-      "destination": "public/atlas-premium/sentidos/07-vestibular-04.webp",
-      "scene": "Mácula vestibular com membrana otolítica",
-      "reason": "Imagem retida: A massa granular ocupa quase toda a cavidade e não apresenta membrana otolítica e epitélio sensorial distinguíveis com segurança.",
       "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
     },
     {
@@ -1267,18 +1087,6 @@
       "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
     },
     {
-      "id": 274,
-      "system": "sentidos",
-      "topic": "Olfato e paladar",
-      "slug": "olfato-e-paladar",
-      "status": "replacement_required",
-      "upload_name": "274.webp",
-      "destination": "public/atlas-premium/sentidos/08-olfato-e-paladar-02.webp",
-      "scene": "Epitélio olfatório e axônios em detalhe",
-      "reason": "Imagem retida: As células uniformes e a camada apical espessa não demonstram cílios olfatórios, células de sustentação e basais com organização confiável.",
-      "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
-    },
-    {
       "id": 275,
       "system": "sentidos",
       "topic": "Olfato e paladar",
@@ -1288,18 +1096,6 @@
       "destination": "public/atlas-premium/sentidos/08-olfato-e-paladar-03.webp",
       "scene": "Língua em vista dorsal com distinção visual das papilas fungiformes, foliadas e circunvaladas, enfatizando estruturas relacionadas à gustação, sem mapa de zonas de sabor",
       "reason": "Imagem retida: A figura combina superfície papilar posterior com vasos superficiais e pregas incompatíveis com uma vista dorsal ou ventral coerente; os tipos de papilas não são distinguíveis.",
-      "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
-    },
-    {
-      "id": 276,
-      "system": "sentidos",
-      "topic": "Olfato e paladar",
-      "slug": "olfato-e-paladar",
-      "status": "replacement_required",
-      "upload_name": "276.webp",
-      "destination": "public/atlas-premium/sentidos/08-olfato-e-paladar-04.webp",
-      "scene": "Botão gustativo em corte microscópico",
-      "reason": "Imagem retida: O botão aparece como massa que protrui acima da superfície, com prolongamento apical único; não demonstra sua localização intraepitelial e poro gustativo.",
       "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
     }
   ]

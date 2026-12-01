@@ -1,0 +1,414 @@
+{
+  "scope": "Segunda inspeção visual, bloco final, sem novas gerações",
+  "reviewed": 58,
+  "reused": 17,
+  "retained": 41,
+  "decisions": [
+    {
+      "id": 155,
+      "system": "linfatico",
+      "decision": "reuse_with_limitations",
+      "reason": "Vista estilizada de cápsula, tecido linfoide e vasos adjacentes. Não demonstra com precisão o paracórtex ou os seios medulares.",
+      "previous_issue": "Imagem retida: A estrutura central ramificada e os compartimentos periféricos não distinguem córtex, paracórtex e medula com segurança."
+    },
+    {
+      "id": 156,
+      "system": "linfatico",
+      "decision": "keep_blocked",
+      "reason": "Imagem retida: Os vasos verdes aparentam penetrar diretamente no parênquima como uma árvore tubular; os seios e folículos não são individualizados.",
+      "previous_issue": "Imagem retida: Os vasos verdes aparentam penetrar diretamente no parênquima como uma árvore tubular; os seios e folículos não são individualizados."
+    },
+    {
+      "id": 157,
+      "system": "linfatico",
+      "decision": "keep_blocked",
+      "reason": "Imagem retida: A forma reniforme e a distribuição dos vasos não permitem distinguir o hilo esplênico com segurança; o desenho sugere um rim.",
+      "previous_issue": "Imagem retida: A forma reniforme e a distribuição dos vasos não permitem distinguir o hilo esplênico com segurança; o desenho sugere um rim."
+    },
+    {
+      "id": 158,
+      "system": "linfatico",
+      "decision": "keep_blocked",
+      "reason": "Imagem retida: O tubo digestivo aparenta conectar-se diretamente ao rim, o que é anatomicamente incorreto.",
+      "previous_issue": "Imagem retida: O tubo digestivo aparenta conectar-se diretamente ao rim, o que é anatomicamente incorreto."
+    },
+    {
+      "id": 159,
+      "system": "linfatico",
+      "decision": "keep_blocked",
+      "reason": "Imagem retida: O corte simula um órgão reniforme com estrutura coletora ramificada; não representa adequadamente a organização da polpa branca e vermelha.",
+      "previous_issue": "Imagem retida: O corte simula um órgão reniforme com estrutura coletora ramificada; não representa adequadamente a organização da polpa branca e vermelha."
+    },
+    {
+      "id": 160,
+      "system": "linfatico",
+      "decision": "keep_blocked",
+      "reason": "Imagem retida: A arteríola central não está identificável e os vasos externos com linfonodos sugerem arquitetura incompatível com a histologia esplênica.",
+      "previous_issue": "Imagem retida: A arteríola central não está identificável e os vasos externos com linfonodos sugerem arquitetura incompatível com a histologia esplênica."
+    },
+    {
+      "id": 161,
+      "system": "linfatico",
+      "decision": "keep_blocked",
+      "reason": "Imagem retida: A figura apresenta duas massas semelhantes a pulmões conectadas a um tubo central; não demonstra a posição tímica anterior.",
+      "previous_issue": "Imagem retida: A figura apresenta duas massas semelhantes a pulmões conectadas a um tubo central; não demonstra a posição tímica anterior."
+    },
+    {
+      "id": 163,
+      "system": "linfatico",
+      "decision": "keep_blocked",
+      "reason": "Imagem retida: A estrutura interna não apresenta delimitação histológica confiável das regiões cortical e medular.",
+      "previous_issue": "Imagem retida: A estrutura interna não apresenta delimitação histológica confiável das regiões cortical e medular."
+    },
+    {
+      "id": 164,
+      "system": "linfatico",
+      "decision": "keep_blocked",
+      "reason": "Imagem retida: Aglomerados esféricos não demonstram as lamelas concêntricas características dos corpúsculos tímicos.",
+      "previous_issue": "Imagem retida: Aglomerados esféricos não demonstram as lamelas concêntricas características dos corpúsculos tímicos."
+    },
+    {
+      "id": 166,
+      "system": "linfatico",
+      "decision": "keep_blocked",
+      "reason": "Imagem retida: Os linfonodos verdes aparecem no interior do osso e a medula é desenhada como massa central isolada, sem ocupar adequadamente os espaços trabeculares.",
+      "previous_issue": "Imagem retida: Os linfonodos verdes aparecem no interior do osso e a medula é desenhada como massa central isolada, sem ocupar adequadamente os espaços trabeculares."
+    },
+    {
+      "id": 167,
+      "system": "linfatico",
+      "decision": "keep_blocked",
+      "reason": "Imagem retida: As estruturas verdes sugerem linfonodos no interior do compartimento medular; os sinusoides e células hematopoéticas não são distinguíveis.",
+      "previous_issue": "Imagem retida: As estruturas verdes sugerem linfonodos no interior do compartimento medular; os sinusoides e células hematopoéticas não são distinguíveis."
+    },
+    {
+      "id": 168,
+      "system": "linfatico",
+      "decision": "keep_blocked",
+      "reason": "Imagem retida: O desenho apresenta linfonodos dentro da cavidade medular, associação incompatível com a organização normal.",
+      "previous_issue": "Imagem retida: O desenho apresenta linfonodos dentro da cavidade medular, associação incompatível com a organização normal."
+    },
+    {
+      "id": 173,
+      "system": "linfatico",
+      "decision": "reuse_with_limitations",
+      "reason": "Vista conceitual da rede de vasos e linfonodos. O trajeto central superficial não representa o curso profundo real do ducto torácico.",
+      "previous_issue": "Imagem retida: A rede central simétrica e superficial não representa o curso profundo do ducto torácico nem a drenagem venosa assimétrica."
+    },
+    {
+      "id": 174,
+      "system": "linfatico",
+      "decision": "keep_blocked",
+      "reason": "Imagem retida: As cavidades alongadas e o linfonodo lateral não demonstram fundo cego, sobreposição endotelial ou entrada de líquido intersticial.",
+      "previous_issue": "Imagem retida: As cavidades alongadas e o linfonodo lateral não demonstram fundo cego, sobreposição endotelial ou entrada de líquido intersticial."
+    },
+    {
+      "id": 176,
+      "system": "linfatico",
+      "decision": "keep_blocked",
+      "reason": "Imagem retida: O ramo verde termina próximo ao coração e não demonstra a junção entre as veias jugular interna e subclávia esquerdas.",
+      "previous_issue": "Imagem retida: O ramo verde termina próximo ao coração e não demonstra a junção entre as veias jugular interna e subclávia esquerdas."
+    },
+    {
+      "id": 177,
+      "system": "linfatico",
+      "decision": "keep_blocked",
+      "reason": "Imagem retida: A figura funde a membrana celular a estruturas verdes semelhantes a vasos e não distingue núcleo, alvo e compartimento fagocítico.",
+      "previous_issue": "Imagem retida: A figura funde a membrana celular a estruturas verdes semelhantes a vasos e não distingue núcleo, alvo e compartimento fagocítico."
+    },
+    {
+      "id": 180,
+      "system": "linfatico",
+      "decision": "keep_blocked",
+      "reason": "Imagem retida: Os prolongamentos verdes parecem conectar as células como vasos; não demonstram contato de membranas ou uma sinapse imunológica confiável.",
+      "previous_issue": "Imagem retida: Os prolongamentos verdes parecem conectar as células como vasos; não demonstram contato de membranas ou uma sinapse imunológica confiável."
+    },
+    {
+      "id": 183,
+      "system": "reprodutor",
+      "decision": "keep_blocked",
+      "reason": "Imagem retida: O útero é representado como alça tubular com abertura central, sem cavidade e colo coerentes.",
+      "previous_issue": "Imagem retida: O útero é representado como alça tubular com abertura central, sem cavidade e colo coerentes."
+    },
+    {
+      "id": 188,
+      "system": "reprodutor",
+      "decision": "reuse_with_limitations",
+      "reason": "O centro da ilustração permite estudar o colo e o canal vaginal. As tubas laterais são imprecisas: normalmente suas extremidades não se fundem aos ovários; os fórnices anterior e posterior não são distinguíveis neste plano.",
+      "previous_issue": "Imagem retida: As tubas formam anéis fechados fundidos aos ovários, sem fímbrias ou abertura peritoneal demonstráveis."
+    },
+    {
+      "id": 192,
+      "system": "reprodutor",
+      "decision": "keep_blocked",
+      "reason": "Imagem retida: A figura cria uma alça com ramificação e dilatações sem continuidade anatômica confiável dos segmentos tubários.",
+      "previous_issue": "Imagem retida: A figura cria uma alça com ramificação e dilatações sem continuidade anatômica confiável dos segmentos tubários."
+    },
+    {
+      "id": 199,
+      "system": "reprodutor",
+      "decision": "keep_blocked",
+      "reason": "Imagem retida: Massas laterais reniformes e ductos duplicados não demonstram relações confiáveis entre vesículas seminais, ductos deferentes e bexiga.",
+      "previous_issue": "Imagem retida: Massas laterais reniformes e ductos duplicados não demonstram relações confiáveis entre vesículas seminais, ductos deferentes e bexiga."
+    },
+    {
+      "id": 203,
+      "system": "reprodutor",
+      "decision": "keep_blocked",
+      "reason": "Imagem retida: A arquitetura radial de estruturas alongadas não individualiza epitélio germinativo, células de Sertoli ou estágios espermatogênicos.",
+      "previous_issue": "Imagem retida: A arquitetura radial de estruturas alongadas não individualiza epitélio germinativo, células de Sertoli ou estágios espermatogênicos."
+    },
+    {
+      "id": 204,
+      "system": "reprodutor",
+      "decision": "keep_blocked",
+      "reason": "Imagem retida: Os trajetos tubulares expostos e interligados não permitem distinguir túbulos seminíferos, rede testicular e ductos eferentes.",
+      "previous_issue": "Imagem retida: Os trajetos tubulares expostos e interligados não permitem distinguir túbulos seminíferos, rede testicular e ductos eferentes."
+    },
+    {
+      "id": 207,
+      "system": "reprodutor",
+      "decision": "reuse_with_limitations",
+      "reason": "Vista esquemática da próstata inferior à bexiga e da passagem uretral. Não é corte axial nem demonstra as zonas prostáticas; as aberturas vesicais adicionais são artefatos da ilustração.",
+      "previous_issue": "Imagem retida: A presença de múltiplos orifícios vesicais sem correspondência com os dois óstios ureterais impede identificação segura do trígono."
+    },
+    {
+      "id": 208,
+      "system": "reprodutor",
+      "decision": "keep_blocked",
+      "reason": "Imagem retida: Uma massa vascular ocupa a cavidade de outro órgão e os limites prostáticos são ambíguos; não demonstra irrigação confiável.",
+      "previous_issue": "Imagem retida: Uma massa vascular ocupa a cavidade de outro órgão e os limites prostáticos são ambíguos; não demonstra irrigação confiável."
+    },
+    {
+      "id": 210,
+      "system": "reprodutor",
+      "decision": "keep_blocked",
+      "reason": "Imagem retida: A célula grande exterioriza-se através do envoltório, sem representação confiável da compactação ou da zona pelúcida.",
+      "previous_issue": "Imagem retida: A célula grande exterioriza-se através do envoltório, sem representação confiável da compactação ou da zona pelúcida."
+    },
+    {
+      "id": 211,
+      "system": "reprodutor",
+      "decision": "keep_blocked",
+      "reason": "Imagem retida: A massa celular interna aparece livre no centro da cavidade e não aderida ao polo embrionário do trofectoderma.",
+      "previous_issue": "Imagem retida: A massa celular interna aparece livre no centro da cavidade e não aderida ao polo embrionário do trofectoderma."
+    },
+    {
+      "id": 212,
+      "system": "reprodutor",
+      "decision": "keep_blocked",
+      "reason": "Imagem retida: A estrutura esférica aparece livre em uma cavidade com vasos superficiais; não demonstra adesão ao epitélio nem invasão trofoblástica.",
+      "previous_issue": "Imagem retida: A estrutura esférica aparece livre em uma cavidade com vasos superficiais; não demonstra adesão ao epitélio nem invasão trofoblástica."
+    },
+    {
+      "id": 215,
+      "system": "tegumentar",
+      "decision": "reuse_with_limitations",
+      "reason": "Corte estilizado da pele com limite ondulado entre epiderme e derme. Espessuras e anexos são ilustrativos; não é uma preparação histológica.",
+      "previous_issue": "Imagem retida: A figura associa uma camada córnea muito espessa a um pelo e não distingue derme de tecido adiposo; a disposição dos anexos é ambígua."
+    },
+    {
+      "id": 216,
+      "system": "tegumentar",
+      "decision": "reuse_with_limitations",
+      "reason": "Vista didática das camadas superficiais e tecido de suporte. Células e anexos estão ampliados e não permitem diferenciar todos os estratos.",
+      "previous_issue": "Imagem retida: As grandes estruturas arredondadas abaixo da camada superficial e o ducto glandular interrompido não representam uma organização histológica confiável."
+    },
+    {
+      "id": 228,
+      "system": "tegumentar",
+      "decision": "reuse_with_limitations",
+      "reason": "Vista didática da unidade pilossebácea. A inserção do feixe muscular vermelho é incorreta nesta arte e não deve ser usada para localizar o músculo eretor.",
+      "previous_issue": "Imagem retida: O feixe muscular aparece separado do folículo e prolongado até o tecido profundo, sem inserções anatômicas coerentes."
+    },
+    {
+      "id": 230,
+      "system": "tegumentar",
+      "decision": "reuse_with_limitations",
+      "reason": "Vista simplificada da unha e do tecido abaixo dela. Não individualiza a matriz ungueal nem a falange; a orientação do corte não é longitudinal anatômica precisa.",
+      "previous_issue": "Imagem retida: A orientação da borda livre e a organização das camadas profundas do dedo são ambíguas; matriz e falange não são demonstradas."
+    },
+    {
+      "id": 234,
+      "system": "tegumentar",
+      "decision": "reuse_with_limitations",
+      "reason": "Representação ampliada da porção enovelada e do ducto. O prolongamento acima da pele é recurso esquemático incorreto para a anatomia normal: o ducto termina em um poro na superfície.",
+      "previous_issue": "Imagem retida: O ducto se prolonga muito acima da superfície da pele como um tubo externo; não representa a abertura normal de um poro sudoríparo."
+    },
+    {
+      "id": 235,
+      "system": "tegumentar",
+      "decision": "keep_blocked",
+      "reason": "Imagem retida: O tecido lobulado funde-se ao bulbo piloso sem delimitar glândula, ducto e folículo de modo confiável.",
+      "previous_issue": "Imagem retida: O tecido lobulado funde-se ao bulbo piloso sem delimitar glândula, ducto e folículo de modo confiável."
+    },
+    {
+      "id": 238,
+      "system": "tegumentar",
+      "decision": "keep_blocked",
+      "reason": "Imagem retida: Uma estrutura tubular sai do receptor e forma alça acima da epiderme, configuração incompatível com a inervação normal.",
+      "previous_issue": "Imagem retida: Uma estrutura tubular sai do receptor e forma alça acima da epiderme, configuração incompatível com a inervação normal."
+    },
+    {
+      "id": 239,
+      "system": "tegumentar",
+      "decision": "reuse_with_limitations",
+      "reason": "Representação conceitual das lamelas e do axônio do receptor. A posição superficial e o tamanho nesta figura não correspondem à localização normal, predominantemente profunda.",
+      "previous_issue": "Imagem retida: O receptor ocupa a epiderme e ultrapassa a superfície, em vez de situar-se predominantemente na derme profunda ou hipoderme."
+    },
+    {
+      "id": 240,
+      "system": "tegumentar",
+      "decision": "keep_blocked",
+      "reason": "Imagem retida: A massa celular externa e o corpo nervoso ramificado não correspondem à organização de um complexo receptor cutâneo reconhecível.",
+      "previous_issue": "Imagem retida: A massa celular externa e o corpo nervoso ramificado não correspondem à organização de um complexo receptor cutâneo reconhecível."
+    },
+    {
+      "id": 241,
+      "system": "tegumentar",
+      "decision": "keep_blocked",
+      "reason": "Imagem retida: A massa elevada não permite distinguir coágulo, crosta ou tecido de granulação; a arquitetura da ferida não é demonstrada.",
+      "previous_issue": "Imagem retida: A massa elevada não permite distinguir coágulo, crosta ou tecido de granulação; a arquitetura da ferida não é demonstrada."
+    },
+    {
+      "id": 247,
+      "system": "sentidos",
+      "decision": "reuse_with_limitations",
+      "reason": "Vista didática do globo ocular com perspectiva anterior estilizada. A posição e as relações entre íris e cristalino não estão em um plano anatômico fiel; a câmara anterior não é delimitada.",
+      "previous_issue": "Imagem retida: A íris com pupila aparece sobre a face do cristalino em uma perspectiva incompatível com o corte apresentado; as relações do segmento anterior ficam ambíguas."
+    },
+    {
+      "id": 251,
+      "system": "sentidos",
+      "decision": "reuse_with_limitations",
+      "reason": "As cores ilustram dois grupos de fotorreceptores; não identificam tipos celulares com precisão morfológica. Os segmentos externos e as sinapses não são detalhados.",
+      "previous_issue": "Imagem retida: Os grupos coloridos têm praticamente a mesma forma tubular e conexões neuronais indistintas; não demonstram diferenças morfológicas confiáveis entre cones e bastonetes."
+    },
+    {
+      "id": 252,
+      "system": "sentidos",
+      "decision": "keep_blocked",
+      "reason": "Imagem retida: A estrutura central lembra uma íris com pupila no interior do globo e os vasos convergem em posição distinta da saída do nervo óptico.",
+      "previous_issue": "Imagem retida: A estrutura central lembra uma íris com pupila no interior do globo e os vasos convergem em posição distinta da saída do nervo óptico."
+    },
+    {
+      "id": 253,
+      "system": "sentidos",
+      "decision": "keep_blocked",
+      "reason": "Imagem retida: Um único olho apresenta feixes que percorrem sua superfície e se conectam a massas encefálicas sem representar a via óptica normal.",
+      "previous_issue": "Imagem retida: Um único olho apresenta feixes que percorrem sua superfície e se conectam a massas encefálicas sem representar a via óptica normal."
+    },
+    {
+      "id": 254,
+      "system": "sentidos",
+      "decision": "keep_blocked",
+      "reason": "Imagem retida: O feixe nervoso aparece projetado sobre a face interna da retina como um disco elevado e desproporcional, sem relação confiável com a saída posterior do nervo.",
+      "previous_issue": "Imagem retida: O feixe nervoso aparece projetado sobre a face interna da retina como um disco elevado e desproporcional, sem relação confiável com a saída posterior do nervo."
+    },
+    {
+      "id": 255,
+      "system": "sentidos",
+      "decision": "keep_blocked",
+      "reason": "Imagem retida: As fibras e vasos parecem convergir para dois polos opostos, sem organização coerente da retina e do disco óptico.",
+      "previous_issue": "Imagem retida: As fibras e vasos parecem convergir para dois polos opostos, sem organização coerente da retina e do disco óptico."
+    },
+    {
+      "id": 256,
+      "system": "sentidos",
+      "decision": "keep_blocked",
+      "reason": "Imagem retida: As fibras formam múltiplos anéis e cruzamentos que não correspondem à decussação parcial das fibras retinianas nasais.",
+      "previous_issue": "Imagem retida: As fibras formam múltiplos anéis e cruzamentos que não correspondem à decussação parcial das fibras retinianas nasais."
+    },
+    {
+      "id": 257,
+      "system": "sentidos",
+      "decision": "keep_blocked",
+      "reason": "Imagem retida: Os feixes formam alças externas e ramificações livres, sem representar quiasma, trato óptico, corpo geniculado lateral e radiações ópticas.",
+      "previous_issue": "Imagem retida: Os feixes formam alças externas e ramificações livres, sem representar quiasma, trato óptico, corpo geniculado lateral e radiações ópticas."
+    },
+    {
+      "id": 260,
+      "system": "sentidos",
+      "decision": "keep_blocked",
+      "reason": "Imagem retida: Os feixes saem de múltiplas regiões do globo, cruzam-se externamente e se ramificam livremente; não representam uma via visual reconhecível.",
+      "previous_issue": "Imagem retida: Os feixes saem de múltiplas regiões do globo, cruzam-se externamente e se ramificam livremente; não representam uma via visual reconhecível."
+    },
+    {
+      "id": 263,
+      "system": "sentidos",
+      "decision": "keep_blocked",
+      "reason": "Imagem retida: As peças apresentam formas fundidas e ramificações incompatíveis com a cadeia martelo-bigorna-estribo, sem articulações distinguíveis.",
+      "previous_issue": "Imagem retida: As peças apresentam formas fundidas e ramificações incompatíveis com a cadeia martelo-bigorna-estribo, sem articulações distinguíveis."
+    },
+    {
+      "id": 265,
+      "system": "sentidos",
+      "decision": "reuse_with_limitations",
+      "reason": "Vista conceitual da forma espiral da cóclea. Não demonstra a geometria tridimensional do modíolo, as três rampas ou a distribuição real das fibras nervosas.",
+      "previous_issue": "Imagem retida: O modelo espiral plano não demonstra o modíolo nem a organização dos três compartimentos cocleares; os feixes nervosos parecem ocupar o lúmen."
+    },
+    {
+      "id": 266,
+      "system": "sentidos",
+      "decision": "keep_blocked",
+      "reason": "Imagem retida: As cavidades e alças não permitem distinguir escala vestibular, ducto coclear, escala timpânica ou membranas separadoras.",
+      "previous_issue": "Imagem retida: As cavidades e alças não permitem distinguir escala vestibular, ducto coclear, escala timpânica ou membranas separadoras."
+    },
+    {
+      "id": 268,
+      "system": "sentidos",
+      "decision": "keep_blocked",
+      "reason": "Imagem retida: O aglomerado celular e os feixes dentro de uma cavidade não demonstram o gânglio espiral no modíolo ou a distribuição das fibras até o órgão de Corti.",
+      "previous_issue": "Imagem retida: O aglomerado celular e os feixes dentro de uma cavidade não demonstram o gânglio espiral no modíolo ou a distribuição das fibras até o órgão de Corti."
+    },
+    {
+      "id": 270,
+      "system": "sentidos",
+      "decision": "reuse_with_limitations",
+      "reason": "Representação conceitual dos dois sacos vestibulares e ductos associados, sem proporção anatômica fiel. Não demonstra todos os ductos semicirculares ou as máculas.",
+      "previous_issue": "Imagem retida: As massas esféricas desproporcionais e as alças fundidas não permitem identificar de forma confiável os órgãos otolíticos e suas máculas."
+    },
+    {
+      "id": 271,
+      "system": "sentidos",
+      "decision": "keep_blocked",
+      "reason": "Imagem retida: A cavidade aberta não demonstra a crista ampular e a cúpula gelatinosa; não permite localizar as estruturas responsáveis pela transdução.",
+      "previous_issue": "Imagem retida: A cavidade aberta não demonstra a crista ampular e a cúpula gelatinosa; não permite localizar as estruturas responsáveis pela transdução."
+    },
+    {
+      "id": 272,
+      "system": "sentidos",
+      "decision": "reuse_with_limitations",
+      "reason": "Esquema ampliado do conjunto otolítico e das células sensoriais. A massa granular tem dimensão exagerada; membrana e otocônios não são individualizáveis.",
+      "previous_issue": "Imagem retida: A massa granular ocupa quase toda a cavidade e não apresenta membrana otolítica e epitélio sensorial distinguíveis com segurança."
+    },
+    {
+      "id": 273,
+      "system": "sentidos",
+      "decision": "keep_blocked",
+      "reason": "Imagem retida: A rede nervosa estende-se amplamente pela cavidade nasal, sem individualizar a região olfatória superior, a lâmina cribriforme ou o bulbo.",
+      "previous_issue": "Imagem retida: A rede nervosa estende-se amplamente pela cavidade nasal, sem individualizar a região olfatória superior, a lâmina cribriforme ou o bulbo."
+    },
+    {
+      "id": 274,
+      "system": "sentidos",
+      "decision": "reuse_with_limitations",
+      "reason": "Vista conceitual de camada celular e fibras nervosas basais. Não individualiza cílios, células basais e de sustentação; não equivale a corte histológico.",
+      "previous_issue": "Imagem retida: As células uniformes e a camada apical espessa não demonstram cílios olfatórios, células de sustentação e basais com organização confiável."
+    },
+    {
+      "id": 275,
+      "system": "sentidos",
+      "decision": "keep_blocked",
+      "reason": "Imagem retida: A figura combina superfície papilar posterior com vasos superficiais e pregas incompatíveis com uma vista dorsal ou ventral coerente; os tipos de papilas não são distinguíveis.",
+      "previous_issue": "Imagem retida: A figura combina superfície papilar posterior com vasos superficiais e pregas incompatíveis com uma vista dorsal ou ventral coerente; os tipos de papilas não são distinguíveis."
+    },
+    {
+      "id": 276,
+      "system": "sentidos",
+      "decision": "reuse_with_limitations",
+      "reason": "Modelo conceitual de células alongadas e fibras basais. A protrusão acima da superfície é estilizada e incorreta como localização normal: o botão gustativo fica no epitélio e comunica-se por um poro apical.",
+      "previous_issue": "Imagem retida: O botão aparece como massa que protrui acima da superfície, com prolongamento apical único; não demonstra sua localização intraepitelial e poro gustativo."
+    }
+  ]
+}

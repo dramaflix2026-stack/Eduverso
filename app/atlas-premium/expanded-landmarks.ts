@@ -2462,10 +2462,31 @@ export const sceneOverrides:Record<number,Partial<ExpandedScene>&{blocked?:boole
     ]
   },
   "155": {
-    "label": "Arquitetura interna do linfonodo",
-    "description": "Imagem retida: A estrutura central ramificada e os compartimentos periféricos não distinguem córtex, paracórtex e medula com segurança.",
-    "blocked": true,
-    "mapped": false
+    "label": "Linfonodo em corte — esquema",
+    "description": "Vista estilizada de cápsula, tecido linfoide e vasos adjacentes. Não demonstra com precisão o paracórtex ou os seios medulares.",
+    "blocked": false,
+    "mapped": true,
+    "points": [
+      {
+        "name": "Cápsula",
+        "x": 28,
+        "y": 28,
+        "description": "Envoltório de tecido conjuntivo do linfonodo."
+      },
+      {
+        "name": "Tecido linfoide periférico",
+        "x": 30,
+        "y": 42,
+        "description": "O córtex normalmente contém folículos linfoides."
+      },
+      {
+        "name": "Vaso linfático ilustrado",
+        "x": 72,
+        "y": 24,
+        "description": "Os vasos transportam linfa; o sentido do fluxo não é estabelecido pela imagem."
+      }
+    ],
+    "ready": true
   },
   "156": {
     "label": "Seios e folículos linfáticos",
@@ -2684,10 +2705,31 @@ export const sceneOverrides:Record<number,Partial<ExpandedScene>&{blocked?:boole
     ]
   },
   "173": {
-    "label": "Trajeto até o ducto torácico",
-    "description": "Imagem retida: A rede central simétrica e superficial não representa o curso profundo do ducto torácico nem a drenagem venosa assimétrica.",
-    "blocked": true,
-    "mapped": false
+    "label": "Rede linfática regional — esquema",
+    "description": "Vista conceitual da rede de vasos e linfonodos. O trajeto central superficial não representa o curso profundo real do ducto torácico.",
+    "blocked": false,
+    "mapped": true,
+    "points": [
+      {
+        "name": "Vasos do membro superior",
+        "x": 13,
+        "y": 52,
+        "description": "Transportam linfa dos tecidos do membro superior."
+      },
+      {
+        "name": "Rede da parede torácica",
+        "x": 31,
+        "y": 39,
+        "description": "A drenagem regional converge para coletores e linfonodos."
+      },
+      {
+        "name": "Linfonodo ilustrado",
+        "x": 29,
+        "y": 55,
+        "description": "Os linfonodos filtram a linfa e participam da resposta imune."
+      }
+    ],
+    "ready": true
   },
   "174": {
     "label": "Capilar e líquido intersticial",
@@ -2920,10 +2962,31 @@ export const sceneOverrides:Record<number,Partial<ExpandedScene>&{blocked?:boole
     ]
   },
   "188": {
-    "label": "Útero e anexos",
-    "description": "Imagem retida: As tubas formam anéis fechados fundidos aos ovários, sem fímbrias ou abertura peritoneal demonstráveis.",
-    "blocked": true,
-    "mapped": false
+    "label": "Colo uterino e vagina em corte",
+    "description": "O centro da ilustração permite estudar o colo e o canal vaginal. As tubas laterais são imprecisas: normalmente suas extremidades não se fundem aos ovários; os fórnices anterior e posterior não são distinguíveis neste plano.",
+    "blocked": false,
+    "mapped": true,
+    "points": [
+      {
+        "name": "Canal cervical",
+        "x": 50,
+        "y": 58,
+        "description": "Comunica a cavidade uterina com a vagina."
+      },
+      {
+        "name": "Colo uterino",
+        "x": 44,
+        "y": 65,
+        "description": "Porção inferior do útero que se projeta na vagina."
+      },
+      {
+        "name": "Canal vaginal",
+        "x": 50,
+        "y": 82,
+        "description": "Canal situado inferiormente ao colo uterino."
+      }
+    ],
+    "ready": true
   },
   "189": {
     "label": "Tubas uterinas em vista frontal",
@@ -3250,10 +3313,31 @@ export const sceneOverrides:Record<number,Partial<ExpandedScene>&{blocked?:boole
     ]
   },
   "207": {
-    "label": "Próstata em corte e trígono vesical",
-    "description": "Imagem retida: A presença de múltiplos orifícios vesicais sem correspondência com os dois óstios ureterais impede identificação segura do trígono.",
-    "blocked": true,
-    "mapped": false
+    "label": "Próstata e uretra em corte frontal",
+    "description": "Vista esquemática da próstata inferior à bexiga e da passagem uretral. Não é corte axial nem demonstra as zonas prostáticas; as aberturas vesicais adicionais são artefatos da ilustração.",
+    "blocked": false,
+    "mapped": true,
+    "points": [
+      {
+        "name": "Bexiga",
+        "x": 50,
+        "y": 30,
+        "description": "Reservatório de urina superior à próstata."
+      },
+      {
+        "name": "Próstata",
+        "x": 35,
+        "y": 69,
+        "description": "Glândula que circunda a porção prostática da uretra."
+      },
+      {
+        "name": "Uretra prostática",
+        "x": 50,
+        "y": 75,
+        "description": "Canal uretral que atravessa a próstata."
+      }
+    ],
+    "ready": true
   },
   "208": {
     "label": "Vascularização prostática",
@@ -3355,16 +3439,58 @@ export const sceneOverrides:Record<number,Partial<ExpandedScene>&{blocked?:boole
     ]
   },
   "215": {
-    "label": "Organização epidérmica e anexos",
-    "description": "Imagem retida: A figura associa uma camada córnea muito espessa a um pelo e não distingue derme de tecido adiposo; a disposição dos anexos é ambígua.",
-    "blocked": true,
-    "mapped": false
+    "label": "Junção dermoepidérmica — esquema",
+    "description": "Corte estilizado da pele com limite ondulado entre epiderme e derme. Espessuras e anexos são ilustrativos; não é uma preparação histológica.",
+    "blocked": false,
+    "mapped": true,
+    "points": [
+      {
+        "name": "Epiderme",
+        "x": 32,
+        "y": 28,
+        "description": "Camada epitelial superficial protetora."
+      },
+      {
+        "name": "Junção dermoepidérmica",
+        "x": 46,
+        "y": 42,
+        "description": "Interface entre epiderme e derme; a camada basal acompanha o limite."
+      },
+      {
+        "name": "Derme subjacente",
+        "x": 33,
+        "y": 50,
+        "description": "Tecido conjuntivo que sustenta a epiderme."
+      }
+    ],
+    "ready": true
   },
   "216": {
-    "label": "Estratos epidérmicos",
-    "description": "Imagem retida: As grandes estruturas arredondadas abaixo da camada superficial e o ducto glandular interrompido não representam uma organização histológica confiável.",
-    "blocked": true,
-    "mapped": false
+    "label": "Camada córnea e epiderme — esquema",
+    "description": "Vista didática das camadas superficiais e tecido de suporte. Células e anexos estão ampliados e não permitem diferenciar todos os estratos.",
+    "blocked": false,
+    "mapped": true,
+    "points": [
+      {
+        "name": "Camada córnea",
+        "x": 40,
+        "y": 20,
+        "description": "Camada superficial formada principalmente por corneócitos."
+      },
+      {
+        "name": "Epiderme subjacente",
+        "x": 30,
+        "y": 27,
+        "description": "Contém queratinócitos em diferentes estágios de diferenciação."
+      },
+      {
+        "name": "Derme",
+        "x": 32,
+        "y": 55,
+        "description": "Tecido conjuntivo abaixo da epiderme."
+      }
+    ],
+    "ready": true
   },
   "217": {
     "label": "Derme e anexos cutâneos",
@@ -3642,10 +3768,31 @@ export const sceneOverrides:Record<number,Partial<ExpandedScene>&{blocked?:boole
     ]
   },
   "228": {
-    "label": "Músculo eretor do pelo",
-    "description": "Imagem retida: O feixe muscular aparece separado do folículo e prolongado até o tecido profundo, sem inserções anatômicas coerentes.",
-    "blocked": true,
-    "mapped": false
+    "label": "Folículo piloso e glândula sebácea",
+    "description": "Vista didática da unidade pilossebácea. A inserção do feixe muscular vermelho é incorreta nesta arte e não deve ser usada para localizar o músculo eretor.",
+    "blocked": false,
+    "mapped": true,
+    "points": [
+      {
+        "name": "Haste do pelo",
+        "x": 48,
+        "y": 26,
+        "description": "Porção do pelo que emerge da superfície."
+      },
+      {
+        "name": "Folículo piloso",
+        "x": 40,
+        "y": 68,
+        "description": "Estrutura epitelial que envolve a raiz do pelo."
+      },
+      {
+        "name": "Glândula sebácea",
+        "x": 27,
+        "y": 51,
+        "description": "Produz sebo e geralmente desemboca no folículo."
+      }
+    ],
+    "ready": true
   },
   "229": {
     "label": "Superfície da unha",
@@ -3673,10 +3820,31 @@ export const sceneOverrides:Record<number,Partial<ExpandedScene>&{blocked?:boole
     ]
   },
   "230": {
-    "label": "Relação entre lâmina e leito ungueal",
-    "description": "Imagem retida: A orientação da borda livre e a organização das camadas profundas do dedo são ambíguas; matriz e falange não são demonstradas.",
-    "blocked": true,
-    "mapped": false
+    "label": "Lâmina ungueal e tecidos adjacentes",
+    "description": "Vista simplificada da unha e do tecido abaixo dela. Não individualiza a matriz ungueal nem a falange; a orientação do corte não é longitudinal anatômica precisa.",
+    "blocked": false,
+    "mapped": true,
+    "points": [
+      {
+        "name": "Lâmina ungueal",
+        "x": 49,
+        "y": 35,
+        "description": "Estrutura queratinizada que recobre o leito ungueal."
+      },
+      {
+        "name": "Região do leito ungueal",
+        "x": 32,
+        "y": 51,
+        "description": "Tecido situado sob a lâmina; a matriz não é demonstrada."
+      },
+      {
+        "name": "Pele periungueal",
+        "x": 71,
+        "y": 44,
+        "description": "Pele que delimita e protege a unidade ungueal."
+      }
+    ],
+    "ready": true
   },
   "231": {
     "label": "Lâmina ungueal em vista oblíqua",
@@ -3754,10 +3922,31 @@ export const sceneOverrides:Record<number,Partial<ExpandedScene>&{blocked?:boole
     ]
   },
   "234": {
-    "label": "Glândula sudorípara écrina",
-    "description": "Imagem retida: O ducto se prolonga muito acima da superfície da pele como um tubo externo; não representa a abertura normal de um poro sudoríparo.",
-    "blocked": true,
-    "mapped": false
+    "label": "Glândula écrina e ducto — esquema",
+    "description": "Representação ampliada da porção enovelada e do ducto. O prolongamento acima da pele é recurso esquemático incorreto para a anatomia normal: o ducto termina em um poro na superfície.",
+    "blocked": false,
+    "mapped": true,
+    "points": [
+      {
+        "name": "Porção secretora enovelada",
+        "x": 47,
+        "y": 66,
+        "description": "Produz suor na derme profunda ou no tecido subcutâneo."
+      },
+      {
+        "name": "Ducto sudoríparo",
+        "x": 46,
+        "y": 44,
+        "description": "Conduz suor em direção à superfície."
+      },
+      {
+        "name": "Superfície da pele",
+        "x": 59,
+        "y": 30,
+        "description": "Local de abertura do poro sudoríparo normal."
+      }
+    ],
+    "ready": true
   },
   "235": {
     "label": "Glândula associada ao folículo",
@@ -3822,10 +4011,31 @@ export const sceneOverrides:Record<number,Partial<ExpandedScene>&{blocked?:boole
     "mapped": false
   },
   "239": {
-    "label": "Corpúsculo lamelar de Pacini",
-    "description": "Imagem retida: O receptor ocupa a epiderme e ultrapassa a superfície, em vez de situar-se predominantemente na derme profunda ou hipoderme.",
-    "blocked": true,
-    "mapped": false
+    "label": "Corpúsculo de Pacini ampliado",
+    "description": "Representação conceitual das lamelas e do axônio do receptor. A posição superficial e o tamanho nesta figura não correspondem à localização normal, predominantemente profunda.",
+    "blocked": false,
+    "mapped": true,
+    "points": [
+      {
+        "name": "Lamelas concêntricas",
+        "x": 62,
+        "y": 35,
+        "description": "Camadas que envolvem o receptor e participam de sua resposta mecânica."
+      },
+      {
+        "name": "Região central do receptor",
+        "x": 50,
+        "y": 35,
+        "description": "Contém a terminação nervosa sensorial."
+      },
+      {
+        "name": "Fibra nervosa",
+        "x": 35,
+        "y": 72,
+        "description": "Conduz sinais de pressão e vibração ao sistema nervoso."
+      }
+    ],
+    "ready": true
   },
   "240": {
     "label": "Complexo sensorial cutâneo",
@@ -3965,10 +4175,31 @@ export const sceneOverrides:Record<number,Partial<ExpandedScene>&{blocked?:boole
     ]
   },
   "247": {
-    "label": "Segmento anterior e corte ocular",
-    "description": "Imagem retida: A íris com pupila aparece sobre a face do cristalino em uma perspectiva incompatível com o corte apresentado; as relações do segmento anterior ficam ambíguas.",
-    "blocked": true,
-    "mapped": false
+    "label": "Segmento anterior ocular — vista esquemática",
+    "description": "Vista didática do globo ocular com perspectiva anterior estilizada. A posição e as relações entre íris e cristalino não estão em um plano anatômico fiel; a câmara anterior não é delimitada.",
+    "blocked": false,
+    "mapped": true,
+    "points": [
+      {
+        "name": "Córnea",
+        "x": 12,
+        "y": 49,
+        "description": "Superfície transparente anterior que refrata a luz."
+      },
+      {
+        "name": "Íris representada",
+        "x": 30,
+        "y": 52,
+        "description": "Diafragma pigmentado que regula a abertura pupilar."
+      },
+      {
+        "name": "Pupila",
+        "x": 24,
+        "y": 50,
+        "description": "Abertura central da íris por onde passa a luz."
+      }
+    ],
+    "ready": true
   },
   "248": {
     "label": "Fundo de olho esquemático",
@@ -4046,10 +4277,31 @@ export const sceneOverrides:Record<number,Partial<ExpandedScene>&{blocked?:boole
     ]
   },
   "251": {
-    "label": "Cones e bastonetes",
-    "description": "Imagem retida: Os grupos coloridos têm praticamente a mesma forma tubular e conexões neuronais indistintas; não demonstram diferenças morfológicas confiáveis entre cones e bastonetes.",
-    "blocked": true,
-    "mapped": false
+    "label": "Fotorreceptores — esquema conceitual",
+    "description": "As cores ilustram dois grupos de fotorreceptores; não identificam tipos celulares com precisão morfológica. Os segmentos externos e as sinapses não são detalhados.",
+    "blocked": false,
+    "mapped": true,
+    "points": [
+      {
+        "name": "Grupo de fotorreceptores à esquerda",
+        "x": 26,
+        "y": 29,
+        "description": "Bastonetes participam da visão em baixa luminosidade; a cor não identifica o tipo nesta arte."
+      },
+      {
+        "name": "Grupo de fotorreceptores à direita",
+        "x": 69,
+        "y": 29,
+        "description": "Cones participam da visão de cores e da acuidade visual; a forma e a cor são estilizadas."
+      },
+      {
+        "name": "Rede neuronal ilustrada",
+        "x": 50,
+        "y": 70,
+        "description": "As células da retina transmitem e processam informação visual."
+      }
+    ],
+    "ready": true
   },
   "252": {
     "label": "Mácula e disco óptico",
@@ -4200,10 +4452,31 @@ export const sceneOverrides:Record<number,Partial<ExpandedScene>&{blocked?:boole
     ]
   },
   "265": {
-    "label": "Compartimentos da cóclea",
-    "description": "Imagem retida: O modelo espiral plano não demonstra o modíolo nem a organização dos três compartimentos cocleares; os feixes nervosos parecem ocupar o lúmen.",
-    "blocked": true,
-    "mapped": false
+    "label": "Espiral coclear — esquema",
+    "description": "Vista conceitual da forma espiral da cóclea. Não demonstra a geometria tridimensional do modíolo, as três rampas ou a distribuição real das fibras nervosas.",
+    "blocked": false,
+    "mapped": true,
+    "points": [
+      {
+        "name": "Região apical representada",
+        "x": 50,
+        "y": 43,
+        "description": "O ápice corresponde à extremidade interna da espiral coclear."
+      },
+      {
+        "name": "Volta coclear ilustrada",
+        "x": 34,
+        "y": 49,
+        "description": "A cóclea apresenta voltas em torno de um eixo central."
+      },
+      {
+        "name": "Região basal representada",
+        "x": 69,
+        "y": 78,
+        "description": "A base da cóclea relaciona-se com a região das janelas oval e redonda."
+      }
+    ],
+    "ready": true
   },
   "266": {
     "label": "Corte dos compartimentos cocleares",
@@ -4268,10 +4541,31 @@ export const sceneOverrides:Record<number,Partial<ExpandedScene>&{blocked?:boole
     ]
   },
   "270": {
-    "label": "Utrículo e sáculo",
-    "description": "Imagem retida: As massas esféricas desproporcionais e as alças fundidas não permitem identificar de forma confiável os órgãos otolíticos e suas máculas.",
-    "blocked": true,
-    "mapped": false
+    "label": "Órgãos otolíticos — esquema",
+    "description": "Representação conceitual dos dois sacos vestibulares e ductos associados, sem proporção anatômica fiel. Não demonstra todos os ductos semicirculares ou as máculas.",
+    "blocked": false,
+    "mapped": true,
+    "points": [
+      {
+        "name": "Utrículo representado",
+        "x": 34,
+        "y": 46,
+        "description": "Órgão otolítico associado à percepção de acelerações lineares e inclinação da cabeça."
+      },
+      {
+        "name": "Sáculo representado",
+        "x": 55,
+        "y": 67,
+        "description": "Órgão otolítico sensível a acelerações lineares."
+      },
+      {
+        "name": "Ductos semicirculares ilustrados",
+        "x": 72,
+        "y": 13,
+        "description": "Participam da percepção de aceleração angular; o conjunto completo não está representado."
+      }
+    ],
+    "ready": true
   },
   "271": {
     "label": "Ampola vestibular",
@@ -4280,10 +4574,31 @@ export const sceneOverrides:Record<number,Partial<ExpandedScene>&{blocked?:boole
     "mapped": false
   },
   "272": {
-    "label": "Mácula vestibular e otocônias",
-    "description": "Imagem retida: A massa granular ocupa quase toda a cavidade e não apresenta membrana otolítica e epitélio sensorial distinguíveis com segurança.",
-    "blocked": true,
-    "mapped": false
+    "label": "Mácula vestibular — modelo conceitual",
+    "description": "Esquema ampliado do conjunto otolítico e das células sensoriais. A massa granular tem dimensão exagerada; membrana e otocônios não são individualizáveis.",
+    "blocked": false,
+    "mapped": true,
+    "points": [
+      {
+        "name": "Material otolítico representado",
+        "x": 52,
+        "y": 32,
+        "description": "Os otocônios normalmente repousam sobre a membrana otolítica."
+      },
+      {
+        "name": "Células sensoriais ilustradas",
+        "x": 38,
+        "y": 53,
+        "description": "Células ciliadas transformam estímulos mecânicos em sinais."
+      },
+      {
+        "name": "Fibras aferentes ilustradas",
+        "x": 27,
+        "y": 77,
+        "description": "Transmitem informação vestibular ao sistema nervoso."
+      }
+    ],
+    "ready": true
   },
   "273": {
     "label": "Região olfatória e bulbo",
@@ -4292,10 +4607,31 @@ export const sceneOverrides:Record<number,Partial<ExpandedScene>&{blocked?:boole
     "mapped": false
   },
   "274": {
-    "label": "Epitélio olfatório",
-    "description": "Imagem retida: As células uniformes e a camada apical espessa não demonstram cílios olfatórios, células de sustentação e basais com organização confiável.",
-    "blocked": true,
-    "mapped": false
+    "label": "Epitélio olfatório e fibras — esquema",
+    "description": "Vista conceitual de camada celular e fibras nervosas basais. Não individualiza cílios, células basais e de sustentação; não equivale a corte histológico.",
+    "blocked": false,
+    "mapped": true,
+    "points": [
+      {
+        "name": "Superfície apical",
+        "x": 47,
+        "y": 15,
+        "description": "Na mucosa olfatória normal, os cílios dos neurônios receptores encontram-se junto à superfície."
+      },
+      {
+        "name": "Camada celular representada",
+        "x": 40,
+        "y": 29,
+        "description": "O epitélio olfatório contém neurônios receptores e células de suporte."
+      },
+      {
+        "name": "Fibras nervosas ilustradas",
+        "x": 49,
+        "y": 63,
+        "description": "Axônios dos neurônios olfatórios seguem para o bulbo olfatório."
+      }
+    ],
+    "ready": true
   },
   "275": {
     "label": "Papilas linguais",
@@ -4304,9 +4640,30 @@ export const sceneOverrides:Record<number,Partial<ExpandedScene>&{blocked?:boole
     "mapped": false
   },
   "276": {
-    "label": "Botão gustativo",
-    "description": "Imagem retida: O botão aparece como massa que protrui acima da superfície, com prolongamento apical único; não demonstra sua localização intraepitelial e poro gustativo.",
-    "blocked": true,
-    "mapped": false
+    "label": "Botão gustativo ampliado — esquema",
+    "description": "Modelo conceitual de células alongadas e fibras basais. A protrusão acima da superfície é estilizada e incorreta como localização normal: o botão gustativo fica no epitélio e comunica-se por um poro apical.",
+    "blocked": false,
+    "mapped": true,
+    "points": [
+      {
+        "name": "Células alongadas ilustradas",
+        "x": 48,
+        "y": 39,
+        "description": "As células gustativas detectam estímulos químicos dissolvidos."
+      },
+      {
+        "name": "Região apical ilustrada",
+        "x": 51,
+        "y": 20,
+        "description": "Na anatomia real, microvilosidades alcançam o poro gustativo; a protrusão desenhada não é um poro fiel."
+      },
+      {
+        "name": "Fibras nervosas basais",
+        "x": 48,
+        "y": 79,
+        "description": "Transmitem informação gustativa ao sistema nervoso."
+      }
+    ],
+    "ready": true
   }
 };
