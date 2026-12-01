@@ -14730,10 +14730,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
   "Funções Inorgânicas": {
     "Ácidos de Arrhenius": {
       "theory": [
-        "Ácidos de Arrhenius aumentam a concentração de H₃O⁺ em água. Força ácida está associada à extensão da ionização, não à concentração inicial."
+        "Ácidos de Arrhenius aumentam a concentração de H₃O⁺ em água. Força ácida está associada à extensão da ionização, não à concentração inicial.",
+        "Na definição de Arrhenius, ácidos aumentam a concentração de íons hidrônio quando dissolvidos em água. A representação H⁺ é uma abreviação comum em equações escolares, pois o próton se associa a moléculas de água. Ácidos fortes apresentam ionização praticamente completa em condições aquosas usuais; ácidos fracos estabelecem equilíbrio com as formas não ionizadas. Força ácida não é sinônimo de concentração: uma solução diluída pode conter ácido forte. A quantidade de hidrogênios escritos em uma fórmula também não determina automaticamente quantos podem ser transferidos como prótons. A definição de Arrhenius é restrita ao meio aquoso; Brønsted-Lowry e Lewis abrangem outras situações."
       ],
       "worked": [
-        "HCl em água diluída transfere próton à água: HCl+H₂O→H₃O⁺+Cl⁻."
+        "HCl em água diluída transfere próton à água: HCl+H₂O→H₃O⁺+Cl⁻.",
+        "Em uma solução hipotética ideal de ácido forte monoprótico com concentração de 0,002 mol/L, a concentração de H₃O⁺ é aproximadamente 0,002 mol/L, desprezando contribuições da autoionização da água. O pH é −log₁₀(2×10⁻³)≈2,70. Para um ácido fraco HA de mesma concentração, se apenas 5% estiver ionizado nas condições propostas, a contribuição para hidrônio será 0,05×0,002=0,0001 mol/L, produzindo pH aproximado de 4. As concentrações analíticas dos ácidos são iguais, mas o grau de ionização difere. Em 0,5 L da primeira solução existem 0,001 mol de ácido inicialmente introduzido. Compare quantidade de ácido e concentração de hidrônio. Os valores são didáticos; cálculos rigorosos utilizam atividades e consideram equilíbrio."
       ],
       "warnings": [
         "H⁺ isolado é uma abreviação; em água está hidratado."
@@ -14744,10 +14746,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Bases de Arrhenius": {
       "theory": [
-        "Bases de Arrhenius aumentam a concentração de OH⁻ em solução aquosa. Hidróxidos iônicos solúveis dissociam-se liberando esses íons."
+        "Bases de Arrhenius aumentam a concentração de OH⁻ em solução aquosa. Hidróxidos iônicos solúveis dissociam-se liberando esses íons.",
+        "Bases de Arrhenius aumentam a concentração de OH⁻ em solução aquosa. Hidróxidos iônicos solúveis podem dissociar-se liberando íons hidróxido conforme sua estequiometria. Algumas substâncias moleculares, como amônia, produzem OH⁻ ao reagir com água, sendo classificadas como bases em interpretações aquosas mais amplas. A força básica depende do equilíbrio pertinente; não se confunde com solubilidade nem com concentração. Um hidróxido pouco solúvel pode fornecer poucos íons à solução mesmo quando a parcela dissolvida se encontra amplamente dissociada. Para calcular a concentração de hidróxido, identifique o número de grupos OH⁻ liberados por unidade de fórmula e as condições assumidas."
       ],
       "worked": [
-        "NaOH→Na⁺+OH⁻; uma solução ideal diluída de 0,01 mol/L fornece aproximadamente 0,01 mol/L de OH⁻."
+        "NaOH→Na⁺+OH⁻; uma solução ideal diluída de 0,01 mol/L fornece aproximadamente 0,01 mol/L de OH⁻.",
+        "Em uma solução ideal de NaOH com concentração de 0,01 mol/L, a dissociação completa fornece aproximadamente 0,01 mol/L de OH⁻. A 25 °C, pOH=2 e pH≈12. Para uma solução hipotética de Ba(OH)₂ completamente dissolvido e dissociado com concentração de 0,005 mol/L, cada unidade fornece dois íons OH⁻, produzindo também 0,01 mol/L de hidróxido. Os dois exemplos têm concentrações analíticas diferentes, mas mesma concentração ideal de OH⁻. Em 200 mL da primeira solução existem 0,002 mol de NaOH e 0,002 mol de OH⁻; em igual volume da segunda, 0,001 mol de soluto e 0,002 mol de OH⁻. Compare as proporções e explique por que o índice dois não significa que todo hidróxido divalente tenha elevada solubilidade. Os exemplos não são instruções de preparo."
       ],
       "warnings": [
         "Força e solubilidade são propriedades distintas."
@@ -14758,10 +14762,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Indicadores ácido-base": {
       "theory": [
-        "Indicadores apresentam formas protonadas e desprotonadas com cores distintas, em equilíbrio dependente do pH. A faixa de viragem é característica de cada indicador."
+        "Indicadores apresentam formas protonadas e desprotonadas com cores distintas, em equilíbrio dependente do pH. A faixa de viragem é característica de cada indicador.",
+        "Indicadores ácido-base são espécies cujas formas protonada e desprotonada podem apresentar diferentes cores. Em um modelo simples, HIn estabelece equilíbrio HIn+H₂O⇌H₃O⁺+In⁻. A proporção entre formas depende do pH e da constante de dissociação do indicador. A mudança de cor ocorre geralmente em uma faixa de pH, não em um único valor exato. A escolha de um indicador para titulação depende da região de variação acentuada de pH próxima à equivalência. O ponto final observado por cor pode diferir ligeiramente do ponto de equivalência estequiométrico. Cor, turbidez e outras espécies da amostra podem prejudicar a interpretação visual; indicadores não fornecem necessariamente medidas precisas de pH."
       ],
       "worked": [
-        "Fenolftaleína é incolor em meio ácido e geralmente rosa em meio moderadamente básico, com transição próxima de pH 8,2–10."
+        "Fenolftaleína é incolor em meio ácido e geralmente rosa em meio moderadamente básico, com transição próxima de pH 8,2–10.",
+        "Considere um indicador hipotético com pKa=5 e formas HIn amarela e In⁻ azul. Pela relação aproximada pH=pKa+log([In⁻]/[HIn]), a pH 5 as concentrações são iguais. A pH 4, a razão In⁻/HIn é 0,1; predomina a forma amarela. A pH 6, a razão é 10; predomina a azul. A coloração intermediária depende das contribuições ópticas das duas formas, não sendo obrigatoriamente uma mistura visual simples. Se uma titulação apresentar variação rápida de pH entre 8 e 10 próxima da equivalência, um indicador que transita entre 4 e 6 não é a escolha adequada para detectar esse intervalo. Compare faixa de viragem e pH de equivalência e explique a diferença entre estimar acidez e medir precisamente pH."
       ],
       "warnings": [
         "Cor não fornece pH exato sem calibração; indicadores têm faixas."
@@ -14772,10 +14778,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Escala de pH": {
       "theory": [
-        "pH=−log₁₀ a(H₃O⁺); em solução ideal diluída usa-se concentração molar como aproximação. A 25 °C, pH+pOH≈14."
+        "pH=−log₁₀ a(H₃O⁺); em solução ideal diluída usa-se concentração molar como aproximação. A 25 °C, pH+pOH≈14.",
+        "O pH é definido como o negativo do logaritmo decimal da atividade do íon hidrogênio, representado em solução aquosa pelo hidrônio. Em soluções diluídas ideais, utiliza-se a aproximação pH=−log₁₀[H₃O⁺], com concentração referida à unidade padrão. A escala é logarítmica: uma diferença de uma unidade corresponde a fator dez na atividade. A 25 °C, a água pura apresenta pH próximo de 7 e pH+pOH≈14. A neutralidade significa igualdade das atividades de hidrônio e hidróxido; o pH neutro muda com a temperatura. Valores de pH inferiores a zero ou superiores a quatorze podem existir, especialmente em meios concentrados, nos quais a aproximação ideal pode ser inadequada."
       ],
       "worked": [
-        "Para [H₃O⁺]=10⁻³ mol/L, pH≈3. Uma solução de pH 2 tem atividade de H₃O⁺ dez vezes maior que a de pH 3."
+        "Para [H₃O⁺]=10⁻³ mol/L, pH≈3. Uma solução de pH 2 tem atividade de H₃O⁺ dez vezes maior que a de pH 3.",
+        "Uma solução idealizada apresenta concentração de hidrônio de 4×10⁻⁵ mol/L. Seu pH é −log₁₀4+5≈4,40. A 25 °C, seu pOH é aproximadamente 9,60. Compare com outra solução de pH 3: sua atividade de hidrônio é aproximadamente 10⁻³ em referência padrão, cerca de 25 vezes maior que a da primeira solução. Uma mudança de pH 3 para pH 5 significa redução por fator 100, não redução de duas vezes na atividade. Se uma solução de ácido forte for diluída dez vezes em uma faixa em que a contribuição da água permanece desprezível, seu pH aumentará aproximadamente uma unidade. Identifique as hipóteses necessárias e explique por que essa aproximação não pode ser extrapolada indefinidamente até prever pH arbitrariamente básico por diluição de ácido."
       ],
       "warnings": [
         "pH não é escala linear nem necessariamente limitado entre 0 e 14."
@@ -14786,10 +14794,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Neutralização": {
       "theory": [
-        "Na neutralização ácido-base, prótons são transferidos à base. Para ácido e base fortes monopróticos, H₃O⁺+OH⁻→2H₂O."
+        "Na neutralização ácido-base, prótons são transferidos à base. Para ácido e base fortes monopróticos, H₃O⁺+OH⁻→2H₂O.",
+        "Neutralização ácido-base envolve transferência de prótons e pode produzir água e sal em reações aquosas entre ácido e hidróxido. Para ácido forte e base forte, a equação iônica simplificada é H⁺+OH⁻→H₂O, ou H₃O⁺+OH⁻→2H₂O. A equivalência ocorre quando as quantidades reativas satisfazem a proporção estequiométrica da equação, não necessariamente quando volumes são iguais. Ácidos polipróticos e bases com mais de um grupo hidróxido exigem atenção aos coeficientes e às etapas efetivamente consideradas. O pH no ponto de equivalência depende da natureza dos íons presentes e dos equilíbrios posteriores; não é sempre sete. A formação de sal não implica que a solução final seja necessariamente neutra."
       ],
       "worked": [
-        "25 mL de HCl 0,10 M contêm 0,0025 mol de ácido; neutralizam 25 mL de NaOH 0,10 M."
+        "25 mL de HCl 0,10 M contêm 0,0025 mol de ácido; neutralizam 25 mL de NaOH 0,10 M.",
+        "Em um exercício puramente estequiométrico, 25 mL de solução ideal de HCl 0,10 mol/L contêm 0,025×0,10=0,0025 mol de ácido. Para neutralização total com solução de NaOH 0,20 mol/L, a razão molar é 1:1, exigindo 0,0025/0,20=0,0125 L, ou 12,5 mL de base. Se fossem considerados 10 mL dessa base, haveria 0,0020 mol de OH⁻ e sobrariam 0,0005 mol de ácido forte no balanço. Para um ácido diprótico em neutralização completa, a proporção poderia exigir dois mols de OH⁻ por mol de ácido. Compare quantidade de matéria, concentração e volume. A análise é um cálculo em papel, não orientação de manuseio de reagentes corrosivos."
       ],
       "warnings": [
         "Ponto de equivalência não é necessariamente pH 7 para ácidos ou bases fracos."
@@ -14800,10 +14810,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Sais": {
       "theory": [
-        "Sais são compostos iônicos com cátions e ânions; sua dissolução pode gerar soluções ácidas, básicas ou neutras conforme hidrólise."
+        "Sais são compostos iônicos com cátions e ânions; sua dissolução pode gerar soluções ácidas, básicas ou neutras conforme hidrólise.",
+        "Sais iônicos são constituídos por cátions e ânions cuja proporção assegura neutralidade elétrica do composto. Podem ser obtidos por diferentes transformações, incluindo neutralização, precipitação e outras reações; não são exclusivamente produtos de ácido com base. A fórmula representa a menor proporção inteira compatível com as cargas. Íons poliatômicos devem ser tratados como unidades quando aparecem em grupos entre parênteses. A dissolução e a hidrólise de íons podem modificar o pH da solução, de acordo com os equilíbrios envolvidos. A solubilidade depende da identidade dos íons, temperatura e composição do meio. Não se pode inferir que todo sal seja solúvel ou produza solução de pH neutro."
       ],
       "worked": [
-        "Na₂SO₄ dissocia-se idealmente em 2 Na⁺ e SO₄²⁻; um mol fornece dois mols de Na⁺."
+        "Na₂SO₄ dissocia-se idealmente em 2 Na⁺ e SO₄²⁻; um mol fornece dois mols de Na⁺.",
+        "Para formar sulfato de alumínio, considere Al³⁺ e SO₄²⁻. O mínimo múltiplo comum de três e dois é seis; dois cátions fornecem +6 e três ânions fornecem −6. A fórmula é Al₂(SO₄)₃. Cada unidade contém dois átomos de alumínio, três de enxofre e doze de oxigênio. Usando massas atômicas aproximadas Al=27, S=32 e O=16 g/mol, a massa molar é 54+96+192=342 g/mol. Uma quantidade de 0,10 mol corresponde a 34,2 g. No modelo de dissociação completa, fornece 0,20 mol de Al³⁺ e 0,30 mol de SO₄²⁻, antes de considerar hidrólise ou outros equilíbrios. Explique por que a fórmula eletricamente neutra não significa que os íons individuais sejam neutros nem que o pH da solução tenha de ser sete."
       ],
       "warnings": [
         "Nem todo sal é neutro em água."
@@ -14814,10 +14826,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Óxidos": {
       "theory": [
-        "Óxidos são compostos binários do oxigênio com outro elemento, considerando o uso escolar usual. Em óxidos comuns o oxigênio tem NOX −2."
+        "Óxidos são compostos binários do oxigênio com outro elemento, considerando o uso escolar usual. Em óxidos comuns o oxigênio tem NOX −2.",
+        "Óxidos são geralmente compostos binários do oxigênio com outro elemento, nos quais o oxigênio apresenta número de oxidação −2 na classificação escolar usual. Peróxidos e superóxidos possuem arranjos e números de oxidação diferentes, e compostos de oxigênio com flúor requerem tratamento específico. Óxidos podem apresentar caráter ácido, básico, anfótero ou comportamento aproximadamente neutro em determinadas reações. A classificação depende da estrutura e do comportamento químico, não apenas de o elemento associado ser metal ou ametal. Alguns óxidos reagem com água, enquanto outros não o fazem de maneira apreciável. Determine a fórmula por balanço de cargas formais quando apropriado, sem confundir número de oxidação com carga real de um átomo em ligação covalente."
       ],
       "worked": [
-        "Em Al₂O₃, 2x+3(−2)=0, logo Al tem NOX +3."
+        "Em Al₂O₃, 2x+3(−2)=0, logo Al tem NOX +3.",
+        "Considere três óxidos: MgO, CO₂ e Al₂O₃. Adotando NOX −2 para oxigênio, o magnésio em MgO possui NOX +2, o carbono em CO₂ possui +4 e cada alumínio em Al₂O₃ possui +3. A massa molar aproximada de CO₂ é 12+2×16=44 g/mol. Para 0,25 mol, a massa vale 11 g. Em Al₂O₃, a massa molar aproximada é 2×27+3×16=102 g/mol; a mesma quantidade de matéria corresponde a 25,5 g. MgO apresenta caráter básico, CO₂ pode apresentar caráter ácido e Al₂O₃ é anfótero em classificações escolares. Explique por que a classificação não pode ser determinada somente por uma conta de números de oxidação e por que a quantidade de átomos de oxigênio não mede diretamente o caráter ácido."
       ],
       "warnings": [
         "Peróxidos apresentam NOX −1 do oxigênio e comportamento distinto."
@@ -14828,10 +14842,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Óxidos ácidos": {
       "theory": [
-        "Óxidos ácidos reagem com bases formando sais; vários óxidos de ametais originam ácidos ao reagir com água."
+        "Óxidos ácidos reagem com bases formando sais; vários óxidos de ametais originam ácidos ao reagir com água.",
+        "Óxidos ácidos apresentam comportamento compatível com reação com bases para formar espécies salinas e, em alguns casos, com água para gerar ácidos. Muitos óxidos de ametais possuem esse comportamento, mas a regra não é universal. O dióxido de carbono pode participar de equilíbrios aquosos envolvendo ácido carbônico, bicarbonato e carbonato. A espécie predominante depende do pH e das condições de equilíbrio. O caráter ácido deve ser identificado pela transformação química e não por presença obrigatória de hidrogênio na fórmula do óxido. Nem toda reação com água é instantânea ou completa. Em problemas, utilize a equação específica e confira conservação dos átomos e cargas."
       ],
       "worked": [
-        "CO₂+2NaOH→Na₂CO₃+H₂O, considerando excesso suficiente de base."
+        "CO₂+2NaOH→Na₂CO₃+H₂O, considerando excesso suficiente de base.",
+        "Considere o balanço formal CO₂+2OH⁻→CO₃²⁻+H₂O. Para 0,15 mol de CO₂ convertido integralmente a carbonato nessa representação, são necessários 0,30 mol de OH⁻ e formam-se 0,15 mol de CO₃²⁻. A carga inicial é −2 por unidade de reação, igual à carga final. Se o produto considerado for bicarbonato, a representação CO₂+OH⁻→HCO₃⁻ envolve apenas um mol de hidróxido por mol de CO₂. A escolha entre essas equações depende do produto e das condições, não de uma razão fixa universal. A massa de 0,15 mol de CO₂ é aproximadamente 6,6 g. Compare os balanços e explique por que o excesso ou a deficiência de base influencia a distribuição de espécies carbonatadas. O exemplo representa equações formais, não um procedimento experimental."
       ],
       "warnings": [
         "Nem todo óxido de ametal é ácido; CO é exemplo de óxido neutro."
@@ -14842,10 +14858,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Óxidos básicos": {
       "theory": [
-        "Óxidos básicos reagem com ácidos formando sal e água. Muitos óxidos de metais alcalinos e alcalino-terrosos possuem esse caráter."
+        "Óxidos básicos reagem com ácidos formando sal e água. Muitos óxidos de metais alcalinos e alcalino-terrosos possuem esse caráter.",
+        "Óxidos básicos apresentam comportamento de base em reações ácido-base, frequentemente reagindo com ácidos para produzir sal e água. Muitos óxidos de metais eletropositivos pertencem a essa classe, mas existem exceções, como óxidos anfóteros. Alguns óxidos básicos reagem com água produzindo hidróxidos, enquanto outros apresentam reatividade ou solubilidade limitadas. A classificação deve considerar a reação observada e as condições, não apenas a presença de um metal. Em balanços estequiométricos, conte os equivalentes de hidrogênio necessários para converter o oxigênio do óxido em água. Não se deve pressupor que todas as espécies estejam livres como íons em um sólido."
       ],
       "worked": [
-        "CaO+2HCl→CaCl₂+H₂O; um mol de CaO consome dois mols de HCl."
+        "CaO+2HCl→CaCl₂+H₂O; um mol de CaO consome dois mols de HCl.",
+        "No modelo formal MgO+2H⁺→Mg²⁺+H₂O, cada mol de óxido consome dois mols de H⁺. Para 0,20 mol de MgO, a quantidade estequiométrica é 0,40 mol de H⁺ e a quantidade de Mg²⁺ produzida é 0,20 mol. Com massa molar aproximada de 40 g/mol, os 0,20 mol de MgO correspondem a 8 g. A equação conserva magnésio, oxigênio, hidrogênio e carga: +2 em ambos os membros. Compare com Na₂O+2H⁺→2Na⁺+H₂O, que consome a mesma quantidade de H⁺ por mol de óxido, mas produz o dobro de mols de cátions. Explique por que massa de óxido e quantidade de equivalentes ácidos precisam ser relacionadas por sua fórmula. Os cálculos não constituem orientação de neutralização de produtos reais."
       ],
       "warnings": [
         "Nem todo óxido metálico é básico; Al₂O₃ é anfótero."
@@ -14856,10 +14874,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Nomenclatura inorgânica": {
       "theory": [
-        "A nomenclatura identifica íons, composição e estados de oxidação. Para metais com múltiplos NOX, a nomenclatura de Stock usa algarismos romanos."
+        "A nomenclatura identifica íons, composição e estados de oxidação. Para metais com múltiplos NOX, a nomenclatura de Stock usa algarismos romanos.",
+        "A nomenclatura inorgânica associa nomes a fórmulas e classes de compostos. Para sais iônicos, identifique o ânion e o cátion; quando o metal pode apresentar diferentes estados de oxidação, a nomenclatura de Stock explicita o número pertinente em algarismo romano. Em compostos moleculares, prefixos como mono, di e tri podem indicar proporções entre elementos. Nomes tradicionais continuam comuns em determinados ácidos, sais e outras substâncias, por isso o contexto e a convenção adotada importam. Para formular um composto iônico, combine cargas até obter proporção neutra e reduza à menor razão inteira. Não use o algarismo romano como número direto de átomos na fórmula."
       ],
       "worked": [
-        "FeCl₂: cloreto de ferro(II); FeCl₃: cloreto de ferro(III); Na₂SO₄: sulfato de sódio."
+        "FeCl₂: cloreto de ferro(II); FeCl₃: cloreto de ferro(III); Na₂SO₄: sulfato de sódio.",
+        "Compare FeCl₂ e FeCl₃. Como cada cloreto possui carga −1, o ferro apresenta estado +2 no primeiro e +3 no segundo. Os nomes são cloreto de ferro(II) e cloreto de ferro(III), respectivamente. Para sulfato de ferro(III), combine Fe³⁺ e SO₄²⁻, resultando em Fe₂(SO₄)₃. O algarismo III descreve o estado de oxidação do ferro, não a quantidade de três átomos de ferro. Em compostos moleculares, CO é monóxido de carbono e CO₂ é dióxido de carbono, distinguindo diferentes proporções. Monte uma tabela com nome, fórmula e interpretação dos índices para os quatro compostos. Explique por que o nome genérico cloreto de ferro pode ser insuficiente para identificar uma espécie específica e por que os prefixos moleculares não substituem a indicação de estado de oxidação na nomenclatura de Stock."
       ],
       "warnings": [
         "O algarismo romano indica estado de oxidação, não número de átomos."
