@@ -2320,6 +2320,118 @@ export const mathDepthSupplement: Record<string, Record<string, Pick<DeepChapter
       "worked": [
         "Para z=8−6i, o módulo é √(64+36)=10. O conjugado 8+6i também possui módulo 10. Os números 10, −10 e 10i pertencem à mesma circunferência de raio 10, embora ocupem pontos distintos. A distância entre z₁=1+2i e z₂=4+6i é |z₂−z₁|=|3+4i|=5. Em uma figura, o deslocamento horizontal é 3 e o vertical é 4; a hipotenusa mede 5. A soma 3+4=7 não representa a distância euclidiana entre esses pontos."
       ]
+    },
+    "Conceitos e fundamentos": {
+      "theory": [
+        "Os números complexos ampliam os reais para permitir operações como a resolução de x²+1=0. A unidade imaginária i satisfaz i²=−1, e cada complexo pode ser escrito de maneira única como a+bi, com a e b reais. O número real a é identificado com a+0i. A igualdade entre complexos exige coincidência dos dois coeficientes, de modo que não se deve tratar i como uma incógnita real. A multiplicação conserva a estrutura a+bi depois de substituir i² por −1. Essa ampliação não estabelece uma ordem usual compatível com todas as operações, como ocorre nos números reais."
+      ],
+      "worked": [
+        "Na equação x²+9=0, temos x²=−9. Os valores 3i e −3i satisfazem a igualdade porque (3i)²=9i²=−9. Já x²−9=0 possui soluções reais 3 e −3, também pertencentes aos complexos. A expressão 2+5i−3i resulta em 2+2i. No produto i·i, substitua diretamente a relação definidora para obter −1. Se z=4+0i, ele é um real; se z=0+4i, é um imaginário puro não nulo. Essa distinção ajuda a reconhecer qual parcela permanece após a simplificação. A representação como par de reais permite associar cada número a um ponto do plano, construindo uma interpretação geométrica das operações."
+      ]
+    },
+    "Parte real e imaginária": {
+      "theory": [
+        "A forma algébrica z=a+bi separa dois componentes reais: Re(z)=a e Im(z)=b. A parte imaginária é o coeficiente real de i, não o produto bi. Para identificar os componentes em uma expressão não simplificada, reúna primeiro os termos reais e os coeficientes da unidade imaginária. Se houver potências de i, reduza-as antes de classificar as parcelas. Quando um componente não aparece, seu coeficiente é zero. A decomposição em parte real e imaginária é única, permitindo resolver igualdades com incógnitas e representar os números em coordenadas cartesianas."
+      ],
+      "worked": [
+        "Para z=2+7i, a parte real é 2 e a parte imaginária é 7. Em w=−4−i, temos Re(w)=−4 e Im(w)=−1, pois o coeficiente implícito da unidade imaginária tem sinal negativo. Considere a expressão 3+2i+4−5i+i². Como i²=−1, a parte real é 3+4−1=6 e a parte imaginária é 2−5=−3; portanto z=6−3i. Para z=8i, a parte real é zero, enquanto a parte imaginária é oito. Se um exercício fornecer Re(z)=−2 e Im(z)=5, a forma algébrica será −2+5i. Escrever 5i como resposta à pergunta sobre a parte imaginária seria uma confusão entre o coeficiente e o termo completo."
+      ]
+    },
+    "Produto de complexos": {
+      "theory": [
+        "O produto de dois complexos segue a propriedade distributiva. Para (a+bi)(c+di), desenvolvemos ac+adi+bci+bdi² e substituímos i² por −1. A forma reduzida é (ac−bd)+(ad+bc)i. O termo real proveniente do produto das parcelas imaginárias exige atenção ao sinal, pois i² é negativo. A multiplicação é comutativa e associativa, permitindo organizar os fatores antes de desenvolver a expressão. Quando os fatores são conjugados, os termos imaginários se cancelam e o produto resulta em a²+b². Esse caso particular desempenha papel importante no cálculo de módulos e divisões."
+      ],
+      "worked": [
+        "Em (2+i)(2−i), desenvolva 4−2i+2i−i². Como i²=−1, obtemos 4+1=5. Para (3+2i)(1−4i), os produtos são 3, −12i, 2i e −8i². Reunindo as parcelas, o resultado é 11−10i. Uma conferência pode utilizar a multiplicação dos módulos: o módulo do primeiro fator é √13 e o do segundo é √17, de modo que o módulo do produto deve ser √221. De fato, |11−10i|=√(121+100)=√221. O módulo não determina sozinho o resultado do produto, mas ajuda a detectar erros. Quando aparecem três ou mais fatores, podemos multiplicar dois deles primeiro, reduzir à forma algébrica e continuar."
+      ]
+    },
+    "Módulo de um complexo": {
+      "theory": [
+        "O módulo de z=a+bi representa a distância euclidiana entre o ponto (a,b) e a origem do plano complexo. Por Pitágoras, essa distância é √(a²+b²). O módulo é sempre um real não negativo e somente vale zero quando ambas as componentes são nulas. Como os quadrados eliminam os sinais das coordenadas, o número e seu conjugado possuem módulos iguais. O módulo de um produto é o produto dos módulos, e o módulo de um quociente é a razão dos módulos quando o denominador não é nulo. Não confunda o módulo com a soma das partes real e imaginária."
+      ],
+      "worked": [
+        "Para z=5+12i, calculamos |z|=√(25+144)=13. O número −5−12i possui o mesmo módulo, mas representa outro ponto do plano. Em w=−3+4i, o módulo vale cinco. Se a questão solicitar os complexos de módulo cinco, a condição será a²+b²=25, descrevendo uma circunferência de raio cinco centrada na origem. Há infinitos pontos que satisfazem essa relação. Para z=2i, o módulo vale dois, pois a coordenada real é zero. Se z₁=1+i e z₂=1−i, ambos possuem módulo √2 e seu produto vale dois, cujo módulo é dois. A multiplicação dos módulos confirma essa propriedade sem depender de aproximações decimais."
+      ]
+    },
+    "Conjugado complexo": {
+      "theory": [
+        "O conjugado de um número complexo conserva a parte real e troca o sinal de sua parte imaginária. No plano de Argand-Gauss, essa transformação corresponde à reflexão em relação ao eixo real. Aplicar o conjugado duas vezes recupera o número original. A soma de z e seu conjugado é duas vezes a parte real; sua diferença é duas vezes a parcela imaginária. O produto entre ambos vale a²+b², que corresponde ao quadrado do módulo. Essas relações permitem recuperar componentes, verificar cálculos e transformar denominadores complexos em números reais. Um número real é igual ao próprio conjugado, pois sua parte imaginária é zero."
+      ],
+      "worked": [
+        "Para z=4−7i, seu conjugado é 4+7i. O produto é (4−7i)(4+7i)=16−49i²=65, um real positivo. A soma dos dois números vale oito e a diferença z−z̄ vale −14i. Portanto Re(z)=8/2=4 e Im(z)=(−14i)/(2i)=−7. Para w=6i, o conjugado é −6i, que representa a reflexão do ponto (0,6) para (0,−6). Em uma divisão por 3+2i, multiplicar o denominador por 3−2i produz 13, facilitando a escrita do quociente na forma algébrica. Trocar também o sinal da parte real produziria o oposto de z, não necessariamente seu conjugado. As duas operações coincidem apenas em casos particulares, como imaginários puros."
+      ]
+    },
+    "Unidade imaginária": {
+      "theory": [
+        "A unidade imaginária i é um elemento do conjunto dos complexos definido pela relação i²=−1. Ela permite representar soluções de equações quadráticas com discriminante negativo sem atribuir uma raiz quadrada real a um número negativo. A notação a+bi utiliza dois coeficientes reais independentes, mesmo quando a ou b é negativo. Na simplificação de expressões, toda potência inteira não negativa de i pode ser reduzida a um dos valores 1, i, −1 e −i. Como i é não nulo, suas potências negativas também podem ser interpretadas por meio de recíprocos. Essa estrutura permite realizar cálculos algébricos sem modificar as propriedades distributiva e associativa."
+      ],
+      "worked": [
+        "No número 5+7i, o coeficiente imaginário é sete, e a parte real é cinco. Para calcular i³, escreva i²·i=−i. Em i⁴, temos i²·i²=(−1)(−1)=1. Assim, i⁵=i. O inverso multiplicativo de i é −i porque i(−i)=−i²=1. Na equação x²+16=0, as soluções complexas são 4i e −4i. Substituindo a primeira, obtemos 16i²+16=0. Já a expressão 3i²+2i resulta em −3+2i, com parte real negativa e parte imaginária positiva. Para identificar corretamente os componentes, reduza as potências de i antes de reuni-las. O símbolo não é uma variável livre a ser escolhida de acordo com o resultado desejado."
+      ]
+    },
+    "Potências de i": {
+      "theory": [
+        "A sequência de potências inteiras não negativas de i possui período quatro. A partir de i⁰=1, temos i¹=i, i²=−1, i³=−i e i⁴=1. Multiplicar uma potência por i⁴ não modifica seu valor. Portanto, para um expoente inteiro grande, basta dividi-lo por quatro e identificar o resto. Os restos zero, um, dois e três correspondem respectivamente a 1, i, −1 e −i. O cálculo deve utilizar o resto da divisão inteira, não o quociente. Para expoentes negativos, podemos utilizar a reciprocidade ou escrever o expoente como múltiplo de quatro mais um resto entre zero e três."
+      ],
+      "worked": [
+        "Para i⁸, o expoente oito é múltiplo de quatro, então i⁸=(i⁴)²=1. Em i²⁰²⁷, a divisão por quatro deixa resto três, produzindo −i. Para i¹⁰², o resto é dois e a resposta é −1. Já i⁻¹=1/i=−i; esse resultado coincide com a redução do expoente −1 para resto três. Em i¹³+i¹⁴+i¹⁵+i¹⁶, os restos são um, dois, três e zero. A soma torna-se i−1−i+1=0. Se o expoente estiver aplicado a uma base composta, como (2i)⁶, separe os fatores: 2⁶i⁶=64·(−1)=−64. O ciclo diz respeito às potências da unidade imaginária e não elimina automaticamente os demais coeficientes."
+      ]
+    },
+    "Igualdade de números complexos": {
+      "theory": [
+        "Dois números complexos são iguais quando representam o mesmo par ordenado de coeficientes reais. Assim, a+bi=c+di implica simultaneamente a=c e b=d. Essa propriedade permite transformar uma única igualdade complexa em duas igualdades reais. Quando houver incógnitas nos dois componentes, organize os termos na forma algébrica antes de comparar seus coeficientes. A presença de i² ou de produtos pode introduzir contribuições reais que não estavam explícitas na expressão inicial. A comparação pressupõe que os coeficientes das partes real e imaginária sejam reais. Igualdade de módulos, por outro lado, não implica igualdade dos números, pois diferentes pontos podem estar à mesma distância da origem."
+      ],
+      "worked": [
+        "Se 2+xi=2−4i, a igualdade das partes reais já está satisfeita e a comparação imaginária fornece x=−4. Considere agora (x+1)+(2y−3)i=5+7i, com x e y reais. A primeira condição é x+1=5, logo x=4. A segunda é 2y−3=7, logo y=5. Substituindo os dois valores, recuperamos exatamente 5+7i. Em uma expressão (x+i)(1+i)=3+5i, desenvolvemos (x−1)+(x+1)i. As duas condições exigem x−1=3 e x+1=5, ambas satisfeitas por x=4. Se elas produzissem valores incompatíveis, não haveria solução real para x. Os números 3+4i e 4+3i possuem módulo cinco, mas não são iguais, ilustrando a necessidade de comparar os componentes."
+      ]
+    },
+    "Soma e subtração": {
+      "theory": [
+        "A adição de complexos reúne separadamente as partes reais e imaginárias. Se z=a+bi e w=c+di, então z+w=(a+c)+(b+d)i. A subtração utiliza o inverso aditivo do segundo número: z−w=(a−c)+(b−d)i. Um sinal de menos antes de parênteses altera o sinal de todas as parcelas internas, e não somente o da parte real. Geometricamente, a soma corresponde à adição de vetores no plano, enquanto a diferença representa um deslocamento entre os pontos associados. Essas interpretações ajudam a conferir a direção e os sinais do resultado. O elemento neutro da adição é 0+0i."
+      ],
+      "worked": [
+        "Para (5+2i)−(3+6i), distribua o sinal negativo e obtenha 5−3+2i−6i=2−4i. Em (−2+7i)+(4−3i), a soma vale 2+4i. Se subtrairmos um número de si mesmo, ambos os componentes se anulam, produzindo zero. Considere os pontos A=(1,2) e B=(4,−1), associados a z₁=1+2i e z₂=4−i. A diferença z₂−z₁=3−3i representa o deslocamento de três unidades para a direita e três para baixo. Seu módulo é 3√2, a distância entre os pontos. O módulo da soma não é geralmente a soma dos módulos: 1+i e −1−i possuem módulos positivos, mas sua soma é zero. A soma vetorial precisa considerar direção e sentido."
+      ]
+    },
+    "Multiplicação de complexos": {
+      "theory": [
+        "Multiplicar complexos na forma algébrica exige distribuir cada parcela de um fator sobre todas as parcelas do outro. Os produtos que contêm i² devem ser convertidos em parcelas reais negativas. Depois, reúna os termos de acordo com a presença ou ausência da unidade imaginária. Em particular, o quadrado de a+bi resulta em (a²−b²)+2abi. Essa identidade possui um termo cruzado imaginário e um termo real que vem de i². Geometricamente, a multiplicação por i corresponde a uma rotação de 90° no sentido anti-horário em torno da origem. Multiplicar novamente por i produz uma rotação total de 180°, coerente com i²=−1."
+      ],
+      "worked": [
+        "Para (1+i)², desenvolva 1+2i+i². Substituindo i² por −1, os termos reais se cancelam e o resultado é 2i. Em (2−3i)², obtemos 4−12i+9i²=−5−12i. A multiplicação de z=3+2i por i fornece 3i+2i²=−2+3i. O ponto (3,2) é transformado em (−2,3), confirmando a rotação. Se multiplicarmos por −i, o ponto será (2,−3), correspondente à rotação no sentido contrário. Para verificar o quadrado de 2−3i pelo módulo, note que |2−3i|=√13, de modo que o módulo do quadrado deve ser 13. De fato, √(25+144)=13. A conferência geométrica complementa a redução algébrica, sem substituir a necessidade de calcular corretamente os dois componentes."
+      ]
+    },
+    "Conjugado de complexo": {
+      "theory": [
+        "A conjugação associa a cada número a+bi o número a−bi. Além de representar uma reflexão no plano complexo, essa operação é compatível com soma e multiplicação: o conjugado de uma soma é a soma dos conjugados, e o conjugado de um produto é o produto dos conjugados. Essas propriedades podem ser verificadas desenvolvendo as expressões na forma algébrica. Para um número não nulo, o conjugado permite calcular seu inverso multiplicativo, pois z·z̄=|z|² é positivo. É importante distinguir conjugado de inverso: eles coincidem apenas quando o módulo do número é um. O oposto aditivo também é uma operação diferente, pois troca ambos os sinais."
+      ],
+      "worked": [
+        "Para z=2−5i, o conjugado é 2+5i. O produto entre ambos vale 4+25=29, portanto o inverso de z é (2+5i)/29. Multiplicando esse inverso pelo número original, obtemos 29/29=1. Em w=3+4i, o conjugado é 3−4i, o oposto é −3−4i e o inverso é (3−4i)/25. As três expressões têm significados distintos. Para verificar a compatibilidade com a soma, tome z₁=1+2i e z₂=3−i. Sua soma é 4+i, cujo conjugado é 4−i. Somando os conjugados individuais, (1−2i)+(3+i), obtemos o mesmo resultado. Se z for real, como cinco, a conjugação não altera o número; seu inverso, porém, vale 1/5."
+      ]
+    },
+    "Divisão de complexos": {
+      "theory": [
+        "A divisão por um complexo não nulo pode ser reduzida a uma divisão por um real multiplicando numerador e denominador pelo conjugado do denominador. Se o divisor é c+di, seu produto pelo conjugado c−di resulta em c²+d², estritamente positivo porque os dois coeficientes não são simultaneamente nulos. Desenvolva o produto no numerador, reduza as potências de i e divida cada componente pelo denominador real. A transformação conserva o quociente porque equivale a multiplicar a fração por um. A divisão por zero continua indefinida. Uma verificação eficaz consiste em multiplicar o resultado pelo divisor original e recuperar o dividendo."
+      ],
+      "worked": [
+        "Para (1+i)/(1−i), multiplique ambos os termos por 1+i. O numerador torna-se (1+i)²=2i e o denominador é (1−i)(1+i)=2. O quociente é i. De fato, i(1−i)=i−i²=1+i. Em (3+2i)/(1+i), multiplique por 1−i: o numerador é 3−3i+2i−2i²=5−i, e o denominador vale dois. Assim o resultado é 5/2−i/2. Para dividir por 2i, podemos multiplicar pelo conjugado −2i ou utilizar 1/i=−i. O resultado precisa ser apresentado com coeficientes reais. Não divida a parte real do dividendo apenas pela parte real do divisor e a imaginária apenas pela imaginária, pois a divisão complexa não é definida componente a componente."
+      ]
+    },
+    "Plano de Argand-Gauss": {
+      "theory": [
+        "O plano complexo associa cada número z=a+bi ao ponto de coordenadas (a,b). O eixo horizontal é real e o vertical é imaginário. Essa representação permite interpretar o módulo como a distância à origem e o argumento como um ângulo orientado medido a partir do semieixo real positivo. Números não nulos possuem argumentos que diferem por múltiplos inteiros de uma volta completa. O número zero não tem argumento definido. A conjugação reflete um ponto em relação ao eixo horizontal, e a multiplicação por i provoca uma rotação de um quarto de volta. A visualização geométrica ajuda a distinguir operações que podem parecer semelhantes na forma algébrica."
+      ],
+      "worked": [
+        "O complexo 4−i corresponde ao ponto (4,−1), situado no quarto quadrante. Seu módulo é √17. Seu conjugado, 4+i, está no primeiro quadrante e possui o mesmo módulo. O oposto, −4+i, está no segundo quadrante. Já o produto i(4−i)=1+4i corresponde ao ponto (1,4), obtido por uma rotação de 90° no sentido anti-horário. Em z=−1+i, os componentes indicam o segundo quadrante e um argumento é 135°, ou 3π/4 radianos. Não utilize apenas o valor da tangente para localizar o argumento, pois ângulos de quadrantes opostos podem apresentar a mesma tangente. Verifique os sinais dos dois componentes antes de definir a posição angular."
+      ]
+    },
+    "Forma trigonométrica": {
+      "theory": [
+        "A forma trigonométrica de um complexo não nulo escreve z=r(cosθ+i senθ), com r=|z| positivo e θ um argumento do número. As coordenadas cartesianas são recuperadas por a=r cosθ e b=r senθ. Para converter a forma algébrica, calcule primeiro o módulo e depois determine o ângulo pelos sinais e pelas razões a/r e b/r. A multiplicação de complexos nessa forma multiplica os módulos e soma os argumentos. A potenciação inteira positiva segue a fórmula de De Moivre: eleva-se o módulo ao expoente e multiplica-se o argumento por ele. A periodicidade dos ângulos permite substituir um argumento por outro equivalente módulo 2π."
+      ],
+      "worked": [
+        "Se z=2(cosθ+i senθ), então seu módulo é dois para qualquer θ real, pois cos²θ+sen²θ=1. Para z=1+i, o módulo é √2 e um argumento é π/4. Assim z=√2(cosπ/4+i senπ/4). Elevando ao quadrado, obtemos 2(cosπ/2+i senπ/2)=2i, coerente com a expansão algébrica. Em w=−2, o módulo é dois e um argumento é π. O produto zw de dois números em forma trigonométrica pode ser calculado sem desenvolver todos os termos: multiplique os módulos e some os argumentos. Por exemplo, dois fatores de módulos dois e três e argumentos π/6 e π/3 produzem módulo seis e argumento π/2, correspondendo a 6i. A escolha do quadrante é indispensável ao converter da forma algébrica."
+      ]
     }
   },
   "Polinômios": {
