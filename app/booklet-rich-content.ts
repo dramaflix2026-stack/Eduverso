@@ -18319,568 +18319,688 @@ const biologyEditorial:Record<string,Record<string,DeepChapter>> = {
   "Histologia": {
     "Tecido epitelial": {
       "theory": [
-        "Epitélios apresentam células próximas, pouca matriz extracelular, polaridade e associação à membrana basal. Revestimento, absorção, proteção e secreção dependem da organização celular."
+        "Epitélios apresentam células próximas, pouca matriz extracelular, polaridade e associação à membrana basal. Revestimento, absorção, proteção e secreção dependem da organização celular.",
+        "Epitélios são formados por células próximas, associadas por junções e apoiadas geralmente sobre uma membrana basal. Revestem superfícies e cavidades, estabelecendo interfaces para proteção, absorção, secreção e transporte. A classificação considera o número de camadas e a forma das células superficiais: pavimentoso, cúbico ou prismático. Epitélios simples favorecem trocas em determinadas regiões; estratificados podem oferecer proteção mecânica. Cílios, microvilosidades e queratinização são especializações relacionadas à função. Epitélios geralmente não apresentam vasos sanguíneos próprios, recebendo nutrientes por difusão a partir do conjuntivo subjacente. Polaridade celular diferencia regiões apical, lateral e basal, permitindo transporte orientado. A renovação depende de células proliferativas e varia conforme o tecido. A identificação histológica exige observar organização e localização, não apenas aparência de uma célula."
       ],
       "worked": [
-        "Epitélio pavimentoso simples dos alvéolos favorece trocas gasosas; epitélio estratificado da epiderme protege contra agressões."
+        "Epitélio pavimentoso simples dos alvéolos favorece trocas gasosas; epitélio estratificado da epiderme protege contra agressões.",
+        "Compare o epitélio simples pavimentoso dos alvéolos, adequado a uma barreira fina para trocas gasosas, com o epitélio estratificado da epiderme, que oferece proteção contra atrito. A quantidade de camadas e as especializações refletem funções distintas. Não significa que todo epitélio simples tenha a mesma permeabilidade."
       ],
       "warnings": [
         "Epitélios são geralmente avasculares e recebem nutrientes por difusão dos tecidos subjacentes."
       ],
       "check": [
-        "Número de camadas e forma celular são critérios de classificação."
+        "Número de camadas e forma celular são critérios de classificação.",
+        "Em uma lâmina com várias camadas e células achatadas na superfície, a classificação considera a camada superficial: epitélio estratificado pavimentoso. O formato das células basais não altera essa classificação."
       ]
     },
     "Epitélio glandular": {
       "theory": [
-        "Glândulas são especializações secretoras. Exócrinas lançam produtos em superfícies ou lúmens, geralmente por ductos; endócrinas liberam hormônios no meio intersticial, alcançando a circulação."
+        "Glândulas são especializações secretoras. Exócrinas lançam produtos em superfícies ou lúmens, geralmente por ductos; endócrinas liberam hormônios no meio intersticial, alcançando a circulação.",
+        "Epitélios glandulares são especializados na produção e liberação de substâncias. Glândulas exócrinas liberam secreções por ductos para superfícies epiteliais ou cavidades conectadas, enquanto glândulas endócrinas liberam produtos sinalizadores no meio intersticial, de onde podem alcançar circulação. Existem órgãos com componentes endócrinos e exócrinos, como o pâncreas. A organização glandular pode variar em estruturas tubulares, acinares e outras configurações. A secreção pode envolver exocitose, liberação de porções celulares ou desintegração de células, conforme a glândula. A composição da secreção também varia, incluindo proteínas, mucinas e lipídios. Células glandulares apresentam organelas desenvolvidas conforme o produto elaborado; proteínas secretadas utilizam retículo rugoso e Golgi. A presença de um ducto é um indicador importante da via exócrina, mas a identificação completa exige analisar a organização do tecido."
       ],
       "worked": [
-        "Glândulas salivares são exócrinas; células das ilhotas pancreáticas secretam hormônios de maneira endócrina."
+        "Glândulas salivares são exócrinas; células das ilhotas pancreáticas secretam hormônios de maneira endócrina.",
+        "No pâncreas, células acinares produzem enzimas digestivas encaminhadas por ductos ao intestino. Nas ilhotas pancreáticas, células endócrinas liberam hormônios que participam do controle metabólico. O órgão exemplifica funções exócrina e endócrina realizadas por populações celulares diferentes e com destinos distintos para os produtos."
       ],
       "warnings": [
         "Um órgão pode exercer funções exócrinas e endócrinas, como o pâncreas."
       ],
       "check": [
-        "Glândula tireoide é endócrina."
+        "Glândula tireoide é endócrina.",
+        "Distinga secreção de excreção: secreção é liberação de um produto celular com função específica; excreção corresponde à eliminação de substâncias do organismo, embora processos possam compartilhar estruturas."
       ]
     },
     "Tecido conjuntivo": {
       "theory": [
-        "Tecidos conjuntivos apresentam matriz extracelular variável com fibras e substância fundamental; células como fibroblastos participam da síntese e manutenção da matriz."
+        "Tecidos conjuntivos apresentam matriz extracelular variável com fibras e substância fundamental; células como fibroblastos participam da síntese e manutenção da matriz.",
+        "Tecidos conjuntivos apresentam células distribuídas em matriz extracelular cuja composição varia conforme a função. A matriz inclui fibras, substância fundamental e água em proporções distintas. Fibroblastos sintetizam diversos componentes, enquanto outras células participam de defesa, armazenamento e remodelação. Fibras colágenas contribuem para resistência à tração; fibras elásticas permitem deformação e recuperação em determinados contextos. Conjuntivo frouxo ocupa espaços e apoia epitélios, enquanto conjuntivo denso apresenta abundância de fibras, com arranjos relacionados às solicitações mecânicas. Tendões exemplificam organização predominantemente orientada de colágeno. Cartilagem, osso, tecido adiposo e sangue são conjuntivos especializados segundo classificações histológicas usuais. Vascularização varia amplamente: cartilagem é avascular, enquanto outros tecidos recebem suprimento sanguíneo direto. A matriz não é mero preenchimento, pois participa de sinalização e propriedades mecânicas."
       ],
       "worked": [
-        "Tendões ricos em colágeno organizado resistem à tração em direção predominante; conjuntivo frouxo permite suporte e trocas em diversas regiões."
+        "Tendões ricos em colágeno organizado resistem à tração em direção predominante; conjuntivo frouxo permite suporte e trocas em diversas regiões.",
+        "Compare um tendão submetido principalmente à tração longitudinal e o conjuntivo da derme, sujeito a forças em várias direções. A organização das fibras colágenas tende a refletir essas demandas. A quantidade de matriz e seu arranjo ajudam a interpretar diferenças funcionais, sem depender apenas da contagem de células."
       ],
       "warnings": [
         "Matriz extracelular não é material inerte."
       ],
       "check": [
-        "Colágeno contribui para resistência mecânica à tração."
+        "Colágeno contribui para resistência mecânica à tração.",
+        "Identifique a principal diferença estrutural entre epitélio e conjuntivo: no conjuntivo, a matriz extracelular é geralmente mais abundante; no epitélio, células próximas organizam superfícies e interfaces."
       ]
     },
     "Tecido adiposo": {
       "theory": [
-        "Tecido adiposo contém adipócitos e participa de armazenamento energético, isolamento e sinalização endócrina. Adiposo marrom possui especialização para termogênese."
+        "Tecido adiposo contém adipócitos e participa de armazenamento energético, isolamento e sinalização endócrina. Adiposo marrom possui especialização para termogênese.",
+        "Tecido adiposo é um conjuntivo especializado composto por adipócitos e outras células associadas a matriz e vascularização. Adipócitos brancos armazenam triacilgliceróis, mobilizados conforme sinais metabólicos. Além da reserva energética, contribuem para isolamento, proteção mecânica e secreção de moléculas sinalizadoras. Adipócitos marrons apresentam abundância de mitocôndrias e mecanismos de termogênese que podem converter parte da energia em calor por desacoplamento. Distribuição e atividade dos depósitos variam conforme região corporal, idade e estado fisiológico. Tecido adiposo não funciona apenas como depósito passivo: interage com sistemas endócrino, imune e circulatório. Em preparações histológicas convencionais, lipídios podem ser removidos durante processamento, deixando espaços claros característicos. O aumento de massa adiposa pode decorrer de alterações no tamanho e número de células. As funções dependem do tipo de tecido e das condições biológicas, não apenas da quantidade de lipídios."
       ],
       "worked": [
-        "Em adipócitos marrons, UCP1 permite dissipação do gradiente de prótons mitocondrial como calor, reduzindo acoplamento à síntese de ATP."
+        "Em adipócitos marrons, UCP1 permite dissipação do gradiente de prótons mitocondrial como calor, reduzindo acoplamento à síntese de ATP.",
+        "Em uma lâmina, adipócitos brancos apresentam frequentemente uma grande gotícula lipídica e núcleo deslocado para a periferia. Adipócitos marrons possuem múltiplas gotículas e muitas mitocôndrias. Essas diferenças estruturais são coerentes com armazenamento de energia e termogênese, respectivamente, embora ambos possuam funções metabólicas reguladas."
       ],
       "warnings": [
         "Tecido adiposo não é apenas depósito passivo de gordura."
       ],
       "check": [
-        "Adiposo branco secreta moléculas sinalizadoras, incluindo leptina."
+        "Adiposo branco secreta moléculas sinalizadoras, incluindo leptina.",
+        "Explique por que adipócito é uma célula metabolicamente ativa. Ele sintetiza e mobiliza lipídios e produz sinais que participam da comunicação com outros tecidos."
       ]
     },
     "Tecido cartilaginoso": {
       "theory": [
-        "Cartilagem contém condrócitos em matriz rica em componentes extracelulares. Avascularidade limita reparo e influencia nutrição por difusão. Tipos incluem hialina, elástica e fibrocartilagem."
+        "Cartilagem contém condrócitos em matriz rica em componentes extracelulares. Avascularidade limita reparo e influencia nutrição por difusão. Tipos incluem hialina, elástica e fibrocartilagem.",
+        "A cartilagem é conjuntivo especializado cuja matriz contém colágeno, proteoglicanos e água em proporções associadas ao tipo cartilaginoso. Condrócitos ocupam lacunas e mantêm componentes da matriz. Cartilagem hialina apresenta matriz característica e participa de superfícies articulares e estruturas de sustentação. Cartilagem elástica contém fibras elásticas relevantes para flexibilidade; fibrocartilagem apresenta abundância de colágeno e adaptação a solicitações mecânicas específicas. A ausência de vasos sanguíneos no tecido cartilaginoso faz com que nutrientes difundam a partir de regiões adjacentes. Muitas cartilagens possuem pericôndrio, mas há exceções, incluindo cartilagem articular. As propriedades mecânicas dependem da interação entre matriz hidratada e fibras. A capacidade de reparo costuma ser limitada, variando conforme localização e extensão da lesão. Cartilagem e osso são tecidos distintos, embora processos de formação óssea possam utilizar modelos cartilaginosos."
       ],
       "worked": [
-        "Cartilagem hialina articular distribui cargas e reduz atrito; fibrocartilagem dos discos intervertebrais resiste a combinações de compressão e tração."
+        "Cartilagem hialina articular distribui cargas e reduz atrito; fibrocartilagem dos discos intervertebrais resiste a combinações de compressão e tração.",
+        "Em uma articulação, a cartilagem hialina da superfície ajuda a distribuir cargas e reduzir atrito. Já a cartilagem elástica da orelha externa contribui para manter forma com flexibilidade. A matriz e os tipos de fibras explicam por que as duas estruturas apresentam propriedades diferentes."
       ],
       "warnings": [
         "Cartilagem não apresenta a mesma mineralização e vascularização do osso típico."
       ],
       "check": [
-        "Condroblastos sintetizam componentes da matriz cartilaginosa."
+        "Condroblastos sintetizam componentes da matriz cartilaginosa.",
+        "Diferencie condrócito e matriz cartilaginosa: a célula produz e mantém componentes, enquanto a matriz extracelular hidratada responde por grande parte do comportamento mecânico."
       ]
     },
     "Tecido ósseo": {
       "theory": [
-        "Osso possui matriz orgânica rica em colágeno tipo I e fase mineral com cristais de fosfato de cálcio. Osteoblastos formam matriz, osteócitos participam da manutenção e osteoclastos reabsorvem osso."
+        "Osso possui matriz orgânica rica em colágeno tipo I e fase mineral com cristais de fosfato de cálcio. Osteoblastos formam matriz, osteócitos participam da manutenção e osteoclastos reabsorvem osso.",
+        "O tecido ósseo é conjuntivo mineralizado cuja matriz combina componentes orgânicos, especialmente colágeno, e fase mineral rica em fosfato de cálcio. O colágeno contribui para resistência à tração, e a mineralização favorece rigidez. Osteoblastos sintetizam matriz, osteócitos participam de manutenção e percepção de estímulos mecânicos, e osteoclastos realizam reabsorção. O remodelamento integra essas atividades e contribui para adaptação e equilíbrio mineral. Osso compacto possui organização densa; osso trabecular apresenta uma rede de trabéculas e espaços associados à medula. Ambos podem integrar o mesmo órgão ósseo. O tecido é vascularizado, ao contrário da cartilagem. A arquitetura varia conforme localização, carga e desenvolvimento. Os ossos exercem funções de suporte, proteção, movimento e reserva mineral, enquanto determinados espaços medulares abrigam hematopoese. Mineralização não implica que o tecido seja inerte ou desprovido de células vivas."
       ],
       "worked": [
-        "Na remodelação, reabsorção osteoclástica e formação osteoblástica permitem renovação estrutural e adaptação a estímulos."
+        "Na remodelação, reabsorção osteoclástica e formação osteoblástica permitem renovação estrutural e adaptação a estímulos.",
+        "Compare a camada cortical de um osso longo com sua região trabecular. A cortical contribui para resistência mecânica e as trabéculas organizam-se em uma rede que distribui cargas e delimita espaços medulares. A remodelação responde a condições mecânicas e biológicas, sem tornar a estrutura estática."
       ],
       "warnings": [
         "Osso é tecido vivo, não estrutura mineral inerte."
       ],
       "check": [
-        "A matriz mineral contribui para rigidez; colágeno para resistência à tração."
+        "A matriz mineral contribui para rigidez; colágeno para resistência à tração.",
+        "Relacione osteoblastos à formação de matriz e osteoclastos à reabsorção. O equilíbrio entre atividades participa da manutenção óssea, mas não exige taxas idênticas em cada instante."
       ]
     },
     "Tecido sanguíneo": {
       "theory": [
-        "Sangue é tecido conjuntivo especializado com plasma e elementos figurados. Hemácias transportam gases, leucócitos participam da defesa e plaquetas contribuem para hemostasia."
+        "Sangue é tecido conjuntivo especializado com plasma e elementos figurados. Hemácias transportam gases, leucócitos participam da defesa e plaquetas contribuem para hemostasia.",
+        "Sangue é um conjuntivo especializado com elementos celulares suspensos em uma matriz líquida, o plasma. Hemácias transportam oxigênio principalmente por hemoglobina; leucócitos desempenham diferentes funções imunológicas; plaquetas participam da hemostasia em mamíferos. Plasma contém água, proteínas, eletrólitos, nutrientes e outras substâncias transportadas. Hemácias maduras de mamíferos não possuem núcleo, característica associada à diferenciação. Leucócitos abrangem populações com funções distintas, como fagocitose, resposta adaptativa e modulação inflamatória. A produção de células sanguíneas ocorre principalmente na medula óssea em condições usuais após o nascimento. Hematócrito representa a fração de volume ocupada por hemácias em uma amostra, não a concentração de hemoglobina diretamente. A composição varia com condições fisiológicas e métodos de coleta. O sangue integra transporte, defesa, regulação térmica e manutenção do meio interno."
       ],
       "worked": [
-        "A hemoglobina das hemácias liga oxigênio; na lesão vascular, plaquetas aderem e integram a formação do tampão hemostático."
+        "A hemoglobina das hemácias liga oxigênio; na lesão vascular, plaquetas aderem e integram a formação do tampão hemostático.",
+        "Em uma amostra didática de 5 mL, a fração de hemácias após separação corresponde a 2 mL. O hematócrito calculado é 2/5×100=40%. Isso não determina sozinho a capacidade de transporte de oxigênio, que também depende de hemoglobina, saturação e outras condições."
       ],
       "warnings": [
         "Plasma não é sinônimo de soro; soro é obtido após coagulação, com diferenças em fatores de coagulação."
       ],
       "check": [
-        "Hemácias maduras humanas normalmente não possuem núcleo."
+        "Hemácias maduras humanas normalmente não possuem núcleo.",
+        "Diferencie plasma e soro: o soro é obtido após coagulação e apresenta alterações nos componentes consumidos ou retidos nesse processo; plasma é a fase líquida do sangue não coagulado."
       ]
     },
     "Músculo esquelético": {
       "theory": [
-        "Fibras musculares esqueléticas são estriadas, multinucleadas e organizadas em sarcômeros. Contração envolve deslizamento de filamentos de actina e miosina, regulado por Ca²⁺ e ATP."
+        "Fibras musculares esqueléticas são estriadas, multinucleadas e organizadas em sarcômeros. Contração envolve deslizamento de filamentos de actina e miosina, regulado por Ca²⁺ e ATP.",
+        "O tecido muscular esquelético é constituído por fibras alongadas, geralmente multinucleadas, com miofibrilas organizadas em sarcômeros. A disposição periódica de filamentos contribui para o aspecto estriado. A contração envolve interações entre actina e miosina, reguladas pela disponibilidade de cálcio e acopladas ao uso de ATP. Sinais de neurônios motores podem desencadear atividade elétrica da fibra e liberação de cálcio pelo retículo sarcoplasmático. Durante o encurtamento de sarcômeros, os filamentos deslizam relativamente, sem que seja necessário reduzir seu comprimento individual. Força muscular depende de recrutamento de unidades motoras, frequência de estímulos, comprimento e condições metabólicas. Fibras apresentam características funcionais variadas, e tendões e tecidos conjuntivos contribuem para transmissão de força. Embora muitos movimentos sejam voluntários, reflexos também utilizam musculatura esquelética. A contração pode produzir força sem mudança apreciável do comprimento externo do músculo."
       ],
       "worked": [
-        "Durante contração, as linhas Z aproximam-se; a banda A mantém aproximadamente seu comprimento enquanto regiões I e H diminuem."
+        "Durante contração, as linhas Z aproximam-se; a banda A mantém aproximadamente seu comprimento enquanto regiões I e H diminuem.",
+        "Em um movimento de flexão do cotovelo, músculos produzem força transmitida aos ossos por estruturas tendíneas. Se a mão sustenta um objeto sem deslocamento, pode ocorrer contração aproximadamente isométrica, com produção de tensão sem encurtamento macroscópico significativo. Isso diferencia contração muscular de movimento obrigatório."
       ],
       "warnings": [
         "Filamentos de actina e miosina não encurtam significativamente no modelo de deslizamento."
       ],
       "check": [
-        "A junção neuromuscular transmite o sinal do neurônio motor à fibra."
+        "A junção neuromuscular transmite o sinal do neurônio motor à fibra.",
+        "Explique o papel do ATP no ciclo de interação actina–miosina e na regulação de cálcio. A energia não é utilizada apenas para encurtamento, mas também para etapas necessárias ao funcionamento muscular."
       ]
     },
     "Músculo cardíaco e liso": {
       "theory": [
-        "Músculo cardíaco é estriado, com células conectadas por discos intercalares; músculo liso não apresenta sarcômeros organizados em estriações típicas. Ambos são predominantemente involuntários."
+        "Músculo cardíaco é estriado, com células conectadas por discos intercalares; músculo liso não apresenta sarcômeros organizados em estriações típicas. Ambos são predominantemente involuntários.",
+        "Músculo cardíaco é estriado e constituído por células conectadas por discos intercalares, que contribuem para acoplamento mecânico e elétrico. A atividade rítmica cardíaca depende de sistemas de condução e é modulada por sinais autonômicos e hormonais. Músculo liso não apresenta sarcômeros organizados como os músculos estriados e ocorre em paredes de vísceras e vasos. Sua contração depende de actina, miosina e regulação associada ao cálcio, com mecanismos diferentes dos sarcômeros estriados. Em muitos órgãos, células lisas produzem contrações sustentadas ou ondas coordenadas. Ambos os tecidos exercem funções geralmente involuntárias, mas diferem em estrutura e mecanismos de regulação. O músculo cardíaco apresenta adaptação para contração repetitiva, enquanto músculo liso pode ajustar diâmetro de vasos ou promover deslocamento de conteúdo visceral. A classificação histológica considera presença de estrias, forma celular, organização e localização."
       ],
       "worked": [
-        "Junções comunicantes no miocárdio favorecem coordenação elétrica; músculo liso intestinal contribui para movimentos peristálticos."
+        "Junções comunicantes no miocárdio favorecem coordenação elétrica; músculo liso intestinal contribui para movimentos peristálticos.",
+        "Compare a contração do miocárdio, que contribui para bombear sangue, com contrações do músculo liso intestinal, que participam da movimentação de conteúdo digestivo. Ambos utilizam proteínas contráteis e cálcio, mas a organização estrutural e a regulação da atividade são diferentes. Um não é apenas uma versão menor do outro."
       ],
       "warnings": [
         "Involuntário não significa ausência de controle neural ou hormonal."
       ],
       "check": [
-        "Músculo cardíaco possui sarcômeros; músculo liso não possui a organização sarcomérica típica."
+        "Músculo cardíaco possui sarcômeros; músculo liso não possui a organização sarcomérica típica.",
+        "Identifique discos intercalares como característica do músculo cardíaco. A ausência de estriações típicas dos sarcômeros ajuda a reconhecer músculo liso em contextos histológicos apropriados."
       ]
     },
     "Tecido nervoso": {
       "theory": [
-        "Tecido nervoso reúne neurônios e células gliais. Neurônios recebem, integram e transmitem sinais; glia desempenha funções de suporte, mielinização, defesa e regulação do ambiente."
+        "Tecido nervoso reúne neurônios e células gliais. Neurônios recebem, integram e transmitem sinais; glia desempenha funções de suporte, mielinização, defesa e regulação do ambiente.",
+        "Tecido nervoso compreende neurônios e células gliais organizados em redes de comunicação. Neurônios recebem, integram e transmitem informações por sinais elétricos e comunicação sináptica. Dendritos e axônios são especializações frequentes, embora morfologias variem. Potenciais de membrana dependem de gradientes iônicos e permeabilidade seletiva; potenciais de ação resultam de alterações reguladas na condutância de membrana. Sinapses químicas utilizam neurotransmissores, enquanto sinapses elétricas possibilitam acoplamento por junções específicas. Células gliais desempenham funções de suporte, regulação do ambiente, defesa e mielinização, entre outras. Mielina pode aumentar velocidade de condução em axônios por organização da propagação do sinal. A comunicação não depende apenas do neurônio individual, mas de circuitos e interações com células não neuronais. O tecido apresenta diversidade regional e funcional no sistema nervoso central e periférico."
       ],
       "worked": [
-        "Oligodendrócitos formam mielina no sistema nervoso central; células de Schwann desempenham essa função no periférico."
+        "Oligodendrócitos formam mielina no sistema nervoso central; células de Schwann desempenham essa função no periférico.",
+        "Em um circuito sensorial hipotético, um receptor desencadeia sinais em neurônio aferente. A informação alcança centros de integração e pode influenciar neurônios motores. A transmissão depende de excitabilidade, sinapses e conexões funcionais. Uma interrupção na via pode modificar a resposta mesmo quando os músculos permanecem intactos."
       ],
       "warnings": [
         "Glia não é mero preenchimento passivo."
       ],
       "check": [
-        "Mielina favorece condução saltatória em axônios mielinizados."
+        "Mielina favorece condução saltatória em axônios mielinizados.",
+        "Diferencie neurônios de glia sem tratar a glia como simples preenchimento. Ambas as populações são essenciais à função nervosa, com papéis distintos em comunicação, suporte e regulação."
       ]
     }
   },
   "Embriologia": {
     "Gametogênese": {
       "theory": [
-        "Gametogênese inclui proliferação, meiose e diferenciação de células germinativas. Redução cromossômica e recombinação contribuem para continuidade e variabilidade genética."
+        "Gametogênese inclui proliferação, meiose e diferenciação de células germinativas. Redução cromossômica e recombinação contribuem para continuidade e variabilidade genética.",
+        "Gametogênese compreende processos que originam células reprodutivas especializadas em organismos com reprodução sexual. Em animais diploides típicos, a meiose reduz ploidia e contribui para diversidade genética por recombinação e segregação. Etapas de diferenciação modificam tamanho, organização celular e capacidade funcional dos gametas. Em humanos, espermatogênese e ovogênese apresentam cronologias e padrões de divisão citoplasmática diferentes. Células germinativas passam por proliferação e etapas reguladas de maturação; nem todos os produtos meióticos se tornam gametas funcionais. A segregação correta dos cromossomos é importante para composição genômica após fecundação. Gametas haploides possuem um conjunto cromossômico, mas seu conteúdo de DNA depende da fase de maturação. Em outros organismos, meioses podem gerar esporos, e gametas podem surgir por mitose em fases haploides do ciclo de vida. A descrição precisa especificar o organismo."
       ],
       "worked": [
-        "Em seres humanos, espermatogênese pode originar quatro espermátides haploides por espermatócito primário; na ovogênese, divisões desiguais preservam citoplasma em uma célula principal."
+        "Em seres humanos, espermatogênese pode originar quatro espermátides haploides por espermatócito primário; na ovogênese, divisões desiguais preservam citoplasma em uma célula principal.",
+        "Em um animal diploide hipotético com 2n=8, a meiose pode produzir conjuntos haploides com n=4. A fusão de dois gametas haploides restaura 2n=8 no zigoto. A distribuição desigual de citoplasma em certas formas de gametogênese permite que nem todos os produtos apresentem o mesmo tamanho."
       ],
       "warnings": [
         "Nem todo produto haploide da meiose torna-se gameta funcional."
       ],
       "check": [
-        "Gametas humanos normais têm 23 cromossomos."
+        "Gametas humanos normais têm 23 cromossomos.",
+        "Diferencie gametogênese e meiose: meiose é um processo de divisão cromossômica; gametogênese inclui também proliferação, maturação e diferenciação necessárias à formação dos gametas."
       ]
     },
     "Fecundação": {
       "theory": [
-        "Fecundação envolve interação e fusão de gametas e combinação de genomas parentais. Mecanismos celulares reduzem a possibilidade de poliespermia."
+        "Fecundação envolve interação e fusão de gametas e combinação de genomas parentais. Mecanismos celulares reduzem a possibilidade de poliespermia.",
+        "A fecundação reúne gametas e estabelece um novo organismo em muitos ciclos sexuais. Em animais, mecanismos de reconhecimento, interação de membranas e fusão permitem contribuição de material genético parental. A ativação do ovócito desencadeia mudanças celulares e pode estar associada a mecanismos que reduzem entrada de gametas adicionais. Em humanos, a fecundação geralmente ocorre na tuba uterina e não deve ser confundida com implantação no útero. O ovócito secundário completa a segunda divisão meiótica após ativação em condições usuais. Os materiais genéticos parentais são organizados no desenvolvimento inicial, restabelecendo diploidia na linhagem embrionária típica. A fecundação não se resume à união de dois núcleos instantaneamente; envolve eventos coordenados de reconhecimento, ativação e reorganização celular. A contribuição citoplasmática dos gametas é desigual em muitas espécies. Resultados dependem da viabilidade e das condições celulares."
       ],
       "worked": [
-        "A fusão de gametas humanos haploides contribui para restaurar a condição diploide no zigoto, que inicia desenvolvimento embrionário."
+        "A fusão de gametas humanos haploides contribui para restaurar a condição diploide no zigoto, que inicia desenvolvimento embrionário.",
+        "Em um exemplo de espécie com gametas n=5, o gameta masculino contribui com cinco cromossomos e o feminino com cinco. Após fecundação, o conjunto diploide esperado é 2n=10. A diversidade de combinações resulta da origem dos gametas, da recombinação e da segregação anteriores."
       ],
       "warnings": [
         "Fecundação não é sinônimo de implantação no útero."
       ],
       "check": [
-        "O zigoto recebe contribuição genética nuclear dos dois gametas."
+        "O zigoto recebe contribuição genética nuclear dos dois gametas.",
+        "Diferencie fecundação de implantação: a primeira estabelece o zigoto a partir dos gametas; a segunda envolve interação do embrião inicial com tecido uterino em mamíferos placentários."
       ]
     },
     "Clivagem": {
       "theory": [
-        "Clivagem consiste em divisões mitóticas iniciais do embrião, formando blastômeros. Nas primeiras divisões, aumento do número de células pode ocorrer sem crescimento proporcional do volume total."
+        "Clivagem consiste em divisões mitóticas iniciais do embrião, formando blastômeros. Nas primeiras divisões, aumento do número de células pode ocorrer sem crescimento proporcional do volume total.",
+        "Clivagem, ou segmentação embrionária, corresponde às divisões mitóticas iniciais que distribuem o citoplasma do zigoto em células chamadas blastômeros. Em muitos embriões animais, essas divisões ocorrem sem aumento proporcional do volume total, de modo que as células se tornam menores ao longo das primeiras etapas. O padrão de clivagem depende da quantidade e distribuição de reservas vitelinas e das características da espécie. Algumas divisões abrangem todo o ovo, enquanto outras se restringem a determinadas regiões. Em mamíferos, as primeiras divisões precedem compactação e formação do blastocisto. A expressão gênica embrionária torna-se progressivamente relevante, mas o início do desenvolvimento também utiliza componentes maternos. A multiplicação celular não equivale imediatamente à formação de órgãos. A contagem de blastômeros oferece uma descrição do estágio, mas desenvolvimento real pode apresentar divisões assíncronas e variações temporais."
       ],
       "worked": [
-        "De um zigoto para quatro blastômeros por duas divisões sucessivas ideais, cada célula é menor que a original, se o volume total permanece semelhante."
+        "De um zigoto para quatro blastômeros por duas divisões sucessivas ideais, cada célula é menor que a original, se o volume total permanece semelhante.",
+        "Em um modelo ideal de clivagem sincrônica, um zigoto passa a duas células, depois quatro, oito e dezesseis. Após quatro rodadas, existem 2⁴=16 blastômeros. Se o volume total permanecesse constante e fosse distribuído igualmente, cada célula teria aproximadamente um dezesseis avos do volume inicial."
       ],
       "warnings": [
         "Clivagem não é meiose nem diferenciação completa de órgãos."
       ],
       "check": [
-        "Os blastômeros resultam de divisões do embrião inicial."
+        "Os blastômeros resultam de divisões do embrião inicial.",
+        "Explique por que o aumento do número de células durante clivagem não exige aumento equivalente do tamanho total do embrião. A divisão reparte o citoplasma inicial em unidades menores."
       ]
     },
     "Mórula": {
       "theory": [
-        "Mórula é estágio embrionário multicelular compacto anterior à formação de cavidade característica do blastocisto em mamíferos. Compactação altera contatos entre blastômeros."
+        "Mórula é estágio embrionário multicelular compacto anterior à formação de cavidade característica do blastocisto em mamíferos. Compactação altera contatos entre blastômeros.",
+        "A mórula é um estágio inicial de desenvolvimento caracterizado por uma massa relativamente compacta de blastômeros. Em mamíferos, surge após sucessivas clivagens e precede o blastocisto. A compactação envolve alterações de adesão e organização entre células, contribuindo para distinções entre regiões internas e externas. O número exato de células não é um critério universal rígido, pois depende da espécie e da dinâmica de divisão. A mórula não possui ainda a cavidade característica de um blastocisto desenvolvido. A diferenciação inicial relaciona-se a posição, polaridade e sinalização celular; destinos não devem ser interpretados como totalmente definidos a partir de um único desenho esquemático. O estágio faz parte de uma sequência contínua de mudanças morfológicas e moleculares. A observação histológica ou por imagens precisa considerar o contexto do organismo e do desenvolvimento. Em humanos, a mórula precede a formação do blastocisto e sua posterior interação com o endométrio."
       ],
       "worked": [
-        "No desenvolvimento humano típico, a mórula forma-se aproximadamente no terceiro ou quarto dia após fecundação, com variação biológica."
+        "No desenvolvimento humano típico, a mórula forma-se aproximadamente no terceiro ou quarto dia após fecundação, com variação biológica.",
+        "Compare uma massa compacta de blastômeros sem cavidade evidente e uma estrutura posterior com cavidade preenchida por líquido, camada externa e agrupamento celular interno. A primeira é compatível com mórula; a segunda corresponde ao padrão do blastocisto. O critério estrutural é mais útil que atribuir um número fixo de células."
       ],
       "warnings": [
         "Não confunda mórula sólida com blastocisto cavitado."
       ],
       "check": [
-        "A mórula sucede as primeiras clivagens."
+        "A mórula sucede as primeiras clivagens.",
+        "Identifique compactação como processo de reorganização das relações entre blastômeros. Não se trata de fusão completa das células: elas preservam individualidade e estabelecem novos contatos."
       ]
     },
     "Blastocisto": {
       "theory": [
-        "Blastocisto de mamíferos apresenta cavidade, trofectoderma e massa celular interna. A massa interna contribui para linhagens embrionárias; o trofectoderma contribui para estruturas placentárias."
+        "Blastocisto de mamíferos apresenta cavidade, trofectoderma e massa celular interna. A massa interna contribui para linhagens embrionárias; o trofectoderma contribui para estruturas placentárias.",
+        "O blastocisto é um estágio embrionário característico de mamíferos, formado após compactação e estabelecimento de uma cavidade, o blastocélio. Uma camada externa, o trofectoderma, participa de estruturas extraembrionárias e da interação com o ambiente uterino. A massa celular interna contribui para linhagens que originam o embrião propriamente dito e determinadas estruturas associadas. Diferenciação de linhagens envolve regulação gênica, polaridade, posição e comunicação celular. A formação de cavidade depende de transporte de íons e água e de organização epitelial. Antes da implantação em humanos, ocorre saída da zona pelúcida, permitindo contato com o endométrio. O blastocisto não é um órgão maduro nem equivale à gástrula; sua arquitetura antecede reorganizações posteriores. Os tempos de desenvolvimento são aproximados e variam individualmente. A descrição da estrutura não permite concluir sozinha sobre viabilidade futura."
       ],
       "worked": [
-        "Durante desenvolvimento humano inicial, o blastocisto expande-se e pode eclodir da zona pelúcida antes da implantação."
+        "Durante desenvolvimento humano inicial, o blastocisto expande-se e pode eclodir da zona pelúcida antes da implantação.",
+        "Em uma representação didática, identifica-se um grupo de células internas, uma camada externa e uma cavidade. O grupo interno corresponde à massa celular interna, a camada ao trofectoderma e o espaço ao blastocélio. Cada componente apresenta papel distinto na transição para etapas posteriores do desenvolvimento."
       ],
       "warnings": [
         "Trofectoderma não origina sozinho todo o embrião."
       ],
       "check": [
-        "A cavidade do blastocisto é chamada blastocele."
+        "A cavidade do blastocisto é chamada blastocele.",
+        "Diferencie blastocisto de mórula: o primeiro apresenta cavidade e organização de populações celulares; a mórula é uma massa compacta sem cavidade blastocística desenvolvida."
       ]
     },
     "Implantação": {
       "theory": [
-        "Implantação envolve adesão e interação do blastocisto com endométrio receptivo, seguida de invasão regulada por células trofoblásticas. Depende de sincronização embrionária e uterina."
+        "Implantação envolve adesão e interação do blastocisto com endométrio receptivo, seguida de invasão regulada por células trofoblásticas. Depende de sincronização embrionária e uterina.",
+        "Implantação em mamíferos placentários envolve adesão e interação do blastocisto com o endométrio, seguida de mudanças nos tecidos embrionários e maternos. Em humanos, a interação ocorre após etapas iniciais do desenvolvimento e depende de comunicação molecular e condições do tecido uterino. O trofoblasto diferencia-se em populações celulares que participam do estabelecimento da interface materno-embrionária. O endométrio passa por modificações reguladas por hormônios ao longo do ciclo, criando condições para receptividade em determinado período. Implantação é distinta da fecundação, que ocorre anteriormente. O processo não equivale ao desenvolvimento completo da placenta, cuja organização continua ao longo da gestação. A localização habitual é a cavidade uterina, e implantação fora do local apropriado constitui uma condição distinta. A descrição embriológica utiliza tempos aproximados; não permite determinar individualmente a ocorrência ou normalidade de uma gestação sem avaliação adequada."
       ],
       "worked": [
-        "No desenvolvimento humano típico, implantação inicia-se cerca de seis a sete dias após fecundação, com variações individuais."
+        "No desenvolvimento humano típico, implantação inicia-se cerca de seis a sete dias após fecundação, com variações individuais.",
+        "Em uma linha temporal didática, a fecundação origina o zigoto, as clivagens formam blastômeros, surge a mórula e depois o blastocisto. A implantação ocorre após essas etapas iniciais, quando a estrutura embrionária estabelece contato com tecido uterino. Essa sequência distingue formação embrionária inicial de estabelecimento da interface materna."
       ],
       "warnings": [
         "Implantação e fecundação são eventos distintos."
       ],
       "check": [
-        "O endométrio é o revestimento interno do útero."
+        "O endométrio é o revestimento interno do útero.",
+        "Explique por que receptividade endometrial é importante: a implantação depende de propriedades do tecido materno e de sinais embrionários, não apenas de contato físico entre duas superfícies."
       ]
     },
     "Gastrulação": {
       "theory": [
-        "Gastrulação reorganiza células embrionárias e estabelece os três folhetos germinativos em vertebrados: ectoderma, mesoderma e endoderma. Esses tecidos originam diferentes linhagens."
+        "Gastrulação reorganiza células embrionárias e estabelece os três folhetos germinativos em vertebrados: ectoderma, mesoderma e endoderma. Esses tecidos originam diferentes linhagens.",
+        "Gastrulação é uma etapa de reorganização embrionária que estabelece planos corporais e camadas germinativas em animais com desenvolvimento correspondente. Movimentos celulares, mudanças de adesão e sinalização regulam a distribuição de populações. Em vertebrados triploblásticos, formam-se ectoderma, mesoderma e endoderma, que contribuem para diferentes tecidos e órgãos. Ectoderma origina, entre outros derivados, epiderme e sistema nervoso; mesoderma contribui para músculos, tecidos conjuntivos e sistemas circulatórios; endoderma contribui para revestimentos internos e componentes de órgãos associados, conforme o organismo. Essas associações são gerais e vários órgãos combinam derivados de mais de uma camada. A gastrulação não forma instantaneamente todos os órgãos, mas estabelece organização e destinos que serão desenvolvidos posteriormente. Padrões variam entre espécies, e não se deve aplicar rigidamente uma representação de um animal a todos os demais. Indução e interações entre tecidos continuam após essa etapa."
       ],
       "worked": [
-        "Ectoderma contribui para epiderme e sistema nervoso; mesoderma para músculo e muitos tecidos conjuntivos; endoderma para epitélios de partes digestórias e respiratórias."
+        "Ectoderma contribui para epiderme e sistema nervoso; mesoderma para músculo e muitos tecidos conjuntivos; endoderma para epitélios de partes digestórias e respiratórias.",
+        "Considere um órgão digestivo: parte de seu revestimento epitelial pode derivar do endoderma, enquanto musculatura e conjuntivo associados derivam predominantemente do mesoderma. Portanto atribuir o órgão inteiro a apenas uma camada pode ser simplificação inadequada. As camadas contribuem de forma coordenada à organogênese."
       ],
       "warnings": [
         "Órgãos frequentemente contêm tecidos originários de mais de um folheto."
       ],
       "check": [
-        "O sistema nervoso deriva principalmente do ectoderma."
+        "O sistema nervoso deriva principalmente do ectoderma.",
+        "Associe sistema nervoso ao ectoderma, músculos ao mesoderma e grande parte do revestimento do tubo digestivo ao endoderma, reconhecendo que órgãos incluem múltiplos componentes teciduais."
       ]
     },
     "Neurulação": {
       "theory": [
-        "Neurulação forma o tubo neural a partir de neuroectoderma em vertebrados, por processos morfogenéticos específicos. Células da crista neural migram e originam várias estruturas."
+        "Neurulação forma o tubo neural a partir de neuroectoderma em vertebrados, por processos morfogenéticos específicos. Células da crista neural migram e originam várias estruturas.",
+        "Neurulação é o processo que organiza a formação do tubo neural em vertebrados. Sinais de tecidos embrionários influenciam regiões do ectoderma, levando à diferenciação da placa neural. Mudanças de forma, proliferação e movimentos celulares contribuem para formação de pregas e fechamento do tubo em regiões apropriadas. O tubo neural origina componentes do sistema nervoso central. Células da crista neural migram e contribuem para diversas estruturas, incluindo parte do sistema nervoso periférico e outros derivados. O processo depende de coordenação espacial e temporal e não se limita à dobra mecânica de uma camada. Em etapas posteriores, proliferação e diferenciação produzem estruturas especializadas do encéfalo e medula espinal. Alterações na formação ou fechamento podem comprometer o desenvolvimento, mas não devem ser diagnosticadas a partir de um esquema didático. A neurulação ocorre no contexto da organização embrionária estabelecida durante gastrulação."
       ],
       "worked": [
-        "O tubo neural contribui para encéfalo e medula espinal; crista neural origina, entre outras estruturas, componentes do sistema nervoso periférico."
+        "O tubo neural contribui para encéfalo e medula espinal; crista neural origina, entre outras estruturas, componentes do sistema nervoso periférico.",
+        "Em uma sequência ilustrativa, observa-se inicialmente uma região ectodérmica espessada, depois pregas neurais e finalmente um tubo separado da superfície. Células associadas à crista neural podem migrar para outros locais. A comparação explica a distinção entre estrutura precursora do sistema nervoso central e populações migratórias."
       ],
       "warnings": [
         "Não confunda tubo neural com notocorda, que participa da sinalização do desenvolvimento axial."
       ],
       "check": [
-        "Neurulação ocorre após o estabelecimento inicial dos folhetos."
+        "Neurulação ocorre após o estabelecimento inicial dos folhetos.",
+        "Diferencie tubo neural e crista neural quanto a destinos gerais. O tubo origina sistema nervoso central; a crista contribui para componentes periféricos e outros tecidos, conforme trajetórias de diferenciação."
       ]
     },
     "Organogênese": {
       "theory": [
-        "Organogênese resulta de proliferação, diferenciação, migração celular, sinalização e remodelação tecidual. Interações entre tecidos coordenam formação de estruturas funcionais."
+        "Organogênese resulta de proliferação, diferenciação, migração celular, sinalização e remodelação tecidual. Interações entre tecidos coordenam formação de estruturas funcionais.",
+        "Organogênese compreende etapas em que populações celulares e tecidos embrionários estabelecem estruturas de órgãos e sistemas. Proliferação, migração, diferenciação, mudanças de forma e morte celular regulada contribuem para arquitetura. Sinalização entre tecidos orienta destinos e padrões espaciais, e expressão gênica varia conforme posição e estágio. Muitos órgãos combinam componentes originados de diferentes camadas germinativas; formação de epitélio, vasos e tecidos de suporte depende de interações. A formação de uma estrutura inicial não significa que o órgão esteja funcionalmente maduro. Maturação pode continuar durante desenvolvimento fetal e após nascimento, dependendo da espécie e do sistema. O cronograma de desenvolvimento apresenta janelas de sensibilidade e variações biológicas. Diagramas de sequência simplificam eventos parcialmente simultâneos. A análise deve distinguir crescimento, que aumenta dimensões, de diferenciação, que modifica características celulares, e morfogênese, que organiza formas e relações espaciais."
       ],
       "worked": [
-        "Durante desenvolvimento de membros, sinais espaciais e temporais coordenam crescimento e identidade de segmentos; diferentes linhagens contribuem para músculos, ossos e revestimentos."
+        "Durante desenvolvimento de membros, sinais espaciais e temporais coordenam crescimento e identidade de segmentos; diferentes linhagens contribuem para músculos, ossos e revestimentos.",
+        "Na formação de um órgão tubular hipotético, células epiteliais organizam o revestimento, tecidos circundantes contribuem para suporte e vasos se desenvolvem em associação. A estrutura final depende de coordenação entre populações. A presença inicial do tubo não demonstra maturação funcional completa do órgão."
       ],
       "warnings": [
         "Desenvolvimento de órgãos não ocorre simultaneamente nem termina todo no mesmo estágio."
       ],
       "check": [
-        "Diferenciação celular depende de regulação da expressão gênica."
+        "Diferenciação celular depende de regulação da expressão gênica.",
+        "Diferencie diferenciação de morfogênese: a primeira envolve aquisição de características celulares especializadas; a segunda corresponde à organização de formas e estruturas no desenvolvimento."
       ]
     },
     "Placenta e anexos": {
       "theory": [
-        "Placenta humana é interface materno-fetal para trocas, sinalização endócrina e outras funções. Âmnio, córion, saco vitelino e alantoide apresentam papéis no desenvolvimento e variam entre vertebrados."
+        "Placenta humana é interface materno-fetal para trocas, sinalização endócrina e outras funções. Âmnio, córion, saco vitelino e alantoide apresentam papéis no desenvolvimento e variam entre vertebrados.",
+        "Em mamíferos placentários, a placenta constitui uma interface temporária que participa de trocas entre organismos materno e fetal, sinalização endócrina e outras funções. Em humanos, componentes fetais e maternos contribuem para sua organização, e circulação materna e fetal permanecem geralmente separadas por estruturas de interface. Substâncias atravessam por mecanismos que dependem de suas propriedades e de sistemas de transporte; a placenta não constitui barreira absoluta a todos os agentes. O cordão umbilical conecta o feto à placenta e contém vasos sanguíneos. O âmnio delimita a cavidade amniótica e contribui para um ambiente líquido protetor. Outros anexos apresentam funções relacionadas ao estágio de desenvolvimento. Estruturas extraembrionárias variam entre grupos animais e não devem ser tratadas como idênticas em todas as espécies. A placenta se modifica ao longo da gestação, e sua função depende de circulação e integridade da interface."
       ],
       "worked": [
-        "Oxigênio e nutrientes atravessam a interface placentária por mecanismos específicos; sangue materno e fetal normalmente circulam em compartimentos distintos."
+        "Oxigênio e nutrientes atravessam a interface placentária por mecanismos específicos; sangue materno e fetal normalmente circulam em compartimentos distintos.",
+        "Considere as trocas de oxigênio e nutrientes na placenta humana. Substâncias passam da circulação materna para a fetal por mecanismos apropriados, enquanto dióxido de carbono e resíduos podem seguir em sentido oposto. Isso não exige mistura direta irrestrita do sangue materno e fetal. O cordão transporta sangue entre feto e placenta."
       ],
       "warnings": [
         "Placenta não bloqueia todas as substâncias ou agentes infecciosos."
       ],
       "check": [
-        "O líquido amniótico contribui para proteção mecânica do embrião e feto."
+        "O líquido amniótico contribui para proteção mecânica do embrião e feto.",
+        "Diferencie placenta e âmnio: a primeira participa de trocas e sinalização; o segundo envolve a cavidade amniótica. Ambos são associados ao desenvolvimento, mas possuem organização e funções distintas."
       ]
     }
   },
   "Fisiologia Humana": {
     "Digestão": {
       "theory": [
-        "Digestão mecânica fragmenta alimentos; digestão química hidrolisa macromoléculas por enzimas. A maior parte da absorção de nutrientes ocorre no intestino delgado, cuja superfície é ampliada por vilosidades e microvilosidades."
+        "Digestão mecânica fragmenta alimentos; digestão química hidrolisa macromoléculas por enzimas. A maior parte da absorção de nutrientes ocorre no intestino delgado, cuja superfície é ampliada por vilosidades e microvilosidades.",
+        "A digestão compreende transformações mecânicas e químicas que disponibilizam componentes alimentares para absorção. Na boca, mastigação fragmenta alimentos e secreções participam do processamento inicial. O estômago promove mistura e fornece ambiente ácido, favorecendo determinadas reações enzimáticas. No intestino delgado, secreções pancreáticas e intestinais contribuem para hidrólise de nutrientes, enquanto bile produzida pelo fígado facilita a dispersão de lipídios e sua absorção. Vilosidades e microvilosidades ampliam a superfície intestinal. Monossacarídeos e aminoácidos podem ser absorvidos por transportadores específicos; produtos lipídicos apresentam etapas de processamento e transporte próprias. O intestino grosso participa de absorção de água e eletrólitos e abriga comunidades microbianas. Movimentos do tubo digestivo são regulados por mecanismos nervosos, hormonais e locais. Digestão não equivale a absorção: transformar moléculas em componentes menores é distinto de transferi-los através do epitélio."
       ],
       "worked": [
-        "Amilases iniciam a hidrólise do amido; proteases atuam sobre proteínas e lipases sobre lipídios. A bile emulsifica gorduras e favorece a ação das lipases."
+        "Amilases iniciam a hidrólise do amido; proteases atuam sobre proteínas e lipases sobre lipídios. A bile emulsifica gorduras e favorece a ação das lipases.",
+        "Após ingestão de um alimento rico em amido, enzimas promovem hidrólise em etapas até açúcares absorvíveis. No intestino, transportadores permitem passagem de glicose pelo epitélio em condições apropriadas. A digestão disponibiliza moléculas; a absorção realiza transferência para compartimentos internos. A simples presença de alimento no intestino não garante absorção integral."
       ],
       "warnings": [
         "Bile não é enzima digestiva."
       ],
       "check": [
-        "Qual estrutura amplia a área absortiva intestinal? Vilosidades e microvilosidades."
+        "Qual estrutura amplia a área absortiva intestinal? Vilosidades e microvilosidades.",
+        "Diferencie bile de enzima digestiva. A bile contribui para emulsificação e formação de estruturas que facilitam absorção de lipídios, mas não realiza hidrólise enzimática como uma lipase."
       ]
     },
     "Respiração pulmonar": {
       "theory": [
-        "Ventilação movimenta ar devido a diferenças de pressão geradas por músculos respiratórios. Nos alvéolos, O₂ e CO₂ difundem-se conforme gradientes de pressão parcial; hemoglobina transporta grande parte do oxigênio."
+        "Ventilação movimenta ar devido a diferenças de pressão geradas por músculos respiratórios. Nos alvéolos, O₂ e CO₂ difundem-se conforme gradientes de pressão parcial; hemoglobina transporta grande parte do oxigênio.",
+        "A respiração pulmonar envolve ventilação, trocas gasosas e integração com circulação. Durante inspiração tranquila, contração do diafragma aumenta o volume torácico e modifica pressões, favorecendo entrada de ar. Na expiração tranquila, o relaxamento e o recolhimento elástico contribuem para saída de ar. Nos alvéolos, oxigênio e dióxido de carbono difundem-se através da interface alveolocapilar segundo gradientes de pressão parcial. A hemoglobina transporta grande parte do oxigênio no sangue, enquanto dióxido de carbono circula em diferentes formas, incluindo bicarbonato. Ventilação e perfusão precisam estar adequadamente relacionadas para eficiência das trocas. A regulação nervosa da ventilação responde a sinais químicos e outras influências fisiológicas. Respiração pulmonar difere de respiração celular, processo metabólico de obtenção de energia. A frequência ventilatória não determina sozinha a ventilação alveolar, pois o volume de cada incursão e o espaço morto também importam."
       ],
       "worked": [
-        "Na inspiração tranquila, contração do diafragma aumenta o volume torácico, reduz pressão alveolar abaixo da atmosférica e permite entrada de ar."
+        "Na inspiração tranquila, contração do diafragma aumenta o volume torácico, reduz pressão alveolar abaixo da atmosférica e permite entrada de ar.",
+        "Em um modelo simplificado, volume corrente de 500 mL e frequência de 12 ciclos por minuto fornecem ventilação minuto de 6 L/min. Se o espaço morto for 150 mL, a ventilação alveolar estimada é (500−150)×12=4.200 mL/min. Os valores são didáticos e não constituem avaliação clínica individual."
       ],
       "warnings": [
         "Ventilação pulmonar não é sinônimo de respiração celular."
       ],
       "check": [
-        "O CO₂ é transportado no sangue principalmente na forma de bicarbonato."
+        "O CO₂ é transportado no sangue principalmente na forma de bicarbonato.",
+        "Explique por que aumentar frequência com respirações muito superficiais pode não aumentar proporcionalmente ventilação alveolar. Parte do volume percorre regiões que não realizam trocas gasosas."
       ]
     },
     "Circulação sanguínea": {
       "theory": [
-        "O coração humano possui quatro câmaras e sustenta circuitos pulmonar e sistêmico em série. Válvulas favorecem fluxo unidirecional; capilares permitem trocas entre sangue e tecidos."
+        "O coração humano possui quatro câmaras e sustenta circuitos pulmonar e sistêmico em série. Válvulas favorecem fluxo unidirecional; capilares permitem trocas entre sangue e tecidos.",
+        "A circulação humana é fechada e organizada em circuitos pulmonar e sistêmico. O coração impulsiona sangue; ventrículo direito direciona fluxo aos pulmões e ventrículo esquerdo à circulação sistêmica. Artérias conduzem sangue para fora do coração e veias o retornam, independentemente de seu conteúdo de oxigênio. Capilares oferecem interfaces para trocas entre sangue e tecidos. Válvulas cardíacas favorecem fluxo unidirecional sob diferenças de pressão. O débito cardíaco representa volume bombeado por minuto e depende da frequência cardíaca e do volume sistólico. A distribuição de fluxo é ajustada por resistência vascular e mecanismos regulatórios. Hemoglobina, composição plasmática e integridade vascular contribuem para transporte e manutenção de condições internas. Pressão arterial não é sinônimo de fluxo: a relação depende também de resistência e condições locais. O circuito pulmonar não é uma circulação independente do restante do organismo."
       ],
       "worked": [
-        "Com frequência cardíaca de 75 batimentos/min e volume sistólico de 70 mL, débito cardíaco=75×70=5250 mL/min, ou 5,25 L/min."
+        "Com frequência cardíaca de 75 batimentos/min e volume sistólico de 70 mL, débito cardíaco=75×70=5250 mL/min, ou 5,25 L/min.",
+        "Em um exemplo teórico, frequência cardíaca de 70 batimentos/min e volume sistólico de 70 mL produzem débito de 4.900 mL/min, ou 4,9 L/min. Se apenas a frequência aumentasse para 90 com volume constante, o débito seria 6,3 L/min. O modelo mantém uma variável fixa e não prevê respostas fisiológicas individuais."
       ],
       "warnings": [
         "Artérias são definidas pelo fluxo para fora do coração, não pelo teor de oxigênio."
       ],
       "check": [
-        "A artéria pulmonar transporta sangue aos pulmões."
+        "A artéria pulmonar transporta sangue aos pulmões.",
+        "Explique por que a artéria pulmonar transporta sangue com menor conteúdo de oxigênio em condições usuais. É artéria por conduzir sangue para fora do coração, não pela oxigenação."
       ]
     },
     "Sistema urinário": {
       "theory": [
-        "Néfrons regulam composição dos líquidos corporais por filtração glomerular, reabsorção e secreção tubular. Excreção urinária depende do balanço desses processos."
+        "Néfrons regulam composição dos líquidos corporais por filtração glomerular, reabsorção e secreção tubular. Excreção urinária depende do balanço desses processos.",
+        "O sistema urinário participa da excreção e da regulação de água, eletrólitos e equilíbrio ácido-base. Nos rins, néfrons realizam filtração glomerular e processamento tubular. Parte do plasma é filtrada através de uma barreira seletiva; células sanguíneas e grande parte das proteínas permanecem na circulação em condições usuais. Túbulos reabsorvem água e solutos úteis e podem secretar substâncias para o lúmen. O processamento varia entre segmentos e é influenciado por sinais hormonais e gradientes osmóticos. O hormônio antidiurético modifica permeabilidade à água em determinadas regiões, contribuindo para regulação da concentração urinária. A urina segue por ureteres até a bexiga e é eliminada pela uretra. Filtração não corresponde ao volume final de urina, pois ocorre ampla reabsorção. Rins também desempenham funções endócrinas e participam do controle da pressão e da composição do meio interno."
       ],
       "worked": [
-        "Uma substância filtrada e totalmente reabsorvida, sem secreção adicional, tem excreção renal líquida zero no modelo ideal. Glicose costuma ser amplamente reabsorvida em condições fisiológicas."
+        "Uma substância filtrada e totalmente reabsorvida, sem secreção adicional, tem excreção renal líquida zero no modelo ideal. Glicose costuma ser amplamente reabsorvida em condições fisiológicas.",
+        "Em um balanço didático de uma substância, 100 unidades são filtradas, 80 reabsorvidas e 10 secretadas para o túbulo. A excreção final é 100−80+10=30 unidades, desconsiderando produção ou transformação tubular. O exemplo mostra por que a quantidade excretada pode diferir da filtrada."
       ],
       "warnings": [
         "Filtrado glomerular não é urina final."
       ],
       "check": [
-        "ADH aumenta a permeabilidade à água em segmentos do ducto coletor."
+        "ADH aumenta a permeabilidade à água em segmentos do ducto coletor.",
+        "Diferencie reabsorção e secreção tubular: a primeira transfere substâncias do fluido tubular para compartimentos internos; a segunda promove transferência em direção ao lúmen, conforme o mecanismo."
       ]
     },
     "Sistema nervoso": {
       "theory": [
-        "Neurônios transmitem sinais por potenciais de membrana e sinapses. O sistema central integra informações e o periférico conecta receptores, músculos e outros efetores."
+        "Neurônios transmitem sinais por potenciais de membrana e sinapses. O sistema central integra informações e o periférico conecta receptores, músculos e outros efetores.",
+        "O sistema nervoso integra informações sensoriais, regula funções e coordena respostas por redes de células excitáveis e gliais. O sistema nervoso central inclui encéfalo e medula espinal; o periférico estabelece conexões com receptores, músculos e outras estruturas. Vias aferentes conduzem informação em direção a centros de integração, enquanto vias eferentes participam do controle de efetores. Neurônios utilizam alterações elétricas de membrana e comunicação sináptica. O sistema somático e o autônomo apresentam funções relacionadas a diferentes alvos e modalidades de regulação, sem constituírem divisões completamente isoladas. Reflexos permitem respostas coordenadas a estímulos e podem envolver circuitos medulares e modulação encefálica. A atividade do sistema nervoso depende de irrigação, ambiente iônico e metabolismo. A função não é localizada em uma única célula, mas resulta de circuitos e conectividade. Sensações e respostas motoras não são etapas idênticas."
       ],
       "worked": [
-        "Em um reflexo de retirada, aferências sensoriais ativam circuitos medulares que recrutam neurônios motores, enquanto informações também chegam ao encéfalo."
+        "Em um reflexo de retirada, aferências sensoriais ativam circuitos medulares que recrutam neurônios motores, enquanto informações também chegam ao encéfalo.",
+        "Ao tocar uma superfície muito quente, receptores sensoriais podem desencadear sinais aferentes, circuitos medulares ativam respostas musculares e vias ascendentes participam da percepção. O movimento de retirada pode ocorrer por integração reflexa sem exigir uma decisão consciente prévia. A percepção e a resposta motora envolvem trajetórias relacionadas, mas distintas."
       ],
       "warnings": [
         "Intensidade de estímulo não é codificada simplesmente por maior amplitude do potencial de ação individual."
       ],
       "check": [
-        "Sinapses químicas usam neurotransmissores."
+        "Sinapses químicas usam neurotransmissores.",
+        "Identifique aferência como entrada de informação em direção ao centro de integração e eferência como saída de comando para efetores. Um arco reflexo utiliza ambas as modalidades."
       ]
     },
     "Sistema endócrino": {
       "theory": [
-        "Hormônios são mensageiros químicos que alcançam células com receptores apropriados. Eixos endócrinos frequentemente operam com retroalimentação negativa e ritmos temporais."
+        "Hormônios são mensageiros químicos que alcançam células com receptores apropriados. Eixos endócrinos frequentemente operam com retroalimentação negativa e ritmos temporais.",
+        "O sistema endócrino utiliza hormônios como sinais químicos que atuam sobre células com receptores adequados. Hormônios podem circular pelo sangue e modificar atividade celular, expressão gênica e metabolismo, dependendo de sua natureza e mecanismo de ação. Moléculas hidrossolúveis frequentemente atuam por receptores de membrana, enquanto certos hormônios lipossolúveis interagem com receptores intracelulares. Eixos hormonais integram hipotálamo, hipófise e glândulas periféricas em diversos contextos, com mecanismos de retroalimentação. A secreção pode variar com ritmos biológicos, alimentação, estresse e estado fisiológico. Concentração de um hormônio não informa sozinha sua ação, pois receptores, proteínas transportadoras e sensibilidade dos tecidos também importam. O pâncreas endócrino participa da regulação de glicose; tireoide, suprarrenais e outras glândulas exercem funções específicas. A comunicação endócrina complementa sinalização nervosa e local. Não existe um único hormônio responsável por toda a homeostase."
       ],
       "worked": [
-        "Após elevação da glicemia, insulina tende a favorecer captação de glicose em tecidos sensíveis e armazenamento energético; glucagon participa da resposta à queda de glicemia."
+        "Após elevação da glicemia, insulina tende a favorecer captação de glicose em tecidos sensíveis e armazenamento energético; glucagon participa da resposta à queda de glicemia.",
+        "Após uma refeição, sinais metabólicos podem estimular secreção de insulina, que favorece processos de utilização e armazenamento de nutrientes em tecidos responsivos. À medida que a condição metabólica muda, a secreção se ajusta. O exemplo mostra integração hormonal e resposta de células-alvo, não um efeito uniforme em todas as células."
       ],
       "warnings": [
         "Hormônios não afetam todas as células igualmente."
       ],
       "check": [
-        "A presença de receptor e de vias de sinalização condiciona a resposta hormonal."
+        "A presença de receptor e de vias de sinalização condiciona a resposta hormonal.",
+        "Explique por que um hormônio circulante atua seletivamente. A resposta depende da presença e funcionamento de receptores e vias intracelulares apropriadas, além da disponibilidade do sinal."
       ]
     },
     "Sistema imune": {
       "theory": [
-        "Imunidade inata reconhece padrões e responde rapidamente; imunidade adaptativa envolve especificidade, expansão clonal e memória de linfócitos. Ambas cooperam na defesa."
+        "Imunidade inata reconhece padrões e responde rapidamente; imunidade adaptativa envolve especificidade, expansão clonal e memória de linfócitos. Ambas cooperam na defesa.",
+        "A imunidade envolve barreiras, células e moléculas que reconhecem e respondem a ameaças e alterações do organismo. A imunidade inata utiliza mecanismos de reconhecimento de padrões e respostas como inflamação e fagocitose. A imunidade adaptativa inclui linfócitos B e T, com reconhecimento específico e possibilidade de memória imunológica. Linfócitos B podem originar células produtoras de anticorpos; diferentes populações T participam de coordenação e eliminação de determinadas células-alvo. Apresentação de antígenos estabelece conexões importantes entre respostas inatas e adaptativas. A resposta precisa ser regulada para limitar danos ao próprio tecido e permitir tolerância a componentes próprios. Inflamação não significa necessariamente infecção, pois também pode ocorrer por lesões não infecciosas. Vacinação busca preparar respostas específicas sem exigir a ocorrência da doença correspondente. A proteção depende do agente, do tipo de resposta e das condições individuais; não é necessariamente absoluta."
       ],
       "worked": [
-        "Células apresentadoras de antígeno podem ativar linfócitos T; linfócitos B diferenciados em plasmócitos secretam anticorpos específicos."
+        "Células apresentadoras de antígeno podem ativar linfócitos T; linfócitos B diferenciados em plasmócitos secretam anticorpos específicos.",
+        "Após exposição a um antígeno, células apresentadoras podem ativar populações de linfócitos em contexto apropriado. Algumas células proliferam e diferenciam-se, e parte pode permanecer como memória. Em exposição posterior, uma resposta específica pode ocorrer com características diferentes. Isso ilustra a integração entre reconhecimento inicial e imunidade adaptativa."
       ],
       "warnings": [
         "Anticorpos não constituem toda a resposta imune."
       ],
       "check": [
-        "Memória imunológica favorece resposta mais eficiente após reencontro com antígeno."
+        "Memória imunológica favorece resposta mais eficiente após reencontro com antígeno.",
+        "Diferencie anticorpo de antígeno. Anticorpo é uma proteína de reconhecimento produzida por células da linhagem B; antígeno é uma estrutura reconhecida por componentes específicos da resposta imune."
       ]
     },
     "Sistema locomotor": {
       "theory": [
-        "O movimento depende da interação entre ossos, articulações, músculos esqueléticos e controle neural. Músculos exercem tração por tendões; grupos agonistas e antagonistas coordenam movimentos."
+        "O movimento depende da interação entre ossos, articulações, músculos esqueléticos e controle neural. Músculos exercem tração por tendões; grupos agonistas e antagonistas coordenam movimentos.",
+        "O sistema locomotor integra ossos, articulações, músculos e tecidos conjuntivos para sustentação e movimento. Ossos funcionam como estruturas de suporte e alavancas; articulações permitem movimentos em graus variados; músculos produzem força transmitida por tendões e outras estruturas. Ligamentos contribuem para estabilidade articular, embora sua função dependa da localização. Contração muscular envolve proteínas contráteis, cálcio e ATP. O sistema nervoso coordena recrutamento e atividade de grupos musculares, e receptores sensoriais fornecem informações sobre posição e tensão. Movimentos resultam de forças internas e externas e dependem da geometria das articulações. Músculos agonistas, antagonistas e estabilizadores podem atuar de forma coordenada. A produção de força não implica necessariamente movimento: contrações isométricas sustentam posições. Ossos e tecidos conjuntivos adaptam-se a estímulos e condições biológicas, mas não são estruturas indestrutíveis. A análise de movimento deve considerar função integrada, não músculos isolados."
       ],
       "worked": [
-        "Na flexão do cotovelo, o bíceps braquial contribui para aproximar antebraço e braço; o tríceps participa da extensão e do controle do movimento."
+        "Na flexão do cotovelo, o bíceps braquial contribui para aproximar antebraço e braço; o tríceps participa da extensão e do controle do movimento.",
+        "Em um modelo de alavanca, uma força muscular de 100 N atua perpendicularmente a 3 cm do eixo articular. O momento é 100×0,03=3 N·m. Para equilibrar uma força externa perpendicular aplicada a 30 cm, seriam necessários 10 N no modelo ideal. A geometria modifica o efeito mecânico da força."
       ],
       "warnings": [
         "Músculos esqueléticos geram força por tração, não por empurrão ativo dos tendões."
       ],
       "check": [
-        "Articulações sinoviais permitem movimento entre superfícies articulares."
+        "Articulações sinoviais permitem movimento entre superfícies articulares.",
+        "Diferencie tendão de ligamento em termos funcionais usuais: tendões transmitem força muscular para estruturas de inserção, enquanto ligamentos conectam e estabilizam estruturas articulares."
       ]
     },
     "Termorregulação": {
       "theory": [
-        "O balanço térmico depende da produção metabólica de calor e das trocas por radiação, condução, convecção e evaporação. Circuitos hipotalâmicos coordenam respostas fisiológicas e comportamentais."
+        "O balanço térmico depende da produção metabólica de calor e das trocas por radiação, condução, convecção e evaporação. Circuitos hipotalâmicos coordenam respostas fisiológicas e comportamentais.",
+        "A termorregulação humana envolve equilíbrio entre produção, ganho e perda de calor. Metabolismo gera energia térmica, e trocas com o ambiente ocorrem por radiação, condução, convecção e evaporação. Sensores térmicos e centros de integração coordenam respostas que podem alterar fluxo sanguíneo cutâneo, sudorese e atividade muscular. Em ambiente frio, vasoconstrição cutânea pode reduzir perda de calor, e tremores podem elevar produção metabólica. Em calor, sudorese favorece dissipação quando o suor evapora; umidade elevada pode diminuir eficiência evaporativa. Temperatura interna varia com horário, atividade e condições fisiológicas. Febre envolve alteração regulada do ponto de ajuste térmico, distinguindo-se de elevação não regulada por carga térmica excessiva. A manutenção de temperatura exige água, circulação e condições que permitam trocas. A existência de mecanismos regulatórios não garante proteção ilimitada diante de ambientes extremos."
       ],
       "worked": [
-        "Em ambiente quente, sudorese pode favorecer resfriamento por evaporação; umidade elevada reduz sua eficiência evaporativa."
+        "Em ambiente quente, sudorese pode favorecer resfriamento por evaporação; umidade elevada reduz sua eficiência evaporativa.",
+        "Em um ambiente quente e seco, evaporação de suor pode contribuir significativamente para perda de calor. Em outro com umidade elevada, parte do suor permanece líquida e a mesma produção de suor pode dissipar menos energia. A diferença mostra por que temperatura do ar isoladamente não descreve toda a carga térmica."
       ],
       "warnings": [
         "Produzir suor sem evaporação suficiente não assegura resfriamento eficaz."
       ],
       "check": [
-        "Tremores musculares podem aumentar a produção de calor."
+        "Tremores musculares podem aumentar a produção de calor.",
+        "Identifique evaporação como mecanismo que exige mudança de fase da água. Produzir suor não equivale automaticamente a perder a quantidade correspondente de calor se ele não evaporar."
       ]
     },
     "Homeostase integrada": {
       "theory": [
-        "A manutenção das variáveis internas exige integração entre sistemas nervoso, endócrino, cardiovascular, respiratório e renal. Sensores e efetores respondem a perturbações com escalas temporais distintas."
+        "A manutenção das variáveis internas exige integração entre sistemas nervoso, endócrino, cardiovascular, respiratório e renal. Sensores e efetores respondem a perturbações com escalas temporais distintas.",
+        "A homeostase do organismo depende de integração entre sistemas que regulam composição do meio interno, disponibilidade energética, temperatura e outras variáveis. Sensores fornecem informações sobre alterações, vias nervosas e endócrinas coordenam sinais, e órgãos efetores modificam fluxos de matéria e energia. Após atividade física, circulação, ventilação, metabolismo e termorregulação ajustam-se simultaneamente. Rins participam do controle de água, eletrólitos e equilíbrio ácido-base; pulmões contribuem para regulação de dióxido de carbono; sistemas hormonais ajustam utilização de nutrientes e outros processos. Mecanismos de retroalimentação negativa reduzem desvios, mas podem operar em escalas de tempo diferentes. Uma resposta em um sistema influencia outros, de modo que variáveis fisiológicas não são independentes. Estados de doença ou perturbações intensas podem comprometer mecanismos de compensação. Homeostase representa regulação dinâmica, e não manutenção de todos os valores em um número fixo."
       ],
       "worked": [
-        "Durante exercício, elevação da demanda muscular de O₂ acompanha aumento de ventilação e débito cardíaco; termorregulação favorece dissipação do calor produzido."
+        "Durante exercício, elevação da demanda muscular de O₂ acompanha aumento de ventilação e débito cardíaco; termorregulação favorece dissipação do calor produzido.",
+        "Durante exercício, músculos aumentam demanda de ATP, e respostas circulatórias e ventilatórias podem elevar fornecimento de oxigênio e remoção de dióxido de carbono. O calor produzido ativa mecanismos de dissipação. A perda de água pode provocar ajustes hormonais e renais. O exemplo mostra integração de múltiplas respostas, sem supor comportamento idêntico em todos os indivíduos."
       ],
       "warnings": [
         "Homeostase não significa manter cada variável rigorosamente fixa em todas as situações."
       ],
       "check": [
-        "Feedback negativo tende a reduzir desvios da variável regulada."
+        "Feedback negativo tende a reduzir desvios da variável regulada.",
+        "Explique por que o sistema circulatório sozinho não mantém homeostase. Ele transporta substâncias, mas depende de órgãos que realizam trocas, regulação, processamento e excreção."
       ]
     }
   },
   "Reprodução Humana": {
     "Sistema reprodutor masculino": {
       "theory": [
-        "Testículos produzem células germinativas e hormônios; epidídimo participa da maturação espermática, ductos conduzem gametas e glândulas acessórias contribuem para o sêmen."
+        "Testículos produzem células germinativas e hormônios; epidídimo participa da maturação espermática, ductos conduzem gametas e glândulas acessórias contribuem para o sêmen.",
+        "O sistema reprodutor masculino inclui testículos, vias de condução, glândulas acessórias e estruturas associadas. Nos túbulos seminíferos, células germinativas passam por etapas de produção de espermatozoides com suporte de células de Sertoli. Células de Leydig participam da produção de testosterona. O epidídimo contribui para maturação funcional e armazenamento, enquanto ductos deferentes conduzem espermatozoides em determinadas condições. Glândulas acessórias produzem secreções que integram o sêmen e influenciam seu ambiente químico. A atividade reprodutiva é regulada por interações entre hipotálamo, hipófise e gônadas, incluindo gonadotrofinas e mecanismos de retroalimentação. Produção de gametas e produção de hormônios são funções relacionadas, mas distintas. A formação de espermatozoides exige etapas de divisão e diferenciação, e não ocorre nas glândulas acessórias. Anatomia e funcionamento variam entre indivíduos; a descrição introdutória não constitui diagnóstico de fertilidade."
       ],
       "worked": [
-        "Células de Leydig produzem testosterona sob estímulo de LH; células de Sertoli sustentam o desenvolvimento germinativo e respondem a sinais hormonais."
+        "Células de Leydig produzem testosterona sob estímulo de LH; células de Sertoli sustentam o desenvolvimento germinativo e respondem a sinais hormonais.",
+        "Acompanhe o percurso de espermatozoides produzidos nos testículos: passam por estruturas de condução e epidídimo, seguem pelos ductos deferentes durante a emissão e podem integrar o sêmen após contribuição de secreções glandulares. O percurso distingue local de produção celular de locais de maturação, transporte e composição do fluido."
       ],
       "warnings": [
         "Sêmen não é composto exclusivamente de espermatozoides."
       ],
       "check": [
-        "A espermatogênese ocorre nos túbulos seminíferos."
+        "A espermatogênese ocorre nos túbulos seminíferos.",
+        "Diferencie função das células de Sertoli e Leydig. As primeiras participam do suporte à espermatogênese; as segundas produzem andrógenos em resposta à regulação hormonal."
       ]
     },
     "Sistema reprodutor feminino": {
       "theory": [
-        "Ovários participam da formação e maturação de oócitos e produção hormonal. Tubas uterinas conduzem o complexo oocitário; útero possui endométrio e miométrio; vagina comunica-se com o exterior."
+        "Ovários participam da formação e maturação de oócitos e produção hormonal. Tubas uterinas conduzem o complexo oocitário; útero possui endométrio e miométrio; vagina comunica-se com o exterior.",
+        "O sistema reprodutor feminino inclui ovários, tubas uterinas, útero, vagina e estruturas externas, com funções relacionadas à produção de gametas, regulação hormonal e possibilidade de gestação. Ovários contêm folículos em diferentes estágios e produzem hormônios que interagem com o eixo hipotálamo–hipófise–ovários. Tubas uterinas participam do transporte de estruturas reprodutivas, e a fecundação ocorre habitualmente em uma região tubária. O útero possui camadas com funções distintas; o endométrio sofre alterações ao longo do ciclo e o miométrio contém musculatura lisa. A vagina constitui um canal que se comunica com o colo uterino. Os componentes anatômicos não exercem funções isoladas, pois sinais hormonais e mudanças teciduais coordenam eventos. Ovulação, fecundação e implantação são processos diferentes. Ciclos apresentam variação individual, e a anatomia normal inclui diversidade. A descrição funcional não permite inferir fertilidade individual apenas pela presença de órgãos."
       ],
       "worked": [
-        "Durante um ciclo ovulatório, o oócito liberado pelo ovário pode ser captado pelas fímbrias da tuba uterina, que participa de seu transporte."
+        "Durante um ciclo ovulatório, o oócito liberado pelo ovário pode ser captado pelas fímbrias da tuba uterina, que participa de seu transporte.",
+        "Em uma sequência didática, um folículo ovariano se desenvolve e pode liberar um ovócito. A tuba uterina participa do transporte; se ocorrer fecundação, o embrião inicial pode alcançar o útero e interagir com o endométrio. A origem do gameta e o local usual de implantação são, portanto, distintos."
       ],
       "warnings": [
         "Ovulação não é liberação do oócito diretamente no interior do útero."
       ],
       "check": [
-        "O endométrio é a camada interna uterina."
+        "O endométrio é a camada interna uterina.",
+        "Identifique a função geral do endométrio e do miométrio. O primeiro constitui o revestimento interno uterino sujeito a mudanças cíclicas; o segundo é uma camada muscular."
       ]
     },
     "Espermatogênese": {
       "theory": [
-        "Espermatogônias proliferam por mitose; espermatócitos passam por meiose e espermátides diferenciam-se em espermatozoides por espermiogênese."
+        "Espermatogônias proliferam por mitose; espermatócitos passam por meiose e espermátides diferenciam-se em espermatozoides por espermiogênese.",
+        "A espermatogênese humana ocorre nos túbulos seminíferos e envolve proliferação, meiose e diferenciação de células germinativas. Espermatogônias constituem populações precursoras; células que ingressam na meiose formam espermatócitos. Após replicação do DNA, a primeira divisão meiótica separa homólogos e a segunda separa cromátides irmãs. Espermátides haploides passam por espermiogênese, processo de diferenciação que reorganiza núcleo, estruturas de locomoção e citoplasma. Células de Sertoli contribuem para suporte e regulação do ambiente tubular. Hormônios e sinais locais participam da manutenção do processo, e a maturação funcional continua no epidídimo. O espermatozoide possui organização especializada para transporte de informação genética e interação reprodutiva. Ploidia deve ser distinguida da quantidade de DNA em células intermediárias. A produção celular envolve múltiplas etapas e não pode ser avaliada individualmente apenas por uma contagem teórica de produtos da meiose."
       ],
       "worked": [
-        "Um espermatócito primário diploide pode originar quatro espermátides haploides após duas divisões meióticas normais."
+        "Um espermatócito primário diploide pode originar quatro espermátides haploides após duas divisões meióticas normais.",
+        "Um espermatócito primário diploide humano após replicação possui 46 cromossomos duplicados. Após meiose I, resultam células haploides com 23 cromossomos duplicados. Após meiose II, o modelo usual produz quatro espermátides com 23 cromossomos não duplicados. A espermiogênese modifica a forma e a organização sem representar nova divisão meiótica."
       ],
       "warnings": [
         "Espermiogênese é diferenciação, não nova divisão meiótica."
       ],
       "check": [
-        "Espermátides humanas possuem 23 cromossomos."
+        "Espermátides humanas possuem 23 cromossomos.",
+        "Diferencie espermatogênese de espermiogênese. A primeira inclui a sequência ampla de formação celular; a segunda corresponde à diferenciação de espermátides em espermatozoides."
       ]
     },
     "Ovogênese": {
       "theory": [
-        "Na espécie humana, oócitos primários iniciam meiose antes do nascimento e permanecem em pausa prolongada. A retomada meiótica e as divisões assimétricas preservam citoplasma na célula principal."
+        "Na espécie humana, oócitos primários iniciam meiose antes do nascimento e permanecem em pausa prolongada. A retomada meiótica e as divisões assimétricas preservam citoplasma na célula principal.",
+        "A ovogênese humana envolve formação e maturação de células germinativas femininas com uma cronologia particular. Células precursoras ingressam na meiose durante o desenvolvimento fetal, e ovócitos primários permanecem em estágio de pausa meiótica. A partir de ciclos reprodutivos, determinados folículos prosseguem em maturação sob regulação hormonal. A conclusão da primeira divisão meiótica gera um ovócito secundário e um corpúsculo polar por divisão citoplasmática desigual. O ovócito secundário usualmente é liberado durante ovulação e permanece em metáfase II até ativação associada à fecundação. O processo preserva grande parte do citoplasma em uma célula funcional, diferindo do modelo simétrico da espermatogênese. A maturação folicular inclui células de suporte e mudanças hormonais. Quantidade de folículos, maturação e ovulação não são equivalentes entre si. Os estágios e sua cronologia devem ser interpretados como descrição geral da fisiologia, não como previsão individual."
       ],
       "worked": [
-        "Em ciclo ovulatório típico, libera-se um oócito secundário geralmente parado em metáfase II; a conclusão dessa divisão costuma depender da fecundação."
+        "Em ciclo ovulatório típico, libera-se um oócito secundário geralmente parado em metáfase II; a conclusão dessa divisão costuma depender da fecundação.",
+        "Um ovócito primário humano após replicação contém 46 cromossomos duplicados. Ao completar meiose I, o ovócito secundário recebe 23 cromossomos duplicados, com grande parte do citoplasma. A segunda divisão, quando concluída, separa cromátides e pode originar outro corpúsculo polar. A desigualdade de tamanho não altera a lógica de segregação cromossômica."
       ],
       "warnings": [
         "Ovulação não corresponde necessariamente à liberação de um óvulo que já completou a meiose II."
       ],
       "check": [
-        "Corpúsculos polares resultam de divisões assimétricas."
+        "Corpúsculos polares resultam de divisões assimétricas.",
+        "Explique por que a ovogênese geralmente não gera quatro gametas funcionais equivalentes. Divisões citoplasmáticas assimétricas conservam recursos no ovócito e originam corpúsculos polares."
       ]
     },
     "Ciclo menstrual": {
       "theory": [
-        "O ciclo integra eixo hipotálamo-hipófise-ovário e alterações endometriais. FSH e LH regulam desenvolvimento folicular; elevação sustentada de estradiol pode desencadear pico de LH e ovulação."
+        "O ciclo integra eixo hipotálamo-hipófise-ovário e alterações endometriais. FSH e LH regulam desenvolvimento folicular; elevação sustentada de estradiol pode desencadear pico de LH e ovulação.",
+        "O ciclo menstrual envolve mudanças coordenadas nos ovários e no endométrio reguladas por sinais do eixo hipotálamo–hipófise–ovários. Na fase folicular, folículos se desenvolvem sob influência de gonadotrofinas e produzem estrogênios. Mudanças na sinalização podem desencadear elevação de LH associada à ovulação. Na fase lútea, o corpo lúteo produz hormônios, incluindo progesterona, que contribuem para manutenção de condições endometriais. Se não se estabelece gestação, mudanças hormonais associadas à regressão luteal contribuem para descamação endometrial. O primeiro dia de sangramento é convencionalmente utilizado como início da contagem do ciclo. Duração e momento da ovulação variam entre indivíduos e entre ciclos, portanto um esquema de 28 dias é apenas um exemplo didático. Ciclo ovariano e ciclo uterino descrevem processos relacionados, mas não idênticos. A identificação de janela fértil individual não pode ser feita com certeza apenas por um calendário genérico."
       ],
       "worked": [
-        "Após ovulação, corpo lúteo secreta progesterona, favorecendo estado secretor do endométrio. Sem manutenção hormonal, sua regressão contribui para menstruação."
+        "Após ovulação, corpo lúteo secreta progesterona, favorecendo estado secretor do endométrio. Sem manutenção hormonal, sua regressão contribui para menstruação.",
+        "Em um ciclo ilustrativo, a fase folicular envolve desenvolvimento folicular e alterações endometriais; a ovulação é seguida pela fase lútea, com atuação do corpo lúteo. Sem manutenção hormonal associada a gestação, o endométrio passa por descamação. A sequência demonstra coordenação funcional sem fixar datas universais para os eventos."
       ],
       "warnings": [
         "Ciclos variam; ovulação não ocorre obrigatoriamente no dia 14."
       ],
       "check": [
-        "A fase lútea sucede a ovulação."
+        "A fase lútea sucede a ovulação.",
+        "Diferencie ovulação de menstruação. Ovulação é liberação do ovócito; menstruação corresponde à eliminação de parte do revestimento endometrial associada a mudanças hormonais."
       ]
     },
     "Fecundação humana": {
       "theory": [
-        "Fecundação geralmente ocorre na tuba uterina, envolvendo reconhecimento, interação e fusão entre gametas. Ativação do oócito e mecanismos de bloqueio à poliespermia acompanham o processo."
+        "Fecundação geralmente ocorre na tuba uterina, envolvendo reconhecimento, interação e fusão entre gametas. Ativação do oócito e mecanismos de bloqueio à poliespermia acompanham o processo.",
+        "A fecundação humana envolve interação entre espermatozoide e ovócito secundário, habitualmente na tuba uterina. Espermatozoides passam por mudanças funcionais necessárias à interação com estruturas que envolvem o ovócito. Eventos de reconhecimento, interação com a zona pelúcida e fusão de membranas contribuem para ativação celular. Respostas do ovócito ajudam a limitar poliespermia e permitem conclusão da meiose II em condições usuais. A contribuição cromossômica parental reúne dois conjuntos haploides, estabelecendo a composição diploide esperada. O desenvolvimento subsequente inclui clivagens e organização de estágios embrionários iniciais. Fecundação não equivale a implantação, e a ocorrência de uma não garante a outra. Tempos e trajetórias biológicas variam e não devem ser apresentados como calendário universal. A descrição dos processos celulares não permite confirmar uma gestação ou prever resultados individuais sem métodos adequados."
       ],
       "worked": [
-        "Os genomas haploides parentais contribuem para estabelecer o genoma diploide do embrião; clivagens iniciais sucedem a fecundação."
+        "Os genomas haploides parentais contribuem para estabelecer o genoma diploide do embrião; clivagens iniciais sucedem a fecundação.",
+        "Em um modelo cromossômico usual, cada gameta humano contribui com 23 cromossomos. Após fecundação, a linhagem diploide inicial possui 46 cromossomos, salvo alterações cromossômicas. As primeiras divisões distribuem cópias desse material genético às células embrionárias. A implantação ocorrerá posteriormente, se o desenvolvimento e as condições permitirem."
       ],
       "warnings": [
         "Fecundação não significa que implantação e gestação evoluirão necessariamente."
       ],
       "check": [
-        "A região ampular da tuba é um local frequente de fecundação."
+        "A região ampular da tuba é um local frequente de fecundação.",
+        "Explique por que fecundação é distinta de relação sexual ou ovulação. A fecundação requer interação efetiva dos gametas e ativação do ovócito; os outros eventos não comprovam sua ocorrência."
       ]
     },
     "Implantação e gestação": {
       "theory": [
-        "Implantação estabelece interação entre blastocisto e endométrio; posteriormente, placenta desempenha funções de troca e sinalização endócrina. O desenvolvimento fetal depende de condições maternas e placentárias."
+        "Implantação estabelece interação entre blastocisto e endométrio; posteriormente, placenta desempenha funções de troca e sinalização endócrina. O desenvolvimento fetal depende de condições maternas e placentárias.",
+        "A implantação ocorre quando o blastocisto estabelece interação com o endométrio e inicia processos que contribuem para formação da interface materno-embrionária. O desenvolvimento inicial envolve diferenciação de linhagens celulares e comunicação entre tecidos. Durante a gestação, placenta e anexos participam de trocas, proteção e sinalização, enquanto órgãos fetais passam por desenvolvimento e maturação. A circulação materna e fetal estabelece proximidade funcional sem mistura direta irrestrita em condições habituais. A gonadotrofina coriônica humana participa da sinalização inicial associada à manutenção do corpo lúteo. A idade gestacional é convencionalmente calculada a partir de referência menstrual ou estimada por outros dados clínicos, não sendo idêntica ao tempo desde fecundação. O desenvolvimento segue etapas gerais com variação individual. Acompanhamento pré-natal permite avaliar condições maternas e fetais; diagramas embriológicos não substituem avaliação clínica. Gestação e implantação são conceitos relacionados, mas correspondem a escalas diferentes."
       ],
       "worked": [
-        "O hCG produzido por células trofoblásticas contribui para manutenção inicial do corpo lúteo, sustentando secreção de progesterona."
+        "O hCG produzido por células trofoblásticas contribui para manutenção inicial do corpo lúteo, sustentando secreção de progesterona.",
+        "Em uma linha temporal conceitual, fecundação é seguida por clivagens, formação de blastocisto e implantação. Posteriormente, a interface placentária se desenvolve e os sistemas fetais passam por organogênese e maturação. A sequência ajuda a distinguir eventos celulares iniciais de processos que continuam ao longo da gestação."
       ],
       "warnings": [
         "Circulações materna e fetal normalmente permanecem separadas, embora haja trocas pela interface placentária."
       ],
       "check": [
-        "Fecundação, implantação e desenvolvimento fetal são etapas distintas."
+        "Fecundação, implantação e desenvolvimento fetal são etapas distintas.",
+        "Diferencie idade gestacional convencional e idade desde fecundação. Utilizam referências temporais diferentes, e a relação exata pode variar conforme momento da ovulação e método de estimativa."
       ]
     },
     "Contracepção de barreira": {
       "theory": [
-        "Métodos de barreira dificultam o encontro de gametas. Preservativos externos e internos também reduzem o risco de diversas infecções sexualmente transmissíveis quando usados corretamente."
+        "Métodos de barreira dificultam o encontro de gametas. Preservativos externos e internos também reduzem o risco de diversas infecções sexualmente transmissíveis quando usados corretamente.",
+        "Métodos contraceptivos de barreira atuam reduzindo a possibilidade de encontro entre espermatozoides e ovócito por meio de uma barreira física. Preservativos externos e internos também ajudam a reduzir a transmissão de diversas infecções sexualmente transmissíveis quando utilizados corretamente e de forma consistente, embora não eliminem todos os riscos. Outros métodos de barreira possuem características e limitações diferentes e não devem ser considerados equivalentes na prevenção de infecções. Efetividade contraceptiva depende do método, das condições de uso e da distinção entre uso perfeito e uso típico. Métodos de barreira não modificam necessariamente o funcionamento hormonal do ciclo. A prevenção de infecções e a prevenção de gravidez são objetivos relacionados, mas distintos. Educação sexual inclui informação adequada, respeito ao consentimento e acesso a orientação profissional quando necessário. Não se deve pressupor que ausência de sintomas indique ausência de infecção ou que um método ofereça proteção absoluta."
       ],
       "worked": [
-        "Preservativo íntegro e usado adequadamente constitui barreira física; sua efetividade depende da consistência e correção do uso."
+        "Preservativo íntegro e usado adequadamente constitui barreira física; sua efetividade depende da consistência e correção do uso.",
+        "Compare dois objetivos: reduzir a probabilidade de fecundação e reduzir exposição a agentes infecciosos. Um preservativo atua como barreira física e pode contribuir para ambos, enquanto um método que apenas impede encontro de gametas não necessariamente reduz transmissão de agentes por outros contatos. O efeito depende do uso e da natureza da exposição."
       ],
       "warnings": [
         "Métodos de barreira não eliminam completamente todos os riscos de IST e gravidez."
       ],
       "check": [
-        "Preservativos oferecem proteção dupla contra gravidez e várias IST."
+        "Preservativos oferecem proteção dupla contra gravidez e várias IST.",
+        "Explique por que o uso típico pode apresentar efetividade diferente do uso perfeito. Desempenho observado incorpora variações e erros de uso, enquanto condições ideais representam aplicação consistente e correta."
       ]
     },
     "Contracepção hormonal": {
       "theory": [
-        "Métodos hormonais podem inibir ovulação, alterar muco cervical e modificar endométrio conforme a formulação e via de administração. Sua indicação depende de características individuais e avaliação profissional."
+        "Métodos hormonais podem inibir ovulação, alterar muco cervical e modificar endométrio conforme a formulação e via de administração. Sua indicação depende de características individuais e avaliação profissional.",
+        "Métodos contraceptivos hormonais utilizam substâncias que interagem com a regulação fisiológica do sistema reprodutor. Dependendo da formulação e via, podem inibir ovulação, modificar muco cervical e produzir outras alterações relacionadas à redução da possibilidade de gravidez. Existem métodos combinados e métodos apenas com progestagênio, entre diferentes apresentações. Os mecanismos e padrões de uso não são idênticos para todos os produtos. A eficácia depende da aplicação adequada e pode ser afetada por fatores específicos do método. Contraceptivos hormonais não constituem barreiras físicas contra agentes causadores de infecções sexualmente transmissíveis. A escolha individual envolve avaliação de preferências, condições de saúde, possíveis efeitos e contraindicações com profissional qualificado. Informações escolares sobre mecanismo não equivalem a prescrição ou recomendação de um medicamento. Também é necessário distinguir prevenção da ovulação, prevenção da fecundação e interrupção de gestação estabelecida; são processos biologicamente diferentes."
       ],
       "worked": [
-        "Métodos combinados utilizam estrogênio e progestagênio para suprimir sinais gonadotróficos; métodos apenas com progestagênio variam em seus efeitos predominantes."
+        "Métodos combinados utilizam estrogênio e progestagênio para suprimir sinais gonadotróficos; métodos apenas com progestagênio variam em seus efeitos predominantes.",
+        "Em um modelo fisiológico, a ovulação depende de uma sequência de sinais hormonais envolvendo desenvolvimento folicular e elevação de LH. Um método que reduz a ocorrência dessa elevação pode impedir ovulação em condições apropriadas. Outro método pode atuar principalmente sobre características do muco cervical. A comparação mostra que mecanismos contraceptivos hormonais não são uniformes."
       ],
       "warnings": [
         "Contraceptivos hormonais não protegem contra IST; este conteúdo não substitui avaliação clínica."
       ],
       "check": [
-        "O mecanismo depende do tipo de contraceptivo."
+        "O mecanismo depende do tipo de contraceptivo.",
+        "Explique por que contracepção hormonal não substitui prevenção de IST. A atuação sobre sinais reprodutivos não cria uma barreira contra transmissão de microrganismos durante contato."
       ]
     },
     "Infecções sexualmente transmissíveis": {
       "theory": [
-        "IST podem ser causadas por vírus, bactérias ou outros agentes. Transmissão, manifestações e tratamento variam; algumas permanecem assintomáticas. Prevenção combina barreiras, vacinação quando disponível, testagem e assistência."
+        "IST podem ser causadas por vírus, bactérias ou outros agentes. Transmissão, manifestações e tratamento variam; algumas permanecem assintomáticas. Prevenção combina barreiras, vacinação quando disponível, testagem e assistência.",
+        "Infecções sexualmente transmissíveis, IST, são causadas por diferentes agentes, incluindo vírus, bactérias e outros microrganismos, e podem ser transmitidas em determinados contatos sexuais. Algumas apresentam outras vias de transmissão, como transmissão vertical ou exposição sanguínea, dependendo do agente. Uma infecção pode ocorrer sem sintomas, e sinais semelhantes podem ter causas distintas. Por isso, identificação depende de avaliação e testes apropriados, e não apenas de aparência. Preservativos ajudam a reduzir riscos de diversas IST, embora a proteção varie conforme modo de transmissão. Vacinas estão disponíveis para prevenção de determinadas infecções, como hepatite B e tipos de HPV, em contextos indicados. Tratamento e acompanhamento dependem do agente; antibióticos não tratam vírus. Educação, acesso a serviços de saúde, comunicação responsável e redução de estigma contribuem para prevenção. Não se deve atribuir infecção a um grupo social ou inferir condição individual sem evidência."
       ],
       "worked": [
-        "HPV e hepatite B possuem vacinas preventivas; sífilis é bacteriana e requer diagnóstico e tratamento adequados."
+        "HPV e hepatite B possuem vacinas preventivas; sífilis é bacteriana e requer diagnóstico e tratamento adequados.",
+        "Considere dois agentes hipotéticos: uma bactéria suscetível a determinado antibiótico e um vírus. Mesmo quando ambos podem ser transmitidos por contato sexual, o tratamento não é necessariamente igual. A identificação do agente orienta manejo adequado. Ausência de sintomas em uma pessoa não comprova ausência de infecção, razão pela qual avaliação pode ser importante."
       ],
       "warnings": [
         "Ausência de sintomas não exclui infecção; não realize automedicação."
       ],
       "check": [
-        "Preservativos reduzem riscos, mas não eliminam toda transmissão por contato de pele."
+        "Preservativos reduzem riscos, mas não eliminam toda transmissão por contato de pele.",
+        "Diferencie prevenção, diagnóstico e tratamento. Prevenção busca reduzir risco; diagnóstico identifica a condição por avaliação adequada; tratamento é selecionado conforme o agente e o contexto clínico."
       ]
     }
   },
