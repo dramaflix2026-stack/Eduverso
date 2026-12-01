@@ -11,7 +11,7 @@ const links = [
   { title: "Atlas Anatômico Gratuito", description: "Explore a anatomia de forma interativa", href: "https://atlas-gratuito-preview-preview.up.railway.app/?utm_source=instagram&utm_medium=bio&utm_campaign=atlas_gratuito", icon: "atlas" },
   { title: "EDUVERSO Medicina", description: "Sua jornada completa na formação médica", href: "https://atlas-lp-preview-preview.up.railway.app/?utm_source=instagram&utm_medium=bio&utm_campaign=medicina", icon: "medicine" },
   { title: "EDUVERSO Estudante", description: "Transforme sua rotina de estudos", href: "/?utm_source=instagram&utm_medium=bio&utm_campaign=estudante", icon: "student" },
-  { title: "EDUVERSO Professor", description: "Mais possibilidades para ensinar", href: "https://pay.kiwify.com.br/htmdQJL?utm_source=instagram&utm_medium=bio&utm_campaign=professor", icon: "teacher" },
+  { title: "EDUVERSO Professor", description: "Mais possibilidades para ensinar", href: "/?utm_source=instagram&utm_medium=bio&utm_campaign=professor", icon: "teacher" },
 ] as const;
 
 function LinkIcon({ kind }: { kind: typeof links[number]["icon"] }) {
