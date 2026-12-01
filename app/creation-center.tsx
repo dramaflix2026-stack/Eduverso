@@ -26,7 +26,9 @@ const NAV: {id:Exclude<CreationTool,"inicio">;title:string;icon:string;subtitle:
  {id:"arquivos",title:"Transformar arquivos em materiais",icon:"📄",subtitle:"Importe texto ou PDF e prepare um roteiro de estudo."},
  {id:"biblioteca",title:"Biblioteca de materiais prontos",icon:"▤",subtitle:"Acesse guias do catálogo e seus documentos salvos."}
 ];
-const availableSubjects=["Matemática","Português","Física","Química","Biologia","História","Geografia","Inglês","Anatomia"];
+const availableSubjects=["Matemática","Português","Física","Química","Biologia","História","Geografia","Inglês","Anatomia","ENEM e Vestibulares"];
+const enemBookletTopics=["Matemática ENEM","Redação ENEM","Ciências da Natureza","Educação física","Filosofia","Sociologia","Artes","Espanhol"].map(name=>({name}));
+const noTopics:SubjectOption["topics"]=[];
 const starterMaterials=[
  {subject:"Geografia",topic:"Clima"},
  {subject:"Geografia",topic:"Biomas e Vegetação"},
@@ -129,7 +131,10 @@ function readSaved():SavedMaterial[]{
  try{const raw=JSON.parse(localStorage.getItem(STORAGE)||"[]");return Array.isArray(raw)?raw.filter(x=>x&&typeof x.id==="string"&&typeof x.title==="string"&&x.pdf&&Array.isArray(x.pdf.sections)).slice(0,12):[];}catch{return [];}
 }
 export default function CreationCenter({tool,onNavigate,subjects,initialProfessional=false,initialProfessionalTrack="web"}:Props){
- const choices=useMemo(()=>subjects.filter(s=>availableSubjects.includes(s.name)&&s.topics.length),[subjects]);
+ const choices=useMemo(()=>{
+  const list=subjects.filter(s=>availableSubjects.includes(s.name)&&s.topics.length&&s.name!=="ENEM e Vestibulares");
+  return [...list,{name:"ENEM e Vestibulares",topics:enemBookletTopics}];
+ },[subjects]);
  const [sourceArea,setSourceArea]=useState<"escolar"|"profissional"|MedicalTrack>(initialProfessional?"profissional":"escolar");
  const [professionalId,setProfessionalId]=useState(initialProfessionalTrack);
  const [bookletFormat,setBookletFormat]=useState<BookletFormat>("teoria");
@@ -168,12 +173,12 @@ export default function CreationCenter({tool,onNavigate,subjects,initialProfessi
  const [fileReading,setFileReading]=useState(false);
  useEffect(()=>{setSaved(readSaved());},[]);
  useEffect(()=>{setNotice("");},[tool]);
- const topics=choices.find(s=>s.name===subject)?.topics??[];
+ const topics=choices.find(s=>s.name===subject)?.topics??noTopics;
  const resolvedTopic=topics.some(t=>t.name===topic)?topic:(topics[0]?.name||"");
  const medChoices=useMemo(()=>sourceArea==="escolar"||sourceArea==="profissional"?[]:getMedicalChoices(sourceArea),[sourceArea]);
  const resolvedMedChoice=medChoices.find(c=>c.id===medChoice)?.id??medChoices[0]?.id??"";
  const entry=entranceSubjects.find(s=>s.id===resolvedMedChoice);
- const entranceTopics=choices.find(s=>s.name===entry?.subject)?.topics??[];
+ const entranceTopics=choices.find(s=>s.name===entry?.subject)?.topics??noTopics;
  const medTopics=useMemo(()=>sourceArea==="escolar"||sourceArea==="profissional"?[]:getMedicalTopics(sourceArea,resolvedMedChoice,entranceTopics),[sourceArea,resolvedMedChoice,entranceTopics]);
  const resolvedMedTopic=medTopics.some(t=>t.id===medTopic)?medTopic:"";
  const medContent=useMemo(()=>sourceArea==="escolar"||sourceArea==="profissional"?null:getMedicalContent(sourceArea,resolvedMedChoice,resolvedMedTopic,entranceTopics),[sourceArea,resolvedMedChoice,resolvedMedTopic,entranceTopics]);
@@ -204,19 +209,24 @@ export default function CreationCenter({tool,onNavigate,subjects,initialProfessi
  }),[customSubject,customTopic,activeSubject,activeTopic,lessonLimit,lessons,bookletFormat,professionalMode,professional]);
 
 
- const extraBookletChoices=professionalMode?professionalTracks.filter(t=>t.id!==professional.id).map(t=>({id:t.id,name:t.name})):sourceArea==="escolar"?topics.filter(t=>t.name!==resolvedTopic).map(t=>({id:t.name,name:t.name})):medTopics.filter(t=>t.id!==resolvedMedTopic).map(t=>({id:t.id,name:t.name}));
- const selectedBookletExtras=extraBookletChoices.filter(t=>bookletTopics.includes(t.id));
+ const extraBookletChoices=useMemo(()=>professionalMode?professionalTracks.filter(t=>t.id!==professional.id).map(t=>({id:t.id,name:t.name})):sourceArea==="escolar"?topics.filter(t=>t.name!==resolvedTopic).map(t=>({id:t.name,name:t.name})):medTopics.filter(t=>t.id!==resolvedMedTopic).map(t=>({id:t.id,name:t.name})),[professionalMode,professional.id,sourceArea,topics,resolvedTopic,medTopics,resolvedMedTopic]);
+ const selectedBookletExtras=useMemo(()=>extraBookletChoices.filter(t=>bookletTopics.includes(t.id)),[extraBookletChoices,bookletTopics]);
  const explicitMedicalTopics=!professionalMode&&sourceArea!=="escolar"&&!resolvedMedTopic&&selectedBookletExtras.length>0;
  const bookletTopicCount=selectedBookletExtras.length+(explicitMedicalTopics?0:1);
+ const extraBookletSources=useMemo(()=>selectedBookletExtras.map(t=>{
+  const track=professionalMode?getProfessionalTrack(t.id):undefined;
+  const med=sourceArea!=="escolar"&&sourceArea!=="profissional"?getMedicalContent(sourceArea,resolvedMedChoice,t.id,entranceTopics):null;
+  return {name:t.name,track,med,items:track?.lessons??med?.lessons??allLessons(subject,t.id)};
+ }),[selectedBookletExtras,professionalMode,sourceArea,resolvedMedChoice,entranceTopics,subject]);
+ const maxBookletLimit=Math.max(1,Math.min(20,Math.max(explicitMedicalTopics?0:lessons.length,...extraBookletSources.map(t=>t.items.length))));
  const bookletParts=useMemo(()=>{
-  const parts=[...(explicitMedicalTopics?[]:[{name:activeTopic,result:singleBooklet}]),...selectedBookletExtras.map(t=>{
-   const track=professionalMode?getProfessionalTrack(t.id):undefined;
-   const med=sourceArea!=="escolar"&&sourceArea!=="profissional"?getMedicalContent(sourceArea,resolvedMedChoice,t.id,entranceTopics):null;
-   const items=track?.lessons??med?.lessons??allLessons(subject,t.id);
-   return {name:t.name,result:createOfflineBooklet({subject:track?.category??med?.subjectLabel??activeSubject,topic:track?.name??med?.label??t.name,limit:Math.min(lessonLimit,Math.max(1,items.length)),lessons:items,format:bookletFormat,professional:track,sourceSubject:track?.category??med?.subjectLabel??activeSubject,sourceTopic:track?.name??med?.label??t.name})};
+  const parts=[...(explicitMedicalTopics?[]:[{name:activeTopic,result:singleBooklet}]),...extraBookletSources.map(({name,track,med,items})=>{
+   const sourceSubject=track?.category??med?.subjectLabel??activeSubject;
+   const sourceTopic=track?.name??med?.label??name;
+   return {name,result:createOfflineBooklet({subject:sourceSubject,topic:sourceTopic,limit:Math.min(lessonLimit,Math.max(1,items.length)),lessons:items,format:bookletFormat,professional:track,sourceSubject,sourceTopic})};
   })];
   return parts;
- },[singleBooklet,selectedBookletExtras,explicitMedicalTopics,professionalMode,sourceArea,resolvedMedChoice,entranceTopics,subject,activeSubject,activeTopic,lessonLimit,bookletFormat]);
+ },[singleBooklet,extraBookletSources,explicitMedicalTopics,activeSubject,activeTopic,lessonLimit,bookletFormat]);
  const offlineMaterial=useMemo(()=>{
   if(tool!=="apostilas"||!selectedBookletExtras.length)return singleBooklet;
   return combineOfflineBooklets(activeSubject,bookletParts);
@@ -287,8 +297,11 @@ export default function CreationCenter({tool,onNavigate,subjects,initialProfessi
  }
  async function create(pdf:PdfDocumentRequest|null,kind:string,save=true){
   if(!pdf){setNotice("Este assunto ainda não possui conteúdo suficiente no catálogo. Escolha outro.");return;}
-  setBusy(true);setNotice("");
-  try{await downloadStudyPdf(pdf);const wasSaved=save?store(pdf,kind):false;
+  setBusy(true);setNotice("Preparando o documento. Apostilas extensas podem exigir mais processamento neste dispositivo.");
+  try{
+   // Let the disabled button and preparation message paint before CPU-heavy PDF export.
+   await new Promise<void>(resolve=>window.setTimeout(resolve,0));
+   await downloadStudyPdf(pdf);const wasSaved=save?store(pdf,kind):false;
    setNotice("PDF preparado para download."+(save?(wasSaved?" Uma cópia ficou na biblioteca deste navegador.":" Seu navegador não permitiu salvar uma cópia."):""));
   }catch{setNotice("O PDF não pôde ser preparado. Tente novamente.");}
   finally{setBusy(false);}
@@ -401,7 +414,7 @@ export default function CreationCenter({tool,onNavigate,subjects,initialProfessi
      <div className={styles.subjectPicker}>
       <span className={styles.subjectTitle}>Formações profissionais · escolha sua área <small>· {professionalTracks.length} trilhas disponíveis</small></span>
       <div className={styles.professionalGrid}>{professionalTracks.map(track=><button type="button" key={track.id}
-       className={styles.professionalCard} aria-pressed={professionalId===track.id} onClick={()=>{setProfessionalId(track.id);setNotice("");}}>
+       className={styles.professionalCard} aria-pressed={professionalId===track.id} onClick={()=>{setBookletTopics(v=>v.filter(id=>id!==track.id));setProfessionalId(track.id);setNotice("");setBookletPreviewOpen(false);}}>
        <span className={styles.professionalIcon}>{track.icon}</span><span><small>{track.category}</small><strong>{track.name}</strong><em>{track.description}</em></span>
       </button>)}</div>
      </div>
@@ -426,7 +439,7 @@ export default function CreationCenter({tool,onNavigate,subjects,initialProfessi
        {medTopics.map(t=><option key={t.id} value={t.id}>{t.name}</option>)}
      </select></label>}
     {tool==="provas"?<label>Quantidade de questões<select value={quantity} onChange={e=>{setQuantity(Number(e.target.value));setNotice("");}}>{[5,10,15,20,25,30,40,50,60,70,80,90,100].map(n=><option key={n} value={n}>{n} questões</option>)}</select></label>:
-      <><label>Até quantos capítulos {selectedBookletExtras.length?"por assunto":"você quer"}?<select value={lessonLimit} onChange={e=>{setLessonLimit(Number(e.target.value));setNotice("");}}>{Array.from(new Set([lessonLimit,...Array.from({length:Math.min(20,lessons.length)},(_,i)=>i+1)])).sort((a,b)=>a-b).map(n=><option key={n} value={n}>{n} {n===1?"capítulo":"capítulos"}{n>lessons.length?" (acima do disponível)":""}</option>)}</select></label>
+      <><label>Até quantos capítulos {selectedBookletExtras.length?"por assunto":"você quer"}?<select value={lessonLimit} onChange={e=>{setLessonLimit(Number(e.target.value));setNotice("");}}>{Array.from(new Set([lessonLimit,...Array.from({length:maxBookletLimit},(_,i)=>i+1)])).sort((a,b)=>a-b).map(n=><option key={n} value={n}>{n} {n===1?"capítulo":"capítulos"}{n>maxBookletLimit?" (limitado ao acervo)":""}</option>)}</select></label>
       <div className={styles.hint}>{selectedBookletExtras.length?`Até ${lessonLimit*bookletTopicCount} capítulos em ${bookletTopicCount} assuntos. O total efetivo aparece no resumo.`:`Até ${lessonLimit} capítulos, conforme o acervo do assunto.`}</div></>}
    </div>
    {tool==="apostilas"&&professionalMode&&extraBookletChoices.length>0&&<details className={styles.examDetails}><summary>Adicionar outros {professionalMode?"cursos":"assuntos"} ({bookletTopicCount} no total)</summary><p className={styles.hint}>A quantidade selecionada é o máximo por assunto. Temas com menos capítulos usam apenas o acervo disponível, sujeito à validação. Ao marcar temas específicos de Medicina, a opção Todos os assuntos deixa de ser incluída.</p>{extraBookletChoices.map(t=><label key={t.id} style={{display:"flex",alignItems:"center",gap:10,padding:"10px 0"}}><input type="checkbox" style={{width:20,height:20,minHeight:20,flexShrink:0,accentColor:"#a78bfa"}} checked={bookletTopics.includes(t.id)} onChange={e=>{setBookletTopics(v=>e.target.checked?Array.from(new Set([...v,t.id])):v.filter(id=>id!==t.id));setNotice("");setBookletPreviewOpen(false);}}/>{t.name}</label>)}</details>}
