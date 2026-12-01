@@ -13989,10 +13989,12 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Carga e corrente elétrica": {
       "theory": [
         "Carga elétrica é uma propriedade da matéria, medida em coulombs. Em sistemas isolados, a carga total se conserva. A carga elementar tem módulo e≈1,602×10⁻¹⁹ C.",
-        "Corrente elétrica média é a carga líquida que atravessa uma seção por unidade de tempo: I=ΔQ/Δt. O sentido convencional é o do movimento de cargas positivas."
+        "Corrente elétrica média é a carga líquida que atravessa uma seção por unidade de tempo: I=ΔQ/Δt. O sentido convencional é o do movimento de cargas positivas.",
+        "A carga elétrica líquida corresponde à soma algébrica das cargas positivas e negativas. Em objetos comuns, sua variação por eletrização está associada principalmente à transferência de elétrons, e não à criação de prótons. A corrente é a taxa de passagem de carga através de uma seção, podendo variar ao longo do tempo. O sentido convencional acompanha o movimento equivalente de cargas positivas; em condutores metálicos, os elétrons deslocam-se em sentido oposto. Para corrente constante, Q=IΔt. Em gráficos de corrente versus tempo, a área algébrica fornece a carga líquida transferida. Diferencie carga acumulada e carga que atravessa uma seção."
       ],
       "worked": [
-        "Se 12 C atravessam uma seção em 4 s, I=12/4=3 A. Em 10 s, mantendo-se essa corrente, passam 30 C."
+        "Se 12 C atravessam uma seção em 4 s, I=12/4=3 A. Em 10 s, mantendo-se essa corrente, passam 30 C.",
+        "Durante os primeiros 4 s, uma corrente de 1,5 A atravessa um condutor. Nos 6 s seguintes, vale 0,5 A no sentido contrário. Adotando o primeiro sentido como positivo, Q₁=1,5×4=6 C e Q₂=−0,5×6=−3 C. A carga líquida é 3 C e a corrente média algébrica é 0,3 A. A soma dos módulos das cargas transferidas vale 9 C, diferente da transferência líquida. Se 6 C corresponderem à passagem de elétrons em um trecho metálico, o número equivalente é 6/(1,602×10⁻¹⁹)≈3,75×10¹⁹ elétrons. Esboce o gráfico com dois patamares e identifique as áreas positiva e negativa."
       ],
       "warnings": [
         "Não confunda carga elétrica, medida em C, com corrente, medida em A."
@@ -14004,10 +14006,12 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Tensão elétrica": {
       "theory": [
         "A diferença de potencial elétrico representa a variação de energia potencial elétrica por unidade de carga: ΔV=ΔEp/q. Um volt equivale a um joule por coulomb.",
-        "Em circuitos, uma fonte estabelece diferença de potencial entre terminais; a corrente depende também das propriedades do caminho condutor."
+        "Em circuitos, uma fonte estabelece diferença de potencial entre terminais; a corrente depende também das propriedades do caminho condutor.",
+        "Tensão entre dois pontos é diferença de potencial elétrico e mede energia por unidade de carga. O sinal depende da ordem dos pontos escolhidos. Para uma carga q em campo eletrostático, ΔU=qΔV e o trabalho do campo é −ΔU. Em circuitos, a tensão de uma fonte indica energia transferível por unidade de carga em condições definidas, mas não determina sozinha a corrente, que depende do circuito. Uma fonte real pode apresentar tensão terminal diferente da força eletromotriz devido à resistência interna. Um voltímetro ideal possui resistência de entrada muito elevada e é conectado entre os pontos cuja diferença de potencial se pretende medir."
       ],
       "worked": [
-        "Uma carga positiva de 2 C atravessa uma queda de potencial de 6 V. Sua energia potencial diminui 12 J, que podem ser transferidos a outras formas."
+        "Uma carga positiva de 2 C atravessa uma queda de potencial de 6 V. Sua energia potencial diminui 12 J, que podem ser transferidos a outras formas.",
+        "Considere uma fonte ideal de 9 V ligada a um resistor de 18 Ω. A corrente vale 9/18=0,5 A. Durante 20 s, atravessam o resistor 10 C de carga e são transferidos 9×10=90 J de energia. Para uma fonte de mesma tensão conectada a resistor de 36 Ω, a corrente cai para 0,25 A e a energia no mesmo intervalo passa a 45 J. A energia por coulomb permanece 9 J nas duas situações, mas a quantidade de carga transferida difere. Se o circuito for aberto, a fonte ideal ainda apresenta 9 V entre os terminais, embora não haja corrente estacionária. Explique por que tensão não significa corrente circulando obrigatoriamente."
       ],
       "warnings": [
         "Tensão não é quantidade de corrente armazenada."
@@ -14019,10 +14023,12 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Resistência e lei de Ohm": {
       "theory": [
         "A resistência de um componente em determinado ponto de operação é R=U/I. Para resistor ôhmico sob condições físicas constantes, a relação U=RI é linear.",
-        "Em um fio homogêneo de seção uniforme, R=ρL/A; a resistividade ρ depende do material e da temperatura."
+        "Em um fio homogêneo de seção uniforme, R=ρL/A; a resistividade ρ depende do material e da temperatura.",
+        "A resistência elétrica relaciona diferença de potencial e corrente em determinada condição. Um resistor ôhmico mantém R aproximadamente constante quando temperatura e outras propriedades não se alteram, produzindo gráfico U versus I linear. Componentes não ôhmicos podem apresentar resistência dependente do ponto de operação; a razão U/I não precisa coincidir com a inclinação local da curva. Em um condutor homogêneo, R=ρL/A, considerando resistividade e geometria. A potência dissipada em resistor ôhmico é UI, também expressa por I²R ou U²/R. Não confunda proporcionalidade sob tensão fixa com aquela observada sob corrente fixa."
       ],
       "worked": [
-        "Um resistor ôhmico de 15 Ω ligado a 9 V conduz I=9/15=0,6 A e dissipa P=9×0,6=5,4 W."
+        "Um resistor ôhmico de 15 Ω ligado a 9 V conduz I=9/15=0,6 A e dissipa P=9×0,6=5,4 W.",
+        "Um resistor ôhmico de 20 Ω é submetido sucessivamente a 4 V, 8 V e 12 V. As correntes são 0,2 A, 0,4 A e 0,6 A, respectivamente. As potências são 0,8 W, 3,2 W e 7,2 W. Ao triplicar a tensão inicial, a corrente triplica, mas a potência aumenta nove vezes. Em outro componente, a medição fornece 4 V para 0,2 A e 8 V para 0,3 A; as razões são 20 Ω e aproximadamente 26,7 Ω. Portanto, ele não segue uma única resistência constante nesses dois pontos. Compare os gráficos e explique por que não se deve extrapolar a reta de um resistor ôhmico para todo dispositivo. Os valores são hipotéticos e não constituem especificação de uso de componentes reais."
       ],
       "warnings": [
         "Nem todo componente apresenta resistência constante para diferentes tensões."
@@ -14034,10 +14040,12 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Potência elétrica": {
       "theory": [
         "A potência elétrica instantânea transferida a um componente é P=UI, adotando a convenção passiva de sinais. Em corrente contínua constante, E=PΔt.",
-        "Para resistores ôhmicos, P=I²R=U²/R. A expressão adequada depende das grandezas fornecidas e da condição de operação."
+        "Para resistores ôhmicos, P=I²R=U²/R. A expressão adequada depende das grandezas fornecidas e da condição de operação.",
+        "A potência elétrica instantânea absorvida por um componente, na convenção passiva, é P=UI. Para tensão e corrente constantes, a energia absorvida no intervalo vale PΔt. Um resistor ideal dissipa energia interna com potência I²R; em um motor, parte da potência pode ser convertida em trabalho mecânico. Em componentes que devolvem energia ao circuito, a potência com convenção passiva pode ser negativa. A potência de uma fonte não deve ser confundida com sua capacidade de armazenamento de energia. Para corrente alternada com cargas não puramente resistivas, o produto de valores eficazes não corresponde necessariamente à potência ativa."
       ],
       "worked": [
-        "Um resistor de 24 Ω sob 12 V conduz 0,5 A e dissipa P=12×0,5=6 W. Em 60 s, converte 360 J em energia térmica."
+        "Um resistor de 24 Ω sob 12 V conduz 0,5 A e dissipa P=12×0,5=6 W. Em 60 s, converte 360 J em energia térmica.",
+        "Um motor de corrente contínua idealizado recebe 24 V e 2,5 A durante 40 s. A potência de entrada é 60 W e a energia fornecida, 2400 J. Se o rendimento for 70%, a potência mecânica útil é 42 W e a energia útil, 1680 J. As demais transferências totalizam 720 J. Compare com um resistor de 12 Ω submetido a 24 V: I=2 A e P=48 W, correspondendo a 1920 J em 40 s. Embora a tensão seja a mesma, as potências diferem devido à corrente e à natureza das cargas. Escreva o balanço energético de cada componente e identifique qual potência corresponde à energia útil definida para o motor."
       ],
       "warnings": [
         "Não confunda watt, unidade de potência, com watt-hora, unidade de energia."
@@ -14049,10 +14057,12 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Carga elétrica": {
       "theory": [
         "Prótons possuem carga positiva e elétrons, negativa, com módulos iguais à carga elementar. Um corpo neutro tem carga líquida zero, embora contenha partículas carregadas.",
-        "Em processos usuais de eletrização, o desequilíbrio entre prótons e elétrons determina a carga líquida. A carga é quantizada em múltiplos de e para corpos comuns."
+        "Em processos usuais de eletrização, o desequilíbrio entre prótons e elétrons determina a carga líquida. A carga é quantizada em múltiplos de e para corpos comuns.",
+        "A carga líquida de um corpo é quantizada em múltiplos inteiros da carga elementar, considerando objetos formados por partículas comuns em situações escolares. Um corpo neutro possui quantidades de carga positiva e negativa que se compensam; neutralidade não significa ausência de partículas carregadas. O excesso de elétrons produz carga negativa, e a falta de elétrons produz carga positiva. Em um sistema isolado, a soma algébrica das cargas permanece constante durante redistribuições. A unidade coulomb representa uma quantidade muito grande de cargas elementares. Para converter microcoulomb em coulomb, multiplique por 10⁻⁶."
       ],
       "worked": [
-        "Um corpo recebe 5×10¹² elétrons: Q=−5×10¹²×1,602×10⁻¹⁹≈−8,01×10⁻⁷ C."
+        "Um corpo recebe 5×10¹² elétrons: Q=−5×10¹²×1,602×10⁻¹⁹≈−8,01×10⁻⁷ C.",
+        "Um corpo inicialmente neutro perde 2×10¹³ elétrons. Sua carga líquida é +2×10¹³×1,602×10⁻¹⁹≈+3,204×10⁻⁶ C, ou +3,204 μC. Se outro corpo isolado recebe exatamente esses elétrons, adquire carga de −3,204 μC. O total do conjunto permanece zero. Em um segundo exemplo, duas esferas condutoras idênticas, afastadas de outras influências relevantes, possuem +8 μC e −2 μC. Ao entrarem em contato e depois serem separadas nas condições simétricas idealizadas, a carga total de +6 μC distribui-se em +3 μC para cada uma. A primeira perdeu carga positiva líquida, equivalente a receber elétrons; a segunda perdeu elétrons. Explique por que não se somam os módulos 8 e 2 para calcular a carga total."
       ],
       "warnings": [
         "Receber elétrons torna a carga líquida mais negativa, não mais positiva."
@@ -14064,10 +14074,12 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Eletrização por atrito": {
       "theory": [
         "O contato e a separação entre materiais distintos podem transferir cargas, dependendo das propriedades das superfícies. O atrito favorece contatos repetidos.",
-        "Em um par inicialmente neutro e isolado, a carga líquida total permanece zero: os corpos adquirem cargas de sinais opostos quando ocorre transferência líquida entre eles."
+        "Em um par inicialmente neutro e isolado, a carga líquida total permanece zero: os corpos adquirem cargas de sinais opostos quando ocorre transferência líquida entre eles.",
+        "A eletrização por atrito resulta de contatos e separações entre superfícies que podem favorecer a transferência de carga. Materiais e condições ambientais influenciam a direção e a quantidade dessa transferência; não é correto atribuir uma ordem universal rígida a todos os materiais em quaisquer condições. Em um par inicialmente neutro e eletricamente isolado, a transferência de elétrons produz cargas líquidas opostas. Se houver fuga para o ambiente, é preciso ampliar a fronteira do sistema para aplicar a conservação. A carga pode permanecer localizada em isolantes e redistribuir-se em condutores. A atração entre objetos não demonstra sozinha que ambos estejam carregados com sinais opostos, pois polarização também pode causar atração."
       ],
       "worked": [
-        "Se um corpo isolado adquire −3 μC por transferência de elétrons a partir de outro inicialmente neutro, o segundo adquire +3 μC."
+        "Se um corpo isolado adquire −3 μC por transferência de elétrons a partir de outro inicialmente neutro, o segundo adquire +3 μC.",
+        "Considere duas amostras isoladas A e B, inicialmente neutras. Durante contatos sucessivos, A recebe 4×10¹² elétrons provenientes de B. A carga de A torna-se −6,408×10⁻⁷ C e a de B, +6,408×10⁻⁷ C. Após a separação, suponha que A transfira metade do excesso de elétrons para um terceiro corpo C inicialmente neutro. A fica com −3,204×10⁻⁷ C e C adquire a mesma carga negativa. B permanece positivo. Somando as três cargas, o resultado é zero. Em ar úmido, a redistribuição para o ambiente pode modificar as cargas individuais. Indique os sentidos de transferência de elétrons e explique por que conservação de carga não significa conservação da carga de cada objeto separadamente."
       ],
       "warnings": [
         "O atrito não cria carga elétrica líquida em um sistema isolado."
@@ -14079,10 +14091,12 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Condutores e isolantes": {
       "theory": [
         "Condutores possuem portadores de carga capazes de se mover com relativa facilidade; isolantes apresentam baixa condutividade nas condições consideradas.",
-        "Em equilíbrio eletrostático, o campo no interior do material de um condutor ideal é nulo. Isolantes podem sofrer polarização mesmo sem transporte macroscópico de carga."
+        "Em equilíbrio eletrostático, o campo no interior do material de um condutor ideal é nulo. Isolantes podem sofrer polarização mesmo sem transporte macroscópico de carga.",
+        "Em condutores, portadores móveis respondem a campos elétricos e podem redistribuir carga. Em equilíbrio eletrostático, o campo no interior do material condutor ideal é nulo, e o excesso de carga encontra-se nas superfícies, considerando a configuração completa. Isolantes possuem portadores com mobilidade muito menor, mas podem apresentar polarização devido a deslocamentos microscópicos de cargas ligadas. A condutividade depende de temperatura, composição e condições físicas. Semicondutores apresentam comportamento intermediário e controlável em muitos dispositivos. A distinção entre condutor e isolante é uma aproximação física, não a afirmação de que um isolante jamais permita passagem de corrente."
       ],
       "worked": [
-        "Um objeto metálico neutro próximo de uma carga externa pode redistribuir elétrons e adquirir regiões com sinais opostos, sem alterar sua carga total."
+        "Um objeto metálico neutro próximo de uma carga externa pode redistribuir elétrons e adquirir regiões com sinais opostos, sem alterar sua carga total.",
+        "Imagine um condutor neutro aproximado de uma carga positiva externa, sem contato. Os elétrons móveis redistribuem-se em direção à região mais próxima, deixando excesso relativo positivo na região distante. O corpo permanece com carga líquida zero. Em um isolante neutro, pode ocorrer polarização local de moléculas sem migração macroscópica comparável à de um metal. Para comparar resistências de duas amostras hipotéticas de mesma geometria, suponha R₁=10 Ω e R₂=10⁸ Ω. Sob diferença de potencial ideal de 1 V, as correntes previstas seriam 0,1 A e 10⁻⁸ A, respectivamente, se ambas fossem ôhmicas. A segunda condução é muito menor, não matematicamente nula. Identifique quais fenômenos envolvem redistribuição de cargas e quais envolvem corrente sustentada."
       ],
       "warnings": [
         "Um isolante não é necessariamente incapaz de acumular carga."
@@ -14094,10 +14108,12 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Corrente elétrica": {
       "theory": [
         "A corrente corresponde ao fluxo líquido de carga através de uma seção: I=dQ/dt. Em metais, os portadores móveis predominantes são elétrons.",
-        "Corrente contínua mantém o sentido do fluxo convencional; corrente alternada pode inverter periodicamente esse sentido. A corrente não é consumida ao atravessar um resistor em regime estacionário."
+        "Corrente contínua mantém o sentido do fluxo convencional; corrente alternada pode inverter periodicamente esse sentido. A corrente não é consumida ao atravessar um resistor em regime estacionário.",
+        "A intensidade de corrente é a taxa de fluxo líquido de carga por uma seção transversal. Para corrente constante, I=ΔQ/Δt; para corrente variável, a carga acumulada é a integral da corrente ao longo do tempo. Um ampère equivale a um coulomb por segundo. A corrente convencional tem orientação definida pelo fluxo equivalente de cargas positivas, enquanto elétrons metálicos apresentam deriva oposta. A velocidade de deriva dos portadores não deve ser confundida com a velocidade de propagação de perturbações eletromagnéticas no circuito. Em um nó sem acúmulo significativo de carga, a soma das correntes que entram iguala a soma das que saem."
       ],
       "worked": [
-        "Uma corrente constante de 2 A atravessa um condutor durante 30 s: Q=2×30=60 C."
+        "Uma corrente constante de 2 A atravessa um condutor durante 30 s: Q=2×30=60 C.",
+        "Em um circuito ideal, uma corrente de 2,4 A chega a um nó e se divide em dois ramos. O primeiro conduz 0,9 A, logo o segundo conduz 1,5 A. Durante 20 s, chegam 48 C, dos quais 18 C passam pelo primeiro ramo e 30 C pelo segundo. O balanço confirma a conservação de carga. Em outra etapa, a corrente de entrada aumenta linearmente de zero a 2 A em 6 s. A carga transferida é a área triangular do gráfico, 6×2/2=6 C, e a corrente média é 1 A. Não multiplique a corrente final por todo o intervalo quando ela não é constante. Esboce os dois casos e indique a direção de cada corrente convencional."
       ],
       "warnings": [
         "O sentido convencional em metais é oposto ao deslocamento médio dos elétrons."
@@ -14109,10 +14125,12 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Resistência elétrica": {
       "theory": [
         "A resistência caracteriza a oposição ao fluxo de corrente em um ponto de operação. Para condutor homogêneo de seção constante, R=ρL/A.",
-        "Maior comprimento aumenta R; maior seção transversal reduz R, mantendo material e temperatura. A temperatura pode alterar a resistividade."
+        "Maior comprimento aumenta R; maior seção transversal reduz R, mantendo material e temperatura. A temperatura pode alterar a resistividade.",
+        "A resistência de um fio homogêneo de seção uniforme é R=ρL/A. Resistividade ρ é propriedade do material em condições definidas, com unidade Ω·m; resistência depende também da geometria. Dobrar o comprimento mantendo a seção dobra a resistência. Dobrar o diâmetro de fio circular quadruplica a área e reduz a resistência a um quarto, se as demais condições forem mantidas. Em metais, a resistividade geralmente aumenta com a temperatura em intervalos usuais; outros materiais podem apresentar tendências diferentes. A expressão geométrica é válida para condições aproximadamente uniformes e não substitui a análise de contatos e conexões."
       ],
       "worked": [
-        "Um fio de 10 Ω é substituído por outro do mesmo material e seção com o dobro do comprimento. A nova resistência é 20 Ω, nas mesmas condições."
+        "Um fio de 10 Ω é substituído por outro do mesmo material e seção com o dobro do comprimento. A nova resistência é 20 Ω, nas mesmas condições.",
+        "Um fio hipotético de resistividade 2×10⁻⁸ Ω·m possui comprimento de 10 m e área de seção de 1 mm², equivalente a 10⁻⁶ m². Sua resistência é 2×10⁻⁸×10/10⁻⁶=0,2 Ω. Outro fio do mesmo material tem comprimento de 20 m e área de 0,5 mm². Sua resistência é 0,8 Ω, quatro vezes maior. Com corrente ideal constante de 2 A, as potências dissipadas seriam 0,8 W e 3,2 W. Sob tensão fixa, a comparação seria diferente, pois a corrente mudaria. Identifique as unidades e explique por que reduzir a seção pode elevar perdas resistivas quando a corrente é mantida. O exemplo é didático e não determina a capacidade de corrente segura de cabos reais."
       ],
       "warnings": [
         "Não trate resistividade e resistência como sinônimos: suas unidades são Ω·m e Ω, respectivamente."
@@ -14124,10 +14142,12 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Lei de Ohm": {
       "theory": [
         "Em resistor ôhmico mantido a condições físicas constantes, U e I são proporcionais: U=RI. O gráfico U por I é uma reta cuja inclinação vale R.",
-        "Uma análise de circuito deve respeitar os limites de potência e condições de funcionamento do componente; dispositivos não ôhmicos podem apresentar curva não linear."
+        "Uma análise de circuito deve respeitar os limites de potência e condições de funcionamento do componente; dispositivos não ôhmicos podem apresentar curva não linear.",
+        "A primeira lei de Ohm, na formulação escolar, descreve proporcionalidade entre tensão e corrente em um resistor ôhmico submetido a condições físicas constantes. O gráfico U em função de I possui inclinação R; no gráfico I em função de U, a inclinação é 1/R. Uma medida isolada permite calcular a razão U/I, mas não comprova comportamento linear em todo intervalo. A resistência pode variar quando a temperatura muda, mesmo que a geometria permaneça fixa. A lei é aplicada a componentes individuais ou a uma resistência equivalente quando o circuito permite essa representação. Utilize tensão correspondente aos terminais do elemento analisado."
       ],
       "worked": [
-        "Com U=18 V e R=30 Ω, I=18/30=0,6 A. A potência dissipada é UI=10,8 W."
+        "Com U=18 V e R=30 Ω, I=18/30=0,6 A. A potência dissipada é UI=10,8 W.",
+        "Uma tabela hipotética contém os pares (I,U): (0,1 A, 2 V), (0,2 A, 4 V) e (0,3 A, 6 V). As três razões U/I são 20 Ω e a inclinação do gráfico U×I é 20 V/A. Mantidas as condições, para 10 V espera-se corrente de 0,5 A. A potência nesse ponto seria 5 W. Em outra tabela, para correntes de 0,1 A e 0,2 A, as tensões são 2 V e 5 V, dando resistências aparentes de 20 Ω e 25 Ω. Não cabe adotar uma única constante de 20 Ω para extrapolar essa segunda relação. Compare as inclinações e explique por que a verificação da proporcionalidade exige mais de uma medição."
       ],
       "warnings": [
         "Um diodo não deve ser tratado como resistor de resistência constante em toda a curva."
@@ -14139,10 +14159,12 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Associação em série": {
       "theory": [
         "Resistores em série são percorridos pela mesma corrente, desde que não existam ramificações entre eles. A resistência equivalente é Req=R₁+R₂+…",
-        "A tensão total é a soma das quedas individuais. Em resistores ôhmicos, as quedas são proporcionais às respectivas resistências."
+        "A tensão total é a soma das quedas individuais. Em resistores ôhmicos, as quedas são proporcionais às respectivas resistências.",
+        "Em uma associação em série, os elementos compartilham a mesma corrente porque não há ramificação intermediária. A tensão total corresponde à soma algébrica das quedas de potencial, e para resistores ôhmicos positivos a resistência equivalente é a soma das resistências. A divisão de tensão ocorre proporcionalmente às resistências quando a corrente é comum. A potência em cada resistor vale I²R, portanto o resistor de maior resistência dissipa mais potência nesse circuito ideal. Abrir um dos elementos interrompe a corrente estacionária de todo o ramo. A aparência física dos componentes não basta para identificar série: examine as conexões e os nós."
       ],
       "worked": [
-        "Resistores de 4 Ω e 8 Ω em série sob 12 V têm Req=12 Ω e I=1 A. As quedas são 4 V e 8 V."
+        "Resistores de 4 Ω e 8 Ω em série sob 12 V têm Req=12 Ω e I=1 A. As quedas são 4 V e 8 V.",
+        "Três resistores de 2 Ω, 4 Ω e 6 Ω são ligados em série a uma fonte ideal de 24 V. Req=12 Ω e I=24/12=2 A. As quedas de tensão são 4 V, 8 V e 12 V, cuja soma é 24 V. As potências são 8 W, 16 W e 24 W, totalizando 48 W, igual a UI da fonte. Durante 10 s, os três dissipam conjuntamente 480 J. Se o resistor de 6 Ω for removido e o circuito permanecer aberto, a corrente torna-se zero. Se ele for substituído por conexão ideal no exercício, a resistência total passará a 6 Ω e a corrente a 4 A, mas isso não representa recomendação de modificação de equipamento real. Compare as divisões de tensão e potência."
       ],
       "warnings": [
         "Não divida igualmente a tensão entre resistores de valores diferentes."
@@ -14154,10 +14176,12 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Associação em paralelo": {
       "theory": [
         "Componentes em paralelo compartilham os mesmos dois nós e, portanto, a mesma diferença de potencial. Para resistores positivos, 1/Req=Σ(1/Ri).",
-        "A corrente total é a soma das correntes dos ramos, segundo a conservação de carga. Para dois resistores, Req=R₁R₂/(R₁+R₂)."
+        "A corrente total é a soma das correntes dos ramos, segundo a conservação de carga. Para dois resistores, Req=R₁R₂/(R₁+R₂).",
+        "Elementos em paralelo estão ligados entre os mesmos dois nós e compartilham a mesma diferença de potencial. As correntes dos ramos são determinadas por suas resistências e somam-se na entrada. Para resistores positivos, o inverso da resistência equivalente é a soma dos inversos individuais; o equivalente fica abaixo do menor resistor quando há mais de um ramo finito. Sob tensão ideal constante, adicionar um ramo resistivo reduz a resistência equivalente e aumenta a corrente fornecida. A potência de cada ramo é U²/R, portanto o resistor menor dissipa mais potência quando as tensões são iguais. Não confunda essa situação com a associação em série."
       ],
       "worked": [
-        "Resistores de 6 Ω e 3 Ω em paralelo sob 12 V conduzem 2 A e 4 A. A corrente total é 6 A e Req=2 Ω."
+        "Resistores de 6 Ω e 3 Ω em paralelo sob 12 V conduzem 2 A e 4 A. A corrente total é 6 A e Req=2 Ω.",
+        "Resistores de 12 Ω, 6 Ω e 4 Ω estão ligados em paralelo a uma fonte ideal de 12 V. As correntes são 1 A, 2 A e 3 A, somando 6 A. A resistência equivalente é 12/6=2 Ω, também obtida por 1/Req=1/12+1/6+1/4=1/2. As potências são 12 W, 24 W e 36 W, totalizando 72 W. Se o ramo de 4 Ω for aberto, os demais continuam sob 12 V no modelo ideal, conduzindo 3 A no total; Req passa a 4 Ω. A potência total cai para 36 W. Explique por que retirar um ramo aumenta a resistência equivalente e por que as correntes dos ramos restantes não mudam se a tensão for mantida."
       ],
       "warnings": [
         "Não some diretamente resistências de ramos em paralelo."
@@ -14169,10 +14193,12 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Energia elétrica consumida": {
       "theory": [
         "Energia elétrica transferida por aparelho de potência constante é E=PΔt. Em instalações, usa-se frequentemente kWh; 1 kWh=3,6×10⁶ J.",
-        "Para estimar custo variável de consumo, multiplique a energia em kWh pela tarifa efetiva considerada, distinguindo encargos e cobranças fixas quando pertinentes."
+        "Para estimar custo variável de consumo, multiplique a energia em kWh pela tarifa efetiva considerada, distinguindo encargos e cobranças fixas quando pertinentes.",
+        "A energia elétrica transferida é a integral da potência ao longo do tempo. Para potência constante, E=PΔt. A unidade comercial quilowatt-hora é energia, não potência: 1 kWh corresponde a 1000 W durante 3600 s, ou 3,6 MJ. Aparelhos com funcionamento intermitente exigem considerar tempo efetivo ou potência média. Multiplicar potência nominal por todo o tempo de conexão pode superestimar o consumo se houver ciclos de operação. Um custo ilustrativo pode ser calculado por energia vezes preço unitário, mas contas reais podem incluir tarifas diferenciadas, tributos e cobranças fixas. Separe valores hipotéticos de tarifas efetivas."
       ],
       "worked": [
-        "Um aparelho de 1500 W opera 20 min por dia durante 30 dias. E=1,5×(20/60)×30=15 kWh. A R$ 0,90/kWh, o custo variável ilustrativo é R$ 13,50."
+        "Um aparelho de 1500 W opera 20 min por dia durante 30 dias. E=1,5×(20/60)×30=15 kWh. A R$ 0,90/kWh, o custo variável ilustrativo é R$ 13,50.",
+        "Uma residência hipotética utiliza uma carga de 800 W durante 45 minutos diários e outra de 60 W durante 5 h diárias, ao longo de 30 dias. A primeira consome 0,8×0,75×30=18 kWh; a segunda, 0,06×5×30=9 kWh. O total é 27 kWh, ou 97,2 MJ. Usando preço puramente ilustrativo de R$ 1,00 por kWh, a parcela proporcional seria R$ 27,00. Se a carga de 800 W funcionar efetivamente apenas metade dos 45 minutos, sua energia mensal cai para 9 kWh e o total para 18 kWh. Compare potência e energia e explique por que um aparelho de menor potência pode apresentar consumo relevante quando permanece ligado por mais tempo."
       ],
       "warnings": [
         "Não multiplique potência em watts por horas e interprete diretamente o resultado como kWh."
@@ -14184,10 +14210,12 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Circuito aberto e fechado": {
       "theory": [
         "Um circuito fechado fornece caminho contínuo para a corrente em um modelo elétrico simples; um circuito aberto interrompe esse caminho.",
-        "Uma abertura pode apresentar diferença de potencial mesmo quando a corrente estacionária pelo ramo é nula. A presença de tensão não deve ser confundida com ausência de risco."
+        "Uma abertura pode apresentar diferença de potencial mesmo quando a corrente estacionária pelo ramo é nula. A presença de tensão não deve ser confundida com ausência de risco.",
+        "Em um circuito resistivo simples alimentado por fonte contínua, a corrente estacionária exige um caminho condutor fechado. Uma interrupção ideal em série impede esse fluxo, embora possa existir tensão entre os terminais da abertura. Circuitos reais podem apresentar correntes de fuga e efeitos transitórios capacitivos, que o modelo elementar despreza. A abertura de um ramo paralelo não necessariamente interrompe os demais, pois estes podem possuir caminhos completos independentes. É importante distinguir o estado de um interruptor da presença de tensão elétrica em pontos do circuito. Um circuito aberto não deve ser interpretado como condição segura para contato ou intervenção."
       ],
       "worked": [
-        "Em circuito ideal de 12 V com resistor de 6 Ω e interruptor em série, fechado o interruptor resulta em 2 A; aberto, a corrente estacionária é zero."
+        "Em circuito ideal de 12 V com resistor de 6 Ω e interruptor em série, fechado o interruptor resulta em 2 A; aberto, a corrente estacionária é zero.",
+        "Considere uma fonte ideal de 12 V e dois ramos paralelos de 6 Ω e 12 Ω, cada um com interruptor ideal em série. Com ambos fechados, as correntes são 2 A e 1 A, totalizando 3 A. Abrindo o primeiro ramo, sua corrente torna-se zero, enquanto o segundo permanece com 1 A. A resistência equivalente vista pela fonte passa de 4 Ω para 12 Ω. Abrindo ambos, a corrente estacionária total é zero e a fonte ideal ainda mantém 12 V entre seus terminais. Compare os três estados e desenhe a conectividade do circuito no papel. Essa análise pressupõe elementos ideais e não autoriza manipular circuitos energizados. Identifique a diferença entre interrupção da corrente e ausência de potencial."
       ],
       "warnings": [
         "Corrente nula em um ramo aberto não prova que seus terminais estão desenergizados."
@@ -14199,10 +14227,12 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Curto-circuito": {
       "theory": [
         "Curto-circuito é uma conexão de impedância muito baixa entre pontos com diferença de potencial, frequentemente desviando o caminho normal da carga.",
-        "A corrente de falta depende da impedância da fonte e do circuito. Correntes elevadas podem produzir aquecimento, arcos e danos; dispositivos de proteção são dimensionados para interromper falhas."
+        "A corrente de falta depende da impedância da fonte e do circuito. Correntes elevadas podem produzir aquecimento, arcos e danos; dispositivos de proteção são dimensionados para interromper falhas.",
+        "Curto-circuito descreve uma ligação de impedância muito pequena entre pontos de potenciais diferentes, criando caminho que pode desviar corrente da carga prevista. Uma fonte ideal de tensão com resistência interna nula produziria uma singularidade matemática ao ser ligada diretamente a resistência nula; fontes reais apresentam limitações de corrente e impedâncias. Correntes elevadas podem gerar aquecimento, arcos e danos, de modo que ensaios reais requerem equipamentos e procedimentos próprios. A proteção contra sobrecorrente precisa considerar características da fonte, condutores e dispositivos. O conceito pode ser estudado por esquemas e modelos matemáticos sem realizar um curto físico."
       ],
       "worked": [
-        "Em um modelo hipotético de fonte de 12 V com resistência interna de 0,5 Ω, um curto ideal externo produziria corrente de 12/0,5=24 A. A fonte real pode limitar a corrente."
+        "Em um modelo hipotético de fonte de 12 V com resistência interna de 0,5 Ω, um curto ideal externo produziria corrente de 12/0,5=24 A. A fonte real pode limitar a corrente.",
+        "Em um modelo exclusivamente teórico, uma fonte de força eletromotriz 9 V possui resistência interna de 3 Ω e alimenta carga de 6 Ω. A corrente normal é 9/(3+6)=1 A e a tensão terminal vale 6 V. Se a resistência externa for reduzida, no modelo matemático, a 0,3 Ω, a corrente seria 9/3,3≈2,73 A e a tensão terminal aproximadamente 0,82 V. O limite algébrico para resistência externa tendendo a zero é 3 A, determinado pela resistência interna assumida. Esses números não descrevem a resposta de uma fonte real específica, que pode limitar corrente, desligar ou sofrer danos. Compare as tensões e explique por que não se pode inferir corrente de curto somente pela tensão nominal. Não reproduza o cenário em bancada."
       ],
       "warnings": [
         "Não provoque curtos para testar circuitos ou proteções. O cálculo é apenas um modelo didático."
@@ -14214,10 +14244,12 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Fusíveis e disjuntores": {
       "theory": [
         "Fusíveis interrompem o circuito por fusão de elemento calibrado quando submetidos a condições de sobrecorrente previstas. Disjuntores possuem mecanismos de disparo, frequentemente térmicos e magnéticos.",
-        "A proteção deve ser compatível com condutores, corrente de projeto, capacidade de interrupção e características da instalação. Dispositivos diferenciais têm funções adicionais distintas da proteção usual contra sobrecorrente."
+        "A proteção deve ser compatível com condutores, corrente de projeto, capacidade de interrupção e características da instalação. Dispositivos diferenciais têm funções adicionais distintas da proteção usual contra sobrecorrente.",
+        "Dispositivos de proteção contra sobrecorrente interrompem circuitos sob condições definidas de intensidade e duração. Fusíveis utilizam elemento que se funde e precisa ser substituído por componente adequado; disjuntores podem possuir mecanismos térmicos, magnéticos ou eletrônicos e permitem rearme conforme condições previstas. A corrente nominal não corresponde necessariamente a um limiar de disparo instantâneo exato: curvas tempo-corrente descrevem o comportamento. A capacidade de interrupção também é relevante e não se confunde com corrente nominal. Proteção contra sobrecorrente não substitui todas as outras medidas contra choque elétrico. A seleção real deve seguir projeto, documentação e requisitos aplicáveis, não regras simplificadas de um exercício."
       ],
       "worked": [
-        "Em um exemplo conceitual, uma sobrecarga sustentada pode provocar disparo térmico de um disjuntor adequado, enquanto uma corrente de curto elevada pode acionar seu mecanismo magnético."
+        "Em um exemplo conceitual, uma sobrecarga sustentada pode provocar disparo térmico de um disjuntor adequado, enquanto uma corrente de curto elevada pode acionar seu mecanismo magnético.",
+        "Em um exemplo puramente conceitual, uma proteção tem corrente nominal de 10 A e atende um circuito com corrente de operação de 6 A. Uma sobrecarga sustentada de 15 A corresponde a 1,5 vez a corrente nominal, enquanto uma corrente hipotética de 80 A corresponde a oito vezes esse valor. Esses múltiplos não fornecem, isoladamente, os tempos de atuação. É necessário consultar a curva específica e as condições consideradas pelo fabricante. Se uma carga consumir 6 A durante dez minutos, a carga elétrica transferida será 6×600=3600 C, mas isso não indica que o dispositivo de proteção deva atuar, pois o funcionamento depende da corrente e de seu comportamento térmico e temporal. Explique a diferença entre corrente nominal, duração e capacidade de interrupção, sem utilizar o exemplo para especificar uma instalação real."
       ],
       "warnings": [
         "Nunca substitua uma proteção por ligação direta nem aumente sua corrente nominal sem dimensionamento profissional."
@@ -14229,10 +14261,12 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Campo magnético": {
       "theory": [
         "O campo magnético B é uma grandeza vetorial medida em teslas. Correntes elétricas e materiais magnetizados podem produzir campos magnéticos.",
-        "Uma carga em movimento sofre força magnética F=q(v×B), com módulo |q|vB senθ. A força magnética sobre carga pontual é perpendicular à velocidade."
+        "Uma carga em movimento sofre força magnética F=q(v×B), com módulo |q|vB senθ. A força magnética sobre carga pontual é perpendicular à velocidade.",
+        "O campo magnético B é vetorial e medido em teslas. Uma carga em movimento sofre força magnética de módulo |q|vB senθ, perpendicular à velocidade e ao campo. A força magnética isolada sobre uma carga puntiforme não realiza trabalho, porque é perpendicular ao movimento instantâneo. Para carga positiva, o sentido segue o produto vetorial v×B; para carga negativa, inverte-se. Uma partícula com velocidade perpendicular ao campo uniforme pode descrever trajetória circular, se outras forças forem desprezíveis. Quando a velocidade é paralela ao campo, a força magnética é nula. A força sobre uma corrente em condutor também depende da orientação."
       ],
       "worked": [
-        "Uma carga de módulo 2 μC move-se a 1000 m/s perpendicularmente a B=0,5 T. O módulo da força é 2×10⁻⁶×1000×0,5=10⁻³ N."
+        "Uma carga de módulo 2 μC move-se a 1000 m/s perpendicularmente a B=0,5 T. O módulo da força é 2×10⁻⁶×1000×0,5=10⁻³ N.",
+        "Uma partícula de carga positiva 4 μC move-se a 2000 m/s em região de campo magnético uniforme de 0,3 T, formando ângulo de 30° com o campo. A força vale 4×10⁻⁶×2000×0,3×0,5=0,0012 N. Se a velocidade se tornar perpendicular ao campo com o mesmo módulo, a força aumenta para 0,0024 N. Paralela ao campo, torna-se nula. Em um fio retilíneo ideal de comprimento 0,2 m, conduzindo 3 A perpendicularmente ao mesmo campo, o módulo da força é BIL=0,3×3×0,2=0,18 N. Compare os modelos de carga isolada e corrente no fio. Explique por que dobrar a rapidez aumenta a força magnética, mas a própria força magnética não aumenta a energia cinética da partícula."
       ],
       "warnings": [
         "Uma carga em repouso não sofre força magnética pelo termo q(v×B)."
@@ -14244,10 +14278,12 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Indução eletromagnética": {
       "theory": [
         "O fluxo magnético através de superfície plana em campo uniforme é Φ=BA cosθ, com θ entre B e a normal da superfície.",
-        "A lei de Faraday–Lenz estabelece ε=−N dΦ/dt para uma bobina de N espiras; o sinal indica oposição à variação do fluxo que produz a indução."
+        "A lei de Faraday–Lenz estabelece ε=−N dΦ/dt para uma bobina de N espiras; o sinal indica oposição à variação do fluxo que produz a indução.",
+        "O fluxo magnético através de uma superfície plana em campo uniforme é Φ=BA cosθ, com θ medido entre o campo e a normal à superfície. A lei de Faraday estabelece que a força eletromotriz induzida é relacionada à taxa de variação do fluxo concatenado: ε=−N dΦ/dt para espiras equivalentes. O sinal expressa a lei de Lenz: a resposta induzida tende a se opor à variação de fluxo que a produz. A variação pode resultar de mudanças no campo, na área ou na orientação. Um campo intenso constante não implica indução se o fluxo permanecer constante. Corrente induzida depende também da impedância do circuito."
       ],
       "worked": [
-        "Uma bobina de 100 espiras sofre variação de fluxo por espira de 0,002 Wb em 0,1 s. O módulo médio da força eletromotriz induzida é 100×0,002/0,1=2 V."
+        "Uma bobina de 100 espiras sofre variação de fluxo por espira de 0,002 Wb em 0,1 s. O módulo médio da força eletromotriz induzida é 100×0,002/0,1=2 V.",
+        "Uma bobina hipotética de 200 espiras, cada uma de área 0,01 m², está com sua normal alinhada a campo uniforme que aumenta de 0,1 T a 0,4 T em 0,2 s. O fluxo por espira varia de 0,001 Wb para 0,004 Wb, isto é, ΔΦ=0,003 Wb. O módulo médio da força eletromotriz é 200×0,003/0,2=3 V. Se a mesma variação ocorrer em 0,1 s, o módulo médio dobra para 6 V. Com circuito resistivo ideal de 10 Ω e variação linear, a corrente correspondente ao primeiro caso seria 0,3 A, desprezando autoindução e outros efeitos. Identifique como o sentido induzido depende da variação do fluxo e explique por que não basta saber o valor final de B."
       ],
       "warnings": [
         "Campo magnético constante e fluxo constante não produzem força eletromotriz de indução nesse modelo."
