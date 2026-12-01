@@ -13687,10 +13687,12 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Propagação da luz": {
       "theory": [
         "A luz é radiação eletromagnética. No vácuo propaga-se com velocidade c≈3×10⁸ m/s; em um meio transparente homogêneo, sua velocidade de fase é v=c/n.",
-        "A óptica geométrica aproxima a propagação por raios quando as dimensões relevantes são muito maiores que o comprimento de onda."
+        "A óptica geométrica aproxima a propagação por raios quando as dimensões relevantes são muito maiores que o comprimento de onda.",
+        "A velocidade de fase da luz no vácuo é aproximadamente 3×10⁸ m/s. Em materiais transparentes comuns, o índice de refração n relaciona essa velocidade à velocidade de fase no meio por v=c/n. O índice pode depender da frequência, de modo que pulsos e diferentes componentes espectrais exigem cuidado adicional em meios dispersivos. Ao atravessar uma interface estacionária, a frequência permanece constante, enquanto o comprimento de onda se ajusta à velocidade. O modelo de raios da óptica geométrica é adequado quando as dimensões relevantes são muito maiores que o comprimento de onda. Ele permite calcular trajetórias, mas não explica sozinho interferência e difração."
       ],
       "worked": [
-        "Em vidro com n=1,5, v=3×10⁸/1,5=2×10⁸ m/s. Para percorrer 0,20 m nesse meio, a luz leva 1 ns."
+        "Em vidro com n=1,5, v=3×10⁸/1,5=2×10⁸ m/s. Para percorrer 0,20 m nesse meio, a luz leva 1 ns.",
+        "Considere uma luz monocromática de frequência 5×10¹⁴ Hz. No vácuo, seu comprimento de onda é 3×10⁸/(5×10¹⁴)=6×10⁻⁷ m, ou 600 nm. Em um meio de índice 1,5, a velocidade de fase é 2×10⁸ m/s e o comprimento de onda passa a 400 nm. A frequência continua 5×10¹⁴ Hz. No modelo não dispersivo, percorrer 0,6 m nesse meio exige 3 ns, enquanto no vácuo o mesmo percurso exige 2 ns. Compare os dois tempos e explique por que a redução do comprimento de onda não significa redução da frequência. A aproximação temporal supõe que o sinal se propague com a velocidade considerada no modelo."
       ],
       "warnings": [
         "A velocidade da luz no material não é necessariamente c."
@@ -13702,10 +13704,12 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Reflexão": {
       "theory": [
         "Na reflexão especular, o raio incidente, a normal e o raio refletido pertencem ao mesmo plano. O ângulo de reflexão é igual ao de incidência.",
-        "Superfícies rugosas produzem reflexão difusa porque as normais locais variam; cada interação local respeita a lei da reflexão."
+        "Superfícies rugosas produzem reflexão difusa porque as normais locais variam; cada interação local respeita a lei da reflexão.",
+        "A reflexão conserva a frequência da luz quando a superfície refletora está estacionária. A lei geométrica estabelece igualdade entre os ângulos de incidência e reflexão medidos a partir da normal local. Em uma superfície lisa em relação ao comprimento de onda, raios incidentes paralelos podem emergir organizados, caracterizando reflexão especular. Em superfícies irregulares, diferentes normais locais espalham os raios em várias direções, produzindo reflexão difusa. Ambas obedecem localmente à lei da reflexão. A fração da energia refletida pode depender de comprimento de onda, material e ângulo; uma superfície refletora real não precisa devolver toda a potência incidente."
       ],
       "worked": [
-        "Um raio forma 35° com a superfície de um espelho. O ângulo com a normal é 55°, e o raio refletido também forma 55° com a normal."
+        "Um raio forma 35° com a superfície de um espelho. O ângulo com a normal é 55°, e o raio refletido também forma 55° com a normal.",
+        "Um raio incide sobre espelho plano formando 20° com sua superfície. O ângulo de incidência em relação à normal é 90°−20°=70°, e o ângulo refletido é também 70°. O ângulo entre as semirretas que ligam o ponto de incidência à fonte e ao lado de saída é 140°. Se a incidência se tornar normal, os raios incidente e refletido ocupam a mesma reta, com sentidos de propagação opostos. Em uma situação distinta, um feixe fornece 5 W a uma superfície que reflete 80% da potência e absorve o restante, sem transmissão. A potência refletida é 4 W e a absorvida 1 W. Distinga a lei angular do balanço de energia; conhecer o ângulo não determina, sozinho, a intensidade refletida."
       ],
       "warnings": [
         "Meça os ângulos a partir da normal, não da superfície."
@@ -13717,10 +13721,12 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Refração": {
       "theory": [
         "Na passagem entre meios transparentes, a frequência da luz permanece constante, mas velocidade e comprimento de onda podem mudar. A lei de Snell é n₁ senθ₁=n₂ senθ₂.",
-        "Quando a luz passa para um meio de maior índice, em incidência oblíqua, aproxima-se da normal. Na incidência normal não há desvio angular."
+        "Quando a luz passa para um meio de maior índice, em incidência oblíqua, aproxima-se da normal. Na incidência normal não há desvio angular.",
+        "A refração ocorre na passagem entre regiões com propriedades ópticas diferentes. A lei de Snell relaciona os índices e os senos dos ângulos medidos em relação à normal. Ao passar para índice maior, o raio transmitido aproxima-se da normal; ao passar para índice menor, afasta-se dela, desde que exista transmissão propagante. Na incidência normal, a direção pode permanecer inalterada mesmo havendo mudança de velocidade. O índice depende do meio e da frequência. A refração em interfaces sucessivas exige calcular cada passagem separadamente. Em uma lâmina de faces paralelas cercada pelo mesmo meio, o raio emergente pode ser paralelo ao incidente e apresentar deslocamento lateral."
       ],
       "worked": [
-        "Do ar (n=1) para vidro (n=1,5), com θ₁=30°, senθ₂=0,5/1,5=1/3; θ₂≈19,5°."
+        "Do ar (n=1) para vidro (n=1,5), com θ₁=30°, senθ₂=0,5/1,5=1/3; θ₂≈19,5°.",
+        "Um raio passa do ar, n₁=1, para água, n₂=1,33, com incidência de 45°. Pela lei de Snell, sen r=sen45°/1,33≈0,532, logo r≈32,1°. O raio aproxima-se da normal. Se atingir uma segunda interface paralela da água para o ar, mantendo esse ângulo dentro da água, sen i final=1,33×0,532≈0,707; o ângulo emergente retorna a 45°. A direção final é paralela à inicial, embora a trajetória possa estar deslocada lateralmente. A frequência permanece a mesma em ambas as interfaces estacionárias. Verifique por que substituir os senos diretamente pelos ângulos só constitui aproximação para ângulos pequenos e não fornece a solução exata desse exemplo."
       ],
       "warnings": [
         "Refração não exige mudança de direção em incidência normal."
@@ -13732,10 +13738,12 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Espelhos e lentes": {
       "theory": [
         "Espelhos formam imagens por reflexão; lentes comuns formam imagens por refração. Em modelos paraxiais de elementos esféricos ou lentes delgadas, aplica-se 1/f=1/p+1/q com convenção de sinais consistente.",
-        "Para um elemento convergente, um objeto real além do foco produz imagem real; entre elemento e foco, produz imagem virtual e direita."
+        "Para um elemento convergente, um objeto real além do foco produz imagem real; entre elemento e foco, produz imagem virtual e direita.",
+        "Espelhos e lentes podem produzir imagens reais ou virtuais a partir da geometria dos raios. Um espelho utiliza reflexão, enquanto uma lente transparente utiliza refração em suas interfaces. No modelo paraxial, adota-se uma convenção de sinais consistente: aqui p positivo para objeto real, q positivo para imagem real e f positivo para elemento convergente. A equação 1/f=1/p+1/q determina a posição da imagem; o aumento linear m=−q/p descreve sua orientação e tamanho relativo. A aproximação é válida para raios próximos ao eixo e elementos idealizados. Aberrações e espessura real podem alterar os resultados."
       ],
       "worked": [
-        "Uma lente convergente de f=10 cm recebe objeto a p=30 cm. Então 1/q=1/10−1/30=1/15, q=15 cm; aumento m=−q/p=−0,5."
+        "Uma lente convergente de f=10 cm recebe objeto a p=30 cm. Então 1/q=1/10−1/30=1/15, q=15 cm; aumento m=−q/p=−0,5.",
+        "Uma lente convergente de f=15 cm recebe objeto de altura 3 cm a p=45 cm. Calculando 1/q=1/15−1/45=2/45, obtém-se q=22,5 cm. O aumento é −22,5/45=−0,5 e a altura orientada da imagem é −1,5 cm. Em um espelho côncavo de mesma distância focal, com objeto nas mesmas condições paraxiais, os valores de q e m também são iguais segundo a convenção adotada, mas a imagem real do espelho está no lado incidente, enquanto a da lente fica no lado de saída. Desenhe os raios principais de cada elemento e identifique como mecanismos distintos podem produzir valores matemáticos semelhantes."
       ],
       "warnings": [
         "Não use as equações paraxiais sem indicar a convenção de sinais."
@@ -13747,10 +13755,12 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Propagação retilínea": {
       "theory": [
         "Em meio homogêneo e isotrópico, no regime da óptica geométrica, os raios luminosos propagam-se em linha reta.",
-        "Sombras, eclipses e câmaras escuras podem ser analisados com semelhança de triângulos. A difração limita a aproximação de raios quando aberturas são muito pequenas."
+        "Sombras, eclipses e câmaras escuras podem ser analisados com semelhança de triângulos. A difração limita a aproximação de raios quando aberturas são muito pequenas.",
+        "A propagação retilínea é uma aproximação da óptica geométrica para meios homogêneos e isotrópicos, quando obstáculos e aberturas são grandes em relação ao comprimento de onda. Sombras e câmaras escuras podem ser analisadas por semelhança de triângulos. Fontes pontuais idealizadas produzem limites de sombra bem definidos; fontes extensas podem gerar sombra total e penumbra. Em meios com índice de refração variável, os raios podem se curvar, e em aberturas pequenas a difração limita a aproximação retilínea. A orientação dos segmentos deve ser preservada nas construções geométricas; a proporção entre alturas depende das distâncias relevantes."
       ],
       "worked": [
-        "Uma haste de 1,5 m projeta sombra de 2 m; no mesmo terreno e instante, uma árvore projeta 8 m. Pela proporção, sua altura é 1,5×8/2=6 m."
+        "Uma haste de 1,5 m projeta sombra de 2 m; no mesmo terreno e instante, uma árvore projeta 8 m. Pela proporção, sua altura é 1,5×8/2=6 m.",
+        "Uma câmara escura ideal possui pequeno orifício e tela a 20 cm dele. Um objeto de altura 1,5 m está a 3 m do orifício. Convertendo as distâncias para metros, a semelhança de triângulos fornece |hi|/1,5=0,2/3; logo |hi|=0,10 m, ou 10 cm. A imagem está invertida devido ao cruzamento dos raios no orifício. Se o objeto se afastar para 6 m, mantendo tamanho e distância da tela, a imagem diminui para 5 cm. Aumentar demais o orifício permite que múltiplos raios de um mesmo ponto atinjam regiões diferentes da tela, prejudicando a nitidez. Reduzi-lo excessivamente também pode limitar a resolução por difração. Explique os limites do modelo de orifício ideal."
       ],
       "warnings": [
         "A trajetória retilínea não é uma regra universal em meios com índice variável."
@@ -13762,10 +13772,12 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Fontes luminosas": {
       "theory": [
         "Fontes primárias emitem luz própria, como o Sol e um LED ligado. Objetos iluminados, chamados fontes secundárias na classificação escolar, tornam-se visíveis ao espalhar ou refletir luz.",
-        "Uma fonte pode ser tratada como pontual quando suas dimensões são desprezíveis em comparação às distâncias do problema; fontes extensas podem produzir penumbra."
+        "Uma fonte pode ser tratada como pontual quando suas dimensões são desprezíveis em comparação às distâncias do problema; fontes extensas podem produzir penumbra.",
+        "Na classificação escolar, uma fonte primária emite luz, enquanto uma fonte secundária é observada principalmente pela luz que reflete ou espalha. Essa distinção depende da faixa espectral: um corpo pode emitir radiação infravermelha térmica sem ser percebido como emissor de luz visível. Fontes podem ser aproximadas como pontuais ou extensas conforme suas dimensões em relação às distâncias do problema. Em uma fonte puntiforme isotrópica ideal, a potência distribui-se sobre superfícies esféricas de área 4πr², produzindo irradiância proporcional a 1/r². Essa lei não vale diretamente para todo feixe colimado ou fonte extensa próxima."
       ],
       "worked": [
-        "Uma lâmpada extensa atrás de um objeto opaco cria regiões que não recebem luz direta de nenhuma parte da fonte e regiões que recebem luz de apenas parte dela."
+        "Uma lâmpada extensa atrás de um objeto opaco cria regiões que não recebem luz direta de nenhuma parte da fonte e regiões que recebem luz de apenas parte dela.",
+        "Uma fonte pontual ideal emite 12 W uniformemente em todas as direções, sem absorção pelo meio. A 2 m, a irradiância média é 12/(4π×2²)≈0,239 W/m². A 4 m, vale aproximadamente 0,0597 W/m², um quarto do valor anterior. Um detector de área pequena de 0,01 m², orientado perpendicularmente à direção radial a 2 m, receberia cerca de 0,00239 W. Se uma folha branca refletir parte dessa luz, ela pode ser observada como fonte secundária. Compare com um feixe ideal colimado cuja área permanece constante: sua irradiância não precisa seguir a mesma lei de distância. Identifique as hipóteses de emissão isotrópica e ausência de absorção."
       ],
       "warnings": [
         "A Lua não produz a luz visível predominante que observamos: reflete luz solar."
@@ -13777,10 +13789,12 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Meios transparentes": {
       "theory": [
         "Um meio transparente transmite luz preservando suficientemente a informação espacial para permitir observar objetos através dele. Um meio translúcido transmite com espalhamento significativo; um opaco impede a transmissão apreciável na faixa considerada.",
-        "A classificação depende do comprimento de onda, da espessura e do estado do material. Transmissão, reflexão e absorção podem ocorrer simultaneamente."
+        "A classificação depende do comprimento de onda, da espessura e do estado do material. Transmissão, reflexão e absorção podem ocorrer simultaneamente.",
+        "Transparência, translucidez e opacidade descrevem o comportamento de um material perante uma faixa de radiação e uma espessura determinadas. Um material pode transmitir parte da potência incidente e ainda prejudicar a visualização por espalhamento. Transparência visual depende tanto da transmissão quanto da preservação das direções e da informação espacial. Reflexão e absorção também reduzem a potência transmitida. Em um modelo energético simples, as frações de potência refletida, transmitida e absorvida somam um, quando todos os canais são contabilizados. A classificação pode mudar com o comprimento de onda: um material opaco no visível pode transmitir outra faixa espectral."
       ],
       "worked": [
-        "Vidro limpo permite observar detalhes de um objeto; vidro fosco deixa passar luz, mas espalha os raios, dificultando a identificação de detalhes."
+        "Vidro limpo permite observar detalhes de um objeto; vidro fosco deixa passar luz, mas espalha os raios, dificultando a identificação de detalhes.",
+        "Um feixe de 10 W incide sobre uma placa hipotética que reflete 15%, absorve 25% e transmite o restante. As potências refletida e absorvida são 1,5 W e 2,5 W; a transmitida é 6 W. Se apenas metade da potência transmitida permanecer em feixe direto e a outra metade for espalhada, haverá 3 W em cada parcela transmitida. O balanço continua 1,5+2,5+3+3=10 W. Uma segunda placa com transmissão total de 60%, mas pouco espalhamento, poderia preservar melhor a imagem apesar de transmitir a mesma potência. Explique por que medir apenas a potência total do lado de saída não basta para classificar a nitidez de um material. Os percentuais são hipotéticos."
       ],
       "warnings": [
         "Transparência à luz visível não implica transparência a toda radiação eletromagnética."
@@ -13792,10 +13806,12 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Reflexão da luz": {
       "theory": [
         "A lei da reflexão relaciona os raios à normal local: θr=θi. Em reflexão especular, a organização dos raios permite formar imagens nítidas.",
-        "A reversibilidade dos raios em meios ópticos usuais permite reconstruir a trajetória invertendo o sentido de propagação."
+        "A reversibilidade dos raios em meios ópticos usuais permite reconstruir a trajetória invertendo o sentido de propagação.",
+        "A direção refletida é determinada pela orientação da normal no ponto de incidência. Ao girar um espelho plano enquanto o raio incidente permanece fixo, a normal gira junto com o espelho. No plano de incidência, a direção do raio refletido muda duas vezes o ângulo de rotação do espelho. A relação pressupõe que a rotação ocorra no plano geométrico analisado e que o raio continue atingindo a superfície. Em sistemas com vários espelhos, cada reflexão deve ser tratada sucessivamente. A reflexão difusa resulta de superfícies com orientações locais distintas e não viola a lei angular."
       ],
       "worked": [
-        "Se um espelho plano gira 10° em torno de um eixo perpendicular ao plano de incidência, mantendo fixo o raio incidente, o raio refletido gira 20°."
+        "Se um espelho plano gira 10° em torno de um eixo perpendicular ao plano de incidência, mantendo fixo o raio incidente, o raio refletido gira 20°.",
+        "Considere um espelho plano que inicialmente desvia um raio em determinada direção. Ele gira 12° em torno de um eixo perpendicular ao plano de incidência, mantendo a direção incidente fixa. A direção refletida gira 24°, nas condições descritas. Se uma tela estiver a 1 m do ponto de reflexão e for perpendicular ao raio refletido inicial, o novo raio deslocará o ponto luminoso aproximadamente 1×tan24°≈0,445 m sobre a tela, supondo ponto de reflexão fixo. Em uma montagem com rotação diferente ou deslocamento do ponto de incidência, essa distância precisa ser recalculada geometricamente. Desenhe a normal antes e depois da rotação e verifique por que o ângulo refletido não muda apenas 12°. A análise é conceitual, sem necessidade de fonte luminosa intensa."
       ],
       "warnings": [
         "Não confunda rotação do espelho com rotação do raio refletido."
@@ -13807,10 +13823,12 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Espelho plano": {
       "theory": [
         "A imagem de um objeto em espelho plano é virtual, direita, de mesmo tamanho e simétrica em relação ao plano do espelho.",
-        "Os prolongamentos dos raios refletidos encontram-se atrás do espelho à mesma distância perpendicular do objeto."
+        "Os prolongamentos dos raios refletidos encontram-se atrás do espelho à mesma distância perpendicular do objeto.",
+        "No espelho plano ideal, a imagem ocupa a posição simétrica do objeto em relação à superfície refletora. A distância perpendicular da imagem ao espelho é igual à distância do objeto, e a imagem é virtual, direita e de mesmo tamanho. Os raios que chegam ao observador divergem como se viessem do ponto virtual atrás do espelho. A imagem não pode ser projetada diretamente em uma tela nesse local. A aparente troca entre direita e esquerda relaciona-se à comparação entre objeto e sua representação refletida; geometricamente, a componente perpendicular ao plano é invertida. A formação depende da extensão do espelho e da posição do observador."
       ],
       "worked": [
-        "Uma pessoa está a 2 m de um espelho. Sua imagem aparece 2 m atrás dele, de modo que a distância pessoa–imagem é 4 m."
+        "Uma pessoa está a 2 m de um espelho. Sua imagem aparece 2 m atrás dele, de modo que a distância pessoa–imagem é 4 m.",
+        "Uma pessoa está inicialmente a 3 m de um espelho plano e aproxima-se dele 0,8 m. A distância ao espelho passa a 2,2 m, e a distância entre pessoa e sua imagem muda de 6 m para 4,4 m. A redução total é 1,6 m porque a posição virtual também se aproxima do plano. Em outra situação, o objeto permanece fixo e o espelho se afasta 0,5 m do objeto ao longo da normal. A posição da imagem se desloca 1 m em relação ao laboratório, pois sua coordenada é dada por xi=2xe−xo. Escolha um eixo perpendicular ao espelho e confira os dois casos por simetria. Diferencie movimento do objeto e movimento da superfície refletora."
       ],
       "warnings": [
         "Uma imagem virtual não pode ser projetada diretamente em uma tela na posição aparente."
@@ -13822,10 +13840,12 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Espelhos côncavos": {
       "theory": [
         "Um espelho esférico côncavo converge raios paraxiais paralelos ao eixo principal. Seu foco tem distância aproximada f=R/2, sendo R o raio de curvatura.",
-        "Para objetos reais além do foco, a imagem é real e invertida; entre o foco e o vértice, é virtual, direita e ampliada."
+        "Para objetos reais além do foco, a imagem é real e invertida; entre o foco e o vértice, é virtual, direita e ampliada.",
+        "Um espelho esférico côncavo apresenta distância focal positiva na convenção real-positiva adotada. No regime paraxial, o foco fica aproximadamente a R/2 do vértice. Um objeto além do centro de curvatura produz imagem real, invertida e reduzida; no centro, de mesmo tamanho; entre centro e foco, real, invertida e ampliada. Quando o objeto está entre foco e espelho, a imagem é virtual, direita e ampliada. No foco, raios emergentes são idealmente paralelos, sem imagem finita nesse modelo. A equação dos espelhos permite calcular esses casos e confirmar a construção por raios principais."
       ],
       "worked": [
-        "Com f=20 cm e p=60 cm, 1/q=1/20−1/60=1/30; q=30 cm e m=−0,5."
+        "Com f=20 cm e p=60 cm, 1/q=1/20−1/60=1/30; q=30 cm e m=−0,5.",
+        "Um espelho côncavo tem raio de curvatura de 40 cm, logo f=20 cm. Para objeto real a 30 cm, 1/q=1/20−1/30=1/60 e q=60 cm. O aumento é −60/30=−2; imagem real, invertida e duas vezes maior. Se o objeto for colocado a 10 cm, 1/q=1/20−1/10=−1/20, resultando q=−20 cm e m=+2. A imagem torna-se virtual e direita. Compare os dois arranjos por meio dos raios paralelo ao eixo e dirigido ao foco. Os valores pressupõem espelho ideal e raios paraxiais. Explique por que o aumento pode ter o mesmo módulo apesar da mudança na natureza da imagem."
       ],
       "warnings": [
         "Não suponha que toda imagem de espelho côncavo seja ampliada."
@@ -13837,10 +13857,12 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Espelhos convexos": {
       "theory": [
         "O espelho convexo diverge raios incidentes paralelos; o foco é virtual. Para objetos reais, produz imagens virtuais, direitas e reduzidas no modelo paraxial.",
-        "Em convenção gaussiana usual, f é negativo e a imagem virtual possui q negativo. O campo visual amplo favorece aplicações de observação."
+        "Em convenção gaussiana usual, f é negativo e a imagem virtual possui q negativo. O campo visual amplo favorece aplicações de observação.",
+        "Um espelho convexo apresenta foco virtual e distância focal negativa na convenção usada. Raios paralelos ao eixo principal divergem após reflexão, como se partissem do foco atrás do espelho. Para um objeto real, a equação fornece q negativo, e o aumento m=−q/p é positivo e inferior à unidade em módulo. Assim, a imagem é virtual, direita e reduzida no modelo paraxial. O campo visual pode ser ampliado em relação a um espelho plano de dimensões comparáveis, dependendo da geometria de observação. A redução aparente da imagem pode dificultar a avaliação intuitiva de distâncias."
       ],
       "worked": [
-        "Com f=−20 cm e p=60 cm, 1/q=−1/20−1/60=−1/15; q=−15 cm, m=0,25."
+        "Com f=−20 cm e p=60 cm, 1/q=−1/20−1/60=−1/15; q=−15 cm, m=0,25.",
+        "Considere um espelho convexo com f=−15 cm e objeto de altura 12 cm situado a 45 cm. Calculando 1/q=−1/15−1/45=−4/45, obtém-se q=−11,25 cm. O aumento é −(−11,25)/45=0,25 e a altura da imagem é 3 cm. Aproximando o objeto para 15 cm, a nova posição é q=−7,5 cm e m=0,5, produzindo imagem de 6 cm. Em ambas as situações, a imagem permanece virtual e direita; ao aproximar o objeto, a redução torna-se menor. Desenhe os prolongamentos dos raios refletidos atrás do espelho e explique por que não há convergência real no ponto virtual. Não confunda o módulo de q com a distância do objeto."
       ],
       "warnings": [
         "O campo visual ampliado não significa imagem ampliada."
@@ -13852,10 +13874,12 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Índice de refração": {
       "theory": [
         "O índice absoluto de refração é n=c/v, em que v é a velocidade de fase da luz no meio. Em meios transparentes comuns na faixa visível, n normalmente é maior que 1.",
-        "O índice pode variar com o comprimento de onda, fenômeno associado à dispersão. A frequência permanece constante na passagem por uma interface estacionária."
+        "O índice pode variar com o comprimento de onda, fenômeno associado à dispersão. A frequência permanece constante na passagem por uma interface estacionária.",
+        "O índice absoluto de refração relaciona a velocidade de fase no vácuo à velocidade de fase no meio, n=c/v. O índice relativo de um meio 2 em relação a um meio 1 é n₂/n₁, que também corresponde a v₁/v₂ para a mesma frequência. A lei de Snell utiliza essa razão para determinar a direção refratada. O índice pode variar com comprimento de onda, temperatura e composição; materiais transparentes comuns não apresentam necessariamente um único valor universal. Em meios dispersivos, velocidade de fase e velocidade de grupo podem diferir. Nos exercícios elementares, declare a aproximação não dispersiva quando calcular tempo de trânsito de um sinal."
       ],
       "worked": [
-        "Se a velocidade da luz em um líquido é 2,25×10⁸ m/s, n=3×10⁸/(2,25×10⁸)≈1,33."
+        "Se a velocidade da luz em um líquido é 2,25×10⁸ m/s, n=3×10⁸/(2,25×10⁸)≈1,33.",
+        "Dois meios hipotéticos possuem índices 1,25 e 1,60. Adotando c=3×10⁸ m/s, suas velocidades de fase são 2,4×10⁸ e 1,875×10⁸ m/s. O índice relativo do segundo em relação ao primeiro é 1,60/1,25=1,28. Um raio que passa do primeiro para o segundo com ângulo de incidência de 40° satisfaz sen r=1,25 sen40°/1,60≈0,502, resultando r≈30,1°. Para frequência de 6×10¹⁴ Hz, os comprimentos de onda são 400 nm e 312,5 nm, respectivamente. Confira que a razão dos comprimentos de onda é igual à razão das velocidades, pois a frequência permanece constante. Explique por que índice absoluto e relativo não devem ser confundidos."
       ],
       "warnings": [
         "Índice de refração é adimensional; não o expresse em m/s."
@@ -13867,10 +13891,12 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Lentes convergentes": {
       "theory": [
         "Uma lente convergente em condições usuais possui f positivo e reúne raios paraxiais paralelos no foco imagem. A vergência é D=1/f, com f em metros.",
-        "Para objeto real além do foco, forma imagem real invertida. Dentro da distância focal, forma imagem virtual direita e ampliada."
+        "Para objeto real além do foco, forma imagem real invertida. Dentro da distância focal, forma imagem virtual direita e ampliada.",
+        "Uma lente convergente ideal concentra raios paraxiais paralelos ao eixo no foco imagem e possui distância focal positiva na convenção adotada. Sua vergência, em dioptrias, é o inverso da distância focal em metros. Para objeto além do foco, a imagem pode ser real e invertida; para objeto dentro do foco, virtual e direita. A posição do objeto em relação a f e 2f determina a faixa de tamanho da imagem. A equação de lente delgada pressupõe condições paraxiais e meio externo adequado. A classificação convergente descreve o efeito óptico, não somente a forma geométrica da lente independentemente dos índices envolvidos."
       ],
       "worked": [
-        "Uma lente de f=0,25 m tem vergência +4 dioptrias. Para p=0,50 m, q=0,50 m e m=−1."
+        "Uma lente de f=0,25 m tem vergência +4 dioptrias. Para p=0,50 m, q=0,50 m e m=−1.",
+        "Uma lente de distância focal 20 cm tem vergência +5 D. Um objeto de 2 cm de altura a 60 cm fornece 1/q=1/20−1/60=1/30; portanto q=30 cm e m=−0,5. A imagem é real, invertida e possui altura de 1 cm em módulo. Se o objeto for colocado a 10 cm, então 1/q=1/20−1/10=−1/20, q=−20 cm e m=+2. A imagem passa a ser virtual, direita e de 4 cm. Compare os diagramas com um raio paralelo que emerge em direção ao foco e um raio pelo centro óptico ideal. Explique por que uma lupa utiliza normalmente o segundo regime e por que a imagem virtual não aparece diretamente numa tela em sua posição calculada."
       ],
       "warnings": [
         "Uma lente convergente não gera sempre uma imagem real."
@@ -13882,10 +13908,12 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Lentes divergentes": {
       "theory": [
         "Uma lente divergente em condições usuais possui distância focal negativa; raios incidentes paralelos emergem como se partissem de um foco virtual.",
-        "Para objetos reais, a imagem é virtual, direita e reduzida no modelo de lente delgada. Sua vergência é negativa."
+        "Para objetos reais, a imagem é virtual, direita e reduzida no modelo de lente delgada. Sua vergência é negativa.",
+        "Uma lente divergente possui distância focal negativa na convenção real-positiva. Raios paralelos ao eixo emergem afastando-se dele, como se viessem de um foco virtual no lado incidente. Para objeto real, a equação de lente delgada fornece imagem virtual, direita e reduzida. A vergência é negativa e expressa em dioptrias quando f é medido em metros. O prolongamento dos raios emergentes permite localizar a imagem virtual. O tamanho da imagem depende da distância do objeto e da distância focal; não é uma redução fixa. Em sistemas compostos com objetos virtuais, o comportamento pode ser diferente do caso elementar de objeto real."
       ],
       "worked": [
-        "Com f=−10 cm e p=30 cm, 1/q=−1/10−1/30=−2/15; q=−7,5 cm e m=0,25."
+        "Com f=−10 cm e p=30 cm, 1/q=−1/10−1/30=−2/15; q=−7,5 cm e m=0,25.",
+        "Uma lente divergente apresenta f=−25 cm e vergência −4 D. Para objeto real de 5 cm de altura situado a 75 cm, 1/q=−1/25−1/75=−4/75, obtendo q=−18,75 cm. O aumento vale −(−18,75)/75=0,25, e a imagem tem altura de 1,25 cm. Aproximando o objeto para 25 cm, q passa a −12,5 cm e o aumento a 0,5, com imagem de 2,5 cm. Identifique o lado em que aparecem os prolongamentos dos raios e compare as duas imagens. A distância ao foco é definida pelo elemento, enquanto a distância da imagem depende da posição do objeto. Confira a convenção de sinais antes de interpretar a orientação."
       ],
       "warnings": [
         "Não confunda imagem virtual com ausência de imagem visível."
@@ -13897,10 +13925,12 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Formação de imagens": {
       "theory": [
         "Uma imagem real é formada pela convergência efetiva dos raios; uma imagem virtual é localizada pela interseção de seus prolongamentos.",
-        "Em diagramas paraxiais, use pelo menos dois raios notáveis. A equação 1/f=1/p+1/q e o aumento m=−q/p complementam a construção gráfica."
+        "Em diagramas paraxiais, use pelo menos dois raios notáveis. A equação 1/f=1/p+1/q e o aumento m=−q/p complementam a construção gráfica.",
+        "A natureza da imagem depende da trajetória dos raios: uma imagem real resulta de convergência efetiva e pode ser registrada por uma tela no plano correspondente; uma virtual resulta da convergência aparente de prolongamentos, podendo ser observada por um sistema óptico posterior. Na convenção real-positiva aqui utilizada, q positivo representa imagem real e q negativo representa virtual. O aumento linear m=−q/p indica orientação para objeto real: sinal negativo corresponde a inversão e positivo a orientação direita. A imagem pode ser ampliada, reduzida ou do mesmo tamanho. Utilize a equação paraxial e confira sua interpretação por construção geométrica."
       ],
       "worked": [
-        "Para lente convergente com f=12 cm e objeto a 18 cm, 1/q=1/12−1/18=1/36. Logo q=36 cm e m=−2: imagem real, invertida, duas vezes maior."
+        "Para lente convergente com f=12 cm e objeto a 18 cm, 1/q=1/12−1/18=1/36. Logo q=36 cm e m=−2: imagem real, invertida, duas vezes maior.",
+        "Uma lente convergente de f=10 cm recebe objeto real de altura 4 cm situado a 15 cm. Calculando 1/q=1/10−1/15=1/30, a imagem é real a 30 cm da lente, com m=−2 e altura orientada de −8 cm. Se uma tela estiver a 25 cm, ela não coincidirá com o plano de imagem nítida do modelo. Para ajustar a imagem a uma tela a 20 cm, resolva 1/p=1/10−1/20=1/20, dando p=20 cm. Nesse caso m=−1, e a imagem terá o mesmo tamanho do objeto. Compare os dois arranjos e explique como deslocar o objeto modifica a posição e o aumento. O modelo despreza espessura e aberrações."
       ],
       "warnings": [
         "O sinal do aumento informa orientação; o módulo informa a razão entre tamanhos."
@@ -13912,10 +13942,12 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Dispersão da luz": {
       "theory": [
         "Dispersão ocorre porque o índice de refração depende da frequência ou do comprimento de onda. Em vidro comum na faixa visível, o violeta geralmente apresenta índice maior que o vermelho.",
-        "Em um prisma, diferentes componentes da luz branca sofrem desvios distintos, podendo formar um espectro. A frequência de cada componente não é alterada pela interface estacionária."
+        "Em um prisma, diferentes componentes da luz branca sofrem desvios distintos, podendo formar um espectro. A frequência de cada componente não é alterada pela interface estacionária.",
+        "A dispersão é consequência da dependência do índice de refração em relação à frequência ou comprimento de onda. Em vidro comum na faixa visível, a dispersão normal costuma produzir índice maior para violeta do que para vermelho. Um prisma com faces não paralelas pode separar direções de propagação de componentes espectrais distintas. A frequência de cada componente permanece constante ao atravessar interfaces estacionárias, embora seu comprimento de onda no material mude. A luz branca não é uma única frequência; pode conter diferentes distribuições espectrais. O desvio total de um prisma depende também de sua geometria e da orientação do feixe, não apenas da diferença de índices."
       ],
       "worked": [
-        "Um prisma de vidro separa luz branca em várias cores: a componente violeta costuma sofrer maior desvio que a vermelha, sob a mesma geometria."
+        "Um prisma de vidro separa luz branca em várias cores: a componente violeta costuma sofrer maior desvio que a vermelha, sob a mesma geometria.",
+        "Para uma primeira interface ar-vidro, suponha índices de 1,50 para vermelho e 1,53 para violeta, sob incidência comum de 45°. Para vermelho, sen r=0,7071/1,50≈0,4714, resultando r≈28,1°. Para violeta, sen r=0,7071/1,53≈0,4622, resultando r≈27,5°. As direções refratadas já diferem em aproximadamente 0,6°, antes da segunda interface de um possível prisma. Não interprete essa diferença como desvio total do prisma sem calcular a saída. Se as componentes voltarem a propagar-se no ar, seus comprimentos de onda no ar serão determinados pelas frequências originais. Explique por que a separação angular não significa criação de novas cores pelo material."
       ],
       "warnings": [
         "O prisma não cria novas frequências na dispersão óptica usual."
@@ -13927,10 +13959,12 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Cores e reflexão": {
       "theory": [
         "A cor percebida depende do espectro incidente, da resposta espectral do objeto e da sensibilidade visual. Um objeto pigmentado pode refletir algumas faixas e absorver outras.",
-        "Mistura aditiva combina luzes; mistura subtrativa envolve absorção seletiva por pigmentos ou filtros. Branco e preto dependem da iluminação e das propriedades ópticas."
+        "Mistura aditiva combina luzes; mistura subtrativa envolve absorção seletiva por pigmentos ou filtros. Branco e preto dependem da iluminação e das propriedades ópticas.",
+        "A cor observada resulta da combinação entre espectro da iluminação, propriedades espectrais do objeto e resposta do sistema visual. Um objeto vermelho sob iluminação branca reflete preferencialmente determinadas faixas associadas ao vermelho e absorve outras. Sob iluminação com pouca energia nessas faixas, ele pode parecer escuro ou apresentar outra aparência. A mistura aditiva de luzes relaciona-se à soma de estímulos luminosos; a mistura subtrativa de pigmentos envolve absorção seletiva. Cores percebidas não correspondem necessariamente a uma única frequência, pois diferentes espectros podem produzir sensações semelhantes. Modelos simplificados de três componentes são úteis, mas não representam toda a complexidade da percepção."
       ],
       "worked": [
-        "Um objeto ideal que reflete apenas luz vermelha, iluminado somente por luz azul, aparece escuro porque praticamente não devolve luz visível ao observador."
+        "Um objeto ideal que reflete apenas luz vermelha, iluminado somente por luz azul, aparece escuro porque praticamente não devolve luz visível ao observador.",
+        "Considere uma superfície idealizada que reflete 80% da potência de uma componente vermelha e apenas 5% de uma componente azul. Sob iluminação contendo 2 W em cada componente, ela devolve 1,6 W de vermelho e 0,1 W de azul, com predomínio da primeira componente. Se a iluminação contiver somente 2 W de azul, a potência refletida será 0,1 W nessa faixa e a superfície poderá parecer muito escura. Não é possível deduzir exatamente a sensação visual apenas desses valores, pois também importam sensibilidade espectral, geometria e adaptação. Compare com uma superfície branca idealizada que reflete igualmente as duas componentes. Explique por que o objeto não possui cor percebida completamente independente da iluminação."
       ],
       "warnings": [
         "Não atribua uma cor fixa a um objeto independentemente da iluminação."
@@ -13942,10 +13976,12 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Olho humano": {
       "theory": [
         "Córnea e cristalino contribuem para focalizar a luz na retina; a acomodação altera a potência óptica do cristalino para diferentes distâncias.",
-        "Na miopia, raios de objetos distantes tendem a focalizar antes da retina sem correção; lentes divergentes podem corrigir. Na hipermetropia, lentes convergentes podem compensar potência insuficiente."
+        "Na miopia, raios de objetos distantes tendem a focalizar antes da retina sem correção; lentes divergentes podem corrigir. Na hipermetropia, lentes convergentes podem compensar potência insuficiente.",
+        "O sistema óptico ocular envolve refração principalmente na córnea e ajuste de potência pelo cristalino. Em visão normal, a imagem de objetos observados é focalizada na retina dentro da faixa de acomodação. Miopia e hipermetropia correspondem a diferentes relações entre potência óptica e geometria ocular, e podem ser corrigidas por lentes apropriadas conforme avaliação profissional. Presbiopia envolve redução da capacidade de acomodação. A vergência de uma lente delgada é D=1/f, com f em metros; sinais negativos indicam divergência e positivos convergência na convenção usual. Modelos escolares não substituem exame de refração nem permitem prescrever lentes individualmente."
       ],
       "worked": [
-        "Uma lente corretiva de −2 dioptrias possui distância focal de −0,50 m. O sinal negativo indica lente divergente."
+        "Uma lente corretiva de −2 dioptrias possui distância focal de −0,50 m. O sinal negativo indica lente divergente.",
+        "Uma lente hipotética de correção possui potência óptica de −2,5 D. Sua distância focal é f=1/(−2,5)=−0,40 m, caracterizando lente divergente. Outra lente de +2 D tem f=+0,50 m e é convergente. Se duas lentes delgadas forem consideradas em contato no modelo simplificado, a potência equivalente é a soma algébrica: −2,5+2=−0,5 D, correspondendo a f=−2 m. Essa soma é uma idealização óptica e não uma recomendação de combinar óculos. Em uma construção geométrica, identifique a diferença entre foco anterior e posterior à retina e explique como a lente altera a convergência do feixe antes de entrar no olho. A correção real depende de avaliação individual."
       ],
       "warnings": [
         "A escolha clínica de lentes depende de exame; não use um exemplo de física como prescrição."
@@ -13957,10 +13993,12 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Instrumentos ópticos": {
       "theory": [
         "Lupas, microscópios, telescópios e câmeras utilizam elementos ópticos para controlar a formação de imagens. A lupa usa uma lente convergente com objeto dentro do foco para produzir imagem virtual ampliada.",
-        "O microscópio composto utiliza uma objetiva e uma ocular; telescópios afocais idealizados ampliam o ângulo aparente de objetos distantes. Câmeras focalizam imagens reais no sensor."
+        "O microscópio composto utiliza uma objetiva e uma ocular; telescópios afocais idealizados ampliam o ângulo aparente de objetos distantes. Câmeras focalizam imagens reais no sensor.",
+        "Uma câmera utiliza um sistema de lentes para formar imagem real sobre sensor ou filme. Uma lupa produz imagem virtual ampliada quando o objeto está dentro do foco da lente convergente. Um microscópio composto utiliza objetiva para formar imagem intermediária e ocular para ampliar a observação. Um telescópio refrator afocal ideal utiliza objetiva de distância focal relativamente longa e ocular de distância focal menor; para objeto distante, o módulo do aumento angular é aproximadamente fobj/foc. A resolução não é determinada apenas pelo aumento: abertura, difração e aberrações também limitam o detalhe. A distância focal e a configuração de foco devem ser identificadas antes de comparar instrumentos."
       ],
       "worked": [
-        "Em um telescópio refrator afocal ideal com objetiva de 100 cm e ocular de 5 cm, o módulo do aumento angular é 100/5=20."
+        "Em um telescópio refrator afocal ideal com objetiva de 100 cm e ocular de 5 cm, o módulo do aumento angular é 100/5=20.",
+        "Um telescópio refrator ideal possui objetiva de distância focal 800 mm e ocular de 20 mm. O módulo do aumento angular é 800/20=40. Na configuração afocal de lentes convergentes, a separação aproximada é 820 mm. Substituindo a ocular por uma de 10 mm, o aumento passa a 80 e a separação ideal a 810 mm. Isso não garante que detalhes adicionais possam ser resolvidos, pois a objetiva e as condições de observação podem limitar a imagem. Em uma câmera hipotética de f=50 mm, um objeto a 1000 mm fornece 1/q=1/50−1/1000, de modo que q≈52,63 mm. Compare esse resultado com a posição aproximada de 50 mm para objeto muito distante e explique a necessidade de ajuste de foco."
       ],
       "warnings": [
         "Aumento angular não é o mesmo que resolução; difração e qualidade óptica limitam detalhes."
