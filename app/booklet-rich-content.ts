@@ -11621,11 +11621,13 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Referencial e trajetória": {
       "theory": [
         "A posição é definida em relação a um sistema de coordenadas e a um relógio. Um corpo pode estar em repouso em um referencial e em movimento em outro.",
-        "Para velocidades clássicas em referenciais com translação uniforme, vA/B=vA−vB. A trajetória também depende do observador."
+        "Para velocidades clássicas em referenciais com translação uniforme, vA/B=vA−vB. A trajetória também depende do observador.",
+        "Um referencial reúne origem, eixos orientados e forma de medir o tempo. Descrever uma trajetória exige declarar em relação a qual observador as posições são medidas. Na cinemática clássica, para referenciais que se deslocam sem rotação com velocidade constante, as velocidades se relacionam por soma vetorial. Se os movimentos não forem colineares, é preciso decompor as componentes antes de somar. O mesmo corpo pode apresentar trajetórias diferentes sem contradição: a descrição depende das coordenadas do observador. A distância percorrida também pode diferir entre referenciais; a duração é considerada comum no modelo clássico."
       ],
       "worked": [
         "Um trem a 20 m/s transporta um passageiro que caminha a 2 m/s no mesmo sentido: em relação ao solo, sua velocidade é 22 m/s.",
-        "Uma bola solta dentro de um trem uniforme cai verticalmente para o passageiro, mas descreve uma parábola para o observador externo."
+        "Uma bola solta dentro de um trem uniforme cai verticalmente para o passageiro, mas descreve uma parábola para o observador externo.",
+        "Problema: um barco aponta perpendicularmente à margem com velocidade de 4 m/s em relação à água, enquanto a correnteza tem velocidade de 3 m/s ao longo do rio. Em relação à margem, as componentes são 4 m/s na travessia e 3 m/s a jusante. O módulo resulta de Pitágoras: v=√(4²+3²)=5 m/s. Para uma largura de 80 m, o tempo de travessia é 80/4=20 s e a deriva é 3×20=60 m. Não use 5 m/s no cálculo direto da largura, pois essa é a rapidez resultante, não a componente transversal. A trajetória vista da margem é oblíqua."
       ],
       "warnings": [
         "Não confunda trajetória com deslocamento."
@@ -11637,11 +11639,13 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Deslocamento e distância": {
       "theory": [
         "Em uma dimensão, Δs=sf−si; o sinal indica o sentido escolhido para o eixo.",
-        "A distância percorrida soma os comprimentos de todos os trechos e nunca é negativa. O módulo do deslocamento não supera a distância."
+        "A distância percorrida soma os comprimentos de todos os trechos e nunca é negativa. O módulo do deslocamento não supera a distância.",
+        "A posição é uma coordenada definida por uma origem escolhida. O deslocamento vetorial liga posição inicial e final, independentemente dos caminhos intermediários. Em uma dimensão, o sinal indica o sentido em relação ao eixo; em duas dimensões, as diferenças de coordenadas formam componentes. A distância percorrida depende da trajetória e é sempre não negativa. A igualdade entre distância e módulo do deslocamento ocorre quando o caminho é retilíneo e não há inversão de sentido. A mudança da origem altera coordenadas individuais, mas não altera a diferença entre elas no mesmo referencial. Unidades de comprimento devem ser uniformizadas antes de somar trechos."
       ],
       "worked": [
         "De x=2 m até x=9 m e depois x=4 m: distância=7+5=12 m; deslocamento=4−2=2 m.",
-        "Em uma volta completa de pista de 400 m, a distância é 400 m e o deslocamento é zero."
+        "Em uma volta completa de pista de 400 m, a distância é 400 m e o deslocamento é zero.",
+        "Problema: uma estudante caminha 120 m para leste, 50 m para norte e 80 m para oeste. A distância total é 120+50+80=250 m. O deslocamento possui componentes 40 m para leste e 50 m para norte. Seu módulo é √(40²+50²)=√4100≈64,0 m. Caso retorne em linha reta ao ponto inicial, acrescentará aproximadamente 64 m à distância, mas o deslocamento total passará a ser zero. Compare o resultado com a soma dos módulos de cada trecho. O deslocamento em duas dimensões não pode ser obtido somando diretamente 120+50−80, pois os eixos são perpendiculares. Represente os segmentos em um desenho com escala aproximada para conferir os sentidos."
       ],
       "warnings": [
         "Não some deslocamentos em módulo quando houver inversão de sentido."
@@ -11653,11 +11657,13 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Velocidade média": {
       "theory": [
         "A velocidade média vetorial é Δr/Δt; em uma dimensão, vm=Δs/Δt.",
-        "A rapidez média é distância total dividida pelo tempo total. Para converter km/h em m/s, divida por 3,6."
+        "A rapidez média é distância total dividida pelo tempo total. Para converter km/h em m/s, divida por 3,6.",
+        "A velocidade média vetorial depende do deslocamento e do intervalo total, incluindo eventuais paradas. A rapidez média depende da distância total. Em trajetos com velocidades diferentes, não se deve calcular a média aritmética simples sem verificar se os tempos são iguais. Para duas etapas de mesma distância, a rapidez média corresponde à média harmônica das duas rapidez, quando não há paradas. As unidades usuais são m/s e km/h; o fator 3,6 decorre de 1 km=1000 m e 1 h=3600 s. O sinal de uma velocidade unidimensional informa orientação, não indica necessariamente redução da rapidez."
       ],
       "worked": [
         "Um carro percorre 60 km em 1 h e 60 km em 2 h: rapidez média=120/3=40 km/h.",
-        "Em um percurso de ida e volta de 100 m em 50 s, a rapidez média é 4 m/s e a velocidade média é zero."
+        "Em um percurso de ida e volta de 100 m em 50 s, a rapidez média é 4 m/s e a velocidade média é zero.",
+        "Problema: um veículo percorre 90 km a 60 km/h, permanece parado por 30 min e percorre mais 90 km a 90 km/h. O primeiro trecho dura 90/60=1,5 h, a parada dura 0,5 h e o segundo trecho dura 90/90=1 h. O tempo total é 3 h; a rapidez média é 180/3=60 km/h, equivalente a 16,7 m/s. Se ambos os trechos forem no mesmo sentido retilíneo, a velocidade média nesse eixo também será 60 km/h. Se o segundo trecho retornar ao ponto inicial, a velocidade vetorial média será zero, mas a rapidez média continuará 60 km/h. Inclua sempre a parada no intervalo total."
       ],
       "warnings": [
         "Não use média aritmética das velocidades sem verificar os intervalos de tempo."
@@ -11669,11 +11675,13 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Movimento uniforme": {
       "theory": [
         "No movimento retilíneo uniforme, a velocidade vetorial é constante e a aceleração é nula.",
-        "A função horária é s=s₀+vt; no gráfico s×t, a inclinação é v. Para encontros, iguale as posições no mesmo instante."
+        "A função horária é s=s₀+vt; no gráfico s×t, a inclinação é v. Para encontros, iguale as posições no mesmo instante.",
+        "Em movimento retilíneo uniforme, a velocidade vetorial permanece constante ao longo do intervalo considerado. A função s=s₀+vt permite calcular posição para qualquer instante dentro do modelo, tomando t como tempo decorrido a partir da referência escolhida. O coeficiente angular da reta posição-tempo informa a velocidade; o intercepto representa posição inicial, não distância percorrida. Para comparar dois móveis, utilize a mesma origem, eixo e relógio. Encontros ocorrem quando as posições coincidem no mesmo instante. Se as velocidades forem iguais, a separação inicial permanece constante, exceto quando já partem juntos. O modelo não descreve automaticamente fases de partida ou frenagem."
       ],
       "worked": [
         "A parte de 0 m a 5 m/s e B de 100 m a −5 m/s: 5t=100−5t, logo t=10 s e s=50 m.",
-        "Se s₀=30 m e v=−3 m/s, o móvel passa pela origem em 10 s."
+        "Se s₀=30 m e v=−3 m/s, o móvel passa pela origem em 10 s.",
+        "Problema: dois veículos seguem no mesmo sentido em uma estrada reta. A parte da origem a 25 m/s, enquanto B está 300 m adiante e segue a 15 m/s. As funções são sA=25t e sB=300+15t. Igualando: 25t=300+15t; logo t=30 s. A posição de encontro é 750 m. Outra solução utiliza a velocidade relativa de aproximação, 25−15=10 m/s, e divide a separação por esse valor: 300/10=30 s. Confira que B percorre 450 m e começa em 300 m, totalizando 750 m. Caso ambos viajassem a 15 m/s, a distância entre eles permaneceria 300 m. A igualdade de posições não exige velocidades iguais."
       ],
       "warnings": [
         "Não interprete velocidade negativa como redução de rapidez."
@@ -11685,11 +11693,13 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Aceleração média": {
       "theory": [
         "A aceleração média é Δv/Δt, expressa em m/s² no SI.",
-        "Em movimento unidimensional, rapidez aumenta quando velocidade e aceleração têm o mesmo sinal e diminui quando têm sinais opostos."
+        "Em movimento unidimensional, rapidez aumenta quando velocidade e aceleração têm o mesmo sinal e diminui quando têm sinais opostos.",
+        "A aceleração representa a variação da velocidade vetorial por unidade de tempo. Em uma dimensão, sua componente pode ser positiva, negativa ou nula, dependendo do eixo. A rapidez cresce quando velocidade e aceleração instantâneas têm o mesmo sinal e diminui quando têm sinais opostos. Em duas dimensões, a direção da velocidade também pode variar mesmo quando seu módulo permanece constante, como em movimento circular uniforme. A aceleração média não informa necessariamente o valor instantâneo em todo o intervalo, a menos que a aceleração seja constante. Converter as velocidades para unidades compatíveis evita erros dimensionais."
       ],
       "worked": [
         "De 20 m/s para 8 m/s em 4 s: a=(8−20)/4=−3 m/s².",
-        "De −2 m/s para −10 m/s em 2 s: a=−4 m/s² e a rapidez aumenta."
+        "De −2 m/s para −10 m/s em 2 s: a=−4 m/s² e a rapidez aumenta.",
+        "Problema: um carro passa de 72 km/h para 36 km/h em 5 s, seguindo o sentido positivo. Converta: 72/3,6=20 m/s e 36/3,6=10 m/s. Então a média é (10−20)/5=−2 m/s². O sinal negativo indica aceleração contrária ao eixo e, nesse caso, redução da rapidez. Agora considere outro móvel que passa de −10 m/s para −20 m/s em 5 s: a média também é −2 m/s², mas a rapidez aumenta. Em um percurso circular, compare dois vetores de velocidade perpendiculares com módulos de 10 m/s: a variação vetorial tem módulo √200≈14,1 m/s, embora a rapidez inicial e final sejam iguais. Aceleração não significa apenas aumento de rapidez."
       ],
       "warnings": [
         "Aceleração negativa não implica necessariamente frenagem."
@@ -11701,11 +11711,13 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "MRUV e velocidade": {
       "theory": [
         "Para aceleração constante, v=v₀+at, tomando t como tempo decorrido.",
-        "O gráfico v×t é uma reta cuja inclinação é a aceleração. Uma mudança de sinal da velocidade indica inversão do movimento."
+        "O gráfico v×t é uma reta cuja inclinação é a aceleração. Uma mudança de sinal da velocidade indica inversão do movimento.",
+        "O movimento retilíneo uniformemente variado pressupõe aceleração constante e trajetória reta. Integrar essa aceleração no tempo produz v=v₀+at, de modo que cada intervalo igual acrescenta a mesma variação de velocidade. No gráfico velocidade-tempo, a inclinação representa aceleração, e o intercepto corresponde à velocidade inicial. Quando v se anula, o móvel pode inverter o sentido caso a aceleração continue atuando. A expressão é válida apenas enquanto a aceleração adotada permanecer constante; extrapolá-la além de uma frenagem real pode prever uma inversão inexistente. O sinal deve ser interpretado em relação ao eixo escolhido."
       ],
       "worked": [
         "Com v₀=12 m/s e a=−3 m/s², o móvel para em 4 s.",
-        "Com v₀=−4 m/s e a=2 m/s², após 5 s a velocidade é 6 m/s; a inversão ocorre em 2 s."
+        "Com v₀=−4 m/s e a=2 m/s², após 5 s a velocidade é 6 m/s; a inversão ocorre em 2 s.",
+        "Problema: um carrinho parte com v₀=−6 m/s e aceleração constante de +2 m/s² durante 7 s. A equação fica v=−6+2t. O instante em que para é obtido por 0=−6+2t, resultando em 3 s. Aos 7 s, v=−6+14=8 m/s. Entre zero e três segundos, a rapidez diminui; após três segundos, cresce no sentido positivo. A aceleração não muda de sinal na inversão. Construa uma tabela para t=0, 3, 5 e 7 s: as velocidades são −6, 0, 4 e 8 m/s. Confira que a inclinação da reta é 2 m/s². Diferencie o instante de repouso da ausência de força resultante."
       ],
       "warnings": [
         "Não aplique a expressão com aceleração variável sem justificativa."
@@ -11717,11 +11729,13 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "MRUV e posição": {
       "theory": [
         "Com aceleração constante, Δs=v₀t+at²/2. Eliminando t, obtém-se v²=v₀²+2aΔs.",
-        "A posição varia quadraticamente com o tempo; o deslocamento é a área algébrica sob o gráfico v×t."
+        "A posição varia quadraticamente com o tempo; o deslocamento é a área algébrica sob o gráfico v×t.",
+        "A função horária da posição em aceleração constante é s=s₀+v₀t+at²/2. O termo v₀t representa a contribuição da velocidade inicial, enquanto at²/2 corresponde à variação acumulada produzida pela aceleração. Quando o tempo não é conhecido, v²=v₀²+2aΔs permite relacionar velocidades e deslocamento. Essa equação não determina sozinha o sinal final da velocidade, pois utiliza quadrados. Em movimento com inversão, o deslocamento algébrico não é a distância total. É necessário separar os intervalos antes e depois do instante em que v se anula para somar os comprimentos percorridos."
       ],
       "worked": [
         "Um carro a 20 m/s freia com a=−5 m/s²: 0=400−10Δs, logo Δs=40 m.",
-        "Do repouso com a=4 m/s² durante 3 s: Δs=4×9/2=18 m."
+        "Do repouso com a=4 m/s² durante 3 s: Δs=4×9/2=18 m.",
+        "Problema: um móvel parte de s₀=10 m com v₀=8 m/s e a=−2 m/s² durante 6 s. A posição é s=10+8t−t². Aos 6 s, s=10+48−36=22 m; o deslocamento é 12 m. A inversão ocorre em t=4 s, quando v=8−2t=0. Nesse instante, s=10+32−16=26 m. A distância percorrida é (26−10)+(26−22)=20 m. A velocidade final é −4 m/s. Confira pela equação sem tempo: v²=64+2(−2)(12)=16, consistente com módulo 4 m/s. O sinal negativo vem da análise temporal, não da raiz quadrada isolada."
       ],
       "warnings": [
         "Não confunda posição final com deslocamento nem omita o quadrado do tempo."
@@ -11733,11 +11747,13 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Gráficos do movimento": {
       "theory": [
         "A inclinação do gráfico posição-tempo representa velocidade; a inclinação de velocidade-tempo representa aceleração.",
-        "A área algébrica sob v×t representa deslocamento; sob a×t representa variação da velocidade. Áreas abaixo do eixo têm sinal negativo."
+        "A área algébrica sob v×t representa deslocamento; sob a×t representa variação da velocidade. Áreas abaixo do eixo têm sinal negativo.",
+        "Gráficos cinemáticos representam relações entre grandezas e não são desenhos do caminho físico do móvel. Em posição-tempo, a inclinação local fornece velocidade; em velocidade-tempo, fornece aceleração. A área algébrica sob a curva de velocidade corresponde ao deslocamento, e a soma dos módulos das áreas corresponde à distância em uma dimensão. No gráfico aceleração-tempo, a área representa variação de velocidade, não posição. As unidades fornecem uma checagem: área de velocidade multiplicada por tempo tem unidade de comprimento; inclinação de velocidade dividida por tempo tem unidade de aceleração. Identifique as escalas e intervalos antes de calcular."
       ],
       "worked": [
         "Velocidade cresce de 2 a 8 m/s em 3 s: área do trapézio=(2+8)×3/2=15 m.",
-        "Um gráfico v×t com 4 m/s por 2 s e −2 m/s por 3 s fornece Δs=8−6=2 m e distância=14 m."
+        "Um gráfico v×t com 4 m/s por 2 s e −2 m/s por 3 s fornece Δs=8−6=2 m e distância=14 m.",
+        "Problema: um gráfico v×t apresenta v=0 em t=0, crescimento linear até 8 m/s em t=4 s, velocidade constante até t=7 s e queda linear até −4 m/s em t=10 s. Primeiro trecho: área triangular 4×8/2=16 m. Segundo: área retangular 3×8=24 m. Terceiro: aceleração (−4−8)/3=−4 m/s² e cruzamento de v=0 em t=9 s. A área positiva é 2×8/2=8 m, e a negativa é −1×4/2=−2 m. Deslocamento total: 16+24+8−2=46 m. Distância total: 50 m. A velocidade final é negativa, embora o deslocamento total seja positivo. Identifique os três intervalos de aceleração."
       ],
       "warnings": [
         "Não confunda altura, inclinação e área do gráfico."
@@ -11749,11 +11765,13 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Queda livre": {
       "theory": [
         "Sem resistência do ar e perto da superfície terrestre, a aceleração é aproximadamente constante e dirigida para baixo.",
-        "Escolhendo o eixo positivo para cima, a=−g. Para soltura do repouso, a distância de queda é gt²/2 e a rapidez é gt."
+        "Escolhendo o eixo positivo para cima, a=−g. Para soltura do repouso, a distância de queda é gt²/2 e a rapidez é gt.",
+        "A queda livre ideal ocorre sob ação exclusiva da gravidade. Próximo à superfície terrestre, pode-se adotar g aproximadamente constante, desde que a altura seja pequena em comparação com o raio do planeta. A orientação do eixo determina o sinal da aceleração: para cima positivo, a=−g; para baixo positivo, a=+g. Um lançamento vertical para cima também constitui movimento sob gravidade quando se despreza o ar. No ponto mais alto, a velocidade é momentaneamente nula, mas a aceleração permanece dirigida para baixo. A massa não aparece nas equações cinemáticas desse modelo; efeitos de resistência do ar podem modificar trajetórias reais."
       ],
       "worked": [
         "Uma pedra solta de 45 m, com g=10 m/s², leva √(90/10)=3 s para atingir o solo.",
-        "Após 3 s de queda a partir do repouso, a rapidez é 30 m/s."
+        "Após 3 s de queda a partir do repouso, a rapidez é 30 m/s.",
+        "Problema: uma bola é lançada verticalmente para cima a 20 m/s a partir de uma plataforma de 15 m acima do solo, com g=10 m/s². Usando eixo para cima, y=15+20t−5t². O ápice ocorre quando v=20−10t=0, isto é, t=2 s, e y=35 m. Para chegar ao solo, 15+20t−5t²=0; dividindo por −5, t²−4t−3=0. As raízes são 2±√7; a positiva vale aproximadamente 4,65 s. A velocidade de impacto é 20−10×4,65≈−26,5 m/s. Confira pela relação v²=400+2(−10)(−15)=700. Não utilize o tempo de retorno à altura inicial como tempo de impacto no solo."
       ],
       "warnings": [
         "Não atribua maior aceleração gravitacional a objetos mais pesados no modelo ideal."
@@ -11765,11 +11783,13 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Lançamento oblíquo": {
       "theory": [
         "Desprezando o ar, decomponha v₀ em v₀x=v₀cosθ e v₀y=v₀senθ. A aceleração horizontal é zero e a vertical é −g.",
-        "Para lançamento e chegada à mesma altura, T=2v₀y/g, alcance=v₀xT e altura máxima=v₀y²/(2g) acima do lançamento."
+        "Para lançamento e chegada à mesma altura, T=2v₀y/g, alcance=v₀xT e altura máxima=v₀y²/(2g) acima do lançamento.",
+        "O lançamento oblíquo ideal resulta da combinação de movimento horizontal uniforme e movimento vertical com aceleração gravitacional constante. As componentes iniciais são v₀cosθ e v₀senθ, com ângulo medido a partir da horizontal. As duas componentes compartilham o mesmo tempo, permitindo calcular posição e velocidade em cada instante. As fórmulas de alcance e duração simétricas valem apenas quando o lançamento e a chegada ocorrem à mesma altura. Para alturas diferentes, resolva primeiro a equação vertical. No ápice, a componente vertical da velocidade se anula, mas a horizontal permanece constante. A trajetória parabólica pressupõe ausência de resistência do ar."
       ],
       "worked": [
         "Com v₀x=12 m/s, v₀y=10 m/s e g=10 m/s², T=2 s, alcance=24 m e altura máxima=5 m.",
-        "No ponto mais alto, vy=0, mas vx permanece constante e a aceleração gravitacional não desaparece."
+        "No ponto mais alto, vy=0, mas vx permanece constante e a aceleração gravitacional não desaparece.",
+        "Problema: um objeto é lançado a 25 m/s sob ângulo de 53°, adotando sen53°≈0,8, cos53°≈0,6 e g=10 m/s². As componentes são vx=15 m/s e vy inicial=20 m/s. Se o objeto retorna à altura de lançamento, o tempo total é 2×20/10=4 s, e o alcance é 15×4=60 m. A altura máxima relativa é 20²/(2×10)=20 m. Após 1 s, x=15 m, y=20−5=15 m e vy=10 m/s. A rapidez nesse instante é √(15²+10²)≈18,0 m/s. No ápice, a rapidez é 15 m/s, não zero. Confira a simetria vertical e a independência das componentes."
       ],
       "warnings": [
         "Não use a fórmula de alcance para alturas inicial e final diferentes."
@@ -11783,11 +11803,13 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Inércia e primeira lei": {
       "theory": [
         "Em um referencial inercial, a resultante nula implica velocidade vetorial constante. Repouso é um caso particular.",
-        "A inércia é a resistência à alteração da velocidade; a massa quantifica a inércia translacional."
+        "A inércia é a resistência à alteração da velocidade; a massa quantifica a inércia translacional.",
+        "A primeira lei de Newton caracteriza referenciais inerciais e estabelece que um corpo mantém repouso ou velocidade vetorial constante quando a resultante externa é nula. Não é necessário existir força no sentido do movimento para manter velocidade constante. Em situações cotidianas, o atrito e a resistência do ar podem exigir uma força motora para compensar forças contrárias, mas a resultante ainda pode ser zero. A massa mede a inércia translacional, e não a quantidade de força que um corpo contém. Em referenciais acelerados, a descrição pode exigir forças inerciais aparentes, diferentes de interações físicas entre corpos."
       ],
       "worked": [
         "Um disco desliza sem atrito a 3 m/s: após 4 s percorre 12 m.",
-        "Ao frear um ônibus, o cinto exerce a força necessária para reduzir a velocidade do passageiro."
+        "Ao frear um ônibus, o cinto exerce a força necessária para reduzir a velocidade do passageiro.",
+        "Problema: um carrinho de 8 kg move-se a 3 m/s sobre piso horizontal enquanto uma força de 12 N para a direita compensa exatamente 12 N de atrito para a esquerda. A resultante horizontal é zero; peso e normal também se equilibram na vertical. Portanto, a velocidade permanece 3 m/s e, em 5 s, o deslocamento é 15 m. Se a força motora for retirada enquanto o atrito mantiver 12 N, a resultante será −12 N e a aceleração será −12/8=−1,5 m/s². O carrinho demora 2 s para parar nesse modelo. Compare os dois casos: forças presentes não significam necessariamente aceleração, e repouso não significa ausência de forças."
       ],
       "warnings": [
         "Não confunda ausência de resultante com ausência de forças."
@@ -11799,11 +11821,13 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Força resultante": {
       "theory": [
         "A resultante é a soma vetorial das forças externas sobre o corpo. Escolha eixos e some componentes com sinais.",
-        "Para componentes ortogonais Rx e Ry, R=√(Rx²+Ry²). A direção pode ser obtida pela razão entre componentes."
+        "Para componentes ortogonais Rx e Ry, R=√(Rx²+Ry²). A direção pode ser obtida pela razão entre componentes.",
+        "A força resultante é a soma vetorial de todas as forças externas que atuam sobre o sistema escolhido. Para forças em uma linha, atribua sinais conforme os sentidos. Para forças não colineares, projete cada uma em eixos ortogonais e some as respectivas componentes. O módulo da resultante não é geralmente a soma dos módulos. Uma força equilibrante possui mesmo módulo e sentido oposto à resultante. A análise começa pela escolha do corpo e pela identificação de interações reais, como gravidade, contato ou tração. Não inclua forças que atuam em outro corpo nem acrescente uma força denominada movimento."
       ],
       "worked": [
         "Forças de 12 N para leste e 5 N para oeste resultam em 7 N para leste.",
-        "Forças perpendiculares de 6 N e 8 N resultam em 10 N."
+        "Forças perpendiculares de 6 N e 8 N resultam em 10 N.",
+        "Problema: um bloco recebe força horizontal de 30 N para leste, outra de 12 N para oeste e força de 24 N para norte. Considerando essas três forças no plano, Rx=30−12=18 N e Ry=24 N. O módulo é √(18²+24²)=30 N. A direção forma ângulo com o leste de arctan(24/18)≈53,1°. Para equilibrar as forças, aplique um vetor com componentes −18 N e −24 N, não simplesmente uma força de 30 N em qualquer direção. Se a massa for 6 kg, as componentes da aceleração serão 3 m/s² e 4 m/s², com módulo 5 m/s². Confira as unidades e os sentidos."
       ],
       "warnings": [
         "Não some módulos de forças não paralelas diretamente."
@@ -11815,11 +11839,13 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Segunda lei de Newton": {
       "theory": [
         "Para massa constante em referencial inercial, ΣF=ma. A aceleração tem direção e sentido da resultante.",
-        "O diagrama de corpo livre representa apenas forças externas sobre o objeto escolhido. A unidade de força é N=kg·m/s²."
+        "O diagrama de corpo livre representa apenas forças externas sobre o objeto escolhido. A unidade de força é N=kg·m/s².",
+        "A segunda lei relaciona a força externa resultante à taxa de variação da quantidade de movimento. Para massa constante em referencial inercial, reduz-se a ΣF=ma. Cada componente deve obedecer a uma equação própria. Forças de contato podem depender de condições de movimento; por isso, desenhe o diagrama de corpo livre antes de substituir números. Quando dois corpos estão ligados e aceleram juntos, pode-se estudar o conjunto para determinar aceleração e depois isolar um corpo para calcular a interação interna. A resultante e a aceleração têm mesma direção, mas a velocidade pode apontar em sentido diferente."
       ],
       "worked": [
         "Um bloco de 4 kg recebe 18 N para direita e 6 N para esquerda: a=12/4=3 m/s².",
-        "Uma resultante de 30 N produz 5 m/s² em um corpo de 6 kg."
+        "Uma resultante de 30 N produz 5 m/s² em um corpo de 6 kg.",
+        "Problema: dois blocos de 3 kg e 5 kg, em contato sobre superfície horizontal sem atrito, recebem força de 24 N aplicada ao bloco de 3 kg, empurrando ambos. A massa total é 8 kg, logo a aceleração conjunta é 24/8=3 m/s². Isole o bloco de 5 kg: a única força horizontal sobre ele é a força de contato do primeiro bloco, de módulo 5×3=15 N. No bloco de 3 kg, a resultante é 24−15=9 N, também igual a 3×3. As forças de contato entre blocos são internas ao conjunto e se cancelam na soma global. Não divida a força aplicada apenas pela massa do primeiro bloco."
       ],
       "warnings": [
         "Não substitua a resultante por uma força isolada quando houver outras forças."
@@ -11831,11 +11857,13 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Ação e reação": {
       "theory": [
         "As forças de interação entre dois corpos são simultâneas, de mesmo módulo e sentidos opostos.",
-        "Cada força atua em um corpo diferente. As acelerações podem ser diferentes porque as massas podem diferir."
+        "Cada força atua em um corpo diferente. As acelerações podem ser diferentes porque as massas podem diferir.",
+        "A terceira lei estabelece pares de forças de interação entre dois corpos, simultâneos, de mesmo módulo e sentidos opostos. A força que A exerce sobre B e a força que B exerce sobre A atuam em corpos distintos. Por isso, não se cancelam no diagrama de um único corpo. Ao escolher um sistema que contém ambos, as forças do par tornam-se internas e cancelam-se na soma da quantidade de movimento do sistema. A igualdade de forças não implica igualdade de acelerações, pois massas podem ser diferentes. Peso e normal de um corpo apoiado não constituem par de ação e reação, já que atuam sobre o mesmo corpo."
       ],
       "worked": [
         "Uma pessoa empurra um carrinho com 40 N; o carrinho exerce 40 N sobre a pessoa em sentido contrário.",
-        "A Terra atrai uma maçã e a maçã atrai a Terra com força de mesmo módulo."
+        "A Terra atrai uma maçã e a maçã atrai a Terra com força de mesmo módulo.",
+        "Problema: duas pessoas de massas 50 kg e 75 kg, sobre patins em piso idealmente sem atrito, empurram-se com forças horizontais de 150 N durante 0,4 s. Escolhendo sentidos opostos, os módulos das acelerações são 150/50=3 m/s² e 150/75=2 m/s². Partindo do repouso, os módulos das velocidades finais são 1,2 m/s e 0,8 m/s. As quantidades de movimento têm módulos 60 kg·m/s e sentidos opostos, de modo que a soma permanece zero. O par não cancela a força em cada pessoa. Identifique ainda o par do peso de uma pessoa: a força gravitacional que ela exerce sobre a Terra, não a normal do piso."
       ],
       "warnings": [
         "Peso e normal sobre um livro não constituem um par de ação e reação."
@@ -11847,11 +11875,13 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Peso e massa": {
       "theory": [
         "Massa é uma propriedade inercial expressa em kg; peso é a força gravitacional P=mg.",
-        "A intensidade do campo gravitacional varia com o local. Uma balança de força mede a força de apoio, que pode diferir do peso."
+        "A intensidade do campo gravitacional varia com o local. Uma balança de força mede a força de apoio, que pode diferir do peso.",
+        "A massa caracteriza inércia e, no modelo newtoniano, permanece constante quando um objeto muda de localização. O peso é a força gravitacional, cuja intensidade é P=mg e cuja direção acompanha o campo local. A aceleração gravitacional varia com o astro e com a distância ao centro. Uma balança de força mede a interação de apoio e pode indicar peso aparente diferente de mg quando há aceleração vertical. A unidade de massa é quilograma e a de força é newton. Em queda livre, a normal pode ser zero mesmo com a gravidade atuando. Não confunda ausência aparente de peso com ausência de campo gravitacional."
       ],
       "worked": [
         "Uma massa de 70 kg sob g=9,8 m/s² pesa 686 N.",
-        "Na Lua, com g=1,6 m/s², a mesma massa pesa 112 N."
+        "Na Lua, com g=1,6 m/s², a mesma massa pesa 112 N.",
+        "Problema: uma pessoa de 65 kg está em elevador, com g=10 m/s². Em repouso ou movimento vertical uniforme, a normal vale 650 N. Se o elevador acelera para cima a 2 m/s², N−650=65×2; logo N=780 N. Se acelera para baixo com módulo 2 m/s², N−650=−130 e N=520 N. Durante queda livre ideal, a=−10 m/s² e N=0. O peso gravitacional permanece 650 N no modelo adotado. Compare com a mesma pessoa na Lua, usando g=1,6 m/s²: o peso seria 104 N e a massa continuaria 65 kg. A leitura de apoio depende da aceleração, não apenas do sentido da velocidade."
       ],
       "warnings": [
         "Não expresse força peso em quilogramas."
@@ -11863,11 +11893,13 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Força normal": {
       "theory": [
         "A normal é a componente perpendicular da força de contato exercida pela superfície.",
-        "Seu módulo depende das demais forças e da aceleração perpendicular. Em plano inclinado sem outras forças perpendiculares, N=mg cosθ."
+        "Seu módulo depende das demais forças e da aceleração perpendicular. Em plano inclinado sem outras forças perpendiculares, N=mg cosθ.",
+        "A força normal é a componente perpendicular da interação de contato com uma superfície. Não existe regra universal que imponha N=mg. Essa igualdade vale em situações específicas, como corpo sobre plano horizontal sem outras forças verticais e sem aceleração vertical. Em planos inclinados, a componente perpendicular do peso é mg cosθ; outras forças podem aumentar ou diminuir a normal. Uma superfície comum pode empurrar, mas não puxar o corpo por contato normal simples. Se a solução exigir normal negativa, a hipótese de contato deve ser revista. O diagrama de forças precisa distinguir normal, atrito e demais interações."
       ],
       "worked": [
         "Um bloco de 5 kg em mesa horizontal recebe força vertical adicional de 20 N para baixo: N=70 N para g=10.",
-        "Em elevador acelerando para cima a 2 m/s², uma pessoa de 60 kg recebe N=60×12=720 N."
+        "Em elevador acelerando para cima a 2 m/s², uma pessoa de 60 kg recebe N=60×12=720 N.",
+        "Problema: um bloco de 10 kg repousa sobre piso horizontal, com g=10 m/s². Uma pessoa puxa o bloco com força de 50 N inclinada 30° acima da horizontal. A componente vertical é 50 sen30°=25 N para cima. Sem aceleração vertical, N+25−100=0, resultando em N=75 N. Se a força for aplicada 30° abaixo da horizontal, a componente vertical passa a apontar para baixo e N=125 N. Em ambos os casos, o peso permanece 100 N. Se o coeficiente de atrito cinético for 0,2, os módulos seriam 15 N e 25 N, respectivamente, durante deslizamento. A orientação da força modifica o contato e, consequentemente, o atrito."
       ],
       "warnings": [
         "Não suponha N=mg em qualquer situação."
@@ -11879,11 +11911,13 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Atrito": {
       "theory": [
         "O atrito estático ajusta-se até o limite μeN; o cinético, no modelo usual, tem módulo μcN.",
-        "O sentido do atrito se opõe ao deslizamento relativo ou à sua tendência, não necessariamente ao movimento do centro de massa."
+        "O sentido do atrito se opõe ao deslizamento relativo ou à sua tendência, não necessariamente ao movimento do centro de massa.",
+        "O atrito estático responde à tendência de deslizamento relativo entre superfícies e se ajusta até um valor máximo μeN no modelo usual. Enquanto não há deslizamento, seu módulo não precisa ser igual ao máximo. O atrito cinético durante deslizamento é aproximado por μcN, com direção contrária ao movimento relativo no contato. Os coeficientes são adimensionais e dependem das superfícies e condições. A força de atrito pode permitir aceleração de um veículo ou de uma pessoa, portanto não se opõe necessariamente ao deslocamento do centro de massa. Determine primeiro se a condição estática é possível e só depois calcule a aceleração."
       ],
       "worked": [
         "Com N=100 N e μe=0,4, uma força horizontal de 25 N é equilibrada por atrito estático de 25 N.",
-        "Se o bloco desliza e μc=0,3, o atrito vale 30 N."
+        "Se o bloco desliza e μc=0,3, o atrito vale 30 N.",
+        "Problema: um bloco de 10 kg está em plano horizontal com g=10 m/s², μe=0,4 e μc=0,3. A normal é 100 N. Se a força horizontal aplicada for 30 N, o atrito estático assume 30 N e o bloco permanece em repouso, pois o máximo é 40 N. Se a força aumentar para 50 N, o limite estático será superado. Durante o deslizamento, o atrito cinético vale 30 N; a resultante é 50−30=20 N e a aceleração é 2 m/s². Se o bloco já deslizar quando a força cair para 20 N, a resultante passa a −10 N e a rapidez diminui até parar. Depois do repouso, a condição estática precisa ser reavaliada."
       ],
       "warnings": [
         "Não use μeN como valor obrigatório do atrito estático."
@@ -11895,11 +11929,13 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Plano inclinado": {
       "theory": [
         "Escolha eixos paralelo e perpendicular ao plano. O peso tem componentes mg senθ e mg cosθ.",
-        "Sem atrito e sem outras forças, a=g senθ ladeira abaixo. Com atrito cinético durante descida, a=g(senθ−μc cosθ)."
+        "Sem atrito e sem outras forças, a=g senθ ladeira abaixo. Com atrito cinético durante descida, a=g(senθ−μc cosθ).",
+        "Para resolver problemas de plano inclinado, escolha eixos paralelo e perpendicular à superfície, decompondo o peso em mg senθ ao longo da inclinação e mg cosθ perpendicularmente. Sem aceleração normal e outras forças perpendiculares, N=mg cosθ. O atrito estático pode impedir o movimento se a componente paralela não exceder μeN. Durante descida, o atrito cinético aponta para cima do plano; durante subida, aponta para baixo. A aceleração depende da soma das forças e do sentido escolhido, não apenas do ângulo. Em exercícios, confira se o corpo realmente está deslizando antes de usar o coeficiente cinético."
       ],
       "worked": [
         "Para θ=30° e g=10, um bloco sem atrito acelera a 5 m/s².",
-        "Para m=4 kg e θ=30°, a componente paralela do peso vale 20 N."
+        "Para m=4 kg e θ=30°, a componente paralela do peso vale 20 N.",
+        "Problema: um bloco de 4 kg está em rampa de 37°, adotando g=10 m/s², sen37°=0,6 e cos37°=0,8. O peso vale 40 N; suas componentes são 24 N para baixo da rampa e 32 N perpendicularmente. Se μe=0,5, o atrito estático máximo vale 16 N, insuficiente para equilíbrio. Com μc=0,25, o atrito durante a descida é 8 N. A resultante paralela é 24−8=16 N e a aceleração é 16/4=4 m/s². Partindo do repouso, após 2 s percorre 8 m e atinge 8 m/s, enquanto a rampa permitir. Se o corpo subisse inicialmente, o atrito teria o mesmo sentido da componente paralela do peso."
       ],
       "warnings": [
         "Não troque seno e cosseno quando o ângulo é medido em relação à horizontal."
@@ -11911,11 +11947,13 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Força centrípeta": {
       "theory": [
         "A aceleração radial em movimento circular é v²/r e aponta para o centro.",
-        "A resultante radial é mv²/r; pode ser fornecida por atrito, tração, gravidade ou combinação de forças. Não é uma força adicional."
+        "A resultante radial é mv²/r; pode ser fornecida por atrito, tração, gravidade ou combinação de forças. Não é uma força adicional.",
+        "A aceleração centrípeta é a componente radial da aceleração que aponta para o centro da trajetória circular. Mesmo com rapidez constante, a velocidade muda de direção e exige resultante radial. O termo centrípeta descreve a função da soma de forças reais, como tração, gravidade, normal ou atrito, e não uma interação adicional a ser desenhada no diagrama. A intensidade radial é mv²/r. Caso a rapidez varie, também pode existir aceleração tangencial. A direção da velocidade instantânea é tangente à trajetória. Em curvas horizontais, a disponibilidade de atrito pode limitar a rapidez compatível com o raio."
       ],
       "worked": [
         "Um corpo de 3 kg a 6 m/s em raio de 2 m exige resultante radial de 54 N.",
-        "Dobrar a rapidez mantendo o raio quadruplica a resultante radial."
+        "Dobrar a rapidez mantendo o raio quadruplica a resultante radial.",
+        "Problema: em uma curva horizontal idealizada de raio 50 m, um veículo de 1000 kg desloca-se a 10 m/s. A aceleração radial é 10²/50=2 m/s²; a resultante radial vale 2000 N. Se a única força horizontal disponível for atrito estático e g=10 m/s², a normal vale 10000 N. Com μe=0,4, o limite de atrito é 4000 N. O modelo fornece rapidez máxima teórica √(μeg r)=√200≈14,1 m/s, sem considerar condições reais de condução. Dobrar a rapidez inicial para 20 m/s exigiria 8000 N, acima desse limite. O resultado é exercício idealizado, não recomendação de velocidade na via. Identifique a força real que exerce o papel centrípeto."
       ],
       "warnings": [
         "Não confunda velocidade tangencial com aceleração radial."
@@ -11927,11 +11965,13 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Equilíbrio de forças": {
       "theory": [
         "Equilíbrio translacional exige ΣFx=0 e ΣFy=0, podendo ocorrer em repouso ou movimento uniforme.",
-        "Para equilíbrio estático de um corpo rígido também é necessário torque resultante nulo. O torque depende da força e do braço perpendicular."
+        "Para equilíbrio estático de um corpo rígido também é necessário torque resultante nulo. O torque depende da força e do braço perpendicular.",
+        "O equilíbrio translacional exige que a soma vetorial das forças externas seja zero. Um corpo em equilíbrio pode estar em repouso ou em movimento retilíneo uniforme. Para um corpo rígido permanecer sem aceleração angular, a soma dos torques também deve ser nula. O torque de uma força em relação a um ponto depende do braço perpendicular: τ=F d, quando d é a distância perpendicular à linha de ação. Escolher um ponto de rotação conveniente pode eliminar torques de forças desconhecidas. A condição de equilíbrio não exige ausência de forças nem torques individuais; exige compensação das resultantes."
       ],
       "worked": [
         "Uma luminária de peso 80 N suspensa por dois cabos verticais iguais recebe 40 N de cada cabo.",
-        "Em uma alavanca ideal, 20 N a 3 m equilibram 60 N a 1 m do lado oposto."
+        "Em uma alavanca ideal, 20 N a 3 m equilibram 60 N a 1 m do lado oposto.",
+        "Problema: uma barra horizontal ideal, de massa desprezível, é sustentada em dois apoios separados por 4 m. Uma carga de 120 N é aplicada a 1 m do apoio esquerdo. Denomine reações RA e RB. O equilíbrio vertical exige RA+RB=120 N. Tomando torques em relação ao apoio esquerdo, RB×4−120×1=0, logo RB=30 N. Portanto RA=90 N. Confira em relação ao apoio direito: RA×4=120×3=360 N·m. Se a carga estivesse exatamente no centro, as reações seriam 60 N cada. A soma de forças sozinha não permite encontrar ambas as reações; a condição de torque fornece a segunda equação. A solução pressupõe barra rígida ideal e apoios adequados."
       ],
       "warnings": [
         "Não conclua equilíbrio rotacional apenas pela soma nula de forças."
