@@ -702,6 +702,27 @@ async function main(){
     assert.ok(bodyPage>=0,label+": capítulo ausente no corpo: "+needle);
     assert.ok(toc.includes(needle+" "+(bodyPage+1)),label+": título ou página incorreta no sumário: "+needle);
    }
+   const themeMarkers=caseData.document.sections.filter(sec=>sec.kind==="chapter"&&sec.paragraphs.length===1&&sec.paragraphs[0]==="Bloco de estudo: "+sec.heading);
+   if(themeMarkers.length>1){
+    assert.ok(pages[0].includes(themeMarkers.length+" TEMAS"),label+": quantidade de temas ausente na capa");
+    assert.ok(body.includes("Mapa da coletânea"),label+": mapa da coletânea ausente");
+    let previousDivider=tocCount;
+    themeMarkers.forEach((marker,i)=>{
+     const block=String(i+1).padStart(2,"0");
+     const theme=normalizedPdfText(marker.heading);
+     const themeLabel=normalizedPdfText("BLOCO "+block+" - "+marker.heading);
+     assert.ok(toc.includes(themeLabel),label+": bloco ausente no sumário: "+theme);
+     const divider=pages.findIndex((text,j)=>j>previousDivider&&text.includes("BLOCO DE ESTUDO "+block+" /")&&text.includes(theme));
+     assert.ok(divider>previousDivider,label+": divisória ausente ou fora da ordem: "+theme);
+     assert.ok(toc.includes(themeLabel+" "+(divider+1)),label+": página da divisória divergente: "+theme);
+     const firstChapter=caseData.document.sections.slice(caseData.document.sections.indexOf(marker)+1).find(sec=>sec.kind==="chapter"&&/^\d{2,}\s{2}/.test(sec.heading));
+     const chapterText=normalizedPdfText(firstChapter.heading);
+     const chapterPage=pages.findIndex((text,j)=>j>divider&&text.includes(chapterText));
+     assert.ok(chapterPage>divider,label+": capítulo não inicia após a divisória: "+theme);
+     assert.ok(pages[chapterPage].includes(themeLabel),label+": identificação do tema ausente no cabeçalho: "+theme);
+     previousDivider=divider;
+    });
+   }
    assert.ok(!body.includes("Índice geral"),label+": índice redundante no corpo");
    if(caseData.format==="com-atividades"){
     const questions=body.indexOf("Atividades de fixação");
