@@ -1261,6 +1261,25 @@ http.createServer(async(req,res)=>{
  if(!allowed(req)){if(req.url.startsWith('/api/')){res.writeHead(401,{'Content-Type':'application/json'});res.end('{"error":"Acesso restrito"}');return}redirect(res,'/login');return}
  let f;
  if(req.method==='POST'){try{f=await formBody(req);if(!eq(f.get('csrf')||'',sessionCsrf(req))){html(res,403,'Sessão de formulário inválida. <a href="/">Voltar ao painel</a>');return}}catch{html(res,400,'Formulário inválido.');return}}
+ if(req.method==='GET'&&incomingUrl.pathname==='/atlas-cadastros'){
+  try{
+   const base=new URL(process.env.ATLAS_SUPABASE_URL||'');
+   const key=process.env.ATLAS_SUPABASE_ADMIN_KEY;
+   if(base.protocol!=='https:'||!base.hostname.endsWith('.supabase.co')||!key)throw Error('Configuração indisponível');
+   const users=new Map();let complete=false;
+   for(let page=1;page<=100;page++){
+    const response=await fetch(base.origin+'/auth/v1/admin/users?page='+page+'&per_page=1000',{headers:{apikey:key,Authorization:'Bearer '+key},signal:AbortSignal.timeout(15000)});
+    if(!response.ok)throw Error('Consulta indisponível');
+    const data=await response.json();if(!Array.isArray(data.users))throw Error('Resposta inválida');
+    for(const u of data.users)if(u.user_metadata?.app==='eduverso'&&u.user_metadata?.signup_source==='atlas_gratuito'&&typeof u.id==='string')users.set(u.id,u);
+    if(data.users.length<1000){complete=true;break}
+   }
+   if(!complete)throw Error('Paginação incompleta');
+   const rows=[...users.values()].sort((a,b)=>String(b.created_at).localeCompare(String(a.created_at)));
+   const confirmed=rows.filter(u=>u.email_confirmed_at).length;
+   html(res,200,'<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Atlas gratuito | Intelligence</title><style>body{font:16px system-ui;background:#101525;color:#eee;margin:0;padding:24px}a{color:#b9a7ff}main{max-width:1200px;margin:auto}.stats{display:flex;gap:16px;flex-wrap:wrap}.stats article{background:#20283b;padding:20px;border-radius:12px;flex:1;min-width:140px}strong{display:block;font-size:30px}table{border-collapse:collapse;width:100%}td,th{padding:12px;text-align:left;border-bottom:1px solid #394155}.scroll{overflow:auto}</style><main><a href="/">← Intelligence</a><h1>Atlas gratuito · Aquisição</h1><p>Fonte: Supabase Auth. Origem declarada no cadastro; não equivale a compra nem a uso ativo.</p><div class="stats"><article>Total<strong>'+rows.length+'</strong></article><article>Confirmados<strong>'+confirmed+'</strong></article><article>Pendentes<strong>'+(rows.length-confirmed)+'</strong></article></div><p>Consulta atualizada em '+esc(new Date().toISOString())+'</p><div class="scroll"><table><thead><tr><th>Nome</th><th>E-mail</th><th>Cadastro</th><th>Confirmação</th><th>Último login</th></tr></thead><tbody>'+rows.map(u=>'<tr>'+[u.user_metadata?.full_name,u.email,u.created_at,u.email_confirmed_at?'Confirmado':'Pendente',u.last_sign_in_at||'—'].map(v=>'<td>'+esc(String(v||'—'))+'</td>').join('')+'</tr>').join('')+'</tbody></table></div></main></html>');return;
+  }catch{html(res,503,'<h1>Cadastros indisponíveis</h1><p>Não foi possível consultar a fonte. Nenhum total estimado foi apresentado.</p><a href="/">Voltar</a>');return}
+ }
  if(req.method==='GET'&&incomingUrl.pathname==='/'&&incomingUrl.searchParams.get('view')==='builder'){res.setHeader('Content-Security-Policy',"default-src 'none'; script-src 'self'; connect-src 'self'; img-src 'self'; style-src 'unsafe-inline'; form-action 'self'; frame-ancestors 'none'; base-uri 'none'");html(res,200,builderPage(sessionCsrf(req)));return}
  if(req.method==='GET'&&incomingUrl.pathname==='/assets/funnel-builder.js'){res.setHeader('Content-Type','application/javascript; charset=utf-8');res.end('try{('+builderClient.toString()+')()}catch(e){const s=document.getElementById("status");if(s)s.textContent="Falha ao iniciar o editor. Atualize a página.";console.error(e)}');return}
  if(req.method==='GET'&&incomingUrl.pathname==='/api/funnel-plans'){const plans=db.prepare('SELECT graph FROM funnel_plans ORDER BY updated_at DESC LIMIT 50').all().map(x=>JSON.parse(x.graph));json(res,200,{ok:true,plans});return}
