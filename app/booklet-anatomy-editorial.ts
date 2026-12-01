@@ -1624,7 +1624,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
   "Anatomia do Cérebro": {
     "Hemisférios cerebrais": {
       "theory": [
-        "Os hemisférios cerebrais apresentam córtex, substância branca e núcleos profundos. Sulcos e giros organizam a superfície; comissuras como o corpo caloso conectam regiões dos dois hemisférios. Muitas funções dependem de redes bilaterais com especializações relativas."
+        "Os hemisférios cerebrais apresentam córtex, substância branca e núcleos profundos. Sulcos e giros organizam a superfície; comissuras como o corpo caloso conectam regiões dos dois hemisférios. Muitas funções dependem de redes bilaterais com especializações relativas.",
+        "O telencéfalo compreende dois hemisférios separados em grande parte pela fissura longitudinal e interligados por comissuras. O córtex constitui uma camada superficial de substância cinzenta, enquanto a substância branca subjacente contém fibras que conectam regiões corticais e estruturas profundas. Fibras de associação unem regiões do mesmo hemisfério, fibras comissurais comunicam os dois lados e fibras de projeção relacionam o córtex a outras partes do sistema nervoso. Núcleos profundos, como os componentes dos núcleos da base, participam de circuitos integrados de controle motor e outras funções.",
+        "Sulcos delimitam regiões anatômicas, incluindo os lobos frontal, parietal, temporal e occipital; a ínsula situa-se profundamente ao sulco lateral. Em uma atividade, compare uma secção coronal com uma vista lateral de um hemisfério. Na vista lateral, identifique sulcos e giros; na secção, diferencie córtex, substância branca e estruturas profundas. O corpo caloso estabelece comunicação inter-hemisférica, mas não é a única via de conexão. A lateralização de determinadas funções é relativa e apresenta variação individual. Não utilize a divisão popular de um hemisfério exclusivamente lógico e outro exclusivamente criativo: as atividades complexas dependem da integração de múltiplas redes."
       ],
       "worked": [
         "Informações motoras e sensoriais de grande parte do corpo relacionam-se predominantemente ao hemisfério contralateral por cruzamentos em vias específicas."
@@ -1638,7 +1640,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Lobo frontal": {
       "theory": [
-        "Lobo frontal situa-se anteriormente ao sulco central e inclui córtex motor primário, regiões pré-motoras e áreas pré-frontais. Participa do controle motor, planejamento, regulação comportamental e outras funções executivas."
+        "Lobo frontal situa-se anteriormente ao sulco central e inclui córtex motor primário, regiões pré-motoras e áreas pré-frontais. Participa do controle motor, planejamento, regulação comportamental e outras funções executivas.",
+        "O lobo frontal ocupa a região anterior do hemisfério e relaciona-se posteriormente ao sulco central. O giro pré-central contém o córtex motor primário, que participa da execução de movimentos voluntários por meio de conexões descendentes. Regiões pré-motoras e motoras suplementares contribuem para seleção, preparação e organização de sequências de movimentos. Áreas pré-frontais estabelecem conexões extensas com regiões corticais e subcorticais, participando de planejamento, atenção, memória de trabalho e regulação de comportamentos. Regiões frontais inferiores também integram redes relacionadas à linguagem, com lateralização variável.",
+        "Em uma atividade, identifique o sulco central e compare os giros pré-central e pós-central. O primeiro é associado principalmente à organização de sinais motores, enquanto o segundo recebe informações somatossensoriais. A representação corporal no córtex motor não é proporcional ao tamanho físico dos segmentos, pois depende de fatores como complexidade de controle. Diferencie a produção de um movimento da elaboração de uma estratégia para executá-lo, reconhecendo a participação de circuitos distribuídos. Os núcleos da base, cerebelo e vias sensoriais contribuem para ajustes motores. O lobo frontal não constitui uma estrutura funcionalmente homogênea, e sua anatomia deve ser compreendida por meio das conexões entre diferentes regiões."
       ],
       "worked": [
         "O giro pré-central contém córtex motor primário com organização somatotópica; áreas pré-frontais integram informações relevantes a decisões e controle de ações."
@@ -1652,7 +1656,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Lobo parietal": {
       "theory": [
-        "Lobo parietal situa-se posteriormente ao sulco central e superiormente ao sulco lateral em grande parte da superfície hemisférica. Inclui córtex somatossensorial primário e regiões de integração espacial e multissensorial."
+        "Lobo parietal situa-se posteriormente ao sulco central e superiormente ao sulco lateral em grande parte da superfície hemisférica. Inclui córtex somatossensorial primário e regiões de integração espacial e multissensorial.",
+        "O lobo parietal localiza-se posteriormente ao sulco central e inclui o giro pós-central e regiões parietais superiores e inferiores. O córtex somatossensorial primário apresenta organização relacionada à representação de segmentos corporais e recebe informações processadas por vias ascendentes e núcleos talâmicos. Outras regiões parietais integram dados visuais, táteis, proprioceptivos e informações relacionadas à posição corporal. Na face medial, o lóbulo paracentral inclui representações motoras e sensitivas associadas principalmente ao membro inferior.",
+        "Em uma atividade, compare o reconhecimento do contato de um objeto com a mão e a identificação de sua forma sem utilização da visão. A primeira situação envolve detecção e localização de estímulos; a segunda exige integração de características táteis e proprioceptivas em circuitos mais amplos. Identifique a diferença entre uma área sensorial primária e uma área associativa. A representação espacial e o direcionamento da atenção também dependem de conexões parietais com regiões frontais e outras estruturas. Não confunda a região parietal do córtex com o osso parietal: suas delimitações não correspondem exatamente. A interpretação anatômica deve reconhecer que diferentes componentes da percepção são processados por redes distribuídas e interdependentes."
       ],
       "worked": [
         "O giro pós-central recebe informações somatossensoriais organizadas em mapas corporais, enquanto áreas associativas integram diferentes modalidades para orientação espacial."
@@ -1666,7 +1672,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Lobo temporal": {
       "theory": [
-        "Lobo temporal localiza-se inferiormente ao sulco lateral na superfície lateral cerebral. Inclui regiões auditivas, áreas de reconhecimento e estruturas temporais mediais relacionadas à memória e à emoção."
+        "Lobo temporal localiza-se inferiormente ao sulco lateral na superfície lateral cerebral. Inclui regiões auditivas, áreas de reconhecimento e estruturas temporais mediais relacionadas à memória e à emoção.",
+        "O lobo temporal estende-se inferiormente ao sulco lateral, com regiões laterais, inferiores e mediais que apresentam funções distintas. Os giros temporais transversos localizam-se em uma região relativamente profunda e incluem o córtex auditivo primário. Áreas temporais associativas participam da análise de sons, reconhecimento de objetos e processamento de informações relacionadas à linguagem. Na região medial, a formação hipocampal e estruturas associadas integram circuitos de memória. O complexo amigdaloide ocupa posição anterior e estabelece conexões com áreas corticais, hipotalâmicas e outras regiões subcorticais.",
+        "Em uma atividade, compare a detecção de um som com a compreensão de uma frase falada. A primeira depende de vias auditivas e processamento cortical inicial; a segunda exige integração com redes linguísticas e conhecimentos prévios. Localize a formação hipocampal em uma secção coronal e diferencie-a das regiões auditivas situadas mais lateralmente. A percepção de uma experiência e sua posterior recordação constituem processos relacionados, mas não idênticos. A especialização de determinadas regiões para aspectos da linguagem apresenta variações entre indivíduos. O lobo temporal não é exclusivamente responsável pela memória ou audição, pois essas funções dependem de circuitos que atravessam limites lobares e incluem estruturas profundas."
       ],
       "worked": [
         "Giros temporais transversos contêm regiões auditivas primárias; estruturas hipocampais mediais participam da formação de determinadas memórias declarativas."
@@ -1680,7 +1688,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Lobo occipital": {
       "theory": [
-        "Lobo occipital ocupa região posterior dos hemisférios e contém córtex visual primário e áreas visuais associativas. O córtex visual primário relaciona-se ao sulco calcarino na face medial."
+        "Lobo occipital ocupa região posterior dos hemisférios e contém córtex visual primário e áreas visuais associativas. O córtex visual primário relaciona-se ao sulco calcarino na face medial.",
+        "O lobo occipital ocupa a extremidade posterior do hemisfério e contém regiões especializadas no processamento visual. O córtex visual primário situa-se principalmente nas margens do sulco calcarino na face medial. As radiações ópticas provenientes do corpo geniculado lateral conduzem informações organizadas conforme posições no campo visual. A representação cortical é retinotópica: posições próximas no campo visual relacionam-se de maneira organizada a regiões corticais, embora a distribuição não seja proporcional à extensão física de todas as áreas retinianas.",
+        "Após o processamento inicial, conexões com regiões temporais e parietais participam de diferentes aspectos da percepção, como reconhecimento de características de objetos e análise de relações espaciais. Em uma atividade, acompanhe informações provenientes do hemicampo visual esquerdo até o trato óptico e o córtex visual direitos. Diferencie esse conceito da representação de informações provenientes exclusivamente do olho esquerdo. A visão depende da integração bilateral das informações e do cruzamento parcial das fibras no quiasma. Uma segunda comparação pode distinguir a percepção de cor ou forma da localização de um objeto no espaço. Embora relacionadas a redes parcialmente diferenciadas, essas tarefas não são completamente independentes. O lobo occipital processa sinais visuais, mas não atua isoladamente na construção de experiências perceptivas."
       ],
       "worked": [
         "Informações do hemicampo visual contralateral são representadas em cada córtex visual primário, com organização retinotópica e grande representação de regiões centrais do campo visual."
@@ -1694,7 +1704,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Cerebelo": {
       "theory": [
-        "Cerebelo situa-se na fossa craniana posterior, dorsalmente à ponte e ao bulbo. Possui hemisférios, vermis, córtex e núcleos profundos conectados ao tronco por pedúnculos cerebelares. Participa de coordenação, aprendizagem motora e funções não motoras."
+        "Cerebelo situa-se na fossa craniana posterior, dorsalmente à ponte e ao bulbo. Possui hemisférios, vermis, córtex e núcleos profundos conectados ao tronco por pedúnculos cerebelares. Participa de coordenação, aprendizagem motora e funções não motoras.",
+        "O cerebelo possui uma região mediana denominada vermis e hemisférios laterais, com superfície organizada em folhas e fissuras. Seu córtex apresenta camadas molecular, de células de Purkinje e granulosa, relacionadas a circuitos especializados de processamento. As células de Purkinje constituem a principal via de saída do córtex cerebelar e influenciam núcleos profundos e determinadas estruturas vestibulares. Os pedúnculos cerebelares superior, médio e inferior conectam o cerebelo ao tronco encefálico, transportando conjuntos diferentes de fibras aferentes e eferentes.",
+        "A organização funcional inclui circuitos associados ao equilíbrio, à regulação postural e à coordenação de movimentos. Informações sobre o estado corporal e comandos motores permitem ajustes durante a execução e aprendizagem de ações. Em uma atividade, compare a intenção de alcançar um objeto com as pequenas correções necessárias para que a mão chegue ao alvo. Essas correções dependem de redes que incluem o cerebelo, mas não significam que ele seja o único responsável pelo movimento voluntário. Identifique a diferença entre gerar força muscular e ajustar sua intensidade e temporização. Funções cognitivas também apresentam relações com circuitos cerebelares. A anatomia cerebelar deve ser compreendida como integração de entradas, processamento cortical e saídas, e não como simples centro isolado de equilíbrio."
       ],
       "worked": [
         "Circuitos cerebelares comparam informações sensoriais e comandos relacionados ao movimento, contribuindo para ajustes de precisão e temporização."
@@ -1708,7 +1720,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Mesencéfalo": {
       "theory": [
-        "Mesencéfalo é a porção superior do tronco encefálico, entre diencéfalo e ponte. Inclui tectum com colículos, tegmento e pedúnculos cerebrais; o aqueduto cerebral atravessa a região."
+        "Mesencéfalo é a porção superior do tronco encefálico, entre diencéfalo e ponte. Inclui tectum com colículos, tegmento e pedúnculos cerebrais; o aqueduto cerebral atravessa a região.",
+        "O mesencéfalo conecta o diencéfalo à ponte e envolve o aqueduto cerebral, que comunica o terceiro e o quarto ventrículos. Dorsalmente ao aqueduto encontra-se o teto, formado por regiões relacionadas aos colículos superiores e inferiores. O tegmento inclui núcleos e vias ascendentes e descendentes, enquanto porções ventrais dos pedúnculos cerebrais contêm fibras de projeção. A substância negra participa de circuitos relacionados aos núcleos da base, e o núcleo rubro integra conexões motoras. Núcleos associados aos nervos oculomotor e troclear também se relacionam ao mesencéfalo.",
+        "Em uma atividade, compare uma vista dorsal do tronco encefálico com uma secção transversal mesencefálica. Na primeira, localize os colículos; na segunda, identifique a relação entre aqueduto, teto e tegmento. Os colículos superiores participam da orientação para estímulos e da coordenação de movimentos relacionados ao olhar, enquanto os inferiores integram etapas da via auditiva. Diferencie essas funções da percepção consciente processada em redes corticais. O mesencéfalo também contém circuitos associados à modulação de estados comportamentais e outras funções. Sua anatomia reúne estruturas de passagem e processamento local, de modo que não deve ser descrito apenas como conexão passiva entre regiões superiores e inferiores."
       ],
       "worked": [
         "Colículos superiores participam de circuitos de orientação visual e movimentos associados; colículos inferiores integram vias auditivas. A substância negra participa de circuitos motores."
@@ -1722,7 +1736,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Ponte": {
       "theory": [
-        "Ponte situa-se entre mesencéfalo e bulbo e apresenta base pontina e tegmento. Núcleos pontinos e fibras transversas contribuem para comunicação corticocerebelar; diversas vias e núcleos cranianos relacionam-se à região."
+        "Ponte situa-se entre mesencéfalo e bulbo e apresenta base pontina e tegmento. Núcleos pontinos e fibras transversas contribuem para comunicação corticocerebelar; diversas vias e núcleos cranianos relacionam-se à região.",
+        "A ponte apresenta uma superfície ventral proeminente, relacionada à base pontina, e uma região dorsal denominada tegmento. Núcleos pontinos recebem informações de regiões corticais e estabelecem conexões com o cerebelo. Fibras transversas seguem principalmente pelo pedúnculo cerebelar médio, enquanto sistemas longitudinais atravessam o tronco encefálico e conectam diferentes níveis do sistema nervoso. A região dorsal da ponte relaciona-se ao assoalho do quarto ventrículo. Núcleos e fibras associados a diferentes nervos cranianos também se situam na ponte e em suas regiões de transição.",
+        "Em uma atividade, acompanhe uma informação cortical relacionada ao planejamento de movimento até os núcleos pontinos e posteriormente ao cerebelo. Identifique a diferença entre a passagem de uma fibra e uma estação de comunicação sináptica. Compare esse circuito com vias sensitivas ascendentes que atravessam a região em direção a níveis superiores. Circuitos pontinos também contribuem para coordenação de padrões respiratórios, estados de vigília e funções relacionadas à face e aos movimentos oculares. A ponte não é exclusivamente uma estrutura de transporte, pois contém redes locais integradas a funções fundamentais. Sua delimitação anatômica entre mesencéfalo e bulbo auxilia o estudo sistemático do tronco encefálico."
       ],
       "worked": [
         "Informação de áreas corticais pode chegar a núcleos pontinos e seguir ao cerebelo por fibras que atravessam o pedúnculo cerebelar médio."
@@ -1736,7 +1752,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Bulbo": {
       "theory": [
-        "Bulbo ou medula oblonga é porção inferior do tronco encefálico, contínua com a medula espinal. Contém pirâmides, olivas e circuitos relevantes ao controle autonômico, respiratório e cardiovascular."
+        "Bulbo ou medula oblonga é porção inferior do tronco encefálico, contínua com a medula espinal. Contém pirâmides, olivas e circuitos relevantes ao controle autonômico, respiratório e cardiovascular.",
+        "A medula oblonga apresenta continuidade inferior com a medula espinal e superior com a ponte. Na superfície anterior, as pirâmides correspondem a conjuntos de fibras descendentes relacionadas ao controle motor. Lateralmente, as olivas relacionam-se aos núcleos olivares inferiores, que estabelecem conexões importantes com o cerebelo. Na região dorsal, partes do bulbo contribuem para o assoalho do quarto ventrículo, enquanto segmentos caudais relacionam-se ao canal central. Núcleos associados a nervos cranianos e circuitos autonômicos distribuem-se em diferentes níveis.",
+        "Em uma atividade, diferencie uma via de projeção que atravessa o bulbo de um núcleo onde informações são recebidas e processadas. A decussação de grande parte das fibras corticoespinais exemplifica uma mudança de lado em vias descendentes. Outras vias cruzam em regiões diferentes, portanto não atribua ao mesmo nível todos os cruzamentos neurais. Circuitos bulbares participam do controle respiratório e cardiovascular e da coordenação de reflexos relacionados à deglutição e proteção das vias aéreas. Essas funções dependem de integração com regiões pontinas, medulares e superiores. O estudo da anatomia bulbar exige reconhecer a proximidade entre vias motoras, sensitivas e núcleos regulatórios, evitando a ideia de centros funcionais completamente independentes."
       ],
       "worked": [
         "Grande parte das fibras corticoespinais cruza na decussação das pirâmides caudais. Núcleos bulbares participam de reflexos como deglutição e ajustes cardiovasculares."
@@ -1750,7 +1768,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Hipocampo e amígdala": {
       "theory": [
-        "Hipocampo integra a formação hipocampal na região temporal medial e participa de memória declarativa e espacial. Complexo amigdaloide situa-se mais anteriormente na região temporal medial e contribui para avaliação de relevância emocional e aprendizagem associativa."
+        "Hipocampo integra a formação hipocampal na região temporal medial e participa de memória declarativa e espacial. Complexo amigdaloide situa-se mais anteriormente na região temporal medial e contribui para avaliação de relevância emocional e aprendizagem associativa.",
+        "A formação hipocampal situa-se na região temporal medial e inclui o hipocampo propriamente dito, giro denteado e subículo. Suas conexões com o córtex entorrinal e outras estruturas participam da integração de informações necessárias à formação de memórias declarativas. O complexo amigdaloide reúne diferentes núcleos localizados anteriormente em relação a grande parte da formação hipocampal. Suas conexões com hipotálamo, córtex pré-frontal e outras regiões contribuem para avaliação de estímulos, aprendizagem associativa e organização de respostas comportamentais e autonômicas.",
+        "Em uma atividade, compare a recordação do local e da sequência de acontecimentos de uma experiência com a aprendizagem de que determinado estímulo possui relevância emocional. A primeira envolve circuitos hipocampais, enquanto a segunda pode envolver circuitos amigdaloides, sem excluir outras regiões. Diferencie a formação de uma memória de seu armazenamento e recuperação ao longo do tempo. Essas etapas dependem de redes distribuídas e não correspondem a um arquivo localizado integralmente em uma única estrutura. A amígdala não constitui um centro exclusivo de medo, pois participa de diferentes avaliações de relevância e aprendizagem. O hipocampo também contribui para representação espacial. A proximidade anatômica dessas estruturas não significa que suas funções sejam equivalentes."
       ],
       "worked": [
         "Formação de memórias episódicas envolve circuitos hipocampais; aprendizagem de associações emocionais envolve, entre outras estruturas, núcleos amigdaloides e suas conexões."
@@ -1766,7 +1786,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
   "Anatomia Integrada": {
     "Troca gasosa e circulação": {
       "theory": [
-        "Alvéolos e capilares pulmonares formam uma interface de troca por difusão, conectada aos circuitos cardíacos. Ventilação e perfusão adequadas permitem transporte de oxigênio aos tecidos e remoção de dióxido de carbono."
+        "Alvéolos e capilares pulmonares formam uma interface de troca por difusão, conectada aos circuitos cardíacos. Ventilação e perfusão adequadas permitem transporte de oxigênio aos tecidos e remoção de dióxido de carbono.",
+        "A ventilação conduz ar até regiões alveolares, enquanto o fluxo sanguíneo pulmonar leva hemácias e plasma aos capilares adjacentes. Gradientes de pressão parcial favorecem a difusão de oxigênio do alvéolo para o sangue e de dióxido de carbono em sentido oposto, em condições habituais. A hemoglobina transporta grande parte do oxigênio sanguíneo, enquanto o dióxido de carbono circula em diferentes formas, incluindo bicarbonato. O sangue oxigenado retorna ao coração esquerdo e é distribuído aos tecidos pela circulação sistêmica.",
+        "Em uma atividade, desenhe dois circuitos conectados pelo coração e marque onde ocorre a passagem de gases entre alvéolos e sangue e entre sangue e tecidos. Diferencie ventilação, difusão, perfusão e transporte: cada etapa possui mecanismos próprios e pode influenciar o resultado global. Uma região alveolar ventilada sem fluxo sanguíneo adequado não contribui da mesma maneira para a oxigenação que outra com ventilação e perfusão correspondentes. Nos tecidos, o fornecimento depende do fluxo sanguíneo e do conteúdo arterial de oxigênio, entre outros fatores. O sistema cardiovascular não produz oxigênio e o sistema respiratório não distribui diretamente sangue. A integração das duas estruturas permite manter trocas necessárias ao metabolismo celular."
       ],
       "worked": [
         "O ventrículo direito envia sangue à rede capilar alveolar; após troca gasosa, veias pulmonares retornam sangue ao átrio esquerdo, que o encaminha ao ventrículo esquerdo e à circulação sistêmica."
@@ -1780,7 +1802,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Controle nervoso cardíaco": {
       "theory": [
-        "O coração possui sistema intrínseco de condução, incluindo nós sinoatrial e atrioventricular e vias especializadas. O sistema nervoso autônomo modula frequência, condução e contratilidade conforme receptores e tecidos envolvidos."
+        "O coração possui sistema intrínseco de condução, incluindo nós sinoatrial e atrioventricular e vias especializadas. O sistema nervoso autônomo modula frequência, condução e contratilidade conforme receptores e tecidos envolvidos.",
+        "O nó sinoatrial apresenta células especializadas capazes de gerar atividade elétrica espontânea em condições habituais. A propagação atrial e a passagem pelo nó atrioventricular permitem coordenar a ativação das câmaras. O feixe atrioventricular, seus ramos e a rede de Purkinje contribuem para distribuir o estímulo pelo miocárdio ventricular. A inervação autonômica modifica propriedades desse sistema, mas não é necessária para originar cada impulso em um coração com automatismo preservado. Receptores específicos mediam as respostas a sinais simpáticos e parassimpáticos.",
+        "Em uma atividade, diferencie frequência cardíaca, velocidade de condução atrioventricular e força de contração. A atividade simpática pode aumentar as três propriedades, enquanto a influência vagal atua especialmente sobre regiões nodais. Barorreceptores arteriais enviam informações a circuitos do tronco encefálico que participam dos ajustes autonômicos da circulação. Compare uma alteração de frequência causada por modulação nervosa com a sequência anatômica que propaga o estímulo dentro do coração. A atividade elétrica precede e coordena eventos contráteis, mas não corresponde diretamente à ejeção de sangue. O controle cardiovascular envolve integração de propriedades intrínsecas do miocárdio, sinais neurais, mediadores circulantes e condições mecânicas das câmaras."
       ],
       "worked": [
         "Estímulo simpático pode aumentar frequência cardíaca e contratilidade; influência parassimpática vagal reduz especialmente frequência do nó sinoatrial e condução atrioventricular."
@@ -1794,7 +1818,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Rins e pressão arterial": {
       "theory": [
-        "Os rins influenciam pressão arterial por regulação de sódio e água e por sistemas hormonais, como renina-angiotensina-aldosterona. Aparelho justaglomerular integra sinais de perfusão, composição tubular e estímulos simpáticos."
+        "Os rins influenciam pressão arterial por regulação de sódio e água e por sistemas hormonais, como renina-angiotensina-aldosterona. Aparelho justaglomerular integra sinais de perfusão, composição tubular e estímulos simpáticos.",
+        "A regulação de longo prazo da pressão arterial relaciona-se ao equilíbrio entre ingestão e excreção de água e sódio, que influencia o volume extracelular e circulatório. No aparelho justaglomerular, células especializadas próximas à arteríola aferente e à mácula densa participam da detecção de sinais relacionados à perfusão e à composição tubular. A renina promove uma etapa inicial do sistema renina-angiotensina, cujos produtos influenciam resistência vascular, secreção de aldosterona e outros mecanismos regulatórios. Esses sinais interagem com a atividade simpática e hormônios envolvidos no balanço hídrico.",
+        "Em uma atividade, represente uma redução hipotética de perfusão renal e identifique como sinais locais podem favorecer a liberação de renina. Diferencie o efeito de alterações de resistência vascular, que modifica a hemodinâmica, da retenção de sódio e água, que modifica o balanço de volume. A resposta final depende de fatores como função renal, estado circulatório e mecanismos compensatórios. O controle da pressão não é realizado exclusivamente pelo rim, pois coração, vasos e sistema nervoso participam em diferentes escalas temporais. A descrição de uma resposta fisiológica não permite presumir que sua ativação seja sempre benéfica em condições de doença. O esquema organiza mecanismos anatômicos e fisiológicos, sem orientar intervenções individuais."
       ],
       "worked": [
         "Em condições fisiológicas específicas, redução da perfusão renal pode estimular renina, iniciando vias que contribuem para ajustes vasculares e conservação de sódio."
@@ -1808,7 +1834,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Digestão e fígado": {
       "theory": [
-        "O intestino absorve nutrientes que, em grande parte, alcançam o fígado pelo sistema porta hepático. O fígado processa, armazena e redistribui nutrientes e produz bile para auxiliar digestão de lipídios."
+        "O intestino absorve nutrientes que, em grande parte, alcançam o fígado pelo sistema porta hepático. O fígado processa, armazena e redistribui nutrientes e produz bile para auxiliar digestão de lipídios.",
+        "O intestino delgado recebe secreções digestivas e apresenta uma superfície especializada para absorção. Nutrientes como monossacarídeos e aminoácidos atravessam o epitélio e alcançam capilares que drenam, em grande parte, para a veia porta hepática. O sangue portal chega aos sinusoides, onde se relaciona a hepatócitos e outras células do fígado. A artéria hepática acrescenta suprimento arterial, e o fluxo deixa o órgão pelas veias hepáticas. Os produtos absorvidos não seguem todos pelo mesmo trajeto, pois muitos lipídios de cadeia longa ingressam inicialmente na circulação linfática.",
+        "Em uma atividade, compare o percurso de uma molécula de glicose absorvida pelo intestino com o de um quilomícron. Identifique a circulação porta no primeiro caso e a via linfática no segundo. O fígado participa do processamento e armazenamento de nutrientes, com regulação dependente do estado alimentar e de sinais hormonais. Sua produção de bile integra um fluxo diferente, direcionado aos ductos biliares e ao duodeno. Diferencie a passagem de sangue pelos sinusoides da secreção de bile pelos canalículos. Essa organização demonstra que digestão, absorção e metabolismo hepático são etapas complementares, mas anatomicamente distintas."
       ],
       "worked": [
         "Após refeição rica em carboidratos, glicose absorvida chega pela circulação porta e pode participar da síntese de glicogênio hepático, conforme regulação metabólica."
@@ -1822,7 +1850,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Pâncreas e glicemia": {
       "theory": [
-        "O pâncreas endócrino integra regulação da glicemia por secreção de insulina e glucagon, entre outros sinais. Fígado, músculo e tecido adiposo respondem de modos distintos conforme estado nutricional e hormonal."
+        "O pâncreas endócrino integra regulação da glicemia por secreção de insulina e glucagon, entre outros sinais. Fígado, músculo e tecido adiposo respondem de modos distintos conforme estado nutricional e hormonal.",
+        "A concentração de glicose no sangue resulta da interação entre absorção intestinal, utilização pelos tecidos, armazenamento e produção endógena. Ilhotas pancreáticas liberam hormônios em resposta a sinais nutricionais, neurais e locais. A insulina modifica processos de transporte e metabolismo em tecidos sensíveis, incluindo músculo esquelético e tecido adiposo, e favorece determinadas vias de armazenamento hepático. O glucagon atua principalmente no fígado, contribuindo para disponibilização de glicose em situações fisiológicas apropriadas. Outros hormônios e mecanismos regulatórios também influenciam o equilíbrio.",
+        "Em uma atividade, compare um período após alimentação com um intervalo sem ingestão de nutrientes. Represente mudanças relativas nos sinais pancreáticos e nos fluxos de glicose entre intestino, sangue, fígado e músculo. Diferencie captação celular de armazenamento como glicogênio e de utilização energética. A presença de insulina não significa que todos os tecidos dependam dela da mesma maneira para captar glicose. O fígado também pode produzir glicose por vias específicas, conforme o contexto metabólico. A regulação é dinâmica e não corresponde a dois estados rigidamente opostos. Valores glicêmicos individuais precisam de interpretação clínica adequada; este esquema descreve a integração funcional entre pâncreas e tecidos-alvo, sem estabelecer diagnóstico ou conduta."
       ],
       "worked": [
         "Após refeição, insulina favorece armazenamento energético e, em tecidos sensíveis, captação de glicose; durante jejum, glucagon contribui para produção hepática de glicose."
@@ -1836,7 +1866,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Pele e termorregulação": {
       "theory": [
-        "Pele integra trocas térmicas por sua vascularização, glândulas sudoríparas e propriedades de barreira. Circuitos hipotalâmicos e respostas autonômicas coordenam ajustes em diferentes condições ambientais."
+        "Pele integra trocas térmicas por sua vascularização, glândulas sudoríparas e propriedades de barreira. Circuitos hipotalâmicos e respostas autonômicas coordenam ajustes em diferentes condições ambientais.",
+        "A manutenção da temperatura envolve produção metabólica de calor e trocas com o ambiente por radiação, condução, convecção e evaporação. Sensores periféricos e centrais fornecem informações a circuitos regulatórios que incluem regiões hipotalâmicas. A vascularização cutânea permite modificar a transferência de calor do interior corporal à superfície. Glândulas sudoríparas écrinas liberam fluido cuja evaporação pode retirar energia térmica. A quantidade de calor efetivamente perdida depende também do ambiente e das características da superfície corporal.",
+        "Em uma atividade, compare dois ambientes de mesma temperatura, um seco e outro muito úmido. A produção de suor pode ocorrer em ambos, mas a capacidade de evaporação pode diferir. Distinga produção de suor de resfriamento efetivo. Em condições frias, redução do fluxo sanguíneo cutâneo pode diminuir a transferência de calor e mecanismos musculares podem contribuir para produção térmica. O controle envolve respostas autonômicas e comportamentais, não apenas propriedades da pele. A temperatura central e a temperatura superficial não são medidas equivalentes, pois a distribuição de calor depende da circulação e de outros fatores. A regulação térmica exemplifica a integração entre tegumento, sistema nervoso, vasos e metabolismo muscular."
       ],
       "worked": [
         "Em calor, vasodilatação cutânea pode facilitar transferência térmica à superfície e evaporação do suor pode remover calor. Em frio, vasoconstrição reduz parte das perdas."
@@ -1850,7 +1882,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Músculos e ossos": {
       "theory": [
-        "Ossos atuam como estruturas de suporte e alavancas; articulações permitem ou limitam movimentos. Músculos esqueléticos produzem força de tração transmitida por tendões e coordenada por sistemas neurais."
+        "Ossos atuam como estruturas de suporte e alavancas; articulações permitem ou limitam movimentos. Músculos esqueléticos produzem força de tração transmitida por tendões e coordenada por sistemas neurais.",
+        "O tecido ósseo fornece sustentação e superfícies de inserção para músculos, enquanto articulações organizam relações móveis ou relativamente estáveis entre segmentos. Músculos esqueléticos geram tensão por interação entre filamentos contráteis e transmitem força por tecidos conjuntivos e tendões. A distância perpendicular entre a linha de ação da força e o eixo articular influencia o torque produzido. A geometria das articulações, o comprimento muscular e o posicionamento do segmento modificam as condições mecânicas durante uma atividade.",
+        "Em uma atividade, compare a extensão do joelho com a flexão do cotovelo. Identifique o eixo articular aproximado, os músculos participantes e as estruturas que transmitem suas forças ao osso. O movimento resulta da soma de torques musculares e externos, e não apenas da contração de um único músculo. Músculos antagonistas podem atuar simultaneamente para contribuir para estabilidade e controle, enquanto informações proprioceptivas auxiliam a coordenação neural. Ligamentos participam da estabilidade passiva e não são responsáveis pela geração de força contrátil muscular. Diferencie contração muscular de movimento articular: um músculo pode gerar tensão sem produzir deslocamento visível. A análise integrada relaciona anatomia, biomecânica e controle motor."
       ],
       "worked": [
         "Na extensão do joelho, músculos do quadríceps transmitem força ao mecanismo extensor associado à patela e ao ligamento patelar, produzindo torque articular."
@@ -1864,7 +1898,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Imunidade e linfa": {
       "theory": [
-        "Vasos linfáticos transportam fluido, antígenos e células provenientes de tecidos. Linfonodos organizam encontros entre células apresentadoras e linfócitos, permitindo integração de respostas locais e adaptativas."
+        "Vasos linfáticos transportam fluido, antígenos e células provenientes de tecidos. Linfonodos organizam encontros entre células apresentadoras e linfócitos, permitindo integração de respostas locais e adaptativas.",
+        "A rede linfática recolhe parte do líquido intersticial e transporta macromoléculas, antígenos e determinadas células aos órgãos linfoides associados à drenagem. Linfonodos recebem linfa por vasos aferentes, enquanto linfócitos podem chegar também pela circulação sanguínea por vias especializadas. A organização interna aproxima populações de células B, células T e apresentadoras de antígenos em compartimentos apropriados. A ativação depende da natureza dos sinais recebidos e não ocorre obrigatoriamente diante de todo material transportado.",
+        "Em uma atividade, acompanhe uma célula dendrítica que captura antígeno em tecido periférico e chega a um linfonodo. Represente separadamente o trajeto de um linfócito T proveniente do sangue e identifique onde pode ocorrer a interação entre ambos. Após respostas adaptativas, células efetoras ou outros componentes podem seguir pela circulação e contribuir para defesa em regiões distintas. Compare o linfonodo, relacionado à linfa, com o baço, especializado na vigilância de antígenos sanguíneos. A drenagem também contribui para equilíbrio de fluido, uma função diferente da ativação celular. Os sistemas linfático e imunológico apresentam grande sobreposição anatômica e funcional, mas nem toda atividade linfática é uma resposta imune e nem toda resposta imune depende diretamente de um linfonodo."
       ],
       "worked": [
         "Uma célula dendrítica que captura antígeno em tecido periférico pode migrar ao linfonodo de drenagem e interagir com linfócitos T específicos."
@@ -1878,7 +1914,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Hipotálamo e hipófise": {
       "theory": [
-        "Hipotálamo integra sinais nervosos e endócrinos. Comunica-se com adeno-hipófise por sistema porta vascular e com neuro-hipófise por projeções axonais, organizando múltiplos eixos regulatórios."
+        "Hipotálamo integra sinais nervosos e endócrinos. Comunica-se com adeno-hipófise por sistema porta vascular e com neuro-hipófise por projeções axonais, organizando múltiplos eixos regulatórios.",
+        "O hipotálamo integra informações provenientes do sistema nervoso e do meio interno, organizando respostas neuroendócrinas por conexões específicas. Fatores hipotalâmicos liberados na eminência mediana entram em um plexo capilar e seguem por vasos porta ao plexo da adeno-hipófise. Essa circulação permite a comunicação com células glandulares anteriores. Na neuro-hipófise, axônios de neurônios hipotalâmicos transportam produtos sintetizados em seus corpos celulares e os liberam em resposta a sinais elétricos. As duas vias diferem na organização anatômica e no local de produção dos hormônios.",
+        "Em uma atividade, desenhe a haste hipofisária e indique um trajeto vascular e outro axonal. Associe um fator liberador, como TRH, à regulação de células da adeno-hipófise e associe a vasopressina ao transporte axonal até a região posterior. Diferencie o hormônio que regula a hipófise daquele liberado por ela e do produto de um tecido-alvo periférico. A retroalimentação negativa pode modificar a atividade dos níveis regulatórios, mas ritmos e sinais adicionais também exercem influência. A hipófise não controla isoladamente todas as glândulas, e vários sistemas possuem mecanismos de regulação independentes. O estudo integrado deve manter a distinção entre síntese, transporte, secreção e ação hormonal."
       ],
       "worked": [
         "TRH hipotalâmico pode estimular secreção de TSH na adeno-hipófise. ADH produzido no hipotálamo percorre axônios e é liberado pela neuro-hipófise."
@@ -1892,7 +1930,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Homeostase multissistêmica": {
       "theory": [
-        "Homeostase emerge da integração de órgãos, sensores, vias neurais e endócrinas e efetores. A regulação de uma variável pode envolver vários sistemas e diferentes escalas temporais, evitando interpretação isolada de cada órgão."
+        "Homeostase emerge da integração de órgãos, sensores, vias neurais e endócrinas e efetores. A regulação de uma variável pode envolver vários sistemas e diferentes escalas temporais, evitando interpretação isolada de cada órgão.",
+        "Homeostase corresponde à manutenção dinâmica de condições internas compatíveis com o funcionamento do organismo. Sensores detectam alterações de variáveis, centros integradores processam informações e efetores modificam processos fisiológicos. A retroalimentação negativa constitui um mecanismo importante, mas respostas antecipatórias, ritmos biológicos e mecanismos locais também participam. Variáveis como temperatura, pressão, composição de líquidos e disponibilidade de nutrientes são reguladas por conjuntos parcialmente sobrepostos de órgãos e tecidos. A estabilidade fisiológica não exige valores absolutamente constantes em todos os momentos.",
+        "Em uma atividade, analise as alterações associadas ao exercício. O aumento da demanda muscular influencia ventilação, atividade cardiovascular e utilização de nutrientes. A produção de calor favorece ajustes na circulação cutânea e sudorese, enquanto mecanismos hormonais e renais participam da conservação de água e solutos em escalas temporais próprias. Diferencie respostas rápidas mediadas por atividade neural de alterações de balanço que se desenvolvem durante períodos mais prolongados. Uma mesma resposta pode favorecer uma variável e modificar outra, exigindo integração de prioridades fisiológicas. Evite interpretar alterações isoladas como prova de perda de homeostase, pois oscilações podem representar adaptações normais. O estudo anatômico integrado demonstra como conexões neurais, vias vasculares e tecidos efetores cooperam para manter a função do organismo."
       ],
       "worked": [
         "Durante exercício, músculos aumentam demanda energética; coração e pulmões ajustam transporte de gases; pele participa da dissipação térmica e rins contribuem para manutenção do balanço hidroeletrolítico."
