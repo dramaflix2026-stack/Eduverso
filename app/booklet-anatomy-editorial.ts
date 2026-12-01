@@ -2834,7 +2834,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
   "Sistema circulatório": {
     "Coração e câmaras": {
       "theory": [
-        "Coração é órgão muscular do mediastino médio, envolvido pelo pericárdio, com dois átrios e dois ventrículos. Septos separam lados direito e esquerdo; valvas direcionam fluxo conforme diferenças de pressão."
+        "Coração é órgão muscular do mediastino médio, envolvido pelo pericárdio, com dois átrios e dois ventrículos. Septos separam lados direito e esquerdo; valvas direcionam fluxo conforme diferenças de pressão.",
+        "O coração situa-se no mediastino, entre os pulmões, com orientação oblíqua e ápice geralmente dirigido inferiormente e para a esquerda. O pericárdio inclui um componente fibroso e componentes serosos, que estabelecem uma interface de deslizamento. A parede cardíaca possui endocárdio, miocárdio e epicárdio. Os átrios recebem o retorno sanguíneo, enquanto os ventrículos desenvolvem pressão para ejetar sangue. O lado direito conecta-se à circulação pulmonar, e o esquerdo à sistêmica. As valvas atrioventriculares e semilunares organizam o fluxo conforme diferenças de pressão.",
+        "Em uma atividade, desenhe as quatro câmaras e identifique veias cavas, tronco pulmonar, veias pulmonares e aorta. Siga o percurso de uma hemácia, distinguindo os trajetos de entrada e saída de cada ventrículo. O septo interventricular contribui para separar as cavidades e participa da mecânica cardíaca. O miocárdio recebe suprimento pelas artérias coronárias, que não devem ser confundidas com o sangue presente nas câmaras. A espessura das paredes ventriculares relaciona-se às exigências de pressão de seus circuitos. A circulação é contínua e integrada; os dois lados do coração não funcionam como bombas independentes sem conexão."
       ],
       "worked": [
         "Sangue venoso sistêmico chega ao átrio direito, passa ao ventrículo direito, segue aos pulmões, retorna ao átrio esquerdo e sai pelo ventrículo esquerdo à circulação sistêmica."
@@ -2848,7 +2850,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Artérias e veias": {
       "theory": [
-        "Artérias conduzem sangue para fora do coração e veias o retornam. Paredes apresentam túnicas íntima, média e adventícia em vasos típicos, com diferenças estruturais relacionadas a pressão e função."
+        "Artérias conduzem sangue para fora do coração e veias o retornam. Paredes apresentam túnicas íntima, média e adventícia em vasos típicos, com diferenças estruturais relacionadas a pressão e função.",
+        "Em vasos típicos de maior calibre, a túnica íntima contém endotélio e componentes subendoteliais, a média possui músculo liso e elementos elásticos, e a adventícia estabelece relações conjuntivas externas. Artérias elásticas próximas ao coração amortecem variações pulsáteis; artérias musculares distribuem fluxo a regiões específicas; arteríolas participam de sua regulação local. Veias frequentemente apresentam paredes relativamente menos espessas e maior capacidade de acomodar volume. Muitas veias dos membros possuem válvulas que limitam refluxo, mas sua presença não é universal.",
+        "Em uma atividade, compare secções transversais de uma artéria e uma veia de calibre semelhante. Observe a espessura relativa da média e o formato do lúmen, considerando que o preparo histológico pode deformar vasos. A pressão e a resistência variam ao longo da rede, não sendo determinadas apenas pelo nome do vaso. Diferencie direção do fluxo de oxigenação: a artéria pulmonar leva sangue do coração aos pulmões mesmo quando apresenta menor conteúdo de oxigênio que as veias pulmonares. O retorno venoso relaciona-se a gradientes de pressão, movimentos musculares e mecanismos respiratórios. A organização vascular permite distribuir e recolher sangue por circuitos integrados."
       ],
       "worked": [
         "Artérias elásticas como a aorta amortecem variações pulsáteis; muitas veias dos membros possuem válvulas que favorecem retorno unidirecional."
@@ -2862,7 +2866,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Capilares e trocas": {
       "theory": [
-        "Capilares possuem camada endotelial e componentes de suporte que variam por tecido. Permitem troca de gases, água e solutos por difusão, transporte e filtração, dependendo das características da barreira."
+        "Capilares possuem camada endotelial e componentes de suporte que variam por tecido. Permitem troca de gases, água e solutos por difusão, transporte e filtração, dependendo das características da barreira.",
+        "Os capilares estabelecem interfaces entre sangue e tecidos, com paredes formadas principalmente por endotélio e lâmina basal, além de células de suporte em determinadas regiões. Capilares contínuos apresentam organização endotelial relativamente uniforme e são encontrados em muitos músculos e outros tecidos; no sistema nervoso central, apresentam especializações de barreira. Capilares fenestrados possuem poros endoteliais associados a funções de troca, como em regiões endócrinas e renais. Capilares descontínuos ou sinusoides apresentam propriedades específicas em órgãos como fígado e medula óssea. A permeabilidade depende da organização de cada barreira.",
+        "Em uma atividade, compare um capilar muscular com um sinusoide hepático e relacione suas características às necessidades locais de transporte. Gases difundem-se segundo gradientes de pressão parcial, enquanto água e solutos podem seguir diferentes mecanismos. A troca de fluido depende de forças hidrostáticas, oncóticas e propriedades da interface endotelial; o retorno linfático contribui para o equilíbrio intersticial. A velocidade média do fluxo em muitos leitos capilares é relativamente baixa devido à grande área transversal total. Não confunda diâmetro de um único vaso com área somada da rede. Capilares não possuem uma túnica média muscular típica como a das arteríolas; o fluxo local depende também de segmentos vasculares adjacentes."
       ],
       "worked": [
         "Nos músculos, O₂ pode difundir-se do sangue para tecidos consumidores; parte do líquido filtrado retorna à circulação por vasos linfáticos."
@@ -2876,7 +2882,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Circulação pulmonar e sistêmica": {
       "theory": [
-        "A circulação pulmonar conecta ventrículo direito e átrio esquerdo; a sistêmica conecta ventrículo esquerdo e átrio direito. Os circuitos estão em série e possuem resistências e pressões distintas."
+        "A circulação pulmonar conecta ventrículo direito e átrio esquerdo; a sistêmica conecta ventrículo esquerdo e átrio direito. Os circuitos estão em série e possuem resistências e pressões distintas.",
+        "Os dois circuitos cardiovasculares estão organizados em série, ligados pelo coração. O sangue venoso sistêmico retorna ao átrio direito, segue ao ventrículo direito e é ejetado em direção aos pulmões. Após passar pelos capilares pulmonares, retorna ao átrio esquerdo e ao ventrículo esquerdo, que o impulsiona pela aorta. A circulação sistêmica distribui o fluxo por leitos de órgãos organizados predominantemente em paralelo. Embora a vazão média dos dois ventrículos se equilibre em condições estáveis, os circuitos apresentam pressões e resistências diferentes.",
+        "Em uma atividade, acompanhe uma hemácia desde uma veia de um membro inferior até um capilar do mesmo membro, passando pelas quatro câmaras cardíacas. Marque onde ocorre a troca pulmonar e onde ocorre a troca com os tecidos. O ventrículo esquerdo apresenta parede mais espessa em relação às exigências de pressão sistêmica, enquanto o direito trabalha contra uma resistência pulmonar normalmente menor. Não confunda circulação pulmonar com circulação brônquica, que fornece suprimento nutritivo a componentes pulmonares por vasos sistêmicos. A direção arterial ou venosa é definida pela relação com o coração, e não pela concentração de oxigênio. Os circuitos cooperam para sustentar fluxo e trocas metabólicas."
       ],
       "worked": [
         "Em estado estável, o fluxo médio dos dois ventrículos deve ser semelhante ao longo do tempo, embora pressões de ejeção sejam diferentes."
@@ -2890,7 +2898,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Funções da circulação": {
       "theory": [
-        "Sistema circulatório transporta gases, nutrientes, hormônios, resíduos e células imunes, além de contribuir para regulação térmica e manutenção do ambiente interno. Perfusão depende de gradientes de pressão e resistências vasculares."
+        "Sistema circulatório transporta gases, nutrientes, hormônios, resíduos e células imunes, além de contribuir para regulação térmica e manutenção do ambiente interno. Perfusão depende de gradientes de pressão e resistências vasculares.",
+        "A rede cardiovascular conecta órgãos por meio do sangue e estabelece condições para distribuição de substâncias. O coração gera gradientes de pressão, artérias conduzem e distribuem fluxo, microvasos participam das trocas e veias promovem retorno. O sangue transporta oxigênio associado principalmente à hemoglobina, nutrientes, produtos metabólicos e mediadores hormonais. Células sanguíneas participam de defesa e hemostasia. A regulação do calibre vascular permite ajustar a distribuição do fluxo a diferentes órgãos conforme suas necessidades, respeitando a integração global do sistema.",
+        "Em uma atividade, compare o transporte de glicose ao músculo com o transporte de dióxido de carbono dos tecidos aos pulmões. Identifique os locais de troca e as vias de circulação envolvidas. Durante atividade física, alterações cardiovasculares podem aumentar o fornecimento a tecidos ativos, enquanto mudanças de fluxo cutâneo contribuem para controle térmico. Diferencie fluxo sanguíneo de oferta de oxigênio, que depende também do conteúdo sanguíneo. O sangue não realiza sozinho a manutenção do meio interno: rins, pulmões, fígado e outros órgãos modificam sua composição. A circulação permite que essas funções se integrem. A perfusão não é equivalente à pressão medida em um ponto isolado, pois depende também da resistência e das condições de cada leito vascular."
       ],
       "worked": [
         "Durante atividade muscular, alterações locais e sistêmicas podem aumentar fluxo sanguíneo ao tecido ativo, atendendo parte de sua demanda metabólica."
@@ -2904,7 +2914,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Câmaras cardíacas": {
       "theory": [
-        "Átrios possuem paredes relativamente delgadas e recebem retorno venoso; ventrículos apresentam musculatura adaptada à ejeção. Septos interatrial e interventricular separam cavidades em condições anatômicas usuais."
+        "Átrios possuem paredes relativamente delgadas e recebem retorno venoso; ventrículos apresentam musculatura adaptada à ejeção. Septos interatrial e interventricular separam cavidades em condições anatômicas usuais.",
+        "As quatro câmaras apresentam relações anatômicas adaptadas às funções de recebimento e ejeção. O átrio direito recebe grande parte do retorno venoso sistêmico e o esquerdo recebe as veias pulmonares. Os ventrículos comunicam-se com os átrios pelas valvas atrioventriculares e com os grandes vasos arteriais pelas semilunares. Os septos interatrial e interventricular estabelecem separação entre os lados. Regiões internas ventriculares apresentam trabéculas cárneas e músculos papilares relacionados ao aparelho valvar, enquanto os átrios possuem regiões com músculos pectíneos.",
+        "Em uma atividade, compare a aparência interna de um átrio com a de um ventrículo e identifique diferenças de espessura, relevo e comunicações. O ventrículo esquerdo desenvolve pressão compatível com a circulação sistêmica, enquanto o direito impulsiona sangue ao circuito pulmonar. A maior espessura de uma parede não significa que essa câmara possua necessariamente maior volume interno. A organização das câmaras influencia o enchimento e a ejeção ao longo do ciclo cardíaco. Observe que aurículas são prolongamentos dos átrios e não câmaras adicionais independentes. A posição anatômica dos compartimentos é tridimensional: o átrio esquerdo ocupa posição predominantemente posterior, enquanto o ventrículo direito forma grande parte da superfície anterior do coração."
       ],
       "worked": [
         "A parede do ventrículo esquerdo é geralmente mais espessa que a do direito por trabalhar contra maior pressão no circuito sistêmico."
@@ -2918,7 +2930,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Átrio direito": {
       "theory": [
-        "Átrio direito recebe sangue das veias cavas superior e inferior e do seio coronário. Apresenta aurícula, músculos pectíneos em regiões específicas e fossa oval no septo interatrial."
+        "Átrio direito recebe sangue das veias cavas superior e inferior e do seio coronário. Apresenta aurícula, músculos pectíneos em regiões específicas e fossa oval no septo interatrial.",
+        "O átrio direito localiza-se principalmente à direita do coração e recebe as veias cavas superior e inferior, além do seio coronário, que drena grande parte do sangue venoso do miocárdio. A região de parede relativamente lisa associada às entradas das cavas contrasta com regiões que apresentam músculos pectíneos, incluindo a aurícula direita. A crista terminal delimita internamente parte dessa transição. No septo interatrial, a fossa oval corresponde a uma referência anatômica relacionada à circulação fetal. A comunicação com o ventrículo direito ocorre pelo orifício atrioventricular direito.",
+        "Em uma atividade, identifique as três principais entradas venosas do átrio direito e a saída pela valva tricúspide. Diferencie o sangue que retorna de órgãos sistêmicos pelas cavas daquele que chega pelo seio coronário após circular pelo próprio coração. O nó sinoatrial situa-se em região próxima à junção da veia cava superior com o átrio, enquanto o nó atrioventricular apresenta localização distinta próxima ao septo. Essas estruturas relacionam a anatomia atrial à coordenação elétrica. O enchimento atrial depende de retorno venoso e das condições de pressão. A contração atrial contribui para o enchimento ventricular, mas não constitui a única etapa desse processo."
       ],
       "worked": [
         "O sangue segue do átrio direito através da valva atrioventricular direita, ou tricúspide, em direção ao ventrículo direito quando as condições de pressão permitem."
@@ -2932,7 +2946,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Ventrículo direito": {
       "theory": [
-        "Ventrículo direito recebe sangue pela valva tricúspide e o ejeta através da valva pulmonar. Apresenta trabéculas cárneas, músculos papilares e região de saída denominada cone arterial."
+        "Ventrículo direito recebe sangue pela valva tricúspide e o ejeta através da valva pulmonar. Apresenta trabéculas cárneas, músculos papilares e região de saída denominada cone arterial.",
+        "O ventrículo direito forma grande parte da face anterior do coração e apresenta cavidade adaptada ao circuito pulmonar. A região de entrada recebe sangue através da valva tricúspide e possui trabéculas cárneas, músculos papilares e cordas tendíneas. A região de saída, denominada infundíbulo ou cone arterial, apresenta superfície relativamente lisa e dirige o fluxo à valva pulmonar. A trabécula septomarginal é uma referência interna relacionada também ao trajeto de fibras do sistema de condução. O septo interventricular estabelece relações estruturais com o ventrículo esquerdo.",
+        "Em uma atividade, trace o percurso entre a valva tricúspide e o tronco pulmonar, identificando as regiões de entrada e saída. Compare a função de cordas tendíneas e músculos papilares, que contribuem para impedir deslocamento excessivo dos folhetos durante a sístole, com a função da valva pulmonar, que não possui esse aparelho. O ventrículo direito normalmente opera sob pressões menores do que o esquerdo, compatíveis com a resistência pulmonar. Sua geometria e a interação com o septo são relevantes para a mecânica cardíaca. Não descreva o ventrículo como simples bolsa de passagem; sua contração coordenada gera o fluxo necessário à perfusão pulmonar."
       ],
       "worked": [
         "Durante sístole ventricular, elevação da pressão pode abrir a valva pulmonar após fechamento da tricúspide, permitindo ejeção ao tronco pulmonar."
@@ -2946,7 +2962,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Átrio esquerdo": {
       "theory": [
-        "Átrio esquerdo recebe sangue pelas veias pulmonares, geralmente quatro na anatomia habitual, e comunica-se com o ventrículo esquerdo pela valva mitral. Forma grande parte da base cardíaca posterior."
+        "Átrio esquerdo recebe sangue pelas veias pulmonares, geralmente quatro na anatomia habitual, e comunica-se com o ventrículo esquerdo pela valva mitral. Forma grande parte da base cardíaca posterior.",
+        "O átrio esquerdo localiza-se predominantemente na região posterior do coração e recebe sangue que retorna dos pulmões por veias pulmonares. O padrão mais frequente apresenta quatro entradas venosas, mas existem variações de número e organização. Grande parte da parede interna é relativamente lisa, enquanto a aurícula esquerda contém músculos pectíneos. O septo interatrial separa sua cavidade da direita, e o orifício atrioventricular esquerdo estabelece comunicação com o ventrículo pela valva mitral. Posteriormente, o átrio apresenta relações topográficas com estruturas mediastinais, incluindo o esôfago.",
+        "Em uma atividade, observe uma representação posterior do coração e localize as entradas pulmonares antes de identificar a valva mitral em um corte interno. Compare o átrio esquerdo com o direito: ambos recebem sangue por veias, mas os circuitos de origem são diferentes. O átrio participa como reservatório durante fases do ciclo, como via de condução para o ventrículo e como componente contrátil do enchimento. A contribuição relativa dessas funções depende da frequência cardíaca e das propriedades de relaxamento ventricular. A presença de sangue oxigenado em uma veia pulmonar não contradiz sua classificação anatômica. A nomenclatura vascular utiliza o sentido do fluxo em relação ao coração, e não sua composição gasosa."
       ],
       "worked": [
         "Durante enchimento ventricular, sangue atravessa a mitral segundo gradiente de pressão; a contração atrial pode contribuir para a fase final de enchimento."
@@ -2960,7 +2978,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Ventrículo esquerdo": {
       "theory": [
-        "Ventrículo esquerdo apresenta parede muscular espessa, recebe sangue pela mitral e ejeta pela valva aórtica. Constitui grande parte do ápice cardíaco e sustenta o circuito sistêmico."
+        "Ventrículo esquerdo apresenta parede muscular espessa, recebe sangue pela mitral e ejeta pela valva aórtica. Constitui grande parte do ápice cardíaco e sustenta o circuito sistêmico.",
+        "O ventrículo esquerdo constitui grande parte do ápice cardíaco e apresenta miocárdio espesso em relação às exigências de pressão da circulação sistêmica. Sua cavidade comunica-se com o átrio esquerdo pela valva mitral, e a região de saída dirige-se à valva aórtica. Músculos papilares e cordas tendíneas relacionam-se aos folhetos mitrais, enquanto trabéculas cárneas compõem parte da superfície interna. O septo interventricular participa da separação e da mecânica das câmaras. A região de saída apresenta relações estreitas entre estruturas valvares e o septo.",
+        "Em uma atividade, trace o caminho do sangue desde uma veia pulmonar até a aorta, identificando as etapas atrial e ventricular. Durante a fase de ejeção, a pressão ventricular ultrapassa a pressão arterial aórtica em condições que permitem abertura valvar. Durante o relaxamento, mudanças de pressão favorecem fechamento aórtico e posterior abertura mitral. Compare essas etapas com as do ventrículo direito e reconheça a semelhança geral do mecanismo, apesar das diferenças de pressão. O volume sistólico depende de enchimento, contratilidade e condições de carga, entre outros fatores. A espessura do miocárdio não determina isoladamente a eficiência de ejeção. A função ventricular integra estrutura muscular, condução elétrica e dinâmica valvar."
       ],
       "worked": [
         "Quando pressão ventricular supera a pressão aórtica durante sístole, a valva aórtica abre, permitindo ejeção de sangue para a aorta."
@@ -2974,7 +2994,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Valvas cardíacas": {
       "theory": [
-        "Valvas atrioventriculares tricúspide e mitral situam-se entre átrios e ventrículos. Valvas semilunares pulmonar e aórtica situam-se nas vias de saída. A abertura e o fechamento dependem de gradientes de pressão."
+        "Valvas atrioventriculares tricúspide e mitral situam-se entre átrios e ventrículos. Valvas semilunares pulmonar e aórtica situam-se nas vias de saída. A abertura e o fechamento dependem de gradientes de pressão.",
+        "A tricúspide e a mitral possuem folhetos associados a anéis e estruturas de sustentação, incluindo cordas tendíneas e músculos papilares. Durante a contração ventricular, o aparelho subvalvar contribui para limitar o deslocamento dos folhetos em direção aos átrios. As valvas pulmonar e aórtica possuem cúspides semilunares e não apresentam cordas tendíneas típicas. As valvas não abrem por contração ativa de seus folhetos; sua posição resulta principalmente de diferenças de pressão e da interação com o fluxo. A arquitetura do anel e das estruturas adjacentes também influencia seu funcionamento.",
+        "Em uma atividade, represente as quatro valvas em um esquema cardíaco e marque quais separam câmaras e quais separam ventrículos de artérias. Durante a fase isovolumétrica de contração ventricular, as valvas encontram-se fechadas; quando a pressão supera a da artéria correspondente, a semilunar pode abrir. Durante o enchimento, a diferença de pressão favorece abertura atrioventricular. Diferencie o papel do músculo papilar, que tensiona estruturas de sustentação, da função de abrir ativamente a valva, que ele não exerce. O fechamento valvar contribui para limitar refluxo. A avaliação real de função depende da geometria, do movimento e das condições hemodinâmicas, não apenas da identificação dos folhetos."
       ],
       "worked": [
         "Cordas tendíneas e músculos papilares limitam prolapso das valvas atrioventriculares durante sístole; valvas semilunares não possuem cordas tendíneas."
@@ -2988,7 +3010,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Circulação pulmonar": {
       "theory": [
-        "O circuito pulmonar transporta sangue do ventrículo direito ao leito capilar dos pulmões e retorna ao átrio esquerdo. As artérias pulmonares acompanham ramificações brônquicas em boa parte de seu trajeto."
+        "O circuito pulmonar transporta sangue do ventrículo direito ao leito capilar dos pulmões e retorna ao átrio esquerdo. As artérias pulmonares acompanham ramificações brônquicas em boa parte de seu trajeto.",
+        "O circuito pulmonar começa funcionalmente no ventrículo direito, que envia sangue ao tronco pulmonar. Este se divide em artérias pulmonares direita e esquerda, que se ramificam no interior dos pulmões até redes capilares relacionadas aos alvéolos. Após as trocas gasosas, o sangue retorna ao átrio esquerdo pelas veias pulmonares, habitualmente quatro. A nomenclatura arterial e venosa depende da direção do fluxo em relação ao coração, e não da concentração de oxigênio no sangue.",
+        "A circulação pulmonar funciona normalmente sob pressões menores do que a circulação sistêmica. A disposição dos capilares alveolares proporciona extensa interface para difusão gasosa. A circulação brônquica, derivada da circulação sistêmica, desempenha função nutritiva em tecidos das vias aéreas e não deve ser confundida com o circuito pulmonar. Em uma atividade, organize o percurso de uma hemácia do ventrículo direito ao átrio esquerdo e identifique o ponto principal de troca de gases. Compare a circulação em uma região bem ventilada com outra que recebe fluxo sanguíneo, mas possui ventilação reduzida. A relação entre ventilação e perfusão influencia a eficiência global das trocas. A anatomia vascular pulmonar deve ser compreendida conjuntamente com a árvore respiratória, preservando a separação entre compartimentos aéreo e sanguíneo."
       ],
       "worked": [
         "Nas regiões alveolares ventiladas e perfundidas, o sangue pode captar O₂ e eliminar CO₂, seguindo depois pelas veias pulmonares."
@@ -3002,7 +3026,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Circulação sistêmica": {
       "theory": [
-        "A circulação sistêmica inicia-se no ventrículo esquerdo, segue pela aorta e redes arteriais, capilares e venosas, retornando ao átrio direito. Leitos vasculares de órgãos apresentam organização e regulação próprias."
+        "A circulação sistêmica inicia-se no ventrículo esquerdo, segue pela aorta e redes arteriais, capilares e venosas, retornando ao átrio direito. Leitos vasculares de órgãos apresentam organização e regulação próprias.",
+        "O sangue ejetado pelo ventrículo esquerdo alcança a aorta, de onde partem ramos que distribuem fluxo a regiões corporais. Artérias de diferentes calibres conduzem o sangue até arteríolas e redes capilares específicas. Após as trocas, vênulas e veias recolhem o fluxo e convergem predominantemente para as veias cavas, com trajetos especiais, como a circulação porta hepática e a drenagem coronária. A organização dos leitos em paralelo permite ajustes diferenciados de fluxo conforme necessidades de cada órgão. A resistência vascular local sofre influência de sinais metabólicos, neurais e hormonais.",
+        "Em uma atividade, acompanhe o trajeto de uma hemácia desde a aorta até um capilar de músculo esquelético e seu retorno ao átrio direito. Compare esse caminho com o de sangue venoso proveniente do intestino, que pode passar pelos sinusoides hepáticos antes de retornar à circulação venosa central. A circulação sistêmica não constitui um único tubo em série por todos os órgãos. As diferenças de pressão ao longo da rede impulsionam o fluxo, enquanto a capacidade venosa de acomodar volume influencia o retorno ao coração. A perfusão de tecidos depende também da resistência e das condições locais. A anatomia dos circuitos explica como múltiplos órgãos recebem sangue e participam simultaneamente de sua transformação."
       ],
       "worked": [
         "Artérias coronárias emergem da raiz aórtica e suprem o miocárdio; grande parte do retorno venoso cardíaco alcança o átrio direito pelo seio coronário."
@@ -3016,7 +3042,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Capilares": {
       "theory": [
-        "Capilares são vasos microscópicos organizados em redes. Tipos contínuo, fenestrado e descontínuo apresentam diferenças endoteliais e de permeabilidade adaptadas às funções teciduais."
+        "Capilares são vasos microscópicos organizados em redes. Tipos contínuo, fenestrado e descontínuo apresentam diferenças endoteliais e de permeabilidade adaptadas às funções teciduais.",
+        "Os capilares estabelecem interfaces entre sangue e tecidos, com paredes formadas principalmente por endotélio e lâmina basal, além de células de suporte em determinadas regiões. Capilares contínuos apresentam organização endotelial relativamente uniforme e são encontrados em muitos músculos e outros tecidos; no sistema nervoso central, apresentam especializações de barreira. Capilares fenestrados possuem poros endoteliais associados a funções de troca, como em regiões endócrinas e renais. Capilares descontínuos ou sinusoides apresentam propriedades específicas em órgãos como fígado e medula óssea. A permeabilidade depende da organização de cada barreira.",
+        "Em uma atividade, compare um capilar muscular com um sinusoide hepático e relacione suas características às necessidades locais de transporte. Gases difundem-se segundo gradientes de pressão parcial, enquanto água e solutos podem seguir diferentes mecanismos. A troca de fluido depende de forças hidrostáticas, oncóticas e propriedades da interface endotelial; o retorno linfático contribui para o equilíbrio intersticial. A velocidade média do fluxo em muitos leitos capilares é relativamente baixa devido à grande área transversal total. Não confunda diâmetro de um único vaso com área somada da rede. Capilares não possuem uma túnica média muscular típica como a das arteríolas; o fluxo local depende também de segmentos vasculares adjacentes."
       ],
       "worked": [
         "Capilares contínuos do SNC possuem especializações de barreira; sinusoides hepáticos apresentam organização descontínua que favorece trocas específicas."
@@ -3030,7 +3058,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Hemácias e hemoglobina": {
       "theory": [
-        "Hemácias humanas maduras são células anucleadas bicôncavas, ricas em hemoglobina, que transporta oxigênio e contribui para transporte de CO₂ e tamponamento. Sua deformabilidade facilita passagem por microvasos."
+        "Hemácias humanas maduras são células anucleadas bicôncavas, ricas em hemoglobina, que transporta oxigênio e contribui para transporte de CO₂ e tamponamento. Sua deformabilidade facilita passagem por microvasos.",
+        "Hemácias maduras humanas apresentam membrana e citoesqueleto especializados, que permitem deformações durante passagem por vasos de pequeno calibre. A forma bicôncava contribui para uma relação entre superfície e volume favorável às trocas. A perda do núcleo e de diversas organelas durante maturação permite acomodar grande quantidade de hemoglobina, mas limita a capacidade de síntese e renovação celular. A hemoglobina contém grupos heme associados a ferro, capazes de ligar oxigênio de maneira reversível. Sua afinidade varia conforme condições químicas e fisiológicas, contribuindo para captação pulmonar e liberação tecidual.",
+        "Em uma atividade, compare a passagem de uma hemácia pelo capilar alveolar com sua passagem por um capilar sistêmico de tecido metabolicamente ativo. Identifique a diferença entre pressão parcial de oxigênio e quantidade transportada pela hemoglobina. O dióxido de carbono é transportado em diferentes formas, incluindo bicarbonato, cuja formação relaciona-se à atividade enzimática das hemácias. A produção de novas células ocorre na medula óssea, enquanto hemácias envelhecidas são removidas por mecanismos que incluem macrófagos esplênicos e hepáticos. A hemácia não utiliza mitocôndrias para obter energia em sua forma madura típica. Não confunda concentração de hemoglobina com saturação: representam aspectos diferentes do transporte gasoso."
       ],
       "worked": [
         "Na estimativa de conteúdo arterial, 15 g/dL de hemoglobina com saturação de 98% transportam cerca de 1,34×15×0,98=19,7 mL de O₂/dL ligado à hemoglobina, além da fração dissolvida."
@@ -3044,7 +3074,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Leucócitos": {
       "theory": [
-        "Leucócitos compreendem granulócitos, monócitos e linfócitos com funções imunes diversas. Podem circular no sangue e migrar aos tecidos sob sinais específicos."
+        "Leucócitos compreendem granulócitos, monócitos e linfócitos com funções imunes diversas. Podem circular no sangue e migrar aos tecidos sob sinais específicos.",
+        "Os leucócitos incluem neutrófilos, eosinófilos e basófilos, classificados como granulócitos, além de monócitos e diferentes populações linfocitárias. Suas características nucleares, citoplasmáticas e funcionais permitem distinguir grupos, mas a identificação precisa pode exigir métodos adicionais. Neutrófilos participam de respostas inatas e fagocitose; eosinófilos relacionam-se a determinados mecanismos de defesa e inflamação; basófilos liberam mediadores em contextos específicos. Monócitos podem originar populações teciduais, e linfócitos B, T e NK apresentam funções distintas. Muitas dessas células utilizam o sangue como via de transporte para outros compartimentos.",
+        "Em uma atividade, compare o papel de uma hemácia na condução de oxigênio com o de um leucócito que migra para um tecido. Identifique por que células imunes precisam reconhecer sinais endoteliais e atravessar paredes vasculares em determinados contextos. A distribuição entre sangue, órgãos linfoides e tecidos modifica-se conforme o estado fisiológico. Uma contagem de leucócitos não descreve integralmente sua atividade, especificidade ou localização. Diferencie quantidade total de leucócitos de proporções de subtipos no sangue. A origem hematopoética comum não significa que todas as células possuam a mesma função. A circulação conecta locais de produção, reservatórios e regiões de resposta imune."
       ],
       "worked": [
         "Neutrófilos participam de respostas inflamatórias agudas; monócitos podem originar células com funções fagocíticas em tecidos; linfócitos integram respostas adaptativas e outras modalidades."
@@ -3058,7 +3090,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Plaquetas e hemostasia": {
       "theory": [
-        "Plaquetas são fragmentos celulares derivados de megacariócitos. Participam da hemostasia por adesão, ativação e agregação, em cooperação com fatores plasmáticos de coagulação e mecanismos regulatórios."
+        "Plaquetas são fragmentos celulares derivados de megacariócitos. Participam da hemostasia por adesão, ativação e agregação, em cooperação com fatores plasmáticos de coagulação e mecanismos regulatórios.",
+        "Plaquetas derivam de megacariócitos da medula óssea e circulam como fragmentos celulares anucleados com grânulos e receptores especializados. Quando a integridade vascular é alterada, mecanismos locais podem favorecer adesão plaquetária a componentes expostos, envolvendo proteínas como o fator de von Willebrand. A ativação modifica forma e propriedades das plaquetas e promove comunicação com outras células e componentes plasmáticos. A agregação contribui para formação do tampão inicial, enquanto a coagulação produz uma rede de fibrina que pode estabilizá-lo. Esses processos são regulados por mecanismos anticoagulantes e fibrinolíticos.",
+        "Em uma atividade, organize a resposta hemostática em etapas relacionadas à parede vascular, às plaquetas e à formação de fibrina. Diferencie adesão, agregação e coagulação: a primeira estabelece contato com superfícies, a segunda envolve interação entre plaquetas, e a terceira corresponde a reações plasmáticas e celulares que culminam na produção de fibrina. Embora sejam estudadas separadamente, as etapas se influenciam. O endotélio íntegro contribui para limitar ativação inadequada. A hemostasia fisiológica busca restringir a perda de sangue e manter a circulação nos vasos não afetados. A presença de plaquetas não significa que o sangue coagule continuamente; o equilíbrio depende do contexto e da regulação local."
       ],
       "worked": [
         "Após lesão vascular, exposição de componentes subendoteliais favorece adesão plaquetária; a formação de fibrina contribui para estabilizar o tampão hemostático."
@@ -3072,7 +3106,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Ciclo cardíaco": {
       "theory": [
-        "Ciclo cardíaco alterna eventos de enchimento, contração e relaxamento. Variações de pressão determinam abertura e fechamento valvar; fases isovolumétricas apresentam valvas fechadas e volume ventricular aproximadamente constante."
+        "Ciclo cardíaco alterna eventos de enchimento, contração e relaxamento. Variações de pressão determinam abertura e fechamento valvar; fases isovolumétricas apresentam valvas fechadas e volume ventricular aproximadamente constante.",
+        "O ciclo cardíaco reúne eventos elétricos e mecânicos associados ao enchimento e esvaziamento das câmaras. Durante grande parte da diástole ventricular, a abertura das valvas atrioventriculares permite passagem de sangue dos átrios. A contração atrial pode acrescentar volume ao final do enchimento. Com o início da contração ventricular, o aumento de pressão promove fechamento das valvas atrioventriculares. Antes da abertura das semilunares, ocorre uma fase aproximadamente isovolumétrica. A ejeção inicia-se quando a diferença de pressão permite abertura das vias arteriais de saída.",
+        "Após a ejeção, a redução de pressão ventricular favorece fechamento das valvas semilunares, seguida de relaxamento aproximadamente isovolumétrico até a abertura atrioventricular. Em uma atividade, organize essas fases em um ciclo e associe a cada uma o estado das valvas e a mudança de volume. Se um ventrículo apresenta volume diastólico final hipotético de 120 mililitros e sistólico final de 50 mililitros, seu volume sistólico corresponde a 70 mililitros. Diferencie volume sistólico de fração de ejeção, que expressa uma proporção do volume inicial. A duração das fases varia com a frequência e as condições hemodinâmicas. O traçado elétrico e os eventos mecânicos relacionam-se, mas não são simultaneamente equivalentes."
       ],
       "worked": [
         "Com volume diastólico final de 120 mL e sistólico final de 50 mL, volume sistólico=70 mL. Fração de ejeção=70/120≈58,3%."
@@ -3086,7 +3122,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Pressão arterial": {
       "theory": [
-        "Pressão arterial resulta da interação entre débito cardíaco, resistência vascular, propriedades arteriais e regulação fisiológica. Pressões sistólica e diastólica correspondem a extremos do ciclo pulsátil arterial."
+        "Pressão arterial resulta da interação entre débito cardíaco, resistência vascular, propriedades arteriais e regulação fisiológica. Pressões sistólica e diastólica correspondem a extremos do ciclo pulsátil arterial.",
+        "A pressão arterial expressa a força exercida pelo sangue por unidade de área sobre a parede vascular. O fluxo resulta de diferenças de pressão e depende da resistência do circuito. O débito cardíaco corresponde ao produto da frequência cardíaca pelo volume sistólico, enquanto a resistência vascular sistêmica é influenciada por fatores como calibre arteriolar e propriedades do sangue. As artérias elásticas acomodam parte da energia pulsátil da ejeção e contribuem para manutenção do fluxo durante a diástole. A pressão varia ao longo do ciclo cardíaco e entre regiões do sistema vascular.",
+        "Em uma atividade, considere valores hipotéticos de pressão sistólica e diastólica de 120 e 80 milímetros de mercúrio. A pressão de pulso corresponde à diferença entre eles, de 40 milímetros de mercúrio. A pressão arterial média é uma média temporal e pode ser aproximada em determinadas condições, mas não corresponde sempre à média aritmética simples dos extremos. Compare uma alteração de resistência com uma alteração de débito cardíaco e identifique que ambas podem influenciar a pressão. A regulação inclui reflexos neurais, mecanismos vasculares locais e controle renal de volume. Uma pressão isolada não mede diretamente a perfusão de todos os órgãos e não permite diagnóstico individual."
       ],
       "worked": [
         "Para pressão de 120/80 mmHg em frequência habitual, uma estimativa simples da pressão arterial média é 80+(120−80)/3≈93 mmHg. Essa aproximação depende da forma da onda e do ritmo."
