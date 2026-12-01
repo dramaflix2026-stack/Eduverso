@@ -14568,10 +14568,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
   "Modelos Atômicos": {
     "Dalton": {
       "theory": [
-        "Dalton propôs átomos como unidades discretas dos elementos e explicou proporções definidas e múltiplas em compostos. Seu modelo histórico antecede a descoberta de partículas subatômicas."
+        "Dalton propôs átomos como unidades discretas dos elementos e explicou proporções definidas e múltiplas em compostos. Seu modelo histórico antecede a descoberta de partículas subatômicas.",
+        "O modelo de Dalton, formulado no início do século XIX, buscava explicar regularidades quantitativas das reações químicas. A matéria seria constituída por átomos, e compostos resultariam de combinações em proporções inteiras definidas. Reações corresponderiam a rearranjos de átomos. A ideia de indivisibilidade e de identidade de massa de todos os átomos de um elemento foi posteriormente revista com a descoberta de partículas subatômicas e isótopos. O modelo histórico permanece útil para interpretar fórmulas e proporções estequiométricas, mas não explica eletrização, espectros ou estrutura nuclear. Diferencie as evidências que motivaram o modelo de suas hipóteses posteriormente superadas."
       ],
       "worked": [
-        "CO e CO₂ apresentam, para a mesma quantidade de carbono, massas de oxigênio na razão 1:2."
+        "CO e CO₂ apresentam, para a mesma quantidade de carbono, massas de oxigênio na razão 1:2.",
+        "Considere duas substâncias formadas por carbono e oxigênio, representadas por CO e CO₂. Para uma mesma quantidade de 12 g de carbono, a primeira contém aproximadamente 16 g de oxigênio e a segunda, 32 g. A razão entre massas de oxigênio é 16:32=1:2, exemplo da lei das proporções múltiplas. A interpretação atômica associa essa razão a um ou dois átomos de oxigênio por átomo de carbono. Em 28 g de CO, a fração de massa de carbono é 12/28≈42,9%; em 44 g de CO₂, é 12/44≈27,3%. Compare composição definida dentro de cada composto e composição diferente entre compostos. Explique por que esses resultados favorecem a representação por unidades discretas, mas não demonstram que o átomo seja indivisível."
       ],
       "warnings": [
         "Átomos não são indivisíveis na física moderna; isótopos também contrariam a ideia de massas idênticas de todos os átomos do elemento."
@@ -14582,10 +14584,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Thomson": {
       "theory": [
-        "Experimentos com raios catódicos indicaram partículas negativas comuns à matéria, os elétrons. Thomson propôs uma distribuição de carga positiva contendo elétrons."
+        "Experimentos com raios catódicos indicaram partículas negativas comuns à matéria, os elétrons. Thomson propôs uma distribuição de carga positiva contendo elétrons.",
+        "As investigações de raios catódicos evidenciaram a existência de partículas negativas presentes na matéria, posteriormente identificadas como elétrons. O desvio dos raios em campos elétricos e magnéticos permitiu investigar a relação carga/massa dessas partículas. O modelo de Thomson representava o átomo como distribuição de carga positiva na qual elétrons estavam inseridos, garantindo neutralidade global quando as cargas se compensavam. A descoberta demonstrou que os átomos possuíam estrutura interna, contrariando a indivisibilidade proposta no modelo de Dalton. Entretanto, a distribuição difusa de carga positiva não explicava adequadamente os espalhamentos de grandes ângulos observados posteriormente. Não confunda a descoberta do elétron com a determinação independente de sua carga elementar."
       ],
       "worked": [
-        "O desvio de raios catódicos por campo elétrico em direção à placa positiva indica carga negativa."
+        "O desvio de raios catódicos por campo elétrico em direção à placa positiva indica carga negativa.",
+        "Em uma representação simplificada de um átomo neutro de Thomson, suponha uma distribuição positiva total de +5e e cinco elétrons de carga −e. A carga líquida é +5e−5e=0. Se um elétron for retirado, a carga passa a +e, embora a carga positiva do modelo permaneça inalterada. Para uma partícula negativa em campo elétrico uniforme, a força é F=qE e tem sentido oposto ao campo. Um elétron submetido hipoteticamente a campo de 100 N/C sofre força de módulo 1,602×10⁻¹⁷ N. A aceleração depende de sua pequena massa. Compare a resposta de uma carga positiva sob o mesmo campo. O cálculo ilustra a associação entre desvio e sinal da carga, sem reconstruir experimentalmente o dispositivo histórico."
       ],
       "warnings": [
         "O modelo de Thomson não contém núcleo atômico concentrado."
@@ -14596,10 +14600,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Rutherford": {
       "theory": [
-        "O espalhamento de partículas alfa em lâminas finas mostrou que a maior parte do volume atômico não concentra massa e que a carga positiva se concentra em núcleo pequeno."
+        "O espalhamento de partículas alfa em lâminas finas mostrou que a maior parte do volume atômico não concentra massa e que a carga positiva se concentra em núcleo pequeno.",
+        "O modelo nuclear surgiu da interpretação de experiências de espalhamento de partículas alfa por uma lâmina metálica fina. A maioria das partículas atravessava a região com pequeno desvio, enquanto uma fração pequena apresentava desvios grandes. Uma distribuição de carga positiva difusa não explicava satisfatoriamente os espalhamentos mais intensos. O modelo de Rutherford propôs concentração de carga positiva e da maior parte da massa em uma região nuclear muito pequena, com elétrons na região externa. A comparação entre dimensões nuclear e atômica mostra grande diferença de escalas. A descrição clássica de elétrons orbitando o núcleo, entretanto, apresentava problemas de estabilidade e não explicava diretamente espectros discretos."
       ],
       "worked": [
-        "A maioria das partículas atravessava a lâmina com pouco desvio; raros desvios grandes indicavam interação com região nuclear concentrada."
+        "A maioria das partículas atravessava a lâmina com pouco desvio; raros desvios grandes indicavam interação com região nuclear concentrada.",
+        "Em um modelo de contagem hipotético, 10000 partículas são detectadas após atravessar uma lâmina: 9850 sofrem desvios pequenos, 145 apresentam desvios intermediários e 5 apresentam grandes desvios. As proporções são 98,5%, 1,45% e 0,05%, respectivamente. Apesar de raros, os últimos eventos são relevantes porque precisam ser explicados pelo modelo. Esses valores são ilustrativos, não dados históricos do experimento. Considere ainda um raio atômico de ordem 10⁻¹⁰ m e um raio nuclear de ordem 10⁻¹⁵ m: a razão entre raios é 10⁵, e a razão entre volumes esféricos correspondentes é da ordem de 10¹⁵. Explique por que concentrar a carga positiva em região pequena permite interpretar desvios intensos ocasionais e por que isso não implica que todos os átomos possuam exatamente essas dimensões."
       ],
       "warnings": [
         "O modelo não explicava a estabilidade e os espectros discretos do átomo."
@@ -14610,10 +14616,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Bohr": {
       "theory": [
-        "Bohr introduziu níveis discretos de energia para hidrogênio. No modelo, Eₙ=−13,6/n² eV e transições envolvem fótons de energia |ΔE|."
+        "Bohr introduziu níveis discretos de energia para hidrogênio. No modelo, Eₙ=−13,6/n² eV e transições envolvem fótons de energia |ΔE|.",
+        "O modelo de Bohr acrescentou à descrição nuclear níveis discretos de energia para o elétron do hidrogênio. Estados estacionários foram postulados para evitar a previsão clássica de perda contínua de energia em órbitas aceleradas. Uma transição entre níveis envolve energia de fóton igual à diferença energética entre eles. Para hidrogênio, a expressão escolar En=−13,6/n² eV representa os níveis ligados, com referência zero para elétron separado do próton. O modelo explica regularidades do espectro do hidrogênio, mas possui limitações para sistemas multieletrônicos. Na mecânica quântica moderna, orbitais descrevem estados eletrônicos e não trajetórias circulares determinadas. É importante reconhecer o caráter histórico da representação de Bohr."
       ],
       "worked": [
-        "De n=2 para n=1: ΔE do átomo=−10,2 eV, portanto emite fóton de 10,2 eV."
+        "De n=2 para n=1: ΔE do átomo=−10,2 eV, portanto emite fóton de 10,2 eV.",
+        "Para o hidrogênio, E₁=−13,6 eV, E₂=−3,4 eV e E₄=−0,85 eV. A transição de n=4 para n=2 libera 2,55 eV. Utilizando hc≈1240 eV·nm, o comprimento de onda é aproximadamente 1240/2,55≈486 nm. A transição inversa exige absorção de energia equivalente nas condições do modelo. A ionização a partir do nível n=4 exige pelo menos 0,85 eV, pois o estado final de elétron livre no limite possui energia zero. Compare com a ionização a partir do fundamental, que exige 13,6 eV. Explique por que níveis mais altos correspondem a energias menos negativas e por que a energia do fóton emitido é positiva apesar de os dois níveis apresentarem valores negativos."
       ],
       "warnings": [
         "Órbitas de Bohr não são orbitais quânticos; o modelo tem limitações."
@@ -14624,10 +14632,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Prótons e nêutrons": {
       "theory": [
-        "Prótons têm carga +e; nêutrons têm carga líquida zero. Ambos são núcleons. Z conta prótons e A conta prótons mais nêutrons."
+        "Prótons têm carga +e; nêutrons têm carga líquida zero. Ambos são núcleons. Z conta prótons e A conta prótons mais nêutrons.",
+        "Prótons e nêutrons são núcleons, constituintes dos núcleos atômicos usuais. O próton possui carga positiva elementar e o nêutron possui carga elétrica líquida nula. Suas massas são próximas entre si e muito maiores que a massa do elétron. O número de prótons define o elemento, enquanto o número de nêutrons pode variar entre isótopos. A massa nuclear real não é exatamente a soma das massas dos núcleons livres, em razão da energia de ligação. Em química introdutória, o número de massa A é uma contagem de prótons e nêutrons, não uma medida exata em unidades de massa atômica. Transformações químicas usuais envolvem principalmente elétrons, preservando os núcleos."
       ],
       "worked": [
-        "Um núcleo de carbono-14 tem Z=6, A=14: seis prótons e oito nêutrons."
+        "Um núcleo de carbono-14 tem Z=6, A=14: seis prótons e oito nêutrons.",
+        "Compare os nuclídeos ¹²₆C e ¹³₆C. Ambos possuem seis prótons; o primeiro possui seis nêutrons e o segundo, sete. A diferença de composição nuclear não altera o número atômico. Para um átomo neutro de cada isótopo, existem seis elétrons. Em uma amostra hipotética contendo 100 átomos de carbono, dos quais 80 são do primeiro isótopo e 20 do segundo, a quantidade total de prótons é 600 e a de nêutrons é 80×6+20×7=620. A quantidade total de núcleons é 1220, resultando em número de massa médio de 12,2 nessa contagem simplificada. A massa isotópica real exige valores de massa próprios de cada nuclídeo. Explique por que o resultado médio não representa um átomo individual com número fracionário de nêutrons."
       ],
       "warnings": [
         "Nêutrons não são elétrons sem carga."
@@ -14638,10 +14648,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Número atômico": {
       "theory": [
-        "O número atômico Z é a quantidade de prótons no núcleo e define a identidade do elemento. Em átomo neutro, o número de elétrons é Z."
+        "O número atômico Z é a quantidade de prótons no núcleo e define a identidade do elemento. Em átomo neutro, o número de elétrons é Z.",
+        "O número atômico Z representa o número de prótons no núcleo e identifica o elemento químico. A tabela periódica moderna é organizada em ordem crescente de Z. Para átomo neutro, o número de elétrons coincide com Z, mas essa igualdade não vale necessariamente para íons. A adição ou retirada de elétrons modifica a carga sem mudar a identidade elementar. Alterar o número de prótons corresponde a transformação nuclear e pode produzir outro elemento. Isótopos de um mesmo elemento compartilham Z, independentemente do número de nêutrons. Em cálculos, não use a massa atômica média como substituto do número atômico; são grandezas distintas e ocupam funções diferentes."
       ],
       "worked": [
-        "Na⁺ tem Z=11: possui 11 prótons e 10 elétrons."
+        "Na⁺ tem Z=11: possui 11 prótons e 10 elétrons.",
+        "Uma espécie possui 16 prótons, 18 nêutrons e 18 elétrons. Seu número atômico é 16, identificando enxofre; o número de massa é 34 e a carga líquida é 16−18=−2 em unidades elementares. A representação nuclear é ³⁴₁₆S²⁻. Uma segunda espécie apresenta 17 prótons, 18 nêutrons e 18 elétrons, correspondendo a ³⁵₁₇Cl⁻. As duas possuem 18 elétrons e 18 nêutrons, mas são elementos distintos porque Z difere. São isótonas e isoeletrônicas nessa representação, porém não são isótopos. Monte uma tabela com Z, A, N e elétrons e justifique cada classificação. Compare ainda a espécie S²⁻ com enxofre neutro, que possui 16 elétrons, mantendo o mesmo número atômico."
       ],
       "warnings": [
         "A ionização não altera o número atômico."
@@ -14652,10 +14664,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Número de massa": {
       "theory": [
-        "A=Z+N é a soma de prótons e nêutrons de um nuclídeo. Trata-se de contagem inteira, não da massa atômica média."
+        "A=Z+N é a soma de prótons e nêutrons de um nuclídeo. Trata-se de contagem inteira, não da massa atômica média.",
+        "O número de massa A é a soma das quantidades de prótons e nêutrons de um núcleo. O número atômico Z permite calcular N=A−Z. Por representar contagem, A é inteiro e, para nuclídeos usuais, não é menor que Z. A massa atômica física de um isótopo é expressa em unidades apropriadas e pode diferir ligeiramente de A em unidades de massa atômica. A massa atômica média de um elemento natural também depende das abundâncias isotópicas. Não se deve arredondar automaticamente uma massa média para atribuir A a todo átomo do elemento. A ionização modifica a quantidade de elétrons e não altera o número de massa nuclear."
       ],
       "worked": [
-        "Para ³⁷Cl, Z=17 e A=37, então N=20."
+        "Para ³⁷Cl, Z=17 e A=37, então N=20.",
+        "Um elemento hipotético possui dois isótopos, de números de massa 20 e 22, com abundâncias de 75% e 25%. A média ponderada dos números de massa é 0,75×20+0,25×22=20,5. Esse valor não corresponde a um núcleo individual com número de massa 20,5. Se ambos tiverem Z=10, seus números de nêutrons são 10 e 12. Para 200 átomos nas proporções indicadas, haverá 150 núcleos com 20 núcleons e 50 com 22, totalizando 4100 núcleons. Dividir por 200 confirma a média de 20,5. Para obter massa atômica média física, substitua os números de massa pelas massas isotópicas medidas. Explique por que não se pode concluir que todos os átomos da amostra possuam onze nêutrons."
       ],
       "warnings": [
         "Não arredonde a massa média da tabela para identificar qualquer isótopo sem informação adicional."
@@ -14666,10 +14680,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Íons": {
       "theory": [
-        "Íons apresentam carga líquida por perda ou ganho de elétrons. Cátions são positivos e ânions negativos. A carga em unidades elementares é Z−nₑ."
+        "Íons apresentam carga líquida por perda ou ganho de elétrons. Cátions são positivos e ânions negativos. A carga em unidades elementares é Z−nₑ.",
+        "Íons são espécies com carga elétrica líquida, produzida por desequilíbrio entre cargas positivas e negativas. Em íons monoatômicos, o número de elétrons é Z−q, quando q é expresso em unidades da carga elementar com seu sinal. Cátions possuem carga positiva e ânions, negativa. Íons poliatômicos contêm vários núcleos e uma carga total distribuída pela espécie; sua contagem eletrônica exige somar os números atômicos de todos os átomos e ajustar a carga global. Perda ou ganho eletrônico não altera necessariamente números nucleares. A estabilidade de determinada espécie depende de seu ambiente e configuração, não somente da possibilidade aritmética de escrever uma carga."
       ],
       "worked": [
-        "Ca²⁺, Z=20, tem 18 elétrons; O²⁻, Z=8, tem 10 elétrons."
+        "Ca²⁺, Z=20, tem 18 elétrons; O²⁻, Z=8, tem 10 elétrons.",
+        "O magnésio de Z=12 forma Mg²⁺ com dez elétrons; o cloro de Z=17 forma Cl⁻ com dezoito elétrons. Para formar uma unidade de fórmula eletricamente neutra de cloreto de magnésio, a soma das cargas deve ser +2+2(−1)=0, resultando em MgCl₂. Isso não significa que o sólido iônico seja formado necessariamente por moléculas isoladas de MgCl₂. Considere agora o íon amônio NH₄⁺: a soma dos números atômicos é 7+4×1=11; a carga positiva exige retirar uma unidade da contagem, totalizando dez elétrons. Compare com NH₃, que também possui dez elétrons, mas estrutura e carga distintas. Explique a diferença entre neutralidade de uma unidade de fórmula e neutralidade de cada íon constituinte."
       ],
       "warnings": [
         "Formar íon não altera a quantidade de prótons."
@@ -14680,10 +14696,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Isótopos": {
       "theory": [
-        "Isótopos de um elemento têm o mesmo Z e diferentes números de nêutrons. A massa atômica média depende das abundâncias isotópicas."
+        "Isótopos de um elemento têm o mesmo Z e diferentes números de nêutrons. A massa atômica média depende das abundâncias isotópicas.",
+        "Isótopos são átomos ou nuclídeos de um mesmo elemento que possuem igual número de prótons e diferentes números de nêutrons. Suas propriedades químicas frequentemente apresentam grande semelhança devido à configuração eletrônica, mas diferenças de massa podem afetar velocidades de certas transformações e propriedades físicas. Isótopos podem ser estáveis ou radioativos; a classificação isotópica não implica necessariamente radioatividade. A massa atômica média depende das massas isotópicas e abundâncias relativas da amostra. Para calculá-la, converta porcentagens em frações e some os produtos de massa por abundância. A composição isotópica pode variar entre amostras, exigindo cuidado ao tratar um valor tabelado como universalmente exato."
       ],
       "worked": [
-        "Se um elemento tem 75% de isótopo de massa 35 u e 25% de massa 37 u, a média aproximada é 35,5 u."
+        "Se um elemento tem 75% de isótopo de massa 35 u e 25% de massa 37 u, a média aproximada é 35,5 u.",
+        "Considere uma amostra hipotética de elemento com isótopos de massas aproximadas 35 u e 37 u. Se a massa média for 35,6 u, seja x a fração do isótopo de 37 u. A equação 35(1−x)+37x=35,6 fornece 2x=0,6 e x=0,30. Portanto, as abundâncias são 70% e 30%. Em uma amostra ideal de 1000 átomos, correspondem aproximadamente a 700 e 300 átomos, respectivamente. A média calculada encontra-se entre as massas dos dois isótopos, como deve ocorrer em média ponderada positiva. Se o isótopo pesado passar a 40%, a média sobe para 35,8 u. Explique por que a alteração de abundância não cria um novo elemento e por que massas isotópicas aproximadas não substituem dados precisos em análises reais."
       ],
       "warnings": [
         "Isótopos não são necessariamente radioativos."
@@ -14694,10 +14712,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Distribuição eletrônica": {
       "theory": [
-        "Elétrons ocupam orbitais conforme energia, exclusão de Pauli e regra de Hund. Subníveis s, p, d e f comportam até 2, 6, 10 e 14 elétrons."
+        "Elétrons ocupam orbitais conforme energia, exclusão de Pauli e regra de Hund. Subníveis s, p, d e f comportam até 2, 6, 10 e 14 elétrons.",
+        "A configuração eletrônica representa a ocupação de orbitais por elétrons em um estado especificado. No modelo introdutório, subníveis s, p, d e f comportam no máximo 2, 6, 10 e 14 elétrons, respectivamente. O princípio de Pauli limita a dois elétrons de spins opostos por orbital; a regra de Hund orienta a ocupação de orbitais degenerados antes do emparelhamento. A ordem de preenchimento usual é uma aproximação útil, com exceções em configurações de elementos reais. Para íons, deve-se considerar quais elétrons são removidos ou adicionados; em metais de transição, elétrons do nível ns podem ser retirados antes dos elétrons (n−1)d, apesar da ordem usual de preenchimento."
       ],
       "worked": [
-        "Oxigênio neutro, Z=8: 1s² 2s² 2p⁴; possui seis elétrons na camada n=2."
+        "Oxigênio neutro, Z=8: 1s² 2s² 2p⁴; possui seis elétrons na camada n=2.",
+        "O fósforo neutro possui Z=15 e configuração fundamental 1s² 2s² 2p⁶ 3s² 3p³. A soma dos expoentes é 15. A camada externa contém cinco elétrons, e os três orbitais 3p recebem um elétron cada antes do emparelhamento no modelo de Hund. O ânion P³⁻, no modelo monoatômico, apresenta 18 elétrons e configuração [Ar]. Para cálcio neutro, Z=20, a configuração é [Ar]4s²; Ca²⁺ perde os dois elétrons 4s e também apresenta [Ar]. As duas espécies são isoeletrônicas, mas suas cargas e elementos diferem. Escreva a configuração do cloro neutro, [Ne]3s²3p⁵, e compare com Cl⁻, de configuração [Ar]. Confira as somas dos expoentes e diferencie número total de elétrons e elétrons da camada externa."
       ],
       "warnings": [
         "A ordem de preenchimento tem exceções e a formação de cátions de transição exige cuidado."
