@@ -13349,10 +13349,12 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Trabalho mecânico": {
       "theory": [
         "O trabalho de uma força constante é W=Fd cosθ, em joules. O ângulo θ é medido entre a força e o deslocamento.",
-        "O trabalho resultante equivale à variação da energia cinética. Para força variável, o trabalho corresponde à integral da componente tangencial da força ao longo da trajetória."
+        "O trabalho resultante equivale à variação da energia cinética. Para força variável, o trabalho corresponde à integral da componente tangencial da força ao longo da trajetória.",
+        "O trabalho representa transferência de energia associada à componente da força na direção do deslocamento. Para força variável, a área algébrica no gráfico da componente tangencial em função da posição fornece o trabalho. Um gráfico abaixo do eixo corresponde a trabalho negativo. A força normal de uma pista fixa ideal pode alterar a direção do movimento sem realizar trabalho. A força resultante, e não necessariamente a aplicada pelo motor, determina a variação de energia cinética. Observe que o trabalho não depende diretamente do tempo de execução; essa dependência pertence à potência."
       ],
       "worked": [
-        "Uma força de 50 N aplicada a 60° durante 4 m realiza W=50×4×0,5=100 J. Se o atrito de 10 N se opõe ao movimento, seu trabalho é −40 J; a resultante realiza 60 J."
+        "Uma força de 50 N aplicada a 60° durante 4 m realiza W=50×4×0,5=100 J. Se o atrito de 10 N se opõe ao movimento, seu trabalho é −40 J; a resultante realiza 60 J.",
+        "Uma força horizontal aumenta linearmente de zero a 40 N durante os primeiros 3 m e permanece em 40 N nos 2 m seguintes. O trabalho é a soma da área triangular, 3×40/2=60 J, e da retangular, 2×40=80 J, totalizando 140 J. Um atrito de 8 N realiza −40 J durante os 5 m. Portanto, o trabalho resultante é 100 J. Se a massa do carrinho for 2 kg e partir do repouso, sua energia cinética final vale 100 J, produzindo rapidez de 10 m/s. Verifique por que multiplicar a força final por todo o deslocamento superestimaria a transferência de energia."
       ],
       "warnings": [
         "Uma força sem deslocamento não realiza trabalho mecânico sobre o corpo."
@@ -13364,10 +13366,12 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Energia cinética": {
       "theory": [
         "A energia cinética translacional é Ec=mv²/2, uma grandeza escalar não negativa. Depende do referencial em que a velocidade é medida.",
-        "O teorema trabalho–energia estabelece Wresultante=ΔEc. Dobrar a velocidade quadruplica Ec para massa constante."
+        "O teorema trabalho–energia estabelece Wresultante=ΔEc. Dobrar a velocidade quadruplica Ec para massa constante.",
+        "A energia cinética translacional depende do quadrado da rapidez e da massa. Para massa fixa, duplicar a rapidez quadruplica essa energia. Uma velocidade negativa em um eixo não implica energia cinética negativa. A energia total de um corpo que também gira pode incluir uma parcela rotacional, além da translacional associada ao movimento do centro de massa. A comparação entre energias cinéticas exige declarar o referencial. Em um sistema de vários corpos, some as energias individuais, não calcule apenas a energia do centro de massa quando há movimento relativo entre componentes."
       ],
       "worked": [
-        "Um corpo de 4 kg acelera de 3 para 5 m/s: Ec inicial=18 J, Ec final=50 J, logo Wresultante=32 J."
+        "Um corpo de 4 kg acelera de 3 para 5 m/s: Ec inicial=18 J, Ec final=50 J, logo Wresultante=32 J.",
+        "Um carrinho de 6 kg move-se a 8 m/s. Sua energia cinética é 6×64/2=192 J. Ao frear até 4 m/s, passa a 48 J, com variação de −144 J. Uma redução de metade da rapidez corresponde, portanto, a perda de três quartos da energia inicial. Se a frenagem ocorrer ao longo de 12 m com força resultante constante e contrária ao movimento, W=−Fd fornece F=144/12=12 N. A aceleração tem módulo 2 m/s². Confira usando v²=64−2×2×12=16. O cálculo utiliza a energia translacional e supõe trajetória retilínea, massa constante e ausência de outras transferências relevantes ao movimento."
       ],
       "warnings": [
         "Não confunda o crescimento quadrático da energia com o crescimento linear do momento."
@@ -13379,10 +13383,12 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Energia potencial gravitacional": {
       "theory": [
         "Próximo à superfície terrestre, com campo aproximadamente uniforme, Epg=mgh em relação a um nível escolhido.",
-        "A variação ΔEpg=mgΔh independe da escolha do nível zero. O trabalho da gravidade vale −ΔEpg."
+        "A variação ΔEpg=mgΔh independe da escolha do nível zero. O trabalho da gravidade vale −ΔEpg.",
+        "A energia potencial gravitacional pertence à configuração do sistema corpo-Terra. Na aproximação de campo uniforme, a diferença entre estados é ΔUg=mg(hf−hi). A escolha do zero de altura modifica valores absolutos, mas não diferenças nem resultados observáveis. O trabalho da gravidade é −ΔUg e independe do comprimento do caminho. Em um percurso de ida e volta à mesma altura, o trabalho líquido do peso é nulo, embora outras forças possam realizar trabalho não nulo. Em altitudes comparáveis ao raio terrestre, a aproximação de g constante precisa ser substituída pela expressão gravitacional adequada."
       ],
       "worked": [
-        "Uma caixa de 5 kg sobe 3 m com g=10 m/s²: ΔEpg=150 J e o trabalho do peso é −150 J."
+        "Uma caixa de 5 kg sobe 3 m com g=10 m/s²: ΔEpg=150 J e o trabalho do peso é −150 J.",
+        "Uma carga de 12 kg está inicialmente 2 m acima de uma referência e é elevada a 9 m, com g=10 m/s². Ug inicial=240 J e Ug final=1080 J; a variação é +840 J. Se a referência passar à plataforma inicial, os valores serão 0 e 840 J, preservando a mesma diferença. O trabalho do peso durante a subida é −840 J. Suponha subida com velocidade constante e sem perdas: a força externa fornece +840 J. Caso a carga retorne à altura inicial, o peso fornece +840 J no retorno, compensando seu trabalho anterior. Explique por que a energia potencial não depende da inclinação da rampa, embora a força necessária ao longo dela possa variar."
       ],
       "warnings": [
         "A altura deve ser vertical, não o comprimento de uma rampa."
@@ -13394,10 +13400,12 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Conservação de energia": {
       "theory": [
         "Em um sistema isolado, a energia total permanece constante, podendo transformar-se entre formas cinética, potencial, interna e outras.",
-        "Em sistemas não isolados, contabilize as transferências de energia por trabalho, calor e demais mecanismos relevantes."
+        "Em sistemas não isolados, contabilize as transferências de energia por trabalho, calor e demais mecanismos relevantes.",
+        "O princípio de conservação exige delimitar o sistema e contabilizar transferências pela fronteira. Energia não desaparece quando o atrito reduz a parcela mecânica: pode ser convertida em energia interna de corpos e ambiente. Para sistema isolado, a energia total permanece constante. Para sistema não isolado, a variação da energia corresponde ao saldo das transferências, incluindo calor e trabalho conforme a situação. A análise precisa distinguir energia armazenada de energia transferida durante um processo. Não se deve atribuir simultaneamente a mesma parcela a duas categorias incompatíveis, pois isso produziria dupla contagem."
       ],
       "worked": [
-        "Um bloco perde 100 J de energia potencial e ganha 70 J de energia cinética. Se não há outras trocas, 30 J passam à energia interna do sistema bloco-superfície."
+        "Um bloco perde 100 J de energia potencial e ganha 70 J de energia cinética. Se não há outras trocas, 30 J passam à energia interna do sistema bloco-superfície.",
+        "Uma bateria idealizada fornece 2400 J de energia elétrica a um conjunto motor-carga. A carga ganha 1500 J de energia potencial e 200 J de energia cinética. Se os demais componentes não acumularem energia mecânica, os 700 J restantes correspondem a aumento de energia interna e transferências ao ambiente. O balanço é 2400=1500+200+700. Se o conjunto for ampliado para incluir bateria, carga e ambiente receptor, e não houver troca externa, a redução de energia armazenada na bateria compensa as demais variações. Identifique o sistema nos dois balanços e explique por que o ganho de energia potencial isoladamente não mede toda a energia fornecida. O exemplo não determina a eficiência real de um equipamento específico."
       ],
       "warnings": [
         "Atrito não destrói energia; pode converter energia mecânica em interna."
@@ -13409,10 +13417,12 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Formas de energia": {
       "theory": [
         "Energia cinética relaciona-se ao movimento; potencial, à configuração de interações; energia interna, aos estados microscópicos do sistema.",
-        "Energia química está associada à composição e às interações químicas. A radiação eletromagnética transporta energia; calor designa transferência por diferença de temperatura."
+        "Energia química está associada à composição e às interações químicas. A radiação eletromagnética transporta energia; calor designa transferência por diferença de temperatura.",
+        "Energia mecânica inclui parcelas cinéticas e potenciais relevantes à configuração macroscópica. Energia interna reúne contribuições microscópicas; energia química relaciona-se às configurações e interações das substâncias. A radiação eletromagnética transporta energia e pode transferi-la a um sistema absorvedor. Eletricidade é frequentemente uma forma de transferência energética em circuitos, não um estoque independente de toda configuração física. Classificações didáticas dependem da fronteira e do nível de descrição. Uma cadeia energética descreve conversões sucessivas, e as perdas de energia útil não significam destruição de energia total. O rendimento de etapas sucessivas pode ser multiplicado quando as fronteiras e os fluxos são compatíveis."
       ],
       "worked": [
-        "Em uma bateria alimentando um motor, transformações químicas fornecem energia elétrica, convertida em trabalho mecânico e aumento de energia interna."
+        "Em uma bateria alimentando um motor, transformações químicas fornecem energia elétrica, convertida em trabalho mecânico e aumento de energia interna.",
+        "Considere um sistema hipotético que recebe 1000 J de radiação, converte 20% em energia elétrica e utiliza um motor com rendimento de 75%. A saída elétrica é 200 J e o trabalho mecânico útil é 150 J. Os demais 850 J não se tornam trabalho útil: 800 J deixam de ser convertidos na primeira etapa e 50 J são destinados a outras transferências na segunda. O rendimento global é 0,20×0,75=0,15 ou 15%. Se a carga elevada tiver massa de 5 kg e g=10 m/s², os 150 J poderiam elevar seu centro de massa em 3 m sem variação cinética ou perdas adicionais. Organize o diagrama de energia e indique a fronteira de cada conversão."
       ],
       "warnings": [
         "Calor não é uma substância armazenada dentro de um objeto."
@@ -13424,10 +13434,12 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Energia potencial elástica": {
       "theory": [
         "Para uma mola ideal que obedece à lei de Hooke, Epe=kx²/2, com k em N/m e x medido a partir da configuração natural.",
-        "O trabalho da força elástica entre duas deformações é o negativo da variação de Epe."
+        "O trabalho da força elástica entre duas deformações é o negativo da variação de Epe.",
+        "Na mola ideal, a força restauradora é F=−kx, em que x é a deformação em relação ao comprimento natural. A energia armazenada é Ue=kx²/2, tanto para compressão quanto para alongamento. Essa expressão surge da área triangular sob o gráfico força externa versus deformação em carregamento quase estático. A energia depende do quadrado da deformação, enquanto o módulo da força depende linearmente dela. Fora do regime elástico linear, a constante k pode deixar de descrever o comportamento. Sistemas com dissipação não recuperam integralmente o trabalho aplicado na deformação."
       ],
       "worked": [
-        "Uma mola de 200 N/m comprimida 0,10 m armazena 200×0,10²/2=1 J. Ao dobrar a compressão, armazena 4 J."
+        "Uma mola de 200 N/m comprimida 0,10 m armazena 200×0,10²/2=1 J. Ao dobrar a compressão, armazena 4 J.",
+        "Uma mola ideal de constante 320 N/m é comprimida 0,15 m. A força externa necessária para mantê-la nessa posição tem módulo 48 N, e a energia armazenada vale 320×0,15²/2=3,6 J. Se a mola liberar um carrinho de massa 0,8 kg sobre superfície sem atrito, toda essa energia pode transformar-se em energia cinética no comprimento natural. Assim, 0,8v²/2=3,6 e v=3 m/s. Com dissipação de 1,1 J, restariam 2,5 J, dando v=2,5 m/s. Compare as duas situações e explique por que usar 48 N como força constante ao longo de toda a compressão resultaria em trabalho de 7,2 J, o dobro do valor correto."
       ],
       "warnings": [
         "Converta centímetros para metros e respeite o regime elástico linear."
@@ -13439,10 +13451,12 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Conservação da energia": {
       "theory": [
         "A conservação da energia é um princípio geral; a conservação da energia mecânica é um caso particular em que não há transferência líquida para outras formas.",
-        "Escolha a fronteira do sistema e contabilize as transformações antes de escrever o balanço energético."
+        "Escolha a fronteira do sistema e contabilize as transformações antes de escrever o balanço energético.",
+        "Quando apenas forças conservativas realizam trabalho sobre um sistema mecânico, a soma Ec+Ug+Ue permanece constante, considerando as interações incluídas. Caso forças não conservativas transfiram energia para fora da parcela mecânica, sua variação deve ser contabilizada. A conservação da energia total é mais ampla que a conservação mecânica. O método energético permite comparar estados sem conhecer todas as etapas temporais do percurso. Contudo, ele normalmente fornece o módulo da velocidade e não sua direção. Escolha referências de altura e deformação consistentes e não some o trabalho de uma força conservativa à sua própria variação de energia potencial como se fossem contribuições independentes."
       ],
       "worked": [
-        "Uma bola de 2 kg parte do repouso a 5 m de altura. Sem resistência do ar, os 100 J de Epg convertem-se em Ec ao chegar ao nível zero, para g=10 m/s²."
+        "Uma bola de 2 kg parte do repouso a 5 m de altura. Sem resistência do ar, os 100 J de Epg convertem-se em Ec ao chegar ao nível zero, para g=10 m/s².",
+        "Um carrinho de 2 kg parte do repouso a 4 m de altura e atinge uma mola horizontal inicialmente sem deformação, de constante 400 N/m. Com g=10 m/s² e ausência de perdas, a energia inicial é 80 J. Na compressão máxima, a rapidez se anula e 400x²/2=80, fornecendo x=√0,4≈0,632 m. Se houver dissipação de 30 J até esse ponto, apenas 50 J serão armazenados na mola, resultando em x=0,50 m. Na primeira situação, a rapidez imediatamente antes de tocar a mola é √80≈8,94 m/s. Identifique os estados e explique por que a altura e a compressão final podem ser relacionadas diretamente sem determinar o tempo de movimento."
       ],
       "warnings": [
         "Não imponha conservação da energia mecânica se houver dissipação relevante."
@@ -13454,10 +13468,12 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Energia mecânica": {
       "theory": [
         "A energia mecânica é a soma Ec+Ep, considerando as energias potenciais das interações modeladas.",
-        "Se apenas forças conservativas realizam trabalho, Em permanece constante. O trabalho de forças não conservativas corresponde à variação da energia mecânica nas condições usuais do modelo."
+        "Se apenas forças conservativas realizam trabalho, Em permanece constante. O trabalho de forças não conservativas corresponde à variação da energia mecânica nas condições usuais do modelo.",
+        "A energia mecânica é a soma das parcelas de energia cinética e das energias potenciais incluídas no modelo. Sua conservação depende das interações e da fronteira escolhidas. O trabalho de forças dissipativas pode reduzir a parcela mecânica, mas trabalho externo também pode aumentá-la. A relação ΔEm=Wnão conservativo é útil quando os trabalhos conservativos já estão representados por energias potenciais e as demais transferências mecânicas são contabilizadas adequadamente. A referência de potencial pode ser arbitrária, desde que permaneça consistente. Um corpo pode possuir energia mecânica negativa em certas referências, como no caso gravitacional com zero no infinito."
       ],
       "worked": [
-        "Um corpo com Ec=40 J e Ep=60 J possui Em=100 J. Após dissipar 25 J, Em=75 J."
+        "Um corpo com Ec=40 J e Ep=60 J possui Em=100 J. Após dissipar 25 J, Em=75 J.",
+        "Uma caixa de 4 kg parte com rapidez de 5 m/s no nível de referência, sobe até 2 m e termina com rapidez de 3 m/s. Adote g=10 m/s². A energia inicial é 4×25/2=50 J. A final é 4×9/2+4×10×2=98 J. Logo ΔEm=+48 J. Se o atrito dissipar 12 J durante a subida, a força externa motora deverá realizar 60 J para produzir essa variação. O balanço fica 50+60−12=98 J. Compare com uma subida sem força motora: a energia inicial seria insuficiente para atingir 2 m mesmo no caso sem dissipação. Explique a diferença entre energia mecânica final e trabalho líquido das forças externas não conservativas."
       ],
       "warnings": [
         "Não confunda energia mecânica com a energia total do sistema."
@@ -13469,10 +13485,12 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Potência": {
       "theory": [
         "Potência média é a energia transferida ou o trabalho realizado por unidade de tempo: P=W/Δt, em watts.",
-        "Para uma força instantânea aplicada a um corpo em movimento, P=F·v. Uma mesma energia pode ser transferida com diferentes potências."
+        "Para uma força instantânea aplicada a um corpo em movimento, P=F·v. Uma mesma energia pode ser transferida com diferentes potências.",
+        "A potência quantifica a taxa de transferência de energia. A potência média é W/Δt e, para força atuando sobre partícula, a potência instantânea é o produto escalar F·v. Uma força pode produzir potência nula quando perpendicular à velocidade, mesmo se houver movimento. A unidade watt equivale a joule por segundo. Potência elevada não significa necessariamente maior energia total, pois depende da duração. Em um equipamento, potência elétrica de entrada e potência mecânica útil podem diferir devido ao rendimento. Utilize a grandeza correspondente à fronteira de interesse e mantenha unidades de tempo coerentes."
       ],
       "worked": [
-        "Um guincho eleva uma carga realizando 6000 J em 20 s: potência mecânica média=300 W. Em 10 s, seriam 600 W."
+        "Um guincho eleva uma carga realizando 6000 J em 20 s: potência mecânica média=300 W. Em 10 s, seriam 600 W.",
+        "Um elevador idealizado ergue carga de 200 kg por 6 m em 15 s, com g=10 m/s² e mesmas velocidades inicial e final. O ganho de energia potencial é 12000 J e a potência útil média é 800 W. Se o motor possuir rendimento de 80%, a potência média de entrada será 800/0,8=1000 W. Para subir a 0,4 m/s com velocidade constante, a força útil é 2000 N e a potência instantânea é 2000×0,4=800 W. Caso a mesma elevação fosse realizada em 10 s, a potência média útil seria 1200 W, embora o trabalho gravitacional não mudasse. Diferencie potência nominal, média e energia acumulada."
       ],
       "warnings": [
         "Watt é unidade de potência; joule é unidade de energia."
@@ -13484,10 +13502,12 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Rendimento": {
       "theory": [
         "O rendimento é a razão entre energia útil e energia fornecida, η=Eútil/Eentrada. Em regime estacionário, pode-se usar a razão entre potências.",
-        "Para uma máquina comum sem outras fontes de energia contabilizadas, o rendimento é menor ou igual a 1; perdas aparecem em formas não aproveitadas."
+        "Para uma máquina comum sem outras fontes de energia contabilizadas, o rendimento é menor ou igual a 1; perdas aparecem em formas não aproveitadas.",
+        "Rendimento compara a energia útil entregue à energia fornecida, segundo um objetivo e uma fronteira definidos. Em conversão passiva sem fonte adicional, o valor situa-se entre zero e um; em porcentagem, multiplique por cem. Nem toda transferência classificada como perda é inútil em qualquer contexto: calor descartado por um motor pode ser aproveitado em outro processo. O coeficiente de desempenho de uma bomba de calor é uma razão diferente e pode superar um porque contabiliza calor transportado além do trabalho fornecido. Para uma cadeia de conversões sucessivas, o rendimento global é o produto dos rendimentos das etapas quando não há fluxos adicionais."
       ],
       "worked": [
-        "Um motor recebe 500 W e fornece 400 W de potência mecânica: η=400/500=0,8=80%. Os 100 W restantes correspondem a outras transferências."
+        "Um motor recebe 500 W e fornece 400 W de potência mecânica: η=400/500=0,8=80%. Os 100 W restantes correspondem a outras transferências.",
+        "Um sistema recebe 2000 J de energia elétrica, entrega 1600 J de trabalho no eixo do motor e transmite 1440 J à carga por meio de um mecanismo. O rendimento do motor é 1600/2000=80%; o da transmissão é 1440/1600=90%. O rendimento global é 0,8×0,9=0,72 ou 72%. As parcelas não úteis são 400 J no motor e 160 J na transmissão, totalizando 560 J. Se o processo durar 4 s, as potências médias de entrada e saída útil serão 500 W e 360 W. Confira que a razão entre potências coincide com a razão entre energias nesse intervalo comum. Explique por que somar os rendimentos percentuais não produz uma eficiência válida."
       ],
       "warnings": [
         "Não divida a energia de entrada pela energia útil."
@@ -13499,10 +13519,12 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Calor e temperatura": {
       "theory": [
         "Temperatura caracteriza o estado térmico e está relacionada à distribuição de energia microscópica; calor é energia transferida por diferença de temperatura.",
-        "Dois corpos em equilíbrio térmico possuem a mesma temperatura, mas podem ter diferentes energias internas devido à massa e à composição."
+        "Dois corpos em equilíbrio térmico possuem a mesma temperatura, mas podem ter diferentes energias internas devido à massa e à composição.",
+        "Temperatura é uma propriedade de estado que orienta o sentido espontâneo da transferência térmica. Calor é a energia transferida por diferença de temperatura, não uma quantidade armazenada no interior do material. A capacidade térmica determina a energia necessária para alterar a temperatura de um corpo e depende da massa e do material. Corpos à mesma temperatura podem ter energias internas distintas. Em uma mistura idealmente isolada, a temperatura de equilíbrio resulta do balanço de energia, não necessariamente da média aritmética das temperaturas iniciais. Se houver mudança de fase, o calor latente também precisa entrar na equação."
       ],
       "worked": [
-        "Ao misturar água quente e fria em recipiente isolado, energia é transferida da água quente para a fria até atingir equilíbrio térmico."
+        "Ao misturar água quente e fria em recipiente isolado, energia é transferida da água quente para a fria até atingir equilíbrio térmico.",
+        "Misturam-se 0,2 kg de água a 80 °C e 0,6 kg de água a 20 °C em recipiente ideal isolado, sem mudança de fase. Como os calores específicos são iguais, 0,2(80−Tf)=0,6(Tf−20), resultando Tf=35 °C. A água quente cede 0,2×4200×45=37800 J, enquanto a fria recebe 0,6×4200×15=37800 J. O equilíbrio fica mais próximo da temperatura inicial da porção de maior capacidade térmica. A média aritmética de 50 °C seria adequada apenas para capacidades iguais nesse modelo. Se o recipiente inicialmente frio também absorver energia, a temperatura de equilíbrio deverá ser recalculada. Explique por que equilíbrio térmico não significa que cada porção possua a mesma energia interna."
       ],
       "warnings": [
         "Temperatura não mede diretamente a energia interna total de um corpo."
@@ -13514,10 +13536,12 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Calor sensível": {
       "theory": [
         "Em uma fase sem mudança de estado e com calor específico aproximadamente constante, Q=mcΔT.",
-        "A capacidade térmica C=mc expressa energia necessária para alterar a temperatura do corpo em uma unidade."
+        "A capacidade térmica C=mc expressa energia necessária para alterar a temperatura do corpo em uma unidade.",
+        "Para aquecimento ou resfriamento sem mudança de fase, Q=mcΔT é uma aproximação válida quando o calor específico pode ser tratado como constante e as demais transferências pertinentes são desprezíveis. A capacidade térmica C=mc indica a energia por unidade de variação de temperatura. A unidade J/(kg·K) exige massa em quilogramas; se c for expresso por grama, ajuste a massa. O sinal de Q acompanha o sentido da transferência na convenção em que calor recebido é positivo. Em processos com potência térmica constante, pode-se estimar o tempo usando t=Q/P, desde que a energia útil seja identificada. Calor específico não é o mesmo que condutividade térmica."
       ],
       "worked": [
-        "Para aquecer 0,5 kg de água em 20 °C, com c=4200 J/(kg·°C), Q=0,5×4200×20=42000 J."
+        "Para aquecer 0,5 kg de água em 20 °C, com c=4200 J/(kg·°C), Q=0,5×4200×20=42000 J.",
+        "Uma peça de cobre de 0,75 kg, com calor específico aproximado de 385 J/(kg·K), aquece de 25 °C a 85 °C. A variação é 60 K e o calor recebido vale 0,75×385×60=17325 J. Sua capacidade térmica é 288,75 J/K. Se a potência térmica útil média for 150 W, o tempo estimado será 17325/150=115,5 s. Uma massa igual de água, com c=4200 J/(kg·K), exigiria 189000 J para a mesma variação. A razão entre energias é aproximadamente 10,9. Se a peça depois esfriar até 45 °C, Q=0,75×385×(−40)=−11550 J. Compare os sinais e explique por que o tempo real pode diferir devido às trocas com o ambiente."
       ],
       "warnings": [
         "Não aplique Q=mcΔT isoladamente durante mudança de fase."
@@ -13529,10 +13553,12 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Calor latente": {
       "theory": [
         "Em uma mudança de fase sob condições de pressão adequadas, o calor latente é calculado por Q=mL.",
-        "Durante uma transição de fase de substância pura em equilíbrio a pressão constante, a temperatura permanece constante enquanto a fração de cada fase muda."
+        "Durante uma transição de fase de substância pura em equilíbrio a pressão constante, a temperatura permanece constante enquanto a fração de cada fase muda.",
+        "Uma mudança de fase de substância pura em equilíbrio, sob pressão fixa, pode ocorrer a temperatura constante enquanto há transferência de energia. O calor associado vale Q=mL. Fusão e vaporização absorvem energia; solidificação e condensação liberam energia nas transformações inversas. O valor do calor latente depende da substância e das condições de transição. Quando o processo envolve aquecimento antes ou depois da transformação, separe as etapas de calor sensível e latente. Não utilize Q=mcΔT para representar a mudança de fase isolada, pois ΔT pode ser zero mesmo com transferência significativa de energia."
       ],
       "worked": [
-        "Para fundir 0,2 kg de gelo a 0 °C, com Lf=334000 J/kg, são necessários 66800 J, sem aquecer a água resultante."
+        "Para fundir 0,2 kg de gelo a 0 °C, com Lf=334000 J/kg, são necessários 66800 J, sem aquecer a água resultante.",
+        "Considere 0,1 kg de água a 80 °C que deve ser aquecida até 100 °C e completamente vaporizada, sob pressão atmosférica padrão. Adote c=4200 J/(kg·K) e Lv=2,26×10⁶ J/kg. O calor sensível é 0,1×4200×20=8400 J. O calor de vaporização é 0,1×2,26×10⁶=226000 J. O total vale 234400 J ou 234,4 kJ. Com potência térmica útil constante de 400 W, o tempo ideal é 586 s. O intervalo de mudança de fase consome a maior parcela da energia, mesmo sem elevação de temperatura. Ao condensar a mesma massa nas condições inversas, o calor latente cedido tem módulo de 226 kJ. Identifique os trechos de uma curva de aquecimento."
       ],
       "warnings": [
         "Não confunda calor latente específico, em J/kg, com calor específico, em J/(kg·K)."
@@ -13544,10 +13570,12 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Condução térmica": {
       "theory": [
         "Condução é transferência térmica por interações microscópicas, sem transporte macroscópico de matéria.",
-        "Em uma parede plana homogênea em regime estacionário, a taxa de transferência é aproximadamente P=kAΔT/L."
+        "Em uma parede plana homogênea em regime estacionário, a taxa de transferência é aproximadamente P=kAΔT/L.",
+        "A condução resulta de interações microscópicas que transferem energia entre regiões de temperaturas diferentes. Em placa plana homogênea, regime estacionário e propriedades constantes, P=kAΔT/L. A resistência térmica equivalente é Rth=L/(kA), com unidade K/W. Resistências de camadas em série podem ser somadas quando são atravessadas pelo mesmo fluxo estacionário. A temperatura das superfícies não precisa coincidir com a do ar adjacente, pois trocas convectivas podem introduzir resistências adicionais. Condutividade elevada favorece transferência, mas área, espessura e diferença de temperatura também importam. O modelo não descreve sozinho o transiente térmico de um objeto."
       ],
       "worked": [
-        "Uma placa com k=0,5 W/(m·K), A=2 m², L=0,1 m e ΔT=10 K conduz 100 W."
+        "Uma placa com k=0,5 W/(m·K), A=2 m², L=0,1 m e ΔT=10 K conduz 100 W.",
+        "Uma placa de área 0,5 m², espessura 0,05 m e condutividade 0,2 W/(m·K) separa superfícies com diferença de 30 K. A potência conduzida é 0,2×0,5×30/0,05=60 W. Sua resistência vale 0,5 K/W. Acrescente uma segunda camada de 0,025 m, mesma área e condutividade 0,05 W/(m·K): a resistência adicional é 1 K/W. A resistência total é 1,5 K/W e o fluxo estacionário cai para 20 W. Durante duas horas, a energia transferida seria 144 kJ com as duas camadas, em comparação com 432 kJ na primeira situação. Identifique as hipóteses de temperaturas de face fixas e ausência de outras resistências; os valores não constituem especificação de isolamento real."
       ],
       "warnings": [
         "Maior espessura reduz a condução quando os demais parâmetros são mantidos."
@@ -13559,10 +13587,12 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Convecção térmica": {
       "theory": [
         "Convecção envolve transporte de energia térmica associado ao movimento de um fluido.",
-        "Na convecção natural, diferenças de densidade em campo gravitacional podem produzir circulação; na forçada, ventiladores ou bombas movimentam o fluido."
+        "Na convecção natural, diferenças de densidade em campo gravitacional podem produzir circulação; na forçada, ventiladores ou bombas movimentam o fluido.",
+        "Convecção ocorre em fluidos e envolve movimento macroscópico associado à transferência térmica. Na forma natural, diferenças de densidade sob gravidade podem gerar circulação. Na forma forçada, ventiladores e bombas impõem escoamento. Uma descrição aproximada da potência entre superfície e fluido é P=hA(Ts−Tf), em que h depende do regime de escoamento, da geometria e das propriedades do fluido. O coeficiente não é constante universal de um material. Se o fluido estiver mais quente que a superfície, a transferência pode ocorrer no sentido de aquecimento. A presença de movimento não elimina outras modalidades de troca de energia."
       ],
       "worked": [
-        "Ao aquecer água por baixo, a água aquecida tende a subir e a mais fria tende a descer, formando correntes de convecção nas condições usuais."
+        "Ao aquecer água por baixo, a água aquecida tende a subir e a mais fria tende a descer, formando correntes de convecção nas condições usuais.",
+        "Uma superfície de 0,25 m² está a 70 °C em ar a 30 °C. Para coeficiente convectivo hipotético de 10 W/(m²·K), a potência cedida é 10×0,25×40=100 W. Com ventilação que eleve h a 35 W/(m²·K), mantendo as temperaturas, a potência seria 350 W. Em 120 s, a energia transferida nesse modelo seria 42000 J. Se a superfície esfriar até 40 °C e h continuar 35, a potência cai para 87,5 W. A diferença de temperatura varia durante um resfriamento real, portanto não se deve multiplicar a potência inicial pelo tempo completo sem justificar a aproximação. Compare convecção natural e forçada e explique por que ventilação não equivale necessariamente a redução da temperatura abaixo da do ambiente."
       ],
       "warnings": [
         "Não confunda movimento macroscópico do fluido com condução microscópica."
@@ -13574,10 +13604,12 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Radiação térmica": {
       "theory": [
         "Radiação térmica é transferência de energia por ondas eletromagnéticas e não exige meio material.",
-        "Para uma superfície cinzenta em ambiente idealizado, a potência líquida irradiada é εσA(T⁴−Tamb⁴), usando temperaturas absolutas em kelvin."
+        "Para uma superfície cinzenta em ambiente idealizado, a potência líquida irradiada é εσA(T⁴−Tamb⁴), usando temperaturas absolutas em kelvin.",
+        "A radiação térmica é uma transferência por ondas eletromagnéticas e pode ocorrer no vácuo. Um corpo negro ideal emite potência P=σAT⁴, em que σ≈5,67×10⁻⁸ W/(m²·K⁴). Uma superfície real pode ser aproximada por emissividade ε, com Pemitida=εσAT⁴. Em troca idealizada com um ambiente grande e uniforme, a potência líquida é εσA(T⁴−Tamb⁴). A temperatura deve estar em kelvin. A emissão total não é igual à transferência líquida porque o corpo também absorve radiação. Em equilíbrio, emissão e absorção podem continuar ocorrendo com saldo nulo. A emissividade depende da superfície e da faixa espectral."
       ],
       "worked": [
-        "Uma superfície que dobra sua temperatura absoluta emite 16 vezes mais potência bruta se área e emissividade forem mantidas."
+        "Uma superfície que dobra sua temperatura absoluta emite 16 vezes mais potência bruta se área e emissividade forem mantidas.",
+        "Uma superfície de área 0,5 m² e emissividade 0,9 está a 500 K em ambiente a 300 K. No modelo idealizado, P líquida=0,9×5,67×10⁻⁸×0,5×(500⁴−300⁴)≈1388 W. A emissão bruta é aproximadamente 1595 W e a contribuição do ambiente é 207 W. Se a temperatura da superfície se igualar a 300 K, o saldo cai a zero sem que a emissão desapareça. Se a emissividade for reduzida de 0,9 para 0,45 mantendo o restante constante, a potência líquida cai à metade. Explique por que comparar temperaturas em Celsius por uma razão de quartas potências fornece resultados errados. Identifique os limites de geometria e propriedades assumidos."
       ],
       "warnings": [
         "Não use graus Celsius em expressões com T⁴."
@@ -13589,10 +13621,12 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Fontes renováveis": {
       "theory": [
         "Fontes renováveis utilizam fluxos ou recursos que se recompõem em escalas temporais compatíveis com o uso humano, como sol e vento.",
-        "Renovabilidade não implica impacto ambiental nulo nem fornecimento contínuo. Compare disponibilidade, armazenamento, ocupação territorial e emissões ao longo do ciclo de vida."
+        "Renovabilidade não implica impacto ambiental nulo nem fornecimento contínuo. Compare disponibilidade, armazenamento, ocupação territorial e emissões ao longo do ciclo de vida.",
+        "A classificação de uma fonte como renovável depende de sua reposição em relação à escala de uso, não de ausência de impacto ambiental. Solar e eólica utilizam fluxos variáveis; hidrelétrica depende do ciclo hidrológico e de condições locais; biomassa exige considerar manejo e reposição. Potência instalada é uma capacidade instantânea nominal, enquanto energia gerada depende da produção ao longo do tempo. O fator de capacidade compara a geração efetiva à energia que seria produzida se a potência nominal fosse mantida durante todo o intervalo. Avaliações devem considerar disponibilidade, integração ao sistema, impactos de ciclo de vida e possíveis perdas, sem confundir geração elétrica com toda a demanda energética."
       ],
       "worked": [
-        "Um sistema fotovoltaico de 2 kW operando por cinco horas equivalentes de potência nominal gera 10 kWh antes de perdas adicionais."
+        "Um sistema fotovoltaico de 2 kW operando por cinco horas equivalentes de potência nominal gera 10 kWh antes de perdas adicionais.",
+        "Uma instalação eólica hipotética de potência nominal 2 MW apresenta fator de capacidade médio de 35% ao longo de 30 dias. O intervalo é 720 h. A energia nominal máxima seria 2×720=1440 MWh e a geração correspondente ao fator informado é 504 MWh. A potência média é 0,7 MW. Se 5% dessa energia forem perdidos entre a instalação e o ponto de entrega, chegam 478,8 MWh. Compare com outra instalação de 1 MW e fator de capacidade de 50%: produziria 360 MWh no mesmo intervalo. Esses valores são hipotéticos e não representam previsão de uma usina real. Diferencie potência nominal, fator de capacidade e energia entregue."
       ],
       "warnings": [
         "Não confunda potência instalada com energia efetivamente produzida."
@@ -13604,10 +13638,12 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Matriz energética": {
       "theory": [
         "A matriz energética descreve a composição das fontes utilizadas para atender ao consumo de energia de uma região, incluindo transporte, indústria e eletricidade.",
-        "A matriz elétrica é um recorte que considera a geração ou oferta de eletricidade. Percentuais devem usar a mesma base e período de referência."
+        "A matriz elétrica é um recorte que considera a geração ou oferta de eletricidade. Percentuais devem usar a mesma base e período de referência.",
+        "Matriz energética inclui as fontes usadas para suprir diferentes atividades, como transporte, processos industriais, aquecimento e geração elétrica. Matriz elétrica descreve especificamente as fontes associadas à eletricidade. Os indicadores podem usar energia primária, oferta interna ou consumo final, conforme a metodologia. A comparação exige verificar a base de cálculo, período, unidade e classificação das fontes. Uma participação percentual pode aumentar mesmo com redução absoluta quando o total cai; também pode diminuir enquanto a quantidade produzida cresce. Não some indicadores construídos sobre bases distintas. Para avaliar mudanças, examine tanto os valores absolutos quanto as participações e as transformações entre formas energéticas."
       ],
       "worked": [
-        "Em uma matriz hipotética de 1000 unidades de energia, 350 são renováveis: participação de 35%. Se o consumo sobe para 1200 e as renováveis para 420, a participação continua 35%."
+        "Em uma matriz hipotética de 1000 unidades de energia, 350 são renováveis: participação de 35%. Se o consumo sobe para 1200 e as renováveis para 420, a participação continua 35%.",
+        "Considere uma matriz hipotética de 2000 unidades de energia, com 800 renováveis. A participação é 40%. No período seguinte, o total passa a 2500 unidades e as renováveis a 950: a quantidade renovável cresce 150 unidades, ou 18,75%, mas a participação cai para 38%. A diferença de participação é de menos dois pontos percentuais, não redução de 2% da quantidade. Se a eletricidade representar apenas 500 unidades do total e 400 forem renováveis nessa parcela, a matriz elétrica correspondente terá 80% de renováveis. Não conclua que a matriz energética inteira tem 80%. Organize os dados em duas colunas e explique como crescimento de quantidade e redução de participação podem coexistir."
       ],
       "warnings": [
         "Não compare diretamente participação na matriz elétrica com participação na matriz energética total."
