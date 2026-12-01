@@ -814,7 +814,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
   "Sistema Reprodutor": {
     "Testículos": {
       "theory": [
-        "Testículos são gônadas localizadas no escroto em condições anatômicas usuais. Túbulos seminíferos abrigam células germinativas e de Sertoli; tecido intersticial contém células de Leydig. Túnica albugínea envolve o órgão."
+        "Testículos são gônadas localizadas no escroto em condições anatômicas usuais. Túbulos seminíferos abrigam células germinativas e de Sertoli; tecido intersticial contém células de Leydig. Túnica albugínea envolve o órgão.",
+        "Os testículos são envolvidos por uma cápsula fibrosa denominada túnica albugínea, da qual partem septos que delimitam lóbulos. Dentro deles, os túbulos seminíferos contêm epitélio especializado com células germinativas em diferentes estágios e células de Sertoli. Estas sustentam o microambiente de desenvolvimento e formam junções que contribuem para a barreira hematotesticular. Entre os túbulos, células de Leydig produzem testosterona, em resposta principalmente ao LH. A posição escrotal e mecanismos vasculares e musculares participam da regulação térmica necessária à espermatogênese.",
+        "Em uma atividade, represente um túbulo seminífero em corte transversal e identifique a membrana basal, as células germinativas em maturação e a luz tubular. Compare essa organização com a localização intersticial das células de Leydig. A produção hormonal ocorre em um compartimento diferente do trajeto de saída dos gametas. Os espermatozoides liberados no lúmen seguem por túbulos retos, rede testicular e ductos eferentes até o epidídimo, onde passam por etapas adicionais de maturação. A capacidade reprodutiva depende também de fatores endócrinos e de estruturas extratesticulares; produzir espermatozoides não equivale a completar todo o processo reprodutivo."
       ],
       "worked": [
         "Células germinativas desenvolvem-se no epitélio seminífero; espermatozoides seguem pelos túbulos retos, rede testicular e ductos eferentes em direção ao epidídimo."
@@ -828,7 +830,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Epidídimo": {
       "theory": [
-        "Epidídimo é ducto altamente enrolado situado junto à face posterior do testículo, dividido em cabeça, corpo e cauda. Participa da maturação, transporte e armazenamento de espermatozoides."
+        "Epidídimo é ducto altamente enrolado situado junto à face posterior do testículo, dividido em cabeça, corpo e cauda. Participa da maturação, transporte e armazenamento de espermatozoides.",
+        "O epidídimo apresenta cabeça superiormente, corpo ao longo da face posterior do testículo e cauda inferiormente. Sua estrutura principal é um ducto muito longo e enrolado, revestido por epitélio pseudoestratificado com estereocílios. Essas projeções são microvilosidades alongadas e participam da absorção e das trocas com o conteúdo luminal. Os ductos eferentes desembocam na região da cabeça, onde parte do fluido proveniente do testículo é reabsorvida. A musculatura lisa associada ao ducto contribui para o deslocamento do conteúdo, com características que variam ao longo do órgão.",
+        "Durante o trânsito epididimário, espermatozoides passam por modificações de membrana e adquirem progressivamente características funcionais importantes para a motilidade e a fertilização. A cauda constitui região relevante de armazenamento. Em uma atividade, trace o percurso desde a rede testicular até o ducto deferente, distinguindo os ductos eferentes do ducto epididimário. Compare a produção dos gametas nos túbulos seminíferos com sua maturação no epidídimo. A capacitação espermática, necessária para a fertilização, corresponde a alterações posteriores que ocorrem habitualmente no trato reprodutor feminino ou em condições laboratoriais apropriadas. Portanto, maturação epididimária e capacitação não são processos equivalentes."
       ],
       "worked": [
         "Espermatozoides provenientes dos ductos eferentes percorrem o epidídimo e passam por modificações funcionais; sua cauda continua-se com o ducto deferente."
@@ -842,7 +846,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Ducto deferente": {
       "theory": [
-        "Ducto deferente possui parede muscular espessa e conduz espermatozoides da cauda do epidídimo em direção à pelve. Percorre o funículo espermático e une-se ao ducto da vesícula seminal para formar o ducto ejaculatório."
+        "Ducto deferente possui parede muscular espessa e conduz espermatozoides da cauda do epidídimo em direção à pelve. Percorre o funículo espermático e une-se ao ducto da vesícula seminal para formar o ducto ejaculatório.",
+        "O ducto deferente inicia-se na continuidade da cauda epididimária, ascende no funículo espermático e percorre o canal inguinal antes de alcançar a cavidade pélvica. Próximo à bexiga, apresenta uma região dilatada denominada ampola. A união com o ducto da glândula seminal forma o ducto ejaculatório, que atravessa a próstata e se abre na uretra prostática. O deferente possui mucosa com pregas longitudinais, epitélio especializado e uma camada muscular espessa, adequada à propulsão do conteúdo luminal.",
+        "Durante a fase de emissão, a atividade autonômica coordena contrações dos ductos e glândulas associadas, encaminhando componentes do sêmen à uretra. Em uma atividade, acompanhe o trajeto desde o epidídimo até o ducto ejaculatório e identifique a contribuição da secreção das glândulas seminais. Diferencie o deferente dos vasos sanguíneos também presentes no funículo espermático: cada estrutura transporta um conteúdo distinto. O ducto não é o local principal de produção de espermatozoides nem a origem da maior parte do volume seminal. Sua função fundamental está relacionada à condução, com organização muscular e relações anatômicas que permitem integrar o testículo ao restante das vias reprodutoras."
       ],
       "worked": [
         "Contrações musculares coordenadas durante emissão promovem transporte de conteúdo pelo deferente; sua ampola situa-se próxima à região posterior da bexiga."
@@ -856,7 +862,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Próstata": {
       "theory": [
-        "Próstata é glândula localizada inferiormente à bexiga, envolvendo a porção prostática da uretra. Possui tecido glandular e fibromuscular e contribui com componentes do líquido seminal."
+        "Próstata é glândula localizada inferiormente à bexiga, envolvendo a porção prostática da uretra. Possui tecido glandular e fibromuscular e contribui com componentes do líquido seminal.",
+        "A próstata situa-se inferiormente ao colo da bexiga, anteriormente ao reto e em relação com o assoalho pélvico. A uretra prostática atravessa o órgão e recebe aberturas glandulares e dos ductos ejaculatórios. A descrição zonal reconhece regiões periférica, central e de transição, além de componentes fibromusculares anteriores. Essa divisão não corresponde exatamente à antiga nomenclatura de lobos. A composição do tecido reúne glândulas, músculo liso e tecido conjuntivo, possibilitando secreção e deslocamento de produtos para a uretra.",
+        "A secreção prostática contém substâncias como citrato, zinco e enzimas que contribuem para as propriedades do sêmen. Em uma atividade, compare o percurso da urina da bexiga pela uretra prostática com a chegada das secreções reprodutivas ao mesmo segmento. Identifique que os ductos prostáticos e ejaculatórios são vias de entrada distintas, enquanto a uretra constitui via de saída compartilhada. Alterações de volume na região de transição podem afetar a passagem urinária devido à proximidade anatômica, mas esse mecanismo não estabelece isoladamente um diagnóstico. A função glandular deve ser distinguida da produção testicular de gametas e da contribuição das glândulas seminais."
       ],
       "worked": [
         "A relação entre próstata e uretra explica por que alterações prostáticas podem influenciar o fluxo urinário. Secreções prostáticas integram o sêmen."
@@ -870,7 +878,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Ovários": {
       "theory": [
-        "Ovários são gônadas localizadas na pelve, com córtex rico em folículos e medula vascularizada. Participam do desenvolvimento oocitário e da secreção de hormônios, com alterações cíclicas após maturação reprodutiva."
+        "Ovários são gônadas localizadas na pelve, com córtex rico em folículos e medula vascularizada. Participam do desenvolvimento oocitário e da secreção de hormônios, com alterações cíclicas após maturação reprodutiva.",
+        "Os ovários apresentam uma região cortical com folículos em diferentes estágios de desenvolvimento e uma medula com vasos, nervos e tecido conjuntivo. Sua relação com a parede pélvica e o útero envolve estruturas ligamentares, incluindo o ligamento próprio do ovário e o ligamento suspensor, associado ao trajeto dos vasos ovarianos. O epitélio superficial recobre o órgão e não constitui a origem direta dos ovócitos. O desenvolvimento folicular modifica a arquitetura cortical ao longo da vida reprodutiva.",
+        "Em cada ciclo ovulatório típico, a seleção folicular e a ação de gonadotrofinas coordenam crescimento folicular, produção de estradiol e liberação do complexo oocitário. Após a ovulação, células remanescentes reorganizam-se no corpo lúteo, que produz principalmente progesterona e também outros hormônios. Em uma atividade, compare uma representação de folículo em crescimento com uma do corpo lúteo, identificando o ovócito e as populações celulares endócrinas. O ovário não mantém produção ilimitada de novos ovócitos ao longo da vida adulta; a reserva folicular sofre alterações com a idade. A atividade ovariana integra função germinativa e regulação endócrina, com variações fisiológicas individuais e entre diferentes etapas da vida."
       ],
       "worked": [
         "Folículo dominante pode liberar complexo oocitário na ovulação; células foliculares remanescentes contribuem para formação do corpo lúteo."
@@ -884,7 +894,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Tubas uterinas": {
       "theory": [
-        "Tubas uterinas incluem infundíbulo com fímbrias, ampola, istmo e parte uterina. Epitélio ciliado e musculatura lisa contribuem para transporte do complexo oocitário e do embrião inicial."
+        "Tubas uterinas incluem infundíbulo com fímbrias, ampola, istmo e parte uterina. Epitélio ciliado e musculatura lisa contribuem para transporte do complexo oocitário e do embrião inicial.",
+        "Cada tuba uterina estende-se entre a região lateral do útero e a proximidade do ovário, sustentada pelo mesossalpinge. O infundíbulo apresenta fímbrias em torno de uma abertura voltada à cavidade peritoneal; a ampola é habitualmente o segmento mais amplo, seguida do istmo e da parte intramural que atravessa a parede uterina. A mucosa possui pregas e células ciliadas e secretoras, com características variáveis ao longo da tuba. A parede muscular lisa contribui para movimentos coordenados de transporte.",
+        "O ovário e a tuba não constituem um tubo fechado contínuo. Após a ovulação, o complexo oocitário é captado por mecanismos associados às fímbrias, ao fluxo local e à atividade ciliar. A fecundação ocorre com frequência na ampola, e o embrião inicial prossegue posteriormente em direção ao útero. Em uma atividade, desenhe o trajeto desde a superfície ovariana até a cavidade uterina e identifique a diferença entre captação e transporte. A presença de cílios não significa que toda propulsão dependa exclusivamente deles; contrações musculares e secreções também participam. A tuba possui organização anatômica adaptada ao transporte e ao ambiente inicial da fecundação."
       ],
       "worked": [
         "A fecundação humana ocorre frequentemente na ampola. Fímbrias e movimentos tubários auxiliam captação e transporte em direção ao útero."
@@ -898,7 +910,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Útero": {
       "theory": [
-        "Útero é órgão muscular pélvico com fundo, corpo, istmo e colo. Endométrio reveste internamente, miométrio constitui camada muscular e perimétrio recobre regiões externas conforme suas relações peritoneais."
+        "Útero é órgão muscular pélvico com fundo, corpo, istmo e colo. Endométrio reveste internamente, miométrio constitui camada muscular e perimétrio recobre regiões externas conforme suas relações peritoneais.",
+        "O fundo uterino corresponde à região superior às entradas das tubas, enquanto o corpo contém grande parte da cavidade uterina e se continua inferiormente pelo istmo e colo. A posição e o grau de flexão do útero apresentam variações individuais; sua relação habitual envolve a bexiga anteriormente e o reto posteriormente. O endométrio contém uma camada basal, responsável pela regeneração, e uma camada funcional que sofre alterações cíclicas. O miométrio reúne feixes de músculo liso, enquanto a cobertura externa apresenta relações serosas ou conjuntivas conforme a região.",
+        "Sob influência hormonal ovariana, o endométrio atravessa fases proliferativa e secretora em ciclos ovulatórios. Na ausência de gestação, alterações hormonais contribuem para a descamação da camada funcional. A vascularização uterina participa desses processos, incluindo artérias espirais endometriais. Em uma atividade, compare um corte da parede uterina antes e após a ovulação, relacionando as mudanças endometriais às funções secretoras do corpo lúteo. Diferencie a função receptiva do endométrio da capacidade contrátil do miométrio. Durante a gestação, o útero sofre adaptações estruturais importantes. Essas funções não implicam que todas as pessoas apresentem ciclos iguais em duração ou padrão."
       ],
       "worked": [
         "Endométrio funcional sofre alterações cíclicas e pode descamar na menstruação; miométrio participa das contrações uterinas."
@@ -912,7 +926,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Colo do útero": {
       "theory": [
-        "Colo uterino é porção inferior do útero que se projeta parcialmente na vagina. Canal cervical conecta cavidade uterina e vagina; epitélios glandular e escamoso encontram-se em região de transformação variável."
+        "Colo uterino é porção inferior do útero que se projeta parcialmente na vagina. Canal cervical conecta cavidade uterina e vagina; epitélios glandular e escamoso encontram-se em região de transformação variável.",
+        "O colo possui uma porção supravaginal e uma porção que se projeta na extremidade superior da vagina. O canal cervical estende-se entre o óstio interno, relacionado à cavidade uterina, e o óstio externo, que se comunica com a vagina. O endocérvice apresenta epitélio predominantemente colunar secretor, enquanto o ectocérvice é revestido principalmente por epitélio estratificado pavimentoso não queratinizado. A junção escamocolunar e a zona de transformação modificam sua localização conforme idade e condições hormonais.",
+        "O estroma cervical contém tecido conjuntivo rico em colágeno e proporção de músculo liso diferente da encontrada no corpo uterino. O muco produzido no canal apresenta mudanças de composição e viscosidade ao longo do ciclo reprodutivo. Em uma atividade, compare um corte do colo com um corte do corpo uterino, identificando diferenças nas cavidades, revestimentos e proporção de componentes musculares. A zona de transformação tem relevância para o rastreamento cervical por ser região frequentemente envolvida em alterações epiteliais, mas a descrição anatômica não constitui diagnóstico. O colo contribui para comunicação entre útero e vagina e participa de alterações fisiológicas relacionadas à gestação e ao parto."
       ],
       "worked": [
         "Muco cervical modifica-se sob influência hormonal. A zona de transformação é importante em programas de rastreamento de alterações cervicais."
@@ -926,7 +942,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Vagina": {
       "theory": [
-        "Vagina é canal fibromuscular que se estende do vestíbulo vulvar ao colo uterino. Seu revestimento é epitélio estratificado pavimentoso não queratinizado na condição típica, com propriedades influenciadas pelo ambiente hormonal."
+        "Vagina é canal fibromuscular que se estende do vestíbulo vulvar ao colo uterino. Seu revestimento é epitélio estratificado pavimentoso não queratinizado na condição típica, com propriedades influenciadas pelo ambiente hormonal.",
+        "A vagina possui paredes anterior e posterior que, em repouso, podem permanecer próximas entre si. Sua extremidade superior envolve a porção vaginal do colo uterino, formando fórnices anterior, posterior e laterais. A parede apresenta mucosa com pregas, camada muscular lisa e tecido conjuntivo externo que se relaciona a estruturas pélvicas. A mucosa não contém glândulas vaginais próprias típicas; a lubrificação envolve transudação através da parede e secreções provenientes de outras regiões do trato genital.",
+        "O epitélio estratificado pavimentoso não queratinizado proporciona proteção mecânica, e sua maturação sofre influência hormonal. A interação entre glicogênio epitelial e microbiota contribui para características do ambiente vaginal, que variam ao longo da vida. Em uma atividade, identifique as relações anteriores com bexiga e uretra e posteriores com reto em uma seção sagital da pelve. Compare a vagina, um canal interno, com a vulva, conjunto de estruturas genitais externas. São regiões anatomicamente relacionadas, mas não sinônimas. Os fórnices exemplificam como a disposição do colo altera a geometria vaginal. A elasticidade e as relações musculares do assoalho pélvico participam das funções do canal."
       ],
       "worked": [
         "A porção superior da vagina forma recessos ao redor do colo, chamados fórnices. Relações anatômicas incluem bexiga e uretra anteriormente e reto posteriormente."
@@ -940,7 +958,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Gametogênese": {
       "theory": [
-        "Gametogênese envolve mitose de precursores, meiose e diferenciação. Na espermatogênese, divisões meióticas geralmente geram quatro espermátides; na ovogênese humana, divisões assimétricas produzem uma célula principal e corpúsculos polares."
+        "Gametogênese envolve mitose de precursores, meiose e diferenciação. Na espermatogênese, divisões meióticas geralmente geram quatro espermátides; na ovogênese humana, divisões assimétricas produzem uma célula principal e corpúsculos polares.",
+        "Na espermatogênese, espermatogônias originam células que ingressam na meiose, formando espermatócitos e posteriormente espermátides haploides. A espermiogênese transforma espermátides em células com cabeça, peça intermediária e flagelo, sem nova divisão celular. Na ovogênese humana, ovócitos primários iniciam a meiose antes do nascimento e permanecem interrompidos em prófase I por períodos variáveis. Em ciclos ovulatórios, determinados ovócitos retomam a divisão e formam um ovócito secundário, normalmente interrompido em metáfase II até estímulos associados à fecundação.",
+        "As divisões meióticas reduzem o número de cromossomos e promovem diversidade por recombinação e segregação. É importante distinguir número cromossômico de quantidade de DNA, pois a replicação anterior à meiose modifica o conteúdo de DNA sem duplicar o número de cromossomos contado pelos centrômeros. Em uma atividade, compare o destino do citoplasma na formação de espermátides e na ovogênese. A distribuição assimétrica durante a formação do ovócito conserva grande parte do citoplasma em uma célula principal. A produção e maturação dos gametas dependem de condições celulares e endócrinas específicas. A meiose não é sinônimo de toda gametogênese, que também inclui crescimento e diferenciação."
       ],
       "worked": [
         "A redução de 46 para 23 cromossomos na meiose humana normal permite restaurar diploidia após fecundação. Recombinação e segregação contribuem para diversidade genética."
@@ -956,7 +976,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
   "Sistema Linfático": {
     "Linfa": {
       "theory": [
-        "Linfa é o fluido que entra nos vasos linfáticos a partir do líquido intersticial. Sua composição varia entre tecidos e inclui água, solutos, proteínas e células imunes; no intestino, pode conter quilomícrons absorvidos."
+        "Linfa é o fluido que entra nos vasos linfáticos a partir do líquido intersticial. Sua composição varia entre tecidos e inclui água, solutos, proteínas e células imunes; no intestino, pode conter quilomícrons absorvidos.",
+        "Parte do líquido que circula pelo compartimento intersticial é recolhida pelo sistema linfático e devolvida à circulação venosa. A composição da linfa depende do tecido de origem, da permeabilidade vascular e do transporte local de macromoléculas. Ela pode conter proteínas, lipídios, células imunes e outros componentes dissolvidos ou suspensos. A linfa originada do intestino após absorção de determinadas gorduras pode apresentar aspecto esbranquiçado devido à presença de quilomícrons, recebendo a denominação de quilo.",
+        "O equilíbrio entre filtração microvascular e retorno linfático contribui para a manutenção do volume dos tecidos. A camada superficial endotelial e as diferenças de pressão entre compartimentos participam da regulação desse intercâmbio. Em uma atividade, acompanhe uma proteína presente no interstício até um capilar linfático e posteriormente até o sistema venoso. Compare esse trajeto com o de uma hemácia que permanece normalmente no interior de vasos sanguíneos. O sistema linfático não constitui circuito fechado semelhante à circulação cardiovascular: começa em redes de capilares e termina por conexões venosas. A passagem por linfonodos também permite contato de componentes transportados com células envolvidas na vigilância imunológica."
       ],
       "worked": [
         "A filtração capilar e as forças intersticiais produzem líquido que, ao ingressar nos capilares linfáticos, passa a integrar a linfa e retorna posteriormente à circulação venosa."
@@ -970,7 +992,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Capilares linfáticos": {
       "theory": [
-        "Capilares linfáticos iniciam-se em fundo cego na maioria dos tecidos onde estão presentes. Células endoteliais sobrepostas, filamentos de ancoragem e junções especializadas favorecem entrada de fluido e macromoléculas."
+        "Capilares linfáticos iniciam-se em fundo cego na maioria dos tecidos onde estão presentes. Células endoteliais sobrepostas, filamentos de ancoragem e junções especializadas favorecem entrada de fluido e macromoléculas.",
+        "Os capilares linfáticos iniciais formam redes de vasos de pequeno calibre em muitos tecidos. Suas células endoteliais apresentam contatos especializados que permitem entrada de fluido e macromoléculas, com membrana basal descontínua ou pouco desenvolvida em vários segmentos. Filamentos de ancoragem conectam o endotélio à matriz extracelular e contribuem para manter a abertura dos vasos quando o tecido se distende. A arquitetura varia segundo a região e difere da encontrada nos vasos coletores, que apresentam maior organização mural.",
+        "Em determinadas condições de pressão, as margens celulares sobrepostas favorecem a entrada de líquido intersticial e limitam seu retorno. Células imunes também podem utilizar essas vias para alcançar linfonodos. Em uma atividade, compare um capilar sanguíneo com um capilar linfático inicial. Identifique a posição de cada um em relação ao interstício e represente as direções predominantes de transporte. Embora ambos possuam endotélio, suas funções de troca e drenagem não são equivalentes. A presença de capilares linfáticos permite recuperar componentes que não retornam diretamente ao sangue em quantidade suficiente. A rede inicial converge para vasos de condução, nos quais mecanismos valvulares e musculares auxiliam o transporte."
       ],
       "worked": [
         "Quando a pressão intersticial aumenta em relação à luminal, a arquitetura das junções pode favorecer a entrada de líquido nos capilares iniciais."
@@ -984,7 +1008,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Vasos coletores": {
       "theory": [
-        "Vasos linfáticos coletores possuem válvulas e, em muitos segmentos, musculatura lisa organizada em unidades contráteis entre válvulas, denominadas linfangions. Movimentos musculares externos e respiração também auxiliam a propulsão."
+        "Vasos linfáticos coletores possuem válvulas e, em muitos segmentos, musculatura lisa organizada em unidades contráteis entre válvulas, denominadas linfangions. Movimentos musculares externos e respiração também auxiliam a propulsão.",
+        "A linfa recolhida pelos capilares iniciais segue por vasos pré-coletores e coletores, que convergem em troncos de maior calibre. Os coletores possuem endotélio, componentes conjuntivos e, em muitos segmentos, células de músculo liso na parede. Válvulas intraluminais dividem parte dessa rede em unidades funcionais chamadas linfangions. A contração da musculatura mural contribui para gerar diferenças de pressão e deslocar a linfa. O sistema também recebe influência de movimentos dos tecidos circundantes, contrações musculares e variações de pressão associadas à respiração.",
+        "Em uma atividade, represente dois segmentos consecutivos separados por válvulas e acompanhe o sentido do fluxo quando um deles se contrai. A elevação da pressão favorece progressão do conteúdo quando as condições de abertura e fechamento das válvulas são adequadas. Diferencie propulsão ativa da parede vascular e compressão externa produzida por movimentos corporais. Os vasos linfáticos não possuem uma bomba central equivalente ao coração, mas utilizam mecanismos distribuídos de transporte. A disposição da rede é regionalmente variável, com comunicações e trajetos alternativos. A passagem por linfonodos integra drenagem de fluido e vigilância imunológica antes do retorno ao sangue."
       ],
       "worked": [
         "Contrações do segmento coletor elevam a pressão intraluminal; válvulas orientam o fluxo em direção aos troncos linfáticos, limitando refluxo."
@@ -998,7 +1024,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Linfonodos": {
       "theory": [
-        "Linfonodos são órgãos linfoides encapsulados interpostos no trajeto de vasos linfáticos. Córtex contém folículos ricos em células B; paracórtex é rico em células T; medula contém cordões e seios. Vasos aferentes entram pela superfície e eferentes saem pelo hilo."
+        "Linfonodos são órgãos linfoides encapsulados interpostos no trajeto de vasos linfáticos. Córtex contém folículos ricos em células B; paracórtex é rico em células T; medula contém cordões e seios. Vasos aferentes entram pela superfície e eferentes saem pelo hilo.",
+        "Os linfonodos são delimitados por cápsula conjuntiva, da qual podem partir trabéculas internas. Vasos aferentes conduzem linfa ao seio subcapsular e a outros espaços de circulação, antes da saída por vasos eferentes na região do hilo. Folículos corticais contêm linfócitos B e podem desenvolver centros germinativos em determinadas respostas. O paracórtex apresenta importante população de linfócitos T e células apresentadoras de antígenos. Vênulas de endotélio alto permitem entrada de muitos linfócitos provenientes do sangue, enquanto regiões medulares incluem cordões e seios.",
+        "A organização espacial aproxima células imunes e antígenos provenientes de tecidos drenados. Em uma atividade, acompanhe um antígeno desde um vaso aferente até os compartimentos nodais e diferencie esse trajeto da entrada de um linfócito pela circulação sanguínea. A filtragem da linfa envolve retenção e interação celular, não apenas passagem por uma barreira física. Linfonodos podem modificar seu tamanho em diferentes contextos, o que não identifica isoladamente a causa de uma alteração. Não confunda linfonodo com glândula endócrina: sua função predominante está relacionada à organização de respostas imunes e ao processamento do conteúdo linfático."
       ],
       "worked": [
         "Antígenos provenientes de um tecido podem alcançar seu linfonodo de drenagem, onde células apresentadoras interagem com linfócitos e favorecem respostas adaptativas."
@@ -1012,7 +1040,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Baço": {
       "theory": [
-        "Baço localiza-se no hipocôndrio esquerdo, relacionado ao estômago e ao diafragma. Polpa branca participa da resposta imune a antígenos sanguíneos; polpa vermelha remove hemácias alteradas e participa da reciclagem de componentes celulares."
+        "Baço localiza-se no hipocôndrio esquerdo, relacionado ao estômago e ao diafragma. Polpa branca participa da resposta imune a antígenos sanguíneos; polpa vermelha remove hemácias alteradas e participa da reciclagem de componentes celulares.",
+        "O baço é um órgão intraperitoneal situado na região superior esquerda do abdome, protegido parcialmente pelo gradil costal e relacionado ao diafragma, estômago, rim esquerdo e cauda pancreática. Seu hilo permite passagem de vasos esplênicos e estruturas associadas. A cápsula conjuntiva e trabéculas sustentam o parênquima, organizado em polpa branca e vermelha. A polpa branca associa-se a vasos arteriais e contém compartimentos ricos em linfócitos; a polpa vermelha inclui cordões esplênicos e sinusoides envolvidos na filtragem sanguínea.",
+        "A passagem de hemácias pela arquitetura da polpa vermelha exige deformabilidade, e células alteradas podem ser removidas por macrófagos. Componentes do metabolismo da hemoglobina são posteriormente processados e reaproveitados em diferentes tecidos. Em uma atividade, compare o baço com um linfonodo: ambos possuem tecido linfoide, mas o baço monitora principalmente antígenos transportados pelo sangue, enquanto linfonodos recebem linfa de territórios teciduais. A resposta imune esplênica e a remoção de células sanguíneas representam funções relacionadas, porém distintas. A medula óssea é o principal local de produção habitual de células sanguíneas no adulto; o baço não deve ser considerado um substituto funcional equivalente."
       ],
       "worked": [
         "Hemácias envelhecidas com menor deformabilidade podem ser retidas e removidas na polpa vermelha por mecanismos que envolvem macrófagos."
@@ -1026,7 +1056,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Timo": {
       "theory": [
-        "Timo é órgão linfoide primário situado principalmente no mediastino anterior superior, com córtex e medula em seus lóbulos. Participa da maturação e seleção de linfócitos T; apresenta involução relacionada à idade."
+        "Timo é órgão linfoide primário situado principalmente no mediastino anterior superior, com córtex e medula em seus lóbulos. Participa da maturação e seleção de linfócitos T; apresenta involução relacionada à idade.",
+        "O timo localiza-se principalmente no mediastino superior e pode estender-se para a região cervical, especialmente em fases iniciais da vida. A cápsula conjuntiva delimita lóbulos com córtex mais densamente ocupado por timócitos e medula com organização celular diferente. Células epiteliais tímicas fornecem sinais fundamentais ao desenvolvimento dos linfócitos T. Na medula encontram-se estruturas características conhecidas como corpúsculos de Hassall. O órgão sofre involução progressiva com a idade, sem que toda função imunológica necessariamente desapareça.",
+        "Precursores originados na medula óssea migram ao timo e passam por etapas de diferenciação. A seleção positiva favorece sobrevivência de células capazes de reconhecer moléculas próprias de MHC em condições apropriadas; mecanismos de seleção negativa e regulação contribuem para limitar autorreatividade. Em uma atividade, compare a maturação de linfócitos T no timo com sua ativação por antígenos em órgãos linfoides secundários. A primeira estabelece características funcionais e tolerância; a segunda corresponde à participação em respostas imunológicas posteriores. O timo não filtra linfa da mesma forma que um linfonodo. Sua organização é especializada em desenvolvimento celular e formação de um repertório funcional de linfócitos T."
       ],
       "worked": [
         "Timócitos passam por seleção de reconhecimento adequado de moléculas próprias do MHC e eliminação ou regulação de muitas células fortemente autorreativas."
@@ -1040,7 +1072,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Medula óssea": {
       "theory": [
-        "Medula óssea vermelha é tecido hematopoético que contém células-tronco, precursores e microambiente de suporte. Em adultos, distribui-se sobretudo no esqueleto axial e em regiões proximais de determinados ossos longos."
+        "Medula óssea vermelha é tecido hematopoético que contém células-tronco, precursores e microambiente de suporte. Em adultos, distribui-se sobretudo no esqueleto axial e em regiões proximais de determinados ossos longos.",
+        "A medula óssea ocupa espaços internos dos ossos e apresenta composição que varia conforme idade e região esquelética. A medula vermelha possui células hematopoéticas em diferentes estágios, vasos sinusoidais e componentes estromais que sustentam diferenciação e renovação. A medula amarela contém maior proporção de adipócitos. Em adultos, a hematopoese ocorre principalmente em ossos do esqueleto axial e em determinadas regiões proximais dos ossos longos. Essa distribuição pode sofrer alterações conforme condições fisiológicas.",
+        "Células-tronco hematopoéticas apresentam capacidade de autorrenovação e originam progenitores comprometidos com diferentes linhagens. A maturação de células sanguíneas depende de sinais locais e sistêmicos, como fatores de crescimento. Em uma atividade, represente a diferenciação de um precursor em linhagens mieloide e linfoide, distinguindo a produção de hemácias e granulócitos da formação de linfócitos. Linfócitos B desenvolvem-se em grande parte na medula, enquanto precursores de linfócitos T seguem para o timo. O tecido ósseo mineralizado oferece suporte estrutural, mas não corresponde ao próprio tecido hematopoético. A medula integra o sistema imunológico por fornecer células que posteriormente circulam ou ocupam diferentes órgãos."
       ],
       "worked": [
         "Precursores mieloides e linfoides originam diferentes células sanguíneas. Linfócitos B passam por etapas importantes de desenvolvimento na medula; precursores T migram ao timo."
@@ -1054,7 +1088,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Ducto torácico": {
       "theory": [
-        "Ducto torácico é a principal via de retorno linfático à circulação venosa. Drena a maior parte do corpo, geralmente incluindo ambos os membros inferiores, abdome e quadrante superior esquerdo. Seu trajeto e terminação apresentam variações."
+        "Ducto torácico é a principal via de retorno linfático à circulação venosa. Drena a maior parte do corpo, geralmente incluindo ambos os membros inferiores, abdome e quadrante superior esquerdo. Seu trajeto e terminação apresentam variações.",
+        "O ducto torácico recebe a maior parte da drenagem linfática corporal, incluindo membros inferiores, abdome e grande parte das regiões superiores esquerdas. Sua origem abdominal relaciona-se frequentemente à convergência de troncos linfáticos em uma dilatação denominada cisterna do quilo, que pode não ser evidente em todos os indivíduos. O ducto atravessa o diafragma e percorre o mediastino posterior, ascendendo em relação com a coluna vertebral, esôfago e outras estruturas. Seu trajeto cervical e ponto de desembocadura venosa apresentam variações anatômicas.",
+        "O retorno da linfa ocorre habitualmente próximo à união das veias jugular interna e subclávia esquerdas. Válvulas e diferenças de pressão contribuem para a progressão do conteúdo e limitação do refluxo. Em uma atividade, acompanhe um quilomícron absorvido no intestino desde um vaso linfático mesentérico até o sistema venoso próximo ao lado esquerdo do pescoço. Diferencie o ducto torácico da aorta e do esôfago, que também atravessam o tórax, mas transportam sangue e alimento, respectivamente. O ducto não drena necessariamente todo o corpo e suas variações precisam ser respeitadas em descrições topográficas. Sua função integra absorção lipídica, equilíbrio de fluidos e circulação imunológica."
       ],
       "worked": [
         "Em configuração típica, ascende pelo tórax a partir de região associada à cisterna do quilo e desemboca próximo à junção das veias jugular interna e subclávia esquerdas."
@@ -1068,7 +1104,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Ducto linfático direito": {
       "theory": [
-        "O ducto linfático direito, quando constituído como ducto único, recebe drenagem do quadrante superior direito do corpo, incluindo membro superior direito, parte direita da cabeça e pescoço e região torácica correspondente."
+        "O ducto linfático direito, quando constituído como ducto único, recebe drenagem do quadrante superior direito do corpo, incluindo membro superior direito, parte direita da cabeça e pescoço e região torácica correspondente.",
+        "O quadrante superior direito do corpo possui redes de drenagem que convergem em troncos relacionados à cabeça e pescoço, ao membro superior e à região torácica direita. Na organização clássica, os troncos jugular direito, subclávio direito e broncomediastinal direito podem unir-se em um curto ducto linfático direito. Entretanto, a união em um ducto único não ocorre em todos os indivíduos; desembocaduras venosas independentes também são possíveis. A terminação localiza-se habitualmente em relação com a junção jugular interna e subclávia direita.",
+        "Em uma atividade, represente separadamente os territórios drenados pelo sistema linfático direito e pelo ducto torácico. Compare o retorno de linfa de um membro superior direito com o de um membro inferior direito: apesar de ambos pertencerem ao lado direito, o segundo normalmente integra o território do ducto torácico. Essa diferença demonstra que a lateralidade isolada não define todo o padrão de drenagem. Comunicações entre redes e variações individuais impedem tratar o esquema clássico como mapa invariável. A região de retorno venoso constitui uma conexão entre circulação linfática e sanguínea, enquanto o ducto não realiza diretamente produção de células imunes ou filtração glomerular."
       ],
       "worked": [
         "Troncos jugular, subclávio e broncomediastinal direitos podem convergir ou desembocar separadamente no sistema venoso próximo ao ângulo venoso direito."
@@ -1082,7 +1120,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Lacteais intestinais": {
       "theory": [
-        "Lacteais são capilares linfáticos das vilosidades do intestino delgado. Recebem principalmente lipídios de cadeia longa transportados em quilomícrons após processamento pelos enterócitos, contribuindo para a formação do quilo."
+        "Lacteais são capilares linfáticos das vilosidades do intestino delgado. Recebem principalmente lipídios de cadeia longa transportados em quilomícrons após processamento pelos enterócitos, contribuindo para a formação do quilo.",
+        "Cada vilosidade intestinal apresenta epitélio absortivo, tecido conjuntivo da lâmina própria, capilares sanguíneos e geralmente um capilar linfático central denominado lacteal ou vaso quilífero. Após digestão de lipídios, enterócitos absorvem componentes que podem ser reorganizados em triglicerídeos e incorporados em quilomícrons. Essas partículas são liberadas para o meio extracelular e alcançam preferencialmente os lacteais. O transporte segue pela rede linfática mesentérica, pelos troncos intestinais e pelo ducto torácico até o retorno venoso.",
+        "Em contraste, monossacarídeos e aminoácidos absorvidos seguem principalmente pelos capilares sanguíneos em direção à circulação porta hepática. Ácidos graxos de cadeia curta e parte dos de cadeia média apresentam trajetos diferentes dos lipídios de cadeia longa. Em uma atividade, desenhe uma vilosidade com dois sistemas de transporte e associe glicose ao fluxo sanguíneo portal e quilomícrons à via linfática. O lacteal não sintetiza enzimas digestivas nem é o local primário de emulsificação, mas participa da transferência de produtos já processados pelos enterócitos. A presença de capilares linfáticos intestinais evidencia a integração entre sistema digestório, transporte de nutrientes e circulação sistêmica."
       ],
       "worked": [
         "Quilomícrons deixam enterócitos, ingressam na rede linfática intestinal e alcançam a circulação venosa por vias linfáticas. Muitos outros nutrientes seguem diretamente para capilares sanguíneos e circulação porta."
