@@ -555,6 +555,21 @@ async function main(){
  fs.writeFileSync(path.join(__dirname,"../test-artifacts/booklet-coverage-audit.json"),JSON.stringify(report,null,2));
  console.log("AUDITORIA GLOBAL "+JSON.stringify(report.reduce((acc,r)=>{for(const key of ["topics","chapters","unique","linked","withoutEditorial","offlineTheory","offlineActivities","duplicateSlots","emptyTopics"])acc[key]=(acc[key]||0)+r[key];return acc;},{})));
 
+ // Release gate: every visible school/ENEM chapter must pass both offline formats.
+ // The aggregate report above is printed before asserting, so a failed build preserves the diagnosis.
+ assert.equal(report.length,10,"Todas as dez matérias precisam constar da auditoria");
+ assert.ok(report.reduce((sum,row)=>sum+row.chapters,0)>=2143,"Catálogo editorial abaixo da base homologada");
+ for(const row of report){
+  assert.equal(row.emptyTopics,0,row.subject+": assuntos sem capítulos");
+  assert.equal(row.duplicateSlots,0,row.subject+": títulos duplicados");
+  assert.equal(row.linked,row.chapters,row.subject+": vínculos editoriais incompletos");
+  for(const topic of row.details){
+   assert.equal(topic.offlineTheory,topic.chapters,row.subject+" / "+topic.topic+": teoria incompleta: "+topic.insufficient.join(", "));
+   assert.equal(topic.offlineActivities,topic.chapters,row.subject+" / "+topic.topic+": atividades incompletas");
+  }
+ }
+ console.log("HOMOLOGACAO GLOBAL: todos os capítulos em teoria e atividades sem IA; zero lacunas editoriais");
+ 
  // Reproduce the reported four-topic selection, 5 chapters per topic, in both formats.
  // Synthetic paragraphs verify only structure, ordering and preservation, not factual content or real AI.
  for(const format of ["teoria","com-atividades"]){
