@@ -21316,8 +21316,9 @@ function getBaseDeepChapter(subject:string,topic:string,heading:string):DeepChap
  if(norm(subject)==="geografia"){const group=Object.entries(geographyEditorial).find(([label])=>norm(label)===norm(topic))?.[1];const entry=group&&Object.entries(group).find(([label])=>norm(label)===key);if(entry)return entry[1];}
  if(norm(subject)==="historia"){const group=Object.entries(historyEditorial).find(([label])=>norm(label)===norm(topic))?.[1];const entry=group&&Object.entries(group).find(([label])=>norm(label)===key);if(entry)return entry[1];}
  if(norm(subject)==="anatomia"){const group=Object.entries(anatomyEditorial).find(([label])=>norm(label)===norm(topic))?.[1];const entry=group&&Object.entries(group).find(([label])=>norm(label)===key);if(entry)return entry[1];}
- if(norm(subject)==="biologia"&&norm(topic)==="celulas"){const existing=Object.entries(cell).find(([label])=>norm(label)===key)?.[1];if(existing)return existing;}
  if(norm(subject)==="biologia"){const group=Object.entries(biologyEditorial).find(([label])=>norm(label)===norm(topic))?.[1];const entry=group&&Object.entries(group).find(([label])=>norm(label)===key);if(entry)return entry[1];}
+ // Legacy cell material is a fallback only; the reviewed editorial chapter always wins.
+ if(norm(subject)==="biologia"&&norm(topic)==="celulas"){const existing=Object.entries(cell).find(([label])=>norm(label)===key)?.[1];if(existing)return existing;}
  if(norm(subject)==="quimica"){const group=Object.entries(chemistryEditorial).find(([label])=>norm(label)===norm(topic))?.[1];const entry=group&&Object.entries(group).find(([label])=>norm(label)===key);if(entry)return entry[1];}
  if(norm(subject)==="fisica"){const group=Object.entries(physicsEditorial).find(([label])=>norm(label)===norm(topic))?.[1];const entry=group&&Object.entries(group).find(([label])=>norm(label)===key);if(entry)return entry[1];}
  if(norm(subject)==="portugues"){const group=Object.entries(portugueseCompletionEditorial).find(([label])=>norm(label)===norm(topic))?.[1];const entry=group&&Object.entries(group).find(([label])=>norm(label)===key);if(entry)return entry[1];}
