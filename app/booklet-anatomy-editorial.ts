@@ -4,7 +4,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
   "Introdução à Anatomia": {
     "Posição anatômica": {
       "theory": [
-        "A posição anatômica de referência descreve o corpo ereto, face e olhar para frente, membros superiores ao lado do tronco, palmas voltadas anteriormente e pés dirigidos para frente. Termos de relação permanecem definidos por essa referência mesmo quando o paciente muda de postura."
+        "A posição anatômica de referência descreve o corpo ereto, face e olhar para frente, membros superiores ao lado do tronco, palmas voltadas anteriormente e pés dirigidos para frente. Termos de relação permanecem definidos por essa referência mesmo quando o paciente muda de postura.",
+        "A padronização da postura permite descrever estruturas de modo independente da posição adotada durante uma atividade, exame ou representação gráfica. Na referência convencional, o antebraço está em supinação, de modo que rádio e ulna se dispõem aproximadamente paralelos. Na pronação, o rádio cruza a ulna, mas suas denominações anatômicas permanecem as mesmas. O conceito é especialmente útil nos membros superiores, pois mudanças de orientação das mãos podem confundir as relações entre faces palmar e dorsal.",
+        "Para interpretar uma figura anatômica, determine primeiro se a vista é anterior, posterior, lateral ou inferior. Em uma vista anterior de uma pessoa, a direita anatômica geralmente aparece à esquerda de quem observa. Em uma vista posterior, as relações visuais se invertem. Localize estruturas conhecidas, como esterno, coluna vertebral e polegar, antes de descrever as demais. Imagine um braço elevado acima da cabeça: o cotovelo continua proximal ao punho, mesmo quando aparece mais baixo ou mais alto numa imagem. A nomenclatura utiliza relações anatômicas padronizadas, e não a direção momentânea da gravidade. A descrição clara depende também de indicar qual lado do corpo está sendo examinado."
       ],
       "worked": [
         "Na posição anatômica, o polegar é lateral ao dedo mínimo. Se a pessoa gira a palma para trás, a descrição anatômica convencional do polegar não muda."
@@ -18,7 +20,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Plano sagital": {
       "theory": [
-        "Planos sagitais dividem o corpo em partes direita e esquerda. O plano mediano é o sagital que passa pela linha média; planos paralelos fora dela são parassagitais. Flexão e extensão frequentemente ocorrem aproximadamente nesse plano, em torno de eixo mediolateral."
+        "Planos sagitais dividem o corpo em partes direita e esquerda. O plano mediano é o sagital que passa pela linha média; planos paralelos fora dela são parassagitais. Flexão e extensão frequentemente ocorrem aproximadamente nesse plano, em torno de eixo mediolateral.",
+        "O plano mediano atravessa a linha média do corpo e é uma referência para a comparação de estruturas bilaterais. Cortes sagitais deslocados lateralmente são chamados parassagitais; podem atravessar órgãos ou segmentos sem incluir estruturas centrais. Em anatomia seccional, um plano representa uma superfície ideal, enquanto uma imagem pode corresponder a uma fatia com espessura determinada. Assim, a presença de determinada estrutura depende da localização e espessura do corte, além das características anatômicas individuais.",
+        "O movimento de flexão e extensão geralmente reduz ou aumenta o ângulo entre segmentos, com rotação em torno de um eixo perpendicular ao plano sagital. Na análise do joelho em vista lateral, pode-se reconhecer esse padrão durante a flexão, embora movimentos reais apresentem componentes tridimensionais. Em uma atividade, compare um corte mediano da cabeça, que pode incluir o septo nasal, com um corte lateral que atravessa a órbita. Ambos são sagitais, mas mostram conjuntos distintos de estruturas. Diferencie ainda o plano anatômico de uma linha que representa seu traçado em uma imagem. Identificar plano, orientação e nível do corte evita confundir estruturas vizinhas e contribui para a leitura de atlas e exames de imagem."
       ],
       "worked": [
         "Uma secção mediana do encéfalo permite observar estruturas como corpo caloso e terceiro ventrículo; uma secção parassagital pode atravessar um hemisfério lateralmente."
@@ -32,7 +36,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Plano frontal": {
       "theory": [
-        "O plano frontal ou coronal divide o corpo em porções anterior e posterior. Movimentos de abdução e adução de muitos segmentos são descritos predominantemente nesse plano, em torno de eixo anteroposterior."
+        "O plano frontal ou coronal divide o corpo em porções anterior e posterior. Movimentos de abdução e adução de muitos segmentos são descritos predominantemente nesse plano, em torno de eixo anteroposterior.",
+        "O plano coronal é perpendicular aos planos sagital e transversal quando se utiliza a referência ortogonal convencional. Sua representação permite examinar a distribuição de estruturas de ambos os lados do corpo em determinada profundidade anteroposterior. Um corte coronal da cabeça pode mostrar simultaneamente regiões orbitárias, cavidades nasais ou porções dos hemisférios, dependendo do nível. A imagem não corresponde necessariamente à superfície anterior do corpo, pois pode atravessar tecidos profundos.",
+        "Em articulações como o ombro, a abdução afasta o membro superior do tronco lateralmente, enquanto a adução aproxima o segmento. Esses movimentos são descritos predominantemente no plano frontal quando executados na referência clássica. O eixo associado é aproximadamente anteroposterior. A inclinação lateral do tronco também pode ser analisada nesse plano. Em uma atividade, imagine uma secção coronal passando pela pelve: estruturas direita e esquerda podem aparecer lado a lado, mas a posição de órgãos anteriores ou posteriores depende da profundidade escolhida. Compare essa secção com uma vista anterior externa, na qual os tecidos superficiais ocultam parte das estruturas internas. A distinção entre vista e corte é indispensável para interpretar corretamente ilustrações e reconstruções anatômicas."
       ],
       "worked": [
         "Uma reconstrução coronal do tórax permite comparar simultaneamente os dois pulmões e a posição central do mediastino."
@@ -46,7 +52,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Plano transversal": {
       "theory": [
-        "O plano transversal ou axial divide o corpo em porções superior e inferior. É usado em cortes tomográficos e na descrição de rotações em torno do eixo longitudinal."
+        "O plano transversal ou axial divide o corpo em porções superior e inferior. É usado em cortes tomográficos e na descrição de rotações em torno do eixo longitudinal.",
+        "O plano transversal permite estudar as relações entre estruturas em determinada altura corporal. Na tomografia computadorizada e na ressonância magnética, séries de imagens axiais podem ser examinadas em sequência, permitindo acompanhar trajetos de vasos, músculos e órgãos ao longo do corpo. A orientação radiológica frequentemente representa o paciente como observado a partir dos pés, mas as marcações de lateralidade e posição devem sempre ser verificadas. Não se deve inferir o lado de uma estrutura apenas pela posição na tela.",
+        "Um corte axial do tórax pode revelar pulmões lateralmente, mediastino centralmente e corpos vertebrais posteriormente. Em outro nível, a disposição e presença de estruturas cardíacas podem mudar. A continuidade entre cortes permite reconstruir mentalmente a anatomia tridimensional. Em uma atividade, identifique em uma seção abdominal a parede anterior, as estruturas vertebrais posteriores e os elementos centrais. Observe como uma secção transversal do antebraço permite visualizar rádio e ulna como perfis ósseos, enquanto uma vista longitudinal evidencia sua extensão. Rotações do tronco e da cabeça são analisadas aproximadamente no plano transversal em torno de eixo longitudinal, embora movimentos articulares naturais possam combinar diferentes eixos."
       ],
       "worked": [
         "Em corte axial abdominal, podem ser identificadas relações entre aorta, veia cava inferior e corpos vertebrais; a orientação da imagem deve ser conferida pelas marcações."
@@ -60,7 +68,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Superior e inferior": {
       "theory": [
-        "Superior ou cranial indica posição mais próxima da cabeça; inferior ou caudal indica posição mais próxima da extremidade inferior do tronco. São relações entre estruturas na referência anatômica."
+        "Superior ou cranial indica posição mais próxima da cabeça; inferior ou caudal indica posição mais próxima da extremidade inferior do tronco. São relações entre estruturas na referência anatômica.",
+        "Esses termos expressam relações de posição ao longo do eixo longitudinal do corpo. No tronco, o tórax está superior ao abdome e a pelve está inferior ao abdome. Uma estrutura pode ser superior a uma referência e inferior a outra: o coração está inferior a grande parte da traqueia, mas superior ao diafragma em sua posição habitual. O uso de relações exige explicitar os elementos comparados, e não atribuir uma direção absoluta a um órgão isolado.",
+        "Em uma atividade de anatomia seccional, acompanhe cortes do pescoço em direção ao tórax. A laringe é identificada em níveis superiores, enquanto a traqueia se prolonga inferiormente até sua bifurcação. As relações com estruturas vizinhas variam ao longo desse trajeto. Nos membros, proximal e distal são mais apropriados quando se deseja expressar distância relativa à raiz do membro ou à origem de uma estrutura. Um punho elevado pode estar espacialmente acima do cotovelo sem deixar de ser distal a ele. Na neuroanatomia, a curvatura do neuroeixo exige atenção às convenções de cranial, rostral, dorsal e ventral. Por isso, consulte a orientação específica das figuras antes de transportar automaticamente termos do tronco para o encéfalo."
       ],
       "worked": [
         "A traqueia cervical está inferior à laringe; o diafragma está inferior ao coração e separa cavidades torácica e abdominal."
@@ -74,7 +84,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Anterior e posterior": {
       "theory": [
-        "Anterior ou ventral indica direção para a frente do corpo; posterior ou dorsal indica direção para trás. As relações podem variar entre regiões especiais, como o encéfalo, conforme o eixo anatômico empregado."
+        "Anterior ou ventral indica direção para a frente do corpo; posterior ou dorsal indica direção para trás. As relações podem variar entre regiões especiais, como o encéfalo, conforme o eixo anatômico empregado.",
+        "Anterior e posterior estabelecem relações ao longo do eixo que conecta a frente e o dorso do corpo. Em condições anatômicas habituais, o esterno situa-se à frente das estruturas mediastinais, enquanto a coluna torácica ocupa uma posição posterior. A parede abdominal anterior contém camadas musculares e conjuntivas que se dispõem à frente de parte das vísceras. Em uma descrição topográfica, a profundidade em relação à superfície deve ser distinguida da posição anterior ou posterior em relação a outra estrutura.",
+        "Em um corte transversal da região cervical, a traqueia geralmente está anterior ao esôfago, e a coluna vertebral encontra-se posteriormente a ambos. Essa relação ajuda a reconhecer os elementos centrais, mas sua aparência depende do nível do corte e das variações anatômicas. Em uma atividade, compare um músculo localizado superficialmente na parede posterior do tronco com uma estrutura situada profundamente na mesma região. Ambos podem ser posteriores a uma víscera anterior, embora apresentem profundidades diferentes. No pé, os termos dorsal e plantar são preferíveis para descrever as superfícies correspondentes. No encéfalo, a orientação do neuroeixo também modifica determinadas convenções. Utilize a terminologia regional adequada e evite deduzir uma relação apenas pela perspectiva da ilustração."
       ],
       "worked": [
         "O esterno é anterior ao coração; a coluna vertebral torácica é posterior ao esôfago. Essa referência auxilia interpretação de cortes transversais."
@@ -88,7 +100,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Medial e lateral": {
       "theory": [
-        "Medial indica proximidade do plano mediano; lateral indica afastamento desse plano. Ipsilateral significa do mesmo lado e contralateral, do lado oposto."
+        "Medial indica proximidade do plano mediano; lateral indica afastamento desse plano. Ipsilateral significa do mesmo lado e contralateral, do lado oposto.",
+        "A linha média serve como referência para comparar a posição relativa de estruturas. Uma estrutura medial encontra-se mais próxima do plano mediano do que outra; uma estrutura lateral está mais distante. Em posição anatômica, a ulna ocupa o lado medial do antebraço e o rádio o lado lateral. O termo mediano, por sua vez, indica relação direta com o plano médio, e não deve ser confundido com medial. Uma estrutura pode situar-se medialmente a outra sem estar exatamente sobre a linha média.",
+        "A lateralidade também deve distinguir os lados direito e esquerdo do corpo. Ipsilateral indica estruturas situadas no mesmo lado, e contralateral indica lados opostos. Em uma atividade, compare as órbitas com a cavidade nasal: as órbitas encontram-se lateralmente em relação à região nasal, enquanto o septo nasal ocupa posição próxima ao plano mediano. Ao analisar um membro inferior, o hálux situa-se medialmente em relação aos demais dedos na referência habitual. Diferencie essas relações das noções de interno e externo, que podem indicar a posição relativa à parede de uma cavidade ou órgão. A descrição mais precisa identifica a referência utilizada e considera que alterações posturais não modificam a nomenclatura anatômica convencional."
       ],
       "worked": [
         "Na posição anatômica, a tíbia é medial à fíbula; o coração situa-se medialmente em relação à maior parte dos pulmões."
@@ -102,7 +116,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Proximal e distal": {
       "theory": [
-        "Proximal e distal descrevem a relação com a origem ou fixação de uma estrutura, especialmente nos membros e ao longo de estruturas tubulares. Proximal é mais próximo dessa origem."
+        "Proximal e distal descrevem a relação com a origem ou fixação de uma estrutura, especialmente nos membros e ao longo de estruturas tubulares. Proximal é mais próximo dessa origem.",
+        "Nos membros, a comparação proximal ou distal utiliza a ligação com o tronco como referência. O braço é proximal ao antebraço, e o antebraço é proximal à mão. A posição de uma estrutura também pode ser descrita em relação à origem ou ao trajeto de um vaso, ducto ou outro elemento alongado, desde que a referência esteja explícita. Esses termos são especialmente úteis na descrição de segmentos e regiões articulares, pois permanecem aplicáveis quando um membro muda de posição no espaço.",
+        "Em uma atividade, identifique as extremidades proximal e distal do úmero. A proximal relaciona-se à articulação do ombro; a distal participa da articulação do cotovelo. No antebraço, o rádio e a ulna também apresentam extremidades proximais e distais, com articulações e características específicas. A mesma lógica permite descrever a falange proximal em comparação com uma falange distal. Não confunda distal com inferior: durante a elevação do braço, os dedos podem ficar superiores ao ombro, embora continuem distais em relação à raiz do membro. Ao descrever um trajeto vascular ou nervoso, indique qual origem anatômica é utilizada como referência. Esse cuidado reduz ambiguidades em atlas, textos de anatomia e imagens de segmentos corporais."
       ],
       "worked": [
         "O cotovelo é proximal ao punho e distal ao ombro. Em um vaso, a região proximal pode estar mais próxima de seu ponto de origem."
@@ -116,7 +132,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Cavidades corporais": {
       "theory": [
-        "As cavidades dorsal e ventral abrigam e protegem órgãos. A dorsal inclui cavidades craniana e vertebral; a ventral inclui tórax e região abdominopélvica. Diafragma separa tórax e abdome; membranas serosas revestem compartimentos específicos."
+        "As cavidades dorsal e ventral abrigam e protegem órgãos. A dorsal inclui cavidades craniana e vertebral; a ventral inclui tórax e região abdominopélvica. Diafragma separa tórax e abdome; membranas serosas revestem compartimentos específicos.",
+        "A cavidade craniana contém o encéfalo, enquanto o canal vertebral abriga a medula espinal e estruturas relacionadas. Essas regiões integram o compartimento corporal dorsal. A cavidade torácica contém os compartimentos pleurais e o mediastino, no qual se localizam o coração e outras estruturas. O diafragma separa a cavidade torácica da região abdominopélvica, cujas divisões abdominal e pélvica apresentam continuidade anatômica. As cavidades são delimitadas por paredes corporais e por estruturas conjuntivas, musculares ou ósseas específicas.",
+        "Membranas serosas revestem determinadas cavidades e superfícies viscerais. A pleura possui lâminas parietal e visceral, assim como o peritônio apresenta relações próprias com paredes e órgãos abdominais. O pericárdio envolve o coração e inclui componentes fibroso e seroso. Nem todo órgão abdominal encontra-se no interior da cavidade peritoneal: os rins, por exemplo, são retroperitoneais. Em uma atividade, diferencie a localização abdominal de um rim da relação intraperitoneal de uma alça intestinal. Ambas as estruturas pertencem à região abdominal, mas possuem relações distintas com o peritônio. A identificação de compartimentos auxilia na compreensão da posição dos órgãos, de suas relações e das possíveis vias de comunicação entre regiões."
       ],
       "worked": [
         "Coração está no mediastino, envolvido pelo pericárdio; pulmões ocupam compartimentos pleurais. Rins são retroperitoneais, embora estejam na região abdominal."
@@ -130,7 +148,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Regiões abdominais": {
       "theory": [
-        "O abdome pode ser dividido em quatro quadrantes ou nove regiões. A divisão em nove inclui hipocôndrios, epigástrio, flancos, região umbilical, regiões ilíacas e hipogástrio. Os limites são referências clínicas de superfície."
+        "O abdome pode ser dividido em quatro quadrantes ou nove regiões. A divisão em nove inclui hipocôndrios, epigástrio, flancos, região umbilical, regiões ilíacas e hipogástrio. Os limites são referências clínicas de superfície.",
+        "Uma divisão frequentemente utilizada emprega quatro quadrantes, definidos por linhas que se cruzam aproximadamente no umbigo: superior direito, superior esquerdo, inferior direito e inferior esquerdo. Outra convenção utiliza nove regiões: hipocôndrios direito e esquerdo, epigástrio, regiões lombares direita e esquerda, região umbilical, regiões inguinais direita e esquerda e hipogástrio. As linhas de referência podem variar entre convenções didáticas; o sistema escolhido deve ser explicitado ao descrever a localização de estruturas.",
+        "O fígado ocupa principalmente a porção superior direita do abdome e estende-se em direção ao epigástrio; o estômago situa-se predominantemente na região superior esquerda e epigástrica. Alças intestinais podem atravessar diversos quadrantes, e sua disposição varia conforme enchimento e posição corporal. Em uma atividade, relacione as nove regiões aos quatro quadrantes sem assumir correspondência exata entre as divisões. Uma estrutura próxima ao umbigo pode situar-se em mais de uma área definida por linhas diferentes. Utilize referências de superfície para orientar a descrição e compare-as com imagens internas. A presença de um sintoma em uma região não identifica isoladamente seu órgão de origem. O objetivo da divisão topográfica é organizar a comunicação anatômica, não estabelecer diagnósticos."
       ],
       "worked": [
         "O fígado ocupa predominantemente o hipocôndrio direito e epigástrio; a localização do apêndice costuma relacionar-se à região ilíaca direita, embora varie."
@@ -146,7 +166,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
   "Sistema Respiratório": {
     "Cavidade nasal": {
       "theory": [
-        "A cavidade nasal é dividida pelo septo e comunica-se com a nasofaringe pelas coanas. Conchas nasais ampliam a área de contato com o ar; mucosa respiratória auxilia filtração, aquecimento e umidificação, enquanto região olfatória contém receptores sensoriais."
+        "A cavidade nasal é dividida pelo septo e comunica-se com a nasofaringe pelas coanas. Conchas nasais ampliam a área de contato com o ar; mucosa respiratória auxilia filtração, aquecimento e umidificação, enquanto região olfatória contém receptores sensoriais.",
+        "A cavidade nasal estende-se das narinas até as coanas, que se comunicam posteriormente com a nasofaringe. O septo nasal separa os lados direito e esquerdo e possui componentes ósseos e cartilaginosos. Nas paredes laterais, conchas nasais delimitam meatos que influenciam a circulação do ar e se relacionam a aberturas de drenagem. A mucosa respiratória, ricamente vascularizada, participa do aquecimento e umidificação do ar. O muco e o transporte ciliar contribuem para reter e remover partículas inaladas. A região olfatória ocupa uma área especializada superior da cavidade.",
+        "A relação com os seios paranasais e com o ducto nasolacrimal explica a comunicação anatômica de diferentes espaços com a cavidade nasal. Em uma atividade, acompanhe o trajeto do ar desde uma narina até uma coana, distinguindo o vestíbulo nasal das regiões revestidas por mucosa respiratória. Compare a função das conchas com a de uma estrutura olfatória: as primeiras condicionam o fluxo, enquanto a segunda participa da percepção de substâncias odoríferas. A cavidade nasal não é apenas um tubo de passagem; sua geometria, vascularização e epitélio contribuem para preparar o ar antes que alcance as vias respiratórias inferiores. A disposição das estruturas pode apresentar variações individuais."
       ],
       "worked": [
         "Ar inspirado percorre as passagens nasais, onde muco e cílios participam da remoção de partículas. Os meatos relacionam-se com drenagem de seios paranasais e do ducto nasolacrimal."
@@ -160,7 +182,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Faringe": {
       "theory": [
-        "A faringe é tubo musculomembranoso dividido em nasofaringe, orofaringe e laringofaringe. Participa da condução de ar e, em seus segmentos inferiores, da passagem do alimento."
+        "A faringe é tubo musculomembranoso dividido em nasofaringe, orofaringe e laringofaringe. Participa da condução de ar e, em seus segmentos inferiores, da passagem do alimento.",
+        "A faringe é um tubo musculomembranoso situado posteriormente às cavidades nasal e oral e à laringe. Divide-se em nasofaringe, orofaringe e laringofaringe, de acordo com suas relações topográficas. A nasofaringe comunica-se com as cavidades nasais pelas coanas e possui aberturas das tubas auditivas. A orofaringe recebe comunicação da cavidade oral. A laringofaringe relaciona-se anteriormente com a entrada da laringe e inferiormente continua no esôfago. Músculos constritores e longitudinais participam da organização dos movimentos faríngeos.",
+        "Durante a deglutição, mecanismos coordenados direcionam o bolo alimentar ao esôfago e protegem as vias aéreas. A elevação do palato mole contribui para limitar a passagem de conteúdo para a nasofaringe. A proteção laríngea envolve diferentes mecanismos, não apenas a epiglote. Em uma atividade, desenhe dois trajetos: o ar vindo da cavidade nasal passa pela nasofaringe e segue em direção à laringe; o alimento vindo da boca atravessa a orofaringe e segue ao esôfago. Identifique os segmentos compartilhados e as regiões especializadas. Essa comparação demonstra por que a faringe integra funções respiratórias e digestórias, exigindo coordenação muscular e nervosa para separar temporariamente os fluxos."
       ],
       "worked": [
         "Durante deglutição, elevação do palato mole auxilia o fechamento da comunicação com a nasofaringe; mecanismos laríngeos protegem a via aérea."
@@ -174,7 +198,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Laringe": {
       "theory": [
-        "A laringe conecta faringe e traqueia, contém cartilagens como tireóidea, cricóidea, aritenoides e epiglote e abriga pregas vocais. Atua na condução de ar, fonação e proteção da via respiratória."
+        "A laringe conecta faringe e traqueia, contém cartilagens como tireóidea, cricóidea, aritenoides e epiglote e abriga pregas vocais. Atua na condução de ar, fonação e proteção da via respiratória.",
+        "A laringe situa-se no pescoço anterior, entre a faringe e a traqueia. Seu arcabouço contém cartilagens, entre elas tireóidea, cricóidea, epiglótica e aritenóideas. Ligamentos, membranas e músculos unem esses componentes e permitem ajustes da abertura laríngea. As pregas vocais verdadeiras delimitam a rima da glote e participam da produção sonora, enquanto as pregas vestibulares situam-se superiormente. A inervação laríngea envolve ramos do nervo vago, com funções motoras e sensitivas específicas.",
+        "Durante a respiração, o afastamento das pregas vocais facilita a passagem do ar. Na fonação, a aproximação das pregas e a interação com o fluxo expiratório produzem vibração; mudanças de tensão e comprimento influenciam as características do som. A articulação da fala depende também de língua, lábios e outras estruturas. Em uma atividade, diferencie a função da glote durante a respiração e durante a produção vocal. Na deglutição, a elevação laríngea e o fechamento coordenado de estruturas contribuem para proteger a via aérea. Não atribua essa proteção exclusivamente à epiglote. A anatomia laríngea integra sustentação cartilaginosa, mobilidade muscular e controle nervoso, permitindo alternar funções respiratórias, protetoras e fonatórias."
       ],
       "worked": [
         "A aproximação das pregas vocais e a passagem de ar permitem vibração para produção sonora; músculos intrínsecos ajustam sua posição e tensão."
@@ -188,7 +214,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Traqueia": {
       "theory": [
-        "A traqueia estende-se da laringe à bifurcação em brônquios principais. Anéis cartilaginosos hialinos incompletos posteriormente ajudam a manter a luz; músculo traqueal e mucosa ciliada complementam a estrutura."
+        "A traqueia estende-se da laringe à bifurcação em brônquios principais. Anéis cartilaginosos hialinos incompletos posteriormente ajudam a manter a luz; músculo traqueal e mucosa ciliada complementam a estrutura.",
+        "A traqueia conduz o ar da laringe até os brônquios principais e apresenta porções cervical e torácica. Sua parede é sustentada por anéis incompletos de cartilagem hialina, abertos posteriormente, onde há uma parede membranosa com músculo traqueal. A disposição mantém a luz relativamente estável e permite relação funcional com o esôfago situado posteriormente. A mucosa contém epitélio respiratório ciliado e células produtoras de muco, que participam do transporte de partículas em direção à faringe.",
+        "A bifurcação traqueal apresenta uma crista interna denominada carina, relacionada à divisão do fluxo para os pulmões. A altura dessa bifurcação pode variar com a respiração e a posição corporal. Em uma atividade, compare um corte transversal da traqueia com um corte do esôfago. A primeira possui sustentação cartilaginosa e uma luz habitualmente aberta; o segundo apresenta parede muscular adaptada à passagem de conteúdo alimentar. Em seguida, acompanhe a continuidade da traqueia com os brônquios principais. A estrutura traqueal integra condução do ar, defesa mucociliar e sustentação mecânica, mas não constitui o principal local de trocas gasosas. A distinção entre condução e troca é essencial na organização funcional das vias respiratórias."
       ],
       "worked": [
         "A carina localiza-se na bifurcação traqueal e possui sensibilidade importante para reflexos protetores. O transporte mucociliar conduz secreções em direção à faringe."
@@ -202,7 +230,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Brônquios": {
       "theory": [
-        "Brônquios principais conduzem ar aos pulmões e ramificam-se em brônquios lobares e segmentares. O principal direito costuma ser mais curto, largo e vertical que o esquerdo; a parede brônquica inclui cartilagem e músculo liso."
+        "Brônquios principais conduzem ar aos pulmões e ramificam-se em brônquios lobares e segmentares. O principal direito costuma ser mais curto, largo e vertical que o esquerdo; a parede brônquica inclui cartilagem e músculo liso.",
+        "Os brônquios principais direito e esquerdo originam-se na bifurcação traqueal e dirigem-se aos respectivos hilos pulmonares. O direito apresenta, em geral, trajeto mais curto, mais amplo e mais vertical em comparação com o esquerdo, embora a anatomia individual possa variar. Dentro dos pulmões, os brônquios ramificam-se em lobares e segmentares. Os brônquios lobares relacionam-se aos lobos pulmonares, enquanto os segmentares conduzem ar a unidades topográficas denominadas segmentos broncopulmonares.",
+        "A parede dos brônquios intrapulmonares contém placas de cartilagem, músculo liso e mucosa respiratória. A organização modifica-se progressivamente à medida que as ramificações diminuem de calibre. Em uma atividade, acompanhe um trajeto desde a traqueia até um segmento do lobo inferior esquerdo, passando pelo brônquio principal, pelo lobar e pelo segmentar correspondentes. Diferencie a árvore brônquica da rede vascular que acompanha muitas de suas ramificações. A proximidade espacial não significa que ar e sangue circulem pelo mesmo compartimento. A divisão segmentar auxilia a interpretação anatômica dos pulmões, mas o número e a nomenclatura dos segmentos apresentam variações entre classificações e indivíduos. A função predominante dos brônquios é distribuir o ar às regiões mais distais da árvore respiratória."
       ],
       "worked": [
         "O pulmão direito possui três brônquios lobares e o esquerdo dois, correspondendo aos lobos usuais. Corpos aspirados frequentemente seguem o brônquio direito, embora a localização varie."
@@ -216,7 +246,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Bronquíolos": {
       "theory": [
-        "Bronquíolos são vias aéreas de menor calibre sem cartilagem em suas paredes, com músculo liso e epitélio que se modifica ao longo da ramificação. Terminais encerram a zona condutora; respiratórios apresentam alvéolos em suas paredes."
+        "Bronquíolos são vias aéreas de menor calibre sem cartilagem em suas paredes, com músculo liso e epitélio que se modifica ao longo da ramificação. Terminais encerram a zona condutora; respiratórios apresentam alvéolos em suas paredes.",
+        "Os bronquíolos correspondem a ramificações menores da árvore respiratória, caracterizadas pela ausência de cartilagem e de glândulas submucosas típicas dos brônquios. Sua parede contém músculo liso e epitélio cuja altura e composição se modificam progressivamente. Células club participam de funções protetoras e secretoras em regiões bronquiolares. Os bronquíolos terminais representam a extremidade da zona exclusivamente condutora, enquanto os bronquíolos respiratórios apresentam alvéolos em suas paredes e estabelecem transição para a zona de troca gasosa.",
+        "O calibre das vias aéreas pequenas influencia a resistência ao fluxo, e a distribuição em numerosas ramificações paralelas modifica a resistência total do sistema. Em uma atividade, compare a parede de um brônquio intrapulmonar com a de um bronquíolo terminal. O primeiro apresenta cartilagem; o segundo depende de outros elementos estruturais, incluindo relações com o tecido pulmonar circundante. Compare depois um bronquíolo terminal com um respiratório, identificando a presença de alvéolos na parede do segundo. A ventilação adequada depende da passagem de ar por essas estruturas até regiões onde ocorre difusão gasosa. Não confunda redução do calibre individual de uma via com redução obrigatória da área transversal total de todas as ramificações em um mesmo nível."
       ],
       "worked": [
         "Contração do músculo liso bronquiolar reduz o calibre e pode elevar resistência ao fluxo aéreo. A zona respiratória começa nos bronquíolos respiratórios."
@@ -230,7 +262,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Alvéolos": {
       "theory": [
-        "Alvéolos são unidades de troca gasosa associadas a redes capilares. Pneumócitos tipo I formam grande parte da superfície delgada de troca; tipo II produzem surfactante e contribuem para renovação epitelial."
+        "Alvéolos são unidades de troca gasosa associadas a redes capilares. Pneumócitos tipo I formam grande parte da superfície delgada de troca; tipo II produzem surfactante e contribuem para renovação epitelial.",
+        "Os alvéolos são pequenas unidades aéreas organizadas em associação com ductos e sacos alveolares. Seus septos contêm uma rede de capilares, fibras elásticas e componentes celulares especializados. Pneumócitos tipo I formam grande parte da superfície fina envolvida nas trocas gasosas. Pneumócitos tipo II produzem surfactante e participam da renovação do epitélio alveolar. Macrófagos alveolares contribuem para a remoção de partículas e defesa local. A interface entre ar alveolar e sangue capilar inclui epitélio alveolar, lâminas basais e endotélio capilar, com variações de espessura ao longo da superfície.",
+        "A difusão de oxigênio e dióxido de carbono depende de gradientes de pressão parcial, área disponível e características da barreira. O surfactante reduz a tensão superficial na interface ar-líquido e contribui para a estabilidade alveolar. Em uma atividade, acompanhe o percurso do oxigênio desde a luz alveolar até a hemoglobina de uma hemácia, distinguindo cada compartimento atravessado. O dióxido de carbono realiza difusão no sentido oposto quando existem os gradientes correspondentes. Ventilação e perfusão precisam relacionar-se adequadamente para sustentar as trocas. O alvéolo não bombeia sangue nem produz oxigênio: sua organização estrutural favorece a transferência passiva de gases entre compartimentos."
       ],
       "worked": [
         "O surfactante reduz tensão superficial na interface ar-líquido, auxiliando estabilidade alveolar. Oxigênio difunde-se pela barreira alveolocapilar segundo gradientes de pressão parcial."
@@ -244,7 +278,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Pulmões e pleuras": {
       "theory": [
-        "Pulmões direito e esquerdo apresentam faces costal, mediastinal e diafragmática. Pleura visceral recobre o pulmão; pleura parietal reveste a parede interna do compartimento pleural. Entre elas há espaço potencial com pequena quantidade de líquido."
+        "Pulmões direito e esquerdo apresentam faces costal, mediastinal e diafragmática. Pleura visceral recobre o pulmão; pleura parietal reveste a parede interna do compartimento pleural. Entre elas há espaço potencial com pequena quantidade de líquido.",
+        "Os pulmões ocupam grande parte da cavidade torácica e relacionam-se medialmente ao mediastino e inferiormente ao diafragma. Habitualmente, o pulmão direito apresenta três lobos delimitados por fissuras, enquanto o esquerdo apresenta dois lobos e uma incisura cardíaca. No hilo pulmonar passam estruturas que integram a raiz do pulmão, incluindo brônquio principal, vasos pulmonares, vasos linfáticos e nervos. A superfície pulmonar é revestida pela pleura visceral, que se continua com a pleura parietal na região da raiz.",
+        "A pleura parietal reveste superfícies relacionadas à parede torácica, ao mediastino e ao diafragma. Entre as lâminas existe uma cavidade potencial contendo pequena quantidade de líquido, que facilita o deslizamento durante a respiração. Em uma atividade, diferencie a superfície do pulmão da superfície interna da parede torácica, identificando a lâmina pleural associada a cada uma. A relação mecânica entre as duas superfícies permite que a expansão da caixa torácica acompanhe a expansão pulmonar em condições habituais. Os recessos pleurais representam regiões onde superfícies parietais se aproximam e cuja ocupação pulmonar varia com a respiração. Não confunda cavidade pleural com o interior dos alvéolos ou com o mediastino."
       ],
       "worked": [
         "O pulmão direito possui geralmente três lobos; o esquerdo dois, com incisura cardíaca. O líquido pleural favorece deslizamento durante a ventilação."
@@ -258,7 +294,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Diafragma": {
       "theory": [
-        "Diafragma é músculo musculotendíneo que separa tórax e abdome e constitui principal músculo da inspiração tranquila. Recebe inervação motora dos nervos frênicos, predominantemente de C3–C5."
+        "Diafragma é músculo musculotendíneo que separa tórax e abdome e constitui principal músculo da inspiração tranquila. Recebe inervação motora dos nervos frênicos, predominantemente de C3–C5.",
+        "O diafragma é uma estrutura musculotendínea que separa tórax e abdome e participa principalmente da inspiração. Possui fibras musculares com origens esternal, costal e lombar, convergindo para um centro tendíneo. Suas cúpulas apresentam relações com vísceras abdominais e órgãos torácicos; a direita habitualmente está mais elevada, em relação com o fígado. A inervação motora é fornecida principalmente pelos nervos frênicos, originados de raízes cervicais C3 a C5. A estrutura também apresenta passagens relacionadas à veia cava inferior, esôfago e aorta.",
+        "Na inspiração tranquila, a contração do diafragma desloca seu centro tendíneo inferiormente e aumenta o volume torácico. A redução da pressão alveolar em relação à atmosférica favorece a entrada de ar. Durante a expiração tranquila, o relaxamento e o recolhimento elástico pulmonar contribuem para a saída do ar. Em uma atividade, compare a posição da cúpula diafragmática no início e no final de uma inspiração. Identifique a relação entre movimento muscular, volume e diferença de pressão, sem atribuir ao diafragma a função direta de realizar trocas gasosas. O movimento respiratório também envolve músculos da parede torácica, cuja contribuição varia com a intensidade da ventilação."
       ],
       "worked": [
         "Sua contração desloca a cúpula inferiormente e amplia o volume torácico. A aorta, o esôfago e a veia cava inferior atravessam regiões distintas relacionadas ao diafragma."
@@ -272,7 +310,9 @@ export const anatomyEditorial: Record<string, Record<string, DeepChapter>> = {
     },
     "Circulação pulmonar": {
       "theory": [
-        "Tronco pulmonar emerge do ventrículo direito e divide-se em artérias pulmonares. Capilares alveolares participam de trocas gasosas; veias pulmonares retornam sangue ao átrio esquerdo."
+        "Tronco pulmonar emerge do ventrículo direito e divide-se em artérias pulmonares. Capilares alveolares participam de trocas gasosas; veias pulmonares retornam sangue ao átrio esquerdo.",
+        "O circuito pulmonar começa funcionalmente no ventrículo direito, que envia sangue ao tronco pulmonar. Este se divide em artérias pulmonares direita e esquerda, que se ramificam no interior dos pulmões até redes capilares relacionadas aos alvéolos. Após as trocas gasosas, o sangue retorna ao átrio esquerdo pelas veias pulmonares, habitualmente quatro. A nomenclatura arterial e venosa depende da direção do fluxo em relação ao coração, e não da concentração de oxigênio no sangue.",
+        "A circulação pulmonar funciona normalmente sob pressões menores do que a circulação sistêmica. A disposição dos capilares alveolares proporciona extensa interface para difusão gasosa. A circulação brônquica, derivada da circulação sistêmica, desempenha função nutritiva em tecidos das vias aéreas e não deve ser confundida com o circuito pulmonar. Em uma atividade, organize o percurso de uma hemácia do ventrículo direito ao átrio esquerdo e identifique o ponto principal de troca de gases. Compare a circulação em uma região bem ventilada com outra que recebe fluxo sanguíneo, mas possui ventilação reduzida. A relação entre ventilação e perfusão influencia a eficiência global das trocas. A anatomia vascular pulmonar deve ser compreendida conjuntamente com a árvore respiratória, preservando a separação entre compartimentos aéreo e sanguíneo."
       ],
       "worked": [
         "A trajetória é ventrículo direito → tronco pulmonar → artérias → capilares alveolares → veias pulmonares → átrio esquerdo. A circulação brônquica sistêmica nutre parte das estruturas pulmonares."
