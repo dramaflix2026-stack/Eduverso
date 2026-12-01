@@ -12693,11 +12693,13 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Conceito de onda": {
       "theory": [
         "Uma onda é uma perturbação que se propaga, transportando energia e podendo transmitir informação. Em ondas mecânicas, elementos do meio oscilam localmente em torno do equilíbrio.",
-        "Ondas mecânicas exigem meio material; ondas eletromagnéticas podem propagar-se no vácuo. Uma onda periódica repete seu padrão espacial e temporal."
+        "Ondas mecânicas exigem meio material; ondas eletromagnéticas podem propagar-se no vácuo. Uma onda periódica repete seu padrão espacial e temporal.",
+        "Uma onda transporta energia e pode transportar informação por meio da propagação de uma perturbação. Em ondas mecânicas, a existência de um meio material é necessária; em ondas eletromagnéticas, a propagação pode ocorrer no vácuo. As partículas de um meio elástico podem oscilar em torno de posições de equilíbrio sem acompanhar integralmente a frente de onda. Uma perturbação isolada é denominada pulso; uma fonte que realiza oscilações repetidas pode produzir trem de ondas. Em modelos ideais, a velocidade de propagação depende das propriedades do meio. Amplitude, frequência e comprimento de onda descrevem aspectos diferentes da perturbação."
       ],
       "worked": [
         "Uma pulsação em corda percorre 6 m em 2 s: sua velocidade média é 3 m/s, embora cada ponto da corda oscile localmente.",
-        "Uma onda sonora transfere energia do alto-falante ao ouvido por variações de pressão."
+        "Uma onda sonora transfere energia do alto-falante ao ouvido por variações de pressão.",
+        "Uma corda ideal apresenta um pulso que percorre 12 m em 3 s. Sua velocidade média de propagação é 4 m/s. Um pequeno marcador fixado à corda oscila verticalmente quando o pulso passa e depois retorna à posição de equilíbrio no modelo. Ele não precisa percorrer horizontalmente os 12 m. Se a fonte produzir uma onda periódica de frequência 2 Hz na mesma corda, admitindo velocidade de propagação inalterada, o comprimento de onda será 4/2=2 m. Em 5 s, dez ciclos são produzidos pela fonte. Explique a diferença entre o deslocamento de uma partícula do meio e a propagação do padrão ondulatório. Compare a situação com uma onda eletromagnética, que não exige corda, ar ou outro suporte material."
       ],
       "warnings": [
         "Não confunda velocidade de propagação com velocidade de oscilação das partículas."
@@ -12709,11 +12711,13 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Ondas transversais e longitudinais": {
       "theory": [
         "Em ondas transversais, o deslocamento oscilatório é perpendicular à direção de propagação; em longitudinais, é paralelo.",
-        "No ar, o som consiste em compressões e rarefações longitudinais. Ondas superficiais na água podem combinar componentes de movimento."
+        "No ar, o som consiste em compressões e rarefações longitudinais. Ondas superficiais na água podem combinar componentes de movimento.",
+        "A classificação transversal ou longitudinal compara a direção da oscilação da grandeza física com a direção de propagação. Em uma corda esticada, deslocamentos verticais podem propagar-se horizontalmente, caracterizando onda transversal. No som propagado por um fluido homogêneo, predominam compressões e rarefações associadas a oscilações longitudinais. Em ondas eletromagnéticas planas no vácuo, os campos elétrico e magnético são transversais à direção de propagação e perpendiculares entre si. A polarização descreve a orientação das oscilações transversais. Algumas ondas, como as superficiais em líquidos, possuem movimentos de partículas mais complexos e não se encaixam integralmente em uma classificação unidimensional simples."
       ],
       "worked": [
         "Uma corda horizontal perturbada verticalmente apresenta onda transversal.",
-        "Uma mola comprimida e solta ao longo de seu eixo pode transmitir pulsos longitudinais."
+        "Uma mola comprimida e solta ao longo de seu eixo pode transmitir pulsos longitudinais.",
+        "Uma onda propaga-se ao longo do eixo x em uma corda, enquanto cada elemento se desloca ao longo do eixo y. Se a velocidade de propagação vale 6 m/s e a frequência é 3 Hz, o comprimento de onda é 2 m. Uma partícula marcada pode oscilar 1 cm acima e abaixo de sua posição de equilíbrio; esse valor caracteriza a amplitude transversal e não o comprimento de onda. Em uma coluna de ar, um alto-falante produz compressões que se deslocam ao longo do tubo, enquanto as partículas oscilam predominantemente na mesma direção. Se a rapidez sonora é 340 m/s e a frequência 170 Hz, o comprimento de onda também é 2 m. Compare as direções de oscilação nos dois meios e explique por que comprimentos de onda iguais não implicam mesma natureza física."
       ],
       "warnings": [
         "A classificação depende da direção da oscilação em relação à propagação, não da orientação absoluta."
@@ -12725,11 +12729,13 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Frequência e período": {
       "theory": [
         "O período T é o tempo de uma oscilação completa; a frequência f é o número de ciclos por segundo, f=1/T.",
-        "A frequência é medida em hertz (Hz), e o período em segundos. Para N ciclos em intervalo Δt, f=N/Δt."
+        "A frequência é medida em hertz (Hz), e o período em segundos. Para N ciclos em intervalo Δt, f=N/Δt.",
+        "A frequência f expressa o número de ciclos por unidade de tempo e é medida em hertz, equivalente a s⁻¹. O período T é o intervalo necessário para completar um ciclo e satisfaz T=1/f em movimento periódico. A frequência angular é ω=2πf, em radianos por segundo. Em uma representação temporal de oscilação harmônica, o intervalo entre máximos consecutivos é um período, enquanto o intervalo entre um máximo e o mínimo seguinte é meio período. Não confunda gráfico temporal de um ponto com gráfico espacial da onda em um instante: um permite determinar período, o outro permite determinar comprimento de onda. A frequência é determinada pelo comportamento periódico da fonte em condições estacionárias."
       ],
       "worked": [
         "Uma fonte completa 120 oscilações em 4 s: f=30 Hz e T≈0,0333 s.",
-        "Um período de 5 ms corresponde a f=1/0,005=200 Hz."
+        "Um período de 5 ms corresponde a f=1/0,005=200 Hz.",
+        "Uma fonte realiza 180 oscilações em 12 s. A frequência é 180/12=15 Hz e o período é 1/15≈0,0667 s. A frequência angular vale 30π rad/s, aproximadamente 94,25 rad/s. Entre um máximo e o mínimo seguinte de uma oscilação senoidal decorrem aproximadamente 0,0333 s. Se a fonte operar durante mais 20 s com a mesma frequência, completará 300 ciclos nesse intervalo. Para uma onda que se propague a 9 m/s, o comprimento de onda associado é λ=9/15=0,6 m. Em um gráfico de posição de uma partícula versus tempo, marque dois máximos consecutivos separados por 0,0667 s. Explique por que a frequência não pode ser determinada apenas pela amplitude da oscilação."
       ],
       "warnings": [
         "Converta milissegundos em segundos antes de calcular a frequência."
@@ -12741,11 +12747,13 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Velocidade da onda": {
       "theory": [
         "Para onda periódica, v=λf, onde λ é a distância entre pontos consecutivos em mesma fase.",
-        "Em meio não dispersivo, a velocidade depende das propriedades do meio. Em uma corda ideal, v=√(F/μ), com tensão F e densidade linear μ."
+        "Em meio não dispersivo, a velocidade depende das propriedades do meio. Em uma corda ideal, v=√(F/μ), com tensão F e densidade linear μ.",
+        "Para onda periódica, a relação v=λf conecta velocidade de fase, comprimento de onda e frequência. O comprimento de onda é a distância entre pontos consecutivos em mesma fase, como duas cristas consecutivas em uma onda senoidal. Em uma corda ideal tensionada, a velocidade é v=√(F/μ), sendo F a tensão mecânica e μ a densidade linear de massa. Em um meio aproximadamente não dispersivo, frequências diferentes podem propagar-se com a mesma velocidade, apresentando comprimentos de onda diferentes. Em meio dispersivo, a velocidade de fase depende da frequência. Velocidade de propagação não deve ser confundida com velocidade oscilatória de uma partícula."
       ],
       "worked": [
         "Som a 340 m/s com frequência de 680 Hz possui λ=0,5 m.",
-        "Uma corda sob tensão de 100 N com μ=0,01 kg/m apresenta velocidade de 100 m/s."
+        "Uma corda sob tensão de 100 N com μ=0,01 kg/m apresenta velocidade de 100 m/s.",
+        "Uma corda hipotética tem densidade linear μ=0,025 kg/m e tensão mecânica de 100 N. O modelo fornece v=√(100/0,025)=√4000≈63,25 m/s. Para frequência de 25 Hz, λ≈2,53 m. Se a tensão quadruplicar, mantendo a densidade linear, a velocidade dobra para aproximadamente 126,49 m/s. Mantida a frequência, o comprimento de onda também dobra. Se, em vez disso, a frequência duplicar com tensão original constante, o comprimento de onda cai para aproximadamente 1,26 m, sem mudança da velocidade ideal. Identifique qual parâmetro caracteriza a fonte e quais parâmetros determinam a propagação na corda. O exemplo é um modelo escolar e não especifica condições de montagem de sistemas tensionados reais."
       ],
       "warnings": [
         "Não suponha que aumentar a frequência necessariamente aumenta a velocidade no mesmo meio."
@@ -12757,11 +12765,13 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Amplitude e intensidade": {
       "theory": [
         "Amplitude é o afastamento máximo de uma grandeza oscilante em relação ao equilíbrio. Intensidade é potência média por unidade de área.",
-        "Em ondas harmônicas lineares sob condições equivalentes, a intensidade é proporcional ao quadrado da amplitude."
+        "Em ondas harmônicas lineares sob condições equivalentes, a intensidade é proporcional ao quadrado da amplitude.",
+        "Amplitude é o valor máximo do afastamento de uma grandeza oscilante em relação ao equilíbrio. Intensidade corresponde à potência média transportada por unidade de área. Para ondas harmônicas lineares sob condições fixas, a intensidade costuma ser proporcional ao quadrado da amplitude da grandeza oscilante apropriada. Essa comparação pressupõe frequência e características do meio compatíveis. Em uma fonte pontual isotrópica sem absorção, a intensidade diminui com o quadrado da distância, devido ao aumento da área da frente esférica. A intensidade sonora pode ser expressa em nível logarítmico, β=10 log₁₀(I/I₀), com I₀=10⁻¹² W/m² como referência usual no ar."
       ],
       "worked": [
         "Dobrar a amplitude de uma onda mantendo as demais condições quadruplica sua intensidade.",
-        "Uma potência de 2 W distribuída uniformemente em 4 m² resulta em intensidade de 0,5 W/m²."
+        "Uma potência de 2 W distribuída uniformemente em 4 m² resulta em intensidade de 0,5 W/m².",
+        "Uma onda sonora ideal tem intensidade de 10⁻⁶ W/m² em determinado ponto. O nível correspondente é 10 log₁₀(10⁶)=60 dB. Se a amplitude da pressão acústica duplicar, mantidas as demais condições, a intensidade quadruplica para 4×10⁻⁶ W/m². O novo nível é 60+10 log₁₀4≈66 dB. Se uma fonte puntiforme emitir potência constante e a distância ao observador dobrar, sem absorção ou reflexões relevantes, a intensidade cai a um quarto e o nível diminui cerca de 6 dB. Compare mudança de amplitude, intensidade e nível sonoro. A escala em decibéis é logarítmica; uma duplicação numérica do nível em dB não significa duplicação da intensidade física."
       ],
       "warnings": [
         "Amplitude não determina por si só a frequência nem o comprimento de onda."
@@ -12773,11 +12783,13 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Reflexão de ondas": {
       "theory": [
         "A reflexão ocorre quando parte da energia incidente retorna ao meio original. Em reflexão especular, o ângulo de reflexão iguala o de incidência, ambos medidos em relação à normal.",
-        "Em uma corda ideal, a reflexão em extremidade fixa inverte o pulso; em extremidade livre, não o inverte."
+        "Em uma corda ideal, a reflexão em extremidade fixa inverte o pulso; em extremidade livre, não o inverte.",
+        "A reflexão ocorre quando uma perturbação encontra uma fronteira e parte da onda retorna ao meio inicial. Para ondas planas em reflexão especular, o ângulo de reflexão é igual ao de incidência, ambos medidos em relação à normal. Em uma corda ideal, a reflexão de pulso em extremidade fixa apresenta inversão do deslocamento, enquanto em extremidade livre não ocorre essa inversão no modelo. Interfaces reais podem apresentar reflexão parcial e transmissão parcial. A frequência de onda refletida em fronteira estacionária permanece igual à incidente. Ecos acústicos resultam de percursos de ida e volta, exigindo considerar a distância total antes de calcular a distância ao obstáculo."
       ],
       "worked": [
         "Um eco retorna após 0,4 s com velocidade sonora de 340 m/s: a parede está a 68 m.",
-        "Um raio incidente a 35° da normal reflete a 35° da normal."
+        "Um raio incidente a 35° da normal reflete a 35° da normal.",
+        "Um sinal sonoro é emitido em direção a uma parede e o eco é recebido 0,75 s depois. Com velocidade sonora de 340 m/s, o percurso total é 340×0,75=255 m. A distância até a parede é 255/2=127,5 m, supondo emissor e receptor próximos e parede estacionária. Em uma segunda medida, um eco chega 0,20 s depois do primeiro. A diferença de percurso total é 68 m, correspondente a diferença de distância de 34 m sob a mesma geometria. Em uma corda, um pulso inicialmente acima da posição de equilíbrio reflete-se abaixo dela ao atingir uma extremidade fixa ideal. Explique por que esse efeito de inversão de fase depende da condição de contorno, e por que o cálculo de eco não utiliza somente a distância de ida."
       ],
       "warnings": [
         "No cálculo do eco, o tempo inclui ida e volta."
@@ -12789,11 +12801,13 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Refração de ondas": {
       "theory": [
         "Ao atravessar uma interface estacionária, a frequência permanece constante, mas velocidade e comprimento de onda podem mudar.",
-        "Para ondas com velocidades v₁ e v₂, a refração oblíqua obedece à relação senθ₁/v₁=senθ₂/v₂ no modelo isotrópico usual."
+        "Para ondas com velocidades v₁ e v₂, a refração oblíqua obedece à relação senθ₁/v₁=senθ₂/v₂ no modelo isotrópico usual.",
+        "Ao atravessar uma interface estacionária, a frequência de uma onda periódica permanece constante, mas sua velocidade e seu comprimento de onda podem mudar. Para ondas planas em meios isotrópicos, a relação entre direções pode ser escrita senθ₁/v₁=senθ₂/v₂, com ângulos medidos a partir da normal. Se a onda entrar em meio de menor velocidade, aproxima-se da normal, caso haja transmissão propagante. Na incidência normal, pode haver mudança de comprimento de onda sem desvio angular. Uma parte da energia também pode ser refletida, dependendo das propriedades da interface. Essa formulação é análoga à lei de Snell, mas expressa diretamente velocidades de propagação."
       ],
       "worked": [
         "Uma onda de 10 Hz passa de velocidade 4 para 2 m/s: λ muda de 0,4 para 0,2 m.",
-        "Na incidência normal, pode haver mudança de velocidade sem desvio angular."
+        "Na incidência normal, pode haver mudança de velocidade sem desvio angular.",
+        "Uma onda de frequência 8 Hz passa de uma região onde v₁=6 m/s para outra em que v₂=3 m/s. Os comprimentos de onda são 0,75 m e 0,375 m. Para incidência de 40°, senθ₂=(3/6)sen40°≈0,3214, então θ₂≈18,7°. A onda aproxima-se da normal ao entrar na região mais lenta. Se retornar ao primeiro meio por uma interface paralela, o ângulo emergente recupera 40° no modelo ideal. A frequência permanece 8 Hz durante ambas as passagens. Compare a situação com incidência de zero grau, na qual as direções permanecem alinhadas, mas os comprimentos de onda continuam diferentes. Identifique as condições de interface estacionária e meios isotrópicos necessárias à análise."
       ],
       "warnings": [
         "Não atribua mudança de frequência à simples passagem por interface estacionária."
@@ -12805,11 +12819,13 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Difração e interferência": {
       "theory": [
         "Difração é o espalhamento de ondas ao atravessar aberturas ou contornar obstáculos, especialmente quando suas dimensões são comparáveis ao comprimento de onda.",
-        "Na superposição linear, deslocamentos se somam. Para fontes coerentes em fase, diferenças de caminho mλ favorecem máximos e (m+1/2)λ favorecem mínimos."
+        "Na superposição linear, deslocamentos se somam. Para fontes coerentes em fase, diferenças de caminho mλ favorecem máximos e (m+1/2)λ favorecem mínimos.",
+        "Difração descreve a propagação de ondas além dos limites previstos pela aproximação de raios quando aberturas ou obstáculos possuem dimensões relevantes em comparação ao comprimento de onda. Interferência resulta da superposição de perturbações, que se somam algebricamente em meio linear. Para duas ondas coerentes de mesma frequência, a diferença de fase determina regiões de reforço e cancelamento. Em fontes em fase, diferença de caminho igual a um múltiplo inteiro de λ produz interferência construtiva; diferença igual a um múltiplo semi-inteiro produz interferência destrutiva ideal quando amplitudes são iguais. O cancelamento local não significa destruição da energia total: a distribuição espacial da intensidade é modificada."
       ],
       "worked": [
         "Duas ondas em fase de amplitudes iguais a 2 cm podem produzir amplitude resultante de 4 cm.",
-        "Para λ=0,6 m, uma diferença de caminho de 0,3 m produz interferência destrutiva entre fontes em fase e amplitudes iguais."
+        "Para λ=0,6 m, uma diferença de caminho de 0,3 m produz interferência destrutiva entre fontes em fase e amplitudes iguais.",
+        "Duas fontes coerentes em fase produzem ondas de comprimento λ=0,40 m. Em um ponto P, a diferença de caminho é 0,80 m, igual a 2λ, e a interferência é construtiva. Em outro ponto Q, a diferença é 0,60 m, igual a 1,5λ, produzindo interferência destrutiva se as amplitudes locais forem iguais. Para amplitudes de 3 cm em P, o afastamento máximo resultante pode chegar a 6 cm. Em Q, amplitudes iguais podem cancelar-se idealmente. Se uma abertura possuir largura de 0,40 m, comparável a λ, a difração será importante; para abertura muito maior, o espalhamento angular tende a ser menor. Explique a diferença entre superposição local e propagação em torno de obstáculos."
       ],
       "warnings": [
         "Interferência destrutiva local não significa destruição global de energia."
@@ -12821,11 +12837,13 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Altura, timbre e intensidade sonora": {
       "theory": [
         "Altura distingue sons graves e agudos e se relaciona à frequência fundamental. Timbre depende do espectro e da evolução temporal do som.",
-        "Intensidade física é potência por área; nível sonoro β=10 log₁₀(I/I₀), com I₀=10⁻¹² W/m² no ar. A percepção de volume também depende da frequência e do ouvinte."
+        "Intensidade física é potência por área; nível sonoro β=10 log₁₀(I/I₀), com I₀=10⁻¹² W/m² no ar. A percepção de volume também depende da frequência e do ouvinte.",
+        "A altura sonora relaciona-se principalmente à frequência percebida, distinguindo sons graves e agudos. A intensidade é grandeza física associada à potência por área, enquanto a sensação subjetiva de volume depende também da frequência, duração e condições auditivas. Timbre permite distinguir sons com altura e intensidade semelhantes devido à composição espectral, envelopes temporais e características da fonte. Sons musicais periódicos podem conter uma fundamental e harmônicos, cujas frequências são múltiplos inteiros da fundamental em modelos ideais. Uma oitava corresponde à duplicação da frequência fundamental. Nem todo som complexo é perfeitamente periódico, e frequências parciais nem sempre são harmônicos exatos."
       ],
       "worked": [
         "Um som de 880 Hz está uma oitava acima de 440 Hz.",
-        "Se I=10⁻⁶ W/m², o nível sonoro é 60 dB; multiplicar I por dez aumenta o nível em 10 dB."
+        "Se I=10⁻⁶ W/m², o nível sonoro é 60 dB; multiplicar I por dez aumenta o nível em 10 dB.",
+        "Dois instrumentos hipotéticos produzem fundamental de 220 Hz. O primeiro apresenta componentes intensas em 440 e 660 Hz; o segundo possui maior contribuição de 880 Hz e envelope de ataque diferente. A altura fundamental pode ser semelhante, mas o timbre será distinguível devido à distribuição espectral e temporal. Uma nota de 440 Hz está uma oitava acima de 220 Hz e uma de 880 Hz, duas oitavas acima. Se o primeiro som apresentar intensidade de 10⁻⁷ W/m² e o segundo 10⁻⁶ W/m², os níveis físicos correspondentes serão 50 e 60 dB, diferença de 10 dB. Não conclua que a sensação de volume seja exatamente dez vezes maior: percepção não equivale à razão linear das intensidades. Compare separadamente frequência, espectro e nível sonoro."
       ],
       "warnings": [
         "Não confunda altura musical com volume percebido."
@@ -12837,11 +12855,13 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Efeito Doppler": {
       "theory": [
         "O efeito Doppler é a alteração da frequência percebida por movimento relativo entre fonte e observador. Para som em meio estacionário, a velocidade deve ser considerada em relação ao meio.",
-        "Em aproximação colinear, f'=f(v+vo)/(v−vs), com vo e vs positivos quando observador e fonte se movem um em direção ao outro; no afastamento, invertem-se os sinais correspondentes."
+        "Em aproximação colinear, f'=f(v+vo)/(v−vs), com vo e vs positivos quando observador e fonte se movem um em direção ao outro; no afastamento, invertem-se os sinais correspondentes.",
+        "O efeito Doppler acústico depende do movimento da fonte e do observador em relação ao meio. Para movimento colinear, em meio estacionário, a frequência observada pode ser expressa como f'=f(v+vo)/(v−vs), escolhendo vo positivo quando o observador se aproxima da fonte e vs positivo quando a fonte se aproxima do observador. Os sinais devem ser invertidos nas situações de afastamento correspondentes. A aproximação da fonte reduz o espaçamento das frentes à sua frente, enquanto a aproximação do observador aumenta a taxa com que encontra frentes. O modelo elementar pressupõe velocidades subsônicas apropriadas e não deve ser aplicado diretamente ao Doppler relativístico da luz."
       ],
       "worked": [
         "Fonte de 600 Hz aproxima-se a 20 m/s de observador parado, com v=340 m/s: f'=600×340/320=637,5 Hz.",
-        "Se a mesma fonte se afasta a 20 m/s, f'=600×340/360≈566,7 Hz."
+        "Se a mesma fonte se afasta a 20 m/s, f'=600×340/360≈566,7 Hz.",
+        "Uma fonte emite 500 Hz em ar com velocidade sonora de 340 m/s. Aproximando-se a 15 m/s de observador parado, a frequência percebida é 500×340/(340−15)≈523,1 Hz. Quando a fonte se afasta à mesma rapidez, obtém-se 500×340/(340+15)≈478,9 Hz. Em outra situação, a fonte permanece parada e o observador aproxima-se a 15 m/s: f'=500×355/340≈522,1 Hz. Os resultados de movimento da fonte e do observador são próximos em baixas velocidades, mas não idênticos porque o meio define uma referência física. Se ambos estiverem parados relativamente ao ar, não ocorre desvio Doppler clássico. Identifique em cada cálculo o numerador e o denominador e explique por que não basta somar as velocidades sem definir os sentidos."
       ],
       "warnings": [
         "A fórmula acústica clássica não deve ser aplicada diretamente à luz nem a fontes supersônicas."
@@ -12855,10 +12875,12 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Relatividade restrita": {
       "theory": [
         "As leis físicas são invariantes em referenciais inerciais e c é constante no vácuo. A simultaneidade de eventos espacialmente separados depende do referencial.",
-        "A transformação de Lorentz substitui a transformação galileana em velocidades relativísticas."
+        "A transformação de Lorentz substitui a transformação galileana em velocidades relativísticas.",
+        "A relatividade restrita descreve fenômenos em referenciais inerciais quando as velocidades podem ser comparáveis à da luz. Seus postulados incluem a equivalência das leis físicas nesses referenciais e a constância da velocidade da luz no vácuo. As transformações de Lorentz substituem as transformações de Galileu nesse regime. Para movimentos colineares, a composição de velocidades obedece u=(u'+v)/(1+u'v/c²). A fórmula reduz-se aproximadamente à soma clássica quando os produtos de velocidades são pequenos em relação a c². A simultaneidade de eventos separados espacialmente não é absoluta; medidas de tempo e comprimento precisam especificar o referencial e os procedimentos usados."
       ],
       "worked": [
-        "Uma nave a 0,6c emite luz para frente: um observador inercial externo mede c, não 1,6c."
+        "Uma nave a 0,6c emite luz para frente: um observador inercial externo mede c, não 1,6c.",
+        "Uma nave hipotética move-se a 0,6c em relação ao laboratório e lança uma sonda para frente a 0,5c em relação à nave. A composição relativística fornece u=(0,5c+0,6c)/(1+0,5×0,6)=1,1c/1,3≈0,846c. A soma clássica produziria 1,1c, incompatível com a relatividade restrita para uma sonda material. Se o sinal emitido for um pulso luminoso, u'=c e a fórmula fornece (c+0,6c)/(1+0,6)=c. Compare com velocidades de 3 m/s e 4 m/s, para as quais o termo uv/c² é desprezível e a soma clássica é excelente aproximação. Identifique o referencial de cada velocidade e explique por que a constância de c não implica constância das velocidades de objetos materiais."
       ],
       "warnings": [
         "Não some velocidades relativísticas pela regra clássica."
@@ -12870,10 +12892,12 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Dilatação temporal": {
       "theory": [
         "O tempo próprio Δτ é medido pelo relógio presente nos dois eventos. Para movimento uniforme, Δt=γΔτ, com γ=1/√(1−v²/c²).",
-        "O efeito torna-se relevante quando v é comparável a c."
+        "O efeito torna-se relevante quando v é comparável a c.",
+        "O intervalo de tempo próprio Δτ é medido por um relógio que está presente nos dois eventos considerados, de modo que ambos ocorrem na mesma posição em seu referencial. Para um relógio em movimento uniforme relativamente a outro referencial inercial, o intervalo coordenado é Δt=γΔτ, com γ=1/√(1−v²/c²). Para velocidades inferiores a c, γ é maior ou igual a um. A dilatação temporal não representa atraso mecânico de um relógio defeituoso, mas diferença entre medidas de eventos em referenciais distintos. Para comparar trajetórias que incluem aceleração ou retorno, é necessário calcular os tempos próprios ao longo das trajetórias, não aplicar indiscriminadamente uma única velocidade."
       ],
       "worked": [
-        "A 0,8c, γ=5/3; um intervalo próprio de 3 s corresponde a 5 s no laboratório."
+        "A 0,8c, γ=5/3; um intervalo próprio de 3 s corresponde a 5 s no laboratório.",
+        "Uma partícula hipotética possui tempo próprio de vida de 2 μs e move-se a 0,9c em relação ao laboratório. O fator de Lorentz é γ=1/√(1−0,81)≈2,294. O tempo médio correspondente no laboratório é aproximadamente 4,588 μs. Mantida a velocidade, a distância média percorrida é 0,9×3×10⁸×4,588×10⁻⁶≈1239 m. Uma estimativa que utilizasse diretamente 2 μs no referencial do laboratório forneceria 540 m, confundindo os intervalos. Para outra partícula a 0,6c, γ=1,25; com o mesmo tempo próprio, o intervalo laboratorial seria 2,5 μs. Compare os fatores e explique por que a diferença se torna muito pequena em velocidades cotidianas, mas relevante em experimentos com partículas rápidas."
       ],
       "warnings": [
         "Não confunda tempo próprio com tempo medido em outro referencial."
@@ -12885,10 +12909,12 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Equivalência massa-energia": {
       "theory": [
         "A energia de repouso é E₀=mc². A energia total de uma partícula livre satisfaz E²=p²c²+m²c⁴.",
-        "A energia de ligação contribui para a massa de um sistema composto."
+        "A energia de ligação contribui para a massa de um sistema composto.",
+        "A energia de repouso de uma partícula ou sistema de massa invariante m é E₀=mc². Para partícula livre, a energia total satisfaz E²=p²c²+m²c⁴ e também E=γmc² quando há massa de repouso não nula. A energia cinética relativística é K=(γ−1)mc², aproximando-se de mv²/2 no limite de pequenas velocidades. Não é necessário introduzir uma massa que aumente com a velocidade: a massa invariante permanece fixa nessa descrição, enquanto energia e momento variam. Em reações, a diferença entre massas de repouso de reagentes e produtos pode corresponder a energia cinética, radiação ou outras formas contabilizadas no balanço total."
       ],
       "worked": [
-        "Uma diferença de massa de 10⁻⁹ kg corresponde a 9×10⁷ J."
+        "Uma diferença de massa de 10⁻⁹ kg corresponde a 9×10⁷ J.",
+        "Considere uma diferença de massa de 2×10⁻¹² kg em um processo idealizado. Com c≈3×10⁸ m/s, a energia correspondente é 2×10⁻¹²×9×10¹⁶=1,8×10⁵ J, ou 180 kJ. Isso expressa uma equivalência energética, não um método prático para converter arbitrariamente toda a massa de um objeto. Em um segundo exemplo, uma partícula de energia de repouso 100 MeV move-se a 0,6c. Como γ=1,25, sua energia total é 125 MeV e a cinética é 25 MeV. A aproximação clássica forneceria 100×0,6²/2=18 MeV, valor inferior. Compare energia de repouso, total e cinética e identifique qual fórmula deve ser usada quando a velocidade não é pequena diante de c."
       ],
       "warnings": [
         "A massa de repouso não aumenta com a velocidade."
@@ -12900,10 +12926,12 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Fótons e quantização": {
       "theory": [
         "Cada fóton possui energia E=hf e momento p=h/λ no vácuo. A constante de Planck vale aproximadamente 6,626×10⁻³⁴ J·s.",
-        "A relação c=λf permite escrever E=hc/λ."
+        "A relação c=λf permite escrever E=hc/λ.",
+        "A radiação eletromagnética pode trocar energia em quanta denominados fótons. Para frequência f, cada fóton possui energia E=hf, com h≈6,626×10⁻³⁴ J·s. No vácuo, f=c/λ, de modo que E=hc/λ e p=h/λ. Energia e momento de um fóton relacionam-se por E=pc. O número de fótons associados a uma energia total depende da frequência; um feixe de mesma potência pode transportar quantidades diferentes de fótons por segundo se suas frequências forem diferentes. O elétron-volt é unidade de energia: 1 eV≈1,602×10⁻¹⁹ J. A quantização não significa que todas as frequências possíveis sejam discretas em qualquer situação."
       ],
       "worked": [
-        "Para λ=500 nm, E≈3,98×10⁻¹⁹ J, ou 2,48 eV."
+        "Para λ=500 nm, E≈3,98×10⁻¹⁹ J, ou 2,48 eV.",
+        "Uma radiação monocromática hipotética possui comprimento de onda de 600 nm no vácuo. Convertendo para metros, λ=6×10⁻⁷ m. A energia de cada fóton é 6,626×10⁻³⁴×3×10⁸/(6×10⁻⁷)≈3,313×10⁻¹⁹ J, ou aproximadamente 2,07 eV. Uma radiação de 300 nm possui o dobro da frequência e energia por fóton de cerca de 4,14 eV. Se dois feixes monocromáticos idealizados tiverem potência igual de 1 mW, o de 600 nm transportará aproximadamente 3,02×10¹⁵ fótons por segundo e o de 300 nm, aproximadamente metade disso. Compare a potência total com a energia individual e explique por que aumentar a frequência mantendo potência constante reduz a taxa de fótons. Os valores são apenas exemplos matemáticos."
       ],
       "warnings": [
         "Intensidade maior não implica maior energia individual do fóton."
@@ -12915,10 +12943,12 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Efeito fotoelétrico": {
       "theory": [
         "No modelo fotoelétrico de um fóton, a energia cinética máxima é Kmax=hf−φ, sendo φ a função trabalho.",
-        "A frequência limiar é f₀=φ/h; acima dela, a intensidade pode aumentar o número de elétrons emitidos."
+        "A frequência limiar é f₀=φ/h; acima dela, a intensidade pode aumentar o número de elétrons emitidos.",
+        "O efeito fotoelétrico externo pode ser descrito, no modelo elementar de absorção de um fóton, pela conservação de energia Kmax=hf−φ. A função trabalho φ representa a energia mínima necessária para retirar um elétron da superfície nas condições consideradas. Existe frequência limiar f₀=φ/h; abaixo dela, aumentar a intensidade não produz emissão fotoelétrica ordinária nesse modelo. Acima do limiar, intensidade maior pode elevar a taxa de emissão, enquanto frequência maior aumenta a energia cinética máxima. O potencial de frenagem ideal satisfaz eV₀=Kmax. Superfícies reais podem apresentar variações de função trabalho e distribuição de energias dos elétrons."
       ],
       "worked": [
-        "Fótons de 5 eV incidentes em metal com φ=2 eV produzem elétrons com Kmax=3 eV."
+        "Fótons de 5 eV incidentes em metal com φ=2 eV produzem elétrons com Kmax=3 eV.",
+        "Um material hipotético tem função trabalho de 2,4 eV. Fótons de energia 3,6 eV podem produzir elétrons com energia cinética máxima de 1,2 eV. O potencial de frenagem correspondente tem módulo de 1,2 V. A frequência limiar é 2,4×1,602×10⁻¹⁹/(6,626×10⁻³⁴)≈5,80×10¹⁴ Hz. O comprimento de onda limiar no vácuo é aproximadamente 517 nm. Para luz de 620 nm, a energia por fóton é cerca de 2,0 eV, abaixo da função trabalho, de modo que o modelo não prevê emissão externa ordinária. Compare com luz de 400 nm, cuja energia é cerca de 3,1 eV. Explique por que frequência e intensidade desempenham papéis diferentes e por que a equação fornece energia máxima, não energia idêntica de todos os elétrons emitidos."
       ],
       "warnings": [
         "Abaixo do limiar, aumentar intensidade não resolve no regime de um fóton."
@@ -12930,10 +12960,12 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Dualidade onda-partícula": {
       "theory": [
         "A matéria apresenta propriedades quânticas ondulatórias e detecções localizadas. O comprimento de onda de de Broglie é λ=h/p.",
-        "A interferência resulta da superposição de amplitudes quânticas; obter informação de caminho pode reduzir a interferência."
+        "A interferência resulta da superposição de amplitudes quânticas; obter informação de caminho pode reduzir a interferência.",
+        "Na mecânica quântica, partículas materiais podem apresentar padrões de interferência e difração, enquanto suas interações e detecções podem ser localizadas. A relação de de Broglie associa comprimento de onda λ=h/p ao módulo do momento. Para uma partícula não relativística, p≈mv; para velocidades relativísticas, utiliza-se momento apropriado p=γmv. O comprimento de onda associado torna-se menor quando o momento aumenta. A interpretação quântica não consiste em imaginar que uma partícula clássica muda arbitrariamente de natureza, mas em reconhecer que a descrição clássica isolada não explica todos os resultados experimentais. A escala do comprimento de onda ajuda a avaliar quando efeitos ondulatórios são relevantes."
       ],
       "worked": [
-        "Uma partícula com p=6,626×10⁻²⁴ kg·m/s tem λ=10⁻¹⁰ m."
+        "Uma partícula com p=6,626×10⁻²⁴ kg·m/s tem λ=10⁻¹⁰ m.",
+        "Um elétron de massa aproximada 9,11×10⁻³¹ kg move-se a 2×10⁶ m/s, velocidade suficientemente pequena diante de c para a aproximação não relativística. Seu momento é 1,822×10⁻²⁴ kg·m/s e o comprimento de onda de de Broglie vale 6,626×10⁻³⁴/1,822×10⁻²⁴≈3,64×10⁻¹⁰ m, ou 0,364 nm. Ao dobrar a rapidez, o momento dobra e λ cai a aproximadamente 0,182 nm. Para um objeto macroscópico de 0,1 kg a 1 m/s, a mesma relação fornece 6,626×10⁻³³ m, escala extremamente pequena em comparação com dimensões usuais. Explique por que efeitos de difração são muito mais acessíveis em escalas microscópicas e por que a relação não implica ausência de propriedades ondulatórias para objetos de maior massa."
       ],
       "warnings": [
         "Não interprete a onda quântica como trajetória clássica definida."
@@ -12945,10 +12977,12 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Modelo atômico de Bohr": {
       "theory": [
         "Para hidrogênio, o modelo de Bohr prevê níveis En=−13,6/n² eV, com n inteiro positivo.",
-        "A energia do fóton em uma transição é o módulo da diferença entre níveis; o modelo tem limitações para átomos multieletrônicos."
+        "A energia do fóton em uma transição é o módulo da diferença entre níveis; o modelo tem limitações para átomos multieletrônicos.",
+        "O modelo de Bohr introduz níveis discretos de energia para o átomo de hidrogênio. No estado n, En=−13,6/n² eV, com referência nula para elétron livre e próton separados. Uma transição para nível inferior libera energia em forma de fóton no modelo; uma transição para nível superior exige absorção de energia compatível. O fóton possui energia igual ao módulo da diferença entre níveis. O limite de energia zero está associado à ionização a partir do estado ligado. O modelo é historicamente importante e reproduz características do espectro do hidrogênio, mas não é descrição completa de átomos multieletrônicos nem da mecânica quântica moderna."
       ],
       "worked": [
-        "Na transição n=2 para n=1, emite-se fóton de 10,2 eV."
+        "Na transição n=2 para n=1, emite-se fóton de 10,2 eV.",
+        "Para o hidrogênio, E₁=−13,6 eV, E₂=−3,4 eV e E₃≈−1,511 eV. Na transição de n=3 para n=2, a energia emitida é aproximadamente 1,889 eV. Convertendo para joules e aplicando λ=hc/E, encontra-se comprimento de onda próximo de 656 nm no vácuo. Na transição de n=2 para n=1, a energia emitida é 10,2 eV, correspondente a aproximadamente 121,6 nm. Para ionizar a partir de n=2, a energia mínima no modelo é 3,4 eV, levando o estado de −3,4 a zero. Compare emissão, absorção e ionização e explique por que o sinal negativo dos níveis indica ligação relativamente à referência escolhida, não energia de fóton negativa."
       ],
       "warnings": [
         "Órbitas de Bohr não equivalem aos orbitais da mecânica quântica moderna."
@@ -12960,10 +12994,12 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Radioatividade alfa beta gama": {
       "theory": [
         "Decaimento alfa emite núcleo de hélio; beta menos converte nêutron em próton com emissão de elétron e antineutrino; gama corresponde à desexcitação nuclear por fóton.",
-        "Os decaimentos obedecem às leis de conservação de carga e energia."
+        "Os decaimentos obedecem às leis de conservação de carga e energia.",
+        "Transformações radioativas nucleares podem alterar a composição do núcleo ou seu estado de energia. Na emissão alfa, o núcleo filho apresenta número de massa quatro unidades menor e número atômico duas unidades menor. No decaimento beta menos, um nêutron transforma-se em próton, com emissão de elétron e antineutrino; o número de massa permanece e Z aumenta uma unidade. Na emissão gama, o núcleo perde energia por emissão de radiação eletromagnética, sem mudar A ou Z. Esses processos obedecem a leis de conservação pertinentes. A natureza da radiação influencia suas interações com a matéria; avaliações de exposição e proteção exigem informações específicas e supervisão profissional."
       ],
       "worked": [
-        "Em emissão alfa, A diminui 4 e Z diminui 2. Em beta menos, A permanece e Z aumenta 1."
+        "Em emissão alfa, A diminui 4 e Z diminui 2. Em beta menos, A permanece e Z aumenta 1.",
+        "Considere uma representação puramente algébrica de núcleo inicial com A=220 e Z=88. Após uma emissão alfa, os números do núcleo filho serão A=216 e Z=86. Se esse núcleo sofrer posteriormente beta menos, passa a A=216 e Z=87. Uma desexcitação gama posterior mantém A=216 e Z=87. Verifique o balanço do número de massa e da carga em cada transformação, incluindo a partícula alfa ou o elétron emitido conforme o caso. O elétron beta não deve ser confundido com um elétron que simplesmente saiu de uma camada atômica. A sequência é um exercício formal de conservação e não afirma que um isótopo específico siga essa cadeia real. Explique por que a emissão gama pode modificar energia sem alterar a identidade química determinada pelo número atômico."
       ],
       "warnings": [
         "Radiação gama não é partícula alfa nem elétron."
@@ -12975,10 +13011,12 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Meia-vida": {
       "theory": [
         "O número esperado de núcleos remanescentes é N=N₀·2^(−t/T½). A atividade é proporcional ao número de núcleos radioativos.",
-        "O decaimento individual é probabilístico; a lei exponencial descreve o comportamento estatístico."
+        "O decaimento individual é probabilístico; a lei exponencial descreve o comportamento estatístico.",
+        "A meia-vida é o intervalo em que o número esperado de núcleos radioativos remanescentes cai à metade. Para uma população de um radionuclídeo com constante de decaimento λd, N=N₀e^(−λdt), com λd=ln2/T½. A atividade é A=λdN e possui unidade becquerel, equivalente a um decaimento por segundo em média. A evolução é exponencial, não uma redução de quantidade fixa a cada meia-vida. Para amostras pequenas, o decaimento individual é probabilístico; a expressão descreve valor esperado ou comportamento macroscópico. A meia-vida não é o tempo necessário para todos os núcleos desaparecerem e não depende simplesmente da massa inicial."
       ],
       "worked": [
-        "Uma amostra com 800 núcleos esperados e meia-vida de 5 dias terá 100 após 15 dias."
+        "Uma amostra com 800 núcleos esperados e meia-vida de 5 dias terá 100 após 15 dias.",
+        "Uma amostra hipotética apresenta atividade inicial de 1600 Bq e meia-vida de 4 dias. Após 4, 8 e 12 dias, as atividades esperadas são 800, 400 e 200 Bq. Após 6 dias, o intervalo corresponde a 1,5 meia-vida, e A=1600×2^(−1,5)≈565,7 Bq. Para converter a constante de decaimento ao SI, T½=4×86400=345600 s; λd=ln2/345600≈2,01×10⁻⁶ s⁻¹. A população inicial correspondente seria aproximadamente 1600/λd≈7,98×10⁸ núcleos. Compare a curva exponencial com uma reta que subtraísse 800 Bq a cada quatro dias. Explique por que essa reta produziria valores negativos e por que o exercício não permite concluir condições de segurança radiológica apenas a partir da atividade."
       ],
       "warnings": [
         "Meia-vida não significa que todos os núcleos decaem em duas meias-vidas."
@@ -12990,10 +13028,12 @@ const physicsEditorial:Record<string,Record<string,DeepChapter>>={
     "Fissão e fusão": {
       "theory": [
         "Fissão divide núcleos pesados; fusão combina núcleos leves. A energia liberada relaciona-se à diferença de massa e à energia de ligação por núcleon.",
-        "A curva de energia de ligação explica por que processos em direção a núcleos mais fortemente ligados podem liberar energia."
+        "A curva de energia de ligação explica por que processos em direção a núcleos mais fortemente ligados podem liberar energia.",
+        "Fissão nuclear envolve divisão de um núcleo pesado em fragmentos e outras partículas, enquanto fusão envolve união de núcleos leves em configurações mais ligadas. A energia liberada em processos favoráveis relaciona-se à diferença entre as energias de repouso dos estados iniciais e finais, respeitando conservação de energia e demais grandezas relevantes. A curva de energia de ligação por núcleon ajuda a compreender por que determinados núcleos pesados podem liberar energia por fissão e determinados núcleos leves por fusão. Nem toda divisão ou união nuclear libera energia; é preciso comparar estados específicos. Aplicações energéticas reais envolvem desafios de controle, materiais e gestão de riscos."
       ],
       "worked": [
-        "A fusão no Sol converte hidrogênio em hélio por uma cadeia de reações; parte da energia é transportada por radiação e neutrinos."
+        "A fusão no Sol converte hidrogênio em hélio por uma cadeia de reações; parte da energia é transportada por radiação e neutrinos.",
+        "Em um exercício abstrato de balanço energético, uma reação nuclear apresenta soma de massas de repouso inicial de 10 unidades arbitrárias e final de 9,99 unidades. A diferença é 0,01 unidade, correspondente a 0,1% da massa inicial. Se a unidade de massa utilizada for u, com energia de repouso aproximada de 931,5 MeV por u, o saldo energético será 0,01×931,5≈9,315 MeV. Esse valor representa a energia disponível para as formas finais previstas pelo balanço, não uma especificação de reação real. Compare com uma reação hipotética cuja massa final seja maior: nesse caso, seria necessário fornecer energia suficiente para satisfazer a conservação. Explique por que a comparação correta considera a soma das massas dos produtos e não apenas o núcleo principal. Diferencie os mecanismos gerais de fissão e fusão sem extrapolar para condições operacionais."
       ],
       "warnings": [
         "Reações nucleares não são reações químicas; envolvem alterações nucleares."
