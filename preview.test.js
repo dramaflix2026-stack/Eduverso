@@ -13,6 +13,10 @@ test('preview HTML, assets, cache, access controls and script syntax',async t=>{
   const page=await fetch(base+'/');assert.equal(page.status,200);assert.equal(page.headers.get('cache-control'),'no-store');assert.equal(page.headers.get('x-robots-tag'),'noindex, nofollow');
   const html=await page.text();
   const cssResponse=await fetch(base+'/assets/atlas.css',{headers:{'Accept-Encoding':'gzip'}});assert.equal(cssResponse.status,200);assert.match(cssResponse.headers.get('content-type'),/^text\/css/);assert.equal(cssResponse.headers.get('content-encoding'),'gzip');const css=await cssResponse.text();assert.ok(css.includes('Atlas showcase v4'));
+  const cssRef=html.match(/href="(\/assets\/atlas\.css\?v=[a-f0-9]{16})"/)?.[1];assert.ok(cssRef,'Content-versioned CSS reference');
+  const versionedCSS=await fetch(base+cssRef,{headers:{'Accept-Encoding':'identity'}});assert.equal(versionedCSS.status,200);assert.equal(await versionedCSS.text(),css);assert.equal(cssRef.split('=')[1],versionedCSS.headers.get('etag').slice(1,17));
+  assert.ok(css.includes('consolidated gallery and bounded transparent closing composition'));
+  assert.ok(css.includes('grid-template-columns:minmax(0,1fr) minmax(0,.78fr) minmax(0,1fr)'));
   assert.equal(page.headers.get('x-frame-options'),'DENY');
   assert.equal(page.headers.get('referrer-policy'),'no-referrer');
   assert.match(page.headers.get('content-security-policy'),/frame-ancestors 'none'/);
@@ -53,6 +57,9 @@ test('preview HTML, assets, cache, access controls and script syntax',async t=>{
   assert.ok(html.includes('O Atlas está disponível para usuários autenticados na configuração atual.'));
   assert.equal([...html.matchAll(/class="lab-art"/g)].length,4);
   assert.ok(html.includes('ending-art-v5'));
+  assert.ok(html.includes('aria-label="96 tópicos anatômicos em 12 categorias"'));
+  assert.ok(/<img class="brand-mark"[^>]*width="44" height="44"/.test(html),'Preserve authored logo geometry');
+  assert.equal([...html.matchAll(/<div class="lab-art">/g)].length,4);
   const renderedImages=[...html.matchAll(/<img\b[^>]*>/g)].map(m=>m[0]);
   assert.ok(renderedImages.every(tag=>/\bwidth="[1-9]\d*"/.test(tag)&&/\bheight="[1-9]\d*"/.test(tag)),'All served images have intrinsic dimensions');
   assert.equal([...html.matchAll(/href="https:\/\/pay\.kiwify\.com\.br\/[^"]+"/g)].length,1);

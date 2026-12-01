@@ -22,6 +22,8 @@ function enrichImages(html,routes){const cache=new Map();return html.replace(/<i
  const asset=routes.get(src);if(!asset)return tag;
  if(!cache.has(src))cache.set(src,dimensions(fs.readFileSync(asset.full)));
  const size=cache.get(src);if(!size||size.some(n=>!Number.isInteger(n)||n<=0))throw Error('Cannot resolve image dimensions: '+src);
+ // Explicit dimensions on authored artwork/brand marks are intentional; only fill absent or invalid pairs.
+ if(/\bwidth="[1-9]\d*"/.test(tag)&&/\bheight="[1-9]\d*"/.test(tag))return tag;
  return tag.replace(/\s(?:width|height)="[^"]*"/g,'').replace(/>$/, ' width="'+size[0]+'" height="'+size[1]+'">');
 })}
 module.exports={dimensions,enrichImages};

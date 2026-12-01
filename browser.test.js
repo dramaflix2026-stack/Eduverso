@@ -23,6 +23,13 @@ const {createServer}=require('./server');
       assert.equal(await page.locator('[data-atlas-system]').count(),12);
       assert.equal(await page.locator('.acad-art').count(),4);
       assert.equal(await page.locator('.lab-art').count(),4);
+      assert.match(await page.locator('link[rel=stylesheet]').first().getAttribute('href'),/atlas\.css\?v=[a-f0-9]{16}/);
+      await page.locator('.ending-art-v5').scrollIntoViewIfNeeded();
+      for(const im of await page.locator('.ending-art-v5 img').all())await im.evaluate(el=>el.decode());
+      assert.ok(await page.locator('.ending-art-v5').evaluate(el=>{const r=el.getBoundingClientRect();return el.scrollWidth<=el.clientWidth+2&&r.left>=-2&&r.right<=innerWidth+2&&[...el.children].every(x=>{const a=x.getBoundingClientRect();return a.width>0&&a.left>=r.left-2&&a.right<=r.right+2})}),'closing composition stays inside grid');
+      for(const figure of await page.locator('.lab-slide').all()){
+        assert.ok(await figure.evaluate(el=>{const f=el.querySelector('.lab-art'),caption=el.querySelector('figcaption'),im=f.querySelector('img');return getComputedStyle(el).display==='grid'&&f.clientHeight>0&&f.clientWidth>0&&caption.clientHeight>0&&im.offsetWidth<=f.clientWidth+1&&im.offsetHeight<=f.clientHeight+1}),'gallery frame and caption do not overlap');
+      }
       assert.equal(await page.locator('main img:not([width]),main img:not([height])').count(),0);
       if(width<=760){
         await page.locator('.demo-device').evaluate(el=>{window.scrollTo(0,el.getBoundingClientRect().top+scrollY-120)});

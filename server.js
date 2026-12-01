@@ -28,7 +28,9 @@ for(const name of ["muscular","heart","visual-skull","visual-skeleton","visual-n
 if(!routes.has('/assets/brain-poster.webp'))routes.set('/assets/brain-poster.webp',routes.get('/assets/brain.png'));
 // Require verified transparent art; never serve the purple-backed originals in its place.
 for(const name of ['feature-skull-transparent.webp','feature-alveoli-transparent.webp'])if(!routes.has('/assets/'+name))throw Error('Required transparent art missing: '+name);
-const html=Buffer.from(require('./image-dimensions').enrichImages(htmlSource,routes),'utf8');
+const cssVersion=routes.get('/assets/atlas.css').etag.slice(1,17);
+const versionedHtml=htmlSource.replace('href="/assets/atlas.css"','href="/assets/atlas.css?v='+cssVersion+'"');
+const html=Buffer.from(require('./image-dimensions').enrichImages(versionedHtml,routes),'utf8');
 const gzipHtml=require('node:zlib').gzipSync(html,{level:6});
 function createServer(){
   return http.createServer((req,res)=>{
