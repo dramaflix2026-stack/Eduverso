@@ -2725,6 +2725,118 @@ export const mathDepthSupplement: Record<string, Record<string, Pick<DeepChapter
       "worked": [
         "Um produto de R$ 80 com desconto de 25% passa a custar R$ 60. O preço inicial pode ser recuperado por 60/0,75=80; acrescentar 25% aos R$ 60 resultaria em apenas R$ 75. Em descontos sucessivos de 20% e 10%, um produto de R$ 200 passa a 200·0,80·0,90=144 reais. A economia total é R$ 56, equivalente a 28%, não 30%. Antes de comparar ofertas, confirme se frete, taxas ou condições de pagamento alteram o preço final."
       ]
+    },
+    "Conceitos e fundamentos": {
+      "theory": [
+        "A matemática financeira diferencia capital inicial, juros acumulados e montante final. No regime simples, os juros de cada período são calculados sobre o mesmo capital. No composto, são calculados sobre o saldo atualizado. A taxa percentual precisa ser convertida para decimal e associada à unidade temporal correta. Comparar apenas percentuais sem conhecer a duração, a capitalização e os custos adicionais pode produzir conclusões equivocadas. As fórmulas escolares descrevem operações idealizadas, sem aportes ou retiradas intermediárias."
+      ],
+      "worked": [
+        "Para R$ 500 a 2% ao mês durante dois meses, os juros simples são 500·0,02·2=20 reais e o montante é R$ 520. No regime composto, o primeiro mês produz R$ 10 de juros e o segundo produz R$ 10,20, totalizando R$ 520,20. A diferença ocorre porque os juros anteriores passam a integrar a base de cálculo. Para conferir, compare os fatores 1+0,02·2=1,04 e 1,02²=1,0404. Em uma contratação real, considere também taxas, impostos e o fluxo de pagamentos, que podem modificar os valores efetivos."
+      ]
+    },
+    "Juros simples e montante": {
+      "theory": [
+        "O regime simples mantém constante a base de cálculo dos juros. Para capital C, taxa periódica i e quantidade de períodos t, o juro de cada período é Ci e o juro acumulado é Cit. O montante reúne o capital inicial e os juros, de modo que M=C(1+it). A representação gráfica do saldo ao longo do tempo é linear quando a taxa é constante e não existem outras movimentações. A taxa de um por cento corresponde ao decimal 0,01, e não ao número um. A distinção entre juros e montante é indispensável para interpretar corretamente a pergunta."
+      ],
+      "worked": [
+        "R$ 1.000 a 1% ao mês durante quatro meses geram 1000·0,01·4=40 reais de juros. O saldo final é R$ 1.040. Após dois meses, o juro acumulado seria R$ 20, exatamente metade do juro de quatro meses. Se o problema informar capital de R$ 800 e juro total de R$ 48 em três meses, podemos recuperar a taxa pela expressão i=48/(800·3)=0,02, ou 2% ao mês. Não divida o montante inteiro pelo capital e pelo tempo para encontrar a taxa: primeiro determine o juro, subtraindo o capital do montante."
+      ]
+    },
+    "Juros compostos": {
+      "theory": [
+        "No regime composto, cada período multiplica o saldo anterior pelo fator 1+i. A repetição desse fator produz M=C(1+i)ᵗ, quando a taxa e a frequência de capitalização permanecem constantes. O juro acumulado é a diferença entre montante e capital, e não o montante inteiro. Para uma taxa positiva, os acréscimos monetários crescem à medida que o saldo aumenta. A duração deve ser expressa na unidade correspondente à taxa. A fórmula não incorpora automaticamente aportes, amortizações ou custos de contratação."
+      ],
+      "worked": [
+        "R$ 200 a 10% por dois períodos resultam em 200·1,1²=242 reais. No primeiro período, o saldo é R$ 220; no segundo, os juros valem R$ 22, produzindo R$ 242. O juro total é R$ 42, equivalente a 21% do capital original. Se a taxa fosse de 5%, o fator acumulado em dois períodos seria 1,05²=1,1025 e o montante seria R$ 220,50. Para determinar o capital que originou R$ 242 após dois períodos a 10%, divida 242 por 1,21 e obtenha R$ 200. Essa operação inversa preserva o fator acumulado."
+      ]
+    },
+    "Desconto percentual": {
+      "theory": [
+        "Um desconto incide sobre um valor de referência. Para preço inicial P e taxa d em forma decimal, o abatimento é Pd e o preço final é P(1−d). O fator restante precisa ser identificado antes da multiplicação. Se o desconto for de 20%, permanece 80% do preço inicial. Quando conhecemos o preço final e desejamos recuperar o original, dividimos pelo fator restante, desde que seja positivo. Aumentar o preço final pela mesma porcentagem não desfaz normalmente a redução porque a base de cálculo já mudou."
+      ],
+      "worked": [
+        "Um produto de R$ 150 com desconto de 20% recebe abatimento de R$ 30 e custa R$ 120. Para recuperar o preço original, 120/0,8=150. Aplicar um acréscimo de 20% a R$ 120 produziria R$ 144, não R$ 150. O aumento necessário para recuperar o original é 30/120=25%. Se um segundo desconto de 10% incidir sobre os R$ 120, o novo valor será R$ 108, com economia total de R$ 42 ou 28% do preço inicial. Antes de comparar promoções, verifique se frete, condições de pagamento e outras cobranças fazem parte do preço efetivo."
+      ]
+    },
+    "Aumento percentual": {
+      "theory": [
+        "O aumento percentual relaciona uma variação positiva ao valor que serve de base. Se a taxa é p%, converta-a para p/100 e multiplique o valor inicial pelo fator 1+p/100. A diferença monetária obtida depende do valor de referência, mesmo quando a porcentagem é igual. Para calcular a taxa a partir de dois preços, divida a diferença pelo preço inicial. Acréscimos sucessivos são aplicados sobre valores atualizados, e uma redução posterior de mesma porcentagem não costuma recuperar o valor de partida."
+      ],
+      "worked": [
+        "Um preço de R$ 80 com aumento de 25% passa a 80·1,25=100 reais. A diferença é R$ 20. Se outro produto de R$ 200 receber o mesmo aumento, a diferença será R$ 50 e o novo preço será R$ 250. Para descobrir a taxa de uma elevação de R$ 120 para R$ 150, calcule (150−120)/120=0,25, ou 25%. Se o primeiro produto de R$ 100 receber um desconto de 25%, passará a custar R$ 75. A sequência de aumento e desconto possui fator 1,25·0,75=0,9375. O preço final representa redução de 6,25% em relação aos R$ 80 iniciais."
+      ]
+    },
+    "Comparação de descontos": {
+      "theory": [
+        "Descontos sucessivos devem ser tratados como fatores multiplicativos, pois cada redução incide sobre o preço que restou após a etapa anterior. Para taxas d₁ e d₂, o fator final é (1−d₁)(1−d₂). A taxa equivalente é um menos esse produto. Somar as taxas individuais geralmente superestima a redução efetiva. Se as condições forem idênticas e não houver arredondamentos intermediários, inverter a ordem de dois descontos percentuais mantém o resultado. Um desconto fixo em dinheiro, entretanto, pode produzir resultado diferente conforme a ordem de aplicação."
+      ],
+      "worked": [
+        "R$ 200 com dois descontos sucessivos de 10% passam primeiro a R$ 180 e depois a R$ 162. O desconto acumulado é R$ 38, equivalente a 19%. Um desconto único de 20% levaria o preço a R$ 160, dois reais a menos. Em outro exemplo, aplicar 30% e depois 20% produz fator 0,7·0,8=0,56, equivalente a 44% de desconto. Se houver abatimento fixo de R$ 20 após desconto de 10% sobre R$ 200, o resultado será R$ 160; inverter a ordem produz R$ 162. Leia a regra comercial antes de definir a sequência matemática."
+      ]
+    },
+    "Capital, taxa e tempo": {
+      "theory": [
+        "O capital é o valor financeiro utilizado como ponto inicial da operação. A taxa indica a proporção de juros associada a determinado período, enquanto o tempo indica quantas vezes esse período está contido na duração analisada. Uma taxa de 5% deve ser escrita 0,05 nas fórmulas. Uma taxa mensal não pode ser aplicada diretamente a um número de anos sem ajustar as unidades. Além disso, a conversão entre taxas anuais e mensais depende do regime de juros, especialmente quando há capitalização composta."
+      ],
+      "worked": [
+        "Para R$ 600 a 5% ao mês durante três meses em juros simples, o juro vale 600·0,05·3=90 reais. O montante é R$ 690. Se a duração for meio ano e a taxa permanecer mensal, o número de períodos será seis. No regime simples, o juro correspondente será R$ 180. Se a taxa fosse 5% ao ano durante seis meses, o cálculo proporcional simples utilizaria meio período anual, produzindo R$ 15 de juros. Os valores ilustram por que o número 5% não informa sozinho o custo ou rendimento de uma operação. Identifique a unidade temporal indicada no contrato ou no enunciado antes do cálculo."
+      ]
+    },
+    "Juros simples": {
+      "theory": [
+        "Nos juros simples, a base de incidência permanece igual ao capital inicial em todos os períodos. Dessa forma, dobrar a quantidade de períodos dobra os juros acumulados quando a taxa é constante. Dobrar o capital também dobra o juro, mantidas as outras condições. Para resolver problemas inversos, a fórmula J=Cit pode ser reorganizada para obter C, i ou t, desde que os denominadores utilizados sejam não nulos. A taxa calculada deve ser interpretada na unidade temporal empregada durante a resolução."
+      ],
+      "worked": [
+        "Um capital de R$ 500 a 4% ao mês durante dois meses rende 500·0,04·2=40 reais de juros. O montante é R$ 540. Se o prazo passar a cinco meses, o juro será R$ 100, mantendo o acréscimo mensal de vinte reais. Para obter R$ 60 de juros simples com capital de R$ 500 e taxa mensal de 4%, resolva t=60/(500·0,04)=3 meses. Se uma questão fornecer montante de R$ 560 após três meses, determine primeiro o juro de R$ 60. A expressão não representa um contrato com parcelas de amortização, porque nesses casos a base e o fluxo financeiro podem mudar."
+      ]
+    },
+    "Montante nos juros simples": {
+      "theory": [
+        "O montante representa o saldo final de uma aplicação ou obrigação idealizada, incluindo capital e juros. Em juros simples, a fórmula M=C(1+it) mostra explicitamente o fator acumulado. O termo um corresponde à devolução ou preservação do capital, enquanto it corresponde à proporção de juros sobre ele. Quando t=0, o montante coincide com o capital. Em condições de taxa positiva constante, o gráfico do montante em função do tempo é uma reta cujo intercepto é C e cuja inclinação é Ci."
+      ],
+      "worked": [
+        "Para R$ 200 a 10% por três períodos, M=200(1+0,10·3)=200·1,3=260 reais. O juro total é R$ 60. Os saldos nos instantes zero, um, dois e três são 200,220,240 e 260 reais. Cada diferença consecutiva vale vinte reais. Para descobrir o capital que resultou em R$ 260 nessas mesmas condições, divida 260 por 1,3, encontrando R$ 200. Se o capital for conhecido e a questão pedir a taxa, use i=(M/C−1)/t. Por exemplo, (260/200−1)/3=0,10. Escrever M=Cit omitiria o capital e confundiria duas grandezas diferentes."
+      ]
+    },
+    "Comparação entre juros simples e compostos": {
+      "theory": [
+        "A diferença entre os regimes está na base de incidência em cada período. Com taxa positiva constante e pelo menos dois períodos inteiros, o montante composto supera o simples, porque os juros anteriores também passam a render juros. Para um único período, ambos produzem o mesmo resultado. A comparação deve manter iguais capital inicial, taxa por período e prazo, além de assumir ausência de outras movimentações. Em situações reais, custos, amortizações e diferentes frequências de capitalização podem alterar a comparação."
+      ],
+      "worked": [
+        "Para R$ 100 a 10% durante dois períodos, os juros simples produzem M=100(1+0,1·2)=120 reais. Os compostos produzem 100·1,1²=121 reais. O primeiro período gera dez reais de juros em ambos; no segundo, o composto gera onze reais. Após três períodos, os montantes seriam R$ 130 e R$ 133,10. A diferença não é um percentual fixo independente do prazo. Para analisar uma oferta de crédito ou investimento, compare o fluxo financeiro completo e os custos efetivos, não apenas a expressão juros simples ou compostos. As contas anteriores são exemplos didáticos sem impostos ou tarifas."
+      ]
+    },
+    "Taxas equivalentes": {
+      "theory": [
+        "Duas taxas compostas são equivalentes quando produzem o mesmo fator acumulado ao longo de um intervalo comum. Para taxa mensal iₘ constante, a anual equivalente é (1+iₘ)¹²−1. A conversão inversa utiliza a raiz de índice doze do fator anual e subtrai um. Multiplicar a taxa mensal por doze fornece uma taxa proporcional, que não coincide normalmente com a taxa anual composta equivalente. Essa distinção é importante em problemas que comparam propostas anunciadas com diferentes unidades de tempo."
+      ],
+      "worked": [
+        "Dois aumentos sucessivos de 10% equivalem ao fator 1,1²=1,21, ou aumento de 21%. Uma taxa de 1% ao mês produz em doze meses o fator 1,01¹², aproximadamente 1,126825, correspondente a 12,6825% ao ano. A taxa proporcional de 12% ao ano não geraria o mesmo montante composto. Se uma taxa anual efetiva for 21% e houver apenas dois semestres de capitalização no ano, a taxa semestral equivalente é √1,21−1=0,10, ou 10%. Sempre identifique quantos períodos menores compõem o intervalo maior e se a equivalência solicitada corresponde ao regime composto."
+      ]
+    },
+    "Acréscimos sucessivos": {
+      "theory": [
+        "Aumentos percentuais consecutivos atuam de forma multiplicativa sobre a base atualizada. Para duas taxas a e b em decimal, o fator acumulado é (1+a)(1+b)=1+a+b+ab. O termo ab explica a diferença entre somar as taxas e calcular o aumento efetivo. Quando uma das taxas representa redução, seu fator deve ser menor que um. Para recuperar o valor inicial após várias alterações, divida o valor final pelo produto dos fatores, em vez de subtrair diretamente as porcentagens informadas."
+      ],
+      "worked": [
+        "Dois aumentos de 10% sobre R$ 200 produzem R$ 220 e depois R$ 242. O acréscimo total vale R$ 42, equivalente a 21%. Um único aumento de 20% produziria R$ 240. Se o primeiro aumento fosse de 20% e o segundo de 5%, o fator final seria 1,2·1,05=1,26, com aumento acumulado de 26%. Para um valor que sofre aumento de 25% e queda de 20%, o fator é 1,25·0,8=1, de modo que o valor original é recuperado. Isso mostra que taxas inversas não precisam ter a mesma magnitude. A interpretação depende da base de cada etapa."
+      ]
+    },
+    "Inflação e poder de compra": {
+      "theory": [
+        "A inflação mede a variação de um conjunto representativo de preços ao longo de determinado intervalo. A alta de um produto isolado pode ser calculada pela razão entre a diferença de preços e o preço inicial, mas não equivale necessariamente à inflação geral de uma economia. O poder de compra depende da relação entre renda nominal e nível de preços. Para calcular a variação real de uma renda quando os preços aumentam, compare os fatores de crescimento: divida o fator de renda pelo fator de preços e subtraia um."
+      ],
+      "worked": [
+        "Um produto que passa de R$ 80 para R$ 100 registra aumento de (100−80)/80=25%. Com orçamento de R$ 400, era possível comprar cinco unidades e agora é possível comprar quatro, desconsiderando outras despesas. A quantidade adquirida diminui 20%, não 25%, porque a relação de compra é inversa ao preço. Se uma renda aumentar 10% enquanto um índice de preços sobe 8%, a variação real será 1,10/1,08−1, aproximadamente 1,85%. Esses números são exemplos hipotéticos, não índices oficiais. Para comparar diferentes períodos, use o mesmo índice e a mesma base temporal, distinguindo valores nominais e reais."
+      ]
+    },
+    "Planejamento financeiro": {
+      "theory": [
+        "Um orçamento organiza entradas e saídas de recursos em um período comum. O saldo resulta da diferença entre receitas e despesas, mas a análise também precisa considerar compromissos futuros, gastos irregulares e margem para imprevistos. Separar despesas fixas e variáveis ajuda a identificar quais valores podem mudar. Uma compra parcelada deve ser comparada pelo custo total e pelas datas de pagamento, e não apenas pelo valor de cada parcela. Um saldo positivo em determinado mês não garante que o mesmo excedente estará disponível nos meses seguintes."
+      ],
+      "worked": [
+        "Com renda mensal de R$ 2.500 e despesas de R$ 1.900, o saldo é R$ 600, correspondente a 24% da renda. Se houver uma despesa anual de R$ 1.200 que ainda não foi considerada, reservar R$ 100 por mês permite distribuir esse compromisso ao longo do ano, reduzindo o excedente planejado a R$ 500. Uma compra em seis parcelas de R$ 110 custa nominalmente R$ 660, enquanto um pagamento à vista de R$ 600 é sessenta reais menor. A decisão depende da disponibilidade de caixa, das demais obrigações e das condições contratuais. O exemplo ensina a comparar valores sem pressupor uma recomendação financeira individual."
+      ]
     }
   },
   "Potenciação e radiciação": {
