@@ -326,10 +326,12 @@ export const portugueseCompletionEditorial: Record<string, Record<string, DeepCh
   "Interpretação": {
     "Informação explícita": {
       "theory": [
-        "Informação explícita é diretamente apresentada no texto, mesmo quando formulada com palavras diferentes das alternativas. A localização de trechos e a paráfrase fiel sustentam a resposta."
+        "Informação explícita é diretamente apresentada no texto, mesmo quando formulada com palavras diferentes das alternativas. A localização de trechos e a paráfrase fiel sustentam a resposta.",
+        "A leitura de informações explícitas exige distinguir o dado efetivamente enunciado de uma conclusão construída pelo leitor. A resposta pode reproduzir a informação por paráfrase, desde que preserve seu alcance, condições, negações e referências. Em questões objetivas, alternativas incorretas frequentemente alteram quantificadores, datas ou agentes, embora utilizem palavras presentes no texto. A identificação de uma expressão isolada não garante acerto: é necessário examinar a oração completa e o contexto imediato. Quando uma informação é atribuída a uma fonte, mantenha essa atribuição na resposta. O texto pode registrar uma declaração sem confirmar independentemente sua veracidade."
       ],
       "worked": [
-        "Texto: «A biblioteca abre às oito e fecha às dezoito». Pergunta: horário de fechamento. Resposta: 18h, dado diretamente enunciado."
+        "Texto: «A biblioteca abre às oito e fecha às dezoito». Pergunta: horário de fechamento. Resposta: 18h, dado diretamente enunciado.",
+        "Leia o aviso fictício: 'A biblioteca receberá devoluções até sexta-feira. Os empréstimos estarão suspensos na quinta-feira devido à manutenção do sistema'. Pergunta: qual serviço estará suspenso na quinta? Resposta: os empréstimos, não todas as atividades. Até sexta-feira indica limite para devoluções, não fechamento da biblioteca. A alternativa 'A biblioteca ficará fechada na quinta' amplia indevidamente o alcance do aviso. Identifique as expressões que delimitam cada serviço e a respectiva condição temporal. Compare com uma pergunta sobre a causa da suspensão, cuja resposta explícita é a manutenção do sistema. Escreva uma paráfrase fiel que preserve as duas informações."
       ],
       "warnings": [
         "Não acrescente justificativas que o texto não fornece."
@@ -340,10 +342,12 @@ export const portugueseCompletionEditorial: Record<string, Record<string, DeepCh
     },
     "Inferência": {
       "theory": [
-        "Inferir é construir conclusão apoiada em pistas textuais, conhecimentos pertinentes e relações lógicas, sem introduzir suposições arbitrárias. Diferencie inferência necessária, provável e não sustentada."
+        "Inferir é construir conclusão apoiada em pistas textuais, conhecimentos pertinentes e relações lógicas, sem introduzir suposições arbitrárias. Diferencie inferência necessária, provável e não sustentada.",
+        "Inferências são conclusões construídas a partir de informações expressas e conhecimentos pertinentes. Algumas decorrem necessariamente do texto; outras são plausíveis, mas admitem explicações alternativas. O leitor deve verificar a relação entre pista, conclusão e grau de certeza. Conectivos, comportamentos de personagens e descrições podem sustentar inferências sem declarar todos os elementos. Entretanto, não se deve atribuir intenções, causas ou acontecimentos específicos quando faltam indícios. Em questões de prova, uma alternativa pode parecer compatível com o mundo real e ainda assim não ser sustentada pela passagem. A justificativa deve localizar as marcas textuais relevantes e indicar os limites da interpretação."
       ],
       "worked": [
-        "«Ao chegar, Luís fechou o guarda-chuva e deixou os sapatos molhados na entrada.» É plausível inferir que esteve exposto à chuva, mas não saber onde ocorreu."
+        "«Ao chegar, Luís fechou o guarda-chuva e deixou os sapatos molhados na entrada.» É plausível inferir que esteve exposto à chuva, mas não saber onde ocorreu.",
+        "Leia: 'Ao abrir o caderno, Nina encontrou a página em branco. Conferiu o relógio e começou a escrever depressa'. É possível inferir que havia preocupação com o tempo, apoiada na consulta ao relógio e na pressa. Não se pode concluir que Nina estava em uma prova ou que seria punida por atraso, pois essas circunstâncias não aparecem. Compare com 'Nina tinha cinco minutos para entregar a redação', que tornaria a urgência explícita. Classifique três conclusões: a página estava em branco, Nina provavelmente tinha pressa e Nina havia esquecido a tarefa. A primeira é explícita, a segunda sustentada por pistas e a terceira não demonstrada."
       ],
       "warnings": [
         "Uma inferência não precisa estar literalmente escrita, porém exige evidência."
@@ -354,10 +358,12 @@ export const portugueseCompletionEditorial: Record<string, Record<string, DeepCh
     },
     "Tema e ideia central": {
       "theory": [
-        "Tema é o assunto geral; ideia central expressa o que o texto afirma sobre esse assunto. Identifique recorrências, organização e posição discursiva, distinguindo detalhes exemplificadores."
+        "Tema é o assunto geral; ideia central expressa o que o texto afirma sobre esse assunto. Identifique recorrências, organização e posição discursiva, distinguindo detalhes exemplificadores.",
+        "O tema identifica o domínio geral de que trata o texto, enquanto a ideia central expressa a informação ou perspectiva predominante sobre esse domínio. Um texto sobre alimentação pode tratar especificamente de desperdício doméstico; outro, de segurança alimentar. A identificação exige observar título, recorrências, organização de parágrafos e conclusão. Exemplos e dados podem apoiar o desenvolvimento sem constituir a ideia principal. Em textos argumentativos, a ideia central frequentemente inclui uma tese, mas textos informativos podem organizar-se em torno de uma explicação sem defender medida controversa. A síntese deve ser suficientemente específica para representar a passagem, sem extrapolar sua abrangência."
       ],
       "worked": [
-        "Texto sobre bibliotecas que oferecem internet, oficinas e empréstimos: tema bibliotecas; ideia central possível: bibliotecas ampliam acesso a conhecimento por serviços diversos."
+        "Texto sobre bibliotecas que oferecem internet, oficinas e empréstimos: tema bibliotecas; ideia central possível: bibliotecas ampliam acesso a conhecimento por serviços diversos.",
+        "Leia: 'A biblioteca passou a oferecer empréstimos digitais e oficinas de leitura. As novas atividades atendem usuários que não conseguem visitar o espaço regularmente. O projeto pretende ampliar as oportunidades de acesso aos materiais'. Tema: biblioteca e acesso à leitura. Ideia central: a ampliação de serviços busca atender públicos com dificuldade de acesso presencial. Empréstimos digitais e oficinas são exemplos concretos da estratégia. A resposta 'A internet substituiu as bibliotecas' não é sustentada. Formule um título informativo compatível com o conteúdo e uma frase que sintetize a ideia central. Explique por que mencionar apenas as oficinas seria insuficiente."
       ],
       "warnings": [
         "Não confunda uma informação secundária com a tese global."
@@ -368,10 +374,12 @@ export const portugueseCompletionEditorial: Record<string, Record<string, DeepCh
     },
     "Fato e opinião": {
       "theory": [
-        "Enunciado factual apresenta afirmação verificável por evidências; opinião expressa avaliação, interpretação ou preferência. Uma afirmação factual pode ser falsa; sua verificabilidade não assegura veracidade."
+        "Enunciado factual apresenta afirmação verificável por evidências; opinião expressa avaliação, interpretação ou preferência. Uma afirmação factual pode ser falsa; sua verificabilidade não assegura veracidade.",
+        "A distinção entre fato e opinião envolve a natureza da afirmação e os critérios de verificação. Um enunciado factual apresenta informação que pode ser investigada por registros, observações ou outras evidências, ainda que possa estar incorreto. Uma avaliação expressa julgamento, preferência ou interpretação e pode ser fundamentada em critérios e dados. Textos frequentemente combinam os dois tipos, por exemplo, ao apresentar números e avaliá-los. É importante separar a existência de uma declaração do conteúdo declarado: dizer que uma pessoa considerou uma medida excelente é verificável como relato, mas excelente continua sendo avaliação atribuída. A análise deve identificar marcas linguísticas e evidências disponíveis."
       ],
       "worked": [
-        "«O evento recebeu 300 pessoas» é verificável; «foi o melhor evento do ano» expressa avaliação sem critério explicitado."
+        "«O evento recebeu 300 pessoas» é verificável; «foi o melhor evento do ano» expressa avaliação sem critério explicitado.",
+        "Considere uma notícia fictícia: 'O centro abriu três salas de estudo em agosto. Segundo a direção, a mudança foi um grande avanço para os estudantes'. A abertura e a quantidade são afirmações factuais que podem ser verificadas. Grande avanço expressa avaliação da direção, explicitamente atribuída. A passagem não comprova aumento de notas ou de frequência. Compare 'A sala recebeu 40 visitantes ontem' com 'A sala é a mais agradável da escola': a primeira possui critério observável; a segunda depende de julgamento. Reescreva a avaliação como afirmação atribuída, sem apresentá-la como consenso. Identifique quais dados poderiam fundamentar uma avaliação mais precisa."
       ],
       "warnings": [
         "Números não garantem que uma afirmação seja verdadeira; verifique fontes e metodologia."
@@ -382,10 +390,12 @@ export const portugueseCompletionEditorial: Record<string, Record<string, DeepCh
     },
     "Intenção comunicativa": {
       "theory": [
-        "A finalidade de um texto pode ser informar, persuadir, instruir, entreter, criticar ou combinar funções. Gênero, público, recursos linguísticos e contexto de circulação ajudam a identificar sua intenção."
+        "A finalidade de um texto pode ser informar, persuadir, instruir, entreter, criticar ou combinar funções. Gênero, público, recursos linguísticos e contexto de circulação ajudam a identificar sua intenção.",
+        "A finalidade comunicativa decorre da relação entre texto, gênero, interlocutores e contexto de circulação. Informar, orientar, persuadir, entreter e criticar podem coexistir em um mesmo documento, sendo necessário identificar a função predominante. Um anúncio pode oferecer informações corretas, mas organizá-las para promover adesão; uma notícia pode explicar acontecimentos sem solicitar ação. Verbos imperativos, escolhas avaliativas, estrutura de argumentos e formas de tratamento são pistas, não critérios absolutos. A intenção do texto não deve ser confundida com motivações psicológicas privadas do autor, que podem não estar acessíveis. A justificativa precisa apoiar-se em elementos observáveis da composição."
       ],
       "worked": [
-        "Um anúncio que apresenta benefícios de um serviço e encerra com convite à compra utiliza informação a serviço de persuasão."
+        "Um anúncio que apresenta benefícios de um serviço e encerra com convite à compra utiliza informação a serviço de persuasão.",
+        "Compare 'As inscrições começam amanhã e terminam na sexta-feira' com 'Inscreva-se amanhã e aproveite a oportunidade de participar'. A primeira passagem informa um período; a segunda utiliza a informação para incentivar ação. Em 'Confira os documentos necessários antes de se inscrever', predomina orientação. Uma postagem de divulgação científica pode informar e também incentivar interesse pela pesquisa. Identifique a finalidade predominante de cada exemplo e a marca que sustenta a classificação. Reescreva o aviso informativo como instrução, preservando as datas. Não atribua ao autor a intenção de enganar ou beneficiar-se pessoalmente sem evidência textual ou contextual."
       ],
       "warnings": [
         "Não atribua intenção psicológica não sustentada ao autor; analise marcas textuais."
@@ -396,10 +406,12 @@ export const portugueseCompletionEditorial: Record<string, Record<string, DeepCh
     },
     "Sentido no contexto": {
       "theory": [
-        "Palavras polissêmicas assumem sentidos conforme relações sintáticas, gênero e situação comunicativa. Substituição contextual e observação de pistas permitem selecionar a acepção adequada."
+        "Palavras polissêmicas assumem sentidos conforme relações sintáticas, gênero e situação comunicativa. Substituição contextual e observação de pistas permitem selecionar a acepção adequada.",
+        "A interpretação contextual seleciona acepções de palavras polissêmicas e reconhece associações figuradas. O significado depende de elementos como o núcleo modificado, complementos, campo temático e situação comunicativa. Uma substituição por sinônimo deve preservar a relação semântica e a estrutura, e não apenas oferecer palavra de significado próximo no dicionário. Certas expressões admitem mais de uma leitura quando o contexto é insuficiente. Em questões de vocabulário, observe se a alternativa corresponde ao uso específico do trecho, sem generalizar para todos os empregos da palavra. Também é necessário distinguir sentido lexical de avaliação ou inferência produzida pela passagem."
       ],
       "worked": [
-        "«A medida foi dura» pode indicar severidade; «a superfície é dura» remete a propriedade física. O adjetivo muda de sentido segundo o referente."
+        "«A medida foi dura» pode indicar severidade; «a superfície é dura» remete a propriedade física. O adjetivo muda de sentido segundo o referente.",
+        "Compare 'A raiz da árvore estava exposta', 'A raiz do problema era financeira' e 'A raiz quadrada de 25 é 5'. Raiz assume acepções relacionadas a botânica, origem de uma dificuldade e conceito matemático. Em 'A decisão foi pesada', pesada pode sugerir gravidade ou dificuldade, mas não massa física. Reescreva a frase conforme uma leitura sustentada pelo contexto, como 'A decisão foi difícil de tomar'. Em 'A decisão foi pesada' isoladamente, reconheça que outras nuances são possíveis. Localize as palavras que determinam a acepção em cada exemplo e explique por que uma definição descontextualizada pode levar à resposta errada."
       ],
       "warnings": [
         "Não escolha automaticamente a primeira definição do dicionário."
@@ -410,10 +422,12 @@ export const portugueseCompletionEditorial: Record<string, Record<string, DeepCh
     },
     "Localização de informações": {
       "theory": [
-        "Leitura seletiva permite localizar dados específicos por palavras-chave, equivalências semânticas, subtítulos e organização textual. Depois, leia o contexto para verificar condições e exceções."
+        "Leitura seletiva permite localizar dados específicos por palavras-chave, equivalências semânticas, subtítulos e organização textual. Depois, leia o contexto para verificar condições e exceções.",
+        "A leitura seletiva começa pela identificação do dado solicitado: pessoa, lugar, prazo, condição, motivo ou quantidade. Palavras-chave, títulos, tabelas e termos equivalentes ajudam a encontrar o trecho pertinente, mas a leitura do entorno é indispensável. Negativas, exceções e condicionantes podem alterar completamente o significado de um dado localizado. Em documentos com várias categorias, é preciso verificar a qual grupo pertence a informação. A estratégia difere de leitura integral para compreensão global, embora ambas sejam complementares. Ao responder, preserve unidades, datas e qualificações, evitando copiar valores que pertencem a situações diferentes ou completar lacunas com conhecimento externo."
       ],
       "worked": [
-        "Em regulamento que diz «Inscrições até 20 de maio, exceto renovação até 25», a data depende do tipo de inscrição perguntado."
+        "Em regulamento que diz «Inscrições até 20 de maio, exceto renovação até 25», a data depende do tipo de inscrição perguntado.",
+        "Leia o comunicado hipotético: 'A inscrição inicial termina em 15 de junho. A renovação pode ser realizada até 20 de junho. O atendimento presencial ocorre de segunda a sexta, exceto no feriado'. Se a pergunta tratar de renovação, a resposta é 20 de junho, não 15. Se perguntar sobre atendimento em feriado, a exceção precisa ser considerada. Sublinhe os termos inscrição inicial, renovação e exceto; associe cada dado à categoria correspondente. Compare com uma pergunta sobre o horário diário: o texto não informa horas de abertura. Escreva uma resposta que declare essa ausência, em vez de estimar o horário."
       ],
       "warnings": [
         "Não extraia um número ignorando sua unidade, referência ou condição."
@@ -424,10 +438,12 @@ export const portugueseCompletionEditorial: Record<string, Record<string, DeepCh
     },
     "Sequência de acontecimentos": {
       "theory": [
-        "A ordem narrativa pode ser cronológica ou reorganizada por antecipações e retrospectivas. Marcadores temporais, tempos verbais e relações causais auxiliam a reconstrução da sequência."
+        "A ordem narrativa pode ser cronológica ou reorganizada por antecipações e retrospectivas. Marcadores temporais, tempos verbais e relações causais auxiliam a reconstrução da sequência.",
+        "A ordem narrativa pode diferir da ordem cronológica dos fatos. Retrospectivas recuperam acontecimentos anteriores ao momento de referência; antecipações apresentam eventos futuros ou expectativas. Tempos verbais e marcadores como antes, depois, já e quando orientam a reconstrução. Uma ação lembrada posteriormente pode ter ocorrido primeiro. Relações causais também ajudam, mas não devem ser deduzidas apenas da posição das frases. Em narrativas com diferentes perspectivas, é importante distinguir o que aconteceu do que uma personagem recorda, imagina ou prevê. A interpretação precisa reconhecer lacunas e ordenar apenas os acontecimentos sustentados pela passagem."
       ],
       "worked": [
-        "«Quando chegou ao trabalho, lembrou que esquecera as chaves ao sair»: esquecer ocorreu antes de chegar, embora seja narrado depois."
+        "«Quando chegou ao trabalho, lembrou que esquecera as chaves ao sair»: esquecer ocorreu antes de chegar, embora seja narrado depois.",
+        "Leia: 'Ao chegar à escola, Clara percebeu que havia deixado o trabalho em casa. Telefonou para a irmã, que prometeu procurá-lo. Mais tarde, recebeu uma mensagem informando que o material fora encontrado'. Ordem cronológica sustentada: Clara deixou o trabalho, chegou à escola, percebeu a ausência, telefonou e recebeu a mensagem. A promessa de procurar não comprova quem encontrou o material. O mais-que-perfeito em havia deixado indica anterioridade à chegada. Identifique a diferença entre a ordem de exposição e a dos eventos. Reescreva o trecho em sequência cronológica e preserve a distinção entre promessa, descoberta relatada e ação confirmada."
       ],
       "warnings": [
         "Ordem de apresentação não equivale necessariamente à ordem dos eventos."
@@ -438,10 +454,12 @@ export const portugueseCompletionEditorial: Record<string, Record<string, DeepCh
     },
     "Causa e consequência": {
       "theory": [
-        "Causa é o fator apresentado como motivador de um efeito; consequência é o resultado. Conectivos e relações semânticas ajudam a identificar a direção do vínculo."
+        "Causa é o fator apresentado como motivador de um efeito; consequência é o resultado. Conectivos e relações semânticas ajudam a identificar a direção do vínculo.",
+        "Uma relação causal apresenta um fator como responsável ou contribuinte para determinado efeito. Conectivos como porque, por isso e em consequência podem tornar o vínculo explícito, mas a direção precisa ser reconhecida. A sequência temporal não equivale automaticamente à causalidade, e uma explicação apresentada pelo narrador pode não estar independentemente comprovada. Em textos argumentativos, verifique se a premissa sustenta o resultado indicado. Em textos narrativos, identifique o motivo atribuído ao comportamento e diferencie intenção de consequência. A pergunta pode pedir a causa declarada no texto, mesmo quando outros fatores seriam possíveis no mundo real."
       ],
       "worked": [
-        "«A pista estava molhada, por isso a corrida foi interrompida»: pista molhada é causa apresentada, interrupção é consequência."
+        "«A pista estava molhada, por isso a corrida foi interrompida»: pista molhada é causa apresentada, interrupção é consequência.",
+        "Leia 'O atendimento foi interrompido porque o sistema ficou indisponível. Por isso, os usuários foram orientados a retornar depois'. A indisponibilidade é a causa apresentada da interrupção; a interrupção motiva a orientação posterior. Compare 'O sistema foi atualizado ontem e ficou indisponível hoje': há sequência temporal, mas não necessariamente causalidade comprovada. Reescreva a primeira oração invertendo a ordem: 'O sistema ficou indisponível; por isso, o atendimento foi interrompido'. Identifique as setas de causa e efeito em cada versão. Explique por que a pergunta sobre a origem da indisponibilidade não pode ser respondida sem informação adicional."
       ],
       "warnings": [
         "Sequência temporal ou correlação não demonstra causalidade por si só."
@@ -452,10 +470,12 @@ export const portugueseCompletionEditorial: Record<string, Record<string, DeepCh
     },
     "Comparação textual": {
       "theory": [
-        "Comparar textos exige critérios comuns: tema, tese, gênero, público, evidências e recursos expressivos. Dois textos podem tratar do mesmo assunto sob perspectivas distintas sem contradição direta."
+        "Comparar textos exige critérios comuns: tema, tese, gênero, público, evidências e recursos expressivos. Dois textos podem tratar do mesmo assunto sob perspectivas distintas sem contradição direta.",
+        "Comparar textos significa estabelecer critérios equivalentes para observar aproximações e diferenças. Tema, finalidade, tese, público, gênero, evidências, período e perspectiva são dimensões úteis. Dois textos sobre um mesmo assunto podem selecionar aspectos diferentes sem contradizer um ao outro. Uma contradição exige afirmações incompatíveis sob condições comparáveis. Em questões intertextuais, identifique o ponto comum e a diferença solicitada, evitando resumir cada texto sem estabelecer vínculo. A linguagem de um texto pode ser mais avaliativa ou mais informativa, mas a classificação deve apoiar-se na composição efetiva. Dados de períodos ou populações distintas não podem ser comparados sem ressalva."
       ],
       "worked": [
-        "Uma notícia sobre reciclagem relata dados de coleta; um artigo defende políticas de reciclagem. Tema comum, finalidades e procedimentos argumentativos diferentes."
+        "Uma notícia sobre reciclagem relata dados de coleta; um artigo defende políticas de reciclagem. Tema comum, finalidades e procedimentos argumentativos diferentes.",
+        "Texto A fictício informa que uma escola abriu uma sala de leitura. Texto B defende que escolas devem ampliar o acesso a livros por empréstimos e horários flexíveis. Ambos tratam de acesso à leitura; A relata acontecimento específico e B sustenta proposta. Não há contradição porque B não nega a abertura mencionada. Compare os possíveis títulos, verbos e marcas de avaliação. Se A apresentasse um dado de frequência e B um dado de empréstimos, seria necessário distinguir as medidas. Formule uma resposta comparativa que mencione simultaneamente a convergência temática e a diferença de finalidade, apoiando-se em informações de ambos."
       ],
       "warnings": [
         "Não atribua a um texto a tese formulada apenas no outro."
@@ -466,10 +486,12 @@ export const portugueseCompletionEditorial: Record<string, Record<string, DeepCh
     },
     "Argumento e evidência": {
       "theory": [
-        "Argumento é a razão apresentada para sustentar conclusão ou tese; evidência fornece base observável ou documental. Avalie pertinência, suficiência e confiabilidade dos dados."
+        "Argumento é a razão apresentada para sustentar conclusão ou tese; evidência fornece base observável ou documental. Avalie pertinência, suficiência e confiabilidade dos dados.",
+        "Argumentos apresentam razões para aceitar determinada conclusão, enquanto evidências oferecem sustentação observável ou documental para essas razões. A justificativa explicita como a evidência se relaciona à tese. Uma estatística sem contexto, exemplo isolado ou afirmação de autoridade não demonstra automaticamente a conclusão defendida. Avalie origem, população, período, relevância e suficiência dos dados, além de possíveis explicações alternativas. Um texto pode apresentar argumento plausível sem evidência conclusiva, e essa diferença precisa ser reconhecida. A leitura crítica não exige rejeitar toda opinião, mas distinguir o posicionamento, suas bases e o grau de sustentação efetivamente oferecido."
       ],
       "worked": [
-        "Tese: ampliar horário de biblioteca. Argumento: trabalhadores precisam de acesso noturno. Evidência pertinente: pesquisa documentada sobre demanda de usuários."
+        "Tese: ampliar horário de biblioteca. Argumento: trabalhadores precisam de acesso noturno. Evidência pertinente: pesquisa documentada sobre demanda de usuários.",
+        "Leia: 'A biblioteca deveria ampliar seu horário, pois alguns estudantes trabalham durante o dia'. A tese defende ampliação; a razão aponta incompatibilidade potencial entre jornada e atendimento. Para sustentar a medida, seria pertinente investigar demanda, horário atual e recursos disponíveis. O trecho não apresenta números nem demonstra que todos os trabalhadores utilizarão o serviço. Compare com 'A medida é ótima porque é excelente', raciocínio circular que não acrescenta razão. Identifique tese, premissa e evidência necessária. Reescreva o argumento com conclusão proporcional: ampliar o horário pode favorecer determinado grupo, desde que a demanda e as condições sejam avaliadas."
       ],
       "warnings": [
         "Uma estatística sem fonte ou sem relação com a tese não constitui sustentação robusta."
@@ -480,10 +502,12 @@ export const portugueseCompletionEditorial: Record<string, Record<string, DeepCh
     },
     "Pressupostos": {
       "theory": [
-        "Pressupostos são informações tomadas como dadas por determinadas construções linguísticas. Verbos de mudança de estado e certos advérbios podem introduzi-los; a informação permanece frequentemente sob negação."
+        "Pressupostos são informações tomadas como dadas por determinadas construções linguísticas. Verbos de mudança de estado e certos advérbios podem introduzi-los; a informação permanece frequentemente sob negação.",
+        "Pressupostos são conteúdos apresentados como informação de fundo por certas construções, especialmente verbos de mudança de estado, expressões iterativas e alguns determinantes. A negação da afirmação principal frequentemente preserva esse conteúdo, o que funciona como teste auxiliar. Entretanto, o contexto pode modificar a interpretação, e a distinção entre pressuposição, inferência e conteúdo explícito exige cuidado. Uma implicatura pode decorrer de expectativas comunicativas e ser cancelável, enquanto um pressuposto está mais diretamente associado à construção empregada. A leitura deve identificar a expressão desencadeadora e evitar tratar toda hipótese plausível como informação pressuposta. Pressupostos também podem revelar como um texto enquadra determinado assunto."
       ],
       "worked": [
-        "«Marta voltou a estudar» pressupõe que Marta estudava antes e havia interrompido. «Marta não voltou a estudar» pode conservar esse pressuposto."
+        "«Marta voltou a estudar» pressupõe que Marta estudava antes e havia interrompido. «Marta não voltou a estudar» pode conservar esse pressuposto.",
+        "Compare 'Rui deixou de trabalhar à noite' e 'Rui não deixou de trabalhar à noite'. Ambas normalmente pressupõem que Rui trabalhava à noite antes; diferem quanto à interrupção. Em 'Rui voltou a trabalhar à noite', voltou indica retomada de prática anterior. Já 'Alguns colegas chegaram cedo' pode sugerir que outros não chegaram cedo, mas a continuação 'na verdade, todos chegaram' cancela essa inferência. Identifique a palavra ou construção que sustenta cada leitura. Escreva uma pergunta que contenha pressuposto, como 'Quando você retomou os estudos?', e explique por que ela pode exigir esclarecimento caso a retomada não tenha ocorrido."
       ],
       "warnings": [
         "Distinga pressuposição linguística de inferências contextuais mais frágeis."
@@ -494,10 +518,12 @@ export const portugueseCompletionEditorial: Record<string, Record<string, DeepCh
     },
     "Ironia": {
       "theory": [
-        "Ironia produz efeito pela tensão entre o que é dito e uma avaliação ou sentido sugerido pelo contexto. Contraste situacional, exagero e incompatibilidade com fatos narrados podem sinalizá-la."
+        "Ironia produz efeito pela tensão entre o que é dito e uma avaliação ou sentido sugerido pelo contexto. Contraste situacional, exagero e incompatibilidade com fatos narrados podem sinalizá-la.",
+        "A interpretação da ironia depende da relação entre expressão literal e contexto. Uma avaliação aparentemente positiva pode transmitir crítica quando contrasta com acontecimentos descritos, expectativas ou outra voz do texto. Nem toda ironia consiste em afirmar exatamente o contrário do sentido pretendido; pode envolver distanciamento e exposição de contradições. Em narrativa, a discrepância entre o julgamento do narrador e as ações representadas pode orientar leitura irônica. A identificação não deve depender apenas de exclamações, exageros ou aspas. É necessário localizar evidências contextuais e reconhecer casos em que a leitura literal permanece possível. A resposta deve explicar o efeito produzido, além de nomear a figura."
       ],
       "worked": [
-        "Ao ver uma sala totalmente desorganizada, alguém diz «Que organização exemplar!». O elogio literal contrasta com a situação e comunica crítica."
+        "Ao ver uma sala totalmente desorganizada, alguém diz «Que organização exemplar!». O elogio literal contrasta com a situação e comunica crítica.",
+        "Leia o diálogo fictício: 'Os materiais desapareceram, e ninguém sabia onde estavam. A coordenadora comentou: “Que organização impecável!”'. O contexto contrasta com o elogio e sustenta interpretação crítica. Se a mesma frase fosse dita após a organização eficiente dos materiais, poderia ser elogio literal. Compare 'Que ótimo!' em uma mensagem sem contexto: não há evidência suficiente para decidir. Identifique a discrepância entre situação e avaliação e reescreva a intenção sugerida em linguagem direta: a organização foi insuficiente. Explique como o recurso intensifica a crítica e por que não se deve atribuir sarcasmo a qualquer comentário positivo isolado."
       ],
       "warnings": [
         "Nem todo enunciado humorístico ou exagerado é irônico."
@@ -508,10 +534,12 @@ export const portugueseCompletionEditorial: Record<string, Record<string, DeepCh
     },
     "Metáforas no texto": {
       "theory": [
-        "Metáfora constrói sentido por aproximação entre domínios, sem estabelecer necessariamente uma comparação explícita. Sua interpretação depende das características transferidas e do contexto."
+        "Metáfora constrói sentido por aproximação entre domínios, sem estabelecer necessariamente uma comparação explícita. Sua interpretação depende das características transferidas e do contexto.",
+        "A metáfora aproxima domínios de experiência e permite representar um conceito por propriedades associadas a outro. A interpretação identifica o referente, a imagem mobilizada e o traço relevante para o contexto. Não se transfere automaticamente toda característica do domínio de origem. Em um texto argumentativo, a metáfora pode orientar avaliações e enquadrar um problema; em uma narrativa, pode construir atmosfera ou expressar perspectiva. Metáforas convencionais podem passar despercebidas, enquanto imagens inovadoras exigem análise mais cuidadosa. A compreensão deve apoiar-se nas relações estabelecidas pela passagem e evitar explicações simbólicas arbitrárias que não encontram apoio textual."
       ],
       "worked": [
-        "«A esperança é uma ponte» aproxima esperança e ponte para sugerir conexão ou possibilidade de atravessar dificuldades, conforme o texto."
+        "«A esperança é uma ponte» aproxima esperança e ponte para sugerir conexão ou possibilidade de atravessar dificuldades, conforme o texto.",
+        "Leia 'O diálogo abriu uma porta para a solução do conflito'. Porta representa figuradamente possibilidade de acesso ou mudança, e não objeto físico. Uma paráfrase possível é 'O diálogo criou uma oportunidade de resolver o conflito', sem afirmar que a solução já ocorreu. Compare 'O diálogo resolveu o conflito': a segunda versão afirma resultado mais forte do que a metáfora necessariamente indica. Em 'A escola é uma ponte entre diferentes experiências', investigue a ideia de conexão. Identifique os dois domínios e a propriedade transferida. Explique como a metáfora torna a ideia mais expressiva e quais conclusões não são autorizadas pelo contexto."
       ],
       "warnings": [
         "Não interprete literalmente toda imagem metafórica nem escolha associação sem evidência contextual."
@@ -522,10 +550,12 @@ export const portugueseCompletionEditorial: Record<string, Record<string, DeepCh
     },
     "Coesão referencial": {
       "theory": [
-        "Coesão referencial liga expressões que remetem a entidades ou informações do texto, por pronomes, sinônimos, descrições, elipses e outros recursos. Identificar cadeias referenciais favorece compreensão."
+        "Coesão referencial liga expressões que remetem a entidades ou informações do texto, por pronomes, sinônimos, descrições, elipses e outros recursos. Identificar cadeias referenciais favorece compreensão.",
+        "Cadeias referenciais ligam diferentes expressões ao mesmo referente ou a informações relacionadas. Podem envolver pronomes, nomes repetidos, descrições, hiperônimos, demonstrativos e elipses. A retomada pode recuperar uma proposição inteira, não apenas uma palavra anterior. Para identificá-la, examine concordância, compatibilidade semântica, continuidade temática e posição dos constituintes. A expressão mais próxima nem sempre é o antecedente. Uma substituição lexical pode acrescentar caracterização que precisa ser sustentada pelo contexto. Em casos de ambiguidade, a interpretação deve apresentar leituras possíveis em vez de escolher arbitrariamente. A revisão pode explicitar nomes para tornar o texto mais legível."
       ],
       "worked": [
-        "«A pesquisadora apresentou o estudo. A especialista explicou os resultados»: a especialista pode retomar a pesquisadora, se o contexto confirmar identidade."
+        "«A pesquisadora apresentou o estudo. A especialista explicou os resultados»: a especialista pode retomar a pesquisadora, se o contexto confirmar identidade.",
+        "Leia 'Uma técnica apresentou a planilha à supervisora. Ela explicou os números e a arquivou'. A retoma planilha, mas ela pode designar técnica ou supervisora, dependendo do contexto. Se a técnica realizou as duas ações, escreva 'A técnica explicou os números e arquivou a planilha'. Em 'O relatório revelou uma falha. Isso motivou nova análise', isso recupera o conteúdo da primeira oração. Compare 'O relatório revelou uma falha. O documento foi revisado', em que documento retoma relatório. Mapeie as cadeias referenciais e diferencie referência a entidade de referência a proposição. Explique quando repetir um termo favorece precisão."
       ],
       "warnings": [
         "Palavras próximas não são necessariamente correferentes."
@@ -536,10 +566,12 @@ export const portugueseCompletionEditorial: Record<string, Record<string, DeepCh
     },
     "Conectivos argumentativos": {
       "theory": [
-        "Conectivos orientam relações de adição, contraste, concessão, causa, conclusão e exemplificação. Sua substituição pode preservar ou modificar a direção argumentativa."
+        "Conectivos orientam relações de adição, contraste, concessão, causa, conclusão e exemplificação. Sua substituição pode preservar ou modificar a direção argumentativa.",
+        "Conectivos sinalizam relações entre proposições e contribuem para orientar a leitura de um argumento. Adição acrescenta razões; contraste contrapõe informações; concessão reconhece circunstância contrária sem impedir a conclusão; causa apresenta motivo; conclusão introduz inferência; exemplificação concretiza uma ideia. A substituição de um conectivo pode exigir mudança de estrutura ou modificar o sentido. Uma conclusão marcada por portanto não é necessariamente válida, pois depende da sustentação das premissas. Em questões interpretativas, identifique os segmentos ligados e explique a relação, sem confiar apenas em listas decoradas. A mesma forma pode apresentar valores diferentes conforme o contexto."
       ],
       "worked": [
-        "«O custo aumentou, contudo a qualidade melhorou»: contudo contrapõe fatos. «O custo aumentou, portanto devemos revisar o orçamento»: portanto marca conclusão."
+        "«O custo aumentou, contudo a qualidade melhorou»: contudo contrapõe fatos. «O custo aumentou, portanto devemos revisar o orçamento»: portanto marca conclusão.",
+        "Compare 'O sistema foi atualizado, mas ainda apresenta falhas' e 'Embora o sistema tenha sido atualizado, ainda apresenta falhas'. Ambas contrapõem expectativa de melhora e falhas persistentes, porém organizam coordenação e subordinação. Em 'O sistema apresenta falhas; portanto, será necessário investigá-las', o conectivo introduz encaminhamento inferido. Trocar portanto por porque alteraria a direção do vínculo e exigiria reorganização. Acrescente um exemplo com por exemplo para esclarecer uma dificuldade específica, sem apresentá-la como causa universal. Identifique premissas, conclusão e relação semântica de cada construção. Explique por que conectivos não compensam informações incompatíveis ou raciocínio insuficiente."
       ],
       "warnings": [
         "Não trate conectivos como enfeites intercambiáveis."
@@ -550,10 +582,12 @@ export const portugueseCompletionEditorial: Record<string, Record<string, DeepCh
     },
     "Tese do autor": {
       "theory": [
-        "Tese é a proposição central defendida em um texto argumentativo. Pode aparecer explicitamente ou ser reconstruída pela articulação de argumentos e conclusão; nem todo gênero apresenta tese defendida."
+        "Tese é a proposição central defendida em um texto argumentativo. Pode aparecer explicitamente ou ser reconstruída pela articulação de argumentos e conclusão; nem todo gênero apresenta tese defendida.",
+        "A tese corresponde à posição central sustentada pelo texto argumentativo. Pode ser formulada explicitamente na introdução ou conclusão, ou reconstruída pela convergência de argumentos. O tema informa sobre o que se discute; a tese indica o que se defende. Argumentos locais, exemplos e dados não devem ser confundidos com a proposição abrangente. Em textos que apresentam posições alheias, diferencie a voz do autor das ideias citadas ou refutadas. Nem todo texto possui tese argumentativa, especialmente quando predomina relato ou instrução. A identificação deve considerar a estrutura global e as marcas avaliativas, evitando atribuir uma posição mais extrema que a efetivamente sustentada."
       ],
       "worked": [
-        "Em artigo que sustenta ampliação de bibliotecas públicas com argumentos de acesso e inclusão, a tese é a necessidade dessa ampliação, não cada benefício isolado."
+        "Em artigo que sustenta ampliação de bibliotecas públicas com argumentos de acesso e inclusão, a tese é a necessidade dessa ampliação, não cada benefício isolado.",
+        "Leia 'Materiais digitais oferecem possibilidades de estudo, mas nem todos os alunos possuem conexão adequada. Por isso, a escola deve combinar recursos digitais com alternativas acessíveis sem internet'. Tema: acesso a materiais de estudo. Tese: combinar estratégias para atender condições distintas. A falta de conexão constitui razão, e não tese isolada. A passagem não defende abandono da tecnologia. Compare uma alternativa que afirma 'A escola deve substituir livros por aplicativos', incompatível com a conclusão apresentada. Reescreva a tese em uma frase equivalente, preservando a combinação de recursos. Identifique as informações que a sustentam e explique por que resumir apenas a crítica à conectividade seria insuficiente."
       ],
       "warnings": [
         "Não confunda tema, tese e evidência; nem atribua ao autor fala de personagem ou posição citada como contraponto."
@@ -564,10 +598,12 @@ export const portugueseCompletionEditorial: Record<string, Record<string, DeepCh
     },
     "Público-alvo": {
       "theory": [
-        "Público-alvo é o grupo de destinatários presumidos pelo texto. Vocabulário, explicações, exemplos, suporte e grau de formalidade fornecem pistas sobre conhecimento e interesses esperados."
+        "Público-alvo é o grupo de destinatários presumidos pelo texto. Vocabulário, explicações, exemplos, suporte e grau de formalidade fornecem pistas sobre conhecimento e interesses esperados.",
+        "O público-alvo corresponde aos destinatários presumidos de uma comunicação. Vocabulário, grau de explicitação, formato, canal, exemplos e formas de tratamento oferecem pistas sobre conhecimentos e necessidades considerados na composição. Um texto especializado pode pressupor familiaridade com conceitos, enquanto uma cartilha introdutória tende a explicar termos e procedimentos. A análise não permite deduzir características individuais de todos os leitores reais, pois um texto pode alcançar públicos não previstos. Também não se deve inferir idade ou escolaridade exclusivamente de uma palavra. O foco é identificar a estratégia comunicativa e justificar como os recursos escolhidos se relacionam com o destinatário presumido."
       ],
       "worked": [
-        "Uma cartilha que explica termos técnicos com desenhos e instruções simples pode visar leitores não especializados; um artigo acadêmico pressupõe repertório disciplinar maior."
+        "Uma cartilha que explica termos técnicos com desenhos e instruções simples pode visar leitores não especializados; um artigo acadêmico pressupõe repertório disciplinar maior.",
+        "Compare 'O sistema realiza autenticação multifatorial' com 'Para proteger sua conta, confirme sua identidade de duas maneiras, por exemplo, com senha e código'. A primeira versão utiliza terminologia especializada; a segunda explica o conceito e pode atender leitores iniciantes. O assunto permanece semelhante, mas a abordagem difere. Em um comunicado dirigido a estudantes, exemplos ligados a tarefas escolares podem facilitar a identificação do público. Reescreva uma orientação técnica para alguém que não conhece o termo central, sem retirar condições importantes. Indique quais escolhas permitem inferir o destinatário presumido e quais informações sobre leitores não podem ser determinadas apenas pelo trecho."
       ],
       "warnings": [
         "Não determine público apenas pela idade presumida ou pela plataforma de publicação."
@@ -578,10 +614,12 @@ export const portugueseCompletionEditorial: Record<string, Record<string, DeepCh
     },
     "Gêneros textuais": {
       "theory": [
-        "Gêneros são formas de comunicação socialmente reconhecidas, organizadas segundo finalidade, contexto, composição e estilo. Uma mesma tipologia pode ocorrer em gêneros diferentes."
+        "Gêneros são formas de comunicação socialmente reconhecidas, organizadas segundo finalidade, contexto, composição e estilo. Uma mesma tipologia pode ocorrer em gêneros diferentes.",
+        "Gêneros textuais correspondem a formas recorrentes de interação social, associadas a propósitos, composição, suporte e expectativas de interlocução. Notícia, editorial, entrevista, receita e crônica podem mobilizar sequências narrativas, expositivas, argumentativas ou injuntivas. O gênero não se identifica exclusivamente pelo tema ou pelo tipo predominante. Um texto sobre saúde pode informar acontecimento, orientar procedimento ou defender uma política. As convenções são relativamente estáveis, mas admitem variações conforme veículo e situação. Para interpretar, examine quem comunica, a quem, com qual finalidade e por quais recursos. A resposta deve apoiar-se em marcas concretas, evitando classificações baseadas apenas na aparência gráfica."
       ],
       "worked": [
-        "Notícia relata acontecimentos de interesse público; editorial defende posição institucional; receita instrui um procedimento. Cada gênero pode combinar diferentes sequências textuais."
+        "Notícia relata acontecimentos de interesse público; editorial defende posição institucional; receita instrui um procedimento. Cada gênero pode combinar diferentes sequências textuais.",
+        "Compare três textos fictícios sobre uma biblioteca: uma notícia informa sua inauguração; um editorial defende ampliação do horário; um tutorial explica como solicitar empréstimo. O tema é comum, mas as finalidades e organizações são distintas. A notícia tende a apresentar informações situadas; o editorial organiza tese e razões; o tutorial orienta ações em sequência. Em uma entrevista sobre o mesmo espaço, perguntas e respostas podem articular informações e opiniões atribuídas. Identifique gênero e tipo predominante de cada trecho. Explique por que uma postagem digital pode pertencer a qualquer desses gêneros, dependendo do modo como funciona e circula."
       ],
       "warnings": [
         "Gênero textual não equivale a tipo textual: artigo pode combinar exposição e argumentação."
@@ -592,10 +630,12 @@ export const portugueseCompletionEditorial: Record<string, Record<string, DeepCh
     },
     "Síntese e resumo": {
       "theory": [
-        "Resumir consiste em selecionar informações essenciais e rearticulá-las com fidelidade e concisão. Síntese pode integrar pontos de uma ou mais fontes, preservando relações relevantes e distinguindo posições."
+        "Resumir consiste em selecionar informações essenciais e rearticulá-las com fidelidade e concisão. Síntese pode integrar pontos de uma ou mais fontes, preservando relações relevantes e distinguindo posições.",
+        "O resumo seleciona informações essenciais de uma fonte e as reorganiza de forma concisa, preservando significado, relações e grau de certeza. A síntese pode integrar conteúdos de diferentes fontes, identificando aproximações, diferenças e autoria quando pertinente. Não se deve introduzir opiniões próprias como se pertencessem ao original, nem eliminar condições que alteram o sentido. Exemplos e detalhes podem ser omitidos quando não são centrais, mas dados decisivos precisam permanecer. Antes de escrever, identifique tema, ideia principal e encadeamento lógico. Depois compare a versão reduzida com o texto original para verificar fidelidade e evitar generalizações indevidas."
       ],
       "worked": [
-        "Se um texto afirma que uma biblioteca ampliou horários para atender trabalhadores e estudantes, um resumo preserva medida e finalidade, omitindo detalhes acessórios."
+        "Se um texto afirma que uma biblioteca ampliou horários para atender trabalhadores e estudantes, um resumo preserva medida e finalidade, omitindo detalhes acessórios.",
+        "Texto hipotético: 'A biblioteca estendeu o atendimento em dois dias da semana para alcançar usuários que trabalham durante o dia. A medida será avaliada após três meses, e a direção ainda não informou se será permanente'. Resumo: 'A biblioteca ampliou parcialmente o horário para atender trabalhadores e avaliará a medida após três meses'. A versão 'A biblioteca adotou definitivamente horário ampliado' altera a informação, pois a permanência não foi estabelecida. Identifique medida, finalidade e condição futura. Se outra fonte apresentar opinião contrária, uma síntese deverá distinguir relato factual e posicionamento. Explique o que pode ser omitido e o que precisa ser mantido."
       ],
       "warnings": [
         "Não insira opinião própria ou conclusões ausentes quando o objetivo é resumo fiel."
