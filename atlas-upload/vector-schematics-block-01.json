@@ -1,0 +1,96 @@
+{
+  "scope": "Pranchas vetoriais originais sem chamadas de geração",
+  "status": "esquemas didáticos provisórios, revisão especializada pendente",
+  "items": [
+    {
+      "id": 7,
+      "system": "cardiovascular",
+      "original": "public/atlas-premium/cardiovascular/05-veias-03.webp",
+      "schematic": "public/atlas-premium/cardiovascular/05-veias-03-schematic.svg",
+      "previous_status": "missing",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-1-structure-and-function-of-blood-vessels",
+      "markers": 3
+    },
+    {
+      "id": 10,
+      "system": "cardiovascular",
+      "original": "public/atlas-premium/cardiovascular/06-circulacao-pulmonar-02.webp",
+      "schematic": "public/atlas-premium/cardiovascular/06-circulacao-pulmonar-02-schematic.svg",
+      "previous_status": "missing",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways",
+      "markers": 3
+    },
+    {
+      "id": 89,
+      "system": "urinario",
+      "original": "public/atlas-premium/urinario/02-nefrons-01.webp",
+      "schematic": "public/atlas-premium/urinario/02-nefrons-01-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-4-microscopic-anatomy-of-the-kidney",
+      "markers": 4
+    },
+    {
+      "id": 90,
+      "system": "urinario",
+      "original": "public/atlas-premium/urinario/02-nefrons-02.webp",
+      "schematic": "public/atlas-premium/urinario/02-nefrons-02-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-4-microscopic-anatomy-of-the-kidney",
+      "markers": 3
+    },
+    {
+      "id": 91,
+      "system": "urinario",
+      "original": "public/atlas-premium/urinario/02-nefrons-03.webp",
+      "schematic": "public/atlas-premium/urinario/02-nefrons-03-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-4-microscopic-anatomy-of-the-kidney",
+      "markers": 3
+    },
+    {
+      "id": 92,
+      "system": "urinario",
+      "original": "public/atlas-premium/urinario/02-nefrons-04.webp",
+      "schematic": "public/atlas-premium/urinario/02-nefrons-04-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-4-microscopic-anatomy-of-the-kidney",
+      "markers": 3
+    },
+    {
+      "id": 184,
+      "system": "reprodutor",
+      "original": "public/atlas-premium/reprodutor/01-anatomia-feminina-04.webp",
+      "schematic": "public/atlas-premium/reprodutor/01-anatomia-feminina-04-schematic.svg",
+      "previous_status": "missing",
+      "source": "https://openstax.org/books/anatomy-and-physiology/pages/27-2-anatomy-and-physiology-of-the-female-reproductive-system",
+      "markers": 4
+    },
+    {
+      "id": 198,
+      "system": "reprodutor",
+      "original": "public/atlas-premium/reprodutor/05-anatomia-masculina-02.webp",
+      "schematic": "public/atlas-premium/reprodutor/05-anatomia-masculina-02-schematic.svg",
+      "previous_status": "missing",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-1-anatomy-and-physiology-of-the-testicular-reproductive-system",
+      "markers": 3
+    },
+    {
+      "id": 200,
+      "system": "reprodutor",
+      "original": "public/atlas-premium/reprodutor/05-anatomia-masculina-04.webp",
+      "schematic": "public/atlas-premium/reprodutor/05-anatomia-masculina-04-schematic.svg",
+      "previous_status": "missing",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-1-anatomy-and-physiology-of-the-testicular-reproductive-system",
+      "markers": 3
+    },
+    {
+      "id": 259,
+      "system": "sentidos",
+      "original": "public/atlas-premium/sentidos/04-visao-03.webp",
+      "schematic": "public/atlas-premium/sentidos/04-visao-03-schematic.svg",
+      "previous_status": "missing",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-2-central-processing",
+      "markers": 3
+    }
+  ]
+}

@@ -9,20 +9,20 @@
   "instructions": "Enviar uma versão por ID no diretório de entrada. Não sobrescrever imagens publicadas nem desbloquear cenas retidas antes de revisão. O arquivo é uma fila de produção, não aprovação anatômica.",
   "summary": {
     "total": 276,
-    "mapped": 192,
-    "blocked": 78,
-    "missing": 6,
+    "mapped": 202,
+    "blocked": 74,
+    "missing": 0,
     "pending": 0,
-    "markers": 576
+    "markers": 608
   },
   "by_system": {
     "cardiovascular": {
       "total": 20,
-      "mapped": 18,
+      "mapped": 20,
       "blocked": 0,
-      "missing": 2,
+      "missing": 0,
       "pending": 0,
-      "markers": 54
+      "markers": 60
     },
     "respiratorio": {
       "total": 32,
@@ -42,11 +42,11 @@
     },
     "urinario": {
       "total": 32,
-      "mapped": 12,
-      "blocked": 20,
+      "mapped": 16,
+      "blocked": 16,
       "missing": 0,
       "pending": 0,
-      "markers": 36
+      "markers": 49
     },
     "endocrino": {
       "total": 32,
@@ -66,11 +66,11 @@
     },
     "reprodutor": {
       "total": 32,
-      "mapped": 20,
+      "mapped": 23,
       "blocked": 9,
-      "missing": 3,
+      "missing": 0,
       "pending": 0,
-      "markers": 60
+      "markers": 70
     },
     "tegumentar": {
       "total": 32,
@@ -82,38 +82,14 @@
     },
     "sentidos": {
       "total": 32,
-      "mapped": 18,
+      "mapped": 19,
       "blocked": 13,
-      "missing": 1,
+      "missing": 0,
       "pending": 0,
-      "markers": 54
+      "markers": 57
     }
   },
   "items": [
-    {
-      "id": 7,
-      "system": "cardiovascular",
-      "topic": "Veias",
-      "slug": "veias",
-      "status": "missing",
-      "upload_name": "007.webp",
-      "destination": "public/atlas-premium/cardiovascular/05-veias-03.webp",
-      "scene": "Corte longitudinal de veia com válvula bicúspide e lúmen",
-      "reason": "Arquivo original não recebido.",
-      "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
-    },
-    {
-      "id": 10,
-      "system": "cardiovascular",
-      "topic": "Circulação pulmonar",
-      "slug": "circulacao-pulmonar",
-      "status": "missing",
-      "upload_name": "010.webp",
-      "destination": "public/atlas-premium/cardiovascular/06-circulacao-pulmonar-02.webp",
-      "scene": "Tronco pulmonar e bifurcação para os pulmões",
-      "reason": "Arquivo original não recebido.",
-      "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
-    },
     {
       "id": 51,
       "system": "respiratorio",
@@ -160,54 +136,6 @@
       "destination": "public/atlas-premium/digestorio/07-intestino-delgado-04.webp",
       "scene": "Vilosidades e criptas intestinais em detalhe",
       "reason": "Imagem retida: projeções aparentam cavidades internas abertas; não distingue vilosidades e criptas histológicas corretamente.",
-      "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
-    },
-    {
-      "id": 89,
-      "system": "urinario",
-      "topic": "Néfrons",
-      "slug": "nefrons",
-      "status": "replacement_required",
-      "upload_name": "089.webp",
-      "destination": "public/atlas-premium/urinario/02-nefrons-01.webp",
-      "scene": "Néfron completo com corpúsculo, túbulos e alça",
-      "reason": "Imagem retida: O desenho mistura o rim inteiro com estruturas tubulares sem corpúsculo renal identificável e sem continuidade confiável.",
-      "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
-    },
-    {
-      "id": 90,
-      "system": "urinario",
-      "topic": "Néfrons",
-      "slug": "nefrons",
-      "status": "replacement_required",
-      "upload_name": "090.webp",
-      "destination": "public/atlas-premium/urinario/02-nefrons-02.webp",
-      "scene": "Glomérulo e cápsula de Bowman",
-      "reason": "Imagem retida: Os vasos aparecem em polos opostos e um vaso ocupa o trajeto de saída do filtrado; revisar a separação entre polos vascular e urinário.",
-      "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
-    },
-    {
-      "id": 91,
-      "system": "urinario",
-      "topic": "Néfrons",
-      "slug": "nefrons",
-      "status": "replacement_required",
-      "upload_name": "091.webp",
-      "destination": "public/atlas-premium/urinario/02-nefrons-03.webp",
-      "scene": "Alça de Henle e vasos retos",
-      "reason": "Imagem retida: As extremidades tubulares não demonstram continuidade de um néfron nem conexão segura ao ducto coletor.",
-      "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
-    },
-    {
-      "id": 92,
-      "system": "urinario",
-      "topic": "Néfrons",
-      "slug": "nefrons",
-      "status": "replacement_required",
-      "upload_name": "092.webp",
-      "destination": "public/atlas-premium/urinario/02-nefrons-04.webp",
-      "scene": "Túbulo distal e ducto coletor",
-      "reason": "Imagem retida: O tubo isolado não apresenta relações suficientes para distinguir o segmento tubular previsto.",
       "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
     },
     {
@@ -751,18 +679,6 @@
       "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
     },
     {
-      "id": 184,
-      "system": "reprodutor",
-      "topic": "Anatomia feminina",
-      "slug": "anatomia-feminina",
-      "status": "missing",
-      "upload_name": "184.webp",
-      "destination": "public/atlas-premium/reprodutor/01-anatomia-feminina-04.webp",
-      "scene": "Vulva em representação médica não sexualizada",
-      "reason": "Arquivo original não recebido.",
-      "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
-    },
-    {
       "id": 192,
       "system": "reprodutor",
       "topic": "Tubas uterinas",
@@ -775,18 +691,6 @@
       "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
     },
     {
-      "id": 198,
-      "system": "reprodutor",
-      "topic": "Anatomia masculina",
-      "slug": "anatomia-masculina",
-      "status": "missing",
-      "upload_name": "198.webp",
-      "destination": "public/atlas-premium/reprodutor/05-anatomia-masculina-02.webp",
-      "scene": "Testículos, epidídimos e ductos deferentes",
-      "reason": "Arquivo original não recebido.",
-      "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
-    },
-    {
       "id": 199,
       "system": "reprodutor",
       "topic": "Anatomia masculina",
@@ -796,18 +700,6 @@
       "destination": "public/atlas-premium/reprodutor/05-anatomia-masculina-03.webp",
       "scene": "Próstata e vesículas seminais em contexto",
       "reason": "Imagem retida: Massas laterais reniformes e ductos duplicados não demonstram relações confiáveis entre vesículas seminais, ductos deferentes e bexiga.",
-      "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
-    },
-    {
-      "id": 200,
-      "system": "reprodutor",
-      "topic": "Anatomia masculina",
-      "slug": "anatomia-masculina",
-      "status": "missing",
-      "upload_name": "200.webp",
-      "destination": "public/atlas-premium/reprodutor/05-anatomia-masculina-04.webp",
-      "scene": "Anatomia interna peniana em corte médico não sexualizado",
-      "reason": "Arquivo original não recebido.",
       "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
     },
     {
@@ -1003,18 +895,6 @@
       "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
     },
     {
-      "id": 259,
-      "system": "sentidos",
-      "topic": "Visão",
-      "slug": "visao",
-      "status": "missing",
-      "upload_name": "259.webp",
-      "destination": "public/atlas-premium/sentidos/04-visao-03.webp",
-      "scene": "Quiasma, trato óptico e corpo geniculado lateral",
-      "reason": "Arquivo original não recebido.",
-      "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
-    },
-    {
       "id": 260,
       "system": "sentidos",
       "topic": "Visão",
@@ -1097,6 +977,98 @@
       "scene": "Língua em vista dorsal com distinção visual das papilas fungiformes, foliadas e circunvaladas, enfatizando estruturas relacionadas à gustação, sem mapa de zonas de sabor",
       "reason": "Imagem retida: A figura combina superfície papilar posterior com vasos superficiais e pregas incompatíveis com uma vista dorsal ou ventral coerente; os tipos de papilas não são distinguíveis.",
       "acceptance": "Correspondência anatômica ao tema, sem texto ou números incorporados, revisão visual e anatômica antes de liberar; reposicionar marcadores sobre a nova imagem."
+    }
+  ],
+  "schematic_upgrades": [
+    {
+      "id": 7,
+      "system": "cardiovascular",
+      "original": "public/atlas-premium/cardiovascular/05-veias-03.webp",
+      "schematic": "public/atlas-premium/cardiovascular/05-veias-03-schematic.svg",
+      "previous_status": "missing",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-1-structure-and-function-of-blood-vessels",
+      "markers": 3
+    },
+    {
+      "id": 10,
+      "system": "cardiovascular",
+      "original": "public/atlas-premium/cardiovascular/06-circulacao-pulmonar-02.webp",
+      "schematic": "public/atlas-premium/cardiovascular/06-circulacao-pulmonar-02-schematic.svg",
+      "previous_status": "missing",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways",
+      "markers": 3
+    },
+    {
+      "id": 89,
+      "system": "urinario",
+      "original": "public/atlas-premium/urinario/02-nefrons-01.webp",
+      "schematic": "public/atlas-premium/urinario/02-nefrons-01-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-4-microscopic-anatomy-of-the-kidney",
+      "markers": 4
+    },
+    {
+      "id": 90,
+      "system": "urinario",
+      "original": "public/atlas-premium/urinario/02-nefrons-02.webp",
+      "schematic": "public/atlas-premium/urinario/02-nefrons-02-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-4-microscopic-anatomy-of-the-kidney",
+      "markers": 3
+    },
+    {
+      "id": 91,
+      "system": "urinario",
+      "original": "public/atlas-premium/urinario/02-nefrons-03.webp",
+      "schematic": "public/atlas-premium/urinario/02-nefrons-03-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-4-microscopic-anatomy-of-the-kidney",
+      "markers": 3
+    },
+    {
+      "id": 92,
+      "system": "urinario",
+      "original": "public/atlas-premium/urinario/02-nefrons-04.webp",
+      "schematic": "public/atlas-premium/urinario/02-nefrons-04-schematic.svg",
+      "previous_status": "replacement_required",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-4-microscopic-anatomy-of-the-kidney",
+      "markers": 3
+    },
+    {
+      "id": 184,
+      "system": "reprodutor",
+      "original": "public/atlas-premium/reprodutor/01-anatomia-feminina-04.webp",
+      "schematic": "public/atlas-premium/reprodutor/01-anatomia-feminina-04-schematic.svg",
+      "previous_status": "missing",
+      "source": "https://openstax.org/books/anatomy-and-physiology/pages/27-2-anatomy-and-physiology-of-the-female-reproductive-system",
+      "markers": 4
+    },
+    {
+      "id": 198,
+      "system": "reprodutor",
+      "original": "public/atlas-premium/reprodutor/05-anatomia-masculina-02.webp",
+      "schematic": "public/atlas-premium/reprodutor/05-anatomia-masculina-02-schematic.svg",
+      "previous_status": "missing",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-1-anatomy-and-physiology-of-the-testicular-reproductive-system",
+      "markers": 3
+    },
+    {
+      "id": 200,
+      "system": "reprodutor",
+      "original": "public/atlas-premium/reprodutor/05-anatomia-masculina-04.webp",
+      "schematic": "public/atlas-premium/reprodutor/05-anatomia-masculina-04-schematic.svg",
+      "previous_status": "missing",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-1-anatomy-and-physiology-of-the-testicular-reproductive-system",
+      "markers": 3
+    },
+    {
+      "id": 259,
+      "system": "sentidos",
+      "original": "public/atlas-premium/sentidos/04-visao-03.webp",
+      "schematic": "public/atlas-premium/sentidos/04-visao-03-schematic.svg",
+      "previous_status": "missing",
+      "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-2-central-processing",
+      "markers": 3
     }
   ]
 }

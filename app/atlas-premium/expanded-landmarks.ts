@@ -1,5 +1,61 @@
 import type {ExpandedScene} from './expanded-data';
 export const sceneOverrides:Record<number,Partial<ExpandedScene>&{blocked?:boolean}>={
+  "7": {
+    "file": "05-veias-03-schematic.svg",
+    "label": "Válvula venosa bicúspide",
+    "description": "Esquema anatômico vetorial original, sem escala. Corte longitudinal de veia com folhetos abertos em direção ao coração, na parte superior do desenho.",
+    "ready": true,
+    "mapped": true,
+    "blocked": false,
+    "points": [
+      {
+        "name": "Parede venosa",
+        "x": 30,
+        "y": 29,
+        "description": "A parede delimita o vaso e suporta o retorno venoso."
+      },
+      {
+        "name": "Folheto valvar",
+        "x": 40,
+        "y": 51,
+        "description": "Abre com o fluxo em direção ao coração e ajuda a impedir refluxo."
+      },
+      {
+        "name": "Luz da veia",
+        "x": 50,
+        "y": 76,
+        "description": "Canal pelo qual o sangue retorna ao coração."
+      }
+    ]
+  },
+  "10": {
+    "file": "06-circulacao-pulmonar-02-schematic.svg",
+    "label": "Tronco pulmonar e bifurcação",
+    "description": "Esquema anatômico vetorial original, sem escala. Vista frontal esquemática, com pulmão direito do paciente à esquerda da figura. O tronco divide-se em duas artérias pulmonares; o restante do coração não está representado.",
+    "ready": true,
+    "mapped": true,
+    "blocked": false,
+    "points": [
+      {
+        "name": "Tronco pulmonar",
+        "x": 50,
+        "y": 69,
+        "description": "Recebe sangue ejetado pelo ventrículo direito."
+      },
+      {
+        "name": "Artéria pulmonar direita",
+        "x": 30,
+        "y": 43,
+        "description": "Conduz sangue ao pulmão direito."
+      },
+      {
+        "name": "Artéria pulmonar esquerda",
+        "x": 70,
+        "y": 43,
+        "description": "Conduz sangue ao pulmão esquerdo."
+      }
+    ]
+  },
   "29": {
     "label": "Vista anterior",
     "description": "Vista didática: Vista anterior. ",
@@ -1423,28 +1479,122 @@ export const sceneOverrides:Record<number,Partial<ExpandedScene>&{blocked?:boole
     ]
   },
   "89": {
-    "label": "Néfron completo",
-    "description": "Imagem retida: O desenho mistura o rim inteiro com estruturas tubulares sem corpúsculo renal identificável e sem continuidade confiável.",
-    "blocked": true,
-    "mapped": false
+    "label": "Néfron completo — esquema",
+    "description": "Esquema anatômico vetorial original, sem escala. Trajeto contínuo do filtrado desde o espaço capsular até o ducto coletor. Os vasos e túbulos estão separados; a disposição é conceitual.",
+    "blocked": false,
+    "mapped": true,
+    "file": "02-nefrons-01-schematic.svg",
+    "ready": true,
+    "points": [
+      {
+        "name": "Corpúsculo renal",
+        "x": 25,
+        "y": 24,
+        "description": "Glomérulo e cápsula glomerular formam o corpúsculo renal."
+      },
+      {
+        "name": "Túbulo proximal",
+        "x": 44,
+        "y": 21,
+        "description": "Reabsorve grande parte do filtrado."
+      },
+      {
+        "name": "Alça de Henle",
+        "x": 53,
+        "y": 87,
+        "description": "Contribui para a formação do gradiente osmótico medular."
+      },
+      {
+        "name": "Ducto coletor",
+        "x": 86,
+        "y": 67,
+        "description": "Recebe fluido de vários néfrons e participa do ajuste da concentração urinária."
+      }
+    ]
   },
   "90": {
-    "label": "Corpúsculo renal",
-    "description": "Imagem retida: Os vasos aparecem em polos opostos e um vaso ocupa o trajeto de saída do filtrado; revisar a separação entre polos vascular e urinário.",
-    "blocked": true,
-    "mapped": false
+    "label": "Glomérulo e cápsula de Bowman",
+    "description": "Esquema anatômico vetorial original, sem escala. Vista esquemática do corpúsculo: arteríolas no mesmo polo vascular; espaço capsular separado e saída tubular inferior.",
+    "blocked": false,
+    "mapped": true,
+    "file": "02-nefrons-02-schematic.svg",
+    "ready": true,
+    "points": [
+      {
+        "name": "Glomérulo",
+        "x": 47,
+        "y": 44,
+        "description": "Rede capilar responsável pela filtração inicial."
+      },
+      {
+        "name": "Cápsula de Bowman",
+        "x": 76,
+        "y": 56,
+        "description": "Envolve o glomérulo e delimita o espaço capsular."
+      },
+      {
+        "name": "Polo urinário",
+        "x": 50,
+        "y": 86,
+        "description": "O espaço capsular continua com o túbulo proximal."
+      }
+    ]
   },
   "91": {
-    "label": "Segmentos tubulares",
-    "description": "Imagem retida: As extremidades tubulares não demonstram continuidade de um néfron nem conexão segura ao ducto coletor.",
-    "blocked": true,
-    "mapped": false
+    "label": "Alça de Henle e vasos retos",
+    "description": "Esquema anatômico vetorial original, sem escala. Corte funcional esquemático da medula, com alça tubular em U separada da alça vascular. Os segmentos continuam além do limite superior.",
+    "blocked": false,
+    "mapped": true,
+    "file": "02-nefrons-03-schematic.svg",
+    "ready": true,
+    "points": [
+      {
+        "name": "Ramo descendente",
+        "x": 30,
+        "y": 53,
+        "description": "Segmento tubular com permeabilidade à água variável conforme a porção."
+      },
+      {
+        "name": "Ramo ascendente",
+        "x": 54,
+        "y": 53,
+        "description": "Reabsorve solutos; a porção espessa tem baixa permeabilidade à água."
+      },
+      {
+        "name": "Vasos retos",
+        "x": 73,
+        "y": 77,
+        "description": "Capilares medulares em alça que participam da troca por contracorrente."
+      }
+    ]
   },
   "92": {
-    "label": "Ducto coletor",
-    "description": "Imagem retida: O tubo isolado não apresenta relações suficientes para distinguir o segmento tubular previsto.",
-    "blocked": true,
-    "mapped": false
+    "label": "Túbulo distal e ducto coletor",
+    "description": "Esquema anatômico vetorial original, sem escala. Esquema simplificado da transição do ramo ascendente ao túbulo distal e sua drenagem no coletor através de um segmento conector.",
+    "blocked": false,
+    "mapped": true,
+    "file": "02-nefrons-04-schematic.svg",
+    "ready": true,
+    "points": [
+      {
+        "name": "Túbulo distal",
+        "x": 45,
+        "y": 23,
+        "description": "Participa da regulação da composição do fluido tubular."
+      },
+      {
+        "name": "Segmento conector",
+        "x": 65,
+        "y": 43,
+        "description": "Conduz fluido em direção ao sistema coletor."
+      },
+      {
+        "name": "Ducto coletor",
+        "x": 77,
+        "y": 72,
+        "description": "Recebe fluido de vários néfrons."
+      }
+    ]
   },
   "93": {
     "label": "Trajeto dos ureteres",
@@ -2886,6 +3036,40 @@ export const sceneOverrides:Record<number,Partial<ExpandedScene>&{blocked?:boole
     "blocked": true,
     "mapped": false
   },
+  "184": {
+    "file": "01-anatomia-feminina-04-schematic.svg",
+    "label": "Vulva — vista anatômica",
+    "description": "Esquema anatômico vetorial original, sem escala. Representação médica frontal da genitália externa adulta, sem contexto sexual; formas e proporções variam entre indivíduos.",
+    "ready": true,
+    "mapped": true,
+    "blocked": false,
+    "points": [
+      {
+        "name": "Lábio maior",
+        "x": 30,
+        "y": 49,
+        "description": "Prega externa de proteção do vestíbulo."
+      },
+      {
+        "name": "Glande do clitóris",
+        "x": 50,
+        "y": 30,
+        "description": "Porção externa do clitóris."
+      },
+      {
+        "name": "Óstio externo da uretra",
+        "x": 50,
+        "y": 44,
+        "description": "Abertura por onde a urina deixa o corpo."
+      },
+      {
+        "name": "Óstio vaginal",
+        "x": 50,
+        "y": 59,
+        "description": "Abertura da vagina no vestíbulo."
+      }
+    ]
+  },
   "185": {
     "label": "Regiões macroscópicas do útero",
     "description": "Vista didática: Vista frontal aberta; cavidade ampliada para fins didáticos.",
@@ -3194,11 +3378,67 @@ export const sceneOverrides:Record<number,Partial<ExpandedScene>&{blocked?:boole
       }
     ]
   },
+  "198": {
+    "file": "05-anatomia-masculina-02-schematic.svg",
+    "label": "Testículos, epidídimos e ductos deferentes",
+    "description": "Esquema anatômico vetorial original, sem escala. Vista esquemática bilateral dos testículos com epidídimos laterais e continuidade dos ductos deferentes a partir das caudas.",
+    "ready": true,
+    "mapped": true,
+    "blocked": false,
+    "points": [
+      {
+        "name": "Testículo",
+        "x": 32,
+        "y": 65,
+        "description": "Produz espermatozoides e hormônios testiculares."
+      },
+      {
+        "name": "Epidídimo",
+        "x": 15,
+        "y": 58,
+        "description": "Participa da maturação e do armazenamento dos espermatozoides."
+      },
+      {
+        "name": "Ducto deferente",
+        "x": 18,
+        "y": 29,
+        "description": "Conduz espermatozoides a partir da cauda do epidídimo."
+      }
+    ]
+  },
   "199": {
     "label": "Relações das vias seminais",
     "description": "Imagem retida: Massas laterais reniformes e ductos duplicados não demonstram relações confiáveis entre vesículas seminais, ductos deferentes e bexiga.",
     "blocked": true,
     "mapped": false
+  },
+  "200": {
+    "file": "05-anatomia-masculina-04-schematic.svg",
+    "label": "Anatomia interna peniana — corte transversal",
+    "description": "Esquema anatômico vetorial original, sem escala. Corte transversal esquemático do corpo peniano, com dois corpos cavernosos dorsais e corpo esponjoso ventral circundando a uretra.",
+    "ready": true,
+    "mapped": true,
+    "blocked": false,
+    "points": [
+      {
+        "name": "Corpo cavernoso",
+        "x": 33,
+        "y": 34,
+        "description": "Um dos dois compartimentos eréteis dorsais."
+      },
+      {
+        "name": "Corpo esponjoso",
+        "x": 59,
+        "y": 71,
+        "description": "Tecido erétil ventral que circunda a uretra."
+      },
+      {
+        "name": "Uretra esponjosa",
+        "x": 50,
+        "y": 70,
+        "description": "Canal que atravessa o corpo esponjoso."
+      }
+    ]
   },
   "201": {
     "label": "Testículo em vista externa",
@@ -4361,6 +4601,34 @@ export const sceneOverrides:Record<number,Partial<ExpandedScene>&{blocked?:boole
         "x": 71,
         "y": 35,
         "description": "Converte a informação luminosa em sinais neurais."
+      }
+    ]
+  },
+  "259": {
+    "file": "04-visao-03-schematic.svg",
+    "label": "Quiasma, tratos e corpos geniculados laterais",
+    "description": "Esquema anatômico vetorial original, sem escala. Esquema funcional bilateral. As fibras das hemirretinas nasais cruzam; as temporais permanecem ipsilaterais. As cores indicam o lado de destino, não a composição real dos nervos.",
+    "ready": true,
+    "mapped": true,
+    "blocked": false,
+    "points": [
+      {
+        "name": "Quiasma óptico",
+        "x": 50,
+        "y": 47,
+        "description": "Local da decussação parcial de fibras das retinas nasais."
+      },
+      {
+        "name": "Trato óptico",
+        "x": 35,
+        "y": 61,
+        "description": "Conduz fibras ipsilaterais temporais e contralaterais nasais."
+      },
+      {
+        "name": "Corpo geniculado lateral",
+        "x": 73,
+        "y": 75,
+        "description": "Núcleo talâmico de retransmissão visual."
       }
     ]
   },
