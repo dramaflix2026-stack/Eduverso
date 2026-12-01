@@ -57,7 +57,7 @@ test('preview HTML, assets, cache, access controls and script syntax',async t=>{
   assert.ok(css.includes('.atlas-offer .offer-tablet,.atlas-offer .offer-phone{display:none!important}'));
   assert.ok(!html.includes('src="/assets/academic-physiology.webp"'));
   assert.ok(css.includes('animation:premium-soft-scale'));
-  assert.ok(html.includes('O Atlas está disponível para usuários autenticados na configuração atual.'));
+  assert.ok(html.includes('A demonstração desta página é gratuita.'));
   assert.equal([...html.matchAll(/class="lab-art"/g)].length,4);
   assert.ok(html.includes('ending-art-v5'));
   assert.ok(html.includes('aria-label="96 tópicos anatômicos em 12 categorias"'));
@@ -65,9 +65,9 @@ test('preview HTML, assets, cache, access controls and script syntax',async t=>{
   assert.equal([...html.matchAll(/<div class="lab-art">/g)].length,4);
   const renderedImages=[...html.matchAll(/<img\b[^>]*>/g)].map(m=>m[0]);
   assert.ok(renderedImages.every(tag=>/\bwidth="[1-9]\d*"/.test(tag)&&/\bheight="[1-9]\d*"/.test(tag)),'All served images have intrinsic dimensions');
-  assert.equal([...html.matchAll(/href="https:\/\/pay\.kiwify\.com\.br\/[^"]+"/g)].length,1);
-  assert.ok(html.includes('data-commercial-action="checkout_click" data-commercial-placement="offer" href="https://pay.kiwify.com.br/pE7Jcf1"'));
-  assert.ok(html.includes('<small>R$</small> 49,90'));
+  assert.ok(!html.includes('pay.kiwify.com.br'));
+  assert.ok(!html.includes('49,90'));
+  assert.ok(html.includes('Começar gratuitamente'));
   assert.ok(!/<script[^>]+src="https?:\/\//.test(html),'External tracking script forbidden in preview');
   assert.ok(!/fbq\(|gtag\(|clarity\(/.test(html),'Live tracking forbidden in preview');
   assert.ok(html.includes('CNPJ: 65.879.205/0001-34'));
