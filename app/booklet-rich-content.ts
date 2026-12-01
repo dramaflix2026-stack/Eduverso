@@ -17631,568 +17631,688 @@ const biologyEditorial:Record<string,Record<string,DeepChapter>> = {
   "Introdução à Biologia": {
     "Características da vida": {
       "theory": [
-        "Organismos celulares apresentam organização, metabolismo e regulação interna; populações biológicas possuem capacidade de evolução. Reprodução individual não é requisito para que um indivíduo seja vivo."
+        "Organismos celulares apresentam organização, metabolismo e regulação interna; populações biológicas possuem capacidade de evolução. Reprodução individual não é requisito para que um indivíduo seja vivo.",
+        "A vida celular depende da manutenção de uma fronteira seletiva, do processamento de energia e matéria e da continuidade de informação hereditária. Um organismo não precisa manifestar todas as características em cada instante: sementes dormentes reduzem metabolismo, e indivíduos estéreis continuam vivos. Reprodução e evolução são especialmente importantes na análise de linhagens e populações. A organização celular reúne componentes que interagem e produzem funções não explicadas apenas pela presença de moléculas isoladas. Vírus representam um caso limítrofe, pois apresentam informação genética e evolução, mas dependem de células hospedeiras para multiplicação e não possuem metabolismo celular autônomo. A classificação da vida exige analisar o conjunto de características e o contexto biológico, não uma propriedade isolada."
       ],
       "worked": [
-        "Uma mula estéril mantém metabolismo, organização celular e respostas fisiológicas, apesar de não produzir descendentes."
+        "Uma mula estéril mantém metabolismo, organização celular e respostas fisiológicas, apesar de não produzir descendentes.",
+        "Uma semente dormente mantém estruturas celulares e informação genética, embora sua atividade metabólica seja reduzida. Quando condições adequadas permitem germinação, retoma crescimento. Um cristal também pode aumentar de tamanho, mas seu crescimento decorre da deposição de unidades químicas, sem metabolismo regulado ou reprodução baseada em informação hereditária. Portanto crescimento sozinho não distingue seres vivos."
       ],
       "warnings": [
         "Não use apenas reprodução como critério de vida; vírus são um caso limítrofe discutido na biologia."
       ],
       "check": [
-        "Uma bactéria unicelular realiza metabolismo próprio."
+        "Uma bactéria unicelular realiza metabolismo próprio.",
+        "Explique por que a esterilidade de um indivíduo não exclui sua condição de ser vivo. A reprodução caracteriza a continuidade de populações, e não uma obrigação funcional de cada organismo."
       ]
     },
     "Níveis de organização": {
       "theory": [
-        "A organização biológica integra moléculas, organelas, células, tecidos, órgãos, sistemas e organismos; em ecologia, populações, comunidades e ecossistemas. Propriedades emergentes resultam das interações entre componentes."
+        "A organização biológica integra moléculas, organelas, células, tecidos, órgãos, sistemas e organismos; em ecologia, populações, comunidades e ecossistemas. Propriedades emergentes resultam das interações entre componentes.",
+        "Os níveis de organização biológica descrevem escalas em que estruturas e relações podem ser estudadas. Moléculas compõem complexos e organelas; células executam funções fundamentais; em organismos multicelulares, tecidos reúnem células e matriz extracelular, órgãos integram tecidos e sistemas articulam órgãos. Organismos da mesma espécie em uma região e intervalo definidos constituem uma população. Comunidades incluem populações de diferentes espécies, e ecossistemas incluem também fatores físicos e fluxos de energia e matéria. A biosfera abrange regiões do planeta onde existe vida. Propriedades emergentes surgem da interação entre componentes: o funcionamento de um órgão não é reduzido a uma célula isolada. Organismos unicelulares não possuem tecidos e órgãos, demonstrando que a sequência não é obrigatória para todos os seres vivos."
       ],
       "worked": [
-        "O coração contém tecidos musculares, conjuntivos, nervosos e epiteliais, cuja interação permite bombear sangue."
+        "O coração contém tecidos musculares, conjuntivos, nervosos e epiteliais, cuja interação permite bombear sangue.",
+        "Em uma lagoa, um peixe é organismo; os peixes da mesma espécie constituem população; peixes, algas e microrganismos formam parte da comunidade. Incluindo água, temperatura, luz e sais minerais, considera-se o ecossistema. A quantidade de oxigênio dissolvido pode alterar várias populações simultaneamente, ilustrando relações entre escalas."
       ],
       "warnings": [
         "Nem todos os organismos possuem tecidos ou órgãos."
       ],
       "check": [
-        "Uma população reúne indivíduos da mesma espécie em determinada área e período."
+        "Uma população reúne indivíduos da mesma espécie em determinada área e período.",
+        "Identifique qual nível inclui seres vivos e componentes físicos: ecossistema. Uma comunidade não inclui a água como membro biológico, embora suas populações dependam dela."
       ]
     },
     "Método científico": {
       "theory": [
-        "A investigação científica envolve observação, perguntas, hipóteses testáveis, coleta de evidências e revisão de explicações. Estudos podem ser experimentais, observacionais ou comparativos."
+        "A investigação científica envolve observação, perguntas, hipóteses testáveis, coleta de evidências e revisão de explicações. Estudos podem ser experimentais, observacionais ou comparativos.",
+        "A investigação científica articula perguntas delimitadas, hipóteses testáveis, previsões, observações e análise de dados. Uma hipótese é uma explicação proposta que pode ser confrontada com evidências, enquanto uma previsão explicita o resultado esperado se determinadas premissas forem válidas. Experimentos controlados permitem avaliar efeitos de intervenções, mas estudos observacionais também são científicos quando utilizam métodos adequados. Replicação, descrição transparente de procedimentos e análise de incerteza ajudam a distinguir resultados consistentes de flutuações ocasionais. Uma hipótese apoiada não se torna verdade definitiva: novas evidências podem exigir revisão. Teorias científicas são estruturas explicativas sustentadas por múltiplas evidências e não meros palpites. A conclusão deve respeitar o desenho de investigação, especialmente quando há variáveis não controladas ou amostras pequenas."
       ],
       "worked": [
-        "Para investigar a influência da luz no crescimento vegetal, compare grupos semelhantes sob intensidades distintas, mantendo água e nutrientes controlados e usando replicatas."
+        "Para investigar a influência da luz no crescimento vegetal, compare grupos semelhantes sob intensidades distintas, mantendo água e nutrientes controlados e usando replicatas.",
+        "Para investigar efeito da luz, plantas semelhantes são distribuídas aleatoriamente entre dois grupos, mantendo água, solo e temperatura comparáveis. Após duas semanas, mede-se crescimento. Uma diferença entre grupos apoia a influência da condição luminosa nesse desenho, mas não permite generalizar automaticamente a todas as espécies ou intensidades."
       ],
       "warnings": [
         "Um resultado favorável não prova definitivamente uma hipótese."
       ],
       "check": [
-        "Replicação permite avaliar a variabilidade e a robustez dos resultados."
+        "Replicação permite avaliar a variabilidade e a robustez dos resultados.",
+        "Diferencie hipótese de resultado: a primeira propõe uma explicação testável; o segundo representa os dados obtidos. Resultados negativos podem ajudar a revisar previsões e aprimorar experimentos."
       ]
     },
     "Variáveis experimentais": {
       "theory": [
-        "Variável independente é o fator manipulado ou explicativo; dependente é a resposta medida. Variáveis de controle ajudam a evitar confundimento; randomização e replicação fortalecem a inferência."
+        "Variável independente é o fator manipulado ou explicativo; dependente é a resposta medida. Variáveis de controle ajudam a evitar confundimento; randomização e replicação fortalecem a inferência.",
+        "A variável independente representa a condição manipulada ou comparada; a dependente é o desfecho medido. Variáveis de controle são condições mantidas comparáveis para reduzir explicações alternativas, enquanto fatores de confusão variam junto com a exposição e podem afetar o resultado. Um grupo controle fornece uma referência para interpretar a intervenção, mas sua definição depende da pergunta. Replicatas biológicas correspondem a unidades independentes; repetir a mesma medição em uma única amostra não substitui replicação biológica. A distribuição aleatória de unidades, quando viável, reduz desequilíbrios sistemáticos, e o cegamento pode diminuir viés de observação. A variável dependente precisa de definição operacional, como altura em centímetros após determinado intervalo. Uma associação observada sem controle adequado não demonstra por si só causalidade."
       ],
       "worked": [
-        "Ao testar três concentrações de fertilizante e medir massa seca das plantas, concentração é a variável independente e massa seca a dependente."
+        "Ao testar três concentrações de fertilizante e medir massa seca das plantas, concentração é a variável independente e massa seca a dependente.",
+        "Em um estudo sobre fertilizante, 20 mudas semelhantes são distribuídas entre dois grupos. O fertilizante é a variável independente e a massa seca final é a dependente. Iluminação, irrigação e tipo de solo são mantidos comparáveis. Se um grupo também recebe mais água, o efeito do fertilizante fica confundido com irrigação."
       ],
       "warnings": [
         "Não confunda grupo controle com variável controlada."
       ],
       "check": [
-        "Se luminosidade varia junto com fertilizante, ela pode confundir a interpretação."
+        "Se luminosidade varia junto com fertilizante, ela pode confundir a interpretação.",
+        "Proponha um controle para avaliar temperatura sobre germinação: mantenha o mesmo lote de sementes, água, luz e intervalo de observação, modificando somente a condição térmica de interesse."
       ]
     },
     "Teoria celular": {
       "theory": [
-        "A teoria celular estabelece que organismos celulares são constituídos por células, unidades básicas da organização biológica, e que novas células derivam de células preexistentes."
+        "A teoria celular estabelece que organismos celulares são constituídos por células, unidades básicas da organização biológica, e que novas células derivam de células preexistentes.",
+        "A teoria celular sintetiza a ideia de que organismos celulares são constituídos por uma ou mais células, de que a célula é unidade fundamental de estrutura e função e de que novas células surgem de células preexistentes. O desenvolvimento da microscopia permitiu observar estruturas que não eram acessíveis a olho nu. A teoria moderna incorpora a continuidade da informação genética e o papel do metabolismo e da membrana plasmática. Organismos multicelulares apresentam especialização, mas as células continuam dependentes de interações com outras células e com o ambiente extracelular. Vírus não são células e dependem de mecanismos celulares para sua reprodução. A origem histórica das primeiras células envolve questão distinta, investigada pela pesquisa sobre origem da vida; não contradiz a observação de continuidade celular nos organismos atuais."
       ],
       "worked": [
-        "Uma cultura bacteriana aumenta em número pela divisão de células anteriores; um tecido animal cresce por divisão e diferenciação celular."
+        "Uma cultura bacteriana aumenta em número pela divisão de células anteriores; um tecido animal cresce por divisão e diferenciação celular.",
+        "Uma bactéria divide-se por fissão binária, originando descendentes celulares. Uma célula epitelial de um animal pode originar novas células por divisão mitótica. Nos dois casos, material genético e componentes celulares são distribuídos durante a divisão, embora os mecanismos e a organização nuclear sejam diferentes."
       ],
       "warnings": [
         "A teoria não implica que todas as células tenham núcleo delimitado."
       ],
       "check": [
-        "Bactérias possuem organização celular mesmo sem núcleo membranoso."
+        "Bactérias possuem organização celular mesmo sem núcleo membranoso.",
+        "Explique por que um vírus não constitui uma célula: possui material genético, mas não apresenta organização celular autônoma, ribossomos próprios e metabolismo capaz de sustentar multiplicação independente."
       ]
     },
     "Procariontes e eucariontes": {
       "theory": [
-        "Bactérias e arqueias não possuem núcleo delimitado por envelope nuclear; eucariontes apresentam núcleo e compartimentos membranosos característicos. Todos os tipos celulares possuem membrana, material genético e ribossomos."
+        "Bactérias e arqueias não possuem núcleo delimitado por envelope nuclear; eucariontes apresentam núcleo e compartimentos membranosos característicos. Todos os tipos celulares possuem membrana, material genético e ribossomos.",
+        "Células procarióticas não possuem núcleo delimitado por envelope nuclear; seu DNA encontra-se associado a uma região denominada nucleoide. Bactérias e arqueias apresentam esse tipo de organização, mas pertencem a linhagens evolutivas distintas. Eucariontes possuem núcleo delimitado em células típicas e compartimentos membranosos especializados, como retículo endoplasmático e mitocôndrias em grande parte das linhagens. Ambas as organizações possuem membrana plasmática, informação genética e ribossomos. Procariontes podem apresentar estruturas internas complexas, e ausência de núcleo não significa ausência de organização. Nem toda célula eucariótica madura mantém núcleo, como ocorre em hemácias maduras de mamíferos. Diferenças de escala, compartimentalização e expressão gênica ajudam a compreender funções celulares. A classificação deve considerar a origem da célula e seu conjunto de características."
       ],
       "worked": [
-        "Uma bactéria possui DNA na região do nucleoide; uma célula animal típica possui cromossomos nucleares e mitocôndrias."
+        "Uma bactéria possui DNA na região do nucleoide; uma célula animal típica possui cromossomos nucleares e mitocôndrias.",
+        "Compare uma bactéria e uma célula vegetal típica. Ambas possuem DNA, membrana e ribossomos. A célula vegetal possui núcleo, mitocôndrias e geralmente cloroplastos em tecidos fotossintéticos; a bactéria não apresenta essas organelas delimitadas por membrana. Ambas podem realizar metabolismo e produzir ATP por mecanismos próprios."
       ],
       "warnings": [
         "Procariontes não são organismos sem DNA nem necessariamente estruturalmente simples em todos os aspectos."
       ],
       "check": [
-        "Arqueias pertencem a um domínio distinto de Bacteria."
+        "Arqueias pertencem a um domínio distinto de Bacteria.",
+        "Uma hemácia madura sem núcleo não é bactéria: deriva de linhagem eucariótica e perdeu seu núcleo durante diferenciação. A ausência pontual de uma organela não redefine sua origem."
       ]
     },
     "Homeostase": {
       "theory": [
-        "Homeostase mantém variáveis internas em faixas compatíveis com a função, por mecanismos regulatórios. Feedback negativo reduz desvios em relação à faixa regulada."
+        "Homeostase mantém variáveis internas em faixas compatíveis com a função, por mecanismos regulatórios. Feedback negativo reduz desvios em relação à faixa regulada.",
+        "Homeostase corresponde à regulação dinâmica de variáveis internas em faixas compatíveis com o funcionamento biológico. Sensores detectam alterações; sistemas de integração processam sinais; efetores produzem respostas que modificam a variável. A retroalimentação negativa tende a reduzir desvios em relação a um intervalo regulado, enquanto retroalimentação positiva pode amplificar processos até um evento de término. A homeostase não significa constância absoluta: temperatura, concentração de solutos e atividade metabólica oscilam com o ambiente e a demanda fisiológica. Mecanismos regulatórios consomem recursos e podem falhar quando as perturbações excedem sua capacidade. Em células, membranas e transportadores participam da regulação de água, íons e pH. Em organismos, sistemas nervoso, endócrino, circulatório e outros coordenam respostas. O ponto de ajuste pode variar conforme o estado fisiológico."
       ],
       "worked": [
-        "Em resposta ao aumento de temperatura corporal, sudorese e vasodilatação cutânea podem favorecer perda de calor."
+        "Em resposta ao aumento de temperatura corporal, sudorese e vasodilatação cutânea podem favorecer perda de calor.",
+        "Quando a temperatura corporal aumenta, mecanismos regulatórios podem intensificar sudorese e fluxo sanguíneo cutâneo, favorecendo dissipação de calor quando as condições ambientais permitem. Se o ambiente impede evaporação, a eficiência da resposta diminui. O aumento inicial e a resposta oposta ilustram retroalimentação negativa, sem garantir estabilização ilimitada."
       ],
       "warnings": [
         "Homeostase não significa ausência de variações."
       ],
       "check": [
-        "Sensores, centros integradores e efetores participam de circuitos regulatórios."
+        "Sensores, centros integradores e efetores participam de circuitos regulatórios.",
+        "Diferencie homeostase de equilíbrio estático: a primeira requer ajustes e fluxos contínuos. A manutenção de gradientes iônicos, por exemplo, pode exigir consumo permanente de energia."
       ]
     },
     "Metabolismo": {
       "theory": [
-        "Metabolismo reúne reações químicas celulares. Catabolismo degrada moléculas e pode conservar energia; anabolismo sintetiza estruturas e geralmente exige energia e poder redutor."
+        "Metabolismo reúne reações químicas celulares. Catabolismo degrada moléculas e pode conservar energia; anabolismo sintetiza estruturas e geralmente exige energia e poder redutor.",
+        "Metabolismo é o conjunto integrado de transformações químicas que permite às células obter energia, construir componentes e manter sua organização. Vias catabólicas degradam moléculas e podem disponibilizar energia ou equivalentes redutores; vias anabólicas utilizam precursores e energia para sintetizar componentes celulares. Enzimas organizam reações em etapas, e mecanismos regulatórios ajustam fluxos às necessidades da célula. ATP participa do acoplamento energético, enquanto moléculas como NADH e NADPH transportam equivalentes redutores em diferentes contextos. Metabolismo não equivale apenas à respiração: inclui síntese de proteínas, transformação de lipídios, assimilação de nutrientes e outras vias. A célula é um sistema aberto que troca matéria e energia com o ambiente. A disponibilidade de substratos, atividade enzimática e sinais regulatórios afetam os fluxos metabólicos."
       ],
       "worked": [
-        "A respiração celular oxida substratos e permite síntese de ATP; a síntese proteica utiliza energia para montar polipeptídeos."
+        "A respiração celular oxida substratos e permite síntese de ATP; a síntese proteica utiliza energia para montar polipeptídeos.",
+        "Uma célula utiliza glicose em vias de obtenção de energia e emprega parte do ATP disponível para sintetizar macromoléculas. A quebra da glicose representa componente catabólico; a produção de proteínas a partir de aminoácidos é anabólica. As vias são acopladas, mas não significam que toda energia química da glicose seja convertida em ATP."
       ],
       "warnings": [
         "Catabolismo não significa que toda etapa libere energia diretamente como ATP."
       ],
       "check": [
-        "Anabolismo e catabolismo são interdependentes."
+        "Anabolismo e catabolismo são interdependentes.",
+        "Classifique a formação de glicogênio a partir de glicose como processo anabólico. A degradação do glicogênio disponibiliza unidades para outras vias, ilustrando mobilização de reservas."
       ]
     },
     "Evolução biológica": {
       "theory": [
-        "Evolução corresponde à mudança de características hereditárias das populações ao longo das gerações. Seleção, deriva, mutação e fluxo gênico podem modificar frequências alélicas."
+        "Evolução corresponde à mudança de características hereditárias das populações ao longo das gerações. Seleção, deriva, mutação e fluxo gênico podem modificar frequências alélicas.",
+        "Evolução biológica corresponde à alteração de características hereditárias de populações ao longo das gerações. Mutação e recombinação produzem ou reorganizam diversidade genética; seleção natural, deriva genética e fluxo gênico podem modificar frequências de variantes. Seleção natural ocorre quando diferenças hereditárias se associam a diferenças de sobrevivência e sucesso reprodutivo em determinado ambiente. Indivíduos podem sofrer mudanças fisiológicas durante a vida, mas essas mudanças não constituem necessariamente evolução populacional. A aptidão é relativa ao contexto ambiental, e uma característica vantajosa em uma situação pode ser desfavorável em outra. A evolução não possui objetivo predeterminado nem implica progressão obrigatória para maior complexidade. Evidências incluem genética comparativa, fósseis, biogeografia e observações de mudanças ao longo do tempo. A descendência com modificação explica semelhanças e diversidade entre linhagens."
       ],
       "worked": [
-        "Se uma variante hereditária aumenta o sucesso reprodutivo em certo ambiente, sua frequência pode crescer ao longo das gerações."
+        "Se uma variante hereditária aumenta o sucesso reprodutivo em certo ambiente, sua frequência pode crescer ao longo das gerações.",
+        "Em uma população fictícia de insetos, existe variação hereditária de coloração. Se aves capturam com maior frequência indivíduos mais visíveis e os menos visíveis deixam mais descendentes, a frequência de variantes associadas à camuflagem pode aumentar. Isso ocorre entre gerações, e não porque cada inseto altera voluntariamente sua cor."
       ],
       "warnings": [
         "Indivíduos não evoluem geneticamente por esforço ou necessidade durante a vida."
       ],
       "check": [
-        "Seleção atua sobre diferenças fenotípicas com componente hereditário."
+        "Seleção atua sobre diferenças fenotípicas com componente hereditário.",
+        "Explique por que seleção natural depende de variação hereditária e sucesso reprodutivo diferencial. Uma mudança apenas adquirida durante a vida não garante transmissão genética aos descendentes."
       ]
     },
     "Biodiversidade": {
       "theory": [
-        "Biodiversidade inclui diversidade genética, de espécies e de ecossistemas. Riqueza corresponde ao número de espécies; equitabilidade descreve a distribuição relativa de abundâncias."
+        "Biodiversidade inclui diversidade genética, de espécies e de ecossistemas. Riqueza corresponde ao número de espécies; equitabilidade descreve a distribuição relativa de abundâncias.",
+        "Biodiversidade inclui diversidade genética dentro de populações, diversidade de espécies e diversidade de ecossistemas. Riqueza de espécies corresponde ao número de espécies registradas; equitabilidade descreve como indivíduos ou abundâncias se distribuem entre elas. Dois ambientes com riqueza igual podem diferir fortemente em composição, predominância e função ecológica. A diversidade genética pode influenciar a capacidade de populações responderem a mudanças ambientais, embora esse efeito dependa das variantes e condições. A diversidade de habitats sustenta conjuntos distintos de organismos e interações. A perda de espécies, fragmentação e alterações de processos ecológicos podem reduzir funções e resiliência. A avaliação exige amostragem adequada, pois espécies raras ou pouco detectáveis podem ser subestimadas. Conservação envolve proteger populações, habitats e processos, não apenas contabilizar espécies. A escala espacial e temporal deve ser explicitada."
       ],
       "worked": [
-        "Duas comunidades com quatro espécies podem diferir em diversidade se uma concentra quase todos os indivíduos em uma única espécie."
+        "Duas comunidades com quatro espécies podem diferir em diversidade se uma concentra quase todos os indivíduos em uma única espécie.",
+        "Dois locais apresentam quatro espécies cada. No primeiro, cada espécie representa 25% dos indivíduos. No segundo, uma representa 85% e as demais 5% cada. A riqueza é quatro nos dois locais, mas o primeiro apresenta maior equitabilidade. Uma avaliação de biodiversidade precisa considerar mais do que a contagem de espécies."
       ],
       "warnings": [
         "Não reduza biodiversidade apenas ao número de espécies."
       ],
       "check": [
-        "Diversidade genética contribui para o potencial adaptativo de populações."
+        "Diversidade genética contribui para o potencial adaptativo de populações.",
+        "Diferencie diversidade genética de riqueza de espécies. Uma população pode apresentar numerosas variantes genéticas mesmo quando pertence a uma única espécie; os níveis de diversidade são complementares."
       ]
     }
   },
   "Bioquímica Celular": {
     "Água nas células": {
       "theory": [
-        "A polaridade da água e suas ligações de hidrogênio favorecem solvatação de íons, estabilidade térmica e participação em reações. A organização hidrofóbica contribui para membranas."
+        "A polaridade da água e suas ligações de hidrogênio favorecem solvatação de íons, estabilidade térmica e participação em reações. A organização hidrofóbica contribui para membranas.",
+        "A molécula de água é polar devido à distribuição eletrônica das ligações O–H e à geometria angular. A possibilidade de estabelecer ligações de hidrogênio contribui para coesão, capacidade térmica e propriedades de solvente. Em células, água constitui meio para inúmeras reações, transporte de substâncias e regulação de volume. Íons e moléculas polares podem interagir com água, enquanto regiões apolares tendem a se organizar de modo a reduzir exposição ao solvente, favorecendo estruturas como membranas. A água também participa como reagente ou produto em reações de hidrólise e condensação. Sua disponibilidade influencia atividade metabólica e equilíbrio osmótico. A proporção de água varia entre tecidos, organismos e estados fisiológicos; não existe um valor universal para todas as células. A mobilidade das moléculas permite difusão, mas transporte celular também depende de barreiras e proteínas específicas."
       ],
       "worked": [
-        "Íons Na⁺ e Cl⁻ interagem com moléculas de água por forças íon-dipolo, formando camadas de hidratação."
+        "Íons Na⁺ e Cl⁻ interagem com moléculas de água por forças íon-dipolo, formando camadas de hidratação.",
+        "Uma célula vegetal em meio hipotônico tende a receber água por osmose. A parede celular limita a expansão e favorece desenvolvimento de pressão de turgor. Uma célula animal sem parede rígida pode aumentar de volume de forma mais acentuada. A comparação mostra que a água participa da regulação estrutural e que a resposta depende da arquitetura celular."
       ],
       "warnings": [
         "Água não dissolve igualmente todas as substâncias."
       ],
       "check": [
-        "O alto calor específico da água ajuda a amortecer variações de temperatura."
+        "O alto calor específico da água ajuda a amortecer variações de temperatura.",
+        "Associe a polaridade da água à hidratação de íons. Diferencie dissolução de transporte através de membrana: um soluto dissolvido pode ainda depender de canais ou transportadores para cruzá-la."
       ]
     },
     "Sais minerais": {
       "theory": [
-        "Íons minerais atuam no equilíbrio osmótico, sinalização, estrutura e catálise. Na⁺ e K⁺ contribuem para potenciais de membrana; Ca²⁺ participa da sinalização e de tecidos mineralizados."
+        "Íons minerais atuam no equilíbrio osmótico, sinalização, estrutura e catálise. Na⁺ e K⁺ contribuem para potenciais de membrana; Ca²⁺ participa da sinalização e de tecidos mineralizados.",
+        "Elementos minerais participam da estrutura e da regulação celular em diferentes formas químicas. Cálcio e fosfato integram estruturas mineralizadas em muitos organismos; íons sódio e potássio contribuem para gradientes eletroquímicos e excitabilidade; magnésio participa da estabilidade de moléculas e de reações enzimáticas. Ferro integra proteínas como hemoglobina e componentes de transporte de elétrons. As funções dependem da espécie química, localização e concentração, de modo que um elemento essencial pode causar desequilíbrios quando inadequadamente disponível. Íons dissolvidos contribuem para osmolaridade e equilíbrio de cargas. Alguns minerais atuam como cofatores, enquanto outros participam de sinalização ou estrutura. Organismos mantêm a composição iônica por transportadores, armazenamento e mecanismos de regulação. A presença de determinado elemento em um tecido não implica que esteja livre na forma iônica. Necessidades nutricionais e homeostase devem ser interpretadas no contexto do organismo."
       ],
       "worked": [
-        "O gradiente de Na⁺ pode fornecer energia para transporte secundário de glicose em células epiteliais."
+        "O gradiente de Na⁺ pode fornecer energia para transporte secundário de glicose em células epiteliais.",
+        "Em um modelo de neurônio, a concentração de K⁺ é maior no interior e a de Na⁺ é maior no exterior. A abertura seletiva de canais altera fluxos e potencial de membrana. A bomba de sódio e potássio contribui para manter os gradientes a longo prazo, demonstrando que sais minerais também participam de comunicação celular."
       ],
       "warnings": [
         "Minerais não fornecem energia metabólica como carboidratos e lipídios."
       ],
       "check": [
-        "Ferro integra grupos heme da hemoglobina."
+        "Ferro integra grupos heme da hemoglobina.",
+        "Explique por que o cálcio ósseo não corresponde integralmente ao cálcio livre do citoplasma. A forma mineralizada e o íon em sinalização pertencem a compartimentos e funções distintos."
       ]
     },
     "Carboidratos": {
       "theory": [
-        "Carboidratos incluem monossacarídeos, oligossacarídeos e polissacarídeos. Ligações glicosídicas unem unidades; funções incluem energia, reserva e estrutura."
+        "Carboidratos incluem monossacarídeos, oligossacarídeos e polissacarídeos. Ligações glicosídicas unem unidades; funções incluem energia, reserva e estrutura.",
+        "Carboidratos abrangem moléculas como monossacarídeos, dissacarídeos e polissacarídeos. Glicose é um importante substrato energético, mas açúcares também participam de reconhecimento celular e estrutura. Ligações glicosídicas conectam unidades de monossacarídeos; a orientação dessas ligações e a ramificação influenciam propriedades. Amido e glicogênio são reservas de glicose em diferentes organismos, enquanto celulose constitui componente estrutural importante da parede vegetal. Embora todos possam conter unidades derivadas de glicose, as ligações e a organização diferem, influenciando digestão e mobilização. O metabolismo de carboidratos integra vias de obtenção de energia, síntese e armazenamento. A glicemia em organismos animais é regulada por mecanismos fisiológicos, não sendo determinada apenas pela quantidade de açúcar ingerida. Nem todo carboidrato é doce ou prontamente digerível; propriedades nutricionais dependem da estrutura e do contexto alimentar."
       ],
       "worked": [
-        "Amido e celulose são polímeros de glicose, mas diferem nas ligações glicosídicas e na organização; humanos digerem amido, não celulose por enzimas próprias."
+        "Amido e celulose são polímeros de glicose, mas diferem nas ligações glicosídicas e na organização; humanos digerem amido, não celulose por enzimas próprias.",
+        "Compare amido e celulose. Ambos são polímeros de glicose, mas o amido apresenta ligações que enzimas digestivas humanas podem hidrolisar, enquanto a celulose possui ligações beta que não são hidrolisadas por enzimas humanas próprias. A diferença na conectividade explica por que a mesma unidade básica origina funções distintas."
       ],
       "warnings": [
         "Nem todo carboidrato é açúcar simples ou tem sabor doce."
       ],
       "check": [
-        "Glicogênio é importante reserva de glicose em animais."
+        "Glicogênio é importante reserva de glicose em animais.",
+        "Identifique glicogênio como reserva de carboidrato mobilizada principalmente em tecidos animais e celulose como componente estrutural vegetal. A função depende da estrutura do polímero, não apenas do monômero."
       ]
     },
     "Lipídios": {
       "theory": [
-        "Lipídios abrangem moléculas hidrofóbicas ou anfipáticas, como triacilgliceróis, fosfolipídios e esteróis. Participam de reservas energéticas, membranas e sinalização."
+        "Lipídios abrangem moléculas hidrofóbicas ou anfipáticas, como triacilgliceróis, fosfolipídios e esteróis. Participam de reservas energéticas, membranas e sinalização.",
+        "Lipídios constituem um conjunto heterogêneo de moléculas geralmente pouco solúveis em água ou com regiões hidrofóbicas importantes. Triacilgliceróis armazenam energia e são formados por glicerol ligado a ácidos graxos. Fosfolipídios apresentam regiões hidrofílicas e hidrofóbicas, favorecendo a formação de bicamadas em meio aquoso. Esteróis, como colesterol, participam de propriedades de membranas e servem de precursores para determinadas moléculas sinalizadoras. A presença de ligações duplas em cadeias de ácidos graxos pode alterar seu empacotamento e a fluidez das estruturas. Lipídios não formam uma única classe de polímeros repetitivos semelhante a proteínas ou ácidos nucleicos. Além da reserva energética, desempenham papéis em sinalização, isolamento e compartimentalização. A composição lipídica de uma membrana é regulada conforme tipo celular e condições. A densidade energética e a função biológica não devem ser confundidas com julgamentos gerais sobre alimentação."
       ],
       "worked": [
-        "Fosfolipídios formam bicamadas em água; triacilgliceróis acumulam-se em gotículas de reserva energética."
+        "Fosfolipídios formam bicamadas em água; triacilgliceróis acumulam-se em gotículas de reserva energética.",
+        "Em água, fosfolipídios podem organizar suas cabeças polares voltadas para o meio aquoso e suas caudas hidrofóbicas voltadas para o interior da bicamada. Triacilgliceróis, por outro lado, formam reservas hidrofóbicas em gotículas. Ambos são lipídios, mas a arquitetura molecular explica a diferença entre função estrutural e armazenamento."
       ],
       "warnings": [
         "Lipídios não constituem todos uma classe de polímeros de unidades repetidas."
       ],
       "check": [
-        "Colesterol influencia propriedades de membranas animais."
+        "Colesterol influencia propriedades de membranas animais.",
+        "Diferencie fosfolipídio de triacilglicerol quanto à função principal. A presença de uma região polar favorece a organização em membranas, enquanto estruturas predominantemente apolares favorecem armazenamento."
       ]
     },
     "Proteínas": {
       "theory": [
-        "Proteínas são cadeias de aminoácidos ligadas por ligações peptídicas, cuja conformação relaciona-se à função. Estruturas primária, secundária, terciária e, quando presente, quaternária descrevem níveis de organização."
+        "Proteínas são cadeias de aminoácidos ligadas por ligações peptídicas, cuja conformação relaciona-se à função. Estruturas primária, secundária, terciária e, quando presente, quaternária descrevem níveis de organização.",
+        "Proteínas são macromoléculas constituídas por aminoácidos ligados por ligações peptídicas. A sequência de aminoácidos define a estrutura primária e influencia o dobramento em estruturas secundárias e terciárias; associações de cadeias podem formar estrutura quaternária. Interações hidrofóbicas, ligações de hidrogênio, interações iônicas e pontes dissulfeto podem contribuir para estabilidade. A função depende da conformação e da dinâmica molecular, além das condições do ambiente. Proteínas atuam como enzimas, transportadores, receptores, anticorpos, componentes estruturais e motores celulares. Uma alteração na sequência pode afetar função, mas seu efeito depende da posição e do contexto. Temperatura e pH podem modificar interações e provocar perda de estrutura, sem necessariamente romper ligações peptídicas. A síntese proteica utiliza informação genética e ribossomos. Algumas proteínas exigem cofatores, modificações após tradução ou associação com outras cadeias para desempenhar sua função."
       ],
       "worked": [
-        "Hemoglobina adulta típica contém quatro subunidades e grupos heme que participam do transporte de oxigênio."
+        "Hemoglobina adulta típica contém quatro subunidades e grupos heme que participam do transporte de oxigênio.",
+        "A hemoglobina contém cadeias proteicas associadas a grupos heme e transporta oxigênio. Sua organização permite interação entre subunidades. Uma proteína estrutural como colágeno possui organização diferente e contribui para propriedades mecânicas dos tecidos. A comparação demonstra que proteínas compartilham unidades básicas, mas apresentam arquiteturas e funções específicas."
       ],
       "warnings": [
         "Nem toda proteína é enzima; há funções estruturais, de transporte e sinalização."
       ],
       "check": [
-        "A sequência de aminoácidos constitui a estrutura primária."
+        "A sequência de aminoácidos constitui a estrutura primária.",
+        "Explique por que proteínas desnaturadas podem perder atividade mesmo com a sequência de aminoácidos preservada: a reorganização tridimensional pode alterar o sítio funcional ou impedir interações necessárias."
       ]
     },
     "Enzimas": {
       "theory": [
-        "Enzimas catalisam reações ao favorecer caminhos com menor barreira de ativação. Atividade depende de substrato, temperatura, pH e inibidores, entre outros fatores."
+        "Enzimas catalisam reações ao favorecer caminhos com menor barreira de ativação. Atividade depende de substrato, temperatura, pH e inibidores, entre outros fatores.",
+        "Enzimas são catalisadores biológicos, em sua maioria proteínas, embora existam RNAs catalíticos. A ligação de substratos a regiões funcionais da enzima favorece caminhos reacionais com barreiras efetivas menores. Enzimas aceleram a aproximação ao equilíbrio, mas não alteram a diferença de energia livre entre estados nem a constante de equilíbrio. A atividade depende de temperatura, pH, disponibilidade de substrato e presença de reguladores ou cofatores. Em condições adequadas, aumentar substrato pode elevar a velocidade até uma região de saturação, quando os sítios catalíticos estão amplamente ocupados. Inibidores podem modificar atividade por diferentes mecanismos. A especificidade não implica necessariamente atuação sobre um único substrato em todas as condições. Temperaturas elevadas podem comprometer estrutura e atividade. O ajuste de fluxos metabólicos depende da regulação de várias enzimas e não somente de sua concentração. A atividade medida precisa ser referida a condições experimentais definidas."
       ],
       "worked": [
-        "Para cinética simples de Michaelis–Menten, v=Vmax[S]/(Km+[S]); quando [S]=Km, v=Vmax/2."
+        "Para cinética simples de Michaelis–Menten, v=Vmax[S]/(Km+[S]); quando [S]=Km, v=Vmax/2.",
+        "Em um ensaio hipotético, uma enzima produz 4 unidades de produto por minuto em baixa concentração de substrato, 8 em concentração intermediária e 9 em concentração alta. O ganho diminui conforme o substrato aumenta, comportamento compatível com aproximação da saturação. A adição de substrato não eleva indefinidamente a velocidade."
       ],
       "warnings": [
         "Enzimas não alteram a constante termodinâmica de equilíbrio da reação."
       ],
       "check": [
-        "A saturação de sítios ativos explica o limite de velocidade em altas concentrações de substrato."
+        "A saturação de sítios ativos explica o limite de velocidade em altas concentrações de substrato.",
+        "Diferencie inibição de desnaturação: um inibidor pode reduzir a atividade por interação reversível ou outro mecanismo, enquanto desnaturação envolve alteração da estrutura molecular organizada."
       ]
     },
     "Ácidos nucleicos": {
       "theory": [
-        "DNA e RNA são polímeros de nucleotídeos unidos por ligações fosfodiéster. DNA contém desoxirribose e geralmente timina; RNA contém ribose e geralmente uracila."
+        "DNA e RNA são polímeros de nucleotídeos unidos por ligações fosfodiéster. DNA contém desoxirribose e geralmente timina; RNA contém ribose e geralmente uracila.",
+        "DNA e RNA são polímeros de nucleotídeos, cada um constituído por açúcar, fosfato e base nitrogenada. No DNA, o açúcar é desoxirribose; no RNA, ribose. As cadeias possuem direção química definida pelas extremidades 5′ e 3′. DNA celular geralmente apresenta duas cadeias antiparalelas complementares, com pareamento A–T e G–C em regiões típicas. RNA possui uracila em lugar de timina na composição usual e pode formar estruturas variadas por pareamento intramolecular. A informação genética está associada à sequência de nucleotídeos. Replicação copia DNA, transcrição produz RNA a partir de molde e tradução utiliza RNA mensageiro na síntese de polipeptídeos. RNAs também exercem funções estruturais, regulatórias e catalíticas. Nem todo DNA corresponde a genes codificadores de proteínas, e nem todo RNA é mensageiro. A complementaridade permite cópia e reconhecimento molecular, mas a estabilidade depende de várias interações."
       ],
       "worked": [
-        "Em DNA dupla fita com 30% de adenina, há aproximadamente 30% de timina e 20% de cada guanina e citosina."
+        "Em DNA dupla fita com 30% de adenina, há aproximadamente 30% de timina e 20% de cada guanina e citosina.",
+        "Para a sequência de DNA 5′-ATGC-3′, a cadeia complementar antiparalela é 3′-TACG-5′. Escrevendo essa segunda cadeia no sentido 5′ para 3′, obtém-se 5′-GCAT-3′. A orientação é essencial: simplesmente trocar bases sem indicar as extremidades pode produzir uma representação ambígua."
       ],
       "warnings": [
         "As relações de Chargaff não se aplicam automaticamente a toda molécula de RNA de fita simples."
       ],
       "check": [
-        "Nucleotídeo contém base nitrogenada, açúcar e fosfato."
+        "Nucleotídeo contém base nitrogenada, açúcar e fosfato.",
+        "Explique a diferença entre nucleotídeo e ácido nucleico: nucleotídeos são unidades químicas, enquanto DNA e RNA são cadeias ligadas por ligações fosfodiéster e apresentam funções dependentes de sequência."
       ]
     },
     "ATP": {
       "theory": [
-        "ATP participa do acoplamento energético celular. Sua hidrólise pode favorecer processos endergônicos quando as reações são mecanisticamente acopladas."
+        "ATP participa do acoplamento energético celular. Sua hidrólise pode favorecer processos endergônicos quando as reações são mecanisticamente acopladas.",
+        "Adenosina trifosfato, ATP, participa do acoplamento de processos celulares por meio de reações envolvendo transferência de grupos fosfato e hidrólise. A transformação ATP em ADP e fosfato inorgânico pode apresentar variação de energia livre favorável nas condições celulares, permitindo acoplamento a processos que isoladamente seriam desfavoráveis. Não é correto afirmar que romper uma ligação libera energia por si só; o balanço depende das energias e interações de reagentes e produtos. ATP é continuamente regenerado em vias metabólicas, não funcionando como principal reserva energética de longo prazo. Fosforilação em nível de substrato e fosforilação oxidativa são mecanismos de formação de ATP em contextos distintos; fotofosforilação ocorre em organismos fotossintéticos. Motores moleculares, transportadores e síntese de moléculas podem utilizar acoplamento energético. A disponibilidade de ATP depende da taxa de produção e consumo, e seu valor energético efetivo varia com composição e condições celulares."
       ],
       "worked": [
-        "Bombas iônicas utilizam hidrólise de ATP para transportar íons contra gradientes eletroquímicos; o ATP é regenerado por vias metabólicas."
+        "Bombas iônicas utilizam hidrólise de ATP para transportar íons contra gradientes eletroquímicos; o ATP é regenerado por vias metabólicas.",
+        "Um transportador hipotético hidrolisa uma molécula de ATP por ciclo e desloca dois íons por ciclo. Para transportar 600 íons nesse modelo ideal, são necessários 300 ciclos e 300 moléculas de ATP. A relação mostra acoplamento estequiométrico; não representa uma regra geral para todos os transportadores celulares."
       ],
       "warnings": [
         "A energia útil decorre do balanço da reação de hidrólise, não simplesmente de romper uma ligação."
       ],
       "check": [
-        "ATP é intermediário energético, não principal reserva de longo prazo."
+        "ATP é intermediário energético, não principal reserva de longo prazo.",
+        "Explique por que ATP precisa ser regenerado continuamente. Sua utilização acompanha a demanda imediata, enquanto moléculas como glicogênio e lipídios podem constituir reservas de energia química."
       ]
     },
     "pH celular": {
       "theory": [
-        "O pH mede atividade de íons hidrogênio em escala logarítmica. Compartimentos celulares mantêm faixas de pH próprias por tampões, transportadores e metabolismo."
+        "O pH mede atividade de íons hidrogênio em escala logarítmica. Compartimentos celulares mantêm faixas de pH próprias por tampões, transportadores e metabolismo.",
+        "O pH expressa de forma logarítmica a atividade de íons hidrogênio. Uma diferença de uma unidade representa mudança de dez vezes nessa atividade, quando comparadas condições adequadas. Células mantêm diferentes valores de pH em compartimentos conforme suas funções: citosol, lisossomos e outras estruturas possuem ambientes químicos distintos. Sistemas tampão reduzem variações diante de pequenas adições de ácido ou base; transportadores e vias metabólicas também contribuem para regulação. O pH modifica a protonação de grupos químicos de proteínas, podendo afetar estrutura, ligação de substratos e atividade enzimática. Alterações extremas podem comprometer a função celular. Não existe um pH único ideal para todas as enzimas ou organelas. A capacidade tampão é limitada e não significa ausência de mudança. A interpretação de medidas requer distinguir pH do meio extracelular, do interior celular e de compartimentos específicos, além de considerar temperatura e método."
       ],
       "worked": [
-        "Lisossomos apresentam interior ácido, favorecendo atividade de hidrolases; uma mudança de pH 7 para 6 representa aumento de dez vezes na atividade de H⁺."
+        "Lisossomos apresentam interior ácido, favorecendo atividade de hidrolases; uma mudança de pH 7 para 6 representa aumento de dez vezes na atividade de H⁺.",
+        "Em um exemplo didático, compartimento A apresenta pH 7 e B apresenta pH 5. A atividade de íons hidrogênio em B é aproximadamente cem vezes maior. Uma enzima adaptada ao ambiente B pode apresentar atividade reduzida em A, mas isso depende de sua estrutura e do perfil experimental de atividade."
       ],
       "warnings": [
         "Não suponha que todos os compartimentos celulares possuam pH 7."
       ],
       "check": [
-        "Alterações de pH podem modificar protonação e atividade de proteínas."
+        "Alterações de pH podem modificar protonação e atividade de proteínas.",
+        "Diferencie pH de concentração total de ácido. A força de ionização, a presença de tampões e os equilíbrios determinam a atividade de íons hidrogênio; soluções de mesma concentração podem ter pH diferente."
       ]
     },
     "Desnaturação": {
       "theory": [
-        "Desnaturação altera a conformação de macromoléculas, frequentemente prejudicando função. Pode decorrer de temperatura, pH ou agentes químicos e ser reversível ou irreversível."
+        "Desnaturação altera a conformação de macromoléculas, frequentemente prejudicando função. Pode decorrer de temperatura, pH ou agentes químicos e ser reversível ou irreversível.",
+        "Desnaturação é a alteração da organização tridimensional de macromoléculas, particularmente proteínas e ácidos nucleicos, em resposta a condições que perturbam interações estruturais. Em proteínas, mudanças de temperatura, pH ou composição do meio podem afetar ligações de hidrogênio, interações iônicas e hidrofóbicas, levando à perda de conformação funcional. A estrutura primária pode permanecer preservada quando as ligações peptídicas não são hidrolisadas. Algumas moléculas recuperam parte da estrutura após retorno a condições adequadas; outras agregam ou sofrem alterações irreversíveis. A desnaturação do DNA envolve separação de cadeias complementares, sem exigir ruptura do esqueleto covalente. Desnaturação difere de degradação química, que pode romper ligações da cadeia. A função biológica depende do ambiente e da dinâmica estrutural, e a temperatura de desnaturação não é universal. Métodos analíticos podem distinguir perda de atividade, alteração conformacional e agregação."
       ],
       "worked": [
-        "Ao cozinhar clara de ovo, proteínas sofrem mudanças conformacionais e agregação, tornando o material opaco."
+        "Ao cozinhar clara de ovo, proteínas sofrem mudanças conformacionais e agregação, tornando o material opaco.",
+        "Ao aquecer uma clara de ovo, proteínas podem perder conformações originais e agregar, mudando transparência e textura. Isso não significa que todos os aminoácidos tenham sido separados. Em um ensaio enzimático, redução de atividade após aquecimento sugere alteração funcional, mas controles adicionais são necessários para identificar o mecanismo."
       ],
       "warnings": [
         "Desnaturação proteica não implica necessariamente hidrólise das ligações peptídicas."
       ],
       "check": [
-        "Uma enzima desnaturada pode perder a organização do sítio ativo."
+        "Uma enzima desnaturada pode perder a organização do sítio ativo.",
+        "Compare desnaturação e hidrólise proteica. A primeira pode preservar a sequência covalente; a segunda rompe ligações peptídicas e produz fragmentos menores ou aminoácidos, conforme sua extensão."
       ]
     }
   },
   "Citologia Avançada": {
     "Membrana plasmática": {
       "theory": [
-        "O modelo do mosaico fluido descreve bicamada lipídica com proteínas associadas, distribuídas de forma dinâmica e assimétrica. A permeabilidade seletiva regula trocas e sinalização."
+        "O modelo do mosaico fluido descreve bicamada lipídica com proteínas associadas, distribuídas de forma dinâmica e assimétrica. A permeabilidade seletiva regula trocas e sinalização.",
+        "A membrana plasmática é uma bicamada lipídica associada a proteínas e carboidratos que estabelece uma fronteira seletiva entre célula e ambiente. O modelo do mosaico fluido descreve mobilidade lateral de componentes, embora sua distribuição seja organizada e limitada por interações com estruturas celulares. Fosfolipídios anfipáticos orientam regiões polares para meios aquosos e caudas hidrofóbicas para o interior da bicamada. Proteínas integrais e periféricas participam de transporte, sinalização, adesão e atividade enzimática. Carboidratos associados a lipídios e proteínas podem contribuir para reconhecimento. A permeabilidade depende de tamanho, polaridade e carga das moléculas, além da presença de canais e transportadores. Colesterol influencia propriedades físicas de muitas membranas animais. A assimetria entre faces é funcionalmente relevante. Membranas não são barreiras rígidas nem igualmente permeáveis a todos os solutos."
       ],
       "worked": [
-        "O₂ atravessa a bicamada por difusão; íons como Na⁺ normalmente necessitam de proteínas de transporte."
+        "O₂ atravessa a bicamada por difusão; íons como Na⁺ normalmente necessitam de proteínas de transporte.",
+        "Em um modelo de célula, oxigênio pode atravessar a bicamada por difusão, enquanto Na⁺ depende principalmente de proteínas de transporte. A carga do íon dificulta sua passagem pela região hidrofóbica. A abertura de um canal modifica seletivamente o fluxo, sem que seja necessário tornar toda a membrana permeável."
       ],
       "warnings": [
         "A membrana não é parede rígida nem barreira impermeável."
       ],
       "check": [
-        "Fosfolipídios possuem regiões hidrofílicas e hidrofóbicas."
+        "Fosfolipídios possuem regiões hidrofílicas e hidrofóbicas.",
+        "Explique a função da bicamada e das proteínas: lipídios estabelecem a barreira básica, enquanto proteínas permitem trocas específicas, comunicação e outras funções que dependem da estrutura celular."
       ]
     },
     "Difusão simples": {
       "theory": [
-        "Difusão simples é transporte passivo associado ao movimento térmico e ao gradiente de potencial químico, sem transportador específico. Em condições usuais, ocorre fluxo líquido da maior para a menor concentração."
+        "Difusão simples é transporte passivo associado ao movimento térmico e ao gradiente de potencial químico, sem transportador específico. Em condições usuais, ocorre fluxo líquido da maior para a menor concentração.",
+        "Difusão simples corresponde ao movimento líquido de partículas favorecido por um gradiente de potencial químico, decorrente de movimentos térmicos aleatórios. Em modelos de soluções ideais, partículas tendem a se distribuir de regiões de maior concentração para regiões de menor concentração. A passagem pela bicamada sem proteína transportadora é favorecida para determinadas moléculas pequenas e apolares. O fluxo depende do gradiente, área disponível, distância de difusão e permeabilidade. Ao atingir equilíbrio, as partículas continuam em movimento, mas não há fluxo líquido na direção considerada. Difusão simples não consome ATP diretamente e não transporta soluto contra seu gradiente eletroquímico. Em sistemas biológicos, gradientes podem ser mantidos por metabolismo ou transporte em outras regiões. Íons e moléculas polares frequentemente exigem proteínas específicas. A difusão facilitada também é passiva, mas utiliza canais ou transportadores e não deve ser confundida com difusão simples."
       ],
       "worked": [
-        "O₂ atravessa a membrana celular quando há gradiente favorável; ao atingir equilíbrio, movimentos microscópicos continuam sem fluxo líquido."
+        "O₂ atravessa a membrana celular quando há gradiente favorável; ao atingir equilíbrio, movimentos microscópicos continuam sem fluxo líquido.",
+        "Em um modelo com área e permeabilidade fixas, a diferença de concentração de O₂ entre dois lados da membrana diminui de 8 para 4 unidades. Se o fluxo for proporcional ao gradiente, sua magnitude cai pela metade. No equilíbrio, moléculas ainda atravessam nos dois sentidos, mas os fluxos se compensam."
       ],
       "warnings": [
         "Equilíbrio não implica imobilidade molecular."
       ],
       "check": [
-        "A difusão simples não exige hidrólise direta de ATP."
+        "A difusão simples não exige hidrólise direta de ATP.",
+        "Diferencie difusão simples de transporte ativo: a primeira segue a tendência espontânea do gradiente; o segundo pode promover deslocamento contra o gradiente mediante acoplamento energético."
       ]
     },
     "Osmose": {
       "theory": [
-        "Osmose é movimento líquido de água através de membrana seletivamente permeável, governado pela diferença de potencial químico da água. Tonicidade depende especialmente dos solutos não permeantes."
+        "Osmose é movimento líquido de água através de membrana seletivamente permeável, governado pela diferença de potencial químico da água. Tonicidade depende especialmente dos solutos não permeantes.",
+        "Osmose é o transporte líquido de água através de uma barreira seletiva em resposta a diferenças de potencial químico da água. Em situações escolares, a água tende a se deslocar para o compartimento de maior concentração efetiva de solutos que não atravessam livremente a membrana, quando outras condições são equivalentes. Pressão hidrostática pode contrabalançar a tendência osmótica. Tonicidade descreve o efeito de uma solução sobre o volume celular e depende principalmente da permeabilidade dos solutos considerados; não é idêntica à osmolaridade total em todos os casos. Células animais podem inchar ou encolher conforme o meio, enquanto a parede de células vegetais limita expansão e contribui para turgor. Aquaporinas podem acelerar transporte de água. Osmose é passiva e não exige consumo direto de ATP, embora células utilizem energia para regular concentrações iônicas e volume."
       ],
       "worked": [
-        "Uma hemácia em meio fortemente hipotônico pode ganhar água e romper-se; célula vegetal pode tornar-se túrgida devido à parede celular."
+        "Uma hemácia em meio fortemente hipotônico pode ganhar água e romper-se; célula vegetal pode tornar-se túrgida devido à parede celular.",
+        "Uma hemácia é colocada em três meios idealizados com solutos impermeantes: isotônico, hipotônico e hipertônico. No isotônico, o volume permanece aproximadamente constante. No hipotônico, entra água e a célula aumenta de volume; no hipertônico, sai água e a célula encolhe. O resultado depende da permeabilidade e das condições iniciais."
       ],
       "warnings": [
         "Osmolaridade e tonicidade não são necessariamente equivalentes."
       ],
       "check": [
-        "Em meio hipertônico, uma célula animal tende a perder água."
+        "Em meio hipertônico, uma célula animal tende a perder água.",
+        "Explique por que uma célula vegetal túrgida não necessariamente sofre ruptura em meio hipotônico. Sua parede oferece resistência mecânica e permite que pressão interna contrabalance a entrada de água."
       ]
     },
     "Transporte ativo": {
       "theory": [
-        "Transporte ativo desloca substâncias contra gradientes eletroquímicos mediante acoplamento a fonte de energia. O primário pode usar ATP diretamente; o secundário utiliza outro gradiente."
+        "Transporte ativo desloca substâncias contra gradientes eletroquímicos mediante acoplamento a fonte de energia. O primário pode usar ATP diretamente; o secundário utiliza outro gradiente.",
+        "Transporte ativo permite mover espécies através de membranas contra sua tendência eletroquímica por acoplamento a uma fonte de energia. No transporte ativo primário, proteínas podem utilizar diretamente a hidrólise de ATP, como a bomba Na⁺/K⁺ em muitas células animais. No transporte ativo secundário, o movimento favorável de uma espécie é acoplado ao movimento desfavorável de outra. Simporte transporta espécies no mesmo sentido, enquanto antiporte as desloca em sentidos opostos. Gradientes eletroquímicos combinam diferenças de concentração e potencial elétrico; para íons, considerar apenas concentração pode ser insuficiente. Canais geralmente possibilitam transporte passivo, enquanto transportadores podem apresentar diferentes mecanismos. A regulação do transporte contribui para volume, sinalização e absorção de nutrientes. O transporte vesicular envolve remodelação de membrana e deve ser distinguido do transporte de pequenos solutos por proteínas. O consumo energético depende do mecanismo e da estequiometria."
       ],
       "worked": [
-        "A Na⁺/K⁺-ATPase transporta tipicamente três Na⁺ para fora e dois K⁺ para dentro por ATP hidrolisado."
+        "A Na⁺/K⁺-ATPase transporta tipicamente três Na⁺ para fora e dois K⁺ para dentro por ATP hidrolisado.",
+        "A bomba Na⁺/K⁺ típica transporta três Na⁺ para fora e dois K⁺ para dentro por ATP hidrolisado. Em 100 ciclos ideais, desloca 300 Na⁺ para fora e 200 K⁺ para dentro, consumindo 100 ATP. O saldo de cargas positivas transportadas para fora é 100, contribuindo para seu caráter eletrogênico."
       ],
       "warnings": [
         "Nem todo transporte ativo hidrolisa ATP diretamente na proteína transportadora."
       ],
       "check": [
-        "Simporte de Na⁺ e glicose pode usar energia do gradiente de Na⁺."
+        "Simporte de Na⁺ e glicose pode usar energia do gradiente de Na⁺.",
+        "Explique como um gradiente de Na⁺ pode fornecer energia para captar outro soluto. O movimento favorável do íon é acoplado ao transporte do soluto, caracterizando transporte ativo secundário."
       ]
     },
     "Mitocôndrias": {
       "theory": [
-        "Mitocôndrias participam da respiração aeróbia, metabolismo e regulação da morte celular. A cadeia respiratória na membrana interna gera gradiente de prótons usado pela ATP sintase."
+        "Mitocôndrias participam da respiração aeróbia, metabolismo e regulação da morte celular. A cadeia respiratória na membrana interna gera gradiente de prótons usado pela ATP sintase.",
+        "Mitocôndrias são organelas envolvidas em numerosas funções metabólicas, incluindo produção de ATP por fosforilação oxidativa em muitas células eucarióticas. Possuem membrana externa e interna; a interna forma cristas e mantém gradientes eletroquímicos de prótons. Na matriz ocorrem etapas metabólicas, como o ciclo do ácido cítrico em condições apropriadas. Elétrons provenientes de equivalentes redutores passam por complexos da cadeia respiratória, e a energia associada contribui para bombear prótons. O retorno de prótons pela ATP sintase pode favorecer síntese de ATP. Oxigênio atua como aceptor final de elétrons na respiração aeróbia mitocondrial típica. Mitocôndrias possuem genoma e ribossomos próprios, mas dependem amplamente de genes nucleares. Sua origem evolutiva relaciona-se à endossimbiose. A quantidade, forma e distribuição variam conforme tipo celular. Nem todo ATP celular é produzido em mitocôndrias, pois vias citosólicas também contribuem."
       ],
       "worked": [
-        "Elétrons de NADH chegam à cadeia transportadora; oxigênio atua como aceptor final, formando água. O gradiente impulsiona síntese de ATP."
+        "Elétrons de NADH chegam à cadeia transportadora; oxigênio atua como aceptor final, formando água. O gradiente impulsiona síntese de ATP.",
+        "Uma célula hipotética aumenta sua demanda de ATP durante atividade contrátil. Com substratos e oxigênio disponíveis, a respiração mitocondrial pode aumentar para atender parte dessa demanda. Se o gradiente de prótons se dissipa sem passar pela ATP sintase, a eficiência de acoplamento diminui, mesmo que determinadas etapas de transporte eletrônico continuem."
       ],
       "warnings": [
         "Glicólise ocorre no citosol, não na matriz mitocondrial."
       ],
       "check": [
-        "Cristas ampliam a área da membrana interna."
+        "Cristas ampliam a área da membrana interna.",
+        "Diferencie a matriz mitocondrial da membrana interna quanto à função. A matriz abriga várias reações metabólicas; a membrana interna mantém componentes da cadeia respiratória e ATP sintase."
       ]
     },
     "Ribossomos": {
       "theory": [
-        "Ribossomos são complexos de RNA ribossômico e proteínas que traduzem RNA mensageiro. Ribossomos livres e associados ao retículo participam da produção de proteínas com destinos distintos."
+        "Ribossomos são complexos de RNA ribossômico e proteínas que traduzem RNA mensageiro. Ribossomos livres e associados ao retículo participam da produção de proteínas com destinos distintos.",
+        "Ribossomos são complexos de RNA ribossômico e proteínas que realizam tradução de RNA mensageiro em cadeias polipeptídicas. Possuem subunidades que se associam durante a síntese. RNAs transportadores carregam aminoácidos e reconhecem códons por meio de anticódons complementares. A atividade catalítica de formação da ligação peptídica envolve RNA ribossômico, exemplificando função catalítica do RNA. Ribossomos livres no citosol produzem muitas proteínas citosólicas e destinadas a outros compartimentos; ribossomos associados ao retículo rugoso traduzem proteínas com sinais de direcionamento apropriados. A distinção resulta do destino da proteína em síntese, e não de classes permanentemente diferentes de ribossomos citosólicos. Procariontes possuem ribossomos sem organelas membranosas, enquanto mitocôndrias e cloroplastos também apresentam sistemas de tradução próprios. Ribossomos não fabricam DNA nem determinam autonomamente a sequência da proteína. O processo requer energia, aminoácidos e fatores auxiliares."
       ],
       "worked": [
-        "Uma proteína secretada geralmente começa a ser traduzida no citosol e é direcionada ao retículo rugoso por uma sequência sinal."
+        "Uma proteína secretada geralmente começa a ser traduzida no citosol e é direcionada ao retículo rugoso por uma sequência sinal.",
+        "Considere um RNA mensageiro hipotético com três códons que especificam aminoácidos, seguidos de um códon de parada. Na tradução ideal, três aminoácidos são incorporados antes do término; o códon de parada não acrescenta um quarto aminoácido. Fatores de terminação promovem a liberação da cadeia sintetizada."
       ],
       "warnings": [
         "Ribossomos não são organelas delimitadas por membrana."
       ],
       "check": [
-        "A ligação peptídica é catalisada pelo centro ribossômico rico em rRNA."
+        "A ligação peptídica é catalisada pelo centro ribossômico rico em rRNA.",
+        "Explique por que células secretoras costumam apresentar retículo rugoso desenvolvido. Muitas proteínas destinadas à secreção são sintetizadas em ribossomos associados ao retículo e encaminhadas pela via secretora."
       ]
     },
     "Retículo endoplasmático": {
       "theory": [
-        "Retículo rugoso participa da síntese e processamento inicial de proteínas secretadas e de membrana. Retículo liso participa de síntese lipídica, regulação de cálcio e outras funções dependentes do tipo celular."
+        "Retículo rugoso participa da síntese e processamento inicial de proteínas secretadas e de membrana. Retículo liso participa de síntese lipídica, regulação de cálcio e outras funções dependentes do tipo celular.",
+        "O retículo endoplasmático é uma rede de membranas interligadas no citoplasma de células eucarióticas. O retículo rugoso apresenta ribossomos associados à superfície citosólica e participa da síntese e do processamento inicial de proteínas destinadas à secreção, membranas e certos compartimentos. Proteínas ingressam na via conforme sinais de direcionamento, passam por dobramento e mecanismos de controle de qualidade. O retículo liso participa de síntese de lipídios, metabolismo de determinadas substâncias e armazenamento de cálcio em tipos celulares específicos. As duas regiões integram um sistema dinâmico, e sua abundância varia com a especialização celular. Em células musculares, o retículo sarcoplasmático é especializado na regulação de cálcio para contração. Vesículas transportam componentes entre retículo e Golgi. O retículo não substitui ribossomos na formação da cadeia polipeptídica, nem funciona sozinho na secreção. Alterações na capacidade de processamento podem desencadear respostas celulares ao estresse."
       ],
       "worked": [
-        "Células produtoras de hormônios esteroides frequentemente apresentam retículo liso desenvolvido; células secretoras de proteínas possuem retículo rugoso abundante."
+        "Células produtoras de hormônios esteroides frequentemente apresentam retículo liso desenvolvido; células secretoras de proteínas possuem retículo rugoso abundante.",
+        "Em uma célula secretora, um polipeptídeo com sinal apropriado é produzido por ribossomo associado ao retículo rugoso, entra na via secretora e passa por dobramento. Depois pode ser transportado em vesículas ao Golgi. Uma célula especializada em síntese de esteroides pode apresentar maior desenvolvimento de regiões lisas."
       ],
       "warnings": [
         "Proteínas são sintetizadas pelos ribossomos, não pela membrana do retículo isoladamente."
       ],
       "check": [
-        "O retículo sarcoplasmático participa do controle de Ca²⁺ muscular."
+        "O retículo sarcoplasmático participa do controle de Ca²⁺ muscular.",
+        "Diferencie retículo rugoso e liso sem tratá-los como estruturas isoladas: a rede apresenta regiões especializadas, e suas funções dependem do conjunto de proteínas e processos celulares."
       ]
     },
     "Complexo golgiense": {
       "theory": [
-        "Golgi recebe materiais do retículo, modifica glicanos e classifica proteínas e lipídios para diferentes destinos. Possui polaridade funcional entre faces cis e trans."
+        "Golgi recebe materiais do retículo, modifica glicanos e classifica proteínas e lipídios para diferentes destinos. Possui polaridade funcional entre faces cis e trans.",
+        "O complexo de Golgi consiste em compartimentos membranosos organizados que recebem, modificam e distribuem proteínas e lipídios provenientes de diferentes vias. A região cis geralmente recebe tráfego do retículo endoplasmático, e regiões posteriores participam de processamento e seleção de destinos. Modificações de carboidratos associados a proteínas e lipídios podem ocorrer durante o percurso. A rede trans-Golgi organiza encaminhamento a membrana plasmática, secreção e compartimentos endossômicos, conforme sinais de direcionamento. Vesículas e mecanismos de fusão permitem trânsito seletivo, e modelos de maturação de cisternas explicam aspectos da dinâmica. Golgi não sintetiza polipeptídeos por tradução; recebe proteínas produzidas em ribossomos. A atividade e a organização variam entre tipos celulares, especialmente células secretoras. O tráfego depende de proteínas de reconhecimento e controle de qualidade. A distribuição adequada é essencial porque a localização de uma proteína contribui para sua função."
       ],
       "worked": [
-        "Uma glicoproteína secretada pode passar pelo retículo, Golgi e vesículas que se fundem à membrana plasmática por exocitose."
+        "Uma glicoproteína secretada pode passar pelo retículo, Golgi e vesículas que se fundem à membrana plasmática por exocitose.",
+        "Uma proteína destinada ao exterior celular percorre a via retículo–Golgi–vesícula secretora. Após processamento e seleção, a vesícula pode fundir-se à membrana plasmática, liberando seu conteúdo. Se o encaminhamento falhar, uma proteína sintetizada corretamente pode não chegar ao local em que deveria atuar."
       ],
       "warnings": [
         "Golgi não traduz RNA mensageiro nem produz todas as proteínas."
       ],
       "check": [
-        "A face cis recebe grande parte do tráfego vindo do retículo."
+        "A face cis recebe grande parte do tráfego vindo do retículo.",
+        "Explique por que o Golgi é associado à modificação e distribuição, não à tradução. A sequência de aminoácidos é formada no ribossomo; o Golgi participa de processamento posterior e encaminhamento."
       ]
     },
     "Lisossomos": {
       "theory": [
-        "Lisossomos são compartimentos ácidos contendo hidrolases que degradam macromoléculas provenientes de endocitose e autofagia. Produtos podem retornar ao metabolismo celular."
+        "Lisossomos são compartimentos ácidos contendo hidrolases que degradam macromoléculas provenientes de endocitose e autofagia. Produtos podem retornar ao metabolismo celular.",
+        "Lisossomos são compartimentos membranosos com enzimas hidrolíticas que degradam diversos materiais celulares em condições internas apropriadas, geralmente ácidas. Bombas de prótons contribuem para manutenção do pH luminal. Materiais endocitados podem alcançar compartimentos degradativos por uma rede de endossomos; componentes internos também podem ser encaminhados por autofagia. Produtos de degradação, como aminoácidos e outras unidades, podem retornar ao metabolismo celular. A membrana lisossômica contribui para compartimentalizar enzimas e preservar condições funcionais. Deficiências em enzimas ou transportadores específicos podem causar acúmulo de substratos, ilustrando a importância da reciclagem intracelular. Lisossomos não são estruturas destinadas simplesmente à autodestruição indiscriminada: integram processos regulados de renovação e sinalização. Em plantas, vacúolos líticos desempenham funções relacionadas. A presença de hidrolases não implica atividade idêntica em todo pH ou contra qualquer substrato."
       ],
       "worked": [
-        "Uma organela danificada pode ser envolvida por autofagossomo que posteriormente se funde a compartimentos lisossômicos para degradação."
+        "Uma organela danificada pode ser envolvida por autofagossomo que posteriormente se funde a compartimentos lisossômicos para degradação.",
+        "Uma célula incorpora partículas por endocitose e as encaminha a compartimentos endossômicos que interagem com a via lisossômica. Enzimas degradam componentes suscetíveis e moléculas resultantes podem ser reaproveitadas. Se uma enzima específica estiver ausente, o substrato correspondente pode acumular, enquanto outras vias degradativas permanecem ativas."
       ],
       "warnings": [
         "Autofagia não é necessariamente morte celular; também promove manutenção e reciclagem."
       ],
       "check": [
-        "Bombas de prótons contribuem para acidificação lisossômica."
+        "Bombas de prótons contribuem para acidificação lisossômica.",
+        "Diferencie autofagia de endocitose. A primeira encaminha componentes internos para reciclagem; a segunda internaliza materiais ou porções de membrana a partir do ambiente extracelular."
       ]
     },
     "Cloroplastos": {
       "theory": [
-        "Cloroplastos realizam fotossíntese em plantas e algas fotossintéticas. Reações luminosas nos tilacoides produzem ATP e NADPH; o ciclo de Calvin no estroma fixa carbono."
+        "Cloroplastos realizam fotossíntese em plantas e algas fotossintéticas. Reações luminosas nos tilacoides produzem ATP e NADPH; o ciclo de Calvin no estroma fixa carbono.",
+        "Cloroplastos são plastídios associados à fotossíntese em plantas e algas de diversas linhagens. Possuem envelope membranoso e sistema interno de tilacoides, onde complexos fotossintéticos convertem energia luminosa em formas químicas utilizáveis. A transferência de elétrons e o gradiente de prótons sustentam produção de ATP, enquanto NADPH fornece poder redutor. Em organismos com fotossíntese oxigênica, o oxigênio liberado deriva da oxidação da água. No estroma, o ciclo de Calvin utiliza ATP e NADPH para incorporar carbono inorgânico a moléculas orgânicas. O processo não transforma luz diretamente em matéria: incorpora átomos de fontes materiais utilizando energia luminosa. Cloroplastos possuem genoma próprio e origem endossimbiótica, mas dependem amplamente de produtos gênicos nucleares. Nem todas as células vegetais possuem cloroplastos desenvolvidos, e plantas também realizam respiração celular. A distribuição de pigmentos e estruturas influencia a captação de luz."
       ],
       "worked": [
-        "A fotólise da água no fotossistema II fornece elétrons e libera O₂; ATP e NADPH contribuem para a redução de carbono no estroma."
+        "A fotólise da água no fotossistema II fornece elétrons e libera O₂; ATP e NADPH contribuem para a redução de carbono no estroma.",
+        "Em uma célula fotossintética, a iluminação favorece processos nos tilacoides que disponibilizam ATP e NADPH. Essas moléculas são utilizadas em reações de fixação de carbono no estroma. Na ausência prolongada de luz, a disponibilidade de energia para essas etapas pode diminuir. A planta ainda pode mobilizar reservas e realizar respiração."
       ],
       "warnings": [
         "O oxigênio liberado na fotossíntese oxigênica provém da água, não do CO₂."
       ],
       "check": [
-        "Cloroplastos possuem DNA próprio, mas dependem de numerosos genes nucleares."
+        "Cloroplastos possuem DNA próprio, mas dependem de numerosos genes nucleares.",
+        "Identifique a origem do oxigênio liberado na fotossíntese oxigênica: água. O carbono incorporado às moléculas orgânicas provém de CO₂, mostrando que os fluxos de matéria têm origens distintas."
       ]
     }
   },
   "Divisão Celular": {
     "Ciclo celular": {
       "theory": [
-        "O ciclo celular eucariótico inclui G1, S, G2 e fase M em células proliferativas. Pontos de controle e complexos ciclina-CDK coordenam progressão e integridade do DNA."
+        "O ciclo celular eucariótico inclui G1, S, G2 e fase M em células proliferativas. Pontos de controle e complexos ciclina-CDK coordenam progressão e integridade do DNA.",
+        "O ciclo celular compreende etapas de crescimento, duplicação do material genético e divisão, com mecanismos que coordenam a progressão. A interfase inclui G1, S e G2 em muitas células proliferativas; a fase M inclui divisão nuclear mitótica e, geralmente, citocinese. Em G1, células crescem e avaliam condições; em S, replicam DNA; em G2, preparam-se para a divisão. Pontos de controle integram informações sobre integridade do DNA, conclusão da replicação e ligação dos cromossomos ao fuso. Ciclinas e quinases dependentes de ciclinas participam da regulação. Algumas células entram em estados de quiescência ou diferenciação, com baixa ou nenhuma proliferação. A duração varia entre tipos celulares e condições, e o ciclo não representa um cronômetro fixo. A replicação de DNA duplica o conteúdo genético, mas não altera imediatamente o número de cromossomos quando cromátides permanecem unidas."
       ],
       "worked": [
-        "Uma célula diploide com 2n=4 tem quatro cromossomos em G1; após S, continua com quatro cromossomos duplicados e oito cromátides."
+        "Uma célula diploide com 2n=4 tem quatro cromossomos em G1; após S, continua com quatro cromossomos duplicados e oito cromátides.",
+        "Uma célula diploide hipotética com 2n=6 possui seis cromossomos em G1. Após S, continua com seis cromossomos duplicados, constituídos por doze cromátides. Após mitose e citocinese adequadas, cada célula-filha recebe seis cromossomos não duplicados. A quantidade de DNA varia ao longo do ciclo sem mudança necessária de ploidia."
       ],
       "warnings": [
         "Duplicação de DNA não equivale à duplicação imediata do número de cromossomos."
       ],
       "check": [
-        "G0 pode representar um estado de não proliferação."
+        "G0 pode representar um estado de não proliferação.",
+        "Diferencie cromossomo duplicado de aumento de ploidia. A duplicação produz cromátides irmãs, enquanto ploidia indica o número de conjuntos cromossômicos homólogos presentes."
       ]
     },
     "Interfase": {
       "theory": [
-        "Interfase compreende G1, S e G2; há intensa atividade metabólica, crescimento e preparação para divisão. Replicação nuclear ocorre na fase S."
+        "Interfase compreende G1, S e G2; há intensa atividade metabólica, crescimento e preparação para divisão. Replicação nuclear ocorre na fase S.",
+        "Interfase é o intervalo do ciclo celular que reúne fases G1, S e G2 em células proliferativas típicas. Não corresponde a repouso metabólico: a célula sintetiza moléculas, mantém funções e prepara eventos de divisão. G1 envolve crescimento e regulação da entrada na replicação; S corresponde à duplicação do DNA; G2 inclui preparação para mitose e verificação de integridade genômica. Cromossomos permanecem geralmente menos condensados do que durante mitose, permitindo atividades como transcrição. A duplicação do DNA ocorre de forma coordenada em múltiplas origens em cromossomos eucarióticos. O conteúdo de DNA aumenta durante S, mas cromátides irmãs permanecem associadas até sua segregação. Células podem sair temporária ou prolongadamente do ciclo para um estado G0. A duração das fases depende de sinais, nutrientes, tipo celular e mecanismos regulatórios. A análise de conteúdo de DNA pode ajudar a identificar fases, mas nem sempre distingue G2 de M isoladamente."
       ],
       "worked": [
-        "Uma célula com conteúdo de DNA 2C em G1 atinge 4C ao concluir S, sem alteração da ploidia."
+        "Uma célula com conteúdo de DNA 2C em G1 atinge 4C ao concluir S, sem alteração da ploidia.",
+        "Em uma população hipotética, células em G1 apresentam conteúdo 2C de DNA; durante S, valores intermediários; em G2, 4C. Se uma amostra tem células com 4C, elas podem estar em G2 ou mitose antes da separação celular. A identificação precisa exige informação adicional, como morfologia ou marcadores."
       ],
       "warnings": [
         "Interfase não é fase de repouso metabólico."
       ],
       "check": [
-        "Pontos de controle podem impedir progressão diante de dano ao DNA."
+        "Pontos de controle podem impedir progressão diante de dano ao DNA.",
+        "Explique por que a interfase é metabolicamente ativa. A célula executa funções próprias, sintetiza componentes e, quando progride para divisão, replica DNA de forma regulada."
       ]
     },
     "Prófase mitótica": {
       "theory": [
-        "Na prófase mitótica, cromossomos duplicados condensam-se e o fuso começa a organizar-se. Na prometáfase, em mitose aberta, o envelope nuclear se desorganiza e microtúbulos interagem com cinetócoros."
+        "Na prófase mitótica, cromossomos duplicados condensam-se e o fuso começa a organizar-se. Na prometáfase, em mitose aberta, o envelope nuclear se desorganiza e microtúbulos interagem com cinetócoros.",
+        "Na prófase da mitose, a cromatina condensa-se progressivamente em cromossomos duplicados mais compactos, o que facilita sua movimentação e segregação. Cada cromossomo possui cromátides irmãs mantidas associadas por mecanismos de coesão. Estruturas organizadoras de microtúbulos contribuem para formação do fuso mitótico, embora existam diferenças entre células animais e vegetais. A reorganização de estruturas nucleares acompanha a progressão; em muitas descrições, a ruptura do envelope nuclear caracteriza a prometáfase, etapa seguinte. Microtúbulos do fuso passam a interagir com cinetócoros, complexos associados à região centromérica. A condensação não representa replicação de DNA, que ocorreu previamente na fase S. A função do fuso é organizar a distribuição dos cromossomos, e sua montagem depende de processos regulados. A observação de cromossomos condensados, sem alinhamento equatorial completo, ajuda a reconhecer essa fase."
       ],
       "worked": [
-        "Cada cromossomo condensado possui duas cromátides-irmãs mantidas por coesinas antes de sua separação."
+        "Cada cromossomo condensado possui duas cromátides-irmãs mantidas por coesinas antes de sua separação.",
+        "Uma célula com 2n=4 entra em prófase após replicação. São visíveis quatro cromossomos duplicados, cada um com duas cromátides, totalizando oito cromátides. A célula ainda possui um único conjunto celular com dois pares de homólogos. O aumento de visibilidade decorre de condensação, não da formação de novos cromossomos."
       ],
       "warnings": [
         "A replicação do DNA ocorreu antes da prófase."
       ],
       "check": [
-        "A condensação facilita movimentação organizada dos cromossomos."
+        "A condensação facilita movimentação organizada dos cromossomos.",
+        "Diferencie prófase de fase S: na fase S ocorre replicação do DNA; na prófase, cromossomos previamente duplicados se condensam e o aparato de segregação é organizado."
       ]
     },
     "Metáfase mitótica": {
       "theory": [
-        "Cromossomos duplicados alinham-se aproximadamente no plano equatorial, com cinetócoros irmãos ligados a polos opostos. O ponto de controle do fuso verifica condições de ligação adequadas."
+        "Cromossomos duplicados alinham-se aproximadamente no plano equatorial, com cinetócoros irmãos ligados a polos opostos. O ponto de controle do fuso verifica condições de ligação adequadas.",
+        "Durante a metáfase, cromossomos duplicados organizam-se aproximadamente na região equatorial do fuso mitótico. Cinetócoros das cromátides irmãs estabelecem conexões com microtúbulos orientados para polos opostos em uma configuração adequada à segregação. O ponto de controle de montagem do fuso ajuda a impedir início da anáfase enquanto houver conexões inadequadas. O alinhamento não consiste em pareamento de cromossomos homólogos típico da meiose I, mas em organização dos cromossomos individuais duplicados. O equilíbrio de forças e a dinâmica de microtúbulos contribuem para posicionamento. Cromossomos encontram-se bastante condensados, favorecendo análise citogenética em preparações apropriadas. A identificação da fase deve considerar organização do fuso e posição dos cromossomos. A presença de erros de ligação pode resultar em distribuição anormal se mecanismos de correção falharem. A fase antecede separação das cromátides irmãs."
       ],
       "worked": [
-        "Em célula 2n=6 na metáfase, observam-se seis cromossomos duplicados, totalizando doze cromátides."
+        "Em célula 2n=6 na metáfase, observam-se seis cromossomos duplicados, totalizando doze cromátides.",
+        "Uma célula diploide hipotética 2n=8 em metáfase possui oito cromossomos alinhados, cada um com duas cromátides. São dezesseis cromátides no total, mas oito cromossomos contados pelas unidades centroméricas ainda associadas. A separação ocorrerá na anáfase, não no momento em que se estabelece o alinhamento equatorial."
       ],
       "warnings": [
         "Cromossomos homólogos não formam bivalentes na metáfase mitótica usual."
       ],
       "check": [
-        "Cromátides-irmãs ainda não se separaram."
+        "Cromátides-irmãs ainda não se separaram.",
+        "Diferencie metáfase mitótica de metáfase I. Na mitose, cromossomos duplicados individuais se orientam para segregação de cromátides; na meiose I, pares de homólogos se organizam para segregação dos homólogos."
       ]
     },
     "Anáfase mitótica": {
       "theory": [
-        "Na anáfase, a coesão entre cromátides-irmãs é removida e elas se separam, tornando-se cromossomos-filhos. Movimento depende do fuso mitótico."
+        "Na anáfase, a coesão entre cromátides-irmãs é removida e elas se separam, tornando-se cromossomos-filhos. Movimento depende do fuso mitótico.",
+        "A anáfase inicia-se quando a célula progride após satisfazer condições regulatórias relacionadas ao fuso. A separação das cromátides irmãs envolve remoção da coesão que as mantinha associadas, permitindo que cromossomos-filhos migrem para polos opostos. Microtúbulos e proteínas motoras participam de movimentos que podem incluir encurtamento de fibras ligadas aos cinetócoros e afastamento dos polos. O material genético já foi replicado, de modo que a fase distribui cópias em vez de sintetizá-las. Após separação, cada cromátide passa a ser considerada um cromossomo independente. Por isso, a contagem de cromossomos em uma célula ainda não dividida pode temporariamente dobrar, embora cada polo receba o número correspondente à célula-filha. Falhas de segregação podem produzir células com composição cromossômica anormal. A anáfase antecede reorganização nuclear e conclusão da divisão celular."
       ],
       "worked": [
-        "Em célula com seis cromossomos duplicados na metáfase, cada polo recebe seis cromossomos após separação normal."
+        "Em célula com seis cromossomos duplicados na metáfase, cada polo recebe seis cromossomos após separação normal.",
+        "Uma célula 2n=10 apresenta dez cromossomos duplicados em metáfase. Na anáfase, as vinte cromátides se separam e tornam-se vinte cromossomos-filhos na célula ainda indivisa, com dez destinados a cada polo. Após citocinese, cada célula-filha possui dez cromossomos. Não houve nova replicação nessa etapa."
       ],
       "warnings": [
         "Não confunda separação de cromátides na mitose com separação de homólogos na meiose I."
       ],
       "check": [
-        "A falha de segregação pode causar aneuploidia."
+        "A falha de segregação pode causar aneuploidia.",
+        "Explique por que a contagem total de cromossomos pode aumentar transitoriamente na anáfase. O critério passa a contar cromátides separadas como cromossomos independentes, não como uma duplicação adicional de DNA."
       ]
     },
     "Telófase e citocinese": {
       "theory": [
-        "Na telófase, cromossomos chegam aos polos e núcleos se reorganizam em mitose aberta. Citocinese divide o citoplasma, por sulco de clivagem em animais ou placa celular em plantas."
+        "Na telófase, cromossomos chegam aos polos e núcleos se reorganizam em mitose aberta. Citocinese divide o citoplasma, por sulco de clivagem em animais ou placa celular em plantas.",
+        "Na telófase, os conjuntos cromossômicos que alcançaram polos opostos passam por reorganização nuclear. Em muitas células eucarióticas, envelopes nucleares se reconstituem e cromossomos se descondensam, permitindo retomada de atividades nucleares típicas da interfase. Citocinese corresponde à separação física do citoplasma, geralmente coordenada com eventos finais da mitose. Em células animais, um anel contrátil de actina e miosina contribui para formação do sulco de clivagem. Em células vegetais, vesículas e estruturas do fragmoplasto participam da formação de uma placa celular, que dará origem a novas regiões de parede e membranas. A existência de parede rígida impede simples estrangulamento semelhante ao de células animais. A divisão nuclear e a citoplasmática são processos distintos e podem ser desacoplados em certas situações. A distribuição de organelas e componentes celulares também contribui para viabilidade das células-filhas. A mitose preserva o número cromossômico em condições normais."
       ],
       "worked": [
-        "Uma célula diploide que completa mitose e citocinese normais origina duas células diploides com a mesma quantidade cromossômica inicial."
+        "Uma célula diploide que completa mitose e citocinese normais origina duas células diploides com a mesma quantidade cromossômica inicial.",
+        "Uma célula animal divide-se com formação de sulco que progride até separar duas células. Uma célula vegetal forma uma placa celular internamente, que se expande em direção à periferia. Nos dois casos, dois conjuntos cromossômicos já segregados são compartimentalizados, mas os mecanismos de citocinese diferem por causa da arquitetura celular."
       ],
       "warnings": [
         "Divisão nuclear e citoplasmática são processos distintos e podem não coincidir."
       ],
       "check": [
-        "Células vegetais não realizam citocinese típica por sulco contrátil."
+        "Células vegetais não realizam citocinese típica por sulco contrátil.",
+        "Diferencie telófase de citocinese. Telófase reorganiza os núcleos; citocinese separa o citoplasma. A ocorrência de dois núcleos não garante que a separação celular tenha sido concluída."
       ]
     },
     "Meiose I": {
       "theory": [
-        "Meiose I é divisão reducional: cromossomos homólogos pareiam, podem recombinar e segregam para células diferentes. Cromátides-irmãs geralmente permanecem unidas até meiose II."
+        "Meiose I é divisão reducional: cromossomos homólogos pareiam, podem recombinar e segregam para células diferentes. Cromátides-irmãs geralmente permanecem unidas até meiose II.",
+        "A primeira divisão meiótica separa cromossomos homólogos, reduzindo o número de conjuntos cromossômicos. Antes da meiose, ocorre uma fase de replicação de DNA. Na prófase I, homólogos podem emparelhar-se, formando bivalentes, e recombinação pode ocorrer entre cromátides não irmãs. Na metáfase I, os pares se orientam no fuso; a orientação independente dos diferentes pares contribui para diversidade genética. Na anáfase I, homólogos migram para polos opostos, enquanto cromátides irmãs geralmente permanecem associadas. Ao término, cada conjunto é haploide quanto ao número de tipos cromossômicos, embora os cromossomos ainda estejam duplicados. A redução de ploidia distingue essa divisão da mitose. Erros de segregação podem alterar o número de cromossomos dos produtos celulares. A meiose não implica que todos os produtos sejam gametas funcionais em todos os organismos; seu papel depende do ciclo de vida."
       ],
       "worked": [
-        "Em célula 2n=8, ao final de meiose I cada núcleo contém n=4 cromossomos ainda duplicados."
+        "Em célula 2n=8, ao final de meiose I cada núcleo contém n=4 cromossomos ainda duplicados.",
+        "Uma célula 2n=6 possui três pares de homólogos. Após replicação, há seis cromossomos duplicados e doze cromátides. Ao fim da meiose I ideal, cada célula possui três cromossomos duplicados e seis cromátides. O número de conjuntos diminuiu de dois para um, mas a separação das cromátides ocorrerá na segunda divisão."
       ],
       "warnings": [
         "A redução da ploidia ocorre na separação dos homólogos, não pela perda aleatória de cromossomos."
       ],
       "check": [
-        "A orientação dos bivalentes contribui para assortimento independente."
+        "A orientação dos bivalentes contribui para assortimento independente.",
+        "Identifique a unidade segregada na anáfase I: cromossomos homólogos. Diferencie-a da anáfase mitótica, em que cromátides irmãs são separadas."
       ]
     },
     "Crossing-over": {
       "theory": [
-        "Crossing-over é troca recíproca de segmentos entre cromátides não irmãs de cromossomos homólogos durante prófase I. Pode gerar novas combinações de alelos."
+        "Crossing-over é troca recíproca de segmentos entre cromátides não irmãs de cromossomos homólogos durante prófase I. Pode gerar novas combinações de alelos.",
+        "Crossing-over corresponde à troca recíproca de segmentos de DNA entre cromátides não irmãs de cromossomos homólogos durante a prófase I da meiose, em processos de recombinação homóloga. O pareamento permite interação entre regiões correspondentes dos cromossomos. Eventos de recombinação podem originar novas combinações de alelos em uma mesma molécula de DNA, contribuindo para diversidade dos produtos meióticos. Quiasmas são manifestações citológicas associadas a eventos de recombinação e ajudam a manter conexão entre homólogos antes da segregação. A frequência de recombinação entre marcadores pode ser utilizada para estimar relações de ligação genética, com limitações decorrentes de múltiplos eventos e localização cromossômica. Crossing-over não altera necessariamente o número de genes nem representa mistura de cromossomos inteiros. Recombinação também pode ocorrer em outros contextos celulares, mas a análise escolar concentra-se na meiose. O resultado depende da posição dos eventos e das cromátides envolvidas."
       ],
       "worked": [
-        "Para homólogos AB e ab, uma permuta entre loci pode gerar cromátides Ab e aB além das parentais."
+        "Para homólogos AB e ab, uma permuta entre loci pode gerar cromátides Ab e aB além das parentais.",
+        "Considere homólogos com combinações AB e ab. Um evento de troca entre os loci A e B envolvendo duas cromátides não irmãs pode gerar cromátides recombinantes Ab e aB, além das combinações parentais AB e ab nas cromátides não participantes. O exemplo mostra reorganização de alelos sem criação obrigatória de novos alelos."
       ],
       "warnings": [
         "Recombinação não garante que todos os gametas sejam recombinantes."
       ],
       "check": [
-        "Quiasmas representam manifestações citológicas de recombinação."
+        "Quiasmas representam manifestações citológicas de recombinação.",
+        "Explique a diferença entre mutação e crossing-over. Mutação altera sequência genética; crossing-over pode reorganizar variantes preexistentes entre cromátides homólogas, produzindo novas combinações."
       ]
     },
     "Meiose II": {
       "theory": [
-        "Meiose II separa cromátides-irmãs em células já haploides, sem nova replicação de DNA entre as duas divisões. É semelhante à mitose em sua lógica de segregação."
+        "Meiose II separa cromátides-irmãs em células já haploides, sem nova replicação de DNA entre as duas divisões. É semelhante à mitose em sua lógica de segregação.",
+        "A segunda divisão meiótica ocorre após a meiose I sem uma nova fase S completa entre as duas divisões no ciclo meiótico usual. Cada célula iniciada possui conjunto haploide de cromossomos duplicados. Na metáfase II, cromossomos individuais organizam-se no fuso; na anáfase II, cromátides irmãs se separam, formando cromossomos independentes. Ao final, produtos celulares apresentam conjuntos haploides com cromossomos não duplicados, em um modelo de divisão simétrica. A lógica de segregação lembra a mitose, mas a ploidia inicial é diferente e as cromátides podem não ser geneticamente idênticas após recombinação na prófase I. O número de produtos funcionalmente maduros depende do tipo de gametogênese e do organismo. A formação de corpúsculos polares na ovogênese humana ilustra divisão citoplasmática desigual. Não confunda redução de quantidade de DNA com uma nova redução do número de conjuntos cromossômicos."
       ],
       "worked": [
-        "Uma célula n=4 com cromossomos duplicados gera dois núcleos n=4 com cromossomos não duplicados após meiose II normal."
+        "Uma célula n=4 com cromossomos duplicados gera dois núcleos n=4 com cromossomos não duplicados após meiose II normal.",
+        "Após meiose I de uma célula 2n=8, cada uma das duas células possui quatro cromossomos duplicados. Na meiose II, as cromátides se separam. Em um modelo simétrico, resultam quatro células com quatro cromossomos não duplicados cada. A ploidia permanece n=4 entre o início e o fim da segunda divisão."
       ],
       "warnings": [
         "Não existe fase S convencional entre meiose I e II."
       ],
       "check": [
-        "Ploidia permanece haploide durante a segunda divisão."
+        "Ploidia permanece haploide durante a segunda divisão.",
+        "Explique por que não ocorre uma nova duplicação de DNA antes da meiose II. O objetivo é distribuir as cromátides produzidas antes da primeira divisão, e não duplicar novamente o material genético."
       ]
     },
     "Mitose versus meiose": {
       "theory": [
-        "Mitose usual preserva ploidia em uma divisão nuclear; meiose inclui duas divisões após uma replicação, reduz ploidia e promove variabilidade genética."
+        "Mitose usual preserva ploidia em uma divisão nuclear; meiose inclui duas divisões após uma replicação, reduz ploidia e promove variabilidade genética.",
+        "Mitose e meiose são processos de segregação cromossômica com funções diferentes nos ciclos de vida. A mitose usual envolve uma divisão nuclear após replicação de DNA e preserva a ploidia, contribuindo para crescimento, renovação e reprodução assexuada em contextos apropriados. A meiose envolve duas divisões após uma replicação, separando homólogos na primeira e cromátides na segunda. A redução de ploidia permite alternância entre fases do ciclo sexual; a fecundação pode restaurar o número de conjuntos cromossômicos. Recombinação e segregação independente favorecem diversidade genética nos produtos meióticos. Mitose não garante identidade absoluta se houver mutações ou erros de segregação. Produtos meióticos nem sempre correspondem a quatro gametas funcionais; plantas e outros organismos apresentam ciclos distintos. Comparações precisam separar número de células, ploidia, conteúdo de DNA e diversidade genética. Ambos os processos dependem de mecanismos de regulação e do fuso em células eucarióticas típicas."
       ],
       "worked": [
-        "Em organismo diploide 2n=46, mitose normal origina núcleos 2n=46; meiose normal produz núcleos n=23, considerando gametogênese humana."
+        "Em organismo diploide 2n=46, mitose normal origina núcleos 2n=46; meiose normal produz núcleos n=23, considerando gametogênese humana.",
+        "Uma célula 2n=12 passa por mitose ideal: obtêm-se duas células 2n=12. Se uma célula equivalente passa por meiose completa com divisões simétricas, resultam quatro células n=6. A replicação ocorre uma vez antes de cada processo. Na meiose, os produtos podem conter combinações de alelos diferentes por recombinação e segregação."
       ],
       "warnings": [
         "Nem toda meiose produz quatro gametas funcionais: na ovogênese há divisão desigual."
       ],
       "check": [
-        "Crossing-over típico ocorre na prófase I meiótica."
+        "Crossing-over típico ocorre na prófase I meiótica.",
+        "Compare as unidades separadas: cromátides irmãs na mitose e na meiose II, cromossomos homólogos na meiose I. Essa distinção explica por que a primeira divisão meiótica é reducional."
       ]
     }
   },
