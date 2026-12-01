@@ -570,6 +570,136 @@ async function main(){
  }
  console.log("HOMOLOGACAO GLOBAL: todos os capítulos em teoria e atividades sem IA; zero lacunas editoriais");
  
+ // Extended functional homologation: use the same catalog and source mapping as the full audit.
+ const sourceLessons=(subject,topic)=>subject==="Matemática"?(topic==="Frações"?fractionUnits.map(l=>({...l,feedback:l.explain})):getMathLessons(topic).map(l=>({...l,explain:l.body}))):getLessons(subject,topic).map(l=>({...l,body:l.explain}));
+ const mergeCase=(subject,topics,limit,format)=>{
+  const parts=topics.map(topic=>{
+   const lessons=sourceLessons(subject,topic).slice(0,limit);
+   assert.ok(lessons.length>0,subject+" / "+topic+": catálogo vazio");
+   const result=createOfflineBooklet({subject,topic,limit:lessons.length,lessons,format,sourceSubject:subject,sourceTopic:topic});
+   assert.ok(result.document,subject+" / "+topic+": "+result.reason+" "+result.missing.join(", "));
+   return {name:topic,lessons,result};
+  });
+  const expected=parts.flatMap(p=>p.lessons.map(lesson=>({topic:p.name,lesson})));
+  const merged=combineOfflineBooklets(subject,parts);
+  assert.ok(merged.document,subject+": "+merged.reason+" "+merged.missing.join(", "));
+  assert.equal(merged.requested,expected.length);
+  assert.equal(merged.reviewed,expected.length);
+  assert.equal(merged.missing.length,0);
+  const sections=merged.document.sections;
+  const chapters=sections.filter(x=>x.kind==="chapter"&&/^\d{2,}\s{2}/.test(x.heading));
+  const headings=expected.map(({lesson},i)=>String(i+1).padStart(2,"0")+"  "+lesson.title);
+  assert.deepEqual(chapters.map(x=>x.heading),headings);
+  const summary=sections.filter(x=>x.kind==="summary");
+  assert.equal(summary.length,1);
+  assert.deepEqual(summary[0].paragraphs,expected.map(({topic},i)=>headings[i]+" — "+topic));
+  const questions=sections.filter(x=>x.kind==="question"),answers=sections.filter(x=>x.kind==="answer");
+  assert.equal(questions.length,format==="com-atividades"?expected.length:0);
+  assert.equal(answers.length,questions.length);
+  if(questions.length){
+   assert.ok(sections.indexOf(questions.at(-1))<sections.indexOf(answers[0]),"Questões e gabarito intercalados");
+   expected.forEach(({lesson,topic},i)=>{
+    const heading="Atividade "+String(i+1).padStart(2,"0")+" — "+topic;
+    assert.equal(questions[i].heading,heading);
+    assert.equal(answers[i].heading,heading);
+    assert.ok(Number.isInteger(lesson.correct)&&lesson.correct>=0&&lesson.correct<lesson.options.length,"Gabarito fora das alternativas: "+lesson.title);
+    assert.equal(questions[i].paragraphs[0],lesson.question);
+    assert.deepEqual(questions[i].paragraphs.slice(1),lesson.options.map((opt,j)=>(["A","B","C","D","E"][j]||String(j+1))+") "+opt));
+    assert.ok(answers[i].paragraphs.includes("Resposta: "+String.fromCharCode(65+lesson.correct)+") "+lesson.options[lesson.correct]),"Gabarito alterado: "+lesson.title);
+   });
+  }
+  const rejected=combineOfflineBooklets(subject,[...parts,{name:"Tema sem cobertura",result:{document:null,requested:1,reviewed:0,missing:["Capítulo ausente"],reason:"Sem acervo"}}]);
+  assert.equal(rejected.document,null,"Combinação incompleta não pode ser exportada");
+  assert.ok(rejected.missing.some(m=>m.includes("Tema sem cobertura")));
+  return {document:merged.document,headings,total:expected.length,subject,format};
+ };
+ // PDF checks use the production renderer and PDF.js text extraction, not mocked PDF bytes.
+ const pdfjsExtended=await import("pdfjs-dist/legacy/build/pdf.mjs");
+ const {PDFDocument:ExtendedPDF}=require("pdf-lib");
+ const pdfReports=[];
+ const normalizedPdfText=value=>value.replace(/[“”]/g,'"').replace(/[‘’]/g,"'").replace(/[—–−]/g," - ").replace(/[→⇒↗]/g," -> ").replace(/←/g," <- ").replace(/×/g," x ").replace(/÷/g," / ").replace(/≥/g,">=").replace(/≤/g,"<=").replace(/√/g,"raiz de ").replace(/∑/g,"soma").replace(/π/g,"pi").replace(/[₀₁₂₃₄₅₆₇₈₉]/g,c=>"_"+"₀₁₂₃₄₅₆₇₈₉".indexOf(c)).replace(/ᵀ/g,"T").replace(/[^\x20-\xFF\n]/g," ").replace(/\s+/g," ").trim();
+ async function exportAndAudit(caseData,label){
+  let generated=null,filename="";
+  const originalCreate=global.URL.createObjectURL,originalRevoke=global.URL.revokeObjectURL;
+  const oldWindow=global.window,oldDocument=global.document;
+  try{
+   global.URL.createObjectURL=blob=>{generated=blob;return "blob:eduverso-extended-test";};
+   global.URL.revokeObjectURL=()=>{};
+   global.document={body:{appendChild(){}},createElement(){return{set download(v){filename=v;},click(){},remove(){}}}};
+   global.window={setTimeout(){}};
+   await downloadStudyPdf(caseData.document);
+  }finally{
+   global.URL.createObjectURL=originalCreate;global.URL.revokeObjectURL=originalRevoke;
+   if(oldWindow===undefined)delete global.window;else global.window=oldWindow;
+   if(oldDocument===undefined)delete global.document;else global.document=oldDocument;
+  }
+  assert.ok(generated,label+": exportação não ocorreu");
+  assert.ok(filename.endsWith(".pdf"),label+": extensão incorreta");
+  const bytes=new Uint8Array(await generated.arrayBuffer());
+  const parsed=await ExtendedPDF.load(bytes);
+  const pageCount=parsed.getPageCount();
+  const tocCount=Math.ceil(caseData.total/18);
+  assert.ok(pageCount>tocCount+1,label+": sem páginas de conteúdo");
+  const reader=await pdfjsExtended.getDocument({data:new Uint8Array(bytes),useSystemFonts:true,disableFontFace:true}).promise;
+  try{
+   assert.equal(reader.numPages,pageCount);
+   const pages=[];
+   for(let n=1;n<=pageCount;n++){
+    const page=await reader.getPage(n);
+    const content=await page.getTextContent();
+    const text=content.items.map(item=>item.str||"").join(" ").replace(/\s+/g," ").trim();
+    pages.push(text);
+    assert.ok(text.length>45,label+": página "+n+" vazia");
+    if(n>1){
+     assert.ok(text.includes("Página "+n+" de "+pageCount),label+": rodapé inconsistente na página "+n);
+     const body=content.items.filter(item=>item.transform&&item.transform[5]>80&&item.transform[5]<770).map(item=>item.str||"").join(" ").trim();
+     assert.ok(body.length>0,label+": página "+n+" sem conteúdo útil");
+    }
+    page.cleanup();
+   }
+   assert.ok(pages[0].includes(String(caseData.total).padStart(2,"0")+" CAPÍTULOS"),label+": contagem incorreta na capa");
+   const toc=pages.slice(1,tocCount+1).join(" ");
+   assert.ok(toc.includes("Sumário"),label+": sumário ausente");
+   const body=pages.slice(tocCount+1).join(" ");
+   for(const heading of [caseData.headings[0],caseData.headings.at(-1)]){
+    const needle=normalizedPdfText(heading);
+    assert.ok(toc.includes(needle),label+": capítulo ausente no sumário: "+needle);
+    assert.ok(body.includes(needle),label+": capítulo ausente no corpo: "+needle);
+   }
+   assert.ok(!body.includes("Índice geral"),label+": índice redundante no corpo");
+   if(caseData.format==="com-atividades"){
+    const questions=body.indexOf("Atividades de fixação");
+    const answers=body.indexOf("Gabarito comentado");
+    assert.ok(questions>=0&&answers>questions,label+": ordem das atividades e do gabarito");
+   }else assert.ok(!body.includes("Gabarito comentado"),label+": teoria recebeu gabarito indevido");
+  }finally{await reader.destroy();}
+  fs.writeFileSync(path.join(__dirname,"../test-artifacts/"+label+".pdf"),bytes);
+  const item={label,subject:caseData.subject,chapters:caseData.total,pages:pageCount,bytes:bytes.length,format:caseData.format};
+  pdfReports.push(item);console.log("PDF MULTITEMAS OK "+JSON.stringify(item));
+ }
+ let functionalCases=0;
+ for(const {subject,topics} of selection){
+  const ranked=topics.slice().sort((a,b)=>sourceLessons(subject,b).length-sourceLessons(subject,a).length);
+  for(const format of ["teoria","com-atividades"]){
+   const combined=mergeCase(subject,ranked.slice(0,4),20,format);
+   functionalCases++;
+   console.log("MULTITEMAS OK "+JSON.stringify({subject,format,topics:4,chapters:combined.total}));
+  }
+  // One real PDF per subject, with activities, two topics, and five chapters per topic.
+  const sample=mergeCase(subject,ranked.slice(0,2),5,"com-atividades");
+  await exportAndAudit(sample,"multitemas-"+normTitle(subject).replace(/[^a-z0-9]+/g,"-"));
+ }
+ const mathSelection=selection.find(s=>s.subject==="Matemática");
+ const largestMath=mathSelection.topics.slice().sort((a,b)=>sourceLessons("Matemática",b).length-sourceLessons("Matemática",a).length).slice(0,7);
+ const stress=mergeCase("Matemática",largestMath,20,"com-atividades");
+ assert.ok(stress.total>=100,"Teste de escala precisa atravessar 100 capítulos");
+ await exportAndAudit(stress,"multitemas-estresse-100");
+ functionalCases++;
+ assert.equal(functionalCases,21);
+ assert.equal(pdfReports.length,11);
+ fs.writeFileSync(path.join(__dirname,"../test-artifacts/booklet-functional-audit.json"),JSON.stringify({functionalCases,pdfs:pdfReports},null,2));
+ console.log("HOMOLOGACAO FUNCIONAL: "+functionalCases+" combinacoes, "+pdfReports.length+" PDFs reais, sem API paga");
+
  // Reproduce the reported four-topic selection, 5 chapters per topic, in both formats.
  // Synthetic paragraphs verify only structure, ordering and preservation, not factual content or real AI.
  for(const format of ["teoria","com-atividades"]){
