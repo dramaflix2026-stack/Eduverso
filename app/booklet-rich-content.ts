@@ -15054,10 +15054,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
   "Soluções Químicas": {
     "Soluto e solvente": {
       "theory": [
-        "Solução é mistura homogênea. Solvente é o componente que determina usualmente a fase da solução e frequentemente está em maior proporção; soluto é o componente dissolvido."
+        "Solução é mistura homogênea. Solvente é o componente que determina usualmente a fase da solução e frequentemente está em maior proporção; soluto é o componente dissolvido.",
+        "Uma solução apresenta composição uniforme em escala macroscópica e pode existir em fase sólida, líquida ou gasosa. Em soluções líquidas, o solvente costuma determinar a fase e frequentemente é o componente majoritário; em misturas de líquidos miscíveis, essa identificação pode depender da convenção. A dissolução envolve interações entre partículas do soluto e do solvente, podendo ocorrer solvatação, dissociação ou ionização conforme a natureza das substâncias. Açúcar dissolvido em água mantém sua identidade molecular, enquanto sais solúveis podem originar íons hidratados. Soluções verdadeiras distinguem-se de suspensões e dispersões coloidais pela escala das partículas e pela homogeneidade. A dissolução não implica necessariamente reação química. A composição da solução depende da quantidade efetivamente dissolvida, e não simplesmente da massa adicionada ao recipiente. A temperatura, a pressão e a natureza das interações podem modificar o limite de solubilidade."
       ],
       "worked": [
-        "Em solução aquosa de 10 g de açúcar em 90 g de água, água é solvente e açúcar é soluto; fração em massa=10%."
+        "Em solução aquosa de 10 g de açúcar em 90 g de água, água é solvente e açúcar é soluto; fração em massa=10%.",
+        "Uma solução hipotética contém 12 g de glicose e 108 g de água. A massa total é 120 g e a fração mássica da glicose é 12/120=0,10, ou 10%. A água é o solvente. Acrescentando 30 g de água sem perdas, a massa total passa a 150 g e a fração diminui para 8%. A massa de glicose continua igual a 12 g."
       ],
       "warnings": [
         "Soluto não precisa ser sólido: CO₂ pode dissolver-se em água."
@@ -15068,10 +15070,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Concentração comum": {
       "theory": [
-        "Concentração mássica é C=m(soluto)/V(solução), frequentemente em g/L. O volume usado é o volume final, não apenas o do solvente."
+        "Concentração mássica é C=m(soluto)/V(solução), frequentemente em g/L. O volume usado é o volume final, não apenas o do solvente.",
+        "A concentração mássica representa a massa do componente de interesse dividida pelo volume da solução, permitindo comparar amostras de volumes distintos. O volume empregado é o final da solução, que não necessariamente coincide com o volume inicial do solvente, pois líquidos podem apresentar contração ou expansão na mistura. A concentração em g/L distingue-se da densidade, definida pela massa total por volume, e da fração mássica, que compara massas. Conhecendo a densidade e a fração mássica, obtém-se a concentração pelo produto dessas grandezas com unidades coerentes. Mudanças de temperatura podem alterar o volume e consequentemente a concentração expressa por volume sem alterar a massa de soluto. Em análises de laboratório, a espécie química medida e a base da concentração devem ser explicitadas. Para uma alíquota representativa de uma solução homogênea, a massa de soluto é proporcional ao volume retirado."
       ],
       "worked": [
-        "Dissolvem-se 15 g de sal e completa-se volume para 300 mL: C=15/0,300=50 g/L."
+        "Dissolvem-se 15 g de sal e completa-se volume para 300 mL: C=15/0,300=50 g/L.",
+        "Uma solução tem densidade de 1,10 g/mL e contém 5,0% de soluto em massa. Em 1 L, a massa de solução é 1.100 g. A massa de soluto é 0,050×1.100=55 g, portanto C=55 g/L. Uma alíquota de 200 mL contém 55×0,200=11 g. Usar diretamente a densidade como concentração confundiria massa total com massa do soluto."
       ],
       "warnings": [
         "Não confunda g/L com densidade da solução."
@@ -15082,10 +15086,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Concentração molar": {
       "theory": [
-        "Concentração em quantidade de matéria é c=n/V, em mol/L. Com massa conhecida, c=m/(MV)."
+        "Concentração em quantidade de matéria é c=n/V, em mol/L. Com massa conhecida, c=m/(MV).",
+        "A concentração em quantidade de matéria, frequentemente chamada molaridade, indica quantos mols de um componente estão presentes por litro de solução. Em reações aquosas, ela permite converter volume em quantidade de matéria antes da aplicação de proporções estequiométricas. A conversão de concentração mássica em molar exige dividir g/L pela massa molar em g/mol. Para eletrólitos, distinga concentração formal do sal e concentração das espécies iônicas efetivamente presentes. Dissociação completa é uma aproximação dependente das condições, enquanto substâncias parcialmente ionizadas exigem consideração do equilíbrio. A temperatura pode alterar a molaridade por expansão do líquido, ao contrário da fração mássica de uma solução sem perdas. A preparação quantitativa utiliza o volume final definido, não a quantidade de solvente adicionada. Em problemas com múltiplas espécies, cada componente requer seu próprio balanço de matéria."
       ],
       "worked": [
-        "5,85 g de NaCl (M=58,5 g/mol) em 0,5 L: n=0,10 mol e c=0,20 mol/L."
+        "5,85 g de NaCl (M=58,5 g/mol) em 0,5 L: n=0,10 mol e c=0,20 mol/L.",
+        "Uma solução hipotética contém 9,8 g de H₂SO₄ em 500 mL de volume final. Com M=98 g/mol, n=0,100 mol e c=0,100/0,500=0,200 mol/L. Uma alíquota de 25 mL contém 0,00500 mol de ácido formal. Não se conclui automaticamente que [H₃O⁺]=0,400 mol/L, pois a segunda ionização do ácido envolve equilíbrio."
       ],
       "warnings": [
         "Molaridade usa volume final da solução, que pode variar com temperatura."
@@ -15096,10 +15102,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Diluição": {
       "theory": [
-        "Diluir adiciona solvente sem alterar a quantidade de soluto, se não há reação ou perda. Portanto c₁V₁=c₂V₂."
+        "Diluir adiciona solvente sem alterar a quantidade de soluto, se não há reação ou perda. Portanto c₁V₁=c₂V₂.",
+        "Diluição é a redução da concentração mediante adição de solvente, conservando a quantidade de soluto quando não ocorrem perdas, reação ou precipitação. A expressão c₁V₁=c₂V₂ deriva desse balanço e também pode ser aplicada a concentrações mássicas quando a massa do componente permanece constante. O fator de diluição é a razão entre volume final e inicial, equivalente à razão entre concentração inicial e final sob essas condições. Em diluições sucessivas, os fatores são multiplicados. O volume final não deve ser confundido com o volume de solvente acrescentado, e as unidades de volume devem ser compatíveis. Diluir não altera a identidade química do soluto necessariamente, mas pode modificar equilíbrios de ionização e distribuição entre espécies. Assim, a relação conserva a concentração formal em quantidade total, não obrigatoriamente a concentração de cada espécie em equilíbrio. O cálculo é um modelo quantitativo, não um procedimento de segurança laboratorial."
       ],
       "worked": [
-        "Para preparar 250 mL de solução 0,10 M a partir de estoque 1,0 M, V₁=0,10×250/1,0=25 mL; completa-se ao volume final em procedimento laboratorial apropriado."
+        "Para preparar 250 mL de solução 0,10 M a partir de estoque 1,0 M, V₁=0,10×250/1,0=25 mL; completa-se ao volume final em procedimento laboratorial apropriado.",
+        "Uma alíquota hipotética de 20 mL de solução 0,50 mol/L é levada a 100 mL. A quantidade conservada é 0,020×0,50=0,010 mol; a concentração final é 0,10 mol/L. Uma segunda diluição de 10 mL dessa solução até 50 mL resulta em 0,020 mol/L. O fator global é 5×5=25 e a concentração inicial dividida por 25 confirma o resultado."
       ],
       "warnings": [
         "Volume final não é necessariamente soma exata de volumes de líquidos."
@@ -15110,10 +15118,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Mistura de soluções": {
       "theory": [
-        "Ao misturar soluções do mesmo soluto sem reação, a quantidade final é a soma das quantidades iniciais: cf=(c₁V₁+c₂V₂)/Vf."
+        "Ao misturar soluções do mesmo soluto sem reação, a quantidade final é a soma das quantidades iniciais: cf=(c₁V₁+c₂V₂)/Vf.",
+        "Ao reunir soluções do mesmo soluto, some as quantidades de matéria iniciais e divida pelo volume final efetivo. Se os volumes forem aditivos, a concentração final torna-se uma média ponderada pelos volumes, não uma média aritmética simples, exceto para volumes iguais. Para soluções contendo diferentes espécies que não reagem, cada componente exige um balanço independente. Se ocorrer neutralização, precipitação ou outra transformação, calcule primeiramente a extensão da reação e depois as concentrações das espécies restantes. Interações intermoleculares e mudanças de temperatura podem tornar inadequada a hipótese de volumes aditivos. Sob condições de aditividade e ausência de reação, a concentração final do mesmo soluto deve ficar entre as concentrações iniciais; esse intervalo ajuda a verificar a coerência do resultado. Também é necessário distinguir a soma de massas, que se conserva em sistema sem perdas, da soma de volumes, que nem sempre se conserva."
       ],
       "worked": [
-        "Misturam-se 100 mL de 0,2 M e 200 mL de 0,5 M; com Vf≈0,3 L, cf=(0,02+0,10)/0,3=0,40 M."
+        "Misturam-se 100 mL de 0,2 M e 200 mL de 0,5 M; com Vf≈0,3 L, cf=(0,02+0,10)/0,3=0,40 M.",
+        "Misturam-se 200 mL de solução 0,30 mol/L com 300 mL de solução 0,10 mol/L do mesmo soluto, sem reação e assumindo volumes aditivos. As quantidades iniciais são 0,060 e 0,030 mol. A soma é 0,090 mol; Vf=0,500 L. Portanto cf=0,180 mol/L. Uma média simples de 0,20 mol/L ignoraria os pesos dos volumes."
       ],
       "warnings": [
         "Se houver reação, calcule a estequiometria antes da concentração final."
@@ -15124,10 +15134,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Solubilidade": {
       "theory": [
-        "Solubilidade é a quantidade máxima de soluto que pode estar dissolvida em equilíbrio sob condições especificadas. Depende de temperatura, solvente e, especialmente para gases, pressão."
+        "Solubilidade é a quantidade máxima de soluto que pode estar dissolvida em equilíbrio sob condições especificadas. Depende de temperatura, solvente e, especialmente para gases, pressão.",
+        "Solubilidade caracteriza a composição de uma solução saturada em equilíbrio nas condições especificadas. Para sólidos dissolvidos em líquidos, é comum expressá-la em gramas de soluto por 100 g de solvente. A influência da temperatura não segue uma regra universal: alguns sólidos apresentam solubilidade crescente, outros decrescente. Para gases dissolvidos, a pressão parcial é relevante; em sistemas diluídos adequados, a lei de Henry relaciona pressão parcial e concentração de equilíbrio. Solubilidade distingue-se da velocidade de dissolução: agitação e tamanho das partículas podem alterar o tempo para alcançar o equilíbrio sem mudar necessariamente sua composição final. A presença de outras espécies, o pH e a natureza do solvente também podem modificar esse equilíbrio. É essencial observar se a unidade está baseada na massa do solvente ou da solução. Um excesso de soluto sólido não aumenta indefinidamente a concentração de uma solução saturada."
       ],
       "worked": [
-        "Se a solubilidade é 40 g por 100 g de água, 250 g de água dissolvem até 100 g de soluto nas mesmas condições."
+        "Se a solubilidade é 40 g por 100 g de água, 250 g de água dissolvem até 100 g de soluto nas mesmas condições.",
+        "Um sólido hipotético tem solubilidade de 32 g por 100 g de água em determinada temperatura. Com 250 g de água, dissolvem-se no máximo 32×250/100=80 g no equilíbrio. Se forem disponibilizados 95 g sem evaporação, 80 g ficam dissolvidos e 15 g permanecem como fase sólida. A massa da solução saturada é 330 g, excluindo o corpo de fundo."
       ],
       "warnings": [
         "Solubilidade não é velocidade de dissolução."
@@ -15138,10 +15150,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Solução saturada": {
       "theory": [
-        "Solução saturada contém a quantidade de soluto dissolvido correspondente ao equilíbrio de solubilidade. Pode coexistir com excesso de sólido não dissolvido."
+        "Solução saturada contém a quantidade de soluto dissolvido correspondente ao equilíbrio de solubilidade. Pode coexistir com excesso de sólido não dissolvido.",
+        "Uma solução insaturada apresenta quantidade dissolvida inferior à composição de saturação nas condições consideradas. A solução saturada possui a composição limite de equilíbrio; pode coexistir com excesso de sólido, mas a presença de corpo de fundo não é requisito para sua definição. Uma solução supersaturada contém concentração superior à composição de equilíbrio e constitui um estado metaestável, sujeito a cristalização. A classificação depende de temperatura, pressão quando relevante e composição do solvente. Alterar a temperatura ou evaporar solvente pode modificar o estado de saturação. A aparência homogênea sozinha não distingue soluções insaturadas, saturadas ou supersaturadas. Deve-se separar a massa adicionada da efetivamente dissolvida, especialmente quando existe fase sólida. Em equilíbrio com sólido excedente, dissolução e cristalização podem ocorrer simultaneamente sem mudança líquida de concentração. A precipitação pode demorar devido às barreiras cinéticas, razão pela qual supersaturação e equilíbrio não são equivalentes."
       ],
       "worked": [
-        "Para solubilidade de 30 g/100 g de água, adicionar 50 g a 100 g de água resulta em 30 g dissolvidos e 20 g de sólido em equilíbrio ideal."
+        "Para solubilidade de 30 g/100 g de água, adicionar 50 g a 100 g de água resulta em 30 g dissolvidos e 20 g de sólido em equilíbrio ideal.",
+        "A solubilidade de um sólido hipotético é 40 g por 100 g de água. Para 150 g de água, o limite é 60 g. Com 45 g dissolvidos, a solução é insaturada; com 60 g, saturada. Se forem adicionados 75 g e houver equilíbrio, 15 g permanecem sólidos. Caso os 75 g estejam temporariamente dissolvidos, sem fase sólida, a solução está supersaturada."
       ],
       "warnings": [
         "Saturação não significa concentração máxima universal: depende das condições."
@@ -15152,10 +15166,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Curva de solubilidade": {
       "theory": [
-        "Curvas relacionam solubilidade à temperatura, geralmente em g de soluto por 100 g de solvente. Compare a composição com a curva nas condições indicadas."
+        "Curvas relacionam solubilidade à temperatura, geralmente em g de soluto por 100 g de solvente. Compare a composição com a curva nas condições indicadas.",
+        "Uma curva de solubilidade representa a composição de saturação em função de uma variável, normalmente temperatura, mantendo as demais condições especificadas. Identifique as unidades dos eixos: quando a ordenada está em gramas de soluto por 100 g de solvente, ajuste o valor proporcionalmente à massa real de solvente. Um ponto abaixo da curva caracteriza solução insaturada quando toda a quantidade indicada está dissolvida; sobre a curva, saturação; acima, pode indicar supersaturação ou excesso de fase sólida. Ao resfriar uma solução saturada, a massa cristalizada pode ser estimada pela diferença de solubilidades, desde que o equilíbrio seja alcançado e não haja evaporação ou incorporação de solvente aos cristais. A interpolação entre pontos é aproximada e a extrapolação exige justificativa. Curvas de substâncias distintas podem cruzar-se, indicando igual solubilidade na temperatura correspondente, sem implicar propriedades químicas idênticas."
       ],
       "worked": [
-        "Uma solução saturada contém 80 g/100 g de água a 60 °C e apenas 30 g/100 g a 20 °C. Ao resfriar sem perda de água e atingir equilíbrio, podem cristalizar 50 g."
+        "Uma solução saturada contém 80 g/100 g de água a 60 °C e apenas 30 g/100 g a 20 °C. Ao resfriar sem perda de água e atingir equilíbrio, podem cristalizar 50 g.",
+        "Uma substância hipotética apresenta solubilidade de 80 g/100 g de água a 60 °C e 30 g/100 g de água a 20 °C. Com 200 g de água, a solução inicialmente saturada contém 160 g dissolvidos. Após atingir equilíbrio a 20 °C, permanecem 60 g dissolvidos e cristalizam 100 g, supondo cristais anidros e ausência de perdas. A massa da solução final é 260 g."
       ],
       "warnings": [
         "Nem toda solubilidade aumenta com temperatura."
@@ -15166,10 +15182,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Fração em massa": {
       "theory": [
-        "Fração mássica w=m(soluto)/m(solução) é adimensional; porcentagem em massa vale 100w."
+        "Fração mássica w=m(soluto)/m(solução) é adimensional; porcentagem em massa vale 100w.",
+        "A fração mássica é a razão entre a massa de um componente e a massa total da mistura. É adimensional e pode ser expressa como número entre zero e um ou multiplicada por cem para obter porcentagem em massa. A soma das frações mássicas de todos os componentes é igual a um. Essa base é especialmente conveniente quando o volume varia com temperatura ou quando se comparam materiais de densidades diferentes. Para calcular a massa de soluto, multiplique a fração pela massa da solução. Em misturas sem reação ou perdas, conserve a massa de cada componente antes de recalcular a composição final. Porcentagem massa/massa, massa/volume e volume/volume possuem denominadores diferentes, portanto não são intercambiáveis sem dados adicionais. A conversão de fração mássica para concentração molar requer densidade da solução e massa molar do componente. A fração diminui quando apenas solvente é acrescentado."
       ],
       "worked": [
-        "20 g de soluto e 180 g de solvente dão 200 g de solução; w=20/200=0,10, ou 10% m/m."
+        "20 g de soluto e 180 g de solvente dão 200 g de solução; w=20/200=0,10, ou 10% m/m.",
+        "Misturam-se 200 g de solução contendo 12% em massa com 100 g de solução contendo 3% do mesmo soluto. As massas de soluto são 24 g e 3 g, totalizando 27 g em 300 g de solução. A fração é 0,090, ou 9%. Acrescentar 50 g de solvente reduz a fração para 27/350≈0,0771, ou 7,71%, sem alterar a massa de soluto."
       ],
       "warnings": [
         "Não divida pela massa do solvente quando a base é a solução."
@@ -15180,10 +15198,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Partes por milhão": {
       "theory": [
-        "Em base mássica, 1 ppm corresponde a fração de 10⁻⁶, ou 1 mg/kg. Em soluções aquosas diluídas de densidade próxima de 1 kg/L, mg/L≈ppm em massa."
+        "Em base mássica, 1 ppm corresponde a fração de 10⁻⁶, ou 1 mg/kg. Em soluções aquosas diluídas de densidade próxima de 1 kg/L, mg/L≈ppm em massa.",
+        "Partes por milhão, ppm, expressa uma proporção igual a uma parte em um milhão na base declarada. Em base mássica, 1 ppm equivale a 1 mg/kg e 1% corresponde a 10.000 ppm. A equivalência aproximada entre mg/L e ppm em massa é válida para soluções aquosas diluídas de densidade próxima de 1 kg/L, mas não constitui identidade universal. Para gases, ppm pode representar fração em volume ou em quantidade de matéria; a conversão para massa por volume depende da temperatura, pressão e massa molar. Na interpretação de resultados ambientais, devem ser identificados o componente analisado, a base da concentração e as condições de amostragem. O valor numérico isolado não determina segurança nem conformidade regulatória. A conversão exige atenção às potências de dez, sobretudo ao alternar entre porcentagem, ppm e partes por bilhão. Uma concentração pequena em proporção não implica efeito desprezível."
       ],
       "worked": [
-        "2 mg de substância em 4 kg de solução correspondem a 0,5 mg/kg=0,5 ppm."
+        "2 mg de substância em 4 kg de solução correspondem a 0,5 mg/kg=0,5 ppm.",
+        "Uma amostra homogênea de 2,5 kg contém 8 ppm em massa de um componente. Como 8 ppm=8 mg/kg, sua massa é 8×2,5=20 mg. Outra solução apresenta densidade de 1,20 kg/L e 10 mg/L do componente. A concentração em base mássica é 10/1,20≈8,33 mg/kg, ou 8,33 ppm. Isso demonstra por que mg/L e ppm não são sempre equivalentes."
       ],
       "warnings": [
         "Declare a base de ppm; não converta mg/L para mg/kg sem considerar densidade."
@@ -15196,10 +15216,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
   "Termoquímica": {
     "Sistema e vizinhança": {
       "theory": [
-        "Sistema é a porção escolhida para análise; vizinhança é o restante relevante. Sistemas abertos trocam matéria e energia, fechados trocam energia mas não matéria e isolados idealmente não trocam nenhuma."
+        "Sistema é a porção escolhida para análise; vizinhança é o restante relevante. Sistemas abertos trocam matéria e energia, fechados trocam energia mas não matéria e isolados idealmente não trocam nenhuma.",
+        "A análise termodinâmica começa pela delimitação do sistema, isto é, a parte do universo escolhida para estudo. A fronteira pode ser física ou imaginária e define quais trocas são contabilizadas. Sistemas abertos permitem transferência de matéria e energia; fechados trocam energia, mas não matéria; isolados idealmente não trocam nenhuma delas. Calor é energia transferida por diferença de temperatura, enquanto trabalho corresponde a outras formas de transferência, como compressão. Pela convenção química, ΔU=q+w, sendo positivos calor e trabalho recebidos pelo sistema. A energia interna é função de estado, mas calor e trabalho dependem do caminho. Um recipiente fechado não é necessariamente isolado termicamente. A escolha da fronteira determina a interpretação dos sinais, e a energia perdida pelo sistema corresponde à energia recebida pela vizinhança quando ambas formam um conjunto isolado. Em sistemas abertos, fluxos de matéria também transportam energia."
       ],
       "worked": [
-        "Um recipiente fechado aquecido por uma fonte externa recebe energia sem troca de matéria. Com convenção ΔU=q+w, q é positivo quando entra no sistema."
+        "Um recipiente fechado aquecido por uma fonte externa recebe energia sem troca de matéria. Com convenção ΔU=q+w, q é positivo quando entra no sistema.",
+        "Um gás em recipiente fechado recebe 350 J de calor e realiza 120 J de trabalho de expansão sobre a vizinhança. Para o sistema, q=+350 J e w=−120 J. Portanto ΔU=350−120=+230 J. O fato de haver expansão não significa saída de matéria, e o gás continua sendo um sistema fechado."
       ],
       "warnings": [
         "Fechado não significa isolado termicamente."
@@ -15210,10 +15232,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Reação exotérmica": {
       "theory": [
-        "Uma reação exotérmica libera calor para a vizinhança a pressão constante, com ΔH negativo. Produtos têm entalpia menor que reagentes nas condições especificadas."
+        "Uma reação exotérmica libera calor para a vizinhança a pressão constante, com ΔH negativo. Produtos têm entalpia menor que reagentes nas condições especificadas.",
+        "Uma transformação exotérmica transfere calor do sistema para a vizinhança nas condições consideradas. A pressão constante e na ausência de trabalho além do de expansão, o calor trocado corresponde à variação de entalpia. Assim, ΔH negativo indica que produtos apresentam entalpia inferior à dos reagentes na base estequiométrica escolhida. O calor liberado depende da extensão da reação e das condições termodinâmicas especificadas. Uma reação exotérmica não é necessariamente rápida: a barreira de ativação pode ser elevada. Também não se pode concluir espontaneidade em qualquer temperatura apenas pelo sinal da entalpia, pois a contribuição entrópica é relevante. Em diagramas energéticos, a diferença vertical entre estados inicial e final representa ΔH, enquanto a diferença até o estado de transição está relacionada à barreira. A elevação da temperatura da vizinhança depende ainda de sua capacidade térmica e das perdas de calor."
       ],
       "worked": [
-        "Se ΔH=−120 kJ por mol de reação e a extensão é 0,5 mol, qp=−60 kJ para o sistema."
+        "Se ΔH=−120 kJ por mol de reação e a extensão é 0,5 mol, qp=−60 kJ para o sistema.",
+        "Uma reação hipotética possui ΔH=−160 kJ por mol de reação. Se sua extensão for 0,75 mol a pressão constante, qp=−160×0,75=−120 kJ para o sistema. Uma vizinhança ideal que receba integralmente esse calor ganha 120 kJ. Se metade for dissipada para outros componentes da vizinhança, apenas 60 kJ aquecem o componente monitorado."
       ],
       "warnings": [
         "Exotérmica não significa necessariamente rápida ou espontânea em qualquer condição."
@@ -15224,10 +15248,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Reação endotérmica": {
       "theory": [
-        "Processos endotérmicos absorvem calor a pressão constante, com ΔH positivo. A energia transferida aumenta a entalpia do sistema."
+        "Processos endotérmicos absorvem calor a pressão constante, com ΔH positivo. A energia transferida aumenta a entalpia do sistema.",
+        "Uma transformação endotérmica absorve calor do ambiente sob as condições consideradas. A pressão constante, com apenas trabalho de expansão, a variação de entalpia é positiva. Os produtos possuem entalpia superior à dos reagentes na base especificada. Fusão e vaporização são exemplos de processos físicos endotérmicos em suas condições de transição. A energia absorvida não precisa provocar aumento de temperatura: durante uma mudança de fase de substância pura em equilíbrio a pressão fixa, pode haver transferência de calor sem variação térmica. Reações endotérmicas podem ser espontâneas quando o efeito da entropia favorece o processo. O sinal positivo de ΔH não permite estimar diretamente a velocidade, pois a cinética depende do mecanismo e da barreira energética. Ao interpretar um experimento, diferencie a temperatura da vizinhança da energia recebida pelo sistema; isolamento imperfeito e capacidades térmicas podem modificar a resposta observada."
       ],
       "worked": [
-        "Se uma transformação tem ΔH=+40 kJ/mol e ocorre para 2 mol de reação, absorve 80 kJ a pressão constante."
+        "Se uma transformação tem ΔH=+40 kJ/mol e ocorre para 2 mol de reação, absorve 80 kJ a pressão constante.",
+        "Um processo hipotético tem ΔH=+65 kJ por mol de reação. Para uma extensão de 0,40 mol, o sistema absorve qp=65×0,40=26 kJ a pressão constante. Se toda essa energia vier de um reservatório isolado do restante com capacidade térmica de 5,2 kJ/K, sua temperatura diminui 26/5,2=5 K, supondo capacidade constante."
       ],
       "warnings": [
         "Endotermia não significa impossibilidade de espontaneidade; entropia também importa."
@@ -15238,10 +15264,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Entalpia": {
       "theory": [
-        "Entalpia é função de estado definida por H=U+pV. Para processo a pressão constante com apenas trabalho de expansão, qp=ΔH."
+        "Entalpia é função de estado definida por H=U+pV. Para processo a pressão constante com apenas trabalho de expansão, qp=ΔH.",
+        "Entalpia é uma função de estado definida por H=U+pV, reunindo energia interna e o termo pressão-volume. Sua variação depende somente dos estados inicial e final, não do caminho seguido. Em um processo a pressão constante com apenas trabalho de expansão ou compressão, ΔH corresponde ao calor trocado. A entalpia de uma reação é calculada pela diferença entre entalpias dos produtos e reagentes, respeitando coeficientes estequiométricos e condições de referência. Não se mede uma entalpia absoluta diretamente; empregam-se diferenças e referências convencionais. A grandeza é extensiva: duplicar a quantidade transformada duplica a variação total de entalpia. Ao expressar ΔH por mol de reação, a equação balanceada define a unidade de extensão. Estados físicos, temperatura e pressão podem influenciar o valor. Distinguir ΔH de ΔU é especialmente importante quando há mudança na quantidade de gás."
       ],
       "worked": [
-        "Se H(produtos)=300 kJ e H(reagentes)=450 kJ na base considerada, ΔH=−150 kJ."
+        "Se H(produtos)=300 kJ e H(reagentes)=450 kJ na base considerada, ΔH=−150 kJ.",
+        "Uma reação hipotética a temperatura e pressão especificadas apresenta 520 kJ de entalpia para os reagentes e 350 kJ para os produtos, na base de um mol de reação. ΔH=350−520=−170 kJ/mol de reação. Se a extensão for 0,20 mol, a variação total será −34 kJ. Para o processo inverso na mesma base, ΔH=+170 kJ/mol."
       ],
       "warnings": [
         "Não confunda entalpia com calor: calor é transferência de energia."
@@ -15252,10 +15280,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Equações termoquímicas": {
       "theory": [
-        "Equações termoquímicas informam estequiometria, estados físicos e variação de entalpia nas condições estabelecidas. ΔH escala com a equação."
+        "Equações termoquímicas informam estequiometria, estados físicos e variação de entalpia nas condições estabelecidas. ΔH escala com a equação.",
+        "Uma equação termoquímica associa uma equação balanceada à variação de entalpia nas condições especificadas. Os estados físicos devem ser indicados porque substâncias em fases diferentes possuem entalpias distintas. A temperatura e a pressão de referência também importam. O valor de ΔH associado à equação é proporcional à extensão: multiplicar todos os coeficientes por um fator multiplica a entalpia pelo mesmo fator. Inverter a transformação troca o sinal de ΔH, pois os estados inicial e final são intercambiados. O termo entalpia de reação por mol refere-se a um mol de extensão da equação tal como escrita, não necessariamente a um mol de qualquer produto. Para comparar dados de fontes diferentes, normalize a base estequiométrica e os estados físicos. Uma equação balanceada indica o balanço global, e a informação termoquímica não descreve a energia de ativação nem o mecanismo. A consistência entre unidades e coeficientes evita interpretações erradas."
       ],
       "worked": [
-        "Se H₂(g)+½O₂(g)→H₂O(l) tem ΔH≈−286 kJ/mol de reação, duplicar os coeficientes implica ΔH≈−572 kJ para a equação duplicada."
+        "Se H₂(g)+½O₂(g)→H₂O(l) tem ΔH≈−286 kJ/mol de reação, duplicar os coeficientes implica ΔH≈−572 kJ para a equação duplicada.",
+        "Considere a equação hipotética 2A(s)+B(g)→2C(s), com ΔH=−90 kJ por mol de reação. Para formar 1 mol de C, a extensão é 0,50 mol, logo ΔH total=−45 kJ. Escrevendo C(s)→A(s)+½B(g), que é o inverso com metade dos coeficientes, obtém-se ΔH=+45 kJ por mol de reação na nova base."
       ],
       "warnings": [
         "O estado físico da água altera a entalpia da reação."
@@ -15266,10 +15296,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Lei de Hess": {
       "theory": [
-        "Como a entalpia é função de estado, ΔH de uma reação é a soma das variações de etapas que resultam na mesma transformação global."
+        "Como a entalpia é função de estado, ΔH de uma reação é a soma das variações de etapas que resultam na mesma transformação global.",
+        "A lei de Hess decorre do caráter de função de estado da entalpia: a variação de entalpia de uma transformação é igual à soma das variações de etapas que conectem os mesmos estados inicial e final. Para combinar equações, ajuste os coeficientes necessários, multiplique ΔH pelos mesmos fatores e troque seu sinal quando inverter uma etapa. Depois some as equações, cancelando espécies idênticas presentes nos dois lados com o mesmo estado físico. Espécies em fases distintas não podem ser canceladas automaticamente. O caminho empregado no cálculo não precisa representar o mecanismo real da reação, pois basta preservar os estados termodinâmicos. Antes de aceitar o resultado, confira se a equação resultante coincide exatamente com a transformação desejada. A lei também permite determinar entalpias de reações difíceis de medir diretamente, a partir de transformações de referência. Valores obtidos em condições diferentes podem exigir correções."
       ],
       "worked": [
-        "C+½O₂→CO: −110,5 kJ; CO+½O₂→CO₂: −283,0 kJ. Somando, C+O₂→CO₂: −393,5 kJ."
+        "C+½O₂→CO: −110,5 kJ; CO+½O₂→CO₂: −283,0 kJ. Somando, C+O₂→CO₂: −393,5 kJ.",
+        "Dados C(s, grafite)+O₂(g)→CO₂(g), ΔH=−393,5 kJ/mol, e CO(g)+½O₂(g)→CO₂(g), ΔH=−283,0 kJ/mol, inverta a segunda e some à primeira. O CO₂ cancela, restando C(s, grafite)+½O₂(g)→CO(g). A entalpia resultante é −393,5+283,0=−110,5 kJ/mol, na base das equações."
       ],
       "warnings": [
         "Ao inverter ou multiplicar uma equação, ajuste seu ΔH da mesma forma."
@@ -15280,10 +15312,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Entalpia de formação": {
       "theory": [
-        "Entalpia padrão de formação é a variação ao formar um mol de substância a partir dos elementos em seus estados de referência padrão. ΔH°rxn=ΣνΔH°f(produtos)−ΣνΔH°f(reagentes)."
+        "Entalpia padrão de formação é a variação ao formar um mol de substância a partir dos elementos em seus estados de referência padrão. ΔH°rxn=ΣνΔH°f(produtos)−ΣνΔH°f(reagentes).",
+        "A entalpia padrão de formação de uma substância corresponde à formação de um mol dessa substância a partir dos elementos em seus estados de referência, sob condições padrão e temperatura especificada. Por convenção, os elementos em seus estados de referência possuem entalpia padrão de formação igual a zero. Isso não significa que sua entalpia absoluta seja nula. A pressão padrão moderna é 1 bar, e tabelas frequentemente apresentam valores a 298,15 K. Diferentes formas alotrópicas ou estados físicos possuem valores distintos, razão pela qual o estado da espécie deve ser identificado. A entalpia padrão de reação é obtida pela soma das entalpias de formação dos produtos multiplicadas pelos coeficientes menos a soma correspondente dos reagentes. Essa relação é aplicação da lei de Hess. Em temperaturas diferentes, a capacidade térmica pode ser necessária para corrigir a entalpia, e transições de fase precisam ser consideradas."
       ],
       "worked": [
-        "Para CO+½O₂→CO₂, com ΔH°f(CO₂)=−393,5 e ΔH°f(CO)=−110,5 kJ/mol, obtém-se −283 kJ/mol."
+        "Para CO+½O₂→CO₂, com ΔH°f(CO₂)=−393,5 e ΔH°f(CO)=−110,5 kJ/mol, obtém-se −283 kJ/mol.",
+        "Para CH₄(g)+2O₂(g)→CO₂(g)+2H₂O(l), use ΔHf° em kJ/mol: CH₄=−74,8; O₂=0; CO₂=−393,5; H₂O(l)=−285,8. Então ΔHr°=[−393,5+2(−285,8)]−[−74,8]=−890,3 kJ/mol de reação. O resultado vale para os estados indicados; trocar água líquida por vapor modifica a entalpia."
       ],
       "warnings": [
         "A entalpia padrão de formação de elemento em seu estado de referência é zero por convenção."
@@ -15294,10 +15328,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Energia de ligação": {
       "theory": [
-        "Romper ligações requer energia; formar ligações libera energia. Usando entalpias médias de ligação em fase gasosa, ΔH≈ΣD(ligações rompidas)−ΣD(ligações formadas)."
+        "Romper ligações requer energia; formar ligações libera energia. Usando entalpias médias de ligação em fase gasosa, ΔH≈ΣD(ligações rompidas)−ΣD(ligações formadas).",
+        "A energia de dissociação de ligação descreve a energia necessária para romper determinada ligação, geralmente em fase gasosa e para uma dissociação especificada. Energias médias de ligação são aproximações que agregam valores de diferentes moléculas; a energia de uma ligação depende do ambiente químico. Romper ligações exige energia, enquanto formar ligações a partir dos fragmentos correspondentes libera energia. Uma estimativa de entalpia de reação é dada pela soma das energias das ligações rompidas menos a soma das energias das ligações formadas. É necessário contar corretamente os tipos de ligação e a multiplicidade das moléculas na equação balanceada. Essa estimativa é mais adequada a espécies gasosas e pode diferir de dados experimentais por efeitos estruturais e mudanças de fase. Não se deve confundir energia de ligação com energia de ativação: a primeira caracteriza uma transformação de ligação, enquanto a segunda está associada à dependência cinética do processo."
       ],
       "worked": [
-        "H₂+Cl₂→2HCl: usando 436, 243 e 431 kJ/mol, ΔH≈436+243−2×431=−183 kJ/mol de reação."
+        "H₂+Cl₂→2HCl: usando 436, 243 e 431 kJ/mol, ΔH≈436+243−2×431=−183 kJ/mol de reação.",
+        "Para H₂(g)+Cl₂(g)→2HCl(g), considere energias médias H–H=436, Cl–Cl=243 e H–Cl=431 kJ/mol. Rompem-se ligações cuja soma é 679 kJ/mol de reação e formam-se duas ligações H–Cl, totalizando 862 kJ/mol. A estimativa é ΔH≈679−862=−183 kJ/mol. O sinal indica transformação exotérmica."
       ],
       "warnings": [
         "Entalpias médias de ligação são aproximações dependentes do ambiente molecular."
@@ -15308,10 +15344,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Calorimetria": {
       "theory": [
-        "Calor sensível é q=mcΔT. Em calorímetro ideal isolado, a soma das trocas térmicas é zero; em medições reais, inclua capacidade térmica do equipamento."
+        "Calor sensível é q=mcΔT. Em calorímetro ideal isolado, a soma das trocas térmicas é zero; em medições reais, inclua capacidade térmica do equipamento.",
+        "A calorimetria estima transferências de energia térmica a partir de mudanças de temperatura ou de fase. Para uma substância sem transição de fase e calor específico aproximadamente constante, q=mcΔT. A capacidade térmica C de um objeto inteiro permite usar q=CΔT. Em um calorímetro idealmente isolado, a soma das trocas de calor entre os componentes internos é nula; quando o próprio equipamento absorve calor, sua contribuição também deve ser contabilizada. Em transições de fase, utiliza-se a entalpia de transição adequada em vez de aplicar indiscriminadamente mcΔT. A pressão constante, o calor de reação pode fornecer a variação de entalpia quando as demais hipóteses são satisfeitas. Em bomba calorimétrica a volume constante, o calor está associado à variação de energia interna se não houver outros trabalhos. Perdas térmicas, calibração e incertezas de massa e temperatura afetam a precisão dos resultados."
       ],
       "worked": [
-        "100 g de água aquecem 5 °C, com c=4,18 J/(g·°C): q=2090 J. Se a única fonte é a reação, q da reação≈−2090 J."
+        "100 g de água aquecem 5 °C, com c=4,18 J/(g·°C): q=2090 J. Se a única fonte é a reação, q da reação≈−2090 J.",
+        "Em um modelo de calorímetro isolado, 100 g de água com c=4,18 J/(g·K) aquecem 5,0 K e o equipamento possui capacidade térmica de 40 J/K. A água recebe 2.090 J e o equipamento, 200 J. Logo o processo estudado perde 2.290 J, ou −2,29 kJ. Ignorar a capacidade do equipamento subestimaria a magnitude do calor liberado."
       ],
       "warnings": [
         "Use sinal de ΔT e considere perdas térmicas quando relevantes."
@@ -15322,10 +15360,12 @@ const chemistryEditorial:Record<string,Record<string,DeepChapter>> = {
     },
     "Combustíveis": {
       "theory": [
-        "Combustíveis liberam energia em reações de oxidação. Compare poder calorífico por massa ou volume, eficiência de conversão e impactos do ciclo de vida."
+        "Combustíveis liberam energia em reações de oxidação. Compare poder calorífico por massa ou volume, eficiência de conversão e impactos do ciclo de vida.",
+        "A comparação termoquímica de combustíveis exige explicitar a base utilizada: energia por mol, por massa ou por volume. A entalpia de combustão descreve a variação de entalpia da transformação completa nas condições especificadas. O poder calorífico superior inclui a energia associada à condensação da água formada; o inferior considera a água como vapor nas condições de referência. A energia útil obtida é menor que a energia disponibilizada pelo combustível quando há perdas e eficiência inferior à unidade. Combustão incompleta pode originar produtos parcialmente oxidados e reduzir a energia liberada em relação à previsão de combustão completa. A avaliação ambiental não deve se limitar ao poder calorífico: emissões por unidade de energia, origem do combustível e fronteiras do ciclo de vida também importam. Ao comparar alternativas, use condições e bases equivalentes, distinguindo energia química disponível da energia efetivamente aproveitada. Os cálculos escolares não constituem instruções de operação de equipamentos."
       ],
       "worked": [
-        "Um combustível com poder calorífico de 40 MJ/kg fornece 80 MJ para 2 kg; com eficiência de conversão de 30%, a energia útil é 24 MJ."
+        "Um combustível com poder calorífico de 40 MJ/kg fornece 80 MJ para 2 kg; com eficiência de conversão de 30%, a energia útil é 24 MJ.",
+        "Dois combustíveis hipotéticos possuem poderes caloríficos inferiores de 40 e 25 MJ/kg. Com 2 kg de cada e eficiência de conversão de 30%, a energia útil é 2×40×0,30=24 MJ para o primeiro e 2×25×0,30=15 MJ para o segundo. Para entregar 24 MJ úteis, o segundo exigiria 24/(25×0,30)=3,2 kg sob a mesma eficiência."
       ],
       "warnings": [
         "Combustão incompleta pode produzir CO tóxico; não trate combustíveis como equivalentes ambientalmente."
