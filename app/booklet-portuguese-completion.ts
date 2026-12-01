@@ -4,10 +4,12 @@ export const portugueseCompletionEditorial: Record<string, Record<string, DeepCh
   "Gramática": {
     "Classes de palavras": {
       "theory": [
-        "Classes gramaticais agrupam palavras por características morfológicas, sintáticas e semânticas. Substantivos, artigos, adjetivos, numerais, pronomes e verbos apresentam flexões em diferentes graus; advérbios, preposições, conjunções e interjeições são usualmente invariáveis."
+        "Classes gramaticais agrupam palavras por características morfológicas, sintáticas e semânticas. Substantivos, artigos, adjetivos, numerais, pronomes e verbos apresentam flexões em diferentes graus; advérbios, preposições, conjunções e interjeições são usualmente invariáveis.",
+        "A classificação de uma palavra exige examinar sua distribuição na oração. Substantivos podem constituir núcleos de grupos nominais; artigos determinam esses núcleos; adjetivos atribuem propriedades; verbos organizam predicações. Advérbios modificam predicações, propriedades ou outras circunstâncias, enquanto preposições introduzem relações entre constituintes e conjunções articulam segmentos. A mesma forma pode mudar de classe segundo seu emprego: jantar designa uma refeição em 'O jantar terminou', mas integra uma construção verbal em 'Vamos jantar'. Interjeições realizam manifestações comunicativas como surpresa ou chamamento. Flexão e significado são pistas complementares, não critérios suficientes isoladamente. É preciso distinguir a categoria morfológica da função sintática desempenhada pelo termo."
       ],
       "worked": [
-        "Em «Os dois alunos atentos chegaram cedo», os é artigo, dois numeral, alunos substantivo, atentos adjetivo, chegaram verbo e cedo advérbio."
+        "Em «Os dois alunos atentos chegaram cedo», os é artigo, dois numeral, alunos substantivo, atentos adjetivo, chegaram verbo e cedo advérbio.",
+        "Analise 'Aquela pesquisadora apresentou três relatórios muito detalhados, mas não respondeu às perguntas'. Aquela é demonstrativo; pesquisadora, substantivo; apresentou, verbo; três, numeral; relatórios, substantivo; muito, advérbio; detalhados, adjetivo; mas, conjunção; não, advérbio; respondeu, verbo; às reúne preposição a e artigo as; perguntas é substantivo. Compare 'As pesquisadoras chegaram cedo' e 'A chegada das pesquisadoras foi cedo': chegaram é verbo, chegada é substantivo e cedo expressa tempo em ambos os contextos. Passe o primeiro grupo nominal para o singular e observe quais elementos variam. Explique por que muito permanece invariável quando intensifica detalhados. A atividade associa classificação, flexão e função, sem confundir substantivo com sujeito."
       ],
       "warnings": [
         "A classe de uma palavra depende de seu emprego; um adjetivo pode ser substantivado."
@@ -18,10 +20,12 @@ export const portugueseCompletionEditorial: Record<string, Record<string, DeepCh
     },
     "Sujeito e predicado": {
       "theory": [
-        "Sujeito é o constituinte sobre o qual se organiza a predicação, quando presente; o predicado contém o núcleo verbal e seus complementos ou predicativos. Identifique a concordância e a estrutura da oração, não apenas a posição dos termos."
+        "Sujeito é o constituinte sobre o qual se organiza a predicação, quando presente; o predicado contém o núcleo verbal e seus complementos ou predicativos. Identifique a concordância e a estrutura da oração, não apenas a posição dos termos.",
+        "A oração organiza relações entre um núcleo verbal e os constituintes que dele dependem. O sujeito geralmente controla a concordância, mesmo quando aparece depois do verbo ou representa o paciente da ação. O predicado pode ter núcleo verbal, nominal ou verbo-nominal na classificação escolar. Verbos impessoais, como haver existencial, constituem orações sem sujeito. Um grupo nominal extenso pode possuir um único núcleo, e um sujeito composto apresenta núcleos coordenados. A identificação por perguntas como quem fez a ação não resolve construções de estado, passivas ou impessoais. Verifique a concordância, a estrutura argumental e o contexto para delimitar cada constituinte."
       ],
       "worked": [
-        "Em «Chegaram os convidados», o sujeito é os convidados, posposto ao verbo. Em «Houve problemas», haver com sentido de existir é impessoal."
+        "Em «Chegaram os convidados», o sujeito é os convidados, posposto ao verbo. Em «Houve problemas», haver com sentido de existir é impessoal.",
+        "Em 'Os resultados das análises foram publicados ontem', resultados é núcleo do sujeito simples e foram publicados integra o predicado verbal em voz passiva. Em 'Os resultados estavam disponíveis', disponíveis é núcleo nominal do predicado. Compare 'Os técnicos chegaram cansados': chegaram indica ação e cansados atribui estado aos técnicos, formando predicado verbo-nominal. Em 'Havia resultados na pasta', haver existencial é impessoal; em 'Existiam resultados na pasta', resultados é sujeito posposto. Passe os sujeitos pessoais para outro número e observe a flexão. Explique por que a identificação de um agente não é suficiente para reconhecer o sujeito em todos os exemplos."
       ],
       "warnings": [
         "O primeiro termo da frase não é necessariamente o sujeito."
@@ -32,10 +36,12 @@ export const portugueseCompletionEditorial: Record<string, Record<string, DeepCh
     },
     "Concordância verbal": {
       "theory": [
-        "O verbo concorda normalmente em pessoa e número com o sujeito. Verbos impessoais, como haver no sentido de existir e fazer indicando tempo decorrido, permanecem na terceira pessoa do singular."
+        "O verbo concorda normalmente em pessoa e número com o sujeito. Verbos impessoais, como haver no sentido de existir e fazer indicando tempo decorrido, permanecem na terceira pessoa do singular.",
+        "A concordância verbal depende do núcleo do sujeito e das propriedades da construção. Um complemento plural ligado a um núcleo singular não exige verbo plural: o registro das ocorrências permanece singular. Sujeitos compostos normalmente determinam plural, especialmente quando antepostos. Em certas construções partitivas, admite-se variação conforme a gramática adotada. Haver existencial e fazer temporal permanecem no singular, inclusive em locuções pertinentes. A presença de se exige distinguir passiva sintética, com sujeito paciente, de indeterminação do sujeito. A revisão deve localizar as orações individualmente, pois uma frase composta pode exigir critérios diferentes para cada verbo."
       ],
       "worked": [
-        "«Existem dúvidas» tem sujeito plural; «Há dúvidas» apresenta verbo impessoal. «Faz dois anos» mantém fazer no singular."
+        "«Existem dúvidas» tem sujeito plural; «Há dúvidas» apresenta verbo impessoal. «Faz dois anos» mantém fazer no singular.",
+        "Corrija 'A relação dos documentos foram enviada; houveram problemas e devem haver soluções'. Escreva 'A relação dos documentos foi enviada; houve problemas e deve haver soluções'. Relação controla o singular do auxiliar e do particípio; haver existencial permanece impessoal. Em 'Os documentos que a equipe enviou chegaram', enviou concorda com equipe e chegaram com documentos. Compare 'Conferem-se documentos' e 'Precisa-se de documentos': a primeira permite passiva analítica, e a segunda apresenta indeterminação. Em 'A maioria dos participantes chegou', o singular é admitido e destaca a parcela como unidade. Justifique cada ajuste pela estrutura e não apenas pela proximidade de nomes."
       ],
       "warnings": [
         "Não faça o verbo concordar automaticamente com o substantivo mais próximo."
@@ -46,10 +52,12 @@ export const portugueseCompletionEditorial: Record<string, Record<string, DeepCh
     },
     "Pontuação": {
       "theory": [
-        "A pontuação indica organização sintática, relações discursivas e efeitos expressivos. Vírgulas isolam vocativos, apostos explicativos e certos elementos deslocados; não separam diretamente sujeito de verbo ou verbo de complemento sem motivo estrutural."
+        "A pontuação indica organização sintática, relações discursivas e efeitos expressivos. Vírgulas isolam vocativos, apostos explicativos e certos elementos deslocados; não separam diretamente sujeito de verbo ou verbo de complemento sem motivo estrutural.",
+        "A pontuação delimita unidades sintáticas e orienta a construção do sentido. A vírgula separa elementos coordenados, marca chamamentos e isola segmentos explicativos ou circunstâncias deslocadas quando pertinente. Não deve interromper isoladamente a relação entre sujeito e verbo nem entre verbo e complemento. Orações relativas restritivas integram a referência nominal; explicativas são isoladas e acrescentam informação. Ponto e vírgula pode hierarquizar enumerações complexas ou separar orações relacionadas. Dois-pontos introduzem explicações, citações e listas anunciadas. A revisão precisa considerar gênero, estrutura e alcance semântico, pois uma pausa oral não corresponde automaticamente a um sinal escrito."
       ],
       "worked": [
-        "«Ana, leia o relatório» apresenta vocativo. «Ana leu o relatório» não admite vírgula entre sujeito e verbo apenas por pausa de leitura."
+        "«Ana, leia o relatório» apresenta vocativo. «Ana leu o relatório» não admite vírgula entre sujeito e verbo apenas por pausa de leitura.",
+        "Revise 'Equipe confiram os resultados que foram revisados. Os documentos do laboratório, estão disponíveis'. Uma versão é 'Equipe, confiram os resultados que foram revisados. Os documentos do laboratório estão disponíveis'. A primeira vírgula marca vocativo e a indevida foi retirada da segunda oração. Compare 'Os resultados, que foram revisados, estão disponíveis', que apresenta a revisão como informação adicional sobre o conjunto. Em 'A coordenadora, segundo o relatório, autorizou o uso', duas vírgulas delimitam a intercalação. Reorganize uma lista em que cada item contenha nome e cargo, usando ponto e vírgula entre os itens. Explique os efeitos sintáticos e referenciais de cada sinal."
       ],
       "warnings": [
         "Pausa na fala não é critério suficiente para inserir vírgula."
@@ -60,10 +68,12 @@ export const portugueseCompletionEditorial: Record<string, Record<string, DeepCh
     },
     "Crase": {
       "theory": [
-        "Crase é a fusão de dois sons vocálicos idênticos; na escrita, o acento grave marca, entre outros casos, a união da preposição a com o artigo feminino a/as ou com o início de certos demonstrativos. Verifique regência e determinação do termo seguinte."
+        "Crase é a fusão de dois sons vocálicos idênticos; na escrita, o acento grave marca, entre outros casos, a união da preposição a com o artigo feminino a/as ou com o início de certos demonstrativos. Verifique regência e determinação do termo seguinte.",
+        "O acento grave assinala a fusão da preposição a com artigo feminino definido ou determinados demonstrativos, além de aparecer em locuções convencionais. A análise começa pela regência: dirigir-se a um local exige uma relação diferente de visitar um local. Depois examine a determinação do nome; a presença de artigo indefinido, infinitivo ou pronome pessoal normalmente impede a fusão com artigo definido. Nomes geográficos apresentam usos próprios de artigo, e possessivos femininos podem admitir facultatividade em contextos específicos. O teste do masculino é auxiliar, desde que preserve a estrutura e a determinação. Não confunda crase com tonicidade gráfica."
       ],
       "worked": [
-        "«Fui à escola» resulta de ir a + a escola. A substituição por masculino («fui ao colégio») ajuda a identificar a fusão."
+        "«Fui à escola» resulta de ir a + a escola. A substituição por masculino («fui ao colégio») ajuda a identificar a fusão.",
+        "Compare 'A técnica entregou a planilha à coordenadora' e 'A técnica encontrou a coordenadora'. O primeiro a determina planilha; à introduz destinatária com preposição e artigo; na segunda, a determina objeto direto. Substitua coordenadora por coordenador e observe ao e o. Em 'Começou a conferir os dados', o infinitivo não admite artigo feminino. Em 'Referiu-se àquela planilha', há fusão com demonstrativo. Revise 'À partir de amanhã, teremos acesso as instruções': a versão é 'A partir de amanhã, teremos acesso às instruções'. Explique ainda a grafia de à noite como locução temporal convencional. Identifique separadamente preposição, artigo e fusão."
       ],
       "warnings": [
         "Não empregue acento grave antes de verbo ou de palavra que não admite artigo feminino nesse contexto."
@@ -74,10 +84,12 @@ export const portugueseCompletionEditorial: Record<string, Record<string, DeepCh
     },
     "Coesão e pronomes": {
       "theory": [
-        "Pronomes podem retomar referentes anteriores (anáfora), antecipar elementos (catáfora) ou apontar para elementos da situação comunicativa. A escolha deve garantir identificação inequívoca e continuidade textual."
+        "Pronomes podem retomar referentes anteriores (anáfora), antecipar elementos (catáfora) ou apontar para elementos da situação comunicativa. A escolha deve garantir identificação inequívoca e continuidade textual.",
+        "Pronomes estabelecem relações referenciais entre participantes, entidades e proposições. A anáfora recupera informação anterior; a catáfora anuncia conteúdo posterior; a referência dêitica aponta para elementos da situação de comunicação. Possessivos concordam com o nome associado e podem deixar ambígua a identidade do possuidor. Relativos retomam antecedentes e exercem função dentro de orações subordinadas. Uma retomada adequada depende de compatibilidade semântica e sintática, não simplesmente do nome mais próximo. Se o leitor não consegue identificar o referente, repetir um substantivo ou reformular a oração pode ser melhor que substituir por outro pronome."
       ],
       "worked": [
-        "Em «Lia encontrou Marta e lhe entregou o livro», lhe indica destinatária; em contextos mais complexos, repetir um nome pode evitar dupla interpretação."
+        "Em «Lia encontrou Marta e lhe entregou o livro», lhe indica destinatária; em contextos mais complexos, repetir um nome pode evitar dupla interpretação.",
+        "Leia 'A diretora entregou o documento à secretária. Ela o arquivou e informou que seu prazo terminava amanhã'. O retoma documento, mas ela e seu podem admitir leituras distintas conforme o contexto. Se a secretária arquivou e o prazo era da diretora, explicite essas relações: 'A secretária arquivou o documento e informou que o prazo da diretora terminava amanhã'. Em 'A decisão é esta: revisar os arquivos', esta antecipa conteúdo. Em 'Os arquivos foram revisados. Isso facilitou a consulta', isso retoma a proposição anterior. Indique a direção de cada referência e explique por que a reescrita precisa preservar fatos conhecidos, sem inventar o antecedente."
       ],
       "warnings": [
         "Evite pronomes cujo antecedente possa ser mais de um elemento sem esclarecimento."
@@ -88,10 +100,12 @@ export const portugueseCompletionEditorial: Record<string, Record<string, DeepCh
     },
     "Ortografia e acentuação": {
       "theory": [
-        "Ortografia disciplina a grafia convencional; acentuação gráfica segue padrões de tonicidade, terminações e regras específicas. Todas as proparoxítonas recebem acento gráfico; paroxítonas e oxítonas seguem critérios próprios."
+        "Ortografia disciplina a grafia convencional; acentuação gráfica segue padrões de tonicidade, terminações e regras específicas. Todas as proparoxítonas recebem acento gráfico; paroxítonas e oxítonas seguem critérios próprios.",
+        "A grafia resulta de convenções que nem sempre correspondem diretamente à pronúncia. Dígrafos representam uma unidade sonora em determinadas análises, e letras como x podem corresponder a diferentes sons. A acentuação exige localizar a sílaba tônica e examinar terminações, ditongos, hiatos e diferenciais. Oxítonas, paroxítonas e proparoxítonas seguem critérios próprios. A norma vigente não conserva o antigo acento de ideia e voo, mas mantém herói, pôde e pôr nos casos previstos. Dúvidas entre formas homófonas, como sessão, seção e cessão, exigem leitura contextual. A revisão precisa distinguir problema de grafia, classificação tônica e seleção lexical."
       ],
       "worked": [
-        "«Lâmpada» é proparoxítona; «café» é oxítona terminada em e; «fácil» é paroxítona terminada em l."
+        "«Lâmpada» é proparoxítona; «café» é oxítona terminada em e; «fácil» é paroxítona terminada em l.",
+        "Revise 'A sessao de estudos ocorreu na seçao administrativa; o aluno não pode comparecer ontem porque estava sem saude'. Escreva 'A sessão de estudos ocorreu na seção administrativa; o aluno não pôde comparecer ontem porque estava sem saúde'. Sessão designa período de atividade; seção, setor. Pôde indica pretérito e saúde apresenta hiato com u tônico. Compare herói e heroico, observando o ditongo aberto em oxítona e a regra atual para paroxítonas. Classifique médico, papel e janela pela posição tônica e explique por que apenas o primeiro recebe acento. Verifique a grafia com base no significado e na regra específica."
       ],
       "warnings": [
         "Nem toda sílaba tônica recebe acento escrito; «casa» tem tonicidade sem acento gráfico."
@@ -102,10 +116,12 @@ export const portugueseCompletionEditorial: Record<string, Record<string, DeepCh
     },
     "Substantivos e flexões": {
       "theory": [
-        "Substantivos nomeiam seres, objetos, ações, estados e conceitos. Flexionam-se em número e apresentam gênero gramatical, que nem sempre corresponde a sexo biológico. Classificações incluem comuns, próprios, concretos e abstratos."
+        "Substantivos nomeiam seres, objetos, ações, estados e conceitos. Flexionam-se em número e apresentam gênero gramatical, que nem sempre corresponde a sexo biológico. Classificações incluem comuns, próprios, concretos e abstratos.",
+        "Substantivos constituem núcleos nominais e podem exercer diversas funções sintáticas. Comuns designam integrantes de classes; próprios individualizam referentes; concretos nomeiam entidades concebidas como independentes; abstratos podem representar ações, qualidades e estados. Coletivos designam conjuntos, mesmo quando estão no singular. O gênero gramatical orienta a concordância, mas não equivale necessariamente ao sexo do referente. A formação do plural apresenta padrões regulares e particularidades lexicais, como cidadãos, pães e canções. Diminutivos e aumentativos podem expressar tamanho, afeto ou avaliação. Essas classificações são independentes e devem ser analisadas conforme o emprego da palavra."
       ],
       "worked": [
-        "«Cidadão» forma o plural cidadãos; «a criança» mantém gênero gramatical feminino independentemente do sexo da pessoa referida."
+        "«Cidadão» forma o plural cidadãos; «a criança» mantém gênero gramatical feminino independentemente do sexo da pessoa referida.",
+        "Em 'A equipe apresentou os relatórios ao diretor', equipe é coletivo singular e núcleo do sujeito; relatórios integra o objeto direto plural; diretor integra complemento preposicionado. Compare 'A construção demorou' e 'A construção foi demolida': construção pode designar processo ou edifício, alterando a classificação semântica. Passe 'O cidadão responsável recebeu um papel' para o plural: 'Os cidadãos responsáveis receberam uns papéis'. A palavra artista pode receber artigo masculino ou feminino sem mudar sua forma; vítima conserva gênero feminino. Explique ainda o efeito afetivo ou atenuador de 'Espere um minutinho', sem interpretar o sufixo apenas como tamanho físico. Justifique cada classificação pelo contexto."
       ],
       "warnings": [
         "Nem todo substantivo abstrato designa algo sem existência; abstração é classificação linguística."
@@ -116,10 +132,12 @@ export const portugueseCompletionEditorial: Record<string, Record<string, DeepCh
     },
     "Artigos e determinantes": {
       "theory": [
-        "Artigos definidos e indefinidos delimitam substantivos e podem sinalizar identificação, novidade ou generalização. Outros determinantes, como demonstrativos e possessivos, especificam relações de referência."
+        "Artigos definidos e indefinidos delimitam substantivos e podem sinalizar identificação, novidade ou generalização. Outros determinantes, como demonstrativos e possessivos, especificam relações de referência.",
+        "Artigos participam da identificação de referentes e da estrutura dos grupos nominais. O indefinido pode introduzir uma entidade ainda não identificada, enquanto o definido pode retomar um referente, indicar conhecimento compartilhado ou representar uma classe genericamente. Demonstrativos localizam referências no discurso ou na situação; possessivos estabelecem relações com pessoas do discurso; numerais quantificam ou ordenam elementos. Esses determinantes contribuem para a interpretação e geralmente concordam com o núcleo quando são variáveis. A ausência de artigo também produz leituras relevantes. Não se deve confundir o artigo o com o pronome oblíquo o, cuja função depende da relação com o verbo."
       ],
       "worked": [
-        "«Um estudante entrou. O estudante apresentou o trabalho»: um introduz referente; o permite retomá-lo como identificável."
+        "«Um estudante entrou. O estudante apresentou o trabalho»: um introduz referente; o permite retomá-lo como identificável.",
+        "Leia 'Uma pesquisadora apresentou dois projetos. A pesquisadora explicou esses projetos e os entregou à direção'. Uma introduz referente; a retoma a pesquisadora; dois quantifica projetos; esses recupera os projetos mencionados; os antes de entregou é pronome de objeto direto, não artigo. Compare 'O estudante precisa de tempo', que pode apresentar leitura genérica, com 'Um estudante procurou a coordenação', que introduz um indivíduo. Passe 'Esta minha anotação' para o plural, obtendo 'Estas minhas anotações'. Identifique o núcleo nominal e os elementos determinantes. Explique por que substituir indefinido por definido pode mudar a identificação do referente sem alterar a função sintática."
       ],
       "warnings": [
         "O artigo definido não indica necessariamente um indivíduo específico: «O tigre é um felino» pode generalizar."
@@ -130,10 +148,12 @@ export const portugueseCompletionEditorial: Record<string, Record<string, DeepCh
     },
     "Pronomes pessoais": {
       "theory": [
-        "Pronomes pessoais representam participantes do discurso ou referentes de terceira pessoa. Formas retas exercem frequentemente função de sujeito; formas oblíquas podem desempenhar funções complementares, conforme construção e norma empregada."
+        "Pronomes pessoais representam participantes do discurso ou referentes de terceira pessoa. Formas retas exercem frequentemente função de sujeito; formas oblíquas podem desempenhar funções complementares, conforme construção e norma empregada.",
+        "Os pronomes pessoais representam pessoas do discurso e outros referentes. Formas retas aparecem tipicamente como sujeito, enquanto oblíquos átonos ou tônicos podem exercer funções complementares. Você e vocês referem-se a interlocutores, mas selecionam normalmente verbo de terceira pessoa. Me, te e nos podem representar objetos diretos ou indiretos conforme o verbo; o e a costumam retomar objetos diretos; lhe frequentemente representa destinatário. Após preposição, formas tônicas como mim e ti são usuais, mas eu pode ser sujeito de infinitivo. A escolha depende da regência, da pessoa gramatical, da referência e da convenção de registro."
       ],
       "worked": [
-        "«Ela me chamou»: ela é sujeito; me funciona como objeto direto. «Entreguei-lhe o documento»: lhe indica objeto indireto."
+        "«Ela me chamou»: ela é sujeito; me funciona como objeto direto. «Entreguei-lhe o documento»: lhe indica objeto indireto.",
+        "Compare 'A professora me encontrou' e 'A professora me entregou a prova'. Me é objeto direto na primeira e indireto na segunda. Substitua o objeto em 'Ela revisou os textos' por pronome: 'Ela os revisou'. Em 'Ela entregou o relatório ao técnico', uma retomada possível é 'Ela lhe entregou o relatório'. Compare 'Trouxe os livros para mim' e 'Trouxe os livros para eu estudar': na segunda, eu é sujeito do infinitivo. Em 'Vocês receberam o aviso?', receberam apresenta terceira pessoa plural, embora os interlocutores sejam destinatários da fala. Justifique cada forma considerando função e pessoa, sem tratar todos os oblíquos como equivalentes."
       ],
       "warnings": [
         "Na norma-padrão, diferencie eu sujeito de infinitivo e mim complemento: «para eu fazer», «para mim»."
@@ -144,10 +164,12 @@ export const portugueseCompletionEditorial: Record<string, Record<string, DeepCh
     },
     "Tempos verbais": {
       "theory": [
-        "Tempos verbais situam eventos em relação a referências temporais; modos expressam, entre outras funções, afirmação, hipótese, desejo ou ordem. Aspecto distingue ações habituais, concluídas ou em desenvolvimento."
+        "Tempos verbais situam eventos em relação a referências temporais; modos expressam, entre outras funções, afirmação, hipótese, desejo ou ordem. Aspecto distingue ações habituais, concluídas ou em desenvolvimento.",
+        "O tempo verbal situa situações em relação à enunciação ou a outro ponto de referência. O presente pode expressar hábito ou futuro programado; o perfeito apresenta evento delimitado; o imperfeito permite representar cenário, hábito ou desenvolvimento no passado; o mais-que-perfeito marca anterioridade a outro momento passado. Futuros podem expressar projeção, hipótese ou cortesia. O modo indicativo, o subjuntivo e o imperativo organizam diferentes relações sintáticas e comunicativas. A forma morfológica não determina isoladamente a interpretação, pois marcadores temporais e contexto podem modificar sua leitura. Distinguir tempo, aspecto e modalidade ajuda a reconstruir a sequência de acontecimentos."
       ],
       "worked": [
-        "«Eu estudava quando ele chegou»: o imperfeito indica situação em curso; o perfeito apresenta evento delimitado."
+        "«Eu estudava quando ele chegou»: o imperfeito indica situação em curso; o perfeito apresenta evento delimitado.",
+        "Leia 'Quando a professora chegou, os alunos estavam estudando e já tinham resolvido as questões'. Chegou apresenta um evento delimitado; estavam estudando indica processo em curso; tinham resolvido marca anterioridade. Compare 'Amanhã reviso o texto' e 'Amanhã revisarei o texto': ambas podem indicar futuro, com formas diferentes. Em 'Espero que revisem', o subjuntivo integra uma construção de expectativa. Em 'Revisem o texto', a mesma forma exerce função imperativa. Reescreva uma ação habitual do passado como episódio específico usando o perfeito, preservando a diferença de interpretação. Identifique cada referência temporal e explique por que uma previsão verbal não constitui garantia factual."
       ],
       "warnings": [
         "Tempo gramatical não equivale sempre ao tempo cronológico: o presente pode narrar eventos passados."
@@ -158,10 +180,12 @@ export const portugueseCompletionEditorial: Record<string, Record<string, DeepCh
     },
     "Advérbios": {
       "theory": [
-        "Advérbios modificam verbos, adjetivos, outros advérbios ou enunciados, indicando circunstâncias e avaliações. Em geral são invariáveis; locuções adverbiais exercem funções semelhantes."
+        "Advérbios modificam verbos, adjetivos, outros advérbios ou enunciados, indicando circunstâncias e avaliações. Em geral são invariáveis; locuções adverbiais exercem funções semelhantes.",
+        "Advérbios modificam verbos, adjetivos, outros advérbios ou a oração, expressando valores como tempo, lugar, modo, intensidade, negação e avaliação. Sua identificação depende da relação sintática e semântica; nem toda forma em mente expressa modo. Atualmente indica tempo, provavelmente expressa possibilidade e cuidadosamente caracteriza modo. A invariabilidade distingue certos usos adverbiais de usos nominais variáveis, como muito em muito cansadas e muitas em muitas tarefas. Locuções podem desempenhar função adverbial sem constituir uma única palavra. A posição pode alterar alcance e foco, especialmente com somente e também, de modo que a revisão deve observar o termo efetivamente modificado."
       ],
       "worked": [
-        "Em «Elas estavam muito cansadas», muito intensifica cansadas e permanece invariável. Em «Chegaram de manhã», de manhã é locução adverbial."
+        "Em «Elas estavam muito cansadas», muito intensifica cansadas e permanece invariável. Em «Chegaram de manhã», de manhã é locução adverbial.",
+        "Compare 'As técnicas chegaram cedo', 'As técnicas estavam muito cansadas' e 'Provavelmente, as técnicas voltarão amanhã'. Cedo e amanhã indicam tempo; muito intensifica cansadas; provavelmente expressa avaliação de possibilidade. Em 'As técnicas tinham muitas tarefas', muitas quantifica substantivo e varia no plural. Corrija 'Elas estavam meias preocupadas' para 'Elas estavam meio preocupadas'. Compare 'Só Ana revisou o texto' com 'Ana só revisou o texto': a posição de só altera o foco e pode mudar a informação sugerida. Identifique o alcance de cada advérbio e reescreva uma frase para eliminar ambiguidade, sem modificar a intenção original."
       ],
       "warnings": [
         "Não confunda muito advérbio invariável com muito pronome indefinido variável: «muitas dúvidas»."
@@ -172,10 +196,12 @@ export const portugueseCompletionEditorial: Record<string, Record<string, DeepCh
     },
     "Preposições": {
       "theory": [
-        "Preposições estabelecem relações entre termos, como origem, destino, instrumento, causa, posse e complemento exigido por regência. Podem combinar-se ou contrair-se com outras palavras."
+        "Preposições estabelecem relações entre termos, como origem, destino, instrumento, causa, posse e complemento exigido por regência. Podem combinar-se ou contrair-se com outras palavras.",
+        "Preposições são elementos invariáveis que introduzem constituintes e estabelecem relações de dependência. Podem integrar complementos selecionados por verbos e nomes ou expressar circunstâncias como origem, destino, companhia, instrumento e tempo. Uma mesma forma adquire valores distintos em combinações diferentes. De pode indicar origem em vir de casa, posse em livro de Ana ou complemento em precisar de apoio. Contrações com artigos e demonstrativos produzem formas como do, na, pelos e daquele. A preposição a participa de fusão em contextos de crase. Identifique o núcleo relacionado ao grupo preposicionado para distinguir regência de circunstância."
       ],
       "worked": [
-        "«Gosto de música»: de introduz complemento exigido pelo verbo. «Saí com amigos»: com indica companhia."
+        "«Gosto de música»: de introduz complemento exigido pelo verbo. «Saí com amigos»: com indica companhia.",
+        "Compare 'A equipe precisa de recursos', 'A equipe trabalha de manhã' e 'A equipe voltou de Campinas'. O primeiro de introduz complemento exigido pelo verbo; o segundo marca tempo; o terceiro, origem. Em 'Entreguei o relatório ao técnico', ao combina a e o e introduz destinatário. Em 'Escreveu com lápis', com indica instrumento; em 'Saiu com colegas', companhia. Reescreva 'A técnica é favorável à mudança' identificando a preposição exigida pelo adjetivo e o artigo. Compare com 'A técnica analisou a mudança', sem preposição. Justifique cada relação pela estrutura e pelo significado, evitando classificar todo grupo preposicionado como objeto indireto."
       ],
       "warnings": [
         "A mesma preposição pode expressar sentidos distintos dependendo do contexto."
@@ -186,10 +212,12 @@ export const portugueseCompletionEditorial: Record<string, Record<string, DeepCh
     },
     "Conjunções": {
       "theory": [
-        "Conjunções conectam orações ou termos de função equivalente. Coordenativas estabelecem relações como adição e oposição; subordinativas introduzem orações dependentes, com funções ou valores como causa, condição e concessão."
+        "Conjunções conectam orações ou termos de função equivalente. Coordenativas estabelecem relações como adição e oposição; subordinativas introduzem orações dependentes, com funções ou valores como causa, condição e concessão.",
+        "Conjunções articulam palavras, grupos ou orações e podem organizar relações de coordenação ou subordinação. Coordenativas apresentam valores como adição, contraste, alternância, conclusão e explicação; subordinativas introduzem relações como causa, condição, concessão, finalidade e tempo, além de integrarem complementos oracionais. Um conectivo pode assumir diferentes valores conforme a estrutura. A diferença entre explicação e causa depende do que o segundo segmento justifica; a diferença entre adversativa e concessiva envolve também organização sintática. A presença de portanto indica conclusão discursiva, mas não prova que a inferência seja válida. Analise as orações e seu vínculo antes de classificar."
       ],
       "worked": [
-        "«Estudou, mas não passou» expressa oposição; «Embora estudasse, não passou» introduz concessão subordinada."
+        "«Estudou, mas não passou» expressa oposição; «Embora estudasse, não passou» introduz concessão subordinada.",
+        "Compare 'A equipe revisou o texto e corrigiu erros' e 'A equipe revisou o texto, mas não corrigiu os erros'. E acrescenta ação; mas contraria expectativa. Em 'Embora revisasse o texto, não corrigiu os erros', embora introduz concessão subordinada. Em 'Corrigiu os erros porque recebeu orientação', porque apresenta causa; em 'Corrija os erros, porque o prazo termina hoje', justifica a ordem. Compare 'Se receber orientação, corrigirá os erros', que expressa condição. Reescreva uma frase adversativa como concessiva, ajustando pontuação e modo verbal. Identifique os núcleos e explique quais relações de sentido se mantêm e quais mudanças estruturais ocorrem."
       ],
       "warnings": [
         "Classifique pelo funcionamento no contexto, não apenas pela palavra isolada."
@@ -200,10 +228,12 @@ export const portugueseCompletionEditorial: Record<string, Record<string, DeepCh
     },
     "Concordância nominal": {
       "theory": [
-        "Artigos, adjetivos e certos determinantes concordam em gênero e número com substantivos aos quais se relacionam. Construções com mais de um núcleo ou palavras de emprego variável exigem análise específica."
+        "Artigos, adjetivos e certos determinantes concordam em gênero e número com substantivos aos quais se relacionam. Construções com mais de um núcleo ou palavras de emprego variável exigem análise específica.",
+        "A concordância nominal relaciona determinantes, adjetivos e predicativos ao substantivo ou grupo caracterizado. Adjetivos uniformes em gênero ainda podem variar em número, como feliz e felizes. Em coordenações de núcleos de gêneros diferentes, o masculino plural frequentemente abrange ambos, enquanto determinadas construções atributivas admitem concordância com o termo mais próximo. A função predicativa precisa ser distinguida de modificadores adverbiais invariáveis. Expressões como em anexo, meio e bastante exigem exame contextual. Fórmulas como é proibido podem apresentar diferença conforme a determinação do sujeito. A revisão deve preservar o alcance da caracterização, não apenas produzir flexão superficial."
       ],
       "worked": [
-        "«As alunas dedicadas chegaram» apresenta concordância feminina plural. «É proibida a entrada» concorda com o sujeito determinado."
+        "«As alunas dedicadas chegaram» apresenta concordância feminina plural. «É proibida a entrada» concorda com o sujeito determinado.",
+        "Revise 'Segue anexo as planilhas; as respostas estavam bastantes claras e as técnicas meias cansadas'. Escreva 'Seguem anexas as planilhas; as respostas estavam bastante claras e as técnicas meio cansadas'. Anexas concorda com planilhas; bastante e meio intensificam adjetivos e ficam invariáveis. Compare 'Havia bastantes questões', em que bastante quantifica substantivo. Em 'O relatório e a planilha estavam completos', o predicativo abrange os dois núcleos. Em 'É necessária a autorização', o adjetivo concorda com o sujeito determinado. Reescreva 'As planilhas seguem em anexo' e explique por que a locução não varia. Justifique cada flexão pela função."
       ],
       "warnings": [
         "Advérbios como meio em «meio cansadas» não variam."
@@ -214,10 +244,12 @@ export const portugueseCompletionEditorial: Record<string, Record<string, DeepCh
     },
     "Regência verbal": {
       "theory": [
-        "Regência descreve a relação entre verbo e complementos, inclusive preposições exigidas pela acepção. A mudança de sentido pode alterar a construção."
+        "Regência descreve a relação entre verbo e complementos, inclusive preposições exigidas pela acepção. A mudança de sentido pode alterar a construção.",
+        "A regência verbal determina a forma como um verbo seleciona seus complementos de acordo com a acepção. Gostar seleciona de; obedecer, tradicionalmente, a; analisar seleciona objeto direto. Um verbo pode apresentar construções distintas conforme o sentido, como aspirar o ar e aspirar a um cargo. Verbos pronominais podem exigir preposições diferentes de formas não pronominais, como lembrar algo e lembrar-se de algo. A preposição deve ser preservada diante de relativo quando exigida. Grupos circunstanciais não se tornam automaticamente complementos por conter preposição. A revisão formal deve respeitar a convenção normativa solicitada e distinguir usos correntes de prescrições tradicionais."
       ],
       "worked": [
-        "Na norma-padrão, «Assisti ao filme» emprega assistir no sentido de ver com preposição a; «Assisti o paciente» pode significar prestar assistência."
+        "Na norma-padrão, «Assisti ao filme» emprega assistir no sentido de ver com preposição a; «Assisti o paciente» pode significar prestar assistência.",
+        "Corrija 'A aluna assistiu a aula, gostou o material e esqueceu-se a senha'. Segundo a convenção tradicional, escreva 'A aluna assistiu à aula, gostou do material e esqueceu-se da senha'. Assistir no sentido de ver seleciona a; gostar e esquecer-se selecionam de. Em 'A aula a que assistiu terminou', a preposição acompanha o relativo. Compare 'A aluna aspirava ao cargo' com 'O aparelho aspirava o ar': acepções diferentes determinam complementos diferentes. Reescreva 'Esqueceu-se da senha' como 'Esqueceu a senha', ajustando o pronome e a preposição. Explique separadamente a regência, a determinação nominal e a eventual crase."
       ],
       "warnings": [
         "Não generalize uma regência para todos os sentidos do verbo."
@@ -228,10 +260,12 @@ export const portugueseCompletionEditorial: Record<string, Record<string, DeepCh
     },
     "Voz ativa e passiva": {
       "theory": [
-        "Na voz ativa, o sujeito é frequentemente agente; na passiva, o sujeito recebe a ação. A passiva analítica emprega auxiliar e particípio; a sintética pode usar se apassivador com concordância."
+        "Na voz ativa, o sujeito é frequentemente agente; na passiva, o sujeito recebe a ação. A passiva analítica emprega auxiliar e particípio; a sintética pode usar se apassivador com concordância.",
+        "A voz organiza o vínculo entre participantes do evento e funções sintáticas. Na ativa transitiva, o objeto direto pode corresponder ao sujeito paciente de uma passiva analítica com ser e particípio. O agente pode aparecer em grupo introduzido por por ou ser omitido. O particípio passivo geralmente concorda com o sujeito. Na passiva sintética, se apassivador permite concordância com o sujeito paciente. Essa estrutura difere do se indeterminador em construções transitivas indiretas ou intransitivas pertinentes. Nem todo verbo admite passivização natural, e a transformação deve conservar o evento e o tempo verbal, sem inventar o agente."
       ],
       "worked": [
-        "«A equipe revisou os textos» torna-se «Os textos foram revisados pela equipe». «Revisaram-se os textos» exemplifica passiva sintética."
+        "«A equipe revisou os textos» torna-se «Os textos foram revisados pela equipe». «Revisaram-se os textos» exemplifica passiva sintética.",
+        "Transforme 'As técnicas conferiram as amostras' em 'As amostras foram conferidas pelas técnicas'. Amostras passa de objeto direto a sujeito paciente; conferidas concorda em feminino plural. Se o agente não for pertinente, escreva 'As amostras foram conferidas'. Em 'Conferem-se amostras', a passiva sintética permite plural. Compare 'Precisa-se de amostras': precisar de seleciona complemento preposicionado e o verbo permanece singular na indeterminação. Passe 'A equipe publicará os resultados' à passiva, obtendo 'Os resultados serão publicados pela equipe'. Identifique o tempo e os participantes nas duas versões. Explique como a mudança de voz reorganiza o foco informacional."
       ],
       "warnings": [
         "Em «Precisa-se de revisores», se indetermina o sujeito e o verbo fica no singular; não é passiva sintética."
@@ -242,10 +276,12 @@ export const portugueseCompletionEditorial: Record<string, Record<string, DeepCh
     },
     "Período simples e composto": {
       "theory": [
-        "Oração organiza-se em torno de verbo ou locução verbal. Período simples contém uma oração; composto contém duas ou mais, relacionadas por coordenação ou subordinação."
+        "Oração organiza-se em torno de verbo ou locução verbal. Período simples contém uma oração; composto contém duas ou mais, relacionadas por coordenação ou subordinação.",
+        "O período simples contém uma oração; o composto apresenta duas ou mais, articuladas por coordenação ou subordinação. A contagem depende de núcleos predicativos, não da quantidade de palavras de aparência verbal. Locuções como estava lendo constituem normalmente uma oração, enquanto disse que leu contém duas. Orações reduzidas de infinitivo, gerúndio e particípio podem integrar períodos compostos sem conectivo explícito. A pontuação auxilia na delimitação, mas não determina por si só o número de orações. É necessário examinar se formas verbais constituem uma unidade ou estabelecem predicações relacionadas, identificando dependências e sujeitos quando pertinentes."
       ],
       "worked": [
-        "«Ana vai estudar» possui uma oração com locução verbal. «Ana estudou e Pedro revisou» possui duas orações coordenadas."
+        "«Ana vai estudar» possui uma oração com locução verbal. «Ana estudou e Pedro revisou» possui duas orações coordenadas.",
+        "Compare 'A pesquisadora vai apresentar o relatório', 'A pesquisadora apresentou o relatório e respondeu às perguntas' e 'A pesquisadora afirmou que apresentaria o relatório'. A primeira contém uma locução; a segunda apresenta coordenação de duas predicações; a terceira, subordinação substantiva. Em 'Ao chegar, abriu o arquivo', ao chegar constitui oração reduzida de infinitivo com valor temporal. Compare 'Estava abrindo o arquivo', uma locução progressiva. Delimite as orações e identifique os núcleos. Reescreva a oração reduzida como 'Quando chegou, abriu o arquivo'. Explique por que não se deve contar todo infinitivo automaticamente como oração independente nem classificar pela quantidade de vírgulas."
       ],
       "warnings": [
         "Não conte cada forma verbal isoladamente quando integra uma locução."
@@ -256,10 +292,12 @@ export const portugueseCompletionEditorial: Record<string, Record<string, DeepCh
     },
     "Orações coordenadas": {
       "theory": [
-        "Orações coordenadas são sintaticamente independentes entre si no nível considerado, embora possam manter relações semânticas. Podem ser assindéticas ou sindéticas, com valores aditivo, adversativo, alternativo, conclusivo ou explicativo."
+        "Orações coordenadas são sintaticamente independentes entre si no nível considerado, embora possam manter relações semânticas. Podem ser assindéticas ou sindéticas, com valores aditivo, adversativo, alternativo, conclusivo ou explicativo.",
+        "Coordenação articula orações que não exercem função sintática uma dentro da outra no nível analisado, embora mantenham relações de sentido. Assindéticas não apresentam conjunção explícita; sindéticas apresentam conectivos classificados tradicionalmente por valores como adição, oposição, alternância, conclusão e explicação. Uma sequência sem conjunção pode sugerir causalidade ou contraste pelo contexto. Conectivos conclusivos não garantem validade lógica, e a alternância com ou não é necessariamente exclusiva. A pontuação organiza os segmentos e pode tornar determinada relação mais clara. Examine os núcleos verbais, a independência estrutural e o vínculo discursivo antes de classificar."
       ],
       "worked": [
-        "«Revisei o texto, portanto entregarei a versão final»: portanto introduz conclusão. «Cheguei, sentei, comecei» apresenta coordenação assindética."
+        "«Revisei o texto, portanto entregarei a versão final»: portanto introduz conclusão. «Cheguei, sentei, comecei» apresenta coordenação assindética.",
+        "Analise 'A equipe coletou os dados, revisou os registros e publicou o relatório'. As duas primeiras orações relacionam-se sem conjunção, e a última apresenta coordenação aditiva. Em 'O relatório estava completo, mas precisava de atualização', mas estabelece contraste. Em 'Ou revisamos hoje, ou adiamos a entrega', há alternativas. Em 'Os dados foram verificados; portanto, podemos prosseguir', portanto introduz conclusão. Compare 'Não prossiga, pois falta uma autorização', em que a segunda oração justifica a recomendação. Reescreva uma sequência assindética com conectivo explícito e explique se a alteração preserva ou restringe as relações inferidas no original. Justifique cada classificação."
       ],
       "warnings": [
         "Independência sintática não significa ausência de ligação de sentido."
@@ -270,10 +308,12 @@ export const portugueseCompletionEditorial: Record<string, Record<string, DeepCh
     },
     "Orações subordinadas": {
       "theory": [
-        "Subordinadas exercem função sintática em relação a outra oração ou termo. Podem ser substantivas, adjetivas ou adverbiais, conforme a função desempenhada."
+        "Subordinadas exercem função sintática em relação a outra oração ou termo. Podem ser substantivas, adjetivas ou adverbiais, conforme a função desempenhada.",
+        "Subordinadas integram estruturas nas quais uma oração exerce função relativa a outra ou a um termo. Substantivas desempenham funções compatíveis com grupos nominais, como sujeito, objeto ou complemento nominal. Adjetivas modificam antecedentes por meio de relativos e podem restringir ou acrescentar explicação. Adverbiais estabelecem circunstâncias como causa, condição, concessão e tempo. Orações reduzidas também podem assumir essas funções. A identificação depende da hierarquia sintática: um conectivo que pode introduzir complemento substantivo ou retomar antecedente como relativo. Em períodos extensos, uma subordinada pode conter outras, exigindo delimitação cuidadosa das relações."
       ],
       "worked": [
-        "«Desejo que você participe»: a subordinada funciona como objeto direto. «O livro que comprei chegou»: que comprei restringe livro."
+        "«Desejo que você participe»: a subordinada funciona como objeto direto. «O livro que comprei chegou»: que comprei restringe livro.",
+        "Compare 'Espero que a equipe participe', 'A equipe que revisou o material participou' e 'A equipe participou quando recebeu o convite'. A primeira contém substantiva objetiva direta; a segunda, adjetiva restritiva; a terceira, adverbial temporal. Em 'É necessário que todos participem', a oração substantiva exerce função de sujeito. Em 'A proposta, que foi revisada, será apresentada', a relativa explicativa acrescenta informação sobre referente delimitado. Analise 'Espero que a equipe que revisou o material participe quando for chamada', identificando a hierarquia das três subordinadas. Explique o papel de cada que e do conectivo quando, sem atribuir a mesma função a todos."
       ],
       "warnings": [
         "Identifique a função antes de classificar apenas pela conjunção."
