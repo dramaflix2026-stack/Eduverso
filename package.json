@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "start": "node server.js",
-    "postinstall": "node prepare-model.js && node optimize-images.js && node --test preview.test.js",
+    "postinstall": "node prepare-model.js && node optimize-images.js && node prepare-cutouts.js && node --test preview.test.js",
     "test": "node --test preview.test.js",
     "test:browser": "node browser.test.js",
     "test:interactions": "node --test interactions.test.js"

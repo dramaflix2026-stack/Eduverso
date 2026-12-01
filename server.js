@@ -5,7 +5,7 @@ const path=require('node:path');
 const crypto=require('node:crypto');
 const {pipeline}=require('node:stream');
 const root=__dirname;
-const mime=Object.freeze({'.webp':'image/webp','.png':'image/png','.svg':'image/svg+xml','.glb':'model/gltf-binary'});
+const mime=Object.freeze({'.webp':'image/webp','.png':'image/png','.svg':'image/svg+xml','.glb':'model/gltf-binary','.css':'text/css; charset=utf-8'});
 const html=fs.readFileSync(path.join(root,'index.html'));
 const gzipHtml=require('node:zlib').gzipSync(html,{level:6});
 const routes=new Map();
@@ -14,7 +14,9 @@ function register(url,file,type){
   const stat=fs.statSync(full);
   if(!stat.isFile())throw Error('Not a regular asset: '+file);
   const etag='"'+crypto.createHash('sha256').update(fs.readFileSync(full)).digest('hex')+'"';
-  routes.set(url,{full,type,size:stat.size,etag});
+  const isCutout=/^\/assets\/feature-(skull|alveoli)-transparent\.webp$/.test(url);
+  const cssGzip=type.startsWith('text/css')?require('node:zlib').gzipSync(fs.readFileSync(full),{level:6}):null;
+  routes.set(url,{full,type,size:stat.size,etag,isCutout,cssGzip});
 }
 for(const entry of fs.readdirSync(path.join(root,'assets'),{withFileTypes:true})){
   const ext=path.extname(entry.name);
@@ -42,12 +44,18 @@ function createServer(){
     const asset=routes.get(pathname);
     if(asset){
       res.setHeader('Cache-Control','public, max-age=3600, must-revalidate');
-      res.setHeader('ETag',asset.etag);
+      const compressed=asset.cssGzip&&String(req.headers['accept-encoding']||'').split(',').some(x=>/^\s*gzip(?:\s*;|\s*$)/i.test(x)&&!/;\s*q\s*=\s*0(?:\.0*)?\s*$/i.test(x));
+      const etag=compressed?asset.etag.replace(/"$/,'-gzip"'):asset.etag;
+      if(asset.cssGzip)res.setHeader('Vary','Accept-Encoding');
+      if(compressed)res.setHeader('Content-Encoding','gzip');
+      if(asset.isCutout)res.setHeader('X-Atlas-Cutout','alpha');
+      res.setHeader('ETag',etag);
       res.setHeader('Content-Type',asset.type);
       const tags=String(req.headers['if-none-match']||'').split(',').map(t=>t.trim().replace(/^W\//,''));
-      if(tags.includes(asset.etag)||tags.includes('*')){res.writeHead(304);return res.end()}
-      res.setHeader('Content-Length',asset.size);
+      if(tags.includes(etag)||tags.includes('*')){res.writeHead(304);return res.end()}
+      res.setHeader('Content-Length',compressed?asset.cssGzip.length:asset.size);
       if(req.method==='HEAD'){res.writeHead(200);return res.end()}
+      if(compressed){res.writeHead(200);return res.end(asset.cssGzip)}
       const stream=fs.createReadStream(asset.full);
       stream.once('open',()=>{res.writeHead(200);pipeline(stream,res,err=>{if(err&&!res.destroyed)res.destroy(err)})});
       stream.once('error',()=>{if(!res.headersSent){res.removeHeader('Content-Length');res.removeHeader('ETag');res.setHeader('Cache-Control','no-store');res.writeHead(404);res.end()}});

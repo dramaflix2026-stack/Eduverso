@@ -21,7 +21,7 @@ const {createServer}=require('./server');
       await page.locator('#demo-organs button').first().waitFor();
       assert.equal(await page.locator('main>section').count(),12);
       assert.equal(await page.locator('[data-atlas-system]').count(),12);
-      for(const img of await page.locator('main img').all()){
+      for(const img of await page.locator('main img:visible').all()){
        await img.scrollIntoViewIfNeeded();
        await img.evaluate(el=>el.decode());
       }
@@ -41,7 +41,7 @@ const {createServer}=require('./server');
       await page.locator('#prep-search').fill('saude');assert.match(await page.locator('#prep-catalog').innerText(),/Saúde e Enfermagem/);
       if(width<=760){await page.locator('#prep-filters button').first().click();await page.locator('#prep-more').waitFor();assert.equal(await page.locator('.prep-goal:visible').count(),4);await page.locator('#prep-more').click();assert.equal(await page.locator('.prep-goal:visible').count(),7);await page.locator('#prep-more').click();assert.equal(await page.locator('.prep-goal:visible').count(),4);await page.locator('#acad-more').waitFor();assert.equal(await page.locator('.acad-disc:visible').count(),4);await page.locator('#acad-more').click();assert.equal(await page.locator('.acad-disc:visible').count(),18);await page.locator('#acad-more').click();}
       await page.locator('#acad-tabs button').nth(1).click();assert.ok(await page.locator('.acad-disc').count()>0);
-      await page.locator('#study-reveal').click();assert.match(await page.locator('#study-answer').innerText(),/Aorta/);
+      await page.locator('#study-reveal').click();assert.match(await page.locator('#study-answer').innerText(),/Septo interventricular/);
       await page.locator('.trust-faq details summary').first().click();assert.equal(await page.locator('.trust-faq details').first().getAttribute('open'),'');
       if(width<=760){await page.locator('.mobile-menu summary').click();assert.ok(await page.locator('.mobile-menu nav').isVisible());await page.keyboard.press('Escape');assert.ok(!await page.locator('.mobile-menu nav').isVisible())}
       assert.equal(await page.locator('a[data-commercial-action="support_click"]').count(),2);

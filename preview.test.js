@@ -11,6 +11,7 @@ test('preview HTML, assets, cache, access controls and script syntax',async t=>{
   const base='http://127.0.0.1:'+server.address().port;
   const page=await fetch(base+'/');assert.equal(page.status,200);assert.equal(page.headers.get('cache-control'),'no-store');assert.equal(page.headers.get('x-robots-tag'),'noindex, nofollow');
   const html=await page.text();
+  const cssResponse=await fetch(base+'/assets/atlas.css',{headers:{'Accept-Encoding':'gzip'}});assert.equal(cssResponse.status,200);assert.match(cssResponse.headers.get('content-type'),/^text\/css/);assert.equal(cssResponse.headers.get('content-encoding'),'gzip');const css=await cssResponse.text();assert.ok(css.includes('Atlas showcase v4'));
   assert.equal(page.headers.get('x-frame-options'),'DENY');
   assert.equal(page.headers.get('referrer-policy'),'no-referrer');
   assert.match(page.headers.get('content-security-policy'),/frame-ancestors 'none'/);
@@ -35,13 +36,13 @@ test('preview HTML, assets, cache, access controls and script syntax',async t=>{
   assert.ok(html.includes('id="mobile-buy-bar"'));
   assert.ok(html.includes('id="prep-more"'));
   assert.ok(html.includes('id="acad-more"'));
-  assert.ok(html.includes('prefers-reduced-motion:reduce'));
-  assert.ok(html.includes('atlas-media-entering'));
+  assert.ok((html+css).includes('prefers-reduced-motion:reduce'));
+  assert.ok((html+css).includes('atlas-media-entering'));
   assert.equal([...html.matchAll(/class="hero-proof-item"/g)].length,4);
   assert.equal([...html.matchAll(/catalog-status catalog-available/g)].length,12);
-  assert.ok(html.includes('Final premium pass — continuous visual system'));
-  assert.ok(html.includes('premium-metric-in'));
-  assert.ok(html.includes('premium-gallery-in'));
+  assert.ok((html+css).includes('Final premium pass — continuous visual system'));
+  assert.ok((html+css).includes('premium-metric-in'));
+  assert.ok((html+css).includes('premium-gallery-in'));
   assert.ok(html.includes('confirme a liberação do Atlas antes da compra.'));
   assert.equal([...html.matchAll(/href="https:\/\/pay\.kiwify\.com\.br\/[^"]+"/g)].length,1);
   assert.ok(html.includes('data-commercial-action="checkout_click" data-commercial-placement="offer" href="https://pay.kiwify.com.br/pE7Jcf1"'));
@@ -49,6 +50,8 @@ test('preview HTML, assets, cache, access controls and script syntax',async t=>{
   assert.ok(!/<script[^>]+src="https?:\/\//.test(html),'External tracking script forbidden in preview');
   assert.ok(!/fbq\(|gtag\(|clarity\(/.test(html),'Live tracking forbidden in preview');
   assert.ok(html.includes('CNPJ: 65.879.205/0001-34'));
+  assert.ok(html.includes('Qual estrutura separa os ventrículos cardíacos?'));
+  assert.equal([...html.matchAll(/Qual vaso recebe sangue do ventrículo esquerdo\?/g)].length,1);
   const assets=[...new Set([...html.matchAll(/\/assets\/[a-zA-Z0-9_.-]+/g)].map(x=>x[0]))];
   for(const asset of assets){
     const response=await fetch(base+asset,{method:'HEAD'});

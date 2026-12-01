@@ -52,7 +52,7 @@ test('clinical quiz, search, academic filtering and flashcards',t=>{
  assert.equal($('acad-disciplines').children.length,18);
  for(const tab of [...$('acad-tabs').children].slice(1)){tab.click();assert.ok($('acad-disciplines').children.length>0&&$('acad-disciplines').children.length<18)}
  $('acad-tabs').children[0].click();assert.equal($('acad-disciplines').children.length,18);
- $('study-reveal').click();assert.match($('study-answer').textContent,/Aorta/);
+ $('study-reveal').click();assert.match($('study-answer').textContent,/Septo interventricular/);
  $('study-next').click();assert.equal($('study-count').textContent,'02 / 03');assert.equal($('study-reveal').getAttribute('aria-expanded'),'false');
  $('study-reveal').click();assert.match($('study-answer').textContent,/Ureter/);
  $('study-prev').click();assert.equal($('study-count').textContent,'01 / 03');
