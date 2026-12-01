@@ -1128,5 +1128,197 @@ export const portugueseCompletionEditorial: Record<string, Record<string, DeepCh
         "Personagens podem revelar contradições e mudar ao longo da narrativa."
       ]
     }
+  },
+  "Ortografia": {
+    "Letras, fonemas e grafia": {
+      "theory": [
+        "A ortografia estabelece convenções para representar palavras na escrita. Fonemas distinguem significados, mas não correspondem necessariamente a uma única letra: o som /z/ aparece em casa, exame e zelo.",
+        "A família lexical ajuda a reconhecer regularidades: belo e beleza compartilham uma base, embora a formação do substantivo acrescente o sufixo -eza. A pronúncia regional não altera por si só a grafia normativa.",
+        "Na revisão, identifique a palavra pelo sentido, compare formas da mesma família e consulte um dicionário quando a regra não for suficiente. Esse procedimento é especialmente útil para homófonos.",
+        "Distinguir letra e fonema exige observar o funcionamento contrastivo da língua. Em pato e bato, a troca do primeiro som modifica o significado; por isso, /p/ e /b/ são fonemas diferentes. Já as diversas pronúncias do R em final de sílaba não necessariamente criam palavras novas. A escrita ortográfica mantém uma convenção compartilhada, embora os falantes realizem os sons de formas diferentes. Em exercícios escolares, represente fonemas entre barras e letras pela sua grafia. Observe ainda que o número de letras pode ser maior ou menor que o número de fonemas: em chave, CH representa um som; em táxi, X costuma representar dois, /k/ e /s/."
+      ],
+      "worked": [
+        "Em 'O exame foi marcado', escrevemos exame com X, apesar do som /z/.",
+        "Em 'A sessão começou', sessão significa reunião; seção indica divisão e cessão indica transferência.",
+        "Compare os avisos 'A seção de atendimento mudou de sala' e 'A sessão de cinema mudou de horário'. Identifique primeiro o referente: uma divisão administrativa ou um evento com duração definida. Em seguida, escolha a grafia correspondente e justifique por que cessão seria inadequada em ambos os avisos. Em uma atividade de revisão, registre também um exemplo de cessão, como a transferência de direitos autorais. A comparação contextual mostra que memorizar a pronúncia isolada não resolve a dúvida."
+      ],
+      "warnings": [
+        "Não deduza a grafia exclusivamente pela pronúncia."
+      ],
+      "check": [
+        "Complete: 'A ___ de direitos foi assinada'. Resposta: cessão, pois indica transferência."
+      ]
+    },
+    "S, SS, C, Ç e Z": {
+      "theory": [
+        "Entre vogais, um S costuma representar /z/, enquanto SS representa /s/. A posição das letras é decisiva para distinguir palavras como casa e caça.",
+        "O C antes de E ou I pode representar /s/; antes de A, O ou U, usa-se Ç para representar esse som em palavras que exigem essa grafia. Cedilha não inicia palavras.",
+        "Sufixos também oferecem pistas: -ez e -eza formam substantivos abstratos como timidez e beleza; -oso e -osa aparecem em adjetivos como cuidadoso.",
+        "O som /s/ pode ser escrito de diversas maneiras; a distribuição depende da posição e da tradição lexical. Em cedo e cidade, C precede E e I; em laço e açúcar, Ç precede O e U. Já SS ocorre entre vogais, como em pressa e assunto. O S inicial de sapato representa /s/, mas o de casa representa /z/ em pronúncias usuais. A oposição gráfica entre coser (costurar) e cozer (cozinhar) também exige reconhecer o significado. Nem toda palavra pode ser resolvida por regra posicional: é importante estudar famílias lexicais e sufixos, além de consultar fontes de referência quando necessário."
+      ],
+      "worked": [
+        "Passar mantém SS entre vogais para representar /s/.",
+        "Açúcar exige Ç antes de U; em açucareiro, a mesma base preserva a cedilha.",
+        "Revise a frase 'A timides do aluno não impediu sua participação na discução'. Timidez termina em -ez, sufixo que forma substantivo abstrato a partir de tímido. Discussão tem SS após vogal e conserva uma relação lexical com discutir, embora a forma derivada apresente mudança na base. A versão correta é 'A timidez do aluno não impediu sua participação na discussão'. Compare ainda beleza, beleza natural e belo; o sufixo -eza indica qualidade. A correção é explicada por padrões de formação e não apenas pela sonoridade."
+      ],
+      "warnings": [
+        "Não aplique a regra do S intervocálico a todas as palavras com som /z/."
+      ],
+      "check": [
+        "Escolha entre riqueza e riquesa. Resposta: riqueza, formada com -eza."
+      ]
+    },
+    "Uso de G e J": {
+      "theory": [
+        "G antes de E e I pode representar o mesmo fonema que J. A grafia depende da história e da formação das palavras.",
+        "Substantivos terminados em -agem normalmente usam G, como garagem e paisagem. Formas do verbo viajar mantêm J, inclusive no presente do subjuntivo.",
+        "Observe a classe gramatical para distinguir palavras de som semelhante: viagem é substantivo; viajem é forma verbal. A posição sintática esclarece a escolha.",
+        "Em palavras como gelo e jeito, G e J representam o mesmo fonema diante de determinadas vogais, mas não são livremente intercambiáveis. Diante de A, O e U, G normalmente representa /g/, como em gato, gota e gula. Para manter esse som antes de E e I, pode-se empregar GU, como em guerra e guitarra. A formação de derivados ajuda a orientar a escrita: laranja gera laranjeira, e loja gera lojista. Algumas alterações de letras também decorrem da necessidade de preservar o som nas flexões, como dirigir e dirijo. Não se deve tomar a forma de uma única flexão como regra absoluta para todas as palavras."
+      ],
+      "worked": [
+        "'A viagem terminou': o artigo indica substantivo.",
+        "'Espero que eles viajem': a oração exige verbo no subjuntivo.",
+        "Analise 'A gerente pediu que os funcionários organizassem a bagagem antes que viajassem'. Gerente e bagagem têm G; viajassem deriva de viajar e mantém J. Agora transforme a frase em uma instrução no presente: 'A gerente pede que os funcionários organizem a bagagem antes que viajem'. A palavra viajem continua sendo verbo, apesar da semelhança sonora com viagem. Em 'A viagem foi adiada', a presença de artigo e a possibilidade de pluralizar para viagens confirmam a função substantiva. A análise morfológica oferece evidência para a escolha da grafia."
+      ],
+      "warnings": [
+        "Não troque J por G automaticamente antes de E."
+      ],
+      "check": [
+        "Complete: 'Que vocês ___ com segurança'. Resposta: viajem, forma de viajar."
+      ]
+    },
+    "X e CH": {
+      "theory": [
+        "X e CH podem representar o mesmo fonema, mas a letra X também apresenta outros valores sonoros, como em exame e táxi.",
+        "Há tendências ortográficas, como X após ditongo em caixa e peixe, mas existem exceções e palavras cuja grafia depende de tradição lexical.",
+        "A comparação com palavras da mesma família e a consulta ao dicionário são estratégias mais seguras do que criar regras absolutas.",
+        "A letra X pode ter valor de /ʃ/ em xícara, de /z/ em exame, de /s/ em próximo e de /ks/ em táxi, segundo a análise escolar usual. Já CH representa geralmente /ʃ/ em palavras como chave e chuva. Após ditongo, encontra-se frequentemente X, como em faixa, ameixa e trouxa. Essa tendência não é uma regra universal: recauchutar, por exemplo, relaciona-se a caucho e preserva CH. Também se encontra X após a sequência inicial en em enxame e enxugar, mas derivados de palavras com CH, como encharcar, podem conservar essa grafia. O estudo de famílias de palavras permite reconhecer limites das generalizações."
+      ],
+      "worked": [
+        "Chuva e chuveiro preservam CH.",
+        "Peixe e peixaria preservam X.",
+        "Em uma revisão de texto, compare 'A chuva encharcou o chão' com 'O funcionário enxugou a mesa'. Encharcou relaciona-se a charco, portanto conserva CH; enxugou pertence à família de enxugar. Em seguida, examine 'A faixa estava junto à caixa': ambas as palavras apresentam X depois de ditongo, mas a regra não autoriza alterar recauchutar para uma forma com X. Elabore um pequeno glossário com chave, enxame, caixa, chuva e táxi, registrando a grafia e a realização do X ou CH. A tarefa distingue memória visual, regularidades e análise dos sons."
+      ],
+      "warnings": [
+        "Não generalize tendências como se não houvesse exceções."
+      ],
+      "check": [
+        "Qual grafia é correta: enxada ou enchada? Resposta: enxada."
+      ]
+    },
+    "H, dígrafos e letra muda": {
+      "theory": [
+        "O H inicial em palavras portuguesas como homem e hoje não representa fonema independente.",
+        "Nos dígrafos CH, LH e NH, duas letras representam um fonema consonantal. Isso diferencia dígrafos de encontros consonantais, nos quais os sons permanecem distintos.",
+        "A grafia com H pode decorrer da tradição ortográfica; não se deve eliminar uma letra apenas por ela não possuir som isolado.",
+        "Na ortografia portuguesa, H inicial permanece em palavras como hábito, história e humano por convenção histórica. Ao contar fonemas, não se atribui a ele um som independente nesses casos. Nas sequências CH, LH e NH, o H participa de um dígrafo: as duas letras representam uma unidade consonantal. Existem também dígrafos como RR, SS e, em certos contextos, GU e QU, quando o U não é pronunciado. Em guerra, GU representa /g/; em água, a sequência inclui a realização de U. Logo, a identificação depende da pronúncia e da função das letras. Encontros consonantais, como PL em planta, conservam dois sons consonantais."
+      ],
+      "worked": [
+        "Hoje tem quatro letras e, na análise escolar usual, três fonemas.",
+        "Chave contém CH como dígrafo; prato contém PR como encontro consonantal.",
+        "Faça a análise de 'filho', 'ninho' e 'prato'. Filho possui cinco letras e quatro fonemas na análise escolar usual, pois LH forma um dígrafo. Ninho também possui cinco letras e quatro fonemas, com NH representando um só som. Prato apresenta cinco letras e cinco fonemas, porque P e R correspondem a dois sons distintos. Compare ainda 'hora' e 'ora': ambas podem ter a mesma pronúncia, mas a primeira pode indicar unidade de tempo, e a segunda pode desempenhar diferentes funções discursivas. Use frases completas para decidir a grafia e não elimine H por ausência de som."
+      ],
+      "warnings": [
+        "Não conte automaticamente cada letra como um fonema."
+      ],
+      "check": [
+        "Identifique o dígrafo de ninho. Resposta: NH."
+      ]
+    },
+    "R, RR e posição na palavra": {
+      "theory": [
+        "A representação dos sons de R depende da posição na palavra e das variedades de pronúncia.",
+        "Entre vogais, RR representa o chamado R forte, enquanto R simples costuma representar o R fraco. No início da palavra, um único R representa o forte.",
+        "Após certas consoantes, como em honra, o R pode ter valor forte sem duplicação. A grafia segue a posição e a estrutura da palavra.",
+        "A oposição entre R simples intervocálico e RR ajuda a distinguir palavras como muro e murro, caro e carro, fora e forra. No início da palavra, usa-se apenas R, como em rua e roupa. Após determinadas consoantes, também se emprega R simples, como em honra e genro. Em palavras formadas por prefixação, pode ser necessário duplicar R quando o resultado coloca o som forte entre vogais: antirracismo e autorretrato ilustram esse padrão. O R em final de sílaba admite grande diversidade de pronúncia regional, sem que isso implique alteração da grafia. Convém separar a descrição dos sons da convenção escrita."
+      ],
+      "worked": [
+        "Caro e carro distinguem significados pela oposição entre R e RR.",
+        "Rato inicia com R simples, embora o som seja forte.",
+        "Observe 'O rapaz comprou um carro caro'. Em carro, RR marca o som forte entre vogais; em caro, o R simples marca a realização fraca usual. Trocar as grafias muda o significado e torna a frase incoerente. Em seguida, forme autorretrato a partir de auto e retrato: a duplicação preserva a representação do R forte entre vogais, sem hífen. Compare com um substantivo simples como retrato, que inicia por R único. Ao corrigir um texto, examine a posição do R, a formação da palavra e o sentido pretendido. A pronúncia regional não deve ser tratada como erro de fala."
+      ],
+      "warnings": [
+        "Não escreva RR no início de palavra."
+      ],
+      "check": [
+        "Complete: 'O veículo é um ___'. Resposta: carro."
+      ]
+    },
+    "Por que, porque, por quê e porquê": {
+      "theory": [
+        "Por que aparece em interrogativas diretas e indiretas quando equivale a por qual motivo. Também pode combinar preposição e pronome relativo, como em caminhos por que passei.",
+        "Porque introduz explicação ou causa. Por quê recebe acento quando o quê é tônico no fim de uma unidade interrogativa, antes de pausa.",
+        "Porquê é substantivo e admite determinantes e plural: o porquê, os porquês. A escolha depende da função sintática, não apenas da presença de interrogação.",
+        "As quatro formas podem ser distinguidas pela função que desempenham. Por que reúne preposição e pronome interrogativo em perguntas diretas ou indiretas; também pode reunir preposição e relativo, equivalendo a pelo qual, pela qual e suas flexões. Porque funciona como conjunção causal ou explicativa, conforme a relação entre as orações. Por quê aparece quando o elemento interrogativo se torna tônico no final da unidade, como em uma pergunta isolada. Porquê funciona como substantivo masculino, pode receber artigo, adjetivo ou outro determinante e admite plural. Testes de substituição ajudam, mas devem respeitar a construção completa e o sentido."
+      ],
+      "worked": [
+        "'Não sei por que saiu': interrogativa indireta.",
+        "'Explique o porquê da ausência': substantivo determinado pelo artigo.",
+        "Considere o diálogo: 'Por que você saiu?' — 'Saí porque precisava estudar.' — 'Precisava estudar por quê?' — 'Ainda não expliquei o porquê.' Na primeira frase, há uma interrogação sobre motivo. Na segunda, a conjunção introduz uma causa. Na terceira, a expressão interrogativa encerra a unidade e recebe acento. Na quarta, o artigo o determina um substantivo. Em 'A razão por que lutei foi justa', por que equivale a pela qual e tem valor relativo. Resolva cada ocorrência separadamente; uma mesma passagem pode empregar mais de uma das quatro formas corretamente."
+      ],
+      "warnings": [
+        "Não use porque em toda frase sem ponto de interrogação."
+      ],
+      "check": [
+        "Complete: 'Você faltou ___?' Resposta: por quê."
+      ]
+    },
+    "Mal e mau; mas e mais": {
+      "theory": [
+        "Mau é adjetivo e costuma opor-se a bom, concordando com o substantivo. Mal pode funcionar como advérbio, substantivo ou conjunção temporal, conforme o contexto.",
+        "Mas é conjunção adversativa e introduz contraste; mais pode indicar quantidade, intensidade ou comparação.",
+        "A substituição por bom, bem ou porém ajuda a reconhecer a função da palavra sem depender apenas do som.",
+        "Mau apresenta flexões de gênero e número, como má, maus e más, e caracteriza um substantivo. Mal pode modificar um verbo, como em dormiu mal; também pode ser substantivo, como em combater o mal, ou conjunção temporal, como em mal chegou, começou a chover. O teste bom/bem é útil quando há oposição de qualidade ou modo. Mas introduz uma relação adversativa e frequentemente pode ser substituído por porém, com os ajustes necessários de pontuação. Mais indica acréscimo, intensidade ou comparação, como em mais livros, mais cedo e mais alto. A posição sintática auxilia a distinguir palavras de pronúncia próxima."
+      ],
+      "worked": [
+        "'Má decisão' é o feminino de mau; 'decidiu mal' modifica o verbo.",
+        "'Estudou mais, mas não terminou': quantidade e contraste aparecem juntos.",
+        "Revise 'O mau atendimento deixou o cliente mal, mais ele pediu mas informações'. Mau qualifica atendimento e pode ser substituído por bom. Mal descreve o estado do cliente e contrasta com bem. Depois da vírgula, o sentido de oposição exige mas; diante de informações, a ideia de quantidade exige mais. A frase corrigida é 'O mau atendimento deixou o cliente mal, mas ele pediu mais informações'. Compare com 'Mal chegou, recebeu a notícia', em que mal significa aproximadamente assim que. Nesse contexto, a substituição por bem não funciona porque se trata de outra função da palavra."
+      ],
+      "warnings": [
+        "Não trate mal e mau como variantes ortográficas."
+      ],
+      "check": [
+        "Complete: 'O ___ planejamento fez a equipe trabalhar ___'. Resposta: mau, mal."
+      ]
+    },
+    "Revisão de texto real": {
+      "theory": [
+        "A revisão ortográfica começa pela compreensão da mensagem e pela identificação de palavras cuja grafia pode gerar dúvida.",
+        "Uma segunda leitura deve verificar classes gramaticais, homófonos e famílias lexicais. A correção automática não distingue sempre palavras válidas usadas em contexto inadequado.",
+        "Registre a forma original, a correção e sua justificativa. Isso transforma a revisão em aprendizagem e evita alterações desnecessárias de estilo.",
+        "Uma revisão eficiente distingue problemas ortográficos de problemas de concordância, regência, pontuação e clareza. Comece lendo o texto integralmente para identificar sua finalidade e seu público. Em uma segunda leitura, marque palavras que apresentam dúvida de grafia; compare o sentido, a classe gramatical e as famílias lexicais. Consulte um dicionário atualizado quando não houver regra suficientemente segura. Em seguida, examine a estrutura das frases e só então aplique correções. A última etapa é reler a versão modificada para verificar se nenhum sentido foi alterado. Ferramentas automáticas podem apontar possibilidades, mas não substituem a análise contextual de palavras homófonas."
+      ],
+      "worked": [
+        "'Espero que eles viagem cedo' torna-se 'Espero que eles viajem cedo', pois a palavra é verbo.",
+        "'O aluno passou mau' torna-se 'O aluno passou mal', pois mal se opõe a bem.",
+        "Texto para revisão: 'Não sei porque a sessão de compras pediu que os funcionários viagem amanhã. O relatório ficou mau organizado, mais ainda pode ser revisto.' A correção é 'Não sei por que a seção de compras pediu que os funcionários viajem amanhã. O relatório ficou mal organizado, mas ainda pode ser revisto.' Por que introduz interrogativa indireta; seção indica departamento; viajem é flexão de viajar; mal modifica organizado; mas estabelece contraste. Registre cada alteração em uma tabela com forma original, forma corrigida e justificativa. Assim, a revisão se torna uma atividade de aprendizagem, não uma substituição mecânica."
+      ],
+      "warnings": [
+        "Não substitua palavras corretas apenas por preferência estilística."
+      ],
+      "check": [
+        "Revise 'Quero mas tempo'. Resposta: Quero mais tempo; mais indica quantidade."
+      ]
+    },
+    "Desafio integrado de ortografia": {
+      "theory": [
+        "Questões integradas exigem aplicar simultaneamente regras de grafia e interpretação sintática.",
+        "Leia a frase inteira antes de julgar palavras isoladas. Identifique verbos, substantivos, relações de causa e oposição e possíveis homófonos.",
+        "Justifique cada correção com uma regra ou com a função da palavra. Quando não houver regra produtiva, confirme a grafia em fonte lexical confiável.",
+        "Uma questão integrada pode combinar representação de fonemas, escolha entre homófonos, formação de palavras e identificação de classes gramaticais. Para resolvê-la, leia inicialmente o trecho sem corrigir nada e identifique sua mensagem. Depois, localize expressões interrogativas, causais ou adversativas, verbos flexionados e palavras que nomeiam objetos ou ideias. Aplique testes de substituição para por que, mal e mas quando forem adequados; examine famílias lexicais para G, J, X e CH. Por último, confirme a grafia das palavras que não obedecem a uma regularidade produtiva. Em alternativas de múltipla escolha, uma única inadequação pode invalidar a opção inteira."
+      ],
+      "worked": [
+        "'Não sei por que ele passou mal': interrogativa indireta e advérbio.",
+        "'A viagem foi boa, mas cansativa': substantivo com G e conjunção adversativa.",
+        "Resolva: 'O diretor explicou o ___ da mudança: a ___ de treinamento foi adiada ___ os instrutores ainda estavam em ___. A equipe queria ___ tempo, ___ aceitou o novo horário.' Resposta: porquê, sessão, porque, viagem, mais, mas. O artigo determina o substantivo porquê; sessão designa o encontro de treinamento; porque introduz a causa; viagem nomeia o deslocamento; mais expressa quantidade; mas introduz oposição. Agora compare com 'Os instrutores esperam que os alunos viajem amanhã': viajem é verbo. Justifique cada escolha antes de consultar o gabarito e crie uma frase nova com seção e cessão para consolidar a distinção."
+      ],
+      "warnings": [
+        "Não considere correta uma alternativa apenas porque uma das palavras está bem escrita."
+      ],
+      "check": [
+        "Corrija 'Não sei porque eles viagem tanto'. Resposta: Não sei por que eles viajam tanto."
+      ]
+    }
   }
 };
