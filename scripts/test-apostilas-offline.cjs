@@ -489,6 +489,7 @@ async function main(){
  const {getDeepChapter}=require("../app/booklet-rich-content.ts");
  const normTitle=s=>s.trim().normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
  const report=[];
+ const questionIntegrity={checked:0,exported:0,issues:[]};
  for(const {subject,topics} of selection){
   const total={subject,topics:topics.length,chapters:0,unique:0,linked:0,withoutEditorial:0,offlineTheory:0,offlineActivities:0,duplicateSlots:0,emptyTopics:0};
   const topicReports=[];
@@ -498,6 +499,16 @@ async function main(){
    const row={topic,chapters:lessons.length,unique,linked:0,withoutEditorial:0,offlineTheory:0,offlineActivities:0,duplicateSlots:lessons.length-unique,emptyTopics:lessons.length?0:1,missingEditorial:[],insufficient:[],duplicates:[]};
    const seen=new Set();
    for(const lesson of lessons){
+    questionIntegrity.checked++;
+    const issues=[];
+    if(typeof lesson.question!=="string"||!lesson.question.trim())issues.push("enunciado vazio");
+    if(!Array.isArray(lesson.options)||lesson.options.length<2)issues.push("alternativas insuficientes");
+    else{
+     if(lesson.options.some(o=>typeof o!=="string"||!o.trim()))issues.push("alternativa vazia");
+     if(new Set(lesson.options.map(o=>normTitle(String(o)).replace(/\s+/g," "))).size!==lesson.options.length)issues.push("alternativas repetidas");
+     if(!Number.isInteger(lesson.correct)||lesson.correct<0||lesson.correct>=lesson.options.length)issues.push("índice de resposta inválido");
+    }
+    if(issues.length)questionIntegrity.issues.push({subject,topic,title:lesson.title,issues});
     const key=normTitle(lesson.title);
     if(seen.has(key))row.duplicates.push(lesson.title);seen.add(key);
     if(getDeepChapter(subject,topic,lesson.title))row.linked++;
@@ -509,6 +520,21 @@ async function main(){
      const result=createOfflineBooklet({subject,topic,limit:batch.length,lessons:batch,format,sourceSubject:subject,sourceTopic:topic});
      row[format==="teoria"?"offlineTheory":"offlineActivities"]+=result.reviewed;
      if(format==="teoria")row.insufficient.push(...result.missing);
+     if(format==="com-atividades"&&result.document){
+      const questions=result.document.sections.filter(x=>x.kind==="question");
+      const answers=result.document.sections.filter(x=>x.kind==="answer");
+      assert.equal(questions.length,batch.length,subject+" / "+topic+": quantidade de questões");
+      assert.equal(answers.length,batch.length,subject+" / "+topic+": quantidade de respostas");
+      assert.ok(result.document.sections.indexOf(questions.at(-1))<result.document.sections.indexOf(answers[0]),subject+" / "+topic+": gabarito fora da seção final");
+      batch.forEach((lesson,i)=>{
+       const location=subject+" / "+topic+" / "+lesson.title;
+       assert.equal(questions[i].paragraphs[0],lesson.question,location+": enunciado alterado");
+       assert.deepEqual(questions[i].paragraphs.slice(1),lesson.options.map((opt,j)=>(["A","B","C","D","E"][j]||String(j+1))+") "+opt),location+": alternativas alteradas");
+       assert.ok(Number.isInteger(lesson.correct)&&lesson.correct>=0&&lesson.correct<lesson.options.length,location+": resposta inválida");
+       assert.ok(answers[i].paragraphs.includes("Resposta: "+String.fromCharCode(65+lesson.correct)+") "+lesson.options[lesson.correct]),location+": resposta divergente");
+       questionIntegrity.exported++;
+      });
+     }
     }
    }
    for(const key of ["chapters","unique","linked","withoutEditorial","offlineTheory","offlineActivities","duplicateSlots","emptyTopics"])total[key]+=row[key];
@@ -568,6 +594,13 @@ async function main(){
    assert.equal(topic.offlineActivities,topic.chapters,row.subject+" / "+topic.topic+": atividades incompletas");
   }
  }
+ assert.equal(questionIntegrity.checked,report.reduce((sum,row)=>sum+row.chapters,0));
+ assert.equal(questionIntegrity.exported,questionIntegrity.checked,"Nem todas as atividades foram conferidas na exportação");
+ fs.writeFileSync(path.join(__dirname,"../test-artifacts/booklet-question-integrity.json"),JSON.stringify(questionIntegrity,null,2));
+ // Semantic correctness is not inferred from matching the source answer key.
+ // Report duplicate/empty options explicitly for a separate editorial review.
+ console.log("AUDITORIA GABARITOS "+JSON.stringify({checked:questionIntegrity.checked,exported:questionIntegrity.exported,issues:questionIntegrity.issues.length}));
+ for(const issue of questionIntegrity.issues)console.log("AUDITORIA QUESTAO "+JSON.stringify(issue));
  console.log("HOMOLOGACAO GLOBAL: todos os capítulos em teoria e atividades sem IA; zero lacunas editoriais");
  
  // Extended functional homologation: use the same catalog and source mapping as the full audit.
