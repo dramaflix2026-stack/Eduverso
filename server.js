@@ -22,7 +22,7 @@ for(const entry of fs.readdirSync(path.join(root,'assets'),{withFileTypes:true})
 }
 register('/assets/model-viewer.min.js','node_modules/@google/model-viewer/dist/model-viewer.min.js','text/javascript; charset=utf-8');
 // Originals remain intact; generated derivatives are preferred only when they exist.
-for(const name of ['muscular','heart','visual-skull','visual-skeleton','visual-nervous']){const optimized=routes.get('/assets/'+name+'-optimized.webp');if(optimized)routes.set('/assets/'+name+'.webp',optimized);}
+for(const name of ["muscular","heart","visual-skull","visual-skeleton","visual-nervous","catalog-respiratorio","catalog-digestorio","catalog-urinario","catalog-endocrino","catalog-linfatico","catalog-reprodutor","catalog-tegumentar","catalog-sentidos"]){const optimized=routes.get('/assets/'+name+'-optimized.webp');if(optimized)routes.set('/assets/'+name+'.webp',optimized);}
 if(!routes.has('/assets/brain-poster.webp'))routes.set('/assets/brain-poster.webp',routes.get('/assets/brain.png'));
 function createServer(){
   return http.createServer((req,res)=>{

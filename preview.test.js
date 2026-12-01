@@ -12,6 +12,8 @@ test('preview HTML, assets, cache, access controls and script syntax',async t=>{
   const page=await fetch(base+'/');assert.equal(page.status,200);assert.equal(page.headers.get('cache-control'),'no-store');assert.equal(page.headers.get('x-robots-tag'),'noindex, nofollow');
   const html=await page.text();
   assert.equal([...html.matchAll(/<section\b[^>]*>/g)].length,12);
+  assert.equal([...html.matchAll(/data-atlas-system="[^"]+"/g)].length,12);
+  assert.equal([...html.matchAll(/<li data-atlas-topic>/g)].length,96);
   const ids=[...html.matchAll(/\sid="([^"]+)"/g)].map(x=>x[1]);assert.equal(new Set(ids).size,ids.length);
   for(const [,id] of html.matchAll(/href="#([^"]+)"/g))assert.ok(ids.includes(id),'Missing anchor: '+id);
   for(const [,code] of html.matchAll(/<script>([\s\S]*?)<\/script>/g))new vm.Script(code);
