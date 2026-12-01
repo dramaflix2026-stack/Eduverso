@@ -460,7 +460,7 @@ async function main(){
  console.log("MATEMÁTICA: 22 novos capítulos testados nos dois formatos; 413 aulas preservadas, zero títulos duplicados");
 
  // Fully deepened foundational math topics must remain exportable without AI.
- for(const [topic,expected] of [["Conjuntos numéricos",14],["Potenciação e radiciação",13],["Produtos notáveis e fatoração",12],["Equações e inequações",13],["Função afim",15],["Função quadrática",16],["Funções exponenciais e logarítmicas",15],["Progressões PA e PG",15],["Trigonometria",16],["Matrizes e determinantes",15],["Sistemas lineares",14],["Análise combinatória",15],["Probabilidade",15],["Geometria espacial",16],["Geometria analítica",15],["Números complexos",15],["Polinômios",15],["Estatística",17],["Matemática financeira",16]]){
+ for(const [topic,expected] of [["Conjuntos numéricos",14],["Potenciação e radiciação",13],["Produtos notáveis e fatoração",12],["Equações e inequações",13],["Função afim",15],["Função quadrática",16],["Funções exponenciais e logarítmicas",15],["Progressões PA e PG",15],["Trigonometria",16],["Matrizes e determinantes",15],["Sistemas lineares",14],["Análise combinatória",15],["Probabilidade",15],["Geometria espacial",16],["Geometria analítica",15],["Números complexos",15],["Polinômios",15],["Estatística",17],["Matemática financeira",16],["Razões e proporções",15]]){
   const lessons=getMathLessons(topic).map(l=>({...l,explain:l.body}));
   assert.equal(lessons.length,expected);
   for(const format of ["teoria","com-atividades"]){
@@ -516,6 +516,7 @@ async function main(){
    if(row.offlineTheory!==row.chapters||row.offlineActivities!==row.chapters||row.duplicateSlots||row.emptyTopics)console.log("AUDITORIA LACUNA "+subject+" / "+topic+": "+row.offlineTheory+"/"+row.chapters+" teoria; "+row.offlineActivities+" atividades; "+row.withoutEditorial+" sem vínculo; "+row.duplicateSlots+" duplicados");
   }
   console.log("AUDITORIA INTEGRACAO "+JSON.stringify(total));
+  if(subject==="Matemática"){assert.equal(total.chapters,413);assert.equal(total.duplicateSlots,0);assert.equal(total.withoutEditorial,0);assert.equal(total.offlineTheory,total.chapters,"Matemática: teoria incompleta");assert.equal(total.offlineActivities,total.chapters,"Matemática: atividades incompletas");console.log("MATEMÁTICA INTEGRAL: 413/413 capítulos, 26 assuntos, ambos formatos offline, zero duplicidades");}
   report.push({...total,details:topicReports});
  }
  fs.mkdirSync(path.join(__dirname,"../test-artifacts"),{recursive:true});
