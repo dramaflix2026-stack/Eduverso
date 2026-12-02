@@ -16,7 +16,7 @@ const universe=[
  {key:"fundamental",tag:"ESTUDOS ESCOLARES",title:"Ensino Fundamental",detail:"Do 1º ao 9º ano",icon:"✏",image:"/images/home/matematica.webp"},
  {key:"medio",tag:"ESTUDOS ESCOLARES",title:"Ensino Médio",detail:"1º, 2º e 3º ano",icon:"∑",image:"/images/home/fisica.webp"},
  {key:"medicina",tag:"ÁREA UNIVERSITÁRIA",title:"Medicina",detail:"Vestibular, faculdade e residência",icon:"✚",image:"/images/home/anatomia.webp"},
- {key:"enem",tag:"PREPARAÇÃO",title:"ENEM e Vestibulares",detail:"Matérias, revisão e provas",icon:"✦",image:"/images/home/enem-e-vestibulares.webp"},
+ {key:"enem",tag:"PREPARAÇÃO ENEM",title:"ENEM",detail:"Matérias, redação, simulados e provas",icon:"✦",image:"/images/home/enem-e-vestibulares.webp"},
  {key:"concursos",tag:"CARREIRA",title:"Concursos",detail:"Preparação por objetivo",icon:"▣",image:"/images/home/concursos.webp"},
  {key:"idiomas",tag:"IDIOMAS",title:"Inglês",detail:"Do básico à prática",icon:"EN",image:"/images/home/ingles.webp"}
 ] as const;
@@ -74,7 +74,7 @@ export default function EduversoHome({subjects,onOpen,onOpenMedicine,onOpenPrepa
   <section className={styles.finder} aria-label="Busca de estudos">
    <div className={styles.searchHeader}><div><span className={styles.eyebrow}>ENCONTRE O QUE PRECISA</span><h2>O que vamos estudar hoje?</h2></div></div>
    <div className={styles.searchWrap}><span aria-hidden="true" className={styles.magnify}>⌕</span><input aria-label="Buscar disciplina, matéria, assunto ou prova" value={query} onChange={e=>setQuery(e.target.value)} placeholder="Buscar disciplina, matéria ou prova..." autoComplete="off"/>{query&&<button aria-label="Limpar busca" type="button" onClick={()=>setQuery("")}>×</button>}</div>
-   {query.trim().length>=2?<div className={styles.results} aria-label="Resultados da busca" aria-live="polite">{matches.length?matches.map((m,i)=><button type="button" key={m.group+":"+m.title+":"+i} onClick={()=>follow(m)}><span><small>{m.group}</small><strong>{m.title}</strong><em>{m.detail}</em></span><b aria-hidden="true">↗</b></button>):<p>Nenhuma correspondência. Tente uma disciplina ou outro assunto.</p>}</div>:<div className={styles.chips} aria-label="Acessos rápidos">{["Matemática","Português","ENEM e Vestibulares","Concursos","Biologia","Inglês"].map(name=><button type="button" key={name} onClick={()=>name==="Concursos"?go("concursos"):onOpen(name)}>{name}</button>)}</div>}
+   {query.trim().length>=2?<div className={styles.results} aria-label="Resultados da busca" aria-live="polite">{matches.length?matches.map((m,i)=><button type="button" key={m.group+":"+m.title+":"+i} onClick={()=>follow(m)}><span><small>{m.group}</small><strong>{m.title}</strong><em>{m.detail}</em></span><b aria-hidden="true">↗</b></button>):<p>Nenhuma correspondência. Tente uma disciplina ou outro assunto.</p>}</div>:<div className={styles.chips} aria-label="Acessos rápidos">{["Matemática","Português","ENEM e Vestibulares","Concursos","Biologia","Inglês"].map(name=><button type="button" key={name} onClick={()=>name==="Concursos"?go("concursos"):onOpen(name)}>{name==="ENEM e Vestibulares"?"ENEM":name}</button>)}</div>}
   </section>
   {recent&&<section className={styles.resume} aria-label="Acesso recente"><div><small>↗ RETOMAR ESTUDOS</small><strong>{recent.label}</strong><p>{recent.detail||"Continue de onde você acessou por último."}</p></div><a href={recent.href}>Continuar <span aria-hidden="true">→</span></a></section>}
   <section id="edu-universes" className={styles.area}>
