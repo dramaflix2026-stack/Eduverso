@@ -69,6 +69,23 @@
       "criterion": "Global zero with genre incompatibility identified",
       "status": "pass",
       "notes": "User screenshots show total zero and explanations identifying recipe instructions rather than argumentative essay. C1–C4 individually visible as zero; C5 inferred as zero from total and other four scores, with justification visible. Synthetic diagnostic, not official grade."
+    },
+    {
+      "caseId": "strong-chat-variant",
+      "theme": "Desafios para reduzir o desperdício de alimentos no Brasil",
+      "observedAt": "2026-12-02T19:10:36-03:00",
+      "competencies": [
+        200,
+        200,
+        160,
+        200,
+        200
+      ],
+      "total": 960,
+      "criterion": "Total within prior indicative range 880–1000; inspect five competency explanations",
+      "status": "pass",
+      "draft": "A Constituição Federal de 1988 estabelece a alimentação como um direito social. Entretanto, o desperdício de alimentos no Brasil evidencia uma contradição entre essa garantia constitucional e a realidade de parcela da população. Nesse contexto, a precariedade da infraestrutura de distribuição e a insuficiência da educação alimentar constituem obstáculos à redução do problema.\n\nEm primeiro lugar, as deficiências logísticas comprometem o aproveitamento dos alimentos. A abordagem do economista Amartya Sen sobre a fome demonstra que a disponibilidade de recursos não garante, por si só, o acesso da população a eles. Sob essa perspectiva, a ausência de armazenamento adequado e de transporte refrigerado favorece a perda de produtos perecíveis antes de sua comercialização. Consequentemente, recursos que poderiam contribuir para a segurança alimentar são inutilizados.\n\nAdemais, a cultura do consumo excessivo intensifica o desperdício doméstico. A preferência por produtos visualmente perfeitos e a aquisição de quantidades superiores às necessidades familiares revelam a importância da educação alimentar. Sem conhecimentos sobre planejamento de compras e conservação dos alimentos, os consumidores tendem a reproduzir práticas que ampliam os prejuízos econômicos e ambientais.\n\nPortanto, o Ministério do Desenvolvimento e Assistência Social, em parceria com as prefeituras, deve ampliar as redes de bancos de alimentos, mediante financiamento de estruturas refrigeradas e sistemas de coleta de excedentes, priorizando regiões socialmente vulneráveis. Paralelamente, o Ministério da Educação deve promover campanhas e oficinas nas escolas sobre consumo consciente e conservação de alimentos. Dessa maneira, será possível reduzir o desperdício e contribuir para a efetivação do direito constitucional à alimentação.",
+      "notes": "All five scores visible; C3 explanation recognizes both argument axes but calls for deeper causal development. C5 identifies agent, action, means, purpose and detail. Original synthetic chat variant, not the frozen strong fixture and not independently scored. No official-grade accuracy claim."
     }
   ],
   "limitations": [
