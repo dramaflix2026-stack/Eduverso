@@ -1,0 +1,210 @@
+{
+  "version": 1,
+  "source": {
+    "title": "Cartilha do 900+ — ENEM 2021",
+    "compiler": "Luma e ponto",
+    "examYear": 2021,
+    "providedBy": "user",
+    "pages": 41,
+    "sha256": "c3796ef3d7c43f19ef792fa11ea8a65163d461f6397a134d2084b736d032aba1",
+    "scoreEvidence": "Manuscript images paired with reproduced pedagogical score reports; totals verified against headings; individual report authenticity not independently verified.",
+    "commercialApproved": false,
+    "aiProcessorApproved": false
+  },
+  "status": "candidate-index-only",
+  "count": 17,
+  "records": [
+    {
+      "id": "luma-2021-01",
+      "essayPage": 7,
+      "gradeEvidencePage": 8,
+      "total": 940,
+      "competencies": null,
+      "competencyTranscription": "pending visual review",
+      "gradeType": "reported-official-enem",
+      "textFormat": "handwritten scan",
+      "crossCorpusDeduplication": "pending"
+    },
+    {
+      "id": "luma-2021-02",
+      "essayPage": 9,
+      "gradeEvidencePage": 10,
+      "total": 920,
+      "competencies": null,
+      "competencyTranscription": "pending visual review",
+      "gradeType": "reported-official-enem",
+      "textFormat": "handwritten scan",
+      "crossCorpusDeduplication": "pending"
+    },
+    {
+      "id": "luma-2021-03",
+      "essayPage": 11,
+      "gradeEvidencePage": 12,
+      "total": 900,
+      "competencies": null,
+      "competencyTranscription": "pending visual review",
+      "gradeType": "reported-official-enem",
+      "textFormat": "handwritten scan",
+      "crossCorpusDeduplication": "pending"
+    },
+    {
+      "id": "luma-2021-04",
+      "essayPage": 13,
+      "gradeEvidencePage": 14,
+      "total": 940,
+      "competencies": null,
+      "competencyTranscription": "pending visual review",
+      "gradeType": "reported-official-enem",
+      "textFormat": "handwritten scan",
+      "crossCorpusDeduplication": "pending"
+    },
+    {
+      "id": "luma-2021-05",
+      "essayPage": 15,
+      "gradeEvidencePage": 16,
+      "total": 900,
+      "competencies": null,
+      "competencyTranscription": "pending visual review",
+      "gradeType": "reported-official-enem",
+      "textFormat": "handwritten scan",
+      "crossCorpusDeduplication": "pending"
+    },
+    {
+      "id": "luma-2021-06",
+      "essayPage": 17,
+      "gradeEvidencePage": 18,
+      "total": 940,
+      "competencies": null,
+      "competencyTranscription": "pending visual review",
+      "gradeType": "reported-official-enem",
+      "textFormat": "handwritten scan",
+      "crossCorpusDeduplication": "pending"
+    },
+    {
+      "id": "luma-2021-07",
+      "essayPage": 19,
+      "gradeEvidencePage": 20,
+      "total": 940,
+      "competencies": null,
+      "competencyTranscription": "pending visual review",
+      "gradeType": "reported-official-enem",
+      "textFormat": "handwritten scan",
+      "crossCorpusDeduplication": "pending"
+    },
+    {
+      "id": "luma-2021-08",
+      "essayPage": 21,
+      "gradeEvidencePage": 22,
+      "total": 920,
+      "competencies": null,
+      "competencyTranscription": "pending visual review",
+      "gradeType": "reported-official-enem",
+      "textFormat": "handwritten scan",
+      "crossCorpusDeduplication": "pending"
+    },
+    {
+      "id": "luma-2021-09",
+      "essayPage": 23,
+      "gradeEvidencePage": 24,
+      "total": 940,
+      "competencies": null,
+      "competencyTranscription": "pending visual review",
+      "gradeType": "reported-official-enem",
+      "textFormat": "handwritten scan",
+      "crossCorpusDeduplication": "pending"
+    },
+    {
+      "id": "luma-2021-10",
+      "essayPage": 25,
+      "gradeEvidencePage": 26,
+      "total": 920,
+      "competencies": null,
+      "competencyTranscription": "pending visual review",
+      "gradeType": "reported-official-enem",
+      "textFormat": "handwritten scan",
+      "crossCorpusDeduplication": "pending"
+    },
+    {
+      "id": "luma-2021-11",
+      "essayPage": 27,
+      "gradeEvidencePage": 28,
+      "total": 900,
+      "competencies": null,
+      "competencyTranscription": "pending visual review",
+      "gradeType": "reported-official-enem",
+      "textFormat": "handwritten scan",
+      "crossCorpusDeduplication": "pending"
+    },
+    {
+      "id": "luma-2021-12",
+      "essayPage": 29,
+      "gradeEvidencePage": 30,
+      "total": 900,
+      "competencies": null,
+      "competencyTranscription": "pending visual review",
+      "gradeType": "reported-official-enem",
+      "textFormat": "handwritten scan",
+      "crossCorpusDeduplication": "pending"
+    },
+    {
+      "id": "luma-2021-13",
+      "essayPage": 31,
+      "gradeEvidencePage": 32,
+      "total": 940,
+      "competencies": null,
+      "competencyTranscription": "pending visual review",
+      "gradeType": "reported-official-enem",
+      "textFormat": "handwritten scan",
+      "crossCorpusDeduplication": "pending"
+    },
+    {
+      "id": "luma-2021-14",
+      "essayPage": 33,
+      "gradeEvidencePage": 34,
+      "total": 940,
+      "competencies": null,
+      "competencyTranscription": "pending visual review",
+      "gradeType": "reported-official-enem",
+      "textFormat": "handwritten scan",
+      "crossCorpusDeduplication": "pending"
+    },
+    {
+      "id": "luma-2021-15",
+      "essayPage": 35,
+      "gradeEvidencePage": 36,
+      "total": 900,
+      "competencies": null,
+      "competencyTranscription": "pending visual review",
+      "gradeType": "reported-official-enem",
+      "textFormat": "handwritten scan",
+      "crossCorpusDeduplication": "pending"
+    },
+    {
+      "id": "luma-2021-16",
+      "essayPage": 37,
+      "gradeEvidencePage": 38,
+      "total": 980,
+      "competencies": null,
+      "competencyTranscription": "pending visual review",
+      "gradeType": "reported-official-enem",
+      "textFormat": "handwritten scan",
+      "crossCorpusDeduplication": "pending"
+    },
+    {
+      "id": "luma-2021-17",
+      "essayPage": 39,
+      "gradeEvidencePage": 40,
+      "total": 960,
+      "competencies": null,
+      "competencyTranscription": "pending visual review",
+      "gradeType": "reported-official-enem",
+      "textFormat": "handwritten scan",
+      "crossCorpusDeduplication": "pending"
+    }
+  ],
+  "notes": [
+    "Scan pages include personal identifiers, signatures and barcodes; no images, names, dates of birth, identifying codes or essay texts in this index. Redact before external processing.",
+    "Transcribe exact scores from each pedagogical report and confirm sum; do not infer competency grades from total.",
+    "No express commercial or external AI processing authorization established; do not publish or send scans to AI API without review. No duplicate or independent provenance verification completed."
+  ]
+}
