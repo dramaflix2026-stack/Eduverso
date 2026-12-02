@@ -17,19 +17,29 @@
       "paper": "https://aclanthology.org/2024.propor-1.23",
       "reportedCount": 3604,
       "gradeType": "mixed-pending-audit",
-      "rights": "pending",
+      "rights": "Dataset card metadata Apache-2.0; licensing section MIT; underlying scraped student texts and motivators, commercial internal use and AI processing remain unconfirmed",
       "status": "candidate",
-      "notes": "Includes paraphrases; audit overlap and original provenance before counting.",
-      "approval": null
+      "notes": "Multiple subsets include overlapping records, paraphrases and multiple grades per essay. Do not treat row count as distinct essays.",
+      "approval": null,
+      "dataset": "https://huggingface.co/datasets/kamel-usp/aes_enem_dataset",
+      "contact": [
+        "igorcs@ime.usp.br",
+        "andre.barbosa@ime.usp.br",
+        "ddm@ime.usp.br"
+      ]
     },
     {
       "id": "propor-2026",
-      "url": "https://aclanthology.org/2026.propor-1.pdf#page=181",
+      "url": "https://aclanthology.org/2026.propor-1.16/",
       "reportedCount": 157,
       "gradeType": "official-enem",
       "rights": "academic research consent reported; commercial permission pending",
       "status": "candidate",
-      "approval": null
+      "approval": null,
+      "contact": [
+        "ddm@ime.usp.br"
+      ],
+      "access": "Contact authors; commercial processing permission pending"
     },
     {
       "id": "inep-cartilhas",
@@ -49,7 +59,12 @@
       "rights": "pending confirmation of underlying text rights and AI processor authorization",
       "status": "candidate",
       "notes": "Overlaps earlier corpus; do not add counts.",
-      "approval": null
+      "approval": null,
+      "contact": [
+        "jezielcm@ufpi.edu.br",
+        "rta@ifpi.edu.br"
+      ],
+      "contactEvidence": "https://sbc-books.dexl.lncc.br/paper/essay-br-a-brazilian-corpus-of-essays"
     }
   ],
   "verifiedImported": 0,
