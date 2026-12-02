@@ -1,0 +1,13 @@
+"use client";
+import Link from "next/link";
+import {useEffect,useState} from "react";
+import PlatformShell,{EnemPractice} from "../platform-shell";
+import EnemPastPapers from "../../enem-past-papers";
+const entries=[["questoes","Banco de questões","◎","Pratique por área de conhecimento."],["simulados","Simulados","◫","Teste seu desempenho."],["flashcards","Flashcards","◇","Revise os conceitos essenciais."],["provas","Provas anteriores","▤","Estude com provas e gabaritos."]] as const;
+export default function EnemFreeWorkspace(){
+ const [resource,setResource]=useState("");
+ useEffect(()=>{const read=()=>setResource(new URLSearchParams(window.location.search).get("recurso")||"");read();window.addEventListener("popstate",read);return()=>window.removeEventListener("popstate",read)},[]);
+ function choose(id:string){const u=new URL(window.location.href);u.search="";if(id)u.searchParams.set("recurso",id);window.history.pushState({}, "",u.pathname+u.search);setResource(id)}
+ const selected=entries.find(x=>x[0]===resource);
+ return <PlatformShell section="ENEM Gratuito"><section className="intro"><span className="eyebrow">SEU ACESSO GRATUITO</span><h1>{selected?.[1]||"Sua jornada para o ENEM"}<span className="period">.</span></h1><p>{selected?.[3]||"Estude, pratique e prepare-se para a prova no seu ritmo."}</p></section><nav aria-label="Recursos ENEM" style={{display:"flex",gap:10,flexWrap:"wrap",marginBottom:24}}><button className="nav-group-toggle" type="button" onClick={()=>choose("")}>Visão geral</button>{entries.map(([id,label])=><button className="nav-group-toggle" key={id} type="button" aria-pressed={resource===id} onClick={()=>choose(id)}>{label}</button>)}<Link className="nav-group-toggle" href="/redacao-premium">Redação ENEM</Link></nav>{selected?(resource==="provas"?<EnemPastPapers/>:<EnemPractice key={resource} mode={selected[1]}/>):<div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(220px,1fr))",gap:16}}><Link href="/redacao-premium" style={{padding:24,border:"1px solid #8970b6",borderRadius:16,textDecoration:"none",color:"inherit",background:"linear-gradient(135deg,#382367,#20142d)",display:"block"}}><span style={{color:"#ddd0ff"}}>✎ REDAÇÃO COM IA</span><h2 style={{color:"white"}}>10 correções por semana</h2><p style={{color:"#dfd5f4"}}>Pratique com as cinco competências e acompanhe seu histórico.</p></Link>{entries.map(([id,label,icon,desc])=><button key={id} type="button" onClick={()=>choose(id)} style={{padding:24,border:"1px solid #8970b6",borderRadius:16,textAlign:"left",background:"transparent",color:"inherit",cursor:"pointer"}}><span style={{fontSize:30}}>{icon}</span><h2>{label}</h2><p>{desc}</p></button>)}</div>}</PlatformShell>
+}
