@@ -1,0 +1,179 @@
+{
+  "version": 1,
+  "checkedOn": "2026-12-02",
+  "status": "blocked-for-real-paid-pilot",
+  "counts": {
+    "indexedReferences": 662,
+    "maximumAfterKnownProbableDuplicate": 661,
+    "uniqueAcrossSources": null,
+    "approvedImported": 0,
+    "confirmedPaidPilotEligible": 0
+  },
+  "sources": [
+    {
+      "id": "essay-br-extended",
+      "index": "essay-br-indice-candidatos.json",
+      "count": 529,
+      "gradeOrigin": "external-human",
+      "competencyVectors": 529,
+      "approved": false
+    },
+    {
+      "id": "ifes",
+      "index": "auditoria-faixa-100-199.json",
+      "count": 4,
+      "gradeOrigin": "external-human-pending-provenance-review",
+      "approved": false
+    },
+    {
+      "id": "inep",
+      "index": "inep-indice-nota-1000.json",
+      "count": 12,
+      "gradeOrigin": "official-enem-candidate",
+      "competencyVectors": 0,
+      "approved": false
+    },
+    {
+      "id": "manoel-neves",
+      "index": "manoel-neves-indice-nota-1000.json",
+      "count": 100,
+      "probableDuplicate": 1,
+      "gradeOrigin": "compiler-reported-1000",
+      "approved": false
+    },
+    {
+      "id": "luma",
+      "index": "luma-indice-900-mais-2021.json",
+      "count": 17,
+      "gradeOrigin": "reported-official-enem",
+      "competencyVectors": 17,
+      "sumsMatch": true,
+      "approved": false
+    }
+  ],
+  "coverage": [
+    {
+      "min": 0,
+      "max": 99,
+      "essayBrExternalHuman": 50,
+      "essayBrMissingTo50": 0,
+      "ifesProvisional": 0,
+      "inepOfficialCandidates": 0,
+      "compilerReported": 0,
+      "lumaReported": 0
+    },
+    {
+      "min": 100,
+      "max": 199,
+      "essayBrExternalHuman": 41,
+      "essayBrMissingTo50": 9,
+      "ifesProvisional": 4,
+      "inepOfficialCandidates": 0,
+      "compilerReported": 0,
+      "lumaReported": 0
+    },
+    {
+      "min": 200,
+      "max": 299,
+      "essayBrExternalHuman": 50,
+      "essayBrMissingTo50": 0,
+      "ifesProvisional": 0,
+      "inepOfficialCandidates": 0,
+      "compilerReported": 0,
+      "lumaReported": 0
+    },
+    {
+      "min": 300,
+      "max": 399,
+      "essayBrExternalHuman": 50,
+      "essayBrMissingTo50": 0,
+      "ifesProvisional": 0,
+      "inepOfficialCandidates": 0,
+      "compilerReported": 0,
+      "lumaReported": 0
+    },
+    {
+      "min": 400,
+      "max": 499,
+      "essayBrExternalHuman": 50,
+      "essayBrMissingTo50": 0,
+      "ifesProvisional": 0,
+      "inepOfficialCandidates": 0,
+      "compilerReported": 0,
+      "lumaReported": 0
+    },
+    {
+      "min": 500,
+      "max": 599,
+      "essayBrExternalHuman": 50,
+      "essayBrMissingTo50": 0,
+      "ifesProvisional": 0,
+      "inepOfficialCandidates": 0,
+      "compilerReported": 0,
+      "lumaReported": 0
+    },
+    {
+      "min": 600,
+      "max": 699,
+      "essayBrExternalHuman": 50,
+      "essayBrMissingTo50": 0,
+      "ifesProvisional": 0,
+      "inepOfficialCandidates": 0,
+      "compilerReported": 0,
+      "lumaReported": 0
+    },
+    {
+      "min": 700,
+      "max": 799,
+      "essayBrExternalHuman": 50,
+      "essayBrMissingTo50": 0,
+      "ifesProvisional": 0,
+      "inepOfficialCandidates": 0,
+      "compilerReported": 0,
+      "lumaReported": 0
+    },
+    {
+      "min": 800,
+      "max": 899,
+      "essayBrExternalHuman": 50,
+      "essayBrMissingTo50": 0,
+      "ifesProvisional": 0,
+      "inepOfficialCandidates": 0,
+      "compilerReported": 0,
+      "lumaReported": 0
+    },
+    {
+      "min": 900,
+      "max": 999,
+      "essayBrExternalHuman": 50,
+      "essayBrMissingTo50": 0,
+      "ifesProvisional": 0,
+      "inepOfficialCandidates": 0,
+      "compilerReported": 0,
+      "lumaReported": 17
+    },
+    {
+      "min": 1000,
+      "max": 1000,
+      "essayBrExternalHuman": 38,
+      "essayBrMissingTo50": 12,
+      "ifesProvisional": 0,
+      "inepOfficialCandidates": 12,
+      "compilerReported": 100,
+      "lumaReported": 0
+    }
+  ],
+  "gates": [
+    "Document permission to use each text commercially internally, store it, and process via an AI provider.",
+    "Verify grade provenance and distinguish official from external human grades.",
+    "Obtain and anonymize authorized text; review transcriptions and deduplicate across sources.",
+    "Freeze development/holdout split before testing; do not split related themes across partitions.",
+    "Confirm deployed model and prompt variant, authorize paid requests, and compare identical samples."
+  ],
+  "notes": [
+    "Counts are indexed references, not distinct essays or approved samples; do not pool grade origins.",
+    "User-provided PDFs have not been independently reopened during this audit; this report derives from existing GitHub indexes.",
+    "No matching inbound messages found in connected Gmail for the five listed USP/Essay-BR academic contact addresses at check time; this does not prove no replies exist elsewhere.",
+    "No essay texts, personal identifiers or API credentials are included. No paid evaluation executed."
+  ]
+}
