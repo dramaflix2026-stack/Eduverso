@@ -12,7 +12,7 @@ function evaluate(corpus,predictions){
  for(const p of predictions){
  assert(ids.has(p.id)&&!map.has(p.id),'Unknown or duplicate prediction');
  assert(Number.isInteger(p.total)&&p.total>=0&&p.total<=1000,'Invalid prediction');
- assert(Array.isArray(p.competencies)&&p.competencies.length===5&&p.competencies.every(n=>[0,40,80,120,160,200].includes(n)),'Invalid predicted competencies');
+ assert(Array.isArray(p.competencies)&&p.competencies.length===5&&p.competencies.every(n=>Number.isInteger(n)&&n>=0&&n<=200&&n%20===0),'Invalid predicted competencies');
  assert.equal(p.competencies.reduce((a,b)=>a+b,0),p.total,'Prediction sum mismatch');
  map.set(p.id,p);
  }
