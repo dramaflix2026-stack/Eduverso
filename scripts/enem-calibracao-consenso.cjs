@@ -21,4 +21,22 @@ async function selfTest(){
  console.log('Consensus self-test passed');
 }
 if(require.main===module)selfTest().catch(e=>{console.error(e);process.exitCode=1});
-module.exports={assess,discrepancy};
+async function assessWithFindings(sample,evaluate){
+ const {applyConstraints}=require('./enem-calibracao-restricoes.cjs');
+ const input={theme:sample.theme,text:sample.text,motivators:sample.motivators||[]};
+ const read=async i=>{
+  const raw=await evaluate(input,i);
+  const scores=check(raw.competencies);
+  const constrained=applyConstraints(scores,raw.findings);
+  return {raw:scores,findings:raw.findings,...constrained};
+ };
+ const results=await Promise.all([read(1),read(2)]);
+ const compatible=(a,b)=>a.status==='scored'&&b.status==='scored'&&['theme','genre','intervention'].every(k=>a.findings[k]===b.findings[k])&&!discrepancy(a.competencies,b.competencies);
+ if(!compatible(...results))results.push(await read(3));
+ const pairs=[];for(let i=0;i<results.length;i++)for(let j=i+1;j<results.length;j++)if(compatible(results[i],results[j]))pairs.push([results[i],results[j]]);
+ if(!pairs.length)return {status:'human-review',total:null,competencies:null,evaluators:results};
+ pairs.sort(([a,b],[c,d])=>Math.abs(a.total-b.total)-Math.abs(c.total-d.total));
+ const [a,b]=pairs[0],competencies=a.competencies.map((n,i)=>(n+b.competencies[i])/2);
+ return {status:results.length===2?'consensus':'third-evaluator',competencies,total:total(competencies),evaluators:results,findings:a.findings};
+}
+module.exports={assess,discrepancy,assessWithFindings};
