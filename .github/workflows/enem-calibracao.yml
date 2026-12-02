@@ -1,0 +1,25 @@
+name: ENEM calibration offline
+on:
+  push:
+    paths:
+      - 'scripts/enem-calibracao-*.cjs'
+      - 'scripts/test-enem-calibracao.cjs'
+      - 'data/enem/calibracao/rubrica-v1.json'
+      - '.github/workflows/enem-calibracao.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  offline:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: |
+          node scripts/enem-calibracao-import.cjs --self-test
+          node scripts/enem-calibracao-metricas.cjs --self-test
+          node scripts/enem-calibracao-consenso.cjs
+          node scripts/test-enem-calibracao.cjs
