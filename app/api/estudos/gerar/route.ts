@@ -12,7 +12,7 @@ export async function POST(req:NextRequest){
  let aiUrl:URL;try{aiUrl=new URL(endpoint);if(aiUrl.protocol!=="https:")throw Error("invalid");}catch{return reply("Endpoint de IA inválido.",503);}
  let session;try{session=await authenticate(req);}catch{return reply("Não foi possível validar sua conta.",503);}
  if(!session)return reply("Faça login para gerar novo material por IA.",401);
- if(process.env.EDUVERSO_REQUIRE_PURCHASE==="true"&&!(await hasPaidAccess(session)))return reply("Plano ativo necessário para usar IA.",403);
+ if(!(await hasPaidAccess(session)))return reply("Plano ativo necessário para usar IA.",403);
  const now=Date.now(),old=attempts.get(session.user.id);
  if(old&&now-old.start<3600000&&old.count>=5)return reply("Limite temporário de gerações atingido.",429);
  if(!old||now-old.start>=3600000)attempts.set(session.user.id,{start:now,count:1});
