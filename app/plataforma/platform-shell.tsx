@@ -87,6 +87,9 @@ const [medicineAtlasSelected,setMedicineAtlasSelected]=useState(false);
 const [medicineNavigationVersion,setMedicineNavigationVersion]=useState(0);
 const [prepNavigationVersion,setPrepNavigationVersion]=useState(0);
 const account=useAuthenticatedAccount();
+const [atlasPaid,setAtlasPaid]=useState(false);
+useEffect(()=>{if(section!=="Atlas Premium")return;let live=true;fetch("/api/atlas-premium/status",{cache:"no-store",credentials:"same-origin"}).then(r=>r.ok?r.json():null).then(d=>{if(live)setAtlasPaid(d?.paidPlan==="estudante"||d?.paidPlan==="professor")}).catch(()=>{});return()=>{live=false}},[section,account?.id]);
+const atlasOnly=section==="Atlas Premium"&&!atlasPaid;
 const avatarLetter=Array.from((account?.name||account?.email||"?").trim())[0]?.toLocaleUpperCase("pt-BR")||"?";
 const [active,setActive]=useState("Início");const [topic,setTopic]=useState<Topic|null>(null);const [menu,setMenu]=useState(false);const [search,setSearch]=useState("");
 const selected=subjects.find(s=>s.name===active);const cards=selected?selected.topics.map(t=>({...t,accent:selected.accent})):subjects.map(s=>({name:s.name,symbol:s.symbol,description:s.description,accent:s.accent}));
@@ -99,7 +102,7 @@ function syncUrl(subject:string,trail?:string){const url=new URL(window.location
  if(subject!=="Início"&&!extras.some(e=>e.name===subject))recordStudyActivity(subject,trail||"");
  if(account&&subject!=="Início")void fetch("/api/progresso",{method:"POST",headers:{"Content-Type":"application/json"},credentials:"same-origin",body:JSON.stringify({area:subject==="Medicina"?"medicina":subject==="Ensino Fundamental"?"fundamental":subject==="Ensino Médio"?"medio":"geral",subject,topic:trail||""}),keepalive:true}).catch(()=>{});
 }
-function navigate(name:string){setActive(name);setTopic(null);setSearch("");setSchoolYear(0);setMenu(false);if(schoolSubjectNames.some(s=>s===name)){setSchoolOpen(true);setHighSchoolOpen(true)}if(name==="Ensino Fundamental"||name==="Ensino Médio"){setSchoolOpen(true);if(name==="Ensino Fundamental")setFundamentalOpen(true);else setHighSchoolOpen(true)}if(name==="ENEM e Vestibulares"||name==="Concursos")setCareerOpen(true);syncUrl(name);window.scrollTo({top:0,behavior:"smooth"})}
+function navigate(name:string){if(atlasOnly){setMenu(false);window.location.assign("/atlas-premium");return;}setActive(name);setTopic(null);setSearch("");setSchoolYear(0);setMenu(false);if(schoolSubjectNames.some(s=>s===name)){setSchoolOpen(true);setHighSchoolOpen(true)}if(name==="Ensino Fundamental"||name==="Ensino Médio"){setSchoolOpen(true);if(name==="Ensino Fundamental")setFundamentalOpen(true);else setHighSchoolOpen(true)}if(name==="ENEM e Vestibulares"||name==="Concursos")setCareerOpen(true);syncUrl(name);window.scrollTo({top:0,behavior:"smooth"})}
 function navigateProfessional(trackId:string){
  const track=professionalTracks.find(t=>t.id===trackId);
  const url=new URL(window.location.href);if(children)url.pathname="/plataforma";
@@ -181,7 +184,7 @@ return <div className="app-shell">
 <aside id="eduverso-menu" aria-label="Menu principal" className={"sidebar "+(menu?"sidebar-open":"")}>
 <div className="brand"><button type="button" className="brand-home" aria-label="Eduverso — ir para a página inicial" onClick={()=>navigate("Início")}><span className="brand-mark" aria-hidden="true">✦</span><span>Eduverso<span className="brand-dot">.</span></span></button><button type="button" className="close-menu" aria-label="Fechar menu" onClick={()=>setMenu(false)}>×</button></div>
 
-<div className="side-caption">NAVEGAÇÃO</div>
+{atlasOnly?<><div className="side-caption">SEU ACESSO GRATUITO</div><nav className="side-nav" aria-label="Atlas gratuito"><Link href="/atlas-premium" onClick={()=>setMenu(false)} className="nav-group-toggle nav-paid-link"><span className="nav-group-icon">🦴</span><span className="nav-group-title">Atlas Premium</span><span className="nav-paid-price">GRÁTIS</span></Link></nav><div className="side-caption">RECURSOS EXCLUSIVOS</div><nav className="side-nav" aria-label="Recursos pagos">{["Estudos escolares","Preparação e carreiras","Medicina","Formações profissionais","Central de Criação","Lab. de Redação ENEM","Minha Biblioteca","Minha Evolução"].map(name=><button key={name} type="button" disabled className="nav-group-toggle" style={{opacity:.65,cursor:"not-allowed"}}><span className="nav-group-title">{name}</span><span aria-hidden="true">🔒</span></button>)}<Link href="/#planos" className="nav-group-toggle nav-paid-link" onClick={()=>setMenu(false)}>Conhecer planos →</Link></nav><nav className="side-nav" aria-label="Minha conta"> </nav></>:<><div className="side-caption">NAVEGAÇÃO</div>
 <nav className="side-nav" aria-label="Navegação do Eduverso">
   <button type="button" className={active==="Início"?"active":""} onClick={()=>navigate("Início")}><span>⌂</span>Início</button>
   <div className="nav-section-group">
@@ -263,7 +266,7 @@ return <div className="app-shell">
 <div className="side-caption bottom-caption">MINHA ÁREA</div>
 <nav className="side-nav" aria-label="Minha área">
  {extras.map(e=><button type="button" key={e.name} className={active===e.name?"active":""} onClick={()=>navigate(e.name)}><span>{e.symbol}</span>{e.name}</button>)}
- <div className="nav-account" aria-label={account?"Conta autenticada":"Acesso de visitante"}>
+</nav></>}<nav className="side-nav" aria-label="Minha conta"> <div className="nav-account" aria-label={account?"Conta autenticada":"Acesso de visitante"}>
   <span className="nav-account-avatar" aria-hidden="true">{avatarLetter}</span>
   <div className="nav-account-details">
    <span className="nav-account-label">{account?.name||"Visitante"}</span>
