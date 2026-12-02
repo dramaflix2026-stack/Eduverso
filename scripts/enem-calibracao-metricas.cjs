@@ -5,9 +5,10 @@ function stats(errors){
  const mean=a=>a.reduce((s,v)=>s+v,0)/n;
  return {n,mae:mean(errors.map(Math.abs)),bias:mean(errors),rmse:Math.sqrt(mean(errors.map(x=>x*x))),within40:mean(errors.map(x=>+(Math.abs(x)<=40))),within80:mean(errors.map(x=>+(Math.abs(x)<=80)))};
 }
-function evaluate(corpus,predictions){
+function evaluate(corpus,predictions,partition='holdout'){
+ assert(['development','holdout'].includes(partition),'Invalid evaluation partition');
  const v=validate(corpus);assert.equal(v.rejected.length,0,'Invalid corpus');
- const samples=v.accepted.filter(r=>r.partition==='holdout');
+ const samples=v.accepted.filter(r=>r.partition===partition);
  const ids=new Set(samples.map(r=>r.id)),map=new Map();
  for(const p of predictions){
  assert(ids.has(p.id)&&!map.has(p.id),'Unknown or duplicate prediction');
