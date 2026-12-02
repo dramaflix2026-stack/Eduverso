@@ -1,7 +1,7 @@
 const assert=require('node:assert/strict');
 const {validate,bands}=require('./enem-calibracao-import.cjs');
 const {run}=require('./enem-calibracao-experimental.cjs');
-const {assess,discrepancy,assessWithFindings}=require('./enem-calibracao-consenso.cjs');
+const {assess,discrepancy,assessWithFindings,evaluatorInput}=require('./enem-calibracao-consenso.cjs');
 async function main(){
  const rows=bands.map((_,i)=>({id:'fixture-'+i,text:'Synthetic fixture '+i,theme:'Fixture',total:i*100,gradeType:'synthetic',source:'https://example.invalid',evidence:'fixture',rights:{commercialApproved:true,evidence:'fixture'},reviewed:true,partition:'development',group:'fixture-'+i}));
  assert.equal(validate(rows).accepted.length,11);
@@ -26,6 +26,29 @@ async function main(){
  const third=await assessWithFindings(rows[0],async(_,i)=>response(i===2?base:tangent));assert.equal(third.total,520);assert.equal(third.status,'third-evaluator');
  const uncertain=await assessWithFindings(rows[0],async(_,i)=>response([base,tangent,{...base,theme:'uncertain'}][i-1]));assert.equal(uncertain.status,'human-review');
  const structured=await run(rows,async()=>response(tangent),11,'development',true);assert.equal(structured.predictions.length,11);assert(structured.predictions.every(p=>p.total===520));
+ // Both evaluator paths must be blind to human grades, metadata and prior evaluator inputs.
+ const blind={...rows[0],total:1000,competencies:Array(5).fill(200),motivators:['Text A'],secretReference:'do-not-send'};
+ const expected={theme:blind.theme,text:blind.text,motivators:['Text A']};
+ assert.deepEqual(evaluatorInput(blind),expected);
+ for(const structuredMode of [false,true]){
+  const seen=[];
+  const evaluate=async(input,i)=>{
+   assert.deepEqual(input,expected);
+   seen.push(i);
+   input.motivators.push('mutation');
+   input.text='mutation';
+   const scores=Array(5).fill(i===2?0:200);
+   return structuredMode?{competencies:scores,findings:base}:scores;
+  };
+  const result=await (structuredMode?assessWithFindings:assess)(blind,evaluate);
+  assert.equal(result.total,1000);assert.deepEqual(seen,[1,2,3]);
+ }
+ assert.deepEqual(blind.motivators,['Text A']);
+ for(const assessFn of [assess,assessWithFindings]){
+  let calls=0;
+  await assert.rejects(assessFn({...blind,motivators:[{text:'A',total:1000}]},async()=>{calls++}),/Invalid motivators/);
+  assert.equal(calls,0);
+ }
  console.log('Offline calibration integration checks passed');
 }
 main().catch(e=>{console.error(e);process.exitCode=1});
