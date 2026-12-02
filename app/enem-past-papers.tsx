@@ -37,7 +37,7 @@ export default function EnemPastPapers(){
  const [applicationFilter,setApplicationFilter]=useState("");
  const [dayFilter,setDayFilter]=useState("all");
  useEffect(()=>{
-  const restore=()=>{setNav(readLocation());setReady(true);};
+  const restore=()=>{setNav(readLocation());setApplicationFilter("");setDayFilter("all");setReady(true);};
   restore();window.addEventListener("popstate",restore);
   return()=>window.removeEventListener("popstate",restore);
  },[]);
@@ -49,8 +49,8 @@ export default function EnemPastPapers(){
   fetch("/api/enem/catalog?ano="+year,{signal:ctrl.signal}).then(async res=>{
    const result=await res.json();
    if(!res.ok)throw Error(result.error||"Falha ao consultar o Inep.");
-   setCatalog(result as EnemCatalog);
-  }).catch(err=>{if(err?.name!=="AbortError")setFailure("Não foi possível carregar o catálogo oficial deste ano. Tente novamente.");})
+   if(!ctrl.signal.aborted)setCatalog(result as EnemCatalog);
+  }).catch(err=>{if(!ctrl.signal.aborted&&err?.name!=="AbortError")setFailure("Não foi possível carregar o catálogo oficial deste ano. Tente novamente.");})
    .finally(()=>{if(!ctrl.signal.aborted)setPending(false);});
   return()=>ctrl.abort();
  },[nav.year,attempt]);
@@ -71,6 +71,7 @@ export default function EnemPastPapers(){
  const currentBook=useMemo(()=>books.find(b=>b.id===nav.bookId),[books,nav.bookId]);
  const currentFile=useMemo(()=>currentBook?.documents.find(d=>d.id===nav.fileId),[currentBook,nav.fileId]);
  const applications=[...new Set(books.map(book=>book.application))];
+ const visibleBooks=books.filter(b=>(!applicationFilter||b.application===applicationFilter)&&(dayFilter==="all"||String(b.day)===dayFilter));
  const source=catalog?.source||(archive+"/"+nav.year);
  function openFile(book:EnemBook,file:EnemFile){
   navigate({year:nav.year,bookId:book.id,fileId:file.id});
@@ -100,13 +101,13 @@ export default function EnemPastPapers(){
      <p>{catalog.warning||"Nenhum arquivo PDF foi localizado para este ano no índice do Inep."}</p>
      <a href={source} target="_blank" rel="noopener noreferrer">Consultar página oficial de {nav.year}</a>
     </div>}
-    {books.length>0&&<div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(min(100%,180px),1fr))",gap:12,margin:"20px 0"}}><label>Aplicação<select value={applicationFilter} onChange={e=>setApplicationFilter(e.target.value)} style={{display:"block",width:"100%",padding:12,marginTop:8,borderRadius:10,background:"#211b35",color:"white"}}><option value="">Todas</option>{applications.map(a=><option key={a}>{a}</option>)}</select></label><label>Dia de prova<select value={dayFilter} onChange={e=>setDayFilter(e.target.value)} style={{display:"block",width:"100%",padding:12,marginTop:8,borderRadius:10,background:"#211b35",color:"white"}}><option value="all">Todos</option>{[null,1,2].filter(d=>books.some(b=>b.day===d)).map(d=><option key={String(d)} value={String(d)}>{d===null?"Edição histórica":d+"º dia"}</option>)}</select></label></div>}{applications.filter(a=>!applicationFilter||a===applicationFilter).map(application=><div className={styles.application} key={application}>
+    {books.length>0&&<div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(min(100%,180px),1fr))",gap:12,margin:"20px 0"}}><label>Aplicação<select value={applicationFilter} onChange={e=>setApplicationFilter(e.target.value)} style={{display:"block",width:"100%",padding:12,marginTop:8,borderRadius:10,background:"#211b35",color:"white"}}><option value="">Todas</option>{applications.map(a=><option key={a}>{a}</option>)}</select></label><label>Dia de prova<select value={dayFilter} onChange={e=>setDayFilter(e.target.value)} style={{display:"block",width:"100%",padding:12,marginTop:8,borderRadius:10,background:"#211b35",color:"white"}}><option value="all">Todos</option>{[null,1,2].filter(d=>books.some(b=>b.day===d)).map(d=><option key={String(d)} value={String(d)}>{d===null?"Edição histórica":d+"º dia"}</option>)}</select></label></div>}{books.length>0&&<p role="status">{visibleBooks.length} de {books.length} cadernos encontrados.{visibleBooks.length===0&&<> Nenhum caderno corresponde aos filtros. <button type="button" className={styles.back} onClick={()=>{setApplicationFilter("");setDayFilter("all")}}>Limpar filtros</button></>}</p>}{applications.filter(a=>visibleBooks.some(b=>b.application===a)).map(application=><div className={styles.application} key={application}>
      <h4>{application}</h4>
      {[null,1,2].map(day=>{
       const collection=books.filter(book=>book.application===application&&book.day===day&&(dayFilter==="all"||dayFilter===String(day)));
       if(!collection.length)return null;
       return <div key={day===null?"unico":day}>
-       <div className={styles.dayTitle}>{day===null?"Edição histórica · prova de um dia":day+"º dia · "+(day===1?"Linguagens e Ciências Humanas":"Matemática e Ciências da Natureza")}</div>
+       <div className={styles.dayTitle}>{day===null?"Edição histórica · prova de um dia":day+"º dia"}</div>
        <div className={styles.bookGrid}>{collection.map(book=>{
         const palette=bookColors[book.color]||{stripe:"#9f82e0",contrast:"#fff"};
         const files=book.documents.filter(file=>file.label==="Prova"||file.kind==="gabarito"||book.documents.filter(f=>f.kind==="prova").length===1);
