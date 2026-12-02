@@ -31,16 +31,19 @@ function inspect(corpus,run){
 }
 function compare(corpus,baseline,candidate){
  assert.equal(baseline.partition,'development','Compare versions on development only');assert.equal(candidate.partition,'development','Compare versions on development only');
+ assert.equal(baseline.model,candidate.model,'Compare with the same model');
  const a=inspect(corpus,baseline),b=inspect(corpus,candidate);
  const am=new Map(baseline.predictions.map(p=>[p.id,p])),bm=new Map(candidate.predictions.map(p=>[p.id,p]));
  const ids=[...am.keys()].filter(id=>bm.has(id));
  assert.equal(ids.length,am.size,'Prediction sets differ');assert.equal(ids.length,bm.size,'Prediction sets differ');
+ assert(ids.length>0,'No paired predictions');
  const byType={};for(const type of ['official-enem','external-human','synthetic']){
   const rows=corpus.filter(r=>r.partition==='development'&&r.gradeType===type&&am.has(r.id));
   const changes=rows.map(r=>Math.abs(bm.get(r.id).total-r.total)-Math.abs(am.get(r.id).total-r.total));
-  byType[type]={n:rows.length,meanAbsoluteErrorChange:changes.length?changes.reduce((s,x)=>s+x,0)/changes.length:null,improved:changes.filter(x=>x<0).length,worsened:changes.filter(x=>x>0).length,tied:changes.filter(x=>x===0).length,missing:a.metrics[type].missing};
+  byType[type]={n:rows.length,meanAbsoluteErrorChange:changes.length?changes.reduce((s,x)=>s+x,0)/changes.length:null,improved:changes.filter(x=>x<0).length,worsened:changes.filter(x=>x>0).length,tied:changes.filter(x=>x===0).length,missing:a.metrics[type].missing,baseline:a.metrics[type],candidate:b.metrics[type],competencyChanges:Array.from({length:5},(_,i)=>{const paired=rows.filter(r=>r.competencies);const delta=paired.map(r=>Math.abs(bm.get(r.id).competencies[i]-r.competencies[i])-Math.abs(am.get(r.id).competencies[i]-r.competencies[i]));return {competency:i+1,n:delta.length,meanAbsoluteErrorChange:delta.length?delta.reduce((s,x)=>s+x,0)/delta.length:null};})};
  }
- return {baseline:{model:baseline.model,version:baseline.version,rubricVersion:baseline.rubricVersion},candidate:{model:candidate.model,version:candidate.version,rubricVersion:candidate.rubricVersion},byType};
+ const expected=Object.values(a.metrics).reduce((s,m)=>s+m.expected,0);
+ return {coverage:{expected,paired:ids.length,missing:expected-ids.length,complete:ids.length===expected},status:ids.length===expected?'complete-development-comparison':'incomplete-development-comparison',automaticRelease:false,baseline:{model:baseline.model,version:baseline.version,rubricVersion:baseline.rubricVersion},candidate:{model:candidate.model,version:candidate.version,rubricVersion:candidate.rubricVersion},byType};
 }
 function finalReview(corpus,runs){
  assert(Array.isArray(runs)&&runs.length===3,'Three independent runs required');
