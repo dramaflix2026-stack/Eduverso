@@ -22,4 +22,5 @@ jobs:
           node scripts/enem-calibracao-import.cjs --self-test
           node scripts/enem-calibracao-metricas.cjs --self-test
           node scripts/enem-calibracao-consenso.cjs
+          node scripts/enem-calibracao-restricoes.cjs
           node scripts/test-enem-calibracao.cjs
