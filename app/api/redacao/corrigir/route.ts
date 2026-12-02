@@ -9,7 +9,7 @@ export async function POST(request:NextRequest){
  const session=await authenticate(request);
  if(!session)return authResponse(request,{error:"Entre na sua conta."},401);
  if(!await hasPaidAccess(session))return authResponse(request,{error:"Acesso pago necessário."},403,session);
- const key=process.env.OPENAI_API_KEY,model=process.env.EDUVERSO_REDACAO_MODEL;
+ const key=process.env.EDUVERSO_AI_API_KEY||process.env.OPENAI_API_KEY,model=process.env.EDUVERSO_REDACAO_MODEL||process.env.EDUVERSO_AI_MODEL;
  if(process.env.EDUVERSO_REDACAO_AI_ENABLED!=="true"||!key||!model)return authResponse(request,{error:"Correção automatizada ainda indisponível."},503,session);
  const raw=await request.text();
  if(raw.length>18000)return authResponse(request,{error:"Texto excede o limite."},413,session);
@@ -25,8 +25,8 @@ export async function POST(request:NextRequest){
  if(!response.ok)return authResponse(request,{error:"Serviço de correção indisponível."},502,session);
  const data=await response.json();const result=JSON.parse(data.choices?.[0]?.message?.content||"{}");
  const items=result.competencias;
- if(!Array.isArray(items)||items.length!==5||!["C1","C2","C3","C4","C5"].every(id=>items.filter(x=>x?.id===id).length===1)||items.some(x=>!scores.includes(x.nota)||typeof x.justificativa!=="string"||typeof x.melhoria!=="string"||typeof x.trecho!=="string"))return authResponse(request,{error:"Avaliação inválida. Tente novamente mais tarde."},502,session);
- const competencias=items.map(x=>({id:x.id,nota:x.nota,justificativa:x.justificativa.slice(0,2000),melhoria:x.melhoria.slice(0,2000),trecho:draft.includes(x.trecho)?x.trecho.slice(0,500):""}));
- return authResponse(request,{competencias,total:competencias.reduce((s,x)=>s+x.nota,0),estimativa:true},200,session);
+ if(!Array.isArray(items)||items.length!==5||!["C1","C2","C3","C4","C5"].every(id=>items.filter((x: {id?:string})=>x?.id===id).length===1)||items.some((x: {nota:number;justificativa:string;melhoria:string;trecho:string})=>!scores.includes(x.nota)||typeof x.justificativa!=="string"||typeof x.melhoria!=="string"||typeof x.trecho!=="string"))return authResponse(request,{error:"Avaliação inválida. Tente novamente mais tarde."},502,session);
+ const competencias=items.map((x: {id:string;nota:number;justificativa:string;melhoria:string;trecho:string})=>({id:x.id,nota:x.nota,justificativa:x.justificativa.slice(0,2000),melhoria:x.melhoria.slice(0,2000),trecho:draft.includes(x.trecho)?x.trecho.slice(0,500):""}));
+ return authResponse(request,{competencias,total:competencias.reduce((s:number,x:{nota:number})=>s+x.nota,0),estimativa:true},200,session);
  }catch{return authResponse(request,{error:"Não foi possível concluir a correção."},503)}
 }
