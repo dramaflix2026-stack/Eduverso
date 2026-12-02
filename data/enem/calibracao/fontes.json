@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "sources": [
     {
       "id": "essay-br",
@@ -8,7 +8,8 @@
       "reportedCount": 4570,
       "gradeType": "external-human",
       "rights": "repository MIT; underlying student texts and commercial rights pending",
-      "status": "candidate"
+      "status": "candidate",
+      "approval": null
     },
     {
       "id": "aes-usp",
@@ -18,7 +19,8 @@
       "gradeType": "mixed-pending-audit",
       "rights": "pending",
       "status": "candidate",
-      "notes": "Includes paraphrases; audit overlap and original provenance before counting."
+      "notes": "Includes paraphrases; audit overlap and original provenance before counting.",
+      "approval": null
     },
     {
       "id": "propor-2026",
@@ -26,7 +28,8 @@
       "reportedCount": 157,
       "gradeType": "official-enem",
       "rights": "academic research consent reported; commercial permission pending",
-      "status": "candidate"
+      "status": "candidate",
+      "approval": null
     },
     {
       "id": "inep-cartilhas",
@@ -34,7 +37,19 @@
       "reportedCount": null,
       "gradeType": "official-enem",
       "rights": "verify reproduction rights for individual essays",
-      "status": "candidate"
+      "status": "candidate",
+      "approval": null
+    },
+    {
+      "id": "essay-br-extended",
+      "url": "https://github.com/lplnufpi/essay-br",
+      "reportedCount": 6579,
+      "observedCount": 6577,
+      "gradeType": "external-human",
+      "rights": "pending confirmation of underlying text rights and AI processor authorization",
+      "status": "candidate",
+      "notes": "Overlaps earlier corpus; do not add counts.",
+      "approval": null
     }
   ],
   "verifiedImported": 0,

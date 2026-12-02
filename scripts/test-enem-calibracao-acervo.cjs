@@ -1,0 +1,15 @@
+const assert=require('node:assert/strict');
+const {prepare}=require('./enem-calibracao-acervo.cjs');
+const source={id:'fixture',url:'https://example.invalid',gradeType:'external-human',status:'approved',approval:{commercialInternal:true,aiProcessor:true,storage:true,evidence:'test-only',reviewer:'fixture',reviewedOn:'2026-12-02'}};
+const registry={version:2,sources:[source]};
+const row={sourceId:'fixture',sampleKey:'1',text:'Synthetic fixture for testing only',theme:'Fixture',total:800,competencies:[160,160,160,160,160],gradeType:'external-human',gradeEvidence:'test-only',group:'A',review:{anonymized:true,gradeVerified:true,textRightsVerified:true,duplicateReviewed:true,evidence:'test-only'},privateName:'do not copy'};
+const run=(rs,reg=registry)=>prepare(rs,reg);
+const good=run([row]);assert.equal(good.report.accepted,1);assert.equal(good.report.byType['external-human']['800–899'],1);assert.equal(good.candidates[0].privateName,undefined);assert.equal(good.candidates[0].sampleKey,undefined);assert.equal(good.candidates[0].partition,undefined);
+assert.equal(run([row,{...row,sampleKey:'2'}]).report.rejected[0].reason,'Duplicate essay text');
+assert.equal(run([row,{...row,text:'Another fixture'}]).report.rejected[0].reason,'Duplicate source sample ID');
+for(const bad of [{...row,sourceId:'unknown'},{...row,gradeType:'official-enem'},{...row,review:{}},{...row,total:900},{...row,partition:'holdout'},{...row,motivators:[{}]}])assert.equal(run([bad]).report.accepted,0);
+for(const s of [{...source,status:'candidate'},{...source,approval:null},{...source,approval:{...source.approval,aiProcessor:false}}])assert.equal(run([row],{version:2,sources:[s]}).report.accepted,0);
+assert.equal(run([]).report.accepted,0);
+assert.throws(()=>run([row],{version:2,sources:[source,source]}),/Invalid source IDs/);
+assert(!JSON.stringify(good.report).includes(row.text));
+console.log('Corpus preparation checks passed');
