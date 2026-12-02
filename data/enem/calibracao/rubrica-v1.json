@@ -1,6 +1,6 @@
 {
-  "version": "draft-1",
-  "status": "pending-official-rubric-review",
+  "version": "draft-2",
+  "status": "partially-checked-against-inep",
   "levels": [
     0,
     40,
@@ -58,6 +58,14 @@
     "Não premiar repertório decorativo.",
     "Examinar ação, agente, meio, finalidade e detalhamento da intervenção, sem contagem mecânica.",
     "Separar hipótese de anulação global de nota zero em uma competência; condições físicas da folha não são verificáveis no texto digitado.",
-    "Rubrica preliminar para experimentação, não reprodução oficial nem validação pedagógica."
+    "Rubrica preliminar para experimentação, não reprodução oficial nem validação pedagógica.",
+    "Tangenciamento confirmado: limitar C2, C3 e C5 a 40; distinguir de fuga integral.",
+    "Fuga integral ou gênero incompatível: investigar anulação global antes de pontuar competências.",
+    "Não inferir sete linhas manuscritas a partir de caracteres ou quebras digitais.",
+    "Na intervenção, distinguir proposta de ação de mera constatação do problema."
+  ],
+  "sources": [
+    "https://www.gov.br/inep/pt-br/centrais-de-conteudo/noticias/enem/enem-2026-cartilha-da-redacao-esta-disponivel",
+    "https://download.inep.gov.br/publicacoes/institucionais/avaliacoes_e_exames_da_educacao_basica/a_redacao_no_enem_2025_cartilha_do_participante.pdf"
   ]
 }
