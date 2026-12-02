@@ -21,3 +21,18 @@ for(const [i,q] of bank.entries()){
 }
 assert.ok(source.includes('const unique=authored;'),'Practice tools must share reviewed bank');
 console.log('ENEM: 200 questions, 50 per area, structural validation passed.');
+
+const guided=source.match(/const enemGuidedLessons=(\[.*?\]);\n/s);
+const grouped=source.match(/const enemAreaGuides:Record<string,string\[\]\[\]>=(\{.*?\});\n/s);
+assert.ok(guided&&grouped,'Guided lessons not found');
+const baseLessons=JSON.parse(guided[1]),areaLessons=JSON.parse(grouped[1]);
+assert.equal(baseLessons.length,22);
+for(const area of areas.slice(0,3))assert.equal(areaLessons[area].length,10,area);
+const lessons=[...baseLessons,...Object.values(areaLessons).flat()];
+assert.equal(lessons.length,52);
+for(const [i,lesson] of lessons.entries()){
+ assert.equal(lesson.length,7,'Lesson '+(i+1)+' fields');
+ assert.ok(lesson.every(field=>typeof field==='string'&&field.trim()),'Empty lesson field');
+}
+assert.ok(source.includes('enemGuidedLessons.slice(0,8)')&&source.includes('enemGuidedLessons.slice(8)'),'Writing/math lesson boundary changed');
+console.log('ENEM: 52 guided lessons, all seven required fields populated.');
