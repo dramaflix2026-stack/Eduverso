@@ -15,7 +15,9 @@ export async function POST(request:NextRequest){
   const checked=await supabaseRequest<AuthUser>("/auth/v1/user",{accessToken:result.data.access_token});
   if(!checked.ok||!checked.data.id)return NextResponse.json({error:"Não foi possível validar a conta."},{status:503});
   
-  const destination=!(await getPaidPlan({user:checked.data,accessToken:result.data.access_token}))?"/atlas-premium":"/plataforma";
+  const paid=await getPaidPlan({user:checked.data,accessToken:result.data.access_token});
+  const enem=process.env.EDUVERSO_REDACAO_FREE_ENABLED==="true"&&!!checked.data.email_confirmed_at&&(input.source==="enem_gratuito"||checked.data.user_metadata?.signup_source==="enem_gratuito");
+  const destination=paid?"/plataforma":enem?"/plataforma/enem":"/atlas-premium";
   const response=NextResponse.json({ok:true,destination},{headers:{"Cache-Control":"no-store"}});
   writeTokens(response,{access_token:result.data.access_token,refresh_token:result.data.refresh_token,expires_in:result.data.expires_in||3600});
   return response;
