@@ -1,0 +1,73 @@
+{
+  "source": "https://github.com/lplnufpi/essay-br",
+  "path": "extended-corpus/extended_essay-br.csv",
+  "blob": "9de98c1fe6c508cbf8f5d6b0bf90fdbe6caca3a1",
+  "date": "2026-12-02",
+  "gradeType": "external-human",
+  "publishedCount": 6579,
+  "observedCount": 6577,
+  "bands": [
+    {
+      "min": 0,
+      "max": 99,
+      "count": 102
+    },
+    {
+      "min": 100,
+      "max": 199,
+      "count": 41
+    },
+    {
+      "min": 200,
+      "max": 299,
+      "count": 117
+    },
+    {
+      "min": 300,
+      "max": 399,
+      "count": 186
+    },
+    {
+      "min": 400,
+      "max": 499,
+      "count": 931
+    },
+    {
+      "min": 500,
+      "max": 599,
+      "count": 913
+    },
+    {
+      "min": 600,
+      "max": 699,
+      "count": 1804
+    },
+    {
+      "min": 700,
+      "max": 799,
+      "count": 1043
+    },
+    {
+      "min": 800,
+      "max": 899,
+      "count": 1179
+    },
+    {
+      "min": 900,
+      "max": 999,
+      "count": 223
+    },
+    {
+      "min": 1000,
+      "max": 1000,
+      "count": 38
+    }
+  ],
+  "invalidRows": 0,
+  "competencySumMismatch": 0,
+  "exactDuplicateEssayFieldAdditionalRows": 12,
+  "license": "MIT repository software license inspected; scope over student texts unconfirmed",
+  "method": "CSV quote-aware parsing, aggregate score counts and exact essay-field comparison; no text persisted",
+  "authorizedImported": 0,
+  "paidCalls": 0
+}
