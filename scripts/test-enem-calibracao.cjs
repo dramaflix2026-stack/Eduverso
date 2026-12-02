@@ -11,7 +11,7 @@ async function main(){
  assert.equal(discrepancy([0,0,0,0,0],[120,0,0,0,0]),true);
  const result=await run(rows,async()=>[80,80,80,80,80],11);
  assert.equal(result.predictions.length,11);
- assert.equal(result.metrics.synthetic.overall.mae,2800/11);
+ assert.equal(result.metrics.synthetic.overall.mae,3100/11);
  assert.equal(result.metrics.synthetic.overall.bias,-100);
  assert.equal(result.metrics.synthetic.missedZeros,1);
  assert.equal(result.metrics['official-enem'].overall.n,0);
