@@ -58,6 +58,7 @@ function lessonDescription(point:Landmark|null,unlocked:boolean){
 }
 type AtlasMode="home"|"system"|"lab";
 export default function PremiumAtlasClient({mode="home",systemId="esqueletico"}:{mode?:AtlasMode;systemId?:string}){
+ const [gateReady,setGateReady]=useState(false);
  const [gate,setGate]=useState<Gate>({authenticated:false,hasAccess:false,status:"unavailable"});
  const [view,setView]=useState<View>("frontal");
  const [active,setActive]=useState<string|null>(null);
@@ -67,13 +68,14 @@ export default function PremiumAtlasClient({mode="home",systemId="esqueletico"}:
   let live=true;
   fetch("/api/atlas-premium/status",{cache:"no-store",credentials:"same-origin"}).then(r=>r.ok?r.json():null).then((data:Gate|null)=>{
    if(live)setGate(data&&typeof data.hasAccess==="boolean"?data:{authenticated:false,hasAccess:false,status:"unavailable"});
-  }).catch(()=>{if(live)setGate({authenticated:false,hasAccess:false,status:"unavailable"})});
+  }).catch(()=>{if(live)setGate({authenticated:false,hasAccess:false,status:"unavailable"})}).finally(()=>{if(live)setGateReady(true)});
   return()=>{live=false};
  },[]);
  const filtered=useMemo(()=>atlasAreas.filter(a=>(a.name+" "+a.topics.join(" ")).toLocaleLowerCase("pt-BR").includes(query.toLocaleLowerCase("pt-BR").trim())),[query]);
  const selectedSystem=atlasAreas.find(a=>a.id===systemId)??atlasAreas[0];
  const selectedPoint=skullLandmarks.find(p=>p.id===active)||null;
  const changeView=(next:View)=>{setView(next);setActive(null);setQuiz(null)};
+ if(!gateReady&&mode==="home")return <div className={styles.root}><div className={styles.wrap}><div role="status" aria-live="polite" style={{minHeight:"65vh",display:"grid",placeContent:"center",textAlign:"center",gap:12,color:"#c9b3ff"}}><span aria-hidden="true" style={{fontSize:32}}>✦</span><span>Preparando seu Atlas…</span></div></div></div>;
  return <div className={styles.root}>
   <div className={styles.wrap}>
    {mode!=="home"&&<div className={styles.returnLink}><Link href={mode==="lab"?"/atlas-premium/sistema/esqueletico":"/atlas-premium"}>← {mode==="lab"?"Sistema Esquelético":"Todos os sistemas"}</Link></div>}
