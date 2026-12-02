@@ -18,3 +18,15 @@ assert.throws(()=>compare(rows,a,a),/development only/);
 assert.throws(()=>compare(dev,old,{...newer,predictions:newer.predictions.slice(1)}),/Prediction sets differ/);
 assert.equal(corpusFingerprint(rows,'holdout'),corpusFingerprint([...rows].reverse(),'holdout'));
 console.log('Calibration laboratory checks passed');
+
+
+const {planExecution}=require('./enem-calibracao-experimental.cjs');
+assert.deepEqual(planExecution(110,20,'development',{}),{count:20,maxRequests:60});
+assert.throws(()=>planExecution(110,110,'holdout',{}),/Final holdout requires/);
+assert.throws(()=>planExecution(110,20,'holdout',{ENEM_CALIBRATION_FINAL:'true'}),/entire partition/);
+assert.throws(()=>planExecution(110,110,'holdout',{ENEM_CALIBRATION_FINAL:'true'}),/large-run opt-in/);
+const large={ENEM_CALIBRATION_FINAL:'true',ENEM_CALIBRATION_ALLOW_LARGE:'true',ENEM_CALIBRATION_MAX_REQUESTS:'330'};
+assert.throws(()=>planExecution(110,110,'holdout',{...large,ENEM_CALIBRATION_MAX_REQUESTS:'329'}),/request cap/);
+assert.deepEqual(planExecution(110,110,'holdout',large),{count:110,maxRequests:330});
+assert.throws(()=>planExecution(110,551,'development',large),/1–550/);
+console.log('Execution planning checks passed (offline)');
