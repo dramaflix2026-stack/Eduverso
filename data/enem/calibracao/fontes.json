@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "id": "essay-br",
+      "url": "https://github.com/rafaelanchieta/essay",
+      "paper": "https://sol.sbc.org.br/index.php/dsw/article/download/17414/17250/",
+      "reportedCount": 4570,
+      "gradeType": "external-human",
+      "rights": "repository MIT; underlying student texts and commercial rights pending",
+      "status": "candidate"
+    },
+    {
+      "id": "aes-usp",
+      "url": "https://sites.usp.br/keml/en/corpora-2/",
+      "paper": "https://aclanthology.org/2024.propor-1.23",
+      "reportedCount": 3604,
+      "gradeType": "mixed-pending-audit",
+      "rights": "pending",
+      "status": "candidate",
+      "notes": "Includes paraphrases; audit overlap and original provenance before counting."
+    },
+    {
+      "id": "propor-2026",
+      "url": "https://aclanthology.org/2026.propor-1.pdf#page=181",
+      "reportedCount": 157,
+      "gradeType": "official-enem",
+      "rights": "academic research consent reported; commercial permission pending",
+      "status": "candidate"
+    },
+    {
+      "id": "inep-cartilhas",
+      "url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/outros-documentos",
+      "reportedCount": null,
+      "gradeType": "official-enem",
+      "rights": "verify reproduction rights for individual essays",
+      "status": "candidate"
+    }
+  ],
+  "verifiedImported": 0,
+  "policy": "No commercial ingestion until provenance, authorization, deduplication and grade evidence verified. Keep external-human and official metrics separate."
+}
