@@ -8,14 +8,14 @@ import {ANALYTICS_KEY,MARKETING_KEY,CONSENT_EVENT,readChoice,saveChoice,captureA
 const ID="G-SVKWQGPTND", KEY=ANALYTICS_KEY, DISABLE="ga-disable-G-SVKWQGPTND";
 type Choice="accepted"|"declined"|null;
 type GWin=Window & {dataLayer?:unknown[];gtag?:(...args:unknown[])=>void;[DISABLE]?:boolean};
-const publicPages=new Map<string,string>([["/","landing"],["/blog","blog_index"],["/ferramentas","tools_index"],...articles.map(a=>["/blog/"+a.slug,"article"] as [string,string]),...tools.map(t=>["/ferramentas/"+t.slug,"tool"] as [string,string])]);
+const publicPages=new Map<string,string>([["/","landing"],["/enem","enem_landing"],["/blog","blog_index"],["/ferramentas","tools_index"],...articles.map(a=>["/blog/"+a.slug,"article"] as [string,string]),...tools.map(t=>["/ferramentas/"+t.slug,"tool"] as [string,string])]);
 const safePath=(p:string)=>p==="/"?p:p.replace(/\/+$/,"");
 const canonical="https://eduversoai.com.br";
 let allowed=false,installed=false,lastPage="",previousPage="";
 function gw(){return window as GWin}
 function safeReferrer(){try{const u=new URL(document.referrer);if(u.origin===location.origin){const p=safePath(u.pathname);return publicPages.has(p)?canonical+p:""}return /^https?:$/.test(u.protocol)?u.origin:""}catch{return ""}}
 function suspend(){allowed=false;if(typeof window!=="undefined"){gw()[DISABLE]=true}lastPage="";previousPage=""}
-function locationFields(){const path=safePath(location.pathname);return {page_location:analyticsPageLocation(canonical+path),page_title:path==="/"? "Eduverso":articles.find(a=>"/blog/"+a.slug===path)?.title||tools.find(t=>"/ferramentas/"+t.slug===path)?.name||(path==="/blog"?"Eduverso Blog":"Ferramentas Eduverso"),page_type:publicPages.get(path)||""}}
+function locationFields(){const path=safePath(location.pathname);return {page_location:analyticsPageLocation(canonical+path),page_title:path==="/enem"?"ENEM Gratuito | Eduverso":path==="/"? "Eduverso":articles.find(a=>"/blog/"+a.slug===path)?.title||tools.find(t=>"/ferramentas/"+t.slug===path)?.name||(path==="/blog"?"Eduverso Blog":"Ferramentas Eduverso"),page_type:publicPages.get(path)||""}}
 function send(name:string,params:Record<string,string>={}){if(!allowed||!publicPages.has(safePath(location.pathname)))return;gw().gtag?.("event",name,{...locationFields(),...params,send_to:ID})}
 function activate(){
  const w=gw();w[DISABLE]=false;allowed=true;
@@ -43,7 +43,7 @@ export default function GoogleAnalytics(){
    send("page_view",{page_referrer:ref});
    lastPage=path;previousPage=path;
   }
-  function click(e:MouseEvent){const a=e.target instanceof Element?e.target.closest("a"):null;if(!a)return;try{const u=new URL(a.href,location.href);if(u.protocol==="https:"&&u.hostname==="pay.kiwify.com.br"){send("checkout_click");return}if(u.origin!==location.origin)return;if(safePath(u.pathname)==="/"&&u.hash==="#planos")send("plans_click");else if(publicPages.get(safePath(u.pathname))==="tool"&&publicPages.get(path)==="article")send("article_tool_click",{tool_slug:safePath(u.pathname).split("/").pop()||""})}catch{}}
+  function click(e:MouseEvent){const a=e.target instanceof Element?e.target.closest("a"):null;if(!a)return;try{const u=new URL(a.href,location.href);if(u.protocol==="https:"&&u.hostname==="pay.kiwify.com.br"){send("checkout_click");return}if(u.origin!==location.origin)return;if(path==="/enem"&&safePath(u.pathname)==="/cadastro")send("enem_signup_click");else if(path==="/enem"&&safePath(u.pathname)==="/entrar")send("enem_login_click");else if(safePath(u.pathname)==="/"&&u.hash==="#planos")send("plans_click");else if(publicPages.get(safePath(u.pathname))==="tool"&&publicPages.get(path)==="article")send("article_tool_click",{tool_slug:safePath(u.pathname).split("/").pop()||""})}catch{}}
   function scroll(){const h=document.documentElement;if(lastScroll.current!==path&&h.scrollHeight>innerHeight&&scrollY+innerHeight>=h.scrollHeight*.9){lastScroll.current=path;send("content_scroll_90")}}
   document.addEventListener("click",click,true);window.addEventListener("scroll",scroll,{passive:true});return()=>{document.removeEventListener("click",click,true);window.removeEventListener("scroll",scroll)};
  },[path,isPublic,choice,ready]);
