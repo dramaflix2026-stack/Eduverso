@@ -1,7 +1,7 @@
 const assert=require('node:assert/strict');
 const {validate,bands}=require('./enem-calibracao-import.cjs');
 const {run}=require('./enem-calibracao-experimental.cjs');
-const {assess,discrepancy}=require('./enem-calibracao-consenso.cjs');
+const {assess,discrepancy,assessWithFindings}=require('./enem-calibracao-consenso.cjs');
 async function main(){
  const rows=bands.map((_,i)=>({id:'fixture-'+i,text:'Synthetic fixture '+i,theme:'Fixture',total:i*100,gradeType:'synthetic',source:'https://example.invalid',evidence:'fixture',rights:{commercialApproved:true,evidence:'fixture'},reviewed:true,partition:'development',group:'fixture-'+i}));
  assert.equal(validate(rows).accepted.length,11);
@@ -18,6 +18,14 @@ async function main(){
  const partial=await run(rows,async()=>{throw Error('fixture failure')},1);
  assert.equal(partial.unresolved.length,1);assert.equal(partial.metrics.synthetic.missing,11);
  const r=await assess(rows[0],async(_,i)=>i===1?[0,0,0,0,0]:[200,200,200,200,200]);assert.equal(r.total,1000);
+ const base={theme:'on-topic',genre:'compatible',intervention:'present'};
+ const response=(findings)=>({competencies:Array(5).fill(200),findings});
+ const tangent={...base,theme:'tangent'};
+ const t=await assessWithFindings(rows[0],async()=>response(tangent));assert.equal(t.total,520);
+ const z=await assessWithFindings(rows[0],async()=>response({...base,theme:'off-topic'}));assert.equal(z.total,0);
+ const third=await assessWithFindings(rows[0],async(_,i)=>response(i===2?base:tangent));assert.equal(third.total,520);assert.equal(third.status,'third-evaluator');
+ const uncertain=await assessWithFindings(rows[0],async(_,i)=>response([base,tangent,{...base,theme:'uncertain'}][i-1]));assert.equal(uncertain.status,'human-review');
+ const structured=await run(rows,async()=>response(tangent),11,'development',true);assert.equal(structured.predictions.length,11);assert(structured.predictions.every(p=>p.total===520));
  console.log('Offline calibration integration checks passed');
 }
 main().catch(e=>{console.error(e);process.exitCode=1});
