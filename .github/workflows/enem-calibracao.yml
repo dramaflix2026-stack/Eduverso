@@ -26,3 +26,4 @@ jobs:
           node scripts/test-enem-calibracao.cjs
           node scripts/test-enem-calibracao-amostragem.cjs
           node scripts/test-enem-calibracao-acervo.cjs
+          node scripts/test-enem-calibracao-laboratorio.cjs
