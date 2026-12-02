@@ -1,5 +1,5 @@
 import {NextRequest} from "next/server";
-import {authenticate,authResponse,hasPaidAccess,sameOrigin} from "../../lib/eduverso-auth";
+import {authenticate,authResponse,hasPaidAccess,sameOrigin} from "../../../lib/eduverso-auth";
 export const runtime="nodejs";
 const limits=new Map<string,{day:string;count:number}>();
 const scores=[0,40,80,120,160,200];
