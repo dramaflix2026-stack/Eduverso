@@ -6,6 +6,7 @@ on:
       - 'scripts/test-enem-calibracao*.cjs'
       - 'data/enem/calibracao/rubrica-v1.json'
       - '.github/workflows/enem-calibracao.yml'
+      - 'app/api/redacao/corrigir/route.ts'
   workflow_dispatch:
 permissions:
   contents: read
@@ -28,3 +29,4 @@ jobs:
           node scripts/test-enem-calibracao-acervo.cjs
           node scripts/test-enem-calibracao-laboratorio.cjs
           node scripts/enem-calibracao-piloto.cjs --self-test
+          node scripts/test-enem-calibracao-baseline.cjs
