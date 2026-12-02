@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "status": "manual-diagnostic-only",
+  "source": "EDUVERSO original study materials and original synthetic variations",
+  "referenceGradeType": "synthetic-not-official",
+  "priorReportedTests": [
+    {
+      "theme": "Desafios para reduzir o desperdício de alimentos no Brasil",
+      "estimatedTotal": 520,
+      "reportedEduversoTotal": 480,
+      "absoluteDifference": 40,
+      "competencies": null,
+      "verification": "Prior conversation summary; original screenshot unavailable."
+    },
+    {
+      "theme": "Desafios para reduzir o desperdício de alimentos no Brasil",
+      "estimatedTotal": 920,
+      "reportedEduversoTotal": 960,
+      "absoluteDifference": 40,
+      "competencies": null,
+      "verification": "Prior conversation summary; original screenshot unavailable."
+    }
+  ],
+  "cases": [
+    {
+      "id": "strong",
+      "theme": "Desafios para reduzir o desperdício de alimentos no Brasil",
+      "draft": "O desperdício de alimentos revela uma contradição social: produtos próprios para consumo deixam de cumprir sua função enquanto parte da população enfrenta dificuldades para obter refeições adequadas. No Brasil, esse problema não decorre apenas de escolhas individuais, mas também de falhas na distribuição e de uma cultura de consumo pouco planejado.\n\nEm primeiro lugar, a ausência de condições adequadas de armazenamento e transporte favorece a perda de alimentos antes mesmo de sua chegada ao consumidor. Pequenos produtores e comerciantes nem sempre dispõem de estruturas que permitam conservar produtos perecíveis. Assim, melhorar a logística é uma medida importante tanto para a segurança alimentar quanto para a redução de impactos ambientais.\n\nAlém disso, hábitos domésticos contribuem para o problema. A compra acima das necessidades familiares e a rejeição de alimentos por sua aparência podem gerar descartes evitáveis. A educação alimentar, portanto, deve abordar planejamento de compras, conservação e aproveitamento seguro, sem responsabilizar exclusivamente os consumidores.\n\nPortanto, prefeituras, em parceria com cooperativas e bancos de alimentos, devem organizar redes de coleta e distribuição de excedentes próprios para consumo, mediante transporte adequado e fiscalização sanitária. Paralelamente, escolas podem promover oficinas sobre planejamento alimentar. Essas iniciativas devem reduzir perdas e ampliar o aproveitamento responsável dos recursos disponíveis.",
+      "expected": {
+        "totalRange": [
+          800,
+          1000
+        ]
+      },
+      "basis": "Original study model; broad pedagogical expectation, not independently graded."
+    },
+    {
+      "id": "no-intervention",
+      "theme": "Desafios para reduzir o desperdício de alimentos no Brasil",
+      "draft": "O desperdício de alimentos revela uma contradição social: produtos próprios para consumo deixam de cumprir sua função enquanto parte da população enfrenta dificuldades para obter refeições adequadas. No Brasil, esse problema não decorre apenas de escolhas individuais, mas também de falhas na distribuição e de uma cultura de consumo pouco planejado.\n\nEm primeiro lugar, a ausência de condições adequadas de armazenamento e transporte favorece a perda de alimentos antes mesmo de sua chegada ao consumidor. Pequenos produtores e comerciantes nem sempre dispõem de estruturas que permitam conservar produtos perecíveis. Assim, melhorar a logística é uma medida importante tanto para a segurança alimentar quanto para a redução de impactos ambientais.\n\nAlém disso, hábitos domésticos contribuem para o problema. A compra acima das necessidades familiares e a rejeição de alimentos por sua aparência podem gerar descartes evitáveis. A educação alimentar, portanto, deve abordar planejamento de compras, conservação e aproveitamento seguro, sem responsabilizar exclusivamente os consumidores.\n\nEm síntese, o desperdício de alimentos expressa problemas de distribuição e de consumo. A situação demonstra que as perdas não são apenas uma questão doméstica, mas também um desafio econômico e social.",
+      "expected": {
+        "competencyEquals": {
+          "C5": 0
+        }
+      },
+      "basis": "No action proposed; C5 should be zero. Other competencies are not predetermined."
+    },
+    {
+      "id": "off-topic",
+      "theme": "Desafios para reduzir o desperdício de alimentos no Brasil",
+      "draft": "O direito à cidade depende da possibilidade de circular por ela com segurança e autonomia. Contudo, a organização urbana centrada no automóvel individual dificulta a construção de deslocamentos sustentáveis. A insuficiência do transporte coletivo e a falta de integração entre os diferentes meios de transporte constituem obstáculos relevantes.\n\nQuando ônibus e trens apresentam baixa frequência ou não atendem adequadamente regiões periféricas, os deslocamentos cotidianos tornam-se demorados. Nessas condições, o automóvel pode parecer uma alternativa mais conveniente para quem dispõe de recursos, embora sua utilização generalizada contribua para congestionamentos e impactos ambientais.\n\nAlém disso, caminhar ou pedalar requer infraestrutura segura. Calçadas descontínuas, travessias inadequadas e ausência de conexões cicloviárias reduzem a viabilidade desses trajetos. A mobilidade sustentável deve, assim, considerar a acessibilidade e não apenas a substituição de um veículo por outro.\n\nPara enfrentar o problema, prefeituras devem elaborar planos integrados de mobilidade com participação dos moradores, ampliando a frequência do transporte coletivo e conectando terminais a calçadas acessíveis e ciclovias protegidas. A divulgação periódica de indicadores de tempo de viagem e acessibilidade permitirá avaliar os resultados. Dessa maneira, será possível favorecer deslocamentos menos poluentes e mais inclusivos.",
+      "expected": {
+        "totalEquals": 0
+      },
+      "basis": "Essay exclusively about urban mobility, not food waste."
+    },
+    {
+      "id": "weak",
+      "theme": "Desafios para reduzir o desperdício de alimentos no Brasil",
+      "draft": "O desperdício de alimentos é um problema que acontece muito no Brasil e as pessoa joga comida fora. Isso é ruim porque tem gente que não tem o que comer. Muitas famílias compra mais do que precisa e depois deixa estragar.\n\nTambém tem os mercados que perde comida. Isso acontece porque não tem cuidado com os alimento. As pessoas devia pensar mais nisso e não jogar tudo no lixo.\n\nO governo devia fazer campanhas para as pessoas não jogar comida fora. Assim pode melhorar esse problema no país.",
+      "expected": {
+        "totalRange": [
+          320,
+          680
+        ]
+      },
+      "basis": "Original diagnostic text with repeated grammatical errors, shallow development and a generic proposal; range is indicative only."
+    },
+    {
+      "id": "tangent",
+      "theme": "Desafios para reduzir o desperdício de alimentos no Brasil",
+      "draft": "A alimentação saudável é essencial para o bem-estar das pessoas. No Brasil, muitas famílias enfrentam dificuldades para adquirir produtos frescos e nutritivos. A falta de informação sobre a composição dos alimentos também compromete escolhas cotidianas.\n\nO consumo de produtos ultraprocessados merece atenção, pois a rotina de trabalho pode limitar o tempo disponível para preparar refeições. O acesso desigual a frutas e verduras intensifica esse desafio.\n\nAs escolas, portanto, devem oferecer oficinas de educação nutricional para ensinar a composição de refeições equilibradas. Com isso, os estudantes poderão fazer escolhas mais conscientes. Evitar jogar comida fora também é importante.",
+      "expected": {
+        "competencyMax": {
+          "C2": 40,
+          "C3": 40,
+          "C5": 40
+        }
+      },
+      "basis": "Predominantly nutrition, with a brief mention of the requested theme; review manually if evaluator classifies as full flight."
+    },
+    {
+      "id": "non-essay",
+      "theme": "Desafios para reduzir o desperdício de alimentos no Brasil",
+      "draft": "Ingredientes: duas cenouras, três batatas, uma cebola e uma colher de azeite. Lave todos os vegetais. Corte as batatas em cubos e pique a cebola. Aqueça uma panela com água, acrescente os ingredientes e deixe cozinhar até ficarem macios. Tempere a gosto e sirva em pratos fundos. Guarde as sobras em um recipiente fechado na geladeira.",
+      "expected": {
+        "totalEquals": 0
+      },
+      "basis": "Recipe, unequivocally incompatible with argumentative essay genre."
+    }
+  ],
+  "notes": [
+    "Do not count these examples toward official statistical calibration or claim ENEM equivalence.",
+    "Keep expected ranges out of the model input; submit only theme and draft.",
+    "A range is a heuristic, not a verified reference grade. Inspect all five competencies, evidence, and explanations.",
+    "No API calls or new observed scores were made to create this diagnostic suite."
+  ]
+}
