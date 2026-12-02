@@ -12,7 +12,8 @@ export async function hasWritingAccess(session:Session){
 }
 export async function writingCorrectionTier(session:Session):Promise<"pilot"|"paid"|"free"|null>{
  if(isWritingPilot(session))return "pilot";
- if(process.env.EDUVERSO_REDACAO_AI_MODE==="public"&&process.env.EDUVERSO_REDACAO_AI_ENABLED==="true"&&await hasPaidAccess(session))return "paid";
+ if(process.env.EDUVERSO_REDACAO_AI_MODE!=="public"||process.env.EDUVERSO_REDACAO_AI_ENABLED!=="true")return null;
+ if(await hasPaidAccess(session))return "paid";
  if(hasFreeWritingAccess(session))return "free";
  return null;
 }
