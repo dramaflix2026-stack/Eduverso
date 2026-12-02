@@ -1,5 +1,6 @@
 import {NextRequest} from "next/server";
-import {authenticate,authResponse,hasPaidAccess,sameOrigin,supabaseRequest} from "../../../lib/eduverso-auth";
+import {authenticate,authResponse,sameOrigin,supabaseRequest} from "../../../lib/eduverso-auth";
+import {hasWritingAccess} from "../../../lib/eduverso-redacao-access";
 export const runtime="nodejs";
 const draftPath="/rest/v1/eduverso_redacao_rascunhos";
 const historyPath="/rest/v1/eduverso_redacao_avaliacoes";
@@ -7,7 +8,7 @@ export async function GET(request:NextRequest){
  try{
  const session=await authenticate(request);
  if(!session)return authResponse(request,{error:"Entre na sua conta."},401);
- if(!await hasPaidAccess(session))return authResponse(request,{error:"Acesso pago necessário."},403,session);
+ if(!await hasWritingAccess(session))return authResponse(request,{error:"Acesso pago necessário."},403,session);
  const owner="user_id=eq."+encodeURIComponent(session.user.id);
  const [draft,history]=await Promise.all([
  supabaseRequest<Array<{conteudo:unknown;atualizado_em:string}>>(draftPath+"?select=conteudo,atualizado_em&"+owner+"&limit=1",{accessToken:session.accessToken}),
@@ -21,7 +22,7 @@ export async function PUT(request:NextRequest){
  if(!sameOrigin(request))return authResponse(request,{error:"Origem inválida."},403);
  const session=await authenticate(request);
  if(!session)return authResponse(request,{error:"Entre na sua conta."},401);
- if(!await hasPaidAccess(session))return authResponse(request,{error:"Acesso pago necessário."},403,session);
+ if(!await hasWritingAccess(session))return authResponse(request,{error:"Acesso pago necessário."},403,session);
  const raw=await request.text();if(new TextEncoder().encode(raw).length>38000)return authResponse(request,{error:"Rascunho muito grande."},413,session);
  let body;try{body=JSON.parse(raw)}catch{return authResponse(request,{error:"Dados inválidos."},400,session)}
  const {theme,draft,planning,checked,userId}=body||{};
