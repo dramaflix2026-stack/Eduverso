@@ -1,0 +1,173 @@
+{
+  "version": 1,
+  "source": {
+    "title": "100 Redações Nota 1000 no ENEM",
+    "compiler": "Manoel Neves",
+    "year": 2020,
+    "website": "https://www.manoelneves.com",
+    "providedBy": "user",
+    "pages": 126,
+    "sha256": "e6e0b2058d87649d7724604fd7c3ff2255b7ff200c60d3d727b9f059b9ce113c",
+    "scoreEvidence": "1000 reported by the compiler; individual INEP score documents not verified",
+    "rightsEvidencePage": 7,
+    "rights": "Free distribution and adoption by courses with credit; resale expressly prohibited. Commercial gated display, individual text reuse and third-party AI processing not expressly addressed.",
+    "commercialApproved": false,
+    "aiProcessorApproved": false
+  },
+  "status": "candidate-index-only",
+  "catalogCount": 100,
+  "groups": [
+    {
+      "year": 2014,
+      "count": 11,
+      "firstPages": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ]
+    },
+    {
+      "year": 2015,
+      "count": 16,
+      "firstPages": [
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38
+      ]
+    },
+    {
+      "year": 2016,
+      "count": 13,
+      "firstPages": [
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54
+      ]
+    },
+    {
+      "year": 2017,
+      "count": 18,
+      "firstPages": [
+        56,
+        57,
+        59,
+        61,
+        62,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77
+      ]
+    },
+    {
+      "year": 2018,
+      "count": 33,
+      "firstPages": [
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114
+      ]
+    },
+    {
+      "year": 2019,
+      "count": 9,
+      "firstPages": [
+        117,
+        118,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126
+      ]
+    }
+  ],
+  "probableDuplicates": [
+    {
+      "pages": [
+        94,
+        111
+      ],
+      "normalizedTextSimilarity": 0.9993489583333334,
+      "status": "probable-same-essay; count once provisionally"
+    }
+  ],
+  "maximumDistinctBeforeCrossCorpusReview": 99,
+  "notes": [
+    "Introduction states 2014–2018; table of contents includes 2019. Index follows table of contents.",
+    "No full text or student names stored. Source credit preserved. Do not label as verified official grades until corroborated.",
+    "Review scanned pages, text boundaries, original grade evidence, and overlaps with earlier sources before use. Do not publish the ebook behind a paywall or send essays to the API until permissions are verified."
+  ]
+}
