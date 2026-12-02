@@ -1,5 +1,6 @@
 import {NextRequest} from "next/server";
-import {authenticate,authResponse,hasPaidAccess,sameOrigin,supabaseConfig} from "../../../lib/eduverso-auth";
+import {authenticate,authResponse,sameOrigin,supabaseConfig} from "../../../lib/eduverso-auth";
+import {canCorrectWriting} from "../../../lib/eduverso-redacao-access";
 export const runtime="nodejs";
 async function serviceRequest(endpoint:string,body:unknown){
  const {url}=supabaseConfig();
@@ -8,20 +9,14 @@ async function serviceRequest(endpoint:string,body:unknown){
  return fetch(url+endpoint,{method:"POST",headers:{apikey:key,...(key.startsWith("sb_secret_")?{}:{Authorization:"Bearer "+key}),"Content-Type":"application/json",...(!endpoint.includes("/rpc/")?{Prefer:"return=minimal"}:{})},body:JSON.stringify(body),cache:"no-store",signal:AbortSignal.timeout(10000)});
 }
 function correctionConfigured(){
- return process.env.EDUVERSO_REDACAO_AI_ENABLED==="true"&&!!(process.env.EDUVERSO_AI_API_KEY||process.env.OPENAI_API_KEY)&&!!(process.env.EDUVERSO_REDACAO_MODEL||process.env.EDUVERSO_AI_MODEL)&&!!process.env.SUPABASE_SERVICE_ROLE_KEY;
-}
-function correctionAllowed(user:{id:string;email?:string}){
- if(process.env.EDUVERSO_REDACAO_AI_MODE==="public")return true;
- const ids=(process.env.EDUVERSO_REDACAO_PILOT_USER_IDS||"").split(",").map(x=>x.trim()).filter(Boolean);
- return ids.includes(user.id);
+ return !!(process.env.EDUVERSO_AI_API_KEY||process.env.OPENAI_API_KEY)&&!!(process.env.EDUVERSO_REDACAO_MODEL||process.env.EDUVERSO_AI_MODEL)&&!!process.env.SUPABASE_SERVICE_ROLE_KEY;
 }
 export async function GET(request:NextRequest){
  try{
  const session=await authenticate(request);
  if(!session)return authResponse(request,{available:false,reason:"Entre na sua conta."},401);
  if(request.headers.get("x-eduverso-user")!==session.user.id)return authResponse(request,{available:false,reason:"A conta mudou. Recarregue a página."},409,session);
- if(!await hasPaidAccess(session))return authResponse(request,{available:false,reason:"Acesso pago necessário."},200,session);
- if(!correctionConfigured()||!correctionAllowed(session.user))return authResponse(request,{available:false,reason:"Correção automatizada em preparação."},200,session);
+ if(!correctionConfigured()||!await canCorrectWriting(session))return authResponse(request,{available:false,reason:"Correção automatizada em preparação."},200,session);
  const {url}=supabaseConfig(),key=process.env.SUPABASE_SERVICE_ROLE_KEY!;
  const parts=new Intl.DateTimeFormat("en-CA",{timeZone:"America/Sao_Paulo",year:"numeric",month:"2-digit",day:"2-digit"}).formatToParts(new Date());
  const part=(name:string)=>parts.find(p=>p.type===name)?.value;
@@ -41,9 +36,8 @@ export async function POST(request:NextRequest){
  const session=await authenticate(request);
  if(!session)return authResponse(request,{error:"Entre na sua conta."},401);
  if(request.headers.get("x-eduverso-user")!==session.user.id)return authResponse(request,{error:"A conta mudou. Recarregue a página."},409,session);
- if(!await hasPaidAccess(session))return authResponse(request,{error:"Acesso pago necessário."},403,session);
  const key=process.env.EDUVERSO_AI_API_KEY||process.env.OPENAI_API_KEY,model=process.env.EDUVERSO_REDACAO_MODEL||process.env.EDUVERSO_AI_MODEL;
- if(!correctionConfigured()||!correctionAllowed(session.user)||!key||!model)return authResponse(request,{error:"Correção automatizada ainda indisponível."},503,session);
+ if(!correctionConfigured()||!await canCorrectWriting(session)||!key||!model)return authResponse(request,{error:"Correção automatizada ainda indisponível."},503,session);
  const raw=await request.text();
  if(raw.length>18000)return authResponse(request,{error:"Texto excede o limite."},413,session);
  let body;try{body=JSON.parse(raw)}catch{return authResponse(request,{error:"Dados inválidos."},400,session)}
