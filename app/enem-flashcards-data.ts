@@ -1999,5 +1999,85 @@ export const flashCards = [
     "answer": "Cateto oposto dividido pelo adjacente.",
     "formula": "tg θ = co/ca",
     "diagram": ""
+  },
+  {
+    "id": "es-01",
+    "area": "Linguagens",
+    "subject": "Espanhol",
+    "topic": "Conectores",
+    "question": "O que significa «aunque»?",
+    "answer": "Embora; estabelece concessão.",
+    "formula": "",
+    "diagram": ""
+  },
+  {
+    "id": "es-02",
+    "area": "Linguagens",
+    "subject": "Espanhol",
+    "topic": "Conectores",
+    "question": "O que significa «sin embargo»?",
+    "answer": "No entanto; estabelece contraste.",
+    "formula": "",
+    "diagram": ""
+  },
+  {
+    "id": "es-03",
+    "area": "Linguagens",
+    "subject": "Espanhol",
+    "topic": "Falsos cognatos",
+    "question": "O que significa «embarazada»?",
+    "answer": "Grávida, não constrangida.",
+    "formula": "",
+    "diagram": ""
+  },
+  {
+    "id": "es-04",
+    "area": "Linguagens",
+    "subject": "Espanhol",
+    "topic": "Leitura",
+    "question": "O que significa «todavía»?",
+    "answer": "Ainda.",
+    "formula": "",
+    "diagram": ""
+  },
+  {
+    "id": "ef-01",
+    "area": "Linguagens",
+    "subject": "Educação Física",
+    "topic": "Cultura corporal",
+    "question": "O que integra a cultura corporal de movimento?",
+    "answer": "Jogos, esportes, danças, lutas e ginásticas.",
+    "formula": "",
+    "diagram": ""
+  },
+  {
+    "id": "ef-02",
+    "area": "Linguagens",
+    "subject": "Educação Física",
+    "topic": "Saúde",
+    "question": "Qual a diferença entre atividade física e exercício?",
+    "answer": "Exercício é atividade física planejada, estruturada e repetitiva.",
+    "formula": "",
+    "diagram": ""
+  },
+  {
+    "id": "ef-03",
+    "area": "Linguagens",
+    "subject": "Educação Física",
+    "topic": "Esporte",
+    "question": "O que é inclusão nas práticas esportivas?",
+    "answer": "Remoção de barreiras para possibilitar participação equitativa.",
+    "formula": "",
+    "diagram": ""
+  },
+  {
+    "id": "ef-04",
+    "area": "Linguagens",
+    "subject": "Educação Física",
+    "topic": "Cultura corporal",
+    "question": "Por que danças também são práticas culturais?",
+    "answer": "Expressam identidades, histórias e valores de grupos sociais.",
+    "formula": "",
+    "diagram": ""
   }
 ];
