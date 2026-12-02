@@ -1,0 +1,116 @@
+{
+  "version": 1,
+  "checkedOn": "2026-12-02",
+  "purpose": "Locate complementary external-human candidates in score band 100–199; no commercial ingestion",
+  "source": {
+    "id": "ifes-aes-enem-corpus",
+    "url": "https://github.com/laicsiifes/aes_enem_corpus",
+    "readme": "https://github.com/laicsiifes/aes_enem_corpus/blob/main/README.md",
+    "gradeType": "external-human-pending-provenance-review",
+    "status": "candidate",
+    "commercialApproved": false,
+    "aiProcessorApproved": false,
+    "licenseFileFound": false
+  },
+  "scope": {
+    "months": 41,
+    "years": [
+      {
+        "year": "2021",
+        "monthlyCounts": [
+          120,
+          106,
+          115,
+          113,
+          115,
+          117,
+          117,
+          119,
+          121,
+          118,
+          107,
+          66
+        ],
+        "rows": 1334,
+        "eligible": 0
+      },
+      {
+        "year": "2022",
+        "monthlyCounts": [
+          73,
+          90,
+          112,
+          78,
+          104,
+          108,
+          120,
+          104,
+          91,
+          107,
+          71,
+          34
+        ],
+        "rows": 1092,
+        "eligible": 0
+      },
+      {
+        "year": "2023",
+        "monthlyCounts": [
+          74,
+          86,
+          103,
+          117,
+          118,
+          115,
+          119,
+          118,
+          123,
+          119,
+          92,
+          80
+        ],
+        "rows": 1264,
+        "eligible": 0
+      },
+      {
+        "year": "2024",
+        "monthlyCounts": [
+          99,
+          120,
+          120,
+          114,
+          118
+        ],
+        "rows": 571,
+        "eligible": 0
+      }
+    ],
+    "rows": 4261,
+    "eligible": 0,
+    "criterion": "integer final grade 100–199; five integer competence grades in 0,40,80,120,160,200; sum equals total",
+    "rawBandCount2021and2022": 0,
+    "rawBandCount2023and2024": null,
+    "remainingMonths": 48
+  },
+  "usp": {
+    "url": "https://huggingface.co/datasets/kamel-usp/aes_enem_dataset",
+    "status": "metadata-reviewed; full subset and filter access unavailable",
+    "notes": "sourceAOnly, sourceAWithGraders and sourceB have different annotation origins; repeated evaluations and paraphrases cannot be counted as distinct essays. No additional verified candidates."
+  },
+  "additionalSource": {
+    "url": "https://github.com/evelinamorim/aes-pt",
+    "reportedCount": 1840,
+    "status": "candidate; UOL source, potential overlap, archived data not examined"
+  },
+  "remaining": {
+    "essayBrExternalHuman1000": 12,
+    "essayBrExternalHuman100to199": 9,
+    "official1000CandidateReferences": 12,
+    "approvedImported": 0
+  },
+  "notes": [
+    "541 references across separate source categories is not 541 unique or approved essays; no pooling of official and external grades for calibration.",
+    "No essay texts, author identities, or feedback stored in this audit. No AI evaluation performed.",
+    "Do not manufacture low-score records, infer official scores, or relax thresholds to meet quotas. A smaller real, authorized pilot can precede full quota completion; full validation gates remain unchanged."
+  ]
+}
