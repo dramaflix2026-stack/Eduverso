@@ -1,0 +1,63 @@
+{
+  "version": "draft-1",
+  "status": "pending-official-rubric-review",
+  "levels": [
+    0,
+    40,
+    80,
+    120,
+    160,
+    200
+  ],
+  "competencies": {
+    "C1": [
+      "Desconhecimento da modalidade escrita formal",
+      "Domínio precário com desvios frequentes e variados",
+      "Domínio insuficiente com muitos desvios",
+      "Domínio mediano com alguns desvios",
+      "Bom domínio com poucos desvios",
+      "Excelente domínio; desvios excepcionais e não recorrentes"
+    ],
+    "C2": [
+      "Fuga ao tema ou não atendimento ao gênero: verificar anulação global",
+      "Tangenciamento ou domínio precário do gênero",
+      "Desenvolvimento insuficiente, dependência dos motivadores ou estrutura incompleta",
+      "Argumentação previsível e domínio mediano da estrutura",
+      "Argumentação consistente e bom domínio da estrutura",
+      "Argumentação consistente com repertório sociocultural produtivo e excelente domínio da estrutura"
+    ],
+    "C3": [
+      "Informações sem relação com tema e sem defesa de ponto de vista",
+      "Informações pouco relacionadas ou incoerentes, sem defesa efetiva",
+      "Informações relacionadas, mas desorganizadas ou contraditórias",
+      "Informações relacionadas, pouco organizadas, com defesa de ponto de vista",
+      "Informações organizadas com indícios de autoria",
+      "Informações consistentes e organizadas, configurando autoria"
+    ],
+    "C4": [
+      "Ausência de articulação",
+      "Articulação precária",
+      "Articulação insuficiente com muitas inadequações e repertório limitado",
+      "Articulação mediana com inadequações e repertório pouco diversificado",
+      "Boa articulação com poucas inadequações e repertório diversificado",
+      "Articulação consistente com repertório diversificado e adequado"
+    ],
+    "C5": [
+      "Ausência de proposta, proposta desvinculada ou desrespeito aos direitos humanos",
+      "Proposta vaga, precária ou relacionada apenas ao assunto",
+      "Proposta insuficiente relacionada ao tema ou não articulada à discussão",
+      "Proposta mediana relacionada ao tema e articulada à discussão",
+      "Proposta bem elaborada relacionada ao tema e articulada à discussão",
+      "Proposta detalhada, relacionada ao tema e articulada à discussão"
+    ]
+  },
+  "rules": [
+    "Avaliar cada competência separadamente com evidências textuais.",
+    "Não exigir estatísticas ou citações famosas para nota máxima.",
+    "Não confundir quantidade de conectivos com coesão.",
+    "Não premiar repertório decorativo.",
+    "Examinar ação, agente, meio, finalidade e detalhamento da intervenção, sem contagem mecânica.",
+    "Separar hipótese de anulação global de nota zero em uma competência; condições físicas da folha não são verificáveis no texto digitado.",
+    "Rubrica preliminar para experimentação, não reprodução oficial nem validação pedagógica."
+  ]
+}
