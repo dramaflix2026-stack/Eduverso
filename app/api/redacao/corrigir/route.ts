@@ -1,6 +1,6 @@
 import {NextRequest} from "next/server";
 import {authenticate,authResponse,sameOrigin,supabaseConfig} from "../../../lib/eduverso-auth";
-import {canCorrectWriting,isWritingPilot} from "../../../lib/eduverso-redacao-access";
+import {writingCorrectionTier} from "../../../lib/eduverso-redacao-access";
 export const runtime="nodejs";
 async function serviceRequest(endpoint:string,body:unknown){
  const {url}=supabaseConfig();
@@ -11,13 +11,25 @@ async function serviceRequest(endpoint:string,body:unknown){
 function correctionConfigured(){
  return !!(process.env.EDUVERSO_AI_API_KEY||process.env.OPENAI_API_KEY)&&!!(process.env.EDUVERSO_REDACAO_MODEL||process.env.EDUVERSO_AI_MODEL)&&!!process.env.SUPABASE_SERVICE_ROLE_KEY;
 }
+async function weeklyQuota(userId:string,reserve:boolean):Promise<number>{
+ const response=await serviceRequest("/rest/v1/rpc/eduverso_redacao_cota_semanal",{p_user_id:userId,p_reservar:reserve});
+ if(!response.ok)throw new Error("Weekly quota unavailable");
+ const remaining=await response.json();
+ if(!Number.isInteger(remaining)||remaining< (reserve?-1:0)||remaining> (reserve?9:10))throw new Error("Invalid weekly quota");
+ return remaining;
+}
 export async function GET(request:NextRequest){
  try{
  const session=await authenticate(request);
  if(!session)return authResponse(request,{available:false,reason:"Entre na sua conta."},401);
  if(request.headers.get("x-eduverso-user")!==session.user.id)return authResponse(request,{available:false,reason:"A conta mudou. Recarregue a página."},409,session);
- if(!correctionConfigured()||!await canCorrectWriting(session))return authResponse(request,{available:false,reason:"Correção automatizada em preparação."},200,session);
- if(isWritingPilot(session))return authResponse(request,{available:true,unlimited:true,reason:"Conta de teste: correções sem limite diário."},200,session);
+ const tier=await writingCorrectionTier(session);
+ if(!correctionConfigured()||!tier)return authResponse(request,{available:false,reason:"Correção automatizada em preparação."},200,session);
+ if(tier==="pilot")return authResponse(request,{available:true,unlimited:true,reason:"Conta de teste: correções sem limite diário."},200,session);
+ if(tier==="free"){
+  const remaining=await weeklyQuota(session.user.id,false);
+  return authResponse(request,{available:remaining>0,remaining,limit:10,period:"week",reason:remaining>0?"Correção disponível.":"Limite semanal atingido. Retorne na próxima segunda-feira."},200,session);
+ }
  const {url}=supabaseConfig(),key=process.env.SUPABASE_SERVICE_ROLE_KEY!;
  const parts=new Intl.DateTimeFormat("en-CA",{timeZone:"America/Sao_Paulo",year:"numeric",month:"2-digit",day:"2-digit"}).formatToParts(new Date());
  const part=(name:string)=>parts.find(p=>p.type===name)?.value;
@@ -27,7 +39,7 @@ export async function GET(request:NextRequest){
  const rows=await response.json();
  if(!Array.isArray(rows)||(rows.length&&(!Number.isInteger(rows[0]?.tentativas)||rows[0].tentativas<1||rows[0].tentativas>3)))return authResponse(request,{available:false,reason:"Controle de consumo indisponível."},503,session);
  const remaining=3-(rows[0]?.tentativas||0);
- return authResponse(request,{available:remaining>0,remaining,limit:3,reason:remaining>0?"Correção disponível.":"Limite diário atingido. Retorne amanhã."},200,session);
+ return authResponse(request,{available:remaining>0,remaining,limit:3,period:"day",reason:remaining>0?"Correção disponível.":"Limite diário atingido. Retorne amanhã."},200,session);
  }catch{return authResponse(request,{available:false,reason:"Não foi possível consultar a disponibilidade."},503)}
 }
 
@@ -41,14 +53,18 @@ export async function POST(request:NextRequest){
  if(!session)return authResponse(request,{error:"Entre na sua conta."},401);
  if(request.headers.get("x-eduverso-user")!==session.user.id)return authResponse(request,{error:"A conta mudou. Recarregue a página."},409,session);
  const key=process.env.EDUVERSO_AI_API_KEY||process.env.OPENAI_API_KEY,model=process.env.EDUVERSO_REDACAO_MODEL||process.env.EDUVERSO_AI_MODEL;
- if(!correctionConfigured()||!await canCorrectWriting(session)||!key||!model)return authResponse(request,{error:"Correção automatizada ainda indisponível."},503,session);
+ const tier=await writingCorrectionTier(session);
+ if(!correctionConfigured()||!tier||!key||!model)return authResponse(request,{error:"Correção automatizada ainda indisponível."},503,session);
  const raw=await request.text();
  if(raw.length>18000)return authResponse(request,{error:"Texto excede o limite."},413,session);
  let body;try{body=JSON.parse(raw)}catch{return authResponse(request,{error:"Dados inválidos."},400,session)}
  const theme=body?.theme,draft=body?.draft;
  if(typeof theme!=="string"||!theme.trim()||theme.length>250||typeof draft!=="string"||draft.trim().length<200||draft.length>6000)return authResponse(request,{error:"Envie um tema e uma redação entre 200 e 6000 caracteres."},400,session);
  // Exemption restricted to authenticated, confirmed, configured pilot IDs.
- if(!isWritingPilot(session)){
+ if(tier==="free"){
+ const remaining=await weeklyQuota(session.user.id,true);
+ if(remaining===-1)return authResponse(request,{error:"Limite de dez correções por semana atingido."},429,session);
+ }else if(tier==="paid"){
  const quota=await serviceRequest("/rest/v1/rpc/eduverso_redacao_reservar",{p_user_id:session.user.id});
  if(!quota.ok)return authResponse(request,{error:"Controle de consumo indisponível."},503,session);
  const allowed=await quota.json();
