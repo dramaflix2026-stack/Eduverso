@@ -3,7 +3,7 @@ on:
   push:
     paths:
       - 'scripts/enem-calibracao-*.cjs'
-      - 'scripts/test-enem-calibracao.cjs'
+      - 'scripts/test-enem-calibracao*.cjs'
       - 'data/enem/calibracao/rubrica-v1.json'
       - '.github/workflows/enem-calibracao.yml'
   workflow_dispatch:
@@ -24,3 +24,4 @@ jobs:
           node scripts/enem-calibracao-consenso.cjs
           node scripts/enem-calibracao-restricoes.cjs
           node scripts/test-enem-calibracao.cjs
+          node scripts/test-enem-calibracao-amostragem.cjs
