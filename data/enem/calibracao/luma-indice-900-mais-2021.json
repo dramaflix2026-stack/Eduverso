@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "source": {
     "title": "Cartilha do 900+ — ENEM 2021",
     "compiler": "Luma e ponto",
@@ -19,8 +19,14 @@
       "essayPage": 7,
       "gradeEvidencePage": 8,
       "total": 940,
-      "competencies": null,
-      "competencyTranscription": "pending visual review",
+      "competencies": [
+        160,
+        200,
+        200,
+        180,
+        200
+      ],
+      "competencyTranscription": "visual transcription of reproduced report; sum verified; independent verification pending",
       "gradeType": "reported-official-enem",
       "textFormat": "handwritten scan",
       "crossCorpusDeduplication": "pending"
@@ -30,8 +36,14 @@
       "essayPage": 9,
       "gradeEvidencePage": 10,
       "total": 920,
-      "competencies": null,
-      "competencyTranscription": "pending visual review",
+      "competencies": [
+        160,
+        200,
+        180,
+        180,
+        200
+      ],
+      "competencyTranscription": "visual transcription of reproduced report; sum verified; independent verification pending",
       "gradeType": "reported-official-enem",
       "textFormat": "handwritten scan",
       "crossCorpusDeduplication": "pending"
@@ -41,8 +53,14 @@
       "essayPage": 11,
       "gradeEvidencePage": 12,
       "total": 900,
-      "competencies": null,
-      "competencyTranscription": "pending visual review",
+      "competencies": [
+        160,
+        200,
+        180,
+        180,
+        180
+      ],
+      "competencyTranscription": "visual transcription of reproduced report; sum verified; independent verification pending",
       "gradeType": "reported-official-enem",
       "textFormat": "handwritten scan",
       "crossCorpusDeduplication": "pending"
@@ -52,8 +70,14 @@
       "essayPage": 13,
       "gradeEvidencePage": 14,
       "total": 940,
-      "competencies": null,
-      "competencyTranscription": "pending visual review",
+      "competencies": [
+        160,
+        200,
+        180,
+        200,
+        200
+      ],
+      "competencyTranscription": "visual transcription of reproduced report; sum verified; independent verification pending",
       "gradeType": "reported-official-enem",
       "textFormat": "handwritten scan",
       "crossCorpusDeduplication": "pending"
@@ -63,8 +87,14 @@
       "essayPage": 15,
       "gradeEvidencePage": 16,
       "total": 900,
-      "competencies": null,
-      "competencyTranscription": "pending visual review",
+      "competencies": [
+        160,
+        180,
+        180,
+        180,
+        200
+      ],
+      "competencyTranscription": "visual transcription of reproduced report; sum verified; independent verification pending",
       "gradeType": "reported-official-enem",
       "textFormat": "handwritten scan",
       "crossCorpusDeduplication": "pending"
@@ -74,8 +104,14 @@
       "essayPage": 17,
       "gradeEvidencePage": 18,
       "total": 940,
-      "competencies": null,
-      "competencyTranscription": "pending visual review",
+      "competencies": [
+        160,
+        200,
+        180,
+        200,
+        200
+      ],
+      "competencyTranscription": "visual transcription of reproduced report; sum verified; independent verification pending",
       "gradeType": "reported-official-enem",
       "textFormat": "handwritten scan",
       "crossCorpusDeduplication": "pending"
@@ -85,8 +121,14 @@
       "essayPage": 19,
       "gradeEvidencePage": 20,
       "total": 940,
-      "competencies": null,
-      "competencyTranscription": "pending visual review",
+      "competencies": [
+        180,
+        200,
+        160,
+        200,
+        200
+      ],
+      "competencyTranscription": "visual transcription of reproduced report; sum verified; independent verification pending",
       "gradeType": "reported-official-enem",
       "textFormat": "handwritten scan",
       "crossCorpusDeduplication": "pending"
@@ -96,8 +138,14 @@
       "essayPage": 21,
       "gradeEvidencePage": 22,
       "total": 920,
-      "competencies": null,
-      "competencyTranscription": "pending visual review",
+      "competencies": [
+        160,
+        200,
+        180,
+        180,
+        200
+      ],
+      "competencyTranscription": "visual transcription of reproduced report; sum verified; independent verification pending",
       "gradeType": "reported-official-enem",
       "textFormat": "handwritten scan",
       "crossCorpusDeduplication": "pending"
@@ -107,8 +155,14 @@
       "essayPage": 23,
       "gradeEvidencePage": 24,
       "total": 940,
-      "competencies": null,
-      "competencyTranscription": "pending visual review",
+      "competencies": [
+        160,
+        200,
+        180,
+        200,
+        200
+      ],
+      "competencyTranscription": "visual transcription of reproduced report; sum verified; independent verification pending",
       "gradeType": "reported-official-enem",
       "textFormat": "handwritten scan",
       "crossCorpusDeduplication": "pending"
@@ -118,8 +172,14 @@
       "essayPage": 25,
       "gradeEvidencePage": 26,
       "total": 920,
-      "competencies": null,
-      "competencyTranscription": "pending visual review",
+      "competencies": [
+        160,
+        200,
+        160,
+        200,
+        200
+      ],
+      "competencyTranscription": "visual transcription of reproduced report; sum verified; independent verification pending",
       "gradeType": "reported-official-enem",
       "textFormat": "handwritten scan",
       "crossCorpusDeduplication": "pending"
@@ -129,8 +189,14 @@
       "essayPage": 27,
       "gradeEvidencePage": 28,
       "total": 900,
-      "competencies": null,
-      "competencyTranscription": "pending visual review",
+      "competencies": [
+        160,
+        200,
+        160,
+        180,
+        200
+      ],
+      "competencyTranscription": "visual transcription of reproduced report; sum verified; independent verification pending",
       "gradeType": "reported-official-enem",
       "textFormat": "handwritten scan",
       "crossCorpusDeduplication": "pending"
@@ -140,8 +206,14 @@
       "essayPage": 29,
       "gradeEvidencePage": 30,
       "total": 900,
-      "competencies": null,
-      "competencyTranscription": "pending visual review",
+      "competencies": [
+        160,
+        200,
+        160,
+        200,
+        180
+      ],
+      "competencyTranscription": "visual transcription of reproduced report; sum verified; independent verification pending",
       "gradeType": "reported-official-enem",
       "textFormat": "handwritten scan",
       "crossCorpusDeduplication": "pending"
@@ -151,8 +223,14 @@
       "essayPage": 31,
       "gradeEvidencePage": 32,
       "total": 940,
-      "competencies": null,
-      "competencyTranscription": "pending visual review",
+      "competencies": [
+        160,
+        200,
+        200,
+        180,
+        200
+      ],
+      "competencyTranscription": "visual transcription of reproduced report; sum verified; independent verification pending",
       "gradeType": "reported-official-enem",
       "textFormat": "handwritten scan",
       "crossCorpusDeduplication": "pending"
@@ -162,8 +240,14 @@
       "essayPage": 33,
       "gradeEvidencePage": 34,
       "total": 940,
-      "competencies": null,
-      "competencyTranscription": "pending visual review",
+      "competencies": [
+        180,
+        200,
+        160,
+        200,
+        200
+      ],
+      "competencyTranscription": "visual transcription of reproduced report; sum verified; independent verification pending",
       "gradeType": "reported-official-enem",
       "textFormat": "handwritten scan",
       "crossCorpusDeduplication": "pending"
@@ -173,8 +257,14 @@
       "essayPage": 35,
       "gradeEvidencePage": 36,
       "total": 900,
-      "competencies": null,
-      "competencyTranscription": "pending visual review",
+      "competencies": [
+        160,
+        200,
+        160,
+        180,
+        200
+      ],
+      "competencyTranscription": "visual transcription of reproduced report; sum verified; independent verification pending",
       "gradeType": "reported-official-enem",
       "textFormat": "handwritten scan",
       "crossCorpusDeduplication": "pending"
@@ -184,8 +274,14 @@
       "essayPage": 37,
       "gradeEvidencePage": 38,
       "total": 980,
-      "competencies": null,
-      "competencyTranscription": "pending visual review",
+      "competencies": [
+        180,
+        200,
+        200,
+        200,
+        200
+      ],
+      "competencyTranscription": "visual transcription of reproduced report; sum verified; independent verification pending",
       "gradeType": "reported-official-enem",
       "textFormat": "handwritten scan",
       "crossCorpusDeduplication": "pending"
@@ -195,8 +291,14 @@
       "essayPage": 39,
       "gradeEvidencePage": 40,
       "total": 960,
-      "competencies": null,
-      "competencyTranscription": "pending visual review",
+      "competencies": [
+        180,
+        200,
+        180,
+        200,
+        200
+      ],
+      "competencyTranscription": "visual transcription of reproduced report; sum verified; independent verification pending",
       "gradeType": "reported-official-enem",
       "textFormat": "handwritten scan",
       "crossCorpusDeduplication": "pending"
@@ -204,7 +306,64 @@
   ],
   "notes": [
     "Scan pages include personal identifiers, signatures and barcodes; no images, names, dates of birth, identifying codes or essay texts in this index. Redact before external processing.",
-    "Transcribe exact scores from each pedagogical report and confirm sum; do not infer competency grades from total.",
-    "No express commercial or external AI processing authorization established; do not publish or send scans to AI API without review. No duplicate or independent provenance verification completed."
-  ]
+    "No express commercial or external AI processing authorization established; do not publish or send scans to AI API without review. No duplicate or independent provenance verification completed.",
+    "All 85 competence scores visually transcribed from report images and sums match headings. Reports are historical, high-score, same-year selected examples; not representative of ENEM or proof of model accuracy. No essay text or identifying information imported."
+  ],
+  "summary": {
+    "totalScores": 17,
+    "competencyScores": 85,
+    "meanTotal": 928.2352941176471,
+    "competencies": [
+      {
+        "id": "C1",
+        "mean": 164.7058823529412,
+        "below200": 17,
+        "counts": {
+          "160": 13,
+          "180": 4,
+          "200": 0
+        }
+      },
+      {
+        "id": "C2",
+        "mean": 198.8235294117647,
+        "below200": 1,
+        "counts": {
+          "160": 0,
+          "180": 1,
+          "200": 16
+        }
+      },
+      {
+        "id": "C3",
+        "mean": 176.47058823529412,
+        "below200": 14,
+        "counts": {
+          "160": 6,
+          "180": 8,
+          "200": 3
+        }
+      },
+      {
+        "id": "C4",
+        "mean": 190.58823529411765,
+        "below200": 8,
+        "counts": {
+          "160": 0,
+          "180": 8,
+          "200": 9
+        }
+      },
+      {
+        "id": "C5",
+        "mean": 197.64705882352942,
+        "below200": 2,
+        "counts": {
+          "160": 0,
+          "180": 2,
+          "200": 15
+        }
+      }
+    ]
+  }
 }
