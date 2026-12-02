@@ -5,7 +5,7 @@ async function serviceRequest(endpoint:string,body:unknown){
  const {url}=supabaseConfig();
  const key=process.env.SUPABASE_SERVICE_ROLE_KEY;
  if(!key)throw new Error("Persistence unavailable");
- return fetch(url+endpoint,{method:"POST",headers:{apikey:key,Authorization:"Bearer "+key,"Content-Type":"application/json",Prefer:"return=minimal"},body:JSON.stringify(body),cache:"no-store",signal:AbortSignal.timeout(10000)});
+ return fetch(url+endpoint,{method:"POST",headers:{apikey:key,...(key.startsWith("sb_secret_")?{}:{Authorization:"Bearer "+key}),"Content-Type":"application/json",...(!endpoint.includes("/rpc/")?{Prefer:"return=minimal"}:{})},body:JSON.stringify(body),cache:"no-store",signal:AbortSignal.timeout(10000)});
 }
 const scores=[0,40,80,120,160,200];
 export async function POST(request:NextRequest){
@@ -13,6 +13,7 @@ export async function POST(request:NextRequest){
  if(!sameOrigin(request))return authResponse(request,{error:"Origem inválida."},403);
  const session=await authenticate(request);
  if(!session)return authResponse(request,{error:"Entre na sua conta."},401);
+ if(request.headers.get("x-eduverso-user")!==session.user.id)return authResponse(request,{error:"A conta mudou. Recarregue a página."},409,session);
  if(!await hasPaidAccess(session))return authResponse(request,{error:"Acesso pago necessário."},403,session);
  const key=process.env.EDUVERSO_AI_API_KEY||process.env.OPENAI_API_KEY,model=process.env.EDUVERSO_REDACAO_MODEL||process.env.EDUVERSO_AI_MODEL;
  if(process.env.EDUVERSO_REDACAO_AI_ENABLED!=="true"||!key||!model)return authResponse(request,{error:"Correção automatizada ainda indisponível."},503,session);
