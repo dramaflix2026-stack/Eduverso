@@ -1,0 +1,212 @@
+{
+  "version": 1,
+  "checkedOn": "2026-12-02",
+  "status": "candidate-index-only",
+  "purpose": "Complementary official-score reference; separate from external-human Essay-BR.",
+  "sources": [
+    {
+      "id": "inep-2023",
+      "examYear": 2022,
+      "guideYear": 2023,
+      "url": "https://download.inep.gov.br/publicacoes/institucionais/avaliacoes_e_exames_da_educacao_basica/a_redacao_no_enem_2023_cartilha_do_participante.pdf#page=27",
+      "section": "2",
+      "numberedExamples": 10
+    },
+    {
+      "id": "inep-2024",
+      "examYear": 2023,
+      "guideYear": 2024,
+      "url": "https://download.inep.gov.br/publicacoes/institucionais/avaliacoes_e_exames_da_educacao_basica/a_redacao_no_enem_2024_cartilha_do_participante.pdf#page=36",
+      "section": "2",
+      "numberedExamples": 10
+    }
+  ],
+  "records": [
+    {
+      "id": "inep-2023-s2-01",
+      "sourceId": "inep-2023",
+      "section": "2",
+      "ordinal": 1,
+      "examYear": 2022,
+      "total": 1000,
+      "competencies": null,
+      "gradeType": "official-enem",
+      "status": "candidate-index-only",
+      "commercialApproved": false,
+      "aiProcessorApproved": false,
+      "crossCorpusDeduplication": "pending"
+    },
+    {
+      "id": "inep-2023-s2-02",
+      "sourceId": "inep-2023",
+      "section": "2",
+      "ordinal": 2,
+      "examYear": 2022,
+      "total": 1000,
+      "competencies": null,
+      "gradeType": "official-enem",
+      "status": "candidate-index-only",
+      "commercialApproved": false,
+      "aiProcessorApproved": false,
+      "crossCorpusDeduplication": "pending"
+    },
+    {
+      "id": "inep-2023-s2-03",
+      "sourceId": "inep-2023",
+      "section": "2",
+      "ordinal": 3,
+      "examYear": 2022,
+      "total": 1000,
+      "competencies": null,
+      "gradeType": "official-enem",
+      "status": "candidate-index-only",
+      "commercialApproved": false,
+      "aiProcessorApproved": false,
+      "crossCorpusDeduplication": "pending"
+    },
+    {
+      "id": "inep-2023-s2-04",
+      "sourceId": "inep-2023",
+      "section": "2",
+      "ordinal": 4,
+      "examYear": 2022,
+      "total": 1000,
+      "competencies": null,
+      "gradeType": "official-enem",
+      "status": "candidate-index-only",
+      "commercialApproved": false,
+      "aiProcessorApproved": false,
+      "crossCorpusDeduplication": "pending"
+    },
+    {
+      "id": "inep-2023-s2-05",
+      "sourceId": "inep-2023",
+      "section": "2",
+      "ordinal": 5,
+      "examYear": 2022,
+      "total": 1000,
+      "competencies": null,
+      "gradeType": "official-enem",
+      "status": "candidate-index-only",
+      "commercialApproved": false,
+      "aiProcessorApproved": false,
+      "crossCorpusDeduplication": "pending"
+    },
+    {
+      "id": "inep-2023-s2-06",
+      "sourceId": "inep-2023",
+      "section": "2",
+      "ordinal": 6,
+      "examYear": 2022,
+      "total": 1000,
+      "competencies": null,
+      "gradeType": "official-enem",
+      "status": "candidate-index-only",
+      "commercialApproved": false,
+      "aiProcessorApproved": false,
+      "crossCorpusDeduplication": "pending"
+    },
+    {
+      "id": "inep-2024-s2-01",
+      "sourceId": "inep-2024",
+      "section": "2",
+      "ordinal": 1,
+      "examYear": 2023,
+      "total": 1000,
+      "competencies": null,
+      "gradeType": "official-enem",
+      "status": "candidate-index-only",
+      "commercialApproved": false,
+      "aiProcessorApproved": false,
+      "crossCorpusDeduplication": "pending"
+    },
+    {
+      "id": "inep-2024-s2-02",
+      "sourceId": "inep-2024",
+      "section": "2",
+      "ordinal": 2,
+      "examYear": 2023,
+      "total": 1000,
+      "competencies": null,
+      "gradeType": "official-enem",
+      "status": "candidate-index-only",
+      "commercialApproved": false,
+      "aiProcessorApproved": false,
+      "crossCorpusDeduplication": "pending"
+    },
+    {
+      "id": "inep-2024-s2-03",
+      "sourceId": "inep-2024",
+      "section": "2",
+      "ordinal": 3,
+      "examYear": 2023,
+      "total": 1000,
+      "competencies": null,
+      "gradeType": "official-enem",
+      "status": "candidate-index-only",
+      "commercialApproved": false,
+      "aiProcessorApproved": false,
+      "crossCorpusDeduplication": "pending"
+    },
+    {
+      "id": "inep-2024-s2-04",
+      "sourceId": "inep-2024",
+      "section": "2",
+      "ordinal": 4,
+      "examYear": 2023,
+      "total": 1000,
+      "competencies": null,
+      "gradeType": "official-enem",
+      "status": "candidate-index-only",
+      "commercialApproved": false,
+      "aiProcessorApproved": false,
+      "crossCorpusDeduplication": "pending"
+    },
+    {
+      "id": "inep-2024-s2-05",
+      "sourceId": "inep-2024",
+      "section": "2",
+      "ordinal": 5,
+      "examYear": 2023,
+      "total": 1000,
+      "competencies": null,
+      "gradeType": "official-enem",
+      "status": "candidate-index-only",
+      "commercialApproved": false,
+      "aiProcessorApproved": false,
+      "crossCorpusDeduplication": "pending"
+    },
+    {
+      "id": "inep-2024-s2-06",
+      "sourceId": "inep-2024",
+      "section": "2",
+      "ordinal": 6,
+      "examYear": 2023,
+      "total": 1000,
+      "competencies": null,
+      "gradeType": "official-enem",
+      "status": "candidate-index-only",
+      "commercialApproved": false,
+      "aiProcessorApproved": false,
+      "crossCorpusDeduplication": "pending"
+    }
+  ],
+  "selected": 12,
+  "officialImported": 0,
+  "notes": [
+    "Section explicitly identifies all included essays as 1000. No individual competency score fields transcribed; retain null until verified.",
+    "Public availability does not establish commercial or AI processing permission. Confirm rights before importing.",
+    "No essay texts or author names stored. Do not add these 12 to the Essay-BR quota or claim cross-corpus uniqueness until reviewed.",
+    "2025 and 2026 guides describe high-scoring essays, not uniformly confirmed 1000; do not assign a maximum score by inference."
+  ],
+  "remaining": {
+    "externalHuman1000": 12,
+    "externalHuman100to199": 9,
+    "officialCandidates1000": 12
+  },
+  "lowScoreResearch": {
+    "status": "unresolved",
+    "source": "https://huggingface.co/datasets/kamel-usp/aes_enem_dataset",
+    "note": "Source A original grades, grader reviews and source B need separate provenance and deduplication. No verified nine additional low-score distinct candidates yet."
+  }
+}
