@@ -24,7 +24,7 @@ function Diagram({kind}:{kind:string}){
  case "chain":art=<>{[["Planta",45],["Herbívoro",140],["Carnívoro",235]].map(([t,x],i)=><g key={i}><rect x={Number(x)-41} y="56" width="82" height="48" rx="8"/><text x={x} y="84" textAnchor="middle" fontSize="11">{t}</text></g>)}<path d="M86 80 H98 M94 76 L98 80 L94 84 M181 80 H193 M189 76 L193 80 L189 84"/></>;break;
  }
  if(!art)return null;
- return <svg role="img" aria-label="Esquema didático do conceito apresentado" viewBox="0 0 280 160" style={{display:"block",width:"100%",maxHeight:150,margin:"6px auto",color:"#c4b5fd"}} fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinejoin="round"><style>{"svg text{fill:currentColor;stroke:none;font-size:13px;font-family:inherit}"}</style>{art}</svg>
+ return <svg className="enem-recall-diagram" role="img" aria-label="Esquema didático do conceito apresentado" viewBox="0 0 280 160" style={{display:"block",width:"100%",maxHeight:150,margin:"6px auto",color:"#c4b5fd"}} fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinejoin="round"><style>{" .enem-recall-diagram text{fill:currentColor;stroke:none;font-size:13px;font-family:inherit}"}</style>{art}</svg>
 }
 
 export default function EnemFlashcards({accountId}:{accountId:string|null}){
