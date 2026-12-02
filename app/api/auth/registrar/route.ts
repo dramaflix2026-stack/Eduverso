@@ -12,6 +12,9 @@ export async function POST(request:NextRequest){
   const confirm=typeof input.confirm==="string"?input.confirm:"";
   if(name.length<2||name.length>120||email.length>254||!/^\S+@\S+\.\S+$/.test(email)||password.length<8||password.length>128||password!==confirm)
    return NextResponse.json({error:"Confira nome, e-mail e senhas (mínimo de 8 caracteres, duas senhas iguais)."},{status:400});
+  const source=input.source==="enem_gratuito"?"enem_gratuito":input.source==="atlas_gratuito"?"atlas_gratuito":null;
+  if(source==="enem_gratuito"&&process.env.EDUVERSO_REDACAO_FREE_ENABLED!=="true")return NextResponse.json({error:"O ENEM gratuito ainda não está disponível."},{status:503});
+  if(source==="enem_gratuito"&&name.split(" ").length<2)return NextResponse.json({error:"Informe seu nome completo."},{status:400});
   const canonical=new URL("/entrar?confirmado=1",publicOrigin(request)).toString();
   // Railway URL is already allowed by the shared Supabase Auth allowlist.
   // It immediately redirects to the canonical custom domain, preserving the query.
@@ -25,7 +28,7 @@ export async function POST(request:NextRequest){
    redirect=url.toString();
   }
   const result=await supabaseRequest<Signup&{error_code?:string}>("/auth/v1/signup?redirect_to="+encodeURIComponent(redirect),{
-   method:"POST",body:{email,password,data:{full_name:name,app:"eduverso",...(input.source==="atlas_gratuito"?{signup_source:"atlas_gratuito"}:{})}}
+   method:"POST",body:{email,password,data:{full_name:name,app:"eduverso",...(source?{signup_source:source}:{})}}
   });
   if(!result.ok)return NextResponse.json({error:safeError(result.data,"Não foi possível concluir o cadastro. Tente novamente.")},{status:result.status===429?429:400});
   const authenticated=!!(result.data.access_token&&result.data.refresh_token);
