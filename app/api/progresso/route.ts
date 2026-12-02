@@ -1,11 +1,12 @@
 import {NextRequest} from "next/server";
-import {authenticate,authResponse,sameOrigin,supabaseRequest} from "../../lib/eduverso-auth";
+import {authenticate,authResponse,sameOrigin,supabaseRequest,hasPaidAccess} from "../../lib/eduverso-auth";
 export const dynamic="force-dynamic";
 type Progress={area:string;subject:string;topic:string;last_visited_at:string;correct_answers:number;answered_questions:number};
 export async function GET(request:NextRequest){
  try{
   const session=await authenticate(request);
   if(!session)return authResponse(request,{error:"Entre para sincronizar seu progresso."},401);
+  if(!(await hasPaidAccess(session)))return authResponse(request,{error:"Plano ativo necessário."},403,session);
   // Keep the original cross-subject dashboard unchanged; optionally filter
   // professional learning to avoid truncation when a user has many subjects.
   const area=request.nextUrl.searchParams.get("area");
@@ -26,6 +27,7 @@ export async function POST(request:NextRequest){
  try{
   const session=await authenticate(request);
   if(!session)return authResponse(request,{error:"Entre para salvar seu progresso."},401);
+  if(!(await hasPaidAccess(session)))return authResponse(request,{error:"Plano ativo necessário."},403,session);
   const input=await request.json();
   const area=typeof input.area==="string"?input.area.trim():"geral";
   const subject=typeof input.subject==="string"?input.subject.trim():"";
