@@ -33,6 +33,9 @@ export default function EnemPastPapers(){
  const [pending,setPending]=useState(false);
  const [failure,setFailure]=useState("");
  const [attempt,setAttempt]=useState(0);
+ const [yearFilter,setYearFilter]=useState("all");
+ const [applicationFilter,setApplicationFilter]=useState("");
+ const [dayFilter,setDayFilter]=useState("all");
  useEffect(()=>{
   const restore=()=>{setNav(readLocation());setReady(true);};
   restore();window.addEventListener("popstate",restore);
@@ -52,6 +55,7 @@ export default function EnemPastPapers(){
   return()=>ctrl.abort();
  },[nav.year,attempt]);
  function navigate(next:Navigation){
+  if(next.year!==nav.year){setApplicationFilter("");setDayFilter("all");}
   setNav(next);
   const url=new URL(window.location.href);
   if(next.year===null){for(const key of ["enemAno","enemLivro","enemDocumento","enemDia","enemCaderno","enemTipo"])url.searchParams.delete(key);}
@@ -78,9 +82,9 @@ export default function EnemPastPapers(){
    <h2>ENEM · Provas passadas</h2>
    {!ready?<p role="status">Carregando sua seleção...</p>:nav.year===null?<>
     <p>Explore as edições de 1998 a 2026. Abra um ano para escolher o dia, a cor do caderno e ler a prova ou seu gabarito diretamente no Eduverso, quando publicados pelo Inep.</p>
-    <div className="enem-years">
-     {years.map(year=><button key={year} type="button" className="enem-year" onClick={()=>navigate({year,bookId:"",fileId:""})}>
-      <span>ENEM · ARQUIVO OFICIAL</span><strong>{year}</strong><small>Explorar cadernos e gabaritos →</small>
+    <label style={{display:"grid",gap:8,margin:"20px 0"}}>Período do acervo<select value={yearFilter} onChange={e=>setYearFilter(e.target.value)} style={{padding:12,borderRadius:12,background:"#211b35",color:"white",border:"1px solid #8b5cf655"}}><option value="all">Todas as edições</option><option value="recent">2020–2026</option><option value="2010">2010–2019</option><option value="historic">1998–2009</option></select></label><div className="enem-years" style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(min(100%,140px),1fr))",gap:12}}>
+     {years.filter(y=>yearFilter==="all"||(yearFilter==="recent"?y>=2020:yearFilter==="2010"?y>=2010&&y<2020:y<2010)).map(year=><button key={year} type="button" className="enem-year" onClick={()=>navigate({year,bookId:"",fileId:""})}>
+      <span>EDIÇÃO</span><strong>{year}</strong><small>Ver provas →</small>
      </button>)}
     </div>
    </>:<>
@@ -96,10 +100,10 @@ export default function EnemPastPapers(){
      <p>{catalog.warning||"Nenhum arquivo PDF foi localizado para este ano no índice do Inep."}</p>
      <a href={source} target="_blank" rel="noopener noreferrer">Consultar página oficial de {nav.year}</a>
     </div>}
-    {applications.map(application=><div className={styles.application} key={application}>
+    {books.length>0&&<div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(min(100%,180px),1fr))",gap:12,margin:"20px 0"}}><label>Aplicação<select value={applicationFilter} onChange={e=>setApplicationFilter(e.target.value)} style={{display:"block",width:"100%",padding:12,marginTop:8,borderRadius:10,background:"#211b35",color:"white"}}><option value="">Todas</option>{applications.map(a=><option key={a}>{a}</option>)}</select></label><label>Dia de prova<select value={dayFilter} onChange={e=>setDayFilter(e.target.value)} style={{display:"block",width:"100%",padding:12,marginTop:8,borderRadius:10,background:"#211b35",color:"white"}}><option value="all">Todos</option>{[null,1,2].filter(d=>books.some(b=>b.day===d)).map(d=><option key={String(d)} value={String(d)}>{d===null?"Edição histórica":d+"º dia"}</option>)}</select></label></div>}{applications.filter(a=>!applicationFilter||a===applicationFilter).map(application=><div className={styles.application} key={application}>
      <h4>{application}</h4>
      {[null,1,2].map(day=>{
-      const collection=books.filter(book=>book.application===application&&book.day===day);
+      const collection=books.filter(book=>book.application===application&&book.day===day&&(dayFilter==="all"||dayFilter===String(day)));
       if(!collection.length)return null;
       return <div key={day===null?"unico":day}>
        <div className={styles.dayTitle}>{day===null?"Edição histórica · prova de um dia":day+"º dia · "+(day===1?"Linguagens e Ciências Humanas":"Matemática e Ciências da Natureza")}</div>
