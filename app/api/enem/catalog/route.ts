@@ -8,7 +8,7 @@ export async function GET(request:NextRequest){
   return NextResponse.json({error:"Ano fora do acervo do ENEM."},{status:400});
  try{
   const data=await getEnemCatalog(year);
-  return NextResponse.json(data,{headers:{"Cache-Control":"public, max-age=300, s-maxage=1800"}});
+  return NextResponse.json(data,{headers:{"Cache-Control":"private, no-store"}});
  }catch{
   return NextResponse.json({error:"Não foi possível consultar o acervo do Inep."},{status:502});
  }
