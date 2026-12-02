@@ -6,7 +6,9 @@ export async function proxy(request:NextRequest){
   const session=await authenticate(request);
   if(!session)return api?NextResponse.json({error:"Autenticação necessária."},{status:401}):NextResponse.redirect(new URL("/entrar",request.url));
   const atlas=request.nextUrl.pathname==="/atlas-premium"||request.nextUrl.pathname.startsWith("/atlas-premium/");
-  const authorized=atlas||await hasPaidAccess(session);
+  const writing=request.nextUrl.pathname==="/redacao-premium"||request.nextUrl.pathname.startsWith("/redacao-premium/");
+  const freeWriting=writing&&process.env.EDUVERSO_REDACAO_FREE_ENABLED==="true"&&!!session.user.email_confirmed_at;
+  const authorized=atlas||freeWriting||await hasPaidAccess(session);
   const response=authorized?NextResponse.next():api?NextResponse.json({error:"Conteúdo exclusivo dos planos pagos."},{status:403}):NextResponse.redirect(new URL("/atlas-premium",request.url));
   if(session.renewed)writeTokens(response,session.renewed);
   return response;
