@@ -37,6 +37,22 @@
       "status": "pass",
       "draft": "O desperdício de alimentos revela uma contradição social: produtos próprios para consumo deixam de cumprir sua função enquanto parte da população enfrenta dificuldades para obter refeições adequadas. No Brasil, esse problema não decorre apenas de escolhas individuais, mas também de falhas na distribuição e de uma cultura de consumo pouco planejado.\n\nEm primeiro lugar, a ausência de condições adequadas de armazenamento e transporte favorece a perda de alimentos antes mesmo de sua chegada ao consumidor. Pequenos produtores e comerciantes nem sempre dispõem de estruturas que permitam conservar produtos perecíveis. Essas condições comprometem a segurança alimentar e provocam impactos ambientais.\n\nAlém disso, hábitos domésticos contribuem para o problema. A compra acima das necessidades familiares e a rejeição de alimentos por sua aparência podem gerar descartes evitáveis. Esse comportamento evidencia uma relação pouco responsável com os recursos disponíveis.\n\nEm síntese, o desperdício de alimentos expressa problemas de distribuição e de consumo. A situação demonstra que as perdas não são apenas uma questão doméstica, mas também um desafio econômico e social.",
       "notes": "Chat variant differs from the previously frozen no-intervention fixture. C3 explanation says examples are absent despite concrete domestic examples; flag for later rubric review, do not infer a verified alternate grade."
+    },
+    {
+      "caseId": "tangent",
+      "theme": "Desafios para reduzir o desperdício de alimentos no Brasil",
+      "observedAt": "2026-12-02T19:04:16-03:00",
+      "competencies": [
+        200,
+        40,
+        40,
+        160,
+        40
+      ],
+      "total": 480,
+      "criterion": "C2, C3 and C5 no greater than 40; C1 and C4 assessed separately; no global zero",
+      "status": "pass",
+      "notes": "All five scores and explanations visible in user screenshots. The model identified a nutrition-focused essay with food waste mentioned only at the end; excerpts match the supplied synthetic essay."
     }
   ],
   "limitations": [
