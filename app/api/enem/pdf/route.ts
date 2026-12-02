@@ -47,7 +47,7 @@ export async function GET(request:NextRequest){
   const filename="enem-"+year+"-"+(document.kind==="prova"?"prova":"gabarito")+"-"+(bookId||"caderno")+".pdf";
   return new Response(remote.body,{status:200,headers:{
    "Content-Type":"application/pdf","Content-Disposition":'inline; filename="'+filename+'"',
-   "Cache-Control":"public, max-age=3600, s-maxage=21600","X-Content-Type-Options":"nosniff"
+   "Cache-Control":"private, no-store","X-Content-Type-Options":"nosniff"
   }});
  }catch{
   return jsonError("Não foi possível carregar o documento do Inep. Tente novamente ou consulte a fonte oficial.",502);
