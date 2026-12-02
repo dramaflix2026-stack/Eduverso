@@ -103,9 +103,9 @@ function EnemPractice({mode}:{mode:string}){
  const [flipped,setFlipped]=useState(false);
  const [ratings,setRatings]=useState<Record<string,"again"|"hard"|"good">>({});
  const [reviewOnly,setReviewOnly]=useState(false);
- const [ratingsReady,setRatingsReady]=useState(false);
- useEffect(()=>{setRatingsReady(false);setRatings({});if(!ratingKey)return;try{const raw=localStorage.getItem(ratingKey);if(raw){const parsed=JSON.parse(raw);if(parsed&&typeof parsed==="object"&&!Array.isArray(parsed))setRatings(Object.fromEntries(Object.entries(parsed).filter(([,v])=>v==="again"||v==="hard"||v==="good")) as Record<string,"again"|"hard"|"good">)}}catch{}finally{setRatingsReady(true)}},[ratingKey]);
- useEffect(()=>{if(ratingsReady&&ratingKey)try{localStorage.setItem(ratingKey,JSON.stringify(ratings))}catch{}},[ratings,ratingsReady,ratingKey]);
+ const [loadedRatingKey,setLoadedRatingKey]=useState<string|null>(null);
+ useEffect(()=>{setLoadedRatingKey(null);setRatings({});if(!ratingKey)return;try{const raw=localStorage.getItem(ratingKey);if(raw){const parsed=JSON.parse(raw);if(parsed&&typeof parsed==="object"&&!Array.isArray(parsed))setRatings(Object.fromEntries(Object.entries(parsed).filter(([,v])=>v==="again"||v==="hard"||v==="good")) as Record<string,"again"|"hard"|"good">)}}catch{}finally{setLoadedRatingKey(ratingKey)}},[ratingKey]);
+ useEffect(()=>{if(ratingKey&&loadedRatingKey===ratingKey)try{localStorage.setItem(ratingKey,JSON.stringify(ratings))}catch{}},[ratings,loadedRatingKey,ratingKey]);
 
 
  const all=areaNames.flatMap(a=>sources[a].flatMap(([subject,trail])=>getLessons(subject,trail).map(l=>({...l,area:a,subject,trail}))));
