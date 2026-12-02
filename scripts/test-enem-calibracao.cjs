@@ -3,7 +3,7 @@ const {validate,bands}=require('./enem-calibracao-import.cjs');
 const {run}=require('./enem-calibracao-experimental.cjs');
 const {assess,discrepancy}=require('./enem-calibracao-consenso.cjs');
 async function main(){
- const rows=bands.map((_,i)=>({id:'fixture-'+i,text:'Synthetic fixture '+i,theme:'Fixture',total:i*100,gradeType:'synthetic',source:'https://example.invalid',evidence:'fixture',rights:{commercialApproved:true,evidence:'fixture'},reviewed:true,partition:'holdout',group:'fixture-'+i}));
+ const rows=bands.map((_,i)=>({id:'fixture-'+i,text:'Synthetic fixture '+i,theme:'Fixture',total:i*100,gradeType:'synthetic',source:'https://example.invalid',evidence:'fixture',rights:{commercialApproved:true,evidence:'fixture'},reviewed:true,partition:'development',group:'fixture-'+i}));
  assert.equal(validate(rows).accepted.length,11);
  assert.equal(validate([...rows,{...rows[0],id:'duplicate'}]).rejected.length,1);
  assert.equal(validate([{...rows[0],rights:{}}]).rejected.length,1);
