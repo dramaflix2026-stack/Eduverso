@@ -1,6 +1,6 @@
 # Contatos e pedidos de autorização — 02/12/2026
 
-Status: contatos verificados, pedidos preparados, nenhum enviado, nenhuma autorização recebida.
+Status: os dois pedidos foram confirmados na pasta Enviados do Gmail em 02/12/2026, pelos respectivos assuntos e destinatários. Nenhuma resposta de autorização localizada na consulta. Não reenviar automaticamente. Aprovações continuam nulas; envio de pedido não é autorização de uso.
 
 ## USP
 Destinatário: ddm@ime.usp.br
