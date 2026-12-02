@@ -15,7 +15,7 @@ export async function POST(request:NextRequest){
  if(raw.length>18000)return authResponse(request,{error:"Texto excede o limite."},413,session);
  let body;try{body=JSON.parse(raw)}catch{return authResponse(request,{error:"Dados inválidos."},400,session)}
  const theme=body?.theme,draft=body?.draft;
- if(typeof theme!=="string"||theme.length>250||typeof draft!=="string"||draft.trim().length<200||draft.length>6000)return authResponse(request,{error:"Envie um tema e uma redação entre 200 e 6000 caracteres."},400,session);
+ if(typeof theme!=="string"||!theme.trim()||theme.length>250||typeof draft!=="string"||draft.trim().length<200||draft.length>6000)return authResponse(request,{error:"Envie um tema e uma redação entre 200 e 6000 caracteres."},400,session);
  const day=new Date().toISOString().slice(0,10);
  for(const [id,v] of limits)if(v.day!==day)limits.delete(id);
  const id=session.user.id,used=limits.get(id)?.count||0;
@@ -25,8 +25,8 @@ export async function POST(request:NextRequest){
  if(!response.ok)return authResponse(request,{error:"Serviço de correção indisponível."},502,session);
  const data=await response.json();const result=JSON.parse(data.choices?.[0]?.message?.content||"{}");
  const items=result.competencias;
- if(!Array.isArray(items)||items.length!==5||!["C1","C2","C3","C4","C5"].every(id=>items.filter((x: {id?:string})=>x?.id===id).length===1)||items.some((x: {nota:number;justificativa:string;melhoria:string;trecho:string})=>!scores.includes(x.nota)||typeof x.justificativa!=="string"||typeof x.melhoria!=="string"||typeof x.trecho!=="string"))return authResponse(request,{error:"Avaliação inválida. Tente novamente mais tarde."},502,session);
- const competencias=items.map((x: {id:string;nota:number;justificativa:string;melhoria:string;trecho:string})=>({id:x.id,nota:x.nota,justificativa:x.justificativa.slice(0,2000),melhoria:x.melhoria.slice(0,2000),trecho:draft.includes(x.trecho)?x.trecho.slice(0,500):""}));
+ if(!Array.isArray(items)||items.length!==5||!["C1","C2","C3","C4","C5"].every(id=>items.filter((x: {id?:string})=>x?.id===id).length===1)||items.some((x: {nota:number;justificativa:string;melhoria:string;trecho:string})=>!x||!scores.includes(x.nota)||typeof x.justificativa!=="string"||typeof x.melhoria!=="string"||typeof x.trecho!=="string"))return authResponse(request,{error:"Avaliação inválida. Tente novamente mais tarde."},502,session);
+ const competencias=items.map((x: {id:string;nota:number;justificativa:string;melhoria:string;trecho:string})=>({id:x.id,nota:x.nota,justificativa:x.justificativa.slice(0,2000),melhoria:x.melhoria.slice(0,2000),trecho:x.trecho.trim()&&draft.includes(x.trecho)?x.trecho.slice(0,500):""})).sort((a:{id:string},b:{id:string})=>a.id.localeCompare(b.id));
  return authResponse(request,{competencias,total:competencias.reduce((s:number,x:{nota:number})=>s+x.nota,0),estimativa:true},200,session);
  }catch{return authResponse(request,{error:"Não foi possível concluir a correção."},503)}
 }
