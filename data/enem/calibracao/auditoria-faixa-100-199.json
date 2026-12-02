@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "checkedOn": "2026-12-02",
   "purpose": "Locate complementary external-human candidates in score band 100–199; no commercial ingestion",
   "source": {
@@ -13,8 +13,84 @@
     "licenseFileFound": false
   },
   "scope": {
-    "months": 41,
+    "months": 89,
     "years": [
+      {
+        "year": "2017",
+        "monthlyCounts": [
+          54,
+          50,
+          110,
+          77,
+          125,
+          82,
+          109,
+          74,
+          114,
+          93,
+          30,
+          14
+        ],
+        "rows": 932,
+        "eligible": 0
+      },
+      {
+        "year": "2018",
+        "monthlyCounts": [
+          33,
+          82,
+          77,
+          77,
+          91,
+          70,
+          78,
+          90,
+          72,
+          56,
+          17,
+          22
+        ],
+        "rows": 765,
+        "eligible": 3
+      },
+      {
+        "year": "2019",
+        "monthlyCounts": [
+          41,
+          61,
+          95,
+          97,
+          109,
+          100,
+          83,
+          105,
+          112,
+          118,
+          63,
+          22
+        ],
+        "rows": 1006,
+        "eligible": 1
+      },
+      {
+        "year": "2020",
+        "monthlyCounts": [
+          17,
+          120,
+          121,
+          120,
+          118,
+          118,
+          119,
+          118,
+          117,
+          113,
+          118,
+          117
+        ],
+        "rows": 1316,
+        "eligible": 0
+      },
       {
         "year": "2021",
         "monthlyCounts": [
@@ -85,12 +161,13 @@
         "eligible": 0
       }
     ],
-    "rows": 4261,
-    "eligible": 0,
+    "rows": 8280,
+    "eligible": 4,
     "criterion": "integer final grade 100–199; five integer competence grades in 0,40,80,120,160,200; sum equals total",
     "rawBandCount2021and2022": 0,
     "rawBandCount2023and2024": null,
-    "remainingMonths": 48
+    "remainingMonths": 0,
+    "rawBandCount2017through2022": 4
   },
   "usp": {
     "url": "https://huggingface.co/datasets/kamel-usp/aes_enem_dataset",
@@ -100,17 +177,94 @@
   "additionalSource": {
     "url": "https://github.com/evelinamorim/aes-pt",
     "reportedCount": 1840,
-    "status": "candidate; UOL source, potential overlap, archived data not examined"
+    "status": "candidate; archive data.tar.gz (25,820,150 bytes), binary archive not accessible through current GitHub connector; underlying text license unverified"
   },
   "remaining": {
     "essayBrExternalHuman1000": 12,
     "essayBrExternalHuman100to199": 9,
     "official1000CandidateReferences": 12,
-    "approvedImported": 0
+    "approvedImported": 0,
+    "ifesLowScoreCandidates": 4,
+    "minimumAdditionalLowScoreCandidatesIfNoDuplicates": 5
   },
   "notes": [
     "541 references across separate source categories is not 541 unique or approved essays; no pooling of official and external grades for calibration.",
     "No essay texts, author identities, or feedback stored in this audit. No AI evaluation performed.",
-    "Do not manufacture low-score records, infer official scores, or relax thresholds to meet quotas. A smaller real, authorized pilot can precede full quota completion; full validation gates remain unchanged."
+    "Do not manufacture low-score records, infer official scores, or relax thresholds to meet quotas. A smaller real, authorized pilot can precede full quota completion; full validation gates remain unchanged.",
+    "Full monthly coverage is complete for IFES (2017-01 to 2024-05); four candidate rows are not yet additional distinct essays. Original grade conversion and licensing require review."
+  ],
+  "candidates": [
+    {
+      "path": "dataset/2018_1.json",
+      "row": 9,
+      "locator": "1-based position in lista_de_redacoes",
+      "blob": "79716a4dfecf83dc96e5d6f2ce9038d885d8087b",
+      "total": 120,
+      "competencies": [
+        80,
+        40,
+        0,
+        0,
+        0
+      ],
+      "gradeType": "external-human-pending-provenance-review",
+      "crossCorpusDeduplication": "pending",
+      "commercialApproved": false,
+      "aiProcessorApproved": false
+    },
+    {
+      "path": "dataset/2018_4.json",
+      "row": 33,
+      "locator": "1-based position in lista_de_redacoes",
+      "blob": "019ce23edaae845957c810af60d8b17a57c4d4b9",
+      "total": 160,
+      "competencies": [
+        80,
+        0,
+        40,
+        40,
+        0
+      ],
+      "gradeType": "external-human-pending-provenance-review",
+      "crossCorpusDeduplication": "pending",
+      "commercialApproved": false,
+      "aiProcessorApproved": false
+    },
+    {
+      "path": "dataset/2018_8.json",
+      "row": 83,
+      "locator": "1-based position in lista_de_redacoes",
+      "blob": "5edeb949cc6c549791c2e69e9b0bb5db202e3417",
+      "total": 160,
+      "competencies": [
+        80,
+        80,
+        0,
+        0,
+        0
+      ],
+      "gradeType": "external-human-pending-provenance-review",
+      "crossCorpusDeduplication": "pending",
+      "commercialApproved": false,
+      "aiProcessorApproved": false
+    },
+    {
+      "path": "dataset/2019_7.json",
+      "row": 55,
+      "locator": "1-based position in lista_de_redacoes",
+      "blob": "96ad8159d6c0ec727dfc1fcd62c9a8c68ea0df0b",
+      "total": 160,
+      "competencies": [
+        120,
+        40,
+        0,
+        0,
+        0
+      ],
+      "gradeType": "external-human-pending-provenance-review",
+      "crossCorpusDeduplication": "pending",
+      "commercialApproved": false,
+      "aiProcessorApproved": false
+    }
   ]
 }
