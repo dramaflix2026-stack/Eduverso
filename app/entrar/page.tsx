@@ -9,11 +9,12 @@ export default function Entrar(){
  const [password,setPassword]=useState("");
  const [busy,setBusy]=useState(false);
  const [notice,setNotice]=useState("");
+ const origin=new URLSearchParams(typeof window!=="undefined"?window.location.search:"").get("origem");
  const [error,setError]=useState("");
  async function submit(event:FormEvent<HTMLFormElement>){
   event.preventDefault();setBusy(true);setError("");setNotice("");
   try{
-   const response=await fetch("/api/auth/entrar",{method:"POST",headers:{"Content-Type":"application/json"},credentials:"same-origin",body:JSON.stringify({email,password})});
+   const response=await fetch("/api/auth/entrar",{method:"POST",headers:{"Content-Type":"application/json"},credentials:"same-origin",body:JSON.stringify({email,password,origin:origin==="atlas_gratuito"||origin==="enem_gratuito"?origin:undefined})});
    const data=await response.json();
    if(!response.ok){setError(typeof data.error==="string"?data.error:"Não foi possível entrar.");return;}
    router.push(typeof data.destination==="string"?data.destination:"/plataforma");
