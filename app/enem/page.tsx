@@ -1,4 +1,5 @@
 import type {Metadata} from "next";
+import type {ReactNode} from "react";
 import Link from "next/link";
 import "./enem.css";
 export const metadata:Metadata={title:"ENEM gratuito | Eduverso",description:"Estude para o ENEM com questões, simulados, flashcards, provas anteriores e até dez correções de redação por semana.",alternates:{canonical:"https://eduversoai.com.br/enem"}};
@@ -6,7 +7,7 @@ const signup="/cadastro?origem=enem_gratuito",login="/entrar?origem=enem_gratuit
 const areas=["Linguagens","Ciências Humanas","Ciências da Natureza","Matemática"];
 const features=[["✎","Redação com IA","Pratique, revise e receba orientações."],["◎","Simulados","Treine para o dia da prova."],["▤","Provas anteriores","Estude com cadernos e gabaritos."],["◫","Banco de questões","Resolva exercícios por área."],["◇","Flashcards","Revise os conceitos essenciais."]];
 function Icon({kind}:{kind:string}){
- const paths:Record<string,React.ReactNode>={
+ const paths:Record<string,ReactNode>={
  "✎":<><path d="m15 5 4 4M4 20l4-.9L20 7l-4-4L4 15.1 4 20Z"/><path d="M12 20h8"/></>,
  "◎":<><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></>,
  "▤":<><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h4"/></>,
