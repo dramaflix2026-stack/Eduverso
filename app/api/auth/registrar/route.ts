@@ -25,7 +25,7 @@ export async function POST(request:NextRequest){
    redirect=url.toString();
   }
   const result=await supabaseRequest<Signup&{error_code?:string}>("/auth/v1/signup?redirect_to="+encodeURIComponent(redirect),{
-   method:"POST",body:{email,password,data:{full_name:name,app:"eduverso",...(input.source==="atlas_gratuito"?{signup_source:"atlas_gratuito"}:{})}}
+   method:"POST",body:{email,password,data:{full_name:name,app:"eduverso",...(["atlas_gratuito","enem_gratuito"].includes(input.source)?{signup_source:input.source}:{})}}
   });
   if(!result.ok)return NextResponse.json({error:safeError(result.data,"Não foi possível concluir o cadastro. Tente novamente.")},{status:result.status===429?429:400});
   const authenticated=!!(result.data.access_token&&result.data.refresh_token);

@@ -8,7 +8,7 @@ export async function GET(request:NextRequest){
   const name=await ensureProfile(session);
   const plan=await getPaidPlan(session);
   return authResponse(request,{
-   user:{id:session.user.id,name,email:session.user.email||""},
+   user:{id:session.user.id,name,email:session.user.email||"",signupSource:session.user.user_metadata?.signup_source==="atlas_gratuito"||session.user.user_metadata?.signup_source==="enem_gratuito"?session.user.user_metadata.signup_source:null},
    authenticated:true,access:plan?"active":"pending",plan,
   },200,session);
  }catch{
