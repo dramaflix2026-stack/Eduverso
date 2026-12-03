@@ -39,7 +39,7 @@ export default function Cadastro(){
    {error&&<div role="alert" className="auth-notice auth-error">{error}</div>}
    {notice&&<div role="status" className="auth-notice auth-info">{notice} <Link href={source?"/entrar?origem="+source:"/entrar"}>Ir para o login</Link></div>}
   </form>
-  <div className="auth-footer">Já tem uma conta? <Link href={atlas?"/entrar?origem=atlas_gratuito":"/entrar"}>Entrar</Link></div>
+  <div className="auth-footer">Já tem uma conta? <Link href={source?"/entrar?origem="+source:"/entrar"}>Entrar</Link></div>
   <Link className="auth-explore" href="/plataforma">Conhecer a demonstração ↗</Link>
  </section></main>
 }
