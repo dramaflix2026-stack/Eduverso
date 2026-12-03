@@ -92,7 +92,6 @@ function EnemPractice({mode}:{mode:string}){
  const account=useAuthenticatedAccount();
  return mode==="Flashcards"?<EnemConceptFlashcards userId={account?.id??null}/>:<EnemQuestionPractice mode={mode}/>;
 }
-function EnemQuestionPractice({mode}:{mode:string}){return mode==="Flashcards"?<EnemFlashcardsAccount/>:<EnemQuestionPractice mode={mode}/>}
 function EnemQuestionPractice({mode}:{mode:string}){
  const flashAccount=useAuthenticatedAccount();
  const ratingKey=flashAccount?.id?"eduverso-enem-flash-ratings-v1:"+flashAccount.id:null;
