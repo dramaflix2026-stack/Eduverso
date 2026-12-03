@@ -20,7 +20,7 @@ export default function Cadastro(){
    const response=await fetch("/api/auth/registrar",{method:"POST",headers:{"Content-Type":"application/json"},credentials:"same-origin",body:JSON.stringify({name,email,password,confirm,source:source||undefined})});
    const data=await response.json();
    if(!response.ok){setError(typeof data.error==="string"?data.error:"Não foi possível concluir o cadastro.");return;}
-   if(data.authenticated){router.push(source==="atlas_gratuito"?"/atlas-premium":source==="enem_gratuito"?"/plataforma?disciplina=ENEM%20e%20Vestibulares":"/plataforma");router.refresh();return;}
+   if(data.authenticated){router.push(source==="atlas_gratuito"?"/atlas-premium":source==="enem_gratuito"?"/plataforma?disciplina=ENEM%20e%20Vestibulares&origem=enem_gratuito":"/plataforma");router.refresh();return;}
    setNotice(data.message||"Solicitação recebida. Se você já possui uma conta, utilize o login; caso contrário, confira seu e-mail.");
    setPassword("");setConfirm("");
   }catch{setError("Não foi possível conectar ao servidor. Tente novamente.");}
