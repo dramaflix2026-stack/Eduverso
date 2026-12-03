@@ -16,7 +16,7 @@ export async function POST(request:NextRequest){
   const checked=await supabaseRequest<AuthUser>("/auth/v1/user",{accessToken:result.data.access_token});
   if(!checked.ok||!checked.data.id)return NextResponse.json({error:"Não foi possível validar a conta."},{status:503});
   
-  const paidPlan=await getPaidPlan({user:checked.data,accessToken:result.data.access_token});const source=checked.data.user_metadata?.signup_source;const effectiveSource=origin||source;const destination=paidPlan?"/plataforma":effectiveSource==="atlas_gratuito"?"/atlas-premium":effectiveSource==="enem_gratuito"?"/plataforma?disciplina=ENEM%20e%20Vestibulares":"/plataforma";
+  const paidPlan=await getPaidPlan({user:checked.data,accessToken:result.data.access_token});const source=checked.data.user_metadata?.signup_source;const effectiveSource=origin||source;const destination=effectiveSource==="enem_gratuito"?"/plataforma?disciplina=ENEM%20e%20Vestibulares&origem=enem_gratuito":paidPlan?"/plataforma":effectiveSource==="atlas_gratuito"?"/atlas-premium":"/plataforma";
   const response=NextResponse.json({ok:true,destination},{headers:{"Cache-Control":"no-store"}});
   writeTokens(response,{access_token:result.data.access_token,refresh_token:result.data.refresh_token,expires_in:result.data.expires_in||3600});
   return response;
