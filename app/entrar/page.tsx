@@ -16,7 +16,7 @@ export default function Entrar(){
    const response=await fetch("/api/auth/entrar",{method:"POST",headers:{"Content-Type":"application/json"},credentials:"same-origin",body:JSON.stringify({email,password})});
    const data=await response.json();
    if(!response.ok){setError(typeof data.error==="string"?data.error:"Não foi possível entrar.");return;}
-   router.push(data.destination==="/atlas-premium"||new URLSearchParams(window.location.search).get("origem")==="atlas_gratuito"?"/atlas-premium":"/plataforma");
+   router.push(typeof data.destination==="string"?data.destination:"/plataforma");
    router.refresh();
   }catch{setError("Não foi possível conectar ao servidor. Tente novamente.");}
   finally{setBusy(false);}
