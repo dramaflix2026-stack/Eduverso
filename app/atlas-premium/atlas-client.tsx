@@ -9,6 +9,7 @@ import {cardiovascularLabs} from "./cardiovascular-data";
 import {expandedLabs} from "./expanded-data";
 import {sceneOverrides} from "./expanded-landmarks";
 import AtlasIcon from "./atlas-icon";
+import {observeAtlasAcquisition} from "../lib/atlas-acquisition-client";
 
 
 const systemIllustrations:Record<string,string>={
@@ -58,6 +59,7 @@ function lessonDescription(point:Landmark|null,unlocked:boolean){
 }
 type AtlasMode="home"|"system"|"lab";
 export default function PremiumAtlasClient({mode="home",systemId="esqueletico"}:{mode?:AtlasMode;systemId?:string}){
+ useEffect(()=>{if(mode==="home")void observeAtlasAcquisition("first_access");},[mode]);
  const [gateReady,setGateReady]=useState(false);
  const [gate,setGate]=useState<Gate>({authenticated:false,hasAccess:false,status:"unavailable"});
  const [view,setView]=useState<View>("frontal");
