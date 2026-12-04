@@ -8,7 +8,8 @@ export async function serveLanding(request:NextRequest,kind:keyof typeof origins
  if(asset)return new Response(upstream.body,{headers});
  const canonical="https://eduversoai.com.br/"+kind;
  const title=kind==="medicina"?"Medicina | Eduverso":"Atlas Anatômico Gratuito | Eduverso";
- const html=(await upstream.text()).replaceAll("/assets/","/"+kind+"/assets/").replace(/<meta name="robots" content="noindex,nofollow">/i,'<link rel="canonical" href="'+canonical+'">').replace(/<title>[^<]*<\/title>/,"<title>"+title+"</title>");
+ let html=(await upstream.text()).replaceAll("/assets/","/"+kind+"/assets/").replace(/<meta name="robots" content="noindex,nofollow">/i,'<link rel="canonical" href="'+canonical+'">').replace(/<title>[^<]*<\/title>/,"<title>"+title+"</title>");
+ if(kind==="atlas-gratuito"&&!html.includes("/atlas-measurement.js"))html=html.replace(/<\/head>/i,'<script defer src="/atlas-measurement.js"></script></head>');
  headers.set("Content-Security-Policy","frame-ancestors 'none'; base-uri 'none'; object-src 'none'; form-action 'none'");
  return new Response(html,{headers});
 }
