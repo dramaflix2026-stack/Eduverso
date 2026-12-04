@@ -26,10 +26,21 @@
   }return u.href;
  }
  function send(event,extra){if(a!=="accepted"||!loaded)return;window.gtag("event",event,{send_to:GA,page_location:pageLocation(),page_title:"Atlas Anatômico Gratuito | Eduverso",page_type:"atlas_gratuito",...extra});}
+ function rememberGaSession(){
+  if(a!=="accepted")return;
+  const key="eduverso-atlas-ga-session-v1";
+  window.gtag("get",GA,"client_id",function(clientId){
+   if(a!=="accepted"||typeof clientId!=="string"||!/^\d{1,20}\.\d{1,20}$/.test(clientId))return;
+   window.gtag("get",GA,"session_id",function(sessionId){
+    if(a!=="accepted")return;
+    try{localStorage.setItem(key,JSON.stringify({clientId,sessionId:String(sessionId||""),at:Date.now()}))}catch{}
+   });
+  });
+ }
  function activate(){
   capture();
   window["ga-disable-"+GA]=a!=="accepted";
-  if(a!=="accepted"){if(loaded)window.gtag("consent","update",{analytics_storage:"denied",ad_storage:"denied",ad_user_data:"denied",ad_personalization:"denied"});return}
+  if(a!=="accepted"){try{localStorage.removeItem("eduverso-atlas-ga-session-v1")}catch{}if(loaded)window.gtag("consent","update",{analytics_storage:"denied",ad_storage:"denied",ad_user_data:"denied",ad_personalization:"denied"});return}
   if(!loaded){
    window.dataLayer=window.dataLayer||[];
    window.gtag=window.gtag||function(){window.dataLayer.push(arguments)};
@@ -40,7 +51,7 @@
    window.gtag("config",GA,{send_page_view:false,allow_google_signals:false,allow_ad_personalization_signals:false,page_location:pageLocation(),page_referrer:ref});
    const script=document.createElement("script");script.async=true;script.src="https://www.googletagmanager.com/gtag/js?id="+GA;document.head.appendChild(script);loaded=true;
   }else window.gtag("consent","update",{analytics_storage:"granted",ad_storage:"denied",ad_user_data:"denied",ad_personalization:"denied"});
-  if(!viewed){viewed=true;send("page_view",{});send("atlas_landing_view",{});}
+  if(!viewed){viewed=true;send("page_view",{});send("atlas_landing_view",{});}rememberGaSession();
  }
  function mount(){
   a=read(AK);m=read(MK);activate();

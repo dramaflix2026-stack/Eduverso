@@ -4,7 +4,7 @@ import {NextResponse} from "next/server";
 
 const ACCESS_COOKIE="eduverso_access";
 const REFRESH_COOKIE="eduverso_refresh";
-export type AuthUser={id:string;email?:string;email_confirmed_at?:string|null;user_metadata?:Record<string,unknown>};
+export type AuthUser={id:string;email?:string;created_at?:string;email_confirmed_at?:string|null;user_metadata?:Record<string,unknown>};
 type Tokens={access_token:string;refresh_token:string;expires_in:number;user?:AuthUser};
 export type Session={user:AuthUser;accessToken:string;renewed?:Tokens};
 type HttpResult<T>={ok:boolean;status:number;data:T};
