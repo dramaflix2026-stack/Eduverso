@@ -1,10 +1,8 @@
 "use client";
 import Link from "next/link";
-import {useRouter} from "next/navigation";
 import {FormEvent,useEffect,useState} from "react";
 import "../auth.css";
 export default function Cadastro(){
- const router=useRouter();
  const [name,setName]=useState("");const [email,setEmail]=useState("");
  const [password,setPassword]=useState("");const [confirm,setConfirm]=useState("");
  const [busy,setBusy]=useState(false);
@@ -17,10 +15,12 @@ export default function Cadastro(){
   if(password!==confirm){setError("As senhas não conferem.");return;}
   setBusy(true);
   try{
-   const response=await fetch("/api/auth/registrar",{method:"POST",headers:{"Content-Type":"application/json"},credentials:"same-origin",body:JSON.stringify({name,email,password,confirm,source:source||undefined})});
+   const requestedOrigin=new URLSearchParams(window.location.search).get("origem");
+   const signupSource=requestedOrigin==="atlas_gratuito"||requestedOrigin==="enem_gratuito"?requestedOrigin:null;
+   const response=await fetch("/api/auth/registrar",{method:"POST",headers:{"Content-Type":"application/json"},credentials:"same-origin",body:JSON.stringify({name,email,password,confirm,source:signupSource||undefined})});
    const data=await response.json();
    if(!response.ok){setError(typeof data.error==="string"?data.error:"Não foi possível concluir o cadastro.");return;}
-   if(data.authenticated){router.push(source==="atlas_gratuito"?"/atlas-premium":"/plataforma");router.refresh();return;}
+   if(data.authenticated){window.location.assign(signupSource==="atlas_gratuito"?"/atlas-premium":signupSource==="enem_gratuito"?"/plataforma?disciplina=ENEM%20e%20Vestibulares":"/plataforma");return;}
    setNotice(data.message||"Solicitação recebida. Se você já possui uma conta, utilize o login; caso contrário, confira seu e-mail.");
    setPassword("");setConfirm("");
   }catch{setError("Não foi possível conectar ao servidor. Tente novamente.");}

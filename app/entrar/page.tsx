@@ -1,10 +1,10 @@
 "use client";
 import Link from "next/link";
-import {useRouter} from "next/navigation";
-import {FormEvent,useState} from "react";
+import {FormEvent,useEffect,useState} from "react";
 import "../auth.css";
 export default function Entrar(){
- const router=useRouter();
+ const [origin,setOrigin]=useState<"atlas_gratuito"|"enem_gratuito"|null>(null);
+ useEffect(()=>{const value=new URLSearchParams(window.location.search).get("origem");setOrigin(value==="atlas_gratuito"||value==="enem_gratuito"?value:null);},[]);
  const [email,setEmail]=useState("");
  const [password,setPassword]=useState("");
  const [busy,setBusy]=useState(false);
@@ -17,8 +17,7 @@ export default function Entrar(){
    const response=await fetch("/api/auth/entrar",{method:"POST",headers:{"Content-Type":"application/json"},credentials:"same-origin",body:JSON.stringify({email,password,origin:requestedOrigin==="atlas_gratuito"||requestedOrigin==="enem_gratuito"?requestedOrigin:undefined})});
    const data=await response.json();
    if(!response.ok){setError(typeof data.error==="string"?data.error:"Não foi possível entrar.");return;}
-   router.push(typeof data.destination==="string"?data.destination:"/plataforma");
-   router.refresh();
+   window.location.assign(typeof data.destination==="string"&&data.destination.startsWith("/")&&!data.destination.startsWith("//")?data.destination:"/plataforma");
   }catch{setError("Não foi possível conectar ao servidor. Tente novamente.");}
   finally{setBusy(false);}
  }
@@ -35,7 +34,7 @@ export default function Entrar(){
    {error&&<div className="auth-notice auth-error" role="alert">{error}</div>}
    {notice&&<div className="auth-notice" role="status">{notice}</div>}
   </form>
-  <div className="auth-footer">Ainda não tem conta? <Link href="/cadastro">Cadastre-se</Link></div>
+  <div className="auth-footer">Ainda não tem conta? <Link href={origin?"/cadastro?origem="+origin:"/cadastro"}>Cadastre-se</Link></div>
   <Link className="auth-explore" href="/plataforma">Explorar a versão de demonstração ↗</Link>
  </section></main>
 }
