@@ -2,6 +2,7 @@
 import Link from "next/link";
 import {FormEvent,useEffect,useState} from "react";
 import "../auth.css";
+import {observeAtlasAcquisition} from "../lib/atlas-acquisition-client";
 export default function Entrar(){
  const [origin,setOrigin]=useState<"atlas_gratuito"|"enem_gratuito"|null>(null);
  useEffect(()=>{const value=new URLSearchParams(window.location.search).get("origem");setOrigin(value==="atlas_gratuito"||value==="enem_gratuito"?value:null);},[]);
@@ -17,6 +18,7 @@ export default function Entrar(){
    const response=await fetch("/api/auth/entrar",{method:"POST",headers:{"Content-Type":"application/json"},credentials:"same-origin",body:JSON.stringify({email,password,origin:requestedOrigin==="atlas_gratuito"||requestedOrigin==="enem_gratuito"?requestedOrigin:undefined})});
    const data=await response.json();
    if(!response.ok){setError(typeof data.error==="string"?data.error:"Não foi possível entrar.");return;}
+   if(data.destination==="/atlas-premium")await observeAtlasAcquisition("confirmed");
    window.location.assign(typeof data.destination==="string"&&data.destination.startsWith("/")&&!data.destination.startsWith("//")?data.destination:"/plataforma");
   }catch{setError("Não foi possível conectar ao servidor. Tente novamente.");}
   finally{setBusy(false);}
