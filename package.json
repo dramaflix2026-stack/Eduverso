@@ -7,11 +7,12 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint .",
-    "prebuild": "node scripts/test-apostilas-offline.cjs && npm run test:seo && npm run test:exercises && npm run test:enem && npm run test:enem-access",
+    "prebuild": "node scripts/test-apostilas-offline.cjs && npm run test:seo && npm run test:exercises && npm run test:enem && npm run test:enem-access && npm run test:atlas-acquisition",
     "test:seo": "node scripts/test-seo-tools.cjs",
     "test:exercises": "node scripts/test-exercise-bank.cjs",
     "test:enem": "node scripts/test-enem-bank.cjs",
-    "test:enem-access": "node scripts/test-enem-access.cjs"
+    "test:enem-access": "node scripts/test-enem-access.cjs",
+    "test:atlas-acquisition": "node scripts/test-atlas-acquisition.cjs"
   },
   "dependencies": {
     "next": "^16.1.6",
