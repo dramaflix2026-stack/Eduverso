@@ -3,7 +3,7 @@ const fs=require("node:fs");
 const path=require("node:path");
 const vm=require("node:vm");
 const ts=require("typescript");
-let session=null,paid=false,renewed=false,loginSource=null;
+let session=null,paid=false,renewed=false,loginSource=null,loginApp="eduverso",confirmed=true,repairCount=0,repairFails=false;
 const NextResponse={
  next:({request})=>({kind:"next",mode:request.headers.get("x-eduverso-study-mode")}),
  redirect:url=>({kind:"redirect",destination:url.pathname+url.search}),
@@ -16,7 +16,11 @@ const auth={
  writeTokens:res=>{res.renewed=true;renewed=true},
  sameOrigin:()=>true,
  safeError:(_,msg)=>msg,
- supabaseRequest:async endpoint=>endpoint.includes("grant_type=password")?{ok:true,data:{access_token:"test",refresh_token:"test"}}:{ok:true,data:{id:"test",user_metadata:{signup_source:loginSource}}}
+ supabaseRequest:async(endpoint,options)=>{
+  if(endpoint.includes("grant_type=password"))return {ok:true,data:{access_token:"test",refresh_token:"test"}};
+  if(options?.method==="PUT"){repairCount++;assert.equal(options.body.data.signup_source,"enem_gratuito");if(repairFails)return {ok:false,data:{}};loginSource="enem_gratuito";}
+  return {ok:true,data:{id:"test",email_confirmed_at:confirmed?"2026-12-04":null,user_metadata:{signup_source:loginSource,app:loginApp}}};
+ }
 };
 function load(file){
  const source=fs.readFileSync(path.join(__dirname,"..",file),"utf8");
@@ -68,5 +72,15 @@ async function check(p,kind,expected){
  paid=false;
  assert.equal(await login("enem_gratuito","atlas_gratuito"),enem);
  assert.equal(await login("atlas_gratuito","enem_gratuito"),"/atlas-premium");
+ assert.equal(await login(null,"enem_gratuito"),enem);
+ assert.equal(repairCount,1);
+ assert.equal(await login("enem_gratuito",undefined),enem);
+ assert.equal(await login(null,undefined),"/plataforma");
+ loginApp="other";assert.equal(await login(null,"enem_gratuito"),"/plataforma");
+ loginApp="eduverso";confirmed=false;assert.equal(await login(null,"enem_gratuito"),"/plataforma");
+ confirmed=true;paid=true;assert.equal(await login(null,"enem_gratuito"),"/plataforma");
+ assert.equal(repairCount,1);
+ paid=false;repairFails=true;loginSource=null;
+ assert.equal((await POST({json:async()=>({email:"teste@example.com",password:"password",origin:"enem_gratuito"})})).status,503);
  console.log("ENEM access: route, login, API and regression matrix passed.");
 })().catch(e=>{console.error(e);process.exitCode=1});
