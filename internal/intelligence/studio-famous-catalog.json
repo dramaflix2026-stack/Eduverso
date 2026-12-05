@@ -1,0 +1,5008 @@
+{
+  "source": "Pantheon 1.0 — Yu, A. Z. et al. (2016), Scientific Data 3:150075, DOI 10.1038/sdata.2015.75",
+  "sourceUrl": "https://pantheon.world/data/datasets",
+  "license": "CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/",
+  "modifications": "Subset of 1000 biographies selected by occupation and historical popularity, deduplicated and reordered for educational editorial use. No quotation data is included.",
+  "people": [
+    {
+      "name": "Marie Curie",
+      "occupation": "CHEMIST",
+      "wikipediaId": "20408"
+    },
+    {
+      "name": "Albert Einstein",
+      "occupation": "PHYSICIST",
+      "wikipediaId": "736"
+    },
+    {
+      "name": "Paulo Freire",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "618870"
+    },
+    {
+      "name": "Nikola Tesla",
+      "occupation": "INVENTOR",
+      "wikipediaId": "21473"
+    },
+    {
+      "name": "Ada Lovelace",
+      "occupation": "MATHEMATICIAN",
+      "wikipediaId": "974"
+    },
+    {
+      "name": "Leonardo da Vinci",
+      "occupation": "INVENTOR",
+      "wikipediaId": "18079"
+    },
+    {
+      "name": "Jane Goodall",
+      "occupation": "ANTHROPOLOGIST",
+      "wikipediaId": "45397"
+    },
+    {
+      "name": "Carl Sagan",
+      "occupation": "ASTRONOMER",
+      "wikipediaId": "6824"
+    },
+    {
+      "name": "Charles Darwin",
+      "occupation": "BIOLOGIST",
+      "wikipediaId": "8145410"
+    },
+    {
+      "name": "Isaac Newton",
+      "occupation": "PHYSICIST",
+      "wikipediaId": "14627"
+    },
+    {
+      "name": "Alan Turing",
+      "occupation": "COMPUTER SCIENTIST",
+      "wikipediaId": "1208"
+    },
+    {
+      "name": "Galileo Galilei",
+      "occupation": "ASTRONOMER",
+      "wikipediaId": "29688374"
+    },
+    {
+      "name": "Rachel Carson",
+      "occupation": "BIOLOGIST",
+      "wikipediaId": "81274"
+    },
+    {
+      "name": "Rosalind Franklin",
+      "occupation": "BIOLOGIST",
+      "wikipediaId": "90472"
+    },
+    {
+      "name": "Florence Nightingale",
+      "occupation": "PHYSICIAN",
+      "wikipediaId": "100127"
+    },
+    {
+      "name": "Maria Montessori",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "6793630"
+    },
+    {
+      "name": "Simone de Beauvoir",
+      "occupation": "WRITER",
+      "wikipediaId": "62034"
+    },
+    {
+      "name": "Aristotle",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "308"
+    },
+    {
+      "name": "Sappho",
+      "occupation": "WRITER",
+      "wikipediaId": "27784"
+    },
+    {
+      "name": "Plato",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "22954"
+    },
+    {
+      "name": "Socrates",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "25664190"
+    },
+    {
+      "name": "Mother Teresa",
+      "occupation": "SOCIAL ACTIVIST",
+      "wikipediaId": "347105"
+    },
+    {
+      "name": "Confucius",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "5823"
+    },
+    {
+      "name": "Homer",
+      "occupation": "WRITER",
+      "wikipediaId": "13633"
+    },
+    {
+      "name": "Frida Kahlo",
+      "occupation": "PAINTER",
+      "wikipediaId": "162276"
+    },
+    {
+      "name": "Pythagoras",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "23275"
+    },
+    {
+      "name": "Archimedes",
+      "occupation": "MATHEMATICIAN",
+      "wikipediaId": "1844"
+    },
+    {
+      "name": "Hypatia of Alexandria",
+      "occupation": "MATHEMATICIAN",
+      "wikipediaId": "38375"
+    },
+    {
+      "name": "Wolfgang Amadeus Mozart",
+      "occupation": "COMPOSER",
+      "wikipediaId": "33163"
+    },
+    {
+      "name": "William Shakespeare",
+      "occupation": "WRITER",
+      "wikipediaId": "32897"
+    },
+    {
+      "name": "Rosa Luxemburg",
+      "occupation": "SOCIAL ACTIVIST",
+      "wikipediaId": "173758"
+    },
+    {
+      "name": "Michelangelo",
+      "occupation": "PAINTER",
+      "wikipediaId": "21019"
+    },
+    {
+      "name": "Christopher Columbus",
+      "occupation": "EXPLORER",
+      "wikipediaId": "5635"
+    },
+    {
+      "name": "Anne Frank",
+      "occupation": "WRITER",
+      "wikipediaId": "804581"
+    },
+    {
+      "name": "Johann Sebastian Bach",
+      "occupation": "COMPOSER",
+      "wikipediaId": "9906294"
+    },
+    {
+      "name": "Dante Alighieri",
+      "occupation": "WRITER",
+      "wikipediaId": "8169"
+    },
+    {
+      "name": "Agatha Christie",
+      "occupation": "WRITER",
+      "wikipediaId": "984"
+    },
+    {
+      "name": "Ludwig van Beethoven",
+      "occupation": "COMPOSER",
+      "wikipediaId": "17914"
+    },
+    {
+      "name": "Gautama Buddha",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "3395"
+    },
+    {
+      "name": "Jane Austen",
+      "occupation": "WRITER",
+      "wikipediaId": "15782"
+    },
+    {
+      "name": "Herodotus",
+      "occupation": "HISTORIAN",
+      "wikipediaId": "13574"
+    },
+    {
+      "name": "Augustine of Hippo",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "2030"
+    },
+    {
+      "name": "Astrid Lindgren",
+      "occupation": "WRITER",
+      "wikipediaId": "37413"
+    },
+    {
+      "name": "Euclid",
+      "occupation": "MATHEMATICIAN",
+      "wikipediaId": "9331"
+    },
+    {
+      "name": "Virgil",
+      "occupation": "WRITER",
+      "wikipediaId": "32359"
+    },
+    {
+      "name": "Virginia Woolf",
+      "occupation": "WRITER",
+      "wikipediaId": "32742"
+    },
+    {
+      "name": "Thales",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "30072"
+    },
+    {
+      "name": "Karl Marx",
+      "occupation": "ECONOMIST",
+      "wikipediaId": "16743"
+    },
+    {
+      "name": "George Sand",
+      "occupation": "WRITER",
+      "wikipediaId": "52592"
+    },
+    {
+      "name": "Marco Polo",
+      "occupation": "EXPLORER",
+      "wikipediaId": "19334"
+    },
+    {
+      "name": "Sophocles",
+      "occupation": "WRITER",
+      "wikipediaId": "26984"
+    },
+    {
+      "name": "Murasaki Shikibu",
+      "occupation": "WRITER",
+      "wikipediaId": "42758"
+    },
+    {
+      "name": "Vincent van Gogh",
+      "occupation": "PAINTER",
+      "wikipediaId": "32603"
+    },
+    {
+      "name": "Zoroaster",
+      "occupation": "WRITER",
+      "wikipediaId": "44406"
+    },
+    {
+      "name": "Helen Keller",
+      "occupation": "SOCIAL ACTIVIST",
+      "wikipediaId": "14254"
+    },
+    {
+      "name": "Immanuel Kant",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "14631"
+    },
+    {
+      "name": "Hippocrates",
+      "occupation": "PHYSICIAN",
+      "wikipediaId": "13486"
+    },
+    {
+      "name": "Lady Godiva",
+      "occupation": "SOCIAL ACTIVIST",
+      "wikipediaId": "105931"
+    },
+    {
+      "name": "Sigmund Freud",
+      "occupation": "PSYCHOLOGIST",
+      "wikipediaId": "26743"
+    },
+    {
+      "name": "Pablo Picasso",
+      "occupation": "PAINTER",
+      "wikipediaId": "24176"
+    },
+    {
+      "name": "Emily Bront?",
+      "occupation": "WRITER",
+      "wikipediaId": "9810"
+    },
+    {
+      "name": "Aesop",
+      "occupation": "WRITER",
+      "wikipediaId": "20012109"
+    },
+    {
+      "name": "Epicurus",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "10073"
+    },
+    {
+      "name": "Hannah Arendt",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "95184"
+    },
+    {
+      "name": "Ren¨¦ Descartes",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "25525"
+    },
+    {
+      "name": "Thomas Aquinas",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "21490957"
+    },
+    {
+      "name": "Charlotte Bront?",
+      "occupation": "WRITER",
+      "wikipediaId": "6532"
+    },
+    {
+      "name": "Johann Wolfgang von Goethe",
+      "occupation": "WRITER",
+      "wikipediaId": "19242322"
+    },
+    {
+      "name": "Voltaire",
+      "occupation": "WRITER",
+      "wikipediaId": "32375"
+    },
+    {
+      "name": "Yoko Ono",
+      "occupation": "ARTIST",
+      "wikipediaId": "34350"
+    },
+    {
+      "name": "Ovid",
+      "occupation": "WRITER",
+      "wikipediaId": "37802"
+    },
+    {
+      "name": "Niccol¨° Machiavelli",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "21444"
+    },
+    {
+      "name": "Isabel Allende",
+      "occupation": "WRITER",
+      "wikipediaId": "157994"
+    },
+    {
+      "name": "Blaise Pascal",
+      "occupation": "MATHEMATICIAN",
+      "wikipediaId": "4068"
+    },
+    {
+      "name": "Raphael",
+      "occupation": "PAINTER",
+      "wikipediaId": "44525"
+    },
+    {
+      "name": "Sigrid Undset",
+      "occupation": "WRITER",
+      "wikipediaId": "29236"
+    },
+    {
+      "name": "Che Guevara",
+      "occupation": "SOCIAL ACTIVIST",
+      "wikipediaId": "13623554"
+    },
+    {
+      "name": "Jean-Jacques Rousseau",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "15941"
+    },
+    {
+      "name": "Anne Rice",
+      "occupation": "WRITER",
+      "wikipediaId": "18951262"
+    },
+    {
+      "name": "Laozi",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "65119"
+    },
+    {
+      "name": "Mahatma Gandhi",
+      "occupation": "SOCIAL ACTIVIST",
+      "wikipediaId": "19379"
+    },
+    {
+      "name": "Marguerite Yourcenar",
+      "occupation": "WRITER",
+      "wikipediaId": "182057"
+    },
+    {
+      "name": "Aeschylus",
+      "occupation": "WRITER",
+      "wikipediaId": "2023"
+    },
+    {
+      "name": "Ptolemy",
+      "occupation": "ASTRONOMER",
+      "wikipediaId": "23979"
+    },
+    {
+      "name": "Anna Komnene",
+      "occupation": "WRITER",
+      "wikipediaId": "157653"
+    },
+    {
+      "name": "Heraclitus",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "13792"
+    },
+    {
+      "name": "Vasco da Gama",
+      "occupation": "EXPLORER",
+      "wikipediaId": "45080"
+    },
+    {
+      "name": "Anna Akhmatova",
+      "occupation": "WRITER",
+      "wikipediaId": "66569"
+    },
+    {
+      "name": "Adam Smith",
+      "occupation": "ECONOMIST",
+      "wikipediaId": "1814"
+    },
+    {
+      "name": "Horace",
+      "occupation": "WRITER",
+      "wikipediaId": "13693"
+    },
+    {
+      "name": "Marguerite Duras",
+      "occupation": "WRITER",
+      "wikipediaId": "84569"
+    },
+    {
+      "name": "Ferdinand Magellan",
+      "occupation": "EXPLORER",
+      "wikipediaId": "19914843"
+    },
+    {
+      "name": "Avicenna",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "1130"
+    },
+    {
+      "name": "Nelly Sachs",
+      "occupation": "WRITER",
+      "wikipediaId": "335262"
+    },
+    {
+      "name": "Johannes Gutenberg",
+      "occupation": "INVENTOR",
+      "wikipediaId": "15745"
+    },
+    {
+      "name": "Euripides",
+      "occupation": "WRITER",
+      "wikipediaId": "9808"
+    },
+    {
+      "name": "Mary Shelley",
+      "occupation": "WRITER",
+      "wikipediaId": "27885687"
+    },
+    {
+      "name": "Seneca the Younger",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "75150"
+    },
+    {
+      "name": "Albrecht D¨¹rer",
+      "occupation": "PAINTER",
+      "wikipediaId": "2402"
+    },
+    {
+      "name": "Pearl S. Buck",
+      "occupation": "WRITER",
+      "wikipediaId": "165755"
+    },
+    {
+      "name": "Sun Tzu",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "51825"
+    },
+    {
+      "name": "John Locke",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "16143"
+    },
+    {
+      "name": "Elfriede Jelinek",
+      "occupation": "WRITER",
+      "wikipediaId": "1046731"
+    },
+    {
+      "name": "Democritus",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "8211"
+    },
+    {
+      "name": "Aristophanes",
+      "occupation": "WRITER",
+      "wikipediaId": "1028"
+    },
+    {
+      "name": "Tove Jansson",
+      "occupation": "WRITER",
+      "wikipediaId": "49274"
+    },
+    {
+      "name": "\"Martin Luther King, Jr.\"",
+      "occupation": "SOCIAL ACTIVIST",
+      "wikipediaId": "20076"
+    },
+    {
+      "name": "Plutarch",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "24517"
+    },
+    {
+      "name": "Grazia Deledda",
+      "occupation": "WRITER",
+      "wikipediaId": "13118"
+    },
+    {
+      "name": "Friedrich Nietzsche",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "10671"
+    },
+    {
+      "name": "Victor Hugo",
+      "occupation": "WRITER",
+      "wikipediaId": "42146"
+    },
+    {
+      "name": "Emily Dickinson",
+      "occupation": "WRITER",
+      "wikipediaId": "159275"
+    },
+    {
+      "name": "Imhotep",
+      "occupation": "ARCHITECT",
+      "wikipediaId": "14980"
+    },
+    {
+      "name": "Salvador Dal¨ª",
+      "occupation": "PAINTER",
+      "wikipediaId": "40112"
+    },
+    {
+      "name": "Bertha von Suttner",
+      "occupation": "SOCIAL ACTIVIST",
+      "wikipediaId": "55451"
+    },
+    {
+      "name": "Richard Wagner",
+      "occupation": "COMPOSER",
+      "wikipediaId": "25452"
+    },
+    {
+      "name": "Moli¨¨re",
+      "occupation": "WRITER",
+      "wikipediaId": "51465"
+    },
+    {
+      "name": "Rosa Parks",
+      "occupation": "SOCIAL ACTIVIST",
+      "wikipediaId": "26458"
+    },
+    {
+      "name": "Hesiod",
+      "occupation": "WRITER",
+      "wikipediaId": "13700"
+    },
+    {
+      "name": "Oscar Wilde",
+      "occupation": "WRITER",
+      "wikipediaId": "22614"
+    },
+    {
+      "name": "Aung San Suu Kyi",
+      "occupation": "SOCIAL ACTIVIST",
+      "wikipediaId": "2847"
+    },
+    {
+      "name": "Francisco Goya",
+      "occupation": "PAINTER",
+      "wikipediaId": "10868"
+    },
+    {
+      "name": "Peter Paul Rubens",
+      "occupation": "PAINTER",
+      "wikipediaId": "21463370"
+    },
+    {
+      "name": "Edith Stein",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "43501"
+    },
+    {
+      "name": "Claude Monet",
+      "occupation": "PAINTER",
+      "wikipediaId": "6548"
+    },
+    {
+      "name": "Diogenes of Sinope",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "234264"
+    },
+    {
+      "name": "Karen Blixen",
+      "occupation": "WRITER",
+      "wikipediaId": "65133"
+    },
+    {
+      "name": "Eratosthenes",
+      "occupation": "GEOGRAPHER",
+      "wikipediaId": "46117"
+    },
+    {
+      "name": "Fr¨¦d¨¦ric Chopin",
+      "occupation": "COMPOSER",
+      "wikipediaId": "10823"
+    },
+    {
+      "name": "Gabriela Mistral",
+      "occupation": "WRITER",
+      "wikipediaId": "171952"
+    },
+    {
+      "name": "Carl Friedrich Gauss",
+      "occupation": "MATHEMATICIAN",
+      "wikipediaId": "6125"
+    },
+    {
+      "name": "Giuseppe Verdi",
+      "occupation": "COMPOSER",
+      "wikipediaId": "12958"
+    },
+    {
+      "name": "Artemisia Gentileschi",
+      "occupation": "PAINTER",
+      "wikipediaId": "774547"
+    },
+    {
+      "name": "Caravaggio",
+      "occupation": "PAINTER",
+      "wikipediaId": "7018"
+    },
+    {
+      "name": "Georg Wilhelm Friedrich Hegel",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "12598"
+    },
+    {
+      "name": "Nadine Gordimer",
+      "occupation": "WRITER",
+      "wikipediaId": "179599"
+    },
+    {
+      "name": "Sandro Botticelli",
+      "occupation": "PAINTER",
+      "wikipediaId": "73515"
+    },
+    {
+      "name": "Giordano Bruno",
+      "occupation": "ASTRONOMER",
+      "wikipediaId": "12963"
+    },
+    {
+      "name": "Olympe de Gouges",
+      "occupation": "SOCIAL ACTIVIST",
+      "wikipediaId": "407530"
+    },
+    {
+      "name": "Louis Pasteur",
+      "occupation": "CHEMIST",
+      "wikipediaId": "17740"
+    },
+    {
+      "name": "George Frideric Handel",
+      "occupation": "COMPOSER",
+      "wikipediaId": "12775"
+    },
+    {
+      "name": "Helena Blavatsky",
+      "occupation": "WRITER",
+      "wikipediaId": "168171"
+    },
+    {
+      "name": "Carl Linnaeus",
+      "occupation": "BIOLOGIST",
+      "wikipediaId": "5233"
+    },
+    {
+      "name": "Nostradamus",
+      "occupation": "WRITER",
+      "wikipediaId": "21615"
+    },
+    {
+      "name": "Mary Wollstonecraft",
+      "occupation": "WRITER",
+      "wikipediaId": "19834"
+    },
+    {
+      "name": "Xenophon",
+      "occupation": "HISTORIAN",
+      "wikipediaId": "34155"
+    },
+    {
+      "name": "Petrarch",
+      "occupation": "WRITER",
+      "wikipediaId": "23734"
+    },
+    {
+      "name": "Johanna Spyri",
+      "occupation": "WRITER",
+      "wikipediaId": "206955"
+    },
+    {
+      "name": "Giovanni Boccaccio",
+      "occupation": "WRITER",
+      "wikipediaId": "12957"
+    },
+    {
+      "name": "Fyodor Dostoyevsky",
+      "occupation": "WRITER",
+      "wikipediaId": "11625"
+    },
+    {
+      "name": "Eleanor Roosevelt",
+      "occupation": "SOCIAL ACTIVIST",
+      "wikipediaId": "19280644"
+    },
+    {
+      "name": "Strabo",
+      "occupation": "GEOGRAPHER",
+      "wikipediaId": "52121"
+    },
+    {
+      "name": "Max Weber",
+      "occupation": "SOCIOLOGIST",
+      "wikipediaId": "19455"
+    },
+    {
+      "name": "George Eliot",
+      "occupation": "WRITER",
+      "wikipediaId": "13049"
+    },
+    {
+      "name": "Leo Tolstoy",
+      "occupation": "WRITER",
+      "wikipediaId": "18622119"
+    },
+    {
+      "name": "Thomas Hobbes",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "29823"
+    },
+    {
+      "name": "Lise Meitner",
+      "occupation": "PHYSICIST",
+      "wikipediaId": "18070"
+    },
+    {
+      "name": "Thucydides",
+      "occupation": "HISTORIAN",
+      "wikipediaId": "30864"
+    },
+    {
+      "name": "Gottfried Wilhelm von Leibniz",
+      "occupation": "MATHEMATICIAN",
+      "wikipediaId": "12281"
+    },
+    {
+      "name": "Valentina Tereshkova",
+      "occupation": "ASTRONAUT",
+      "wikipediaId": "192196"
+    },
+    {
+      "name": "Tacitus",
+      "occupation": "HISTORIAN",
+      "wikipediaId": "19594563"
+    },
+    {
+      "name": "Thomas More",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "30479"
+    },
+    {
+      "name": "Selma Lagerl?f",
+      "occupation": "WRITER",
+      "wikipediaId": "24002071"
+    },
+    {
+      "name": "Le Corbusier",
+      "occupation": "ARCHITECT",
+      "wikipediaId": "17900"
+    },
+    {
+      "name": "Jean-Paul Sartre",
+      "occupation": "WRITER",
+      "wikipediaId": "16340"
+    },
+    {
+      "name": "Susan Sontag",
+      "occupation": "WRITER",
+      "wikipediaId": "295860"
+    },
+    {
+      "name": "Johannes Kepler",
+      "occupation": "ASTRONOMER",
+      "wikipediaId": "15736"
+    },
+    {
+      "name": "Aleksandr Pushkin",
+      "occupation": "WRITER",
+      "wikipediaId": "52790"
+    },
+    {
+      "name": "Charlotte Corday",
+      "occupation": "SOCIAL ACTIVIST",
+      "wikipediaId": "220810"
+    },
+    {
+      "name": "Anaximander",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "1168"
+    },
+    {
+      "name": "Desiderius Erasmus",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "10152"
+    },
+    {
+      "name": "Doris Lessing",
+      "occupation": "WRITER",
+      "wikipediaId": "88893"
+    },
+    {
+      "name": "Parmenides",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "23575"
+    },
+    {
+      "name": "Johannes Vermeer",
+      "occupation": "PAINTER",
+      "wikipediaId": "43311"
+    },
+    {
+      "name": "Anna Freud",
+      "occupation": "PSYCHOLOGIST",
+      "wikipediaId": "206773"
+    },
+    {
+      "name": "James Cook",
+      "occupation": "EXPLORER",
+      "wikipediaId": "15630"
+    },
+    {
+      "name": "Edgar Allan Poe",
+      "occupation": "WRITER",
+      "wikipediaId": "9549"
+    },
+    {
+      "name": "Emma Goldman",
+      "occupation": "SOCIAL ACTIVIST",
+      "wikipediaId": "9764"
+    },
+    {
+      "name": "Joseph Haydn",
+      "occupation": "COMPOSER",
+      "wikipediaId": "16094"
+    },
+    {
+      "name": "Honor¨¦ de Balzac",
+      "occupation": "WRITER",
+      "wikipediaId": "42368"
+    },
+    {
+      "name": "Anne Bront?",
+      "occupation": "WRITER",
+      "wikipediaId": "2029"
+    },
+    {
+      "name": "Li Bai",
+      "occupation": "WRITER",
+      "wikipediaId": "18024"
+    },
+    {
+      "name": "Giotto di Bondone",
+      "occupation": "ARTIST",
+      "wikipediaId": "27729289"
+    },
+    {
+      "name": "Lucy Maud Montgomery",
+      "occupation": "WRITER",
+      "wikipediaId": "60730"
+    },
+    {
+      "name": "Donatello",
+      "occupation": "PAINTER",
+      "wikipediaId": "69852"
+    },
+    {
+      "name": "Thomas Edison",
+      "occupation": "INVENTOR",
+      "wikipediaId": "29778"
+    },
+    {
+      "name": "Simone Weil",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "179955"
+    },
+    {
+      "name": "Galen",
+      "occupation": "PHYSICIAN",
+      "wikipediaId": "12326"
+    },
+    {
+      "name": "Titian",
+      "occupation": "PAINTER",
+      "wikipediaId": "154239"
+    },
+    {
+      "name": "Sophie Scholl",
+      "occupation": "SOCIAL ACTIVIST",
+      "wikipediaId": "240876"
+    },
+    {
+      "name": "Baruch Spinoza",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "3408"
+    },
+    {
+      "name": "Francis of Assisi",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "11638"
+    },
+    {
+      "name": "Colette",
+      "occupation": "WRITER",
+      "wikipediaId": "6928"
+    },
+    {
+      "name": "James Watt",
+      "occupation": "INVENTOR",
+      "wikipediaId": "16142"
+    },
+    {
+      "name": "Sima Qian",
+      "occupation": "HISTORIAN",
+      "wikipediaId": "27636"
+    },
+    {
+      "name": "Margaret Mead",
+      "occupation": "ANTHROPOLOGIST",
+      "wikipediaId": "19617"
+    },
+    {
+      "name": "Anton Chekhov",
+      "occupation": "WRITER",
+      "wikipediaId": "2447"
+    },
+    {
+      "name": "Protagoras",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "24086"
+    },
+    {
+      "name": "Melanie Klein",
+      "occupation": "PSYCHOLOGIST",
+      "wikipediaId": "157854"
+    },
+    {
+      "name": "Hern¨¢n Cort¨¦s",
+      "occupation": "EXPLORER",
+      "wikipediaId": "14013"
+    },
+    {
+      "name": "Nicolaus Copernicus",
+      "occupation": "ASTRONOMER",
+      "wikipediaId": "323592"
+    },
+    {
+      "name": "Ir¨¨ne Joliot-Curie",
+      "occupation": "CHEMIST",
+      "wikipediaId": "62070"
+    },
+    {
+      "name": "Michael Faraday",
+      "occupation": "PHYSICIST",
+      "wikipediaId": "19727"
+    },
+    {
+      "name": "Andy Warhol",
+      "occupation": "ARTIST",
+      "wikipediaId": "864"
+    },
+    {
+      "name": "Camille Claudel",
+      "occupation": "ARTIST",
+      "wikipediaId": "88077"
+    },
+    {
+      "name": "Du Fu",
+      "occupation": "WRITER",
+      "wikipediaId": "331219"
+    },
+    {
+      "name": "Antonio Vivaldi",
+      "occupation": "COMPOSER",
+      "wikipediaId": "1425"
+    },
+    {
+      "name": "Toni Morrison",
+      "occupation": "WRITER",
+      "wikipediaId": "43165"
+    },
+    {
+      "name": "Phidias",
+      "occupation": "SCULPTOR",
+      "wikipediaId": "69804"
+    },
+    {
+      "name": "Zeno of Elea",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "143331"
+    },
+    {
+      "name": "Christine de Pizan",
+      "occupation": "WRITER",
+      "wikipediaId": "7628"
+    },
+    {
+      "name": "Empedocles",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "9553"
+    },
+    {
+      "name": "El Greco",
+      "occupation": "PAINTER",
+      "wikipediaId": "140639"
+    },
+    {
+      "name": "Louisa May Alcott",
+      "occupation": "WRITER",
+      "wikipediaId": "18002"
+    },
+    {
+      "name": "Paracelsus",
+      "occupation": "PHYSICIAN",
+      "wikipediaId": "152487"
+    },
+    {
+      "name": "Anaxagoras",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "1737"
+    },
+    {
+      "name": "Ursula K. Le Guin",
+      "occupation": "WRITER",
+      "wikipediaId": "32037"
+    },
+    {
+      "name": "Miguel de Cervantes",
+      "occupation": "WRITER",
+      "wikipediaId": "19444"
+    },
+    {
+      "name": "Marcel Proust",
+      "occupation": "WRITER",
+      "wikipediaId": "21018"
+    },
+    {
+      "name": "Marina Tsvetaeva",
+      "occupation": "WRITER",
+      "wikipediaId": "20187"
+    },
+    {
+      "name": "Plotinus",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "38422"
+    },
+    {
+      "name": "Averroes",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "47836"
+    },
+    {
+      "name": "Enid Blyton",
+      "occupation": "WRITER",
+      "wikipediaId": "10258"
+    },
+    {
+      "name": "Leonardo Fibonacci",
+      "occupation": "MATHEMATICIAN",
+      "wikipediaId": "17949"
+    },
+    {
+      "name": "Hieronymus Bosch",
+      "occupation": "PAINTER",
+      "wikipediaId": "45732"
+    },
+    {
+      "name": "Ana?s Nin",
+      "occupation": "WRITER",
+      "wikipediaId": "2919"
+    },
+    {
+      "name": "David Hume",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "7925"
+    },
+    {
+      "name": "Pliny the Elder",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "44920"
+    },
+    {
+      "name": "Marguerite de Navarre",
+      "occupation": "WRITER",
+      "wikipediaId": "2764030"
+    },
+    {
+      "name": "Arthur Schopenhauer",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "700"
+    },
+    {
+      "name": "Josephus",
+      "occupation": "HISTORIAN",
+      "wikipediaId": "16494"
+    },
+    {
+      "name": "Shirin Ebadi",
+      "occupation": "SOCIAL ACTIVIST",
+      "wikipediaId": "337976"
+    },
+    {
+      "name": "Hermann Hesse",
+      "occupation": "WRITER",
+      "wikipediaId": "13578"
+    },
+    {
+      "name": "Friedrich Engels",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "47096"
+    },
+    {
+      "name": "Berthe Morisot",
+      "occupation": "PAINTER",
+      "wikipediaId": "4233"
+    },
+    {
+      "name": "Rembrandt",
+      "occupation": "PAINTER",
+      "wikipediaId": "4254144"
+    },
+    {
+      "name": "Marcus Vitruvius Pollio",
+      "occupation": "ARCHITECT",
+      "wikipediaId": "32794"
+    },
+    {
+      "name": "Anne Louise Germaine de Sta?l",
+      "occupation": "WRITER",
+      "wikipediaId": "210684"
+    },
+    {
+      "name": "Paul Gauguin",
+      "occupation": "PAINTER",
+      "wikipediaId": "64719"
+    },
+    {
+      "name": "Pindar",
+      "occupation": "WRITER",
+      "wikipediaId": "79616"
+    },
+    {
+      "name": "Sor Juana",
+      "occupation": "WRITER",
+      "wikipediaId": "363533"
+    },
+    {
+      "name": "Johannes Brahms",
+      "occupation": "COMPOSER",
+      "wikipediaId": "16339"
+    },
+    {
+      "name": "George Orwell",
+      "occupation": "WRITER",
+      "wikipediaId": "11891"
+    },
+    {
+      "name": "Irena Sendler",
+      "occupation": "SOCIAL ACTIVIST",
+      "wikipediaId": "619670"
+    },
+    {
+      "name": "Thomas Mann",
+      "occupation": "WRITER",
+      "wikipediaId": "30085"
+    },
+    {
+      "name": "Diogenes Laertius",
+      "occupation": "WRITER",
+      "wikipediaId": "80047"
+    },
+    {
+      "name": "Sylvia Plath",
+      "occupation": "WRITER",
+      "wikipediaId": "28699"
+    },
+    {
+      "name": "Omar Khayy¨¢m",
+      "occupation": "MATHEMATICIAN",
+      "wikipediaId": "92550"
+    },
+    {
+      "name": "Alfred Nobel",
+      "occupation": "CHEMIST",
+      "wikipediaId": "851"
+    },
+    {
+      "name": "Maria Gaetana Agnesi",
+      "occupation": "MATHEMATICIAN",
+      "wikipediaId": "19861"
+    },
+    {
+      "name": "\"Donatien Alphonse Fran?ois de Sade, Marquis de Sade\"",
+      "occupation": "WRITER",
+      "wikipediaId": "21345243"
+    },
+    {
+      "name": "James Joyce",
+      "occupation": "WRITER",
+      "wikipediaId": "15600"
+    },
+    {
+      "name": "Lou Andreas-Salom¨¦",
+      "occupation": "WRITER",
+      "wikipediaId": "446058"
+    },
+    {
+      "name": "Francis Bacon",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "11319"
+    },
+    {
+      "name": "Johann Christoph Friedrich von Schiller",
+      "occupation": "WRITER",
+      "wikipediaId": "63742"
+    },
+    {
+      "name": "K?the Kollwitz",
+      "occupation": "ARTIST",
+      "wikipediaId": "422861"
+    },
+    {
+      "name": "Mark Twain",
+      "occupation": "WRITER",
+      "wikipediaId": "154450"
+    },
+    {
+      "name": "Bertolt Brecht",
+      "occupation": "WRITER",
+      "wikipediaId": "24956001"
+    },
+    {
+      "name": "Margaret Mitchell",
+      "occupation": "WRITER",
+      "wikipediaId": "20864"
+    },
+    {
+      "name": "Ernest Hemingway",
+      "occupation": "WRITER",
+      "wikipediaId": "9428"
+    },
+    {
+      "name": "Muhammad ibn Musa al-Khwarizmi",
+      "occupation": "MATHEMATICIAN",
+      "wikipediaId": "649861"
+    },
+    {
+      "name": "Enheduanna",
+      "occupation": "WRITER",
+      "wikipediaId": "330959"
+    },
+    {
+      "name": "Jan Hus",
+      "occupation": "SOCIAL ACTIVIST",
+      "wikipediaId": "16028"
+    },
+    {
+      "name": "Charles Baudelaire",
+      "occupation": "WRITER",
+      "wikipediaId": "5804"
+    },
+    {
+      "name": "¨¦lisabeth-Louise Vig¨¦e Le Brun",
+      "occupation": "ARTIST",
+      "wikipediaId": "9948"
+    },
+    {
+      "name": "Hans Christian Andersen",
+      "occupation": "WRITER",
+      "wikipediaId": "13550"
+    },
+    {
+      "name": "John Maynard Keynes",
+      "occupation": "ECONOMIST",
+      "wikipediaId": "37973"
+    },
+    {
+      "name": "Sophie Germain",
+      "occupation": "MATHEMATICIAN",
+      "wikipediaId": "27791"
+    },
+    {
+      "name": "Anton¨ªn Dvo?¨¢k",
+      "occupation": "COMPOSER",
+      "wikipediaId": "76572"
+    },
+    {
+      "name": "Ludwig Wittgenstein",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "17741"
+    },
+    {
+      "name": "Harriet Beecher Stowe",
+      "occupation": "WRITER",
+      "wikipediaId": "164100"
+    },
+    {
+      "name": "Cato the Elder",
+      "occupation": "WRITER",
+      "wikipediaId": "75861"
+    },
+    {
+      "name": "Lucretius",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "37145"
+    },
+    {
+      "name": "Zaha Hadid",
+      "occupation": "ARCHITECT",
+      "wikipediaId": "513402"
+    },
+    {
+      "name": "Amerigo Vespucci",
+      "occupation": "EXPLORER",
+      "wikipediaId": "2062"
+    },
+    {
+      "name": "Gabriel Garc¨ªa M¨¢rquez",
+      "occupation": "WRITER",
+      "wikipediaId": "27827075"
+    },
+    {
+      "name": "Ingeborg Bachmann",
+      "occupation": "WRITER",
+      "wikipediaId": "64314"
+    },
+    {
+      "name": "Catullus",
+      "occupation": "WRITER",
+      "wikipediaId": "5768"
+    },
+    {
+      "name": "Plautus",
+      "occupation": "WRITER",
+      "wikipediaId": "24171"
+    },
+    {
+      "name": "Gertrude Stein",
+      "occupation": "WRITER",
+      "wikipediaId": "62004"
+    },
+    {
+      "name": "Daniel Defoe",
+      "occupation": "WRITER",
+      "wikipediaId": "8193"
+    },
+    {
+      "name": "Pierre-Auguste Renoir",
+      "occupation": "PAINTER",
+      "wikipediaId": "24546"
+    },
+    {
+      "name": "Alexandra Feodorovna",
+      "occupation": "WRITER",
+      "wikipediaId": "49861"
+    },
+    {
+      "name": "Basho",
+      "occupation": "WRITER",
+      "wikipediaId": "90625"
+    },
+    {
+      "name": "Bertrand Russell",
+      "occupation": "MATHEMATICIAN",
+      "wikipediaId": "4163"
+    },
+    {
+      "name": "Maria G?ppert-Mayer",
+      "occupation": "PHYSICIST",
+      "wikipediaId": "140526"
+    },
+    {
+      "name": "Hero of Alexandria",
+      "occupation": "MATHEMATICIAN",
+      "wikipediaId": "68274"
+    },
+    {
+      "name": "Polybius",
+      "occupation": "HISTORIAN",
+      "wikipediaId": "24516"
+    },
+    {
+      "name": "Ann Radcliffe",
+      "occupation": "WRITER",
+      "wikipediaId": "92175"
+    },
+    {
+      "name": "¨¦mile Zola",
+      "occupation": "WRITER",
+      "wikipediaId": "44980"
+    },
+    {
+      "name": "Henry Ford",
+      "occupation": "INVENTOR",
+      "wikipediaId": "13371"
+    },
+    {
+      "name": "Frances Hodgson Burnett",
+      "occupation": "WRITER",
+      "wikipediaId": "161229"
+    },
+    {
+      "name": "Denis Diderot",
+      "occupation": "WRITER",
+      "wikipediaId": "8199"
+    },
+    {
+      "name": "\"Charles de Secondat, baron de Montesquieu\"",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "54956"
+    },
+    {
+      "name": "Fran?oise Sagan",
+      "occupation": "WRITER",
+      "wikipediaId": "528723"
+    },
+    {
+      "name": "Giacomo Casanova",
+      "occupation": "WRITER",
+      "wikipediaId": "231699"
+    },
+    {
+      "name": "Henri Matisse",
+      "occupation": "PAINTER",
+      "wikipediaId": "60203"
+    },
+    {
+      "name": "¨¦milie du Chatelet",
+      "occupation": "MATHEMATICIAN",
+      "wikipediaId": "1002045"
+    },
+    {
+      "name": "Henrik Ibsen",
+      "occupation": "WRITER",
+      "wikipediaId": "14236"
+    },
+    {
+      "name": "Zhuge Liang",
+      "occupation": "ENGINEER",
+      "wikipediaId": "267666"
+    },
+    {
+      "name": "Sofonisba Anguissola",
+      "occupation": "ARTIST",
+      "wikipediaId": "28761"
+    },
+    {
+      "name": "Anaximenes of Miletus",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "1748"
+    },
+    {
+      "name": "Arthur Rimbaud",
+      "occupation": "WRITER",
+      "wikipediaId": "155094"
+    },
+    {
+      "name": "Beatrix Potter",
+      "occupation": "WRITER",
+      "wikipediaId": "4481"
+    },
+    {
+      "name": "Francisco Pizarro",
+      "occupation": "EXPLORER",
+      "wikipediaId": "55271"
+    },
+    {
+      "name": "Alessandro Volta",
+      "occupation": "PHYSICIST",
+      "wikipediaId": "1923"
+    },
+    {
+      "name": "Wis?awa Szymborska",
+      "occupation": "WRITER",
+      "wikipediaId": "33290"
+    },
+    {
+      "name": "Pierre Ab¨¦lard",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "37464286"
+    },
+    {
+      "name": "Gian Lorenzo Bernini",
+      "occupation": "ARCHITECT",
+      "wikipediaId": "12635"
+    },
+    {
+      "name": "Bettina von Arnim",
+      "occupation": "WRITER",
+      "wikipediaId": "833172"
+    },
+    {
+      "name": "Max Planck",
+      "occupation": "PHYSICIST",
+      "wikipediaId": "19848"
+    },
+    {
+      "name": "William Blake",
+      "occupation": "WRITER",
+      "wikipediaId": "33175"
+    },
+    {
+      "name": "Dian Fossey",
+      "occupation": "BIOLOGIST",
+      "wikipediaId": "168280"
+    },
+    {
+      "name": "Suetonius",
+      "occupation": "HISTORIAN",
+      "wikipediaId": "37323"
+    },
+    {
+      "name": "Gorgias",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "98394"
+    },
+    {
+      "name": "Marie Tussaud",
+      "occupation": "SCULPTOR",
+      "wikipediaId": "616390"
+    },
+    {
+      "name": "¨¦mile Durkheim",
+      "occupation": "SOCIOLOGIST",
+      "wikipediaId": "38218"
+    },
+    {
+      "name": "Auguste Comte",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "132471"
+    },
+    {
+      "name": "Daphne du Maurier",
+      "occupation": "WRITER",
+      "wikipediaId": "66877"
+    },
+    {
+      "name": "Michel Foucault",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "47643"
+    },
+    {
+      "name": "Carl Jung",
+      "occupation": "PSYCHOLOGIST",
+      "wikipediaId": "42031"
+    },
+    {
+      "name": "Ruth Benedict",
+      "occupation": "ANTHROPOLOGIST",
+      "wikipediaId": "26542"
+    },
+    {
+      "name": "¨¦douard Manet",
+      "occupation": "PAINTER",
+      "wikipediaId": "9615"
+    },
+    {
+      "name": "Stephen King",
+      "occupation": "WRITER",
+      "wikipediaId": "26954"
+    },
+    {
+      "name": "Barbara McClintock",
+      "occupation": "BIOLOGIST",
+      "wikipediaId": "55188"
+    },
+    {
+      "name": "Stendhal",
+      "occupation": "WRITER",
+      "wikipediaId": "26773"
+    },
+    {
+      "name": "Giacomo Puccini",
+      "occupation": "COMPOSER",
+      "wikipediaId": "12750"
+    },
+    {
+      "name": "Julia Kristeva",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "16489"
+    },
+    {
+      "name": "Aristarchus of Samos",
+      "occupation": "ASTRONOMER",
+      "wikipediaId": "74857"
+    },
+    {
+      "name": "Gustav Mahler",
+      "occupation": "COMPOSER",
+      "wikipediaId": "65174"
+    },
+    {
+      "name": "Patricia Highsmith",
+      "occupation": "WRITER",
+      "wikipediaId": "63689"
+    },
+    {
+      "name": "Pablo Neruda",
+      "occupation": "WRITER",
+      "wikipediaId": "7673195"
+    },
+    {
+      "name": "Isaac Asimov",
+      "occupation": "WRITER",
+      "wikipediaId": "14573"
+    },
+    {
+      "name": "Emily Greene Balch",
+      "occupation": "SOCIAL ACTIVIST",
+      "wikipediaId": "322359"
+    },
+    {
+      "name": "Eug¨¨ne Delacroix",
+      "occupation": "ARTIST",
+      "wikipediaId": "169832"
+    },
+    {
+      "name": "Franz Kafka",
+      "occupation": "WRITER",
+      "wikipediaId": "10858"
+    },
+    {
+      "name": "\"Marie-Madeleine Pioche de la Vergne, comtesse de la Fayette\"",
+      "occupation": "WRITER",
+      "wikipediaId": "287097"
+    },
+    {
+      "name": "Origen",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "22702"
+    },
+    {
+      "name": "Xenophanes",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "223339"
+    },
+    {
+      "name": "Elizabeth Gaskell",
+      "occupation": "WRITER",
+      "wikipediaId": "55503"
+    },
+    {
+      "name": "Mencius",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "197033"
+    },
+    {
+      "name": "Hokusai",
+      "occupation": "ARTIST",
+      "wikipediaId": "43357"
+    },
+    {
+      "name": "Margaret Atwood",
+      "occupation": "WRITER",
+      "wikipediaId": "60280"
+    },
+    {
+      "name": "Karl Popper",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "16623"
+    },
+    {
+      "name": "Arthur Conan Doyle",
+      "occupation": "WRITER",
+      "wikipediaId": "18951335"
+    },
+    {
+      "name": "Sofia Kovalevskaya",
+      "occupation": "MATHEMATICIAN",
+      "wikipediaId": "105587"
+    },
+    {
+      "name": "Tertullian",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "31204"
+    },
+    {
+      "name": "Frank Lloyd Wright",
+      "occupation": "ARCHITECT",
+      "wikipediaId": "10683"
+    },
+    {
+      "name": "Sadako Sasaki",
+      "occupation": "SOCIAL ACTIVIST",
+      "wikipediaId": "602445"
+    },
+    {
+      "name": "Nikolai Gogol",
+      "occupation": "WRITER",
+      "wikipediaId": "139177"
+    },
+    {
+      "name": "Michel de Montaigne",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "44307"
+    },
+    {
+      "name": "Rita Levi-Montalcini",
+      "occupation": "PHYSICIAN",
+      "wikipediaId": "708064"
+    },
+    {
+      "name": "Jan van Eyck",
+      "occupation": "PAINTER",
+      "wikipediaId": "46381"
+    },
+    {
+      "name": "Robert Alexander Schumann",
+      "occupation": "COMPOSER",
+      "wikipediaId": "44887"
+    },
+    {
+      "name": "Emmy Noether",
+      "occupation": "MATHEMATICIAN",
+      "wikipediaId": "149896"
+    },
+    {
+      "name": "Dmitri Mendeleev",
+      "occupation": "CHEMIST",
+      "wikipediaId": "60633"
+    },
+    {
+      "name": "Pyotr Ilyich Tchaikovsky",
+      "occupation": "COMPOSER",
+      "wikipediaId": "24503"
+    },
+    {
+      "name": "Nathalie Sarraute",
+      "occupation": "WRITER",
+      "wikipediaId": "652685"
+    },
+    {
+      "name": "Franz Schubert",
+      "occupation": "COMPOSER",
+      "wikipediaId": "44888"
+    },
+    {
+      "name": "Pliny the Younger",
+      "occupation": "WRITER",
+      "wikipediaId": "49407"
+    },
+    {
+      "name": "Iris Murdoch",
+      "occupation": "WRITER",
+      "wikipediaId": "60315"
+    },
+    {
+      "name": "Jean de La Fontaine",
+      "occupation": "WRITER",
+      "wikipediaId": "60256"
+    },
+    {
+      "name": "Epictetus",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "10407"
+    },
+    {
+      "name": "Anna Seghers",
+      "occupation": "WRITER",
+      "wikipediaId": "833857"
+    },
+    {
+      "name": "Jean Piaget",
+      "occupation": "PSYCHOLOGIST",
+      "wikipediaId": "95274"
+    },
+    {
+      "name": "John Forbes Nash",
+      "occupation": "MATHEMATICIAN",
+      "wikipediaId": "102567"
+    },
+    {
+      "name": "Betty Williams",
+      "occupation": "SOCIAL ACTIVIST",
+      "wikipediaId": "296524"
+    },
+    {
+      "name": "\"George Gordon Noel Byron, 6th Baron Byron\"",
+      "occupation": "WRITER",
+      "wikipediaId": "17566665"
+    },
+    {
+      "name": "Antoine Lavoisier",
+      "occupation": "CHEMIST",
+      "wikipediaId": "1822"
+    },
+    {
+      "name": "Dorothy Crowfoot Hodgkin",
+      "occupation": "CHEMIST",
+      "wikipediaId": "105825"
+    },
+    {
+      "name": "Zheng He",
+      "occupation": "EXPLORER",
+      "wikipediaId": "34494"
+    },
+    {
+      "name": "Claudio Monteverdi",
+      "occupation": "COMPOSER",
+      "wikipediaId": "6226"
+    },
+    {
+      "name": "Elizabeth Barrett Browning",
+      "occupation": "WRITER",
+      "wikipediaId": "9627"
+    },
+    {
+      "name": "Maurice Ravel",
+      "occupation": "COMPOSER",
+      "wikipediaId": "48068"
+    },
+    {
+      "name": "Nelson Mandela",
+      "occupation": "SOCIAL ACTIVIST",
+      "wikipediaId": "21492751"
+    },
+    {
+      "name": "J. K. Rowling",
+      "occupation": "WRITER",
+      "wikipediaId": "16027"
+    },
+    {
+      "name": "Wilhelm Conrad R?ntgen",
+      "occupation": "PHYSICIST",
+      "wikipediaId": "61325"
+    },
+    {
+      "name": "John Dalton",
+      "occupation": "CHEMIST",
+      "wikipediaId": "44112"
+    },
+    {
+      "name": "Louise Michel",
+      "occupation": "SOCIAL ACTIVIST",
+      "wikipediaId": "1619384"
+    },
+    {
+      "name": "Isidore of Seville",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "15506"
+    },
+    {
+      "name": "Edgar Degas",
+      "occupation": "PAINTER",
+      "wikipediaId": "63146"
+    },
+    {
+      "name": "\"Marie de Rabutin-Chantal, marquise de S¨¦vign¨¦\"",
+      "occupation": "WRITER",
+      "wikipediaId": "292702"
+    },
+    {
+      "name": "Stephen Hawking",
+      "occupation": "PHYSICIST",
+      "wikipediaId": "19376148"
+    },
+    {
+      "name": "Christiaan Huygens",
+      "occupation": "PHYSICIST",
+      "wikipediaId": "42127"
+    },
+    {
+      "name": "Lesya Ukrainka",
+      "occupation": "WRITER",
+      "wikipediaId": "1298494"
+    },
+    {
+      "name": "Edvard Grieg",
+      "occupation": "COMPOSER",
+      "wikipediaId": "9514"
+    },
+    {
+      "name": "Ibn Khaldun",
+      "occupation": "HISTORIAN",
+      "wikipediaId": "199169"
+    },
+    {
+      "name": "Emilia Plater",
+      "occupation": "SOCIAL ACTIVIST",
+      "wikipediaId": "1729534"
+    },
+    {
+      "name": "Umberto Eco",
+      "occupation": "WRITER",
+      "wikipediaId": "32003"
+    },
+    {
+      "name": "Zeno of Citium",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "37142"
+    },
+    {
+      "name": "Emmeline Pankhurst",
+      "occupation": "SOCIAL ACTIVIST",
+      "wikipediaId": "60557"
+    },
+    {
+      "name": "Samuel Beckett",
+      "occupation": "WRITER",
+      "wikipediaId": "27640"
+    },
+    {
+      "name": "James Clerk Maxwell",
+      "occupation": "PHYSICIST",
+      "wikipediaId": "28989696"
+    },
+    {
+      "name": "Danielle Steel",
+      "occupation": "WRITER",
+      "wikipediaId": "61999"
+    },
+    {
+      "name": "George Bernard Shaw",
+      "occupation": "WRITER",
+      "wikipediaId": "12855"
+    },
+    {
+      "name": "Jack London",
+      "occupation": "WRITER",
+      "wikipediaId": "42978"
+    },
+    {
+      "name": "Georgia O'Keeffe",
+      "occupation": "ARTIST",
+      "wikipediaId": "311615"
+    },
+    {
+      "name": "Ernest Rutherford",
+      "occupation": "CHEMIST",
+      "wikipediaId": "9603"
+    },
+    {
+      "name": "Jonathan Swift",
+      "occupation": "WRITER",
+      "wikipediaId": "15614"
+    },
+    {
+      "name": "Colleen McCullough",
+      "occupation": "WRITER",
+      "wikipediaId": "381507"
+    },
+    {
+      "name": "Alexander von Humboldt",
+      "occupation": "GEOGRAPHER",
+      "wikipediaId": "70631"
+    },
+    {
+      "name": "Alexander Graham Bell",
+      "occupation": "INVENTOR",
+      "wikipediaId": "852"
+    },
+    {
+      "name": "Gerty Cori",
+      "occupation": "CHEMIST",
+      "wikipediaId": "252442"
+    },
+    {
+      "name": "Tycho Brahe",
+      "occupation": "ASTRONOMER",
+      "wikipediaId": "30027"
+    },
+    {
+      "name": "John Stuart Mill",
+      "occupation": "ECONOMIST",
+      "wikipediaId": "15626"
+    },
+    {
+      "name": "Christiane N¨¹sslein-Volhard",
+      "occupation": "BIOLOGIST",
+      "wikipediaId": "222990"
+    },
+    {
+      "name": "Terence",
+      "occupation": "WRITER",
+      "wikipediaId": "30756"
+    },
+    {
+      "name": "Hector Berlioz",
+      "occupation": "COMPOSER",
+      "wikipediaId": "53424"
+    },
+    {
+      "name": "Angela Davis",
+      "occupation": "SOCIAL ACTIVIST",
+      "wikipediaId": "48522"
+    },
+    {
+      "name": "J. R. R. Tolkien",
+      "occupation": "WRITER",
+      "wikipediaId": "15872"
+    },
+    {
+      "name": "Edvard Munch",
+      "occupation": "PAINTER",
+      "wikipediaId": "9779"
+    },
+    {
+      "name": "Joyce Carol Oates",
+      "occupation": "WRITER",
+      "wikipediaId": "320172"
+    },
+    {
+      "name": "Jean Auguste Dominique Ingres",
+      "occupation": "PAINTER",
+      "wikipediaId": "48030"
+    },
+    {
+      "name": "Roald Amundsen",
+      "occupation": "EXPLORER",
+      "wikipediaId": "26199"
+    },
+    {
+      "name": "Marija Gimbutas",
+      "occupation": "ARCHAEOLOGIST",
+      "wikipediaId": "71865"
+    },
+    {
+      "name": "Alexander Fleming",
+      "occupation": "BIOLOGIST",
+      "wikipediaId": "1937"
+    },
+    {
+      "name": "Praxiteles",
+      "occupation": "SCULPTOR",
+      "wikipediaId": "79994"
+    },
+    {
+      "name": "Lynn Margulis",
+      "occupation": "BIOLOGIST",
+      "wikipediaId": "45473"
+    },
+    {
+      "name": "Charles Dickens",
+      "occupation": "WRITER",
+      "wikipediaId": "5884"
+    },
+    {
+      "name": "Charles Perrault",
+      "occupation": "WRITER",
+      "wikipediaId": "87644"
+    },
+    {
+      "name": "Louise Bourgeois",
+      "occupation": "SCULPTOR",
+      "wikipediaId": "604117"
+    },
+    {
+      "name": "Jalal ad-Din Muhammad Rumi",
+      "occupation": "WRITER",
+      "wikipediaId": "16433"
+    },
+    {
+      "name": "Apuleius",
+      "occupation": "WRITER",
+      "wikipediaId": "1789"
+    },
+    {
+      "name": "Elsa Morante",
+      "occupation": "WRITER",
+      "wikipediaId": "896548"
+    },
+    {
+      "name": "Enrico Fermi",
+      "occupation": "PHYSICIST",
+      "wikipediaId": "10264"
+    },
+    {
+      "name": "John von Neumann",
+      "occupation": "MATHEMATICIAN",
+      "wikipediaId": "15942"
+    },
+    {
+      "name": "Mary Cassatt",
+      "occupation": "ARTIST",
+      "wikipediaId": "20308"
+    },
+    {
+      "name": "Heinrich Heine",
+      "occupation": "WRITER",
+      "wikipediaId": "104641"
+    },
+    {
+      "name": "Theophrastus",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "98409"
+    },
+    {
+      "name": "Svetlana Alliluyeva",
+      "occupation": "WRITER",
+      "wikipediaId": "194342"
+    },
+    {
+      "name": "Noam Chomsky",
+      "occupation": "LINGUIST",
+      "wikipediaId": "21566"
+    },
+    {
+      "name": "Jacques-Louis David",
+      "occupation": "PAINTER",
+      "wikipediaId": "9072"
+    },
+    {
+      "name": "Rosalyn Sussman Yalow",
+      "occupation": "PHYSICIST",
+      "wikipediaId": "727467"
+    },
+    {
+      "name": "Antoni Gaud¨ª",
+      "occupation": "ARCHITECT",
+      "wikipediaId": "31566384"
+    },
+    {
+      "name": "Felix Mendelssohn-Bartholdy",
+      "occupation": "COMPOSER",
+      "wikipediaId": "76370"
+    },
+    {
+      "name": "Harper Lee",
+      "occupation": "WRITER",
+      "wikipediaId": "195086"
+    },
+    {
+      "name": "Arius",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "296534"
+    },
+    {
+      "name": "Jules Verne",
+      "occupation": "WRITER",
+      "wikipediaId": "15770"
+    },
+    {
+      "name": "Annie Besant",
+      "occupation": "WRITER",
+      "wikipediaId": "200269"
+    },
+    {
+      "name": "Robert Koch",
+      "occupation": "PHYSICIAN",
+      "wikipediaId": "13722"
+    },
+    {
+      "name": "Johann Pachelbel",
+      "occupation": "COMPOSER",
+      "wikipediaId": "60587"
+    },
+    {
+      "name": "Merc¨¨ Rodoreda",
+      "occupation": "WRITER",
+      "wikipediaId": "64677"
+    },
+    {
+      "name": "Robert Hooke",
+      "occupation": "PHYSICIST",
+      "wikipediaId": "49720"
+    },
+    {
+      "name": "Petronius",
+      "occupation": "WRITER",
+      "wikipediaId": "248171"
+    },
+    {
+      "name": "Mairead Corrigan",
+      "occupation": "SOCIAL ACTIVIST",
+      "wikipediaId": "318280"
+    },
+    {
+      "name": "Andr¨¦-Marie Amp¨¨re",
+      "occupation": "PHYSICIST",
+      "wikipediaId": "1363"
+    },
+    {
+      "name": "Henri Bergson",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "13531"
+    },
+    {
+      "name": "Caroline Herschel",
+      "occupation": "ASTRONOMER",
+      "wikipediaId": "207843"
+    },
+    {
+      "name": "Richard Strauss",
+      "occupation": "COMPOSER",
+      "wikipediaId": "67482"
+    },
+    {
+      "name": "Lewis Carroll",
+      "occupation": "WRITER",
+      "wikipediaId": "26586083"
+    },
+    {
+      "name": "Germaine Greer",
+      "occupation": "WRITER",
+      "wikipediaId": "19332140"
+    },
+    {
+      "name": "Ferdinand de Saussure",
+      "occupation": "LINGUIST",
+      "wikipediaId": "11041"
+    },
+    {
+      "name": "Leucippus",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "17924"
+    },
+    {
+      "name": "Henrietta Swan Leavitt",
+      "occupation": "ASTRONOMER",
+      "wikipediaId": "590787"
+    },
+    {
+      "name": "Evangelista Torricelli",
+      "occupation": "PHYSICIST",
+      "wikipediaId": "210413"
+    },
+    {
+      "name": "Rudolf Steiner",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "26104"
+    },
+    {
+      "name": "¨¦mile Friant",
+      "occupation": "PAINTER",
+      "wikipediaId": "2073798"
+    },
+    {
+      "name": "Masaccio",
+      "occupation": "PAINTER",
+      "wikipediaId": "31086"
+    },
+    {
+      "name": "Menander",
+      "occupation": "WRITER",
+      "wikipediaId": "160570"
+    },
+    {
+      "name": "Miep Gies",
+      "occupation": "WRITER",
+      "wikipediaId": "471037"
+    },
+    {
+      "name": "Filippo Brunelleschi",
+      "occupation": "ARCHITECT",
+      "wikipediaId": "90007"
+    },
+    {
+      "name": "Andrea Palladio",
+      "occupation": "ARCHITECT",
+      "wikipediaId": "539296"
+    },
+    {
+      "name": "Harriet Tubman",
+      "occupation": "WRITER",
+      "wikipediaId": "37243"
+    },
+    {
+      "name": "Maxim Gorky",
+      "occupation": "WRITER",
+      "wikipediaId": "85036"
+    },
+    {
+      "name": "Quintilian",
+      "occupation": "WRITER",
+      "wikipediaId": "97092"
+    },
+    {
+      "name": "Linda B. Buck",
+      "occupation": "BIOLOGIST",
+      "wikipediaId": "1039176"
+    },
+    {
+      "name": "Roger Bacon",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "25879"
+    },
+    {
+      "name": "Bed?ich Smetana",
+      "occupation": "COMPOSER",
+      "wikipediaId": "140422"
+    },
+    {
+      "name": "Tansu ?iller",
+      "occupation": "ECONOMIST",
+      "wikipediaId": "753267"
+    },
+    {
+      "name": "Fran?ois Rabelais",
+      "occupation": "WRITER",
+      "wikipediaId": "80833"
+    },
+    {
+      "name": "Tintoretto",
+      "occupation": "PAINTER",
+      "wikipediaId": "338821"
+    },
+    {
+      "name": "Alice Walker",
+      "occupation": "WRITER",
+      "wikipediaId": "43154"
+    },
+    {
+      "name": "Hipparchus",
+      "occupation": "ASTRONOMER",
+      "wikipediaId": "13600"
+    },
+    {
+      "name": "Zhuangzi",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "166152"
+    },
+    {
+      "name": "Christa Wolf",
+      "occupation": "WRITER",
+      "wikipediaId": "338056"
+    },
+    {
+      "name": "Juvenal",
+      "occupation": "WRITER",
+      "wikipediaId": "7499245"
+    },
+    {
+      "name": "Anders Celsius",
+      "occupation": "ASTRONOMER",
+      "wikipediaId": "2722"
+    },
+    {
+      "name": "Gertrude B. Elion",
+      "occupation": "CHEMIST",
+      "wikipediaId": "337411"
+    },
+    {
+      "name": "David Ricardo",
+      "occupation": "ECONOMIST",
+      "wikipediaId": "8470"
+    },
+    {
+      "name": "Albert Camus",
+      "occupation": "WRITER",
+      "wikipediaId": "983"
+    },
+    {
+      "name": "Assia Djebar",
+      "occupation": "WRITER",
+      "wikipediaId": "1907465"
+    },
+    {
+      "name": "Federico Garc¨ªa Lorca",
+      "occupation": "WRITER",
+      "wikipediaId": "100031"
+    },
+    {
+      "name": "Miyamoto Musashi",
+      "occupation": "WRITER",
+      "wikipediaId": "19381"
+    },
+    {
+      "name": "Herta M¨¹ller",
+      "occupation": "WRITER",
+      "wikipediaId": "6151067"
+    },
+    {
+      "name": "Snorri Sturluson",
+      "occupation": "WRITER",
+      "wikipediaId": "23408931"
+    },
+    {
+      "name": "Rudyard Kipling",
+      "occupation": "WRITER",
+      "wikipediaId": "26308"
+    },
+    {
+      "name": "Elinor Ostrom",
+      "occupation": "ECONOMIST",
+      "wikipediaId": "5033761"
+    },
+    {
+      "name": "Geoffrey Chaucer",
+      "occupation": "WRITER",
+      "wikipediaId": "12787"
+    },
+    {
+      "name": "Diodorus Siculus",
+      "occupation": "HISTORIAN",
+      "wikipediaId": "99425"
+    },
+    {
+      "name": "Agota Kristof",
+      "occupation": "WRITER",
+      "wikipediaId": "2690063"
+    },
+    {
+      "name": "Caspar David Friedrich",
+      "occupation": "PAINTER",
+      "wikipediaId": "5654"
+    },
+    {
+      "name": "Georges Bizet",
+      "occupation": "COMPOSER",
+      "wikipediaId": "67955"
+    },
+    {
+      "name": "Zoya Kosmodemyanskaya",
+      "occupation": "SOCIAL ACTIVIST",
+      "wikipediaId": "1102423"
+    },
+    {
+      "name": "Al-Farabi",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "175040"
+    },
+    {
+      "name": "Eusebius of Caesarea",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "10172"
+    },
+    {
+      "name": "Jane Addams",
+      "occupation": "SOCIAL ACTIVIST",
+      "wikipediaId": "152277"
+    },
+    {
+      "name": "William of Ockham",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "33617"
+    },
+    {
+      "name": "Henri de Toulouse-Lautrec",
+      "occupation": "PAINTER",
+      "wikipediaId": "64689"
+    },
+    {
+      "name": "Mary Dyer",
+      "occupation": "SOCIAL ACTIVIST",
+      "wikipediaId": "689385"
+    },
+    {
+      "name": "Erik the Red",
+      "occupation": "EXPLORER",
+      "wikipediaId": "85836"
+    },
+    {
+      "name": "Georg Ohm",
+      "occupation": "PHYSICIST",
+      "wikipediaId": "49080"
+    },
+    {
+      "name": "Susan B. Anthony",
+      "occupation": "SOCIAL ACTIVIST",
+      "wikipediaId": "27954"
+    },
+    {
+      "name": "Milan Kundera",
+      "occupation": "WRITER",
+      "wikipediaId": "36679"
+    },
+    {
+      "name": "Ivan Pavlov",
+      "occupation": "BIOLOGIST",
+      "wikipediaId": "52487"
+    },
+    {
+      "name": "Katherine Mansfield",
+      "occupation": "WRITER",
+      "wikipediaId": "162903"
+    },
+    {
+      "name": "J. M. W. Turner",
+      "occupation": "PAINTER",
+      "wikipediaId": "72187"
+    },
+    {
+      "name": "Gustave Eiffel",
+      "occupation": "ENGINEER",
+      "wikipediaId": "12232"
+    },
+    {
+      "name": "Fran?oise Barr¨¦-Sinoussi",
+      "occupation": "BIOLOGIST",
+      "wikipediaId": "19632164"
+    },
+    {
+      "name": "James Prescott Joule",
+      "occupation": "PHYSICIST",
+      "wikipediaId": "81859"
+    },
+    {
+      "name": "Manetho",
+      "occupation": "HISTORIAN",
+      "wikipediaId": "555313"
+    },
+    {
+      "name": "Vera Mukhina",
+      "occupation": "SCULPTOR",
+      "wikipediaId": "4467600"
+    },
+    {
+      "name": "Basil of Caesarea",
+      "occupation": "PHYSICIAN",
+      "wikipediaId": "175143"
+    },
+    {
+      "name": "Amedeo Modigliani",
+      "occupation": "PAINTER",
+      "wikipediaId": "62016"
+    },
+    {
+      "name": "Virginia Apgar",
+      "occupation": "PHYSICIAN",
+      "wikipediaId": "250256"
+    },
+    {
+      "name": "Joan Mir¨®",
+      "occupation": "PAINTER",
+      "wikipediaId": "63093"
+    },
+    {
+      "name": "Guglielmo Marconi",
+      "occupation": "INVENTOR",
+      "wikipediaId": "12104"
+    },
+    {
+      "name": "Annie Jump Cannon",
+      "occupation": "ASTRONOMER",
+      "wikipediaId": "299672"
+    },
+    {
+      "name": "Piero della Francesca",
+      "occupation": "PAINTER",
+      "wikipediaId": "214303"
+    },
+    {
+      "name": "Rainer Maria Rilke",
+      "occupation": "WRITER",
+      "wikipediaId": "26408"
+    },
+    {
+      "name": "Rigoberta Mench¨²",
+      "occupation": "SOCIAL ACTIVIST",
+      "wikipediaId": "191208"
+    },
+    {
+      "name": "Robert Boyle",
+      "occupation": "CHEMIST",
+      "wikipediaId": "50237"
+    },
+    {
+      "name": "Anacreon",
+      "occupation": "WRITER",
+      "wikipediaId": "951026"
+    },
+    {
+      "name": "Judith Butler",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "148809"
+    },
+    {
+      "name": "Anton Bruckner",
+      "occupation": "COMPOSER",
+      "wikipediaId": "44012"
+    },
+    {
+      "name": "Fran?ois Villon",
+      "occupation": "WRITER",
+      "wikipediaId": "44207"
+    },
+    {
+      "name": "Mary Leakey",
+      "occupation": "ANTHROPOLOGIST",
+      "wikipediaId": "677297"
+    },
+    {
+      "name": "Fra Angelico",
+      "occupation": "ARTIST",
+      "wikipediaId": "11457"
+    },
+    {
+      "name": "Diego Vel¨¢zquez",
+      "occupation": "ARTIST",
+      "wikipediaId": "77423"
+    },
+    {
+      "name": "Grace Hopper",
+      "occupation": "COMPUTER SCIENTIST",
+      "wikipediaId": "12590"
+    },
+    {
+      "name": "Andr¨¦ Gide",
+      "occupation": "WRITER",
+      "wikipediaId": "1058"
+    },
+    {
+      "name": "Comenius",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "171133"
+    },
+    {
+      "name": "Jody Williams",
+      "occupation": "SOCIAL ACTIVIST",
+      "wikipediaId": "314124"
+    },
+    {
+      "name": "Paul Verlaine",
+      "occupation": "WRITER",
+      "wikipediaId": "155265"
+    },
+    {
+      "name": "Jean Sibelius",
+      "occupation": "COMPOSER",
+      "wikipediaId": "49644"
+    },
+    {
+      "name": "Sojourner Truth",
+      "occupation": "SOCIAL ACTIVIST",
+      "wikipediaId": "29305"
+    },
+    {
+      "name": "Gustave Flaubert",
+      "occupation": "WRITER",
+      "wikipediaId": "12307"
+    },
+    {
+      "name": "Albert Schweitzer",
+      "occupation": "PHYSICIAN",
+      "wikipediaId": "1029"
+    },
+    {
+      "name": "Vandana Shiva",
+      "occupation": "SOCIAL ACTIVIST",
+      "wikipediaId": "80072"
+    },
+    {
+      "name": "Bartolomeu Dias",
+      "occupation": "EXPLORER",
+      "wikipediaId": "45592"
+    },
+    {
+      "name": "Antisthenes",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "98367"
+    },
+    {
+      "name": "Stephenie Meyer",
+      "occupation": "WRITER",
+      "wikipediaId": "4484462"
+    },
+    {
+      "name": "Giorgione",
+      "occupation": "PAINTER",
+      "wikipediaId": "140709"
+    },
+    {
+      "name": "Marcel Duchamp",
+      "occupation": "ARTIST",
+      "wikipediaId": "42650"
+    },
+    {
+      "name": "Betty Ford",
+      "occupation": "SOCIAL ACTIVIST",
+      "wikipediaId": "290192"
+    },
+    {
+      "name": "Gustave Courbet",
+      "occupation": "PAINTER",
+      "wikipediaId": "209274"
+    },
+    {
+      "name": "Pierre-Simon Laplace",
+      "occupation": "MATHEMATICIAN",
+      "wikipediaId": "344783"
+    },
+    {
+      "name": "Maya Angelou",
+      "occupation": "WRITER",
+      "wikipediaId": "288140"
+    },
+    {
+      "name": "Knut Hamsun",
+      "occupation": "WRITER",
+      "wikipediaId": "17461"
+    },
+    {
+      "name": "Nicolas Poussin",
+      "occupation": "PAINTER",
+      "wikipediaId": "62131"
+    },
+    {
+      "name": "Matilde Camus",
+      "occupation": "WRITER",
+      "wikipediaId": "8982686"
+    },
+    {
+      "name": "Erich Fromm",
+      "occupation": "PSYCHOLOGIST",
+      "wikipediaId": "45343"
+    },
+    {
+      "name": "Pieter Brueghel the Elder",
+      "occupation": "PAINTER",
+      "wikipediaId": "64384"
+    },
+    {
+      "name": "Am¨¦lie Nothomb",
+      "occupation": "WRITER",
+      "wikipediaId": "1455538"
+    },
+    {
+      "name": "Jacques Offenbach",
+      "occupation": "COMPOSER",
+      "wikipediaId": "65414"
+    },
+    {
+      "name": "Anicius Manlius Severinus Boethius",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "195684"
+    },
+    {
+      "name": "Betty Friedan",
+      "occupation": "WRITER",
+      "wikipediaId": "253063"
+    },
+    {
+      "name": "John Milton",
+      "occupation": "WRITER",
+      "wikipediaId": "16215"
+    },
+    {
+      "name": "Henry Dunant",
+      "occupation": "SOCIAL ACTIVIST",
+      "wikipediaId": "36845"
+    },
+    {
+      "name": "Cornelia Funke",
+      "occupation": "WRITER",
+      "wikipediaId": "1698400"
+    },
+    {
+      "name": "Leone Battista Alberti",
+      "occupation": "ARCHITECT",
+      "wikipediaId": "18031"
+    },
+    {
+      "name": "Walter Scott",
+      "occupation": "WRITER",
+      "wikipediaId": "27884"
+    },
+    {
+      "name": "Bella Akhmadulina",
+      "occupation": "WRITER",
+      "wikipediaId": "2079115"
+    },
+    {
+      "name": "William Faulkner",
+      "occupation": "WRITER",
+      "wikipediaId": "33718"
+    },
+    {
+      "name": "Wassily Kandinsky",
+      "occupation": "ARTIST",
+      "wikipediaId": "33820"
+    },
+    {
+      "name": "Mary Blair",
+      "occupation": "ARTIST",
+      "wikipediaId": "2081628"
+    },
+    {
+      "name": "Jacques Cartier",
+      "occupation": "EXPLORER",
+      "wikipediaId": "70602"
+    },
+    {
+      "name": "Nagarjuna",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "22149"
+    },
+    {
+      "name": "Elizabeth Blackburn",
+      "occupation": "BIOLOGIST",
+      "wikipediaId": "989870"
+    },
+    {
+      "name": "Ibn Battuta",
+      "occupation": "EXPLORER",
+      "wikipediaId": "15229"
+    },
+    {
+      "name": "Ammianus Marcellinus",
+      "occupation": "WRITER",
+      "wikipediaId": "1767"
+    },
+    {
+      "name": "Svetlana Savitskaya",
+      "occupation": "ASTRONAUT",
+      "wikipediaId": "192137"
+    },
+    {
+      "name": "Sallust",
+      "occupation": "HISTORIAN",
+      "wikipediaId": "161420"
+    },
+    {
+      "name": "Al-Ghazali",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "146607"
+    },
+    {
+      "name": "Mother Jones",
+      "occupation": "SOCIAL ACTIVIST",
+      "wikipediaId": "249414"
+    },
+    {
+      "name": "Philo",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "210191"
+    },
+    {
+      "name": "Diophantus",
+      "occupation": "MATHEMATICIAN",
+      "wikipediaId": "9110"
+    },
+    {
+      "name": "Zilda Arns",
+      "occupation": "PHYSICIAN",
+      "wikipediaId": "25792280"
+    },
+    {
+      "name": "B¨¦la Bart¨®k",
+      "occupation": "COMPOSER",
+      "wikipediaId": "4527"
+    },
+    {
+      "name": "Anthony of Padua",
+      "occupation": "PHYSICIAN",
+      "wikipediaId": "86895"
+    },
+    {
+      "name": "Yelena Bonner",
+      "occupation": "SOCIAL ACTIVIST",
+      "wikipediaId": "1257117"
+    },
+    {
+      "name": "H. P. Lovecraft",
+      "occupation": "WRITER",
+      "wikipediaId": "13509"
+    },
+    {
+      "name": "John the Evangelist",
+      "occupation": "WRITER",
+      "wikipediaId": "16555"
+    },
+    {
+      "name": "Nora Ephron",
+      "occupation": "WRITER",
+      "wikipediaId": "226199"
+    },
+    {
+      "name": "Nicholas of Cusa",
+      "occupation": "MATHEMATICIAN",
+      "wikipediaId": "282522"
+    },
+    {
+      "name": "Antonio Salieri",
+      "occupation": "COMPOSER",
+      "wikipediaId": "2241"
+    },
+    {
+      "name": "Naomi Klein",
+      "occupation": "WRITER",
+      "wikipediaId": "22068"
+    },
+    {
+      "name": "Abu Nuwas",
+      "occupation": "WRITER",
+      "wikipediaId": "654507"
+    },
+    {
+      "name": "Octave Mirbeau",
+      "occupation": "WRITER",
+      "wikipediaId": "153994"
+    },
+    {
+      "name": "Ayaan Hirsi Ali",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "870045"
+    },
+    {
+      "name": "Giuseppe Arcimboldo",
+      "occupation": "ARTIST",
+      "wikipediaId": "30876030"
+    },
+    {
+      "name": "Jean Racine",
+      "occupation": "WRITER",
+      "wikipediaId": "52201"
+    },
+    {
+      "name": "Suzanne Collins",
+      "occupation": "WRITER",
+      "wikipediaId": "4196525"
+    },
+    {
+      "name": "Alvar Aalto",
+      "occupation": "ARCHITECT",
+      "wikipediaId": "2009"
+    },
+    {
+      "name": "Jean-Baptiste Lamarck",
+      "occupation": "BIOLOGIST",
+      "wikipediaId": "145704"
+    },
+    {
+      "name": "Anna Gavalda",
+      "occupation": "WRITER",
+      "wikipediaId": "3035988"
+    },
+    {
+      "name": "Antoine de Saint-Exup¨¦ry",
+      "occupation": "WRITER",
+      "wikipediaId": "63174"
+    },
+    {
+      "name": "Ivan Turgenev",
+      "occupation": "WRITER",
+      "wikipediaId": "180913"
+    },
+    {
+      "name": "Arundhati Roy",
+      "occupation": "WRITER",
+      "wikipediaId": "178759"
+    },
+    {
+      "name": "Bernhard Riemann",
+      "occupation": "MATHEMATICIAN",
+      "wikipediaId": "41980"
+    },
+    {
+      "name": "Charles Bukowski",
+      "occupation": "WRITER",
+      "wikipediaId": "59600"
+    },
+    {
+      "name": "Anousheh Ansari",
+      "occupation": "ENGINEER",
+      "wikipediaId": "754409"
+    },
+    {
+      "name": "Georg Philipp Telemann",
+      "occupation": "COMPOSER",
+      "wikipediaId": "13062"
+    },
+    {
+      "name": "Paul Klee",
+      "occupation": "PAINTER",
+      "wikipediaId": "80441"
+    },
+    {
+      "name": "Elvira Lindo",
+      "occupation": "WRITER",
+      "wikipediaId": "4674017"
+    },
+    {
+      "name": "Guy de Maupassant",
+      "occupation": "WRITER",
+      "wikipediaId": "12274"
+    },
+    {
+      "name": "Erich Maria Remarque",
+      "occupation": "WRITER",
+      "wikipediaId": "63187"
+    },
+    {
+      "name": "Sally Ride",
+      "occupation": "ASTRONAUT",
+      "wikipediaId": "94289"
+    },
+    {
+      "name": "Dio Cassius",
+      "occupation": "HISTORIAN",
+      "wikipediaId": "159964"
+    },
+    {
+      "name": "Malcolm X",
+      "occupation": "SOCIAL ACTIVIST",
+      "wikipediaId": "20796"
+    },
+    {
+      "name": "Kalpana Chawla",
+      "occupation": "ASTRONAUT",
+      "wikipediaId": "177537"
+    },
+    {
+      "name": "Paolo Veronese",
+      "occupation": "PAINTER",
+      "wikipediaId": "236906"
+    },
+    {
+      "name": "Anatole France",
+      "occupation": "WRITER",
+      "wikipediaId": "1057"
+    },
+    {
+      "name": "Taslima Nasrin",
+      "occupation": "WRITER",
+      "wikipediaId": "558698"
+    },
+    {
+      "name": "Diogenes Apolloniates",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "222779"
+    },
+    {
+      "name": "Piet Mondrian",
+      "occupation": "PAINTER",
+      "wikipediaId": "4865795"
+    },
+    {
+      "name": "Carol W. Greider",
+      "occupation": "BIOLOGIST",
+      "wikipediaId": "8147440"
+    },
+    {
+      "name": "Nasreddin",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "21269"
+    },
+    {
+      "name": "Pyrrho",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "140651"
+    },
+    {
+      "name": "Elif ?afak",
+      "occupation": "WRITER",
+      "wikipediaId": "5976869"
+    },
+    {
+      "name": "Mikhail Bakunin",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "58198"
+    },
+    {
+      "name": "Milton Friedman",
+      "occupation": "ECONOMIST",
+      "wikipediaId": "19640"
+    },
+    {
+      "name": "Samantha Smith",
+      "occupation": "SOCIAL ACTIVIST",
+      "wikipediaId": "162279"
+    },
+    {
+      "name": "Clement of Alexandria",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "7342"
+    },
+    {
+      "name": "Abraham Maslow",
+      "occupation": "PSYCHOLOGIST",
+      "wikipediaId": "301882"
+    },
+    {
+      "name": "Luc¨ªa Etxebarr¨ªa",
+      "occupation": "WRITER",
+      "wikipediaId": "2560711"
+    },
+    {
+      "name": "Edmund Husserl",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "9518"
+    },
+    {
+      "name": "Joseph Conrad",
+      "occupation": "WRITER",
+      "wikipediaId": "15823"
+    },
+    {
+      "name": "Sunita Williams",
+      "occupation": "ASTRONAUT",
+      "wikipediaId": "2377150"
+    },
+    {
+      "name": "Rudolf Diesel",
+      "occupation": "INVENTOR",
+      "wikipediaId": "26035"
+    },
+    {
+      "name": "Domenico Scarlatti",
+      "occupation": "COMPOSER",
+      "wikipediaId": "44656"
+    },
+    {
+      "name": "Kiran Desai",
+      "occupation": "WRITER",
+      "wikipediaId": "4111450"
+    },
+    {
+      "name": "Ennio Morricone",
+      "occupation": "COMPOSER",
+      "wikipediaId": "10277"
+    },
+    {
+      "name": "Polykleitos",
+      "occupation": "SCULPTOR",
+      "wikipediaId": "186948"
+    },
+    {
+      "name": "Tawakel Karman",
+      "occupation": "SOCIAL ACTIVIST",
+      "wikipediaId": "30688714"
+    },
+    {
+      "name": "Lysippos",
+      "occupation": "SCULPTOR",
+      "wikipediaId": "657094"
+    },
+    {
+      "name": "Leif Ericson",
+      "occupation": "EXPLORER",
+      "wikipediaId": "146803"
+    },
+    {
+      "name": "Leymah Gbowee",
+      "occupation": "SOCIAL ACTIVIST",
+      "wikipediaId": "28418433"
+    },
+    {
+      "name": "S?ren Kierkegaard",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "27069"
+    },
+    {
+      "name": "Sergei Rachmaninoff",
+      "occupation": "COMPOSER",
+      "wikipediaId": "99340"
+    },
+    {
+      "name": "Rachel Corrie",
+      "occupation": "SOCIAL ACTIVIST",
+      "wikipediaId": "197517"
+    },
+    {
+      "name": "Jean Cocteau",
+      "occupation": "WRITER",
+      "wikipediaId": "15837"
+    },
+    {
+      "name": "Vladimir Vladimirovich Nabokov",
+      "occupation": "WRITER",
+      "wikipediaId": "32442"
+    },
+    {
+      "name": "Yi So-yeon",
+      "occupation": "ASTRONAUT",
+      "wikipediaId": "8604960"
+    },
+    {
+      "name": "J¨¹rgen Habermas",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "16288"
+    },
+    {
+      "name": "Pierre Curie",
+      "occupation": "PHYSICIST",
+      "wikipediaId": "24509"
+    },
+    {
+      "name": "Linda Maria Baros",
+      "occupation": "WRITER",
+      "wikipediaId": "17507160"
+    },
+    {
+      "name": "Stefan Zweig",
+      "occupation": "WRITER",
+      "wikipediaId": "100224"
+    },
+    {
+      "name": "Dmitri Shostakovich",
+      "occupation": "COMPOSER",
+      "wikipediaId": "8520"
+    },
+    {
+      "name": "Liu Yang",
+      "occupation": "ASTRONAUT",
+      "wikipediaId": "36135035"
+    },
+    {
+      "name": "Maurice Maeterlinck",
+      "occupation": "WRITER",
+      "wikipediaId": "162198"
+    },
+    {
+      "name": "Leonhard Euler",
+      "occupation": "MATHEMATICIAN",
+      "wikipediaId": "17902"
+    },
+    {
+      "name": "Malala Yousafzai",
+      "occupation": "SOCIAL ACTIVIST",
+      "wikipediaId": "33983258"
+    },
+    {
+      "name": "Martial",
+      "occupation": "WRITER",
+      "wikipediaId": "97103"
+    },
+    {
+      "name": "Guillaume Apollinaire",
+      "occupation": "WRITER",
+      "wikipediaId": "62013"
+    },
+    {
+      "name": "John Dewey",
+      "occupation": "PSYCHOLOGIST",
+      "wikipediaId": "16187"
+    },
+    {
+      "name": "George Berkeley",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "11958"
+    },
+    {
+      "name": "Lucian",
+      "occupation": "WRITER",
+      "wikipediaId": "165457"
+    },
+    {
+      "name": "Camille Pissarro",
+      "occupation": "PAINTER",
+      "wikipediaId": "7434"
+    },
+    {
+      "name": "Paulo Coelho",
+      "occupation": "WRITER",
+      "wikipediaId": "65145"
+    },
+    {
+      "name": "Theodor Mommsen",
+      "occupation": "ARCHAEOLOGIST",
+      "wikipediaId": "85762"
+    },
+    {
+      "name": "Erik Satie",
+      "occupation": "COMPOSER",
+      "wikipediaId": "9956"
+    },
+    {
+      "name": "Leonard Cohen",
+      "occupation": "WRITER",
+      "wikipediaId": "19965375"
+    },
+    {
+      "name": "John Steinbeck",
+      "occupation": "WRITER",
+      "wikipediaId": "15825"
+    },
+    {
+      "name": "George Gershwin",
+      "occupation": "COMPOSER",
+      "wikipediaId": "13066"
+    },
+    {
+      "name": "Ferdowsi",
+      "occupation": "WRITER",
+      "wikipediaId": "193580"
+    },
+    {
+      "name": "Henry Purcell",
+      "occupation": "COMPOSER",
+      "wikipediaId": "14135"
+    },
+    {
+      "name": "Thomas Malthus",
+      "occupation": "ECONOMIST",
+      "wikipediaId": "31468"
+    },
+    {
+      "name": "Johann Gottlieb Fichte",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "12007"
+    },
+    {
+      "name": "Donato Bramante",
+      "occupation": "ARCHITECT",
+      "wikipediaId": "219366"
+    },
+    {
+      "name": "Neil Armstrong",
+      "occupation": "ASTRONAUT",
+      "wikipediaId": "21247"
+    },
+    {
+      "name": "Antoine Henri Becquerel",
+      "occupation": "PHYSICIST",
+      "wikipediaId": "53711"
+    },
+    {
+      "name": "Padmasambhava",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "197386"
+    },
+    {
+      "name": "Jean-Baptiste Lully",
+      "occupation": "COMPOSER",
+      "wikipediaId": "23474985"
+    },
+    {
+      "name": "Camille Saint-Sa?ns",
+      "occupation": "COMPOSER",
+      "wikipediaId": "48927"
+    },
+    {
+      "name": "Gustave Dor¨¦",
+      "occupation": "PAINTER",
+      "wikipediaId": "266334"
+    },
+    {
+      "name": "Giorgio Vasari",
+      "occupation": "WRITER",
+      "wikipediaId": "102036"
+    },
+    {
+      "name": "Heinrich B?ll",
+      "occupation": "WRITER",
+      "wikipediaId": "82384"
+    },
+    {
+      "name": "Aristippus",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "252342"
+    },
+    {
+      "name": "Ludwig Andreas Feuerbach",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "177569"
+    },
+    {
+      "name": "Novalis",
+      "occupation": "WRITER",
+      "wikipediaId": "214866"
+    },
+    {
+      "name": "Carl Maria von Weber",
+      "occupation": "COMPOSER",
+      "wikipediaId": "45190"
+    },
+    {
+      "name": "Romain Rolland",
+      "occupation": "WRITER",
+      "wikipediaId": "236590"
+    },
+    {
+      "name": "David Hilbert",
+      "occupation": "MATHEMATICIAN",
+      "wikipediaId": "8302"
+    },
+    {
+      "name": "Cimabue",
+      "occupation": "ARTIST",
+      "wikipediaId": "6991"
+    },
+    {
+      "name": "Tomaso Albinoni",
+      "occupation": "COMPOSER",
+      "wikipediaId": "31040"
+    },
+    {
+      "name": "Apelles",
+      "occupation": "PAINTER",
+      "wikipediaId": "187245"
+    },
+    {
+      "name": "Marcus Terentius Varro",
+      "occupation": "WRITER",
+      "wikipediaId": "235965"
+    },
+    {
+      "name": "Modest Petrovich Mussorgsky",
+      "occupation": "COMPOSER",
+      "wikipediaId": "64710"
+    },
+    {
+      "name": "Archilochus",
+      "occupation": "WRITER",
+      "wikipediaId": "78336"
+    },
+    {
+      "name": "Giovanni Pierluigi da Palestrina",
+      "occupation": "COMPOSER",
+      "wikipediaId": "12776"
+    },
+    {
+      "name": "Charles Babbage",
+      "occupation": "INVENTOR",
+      "wikipediaId": "5698"
+    },
+    {
+      "name": "Andrea Mantegna",
+      "occupation": "PAINTER",
+      "wikipediaId": "214213"
+    },
+    {
+      "name": "Joseph Fourier",
+      "occupation": "MATHEMATICIAN",
+      "wikipediaId": "25767401"
+    },
+    {
+      "name": "Joseph Louis Lagrange",
+      "occupation": "MATHEMATICIAN",
+      "wikipediaId": "87793"
+    },
+    {
+      "name": "Cai Lun",
+      "occupation": "INVENTOR",
+      "wikipediaId": "140955"
+    },
+    {
+      "name": "Frederick II of Prussia",
+      "occupation": "WRITER",
+      "wikipediaId": "99613"
+    },
+    {
+      "name": "Gregor Mendel",
+      "occupation": "BIOLOGIST",
+      "wikipediaId": "12562"
+    },
+    {
+      "name": "Gaetano Donizetti",
+      "occupation": "COMPOSER",
+      "wikipediaId": "37934"
+    },
+    {
+      "name": "Johann Heinrich Pestalozzi",
+      "occupation": "SOCIAL ACTIVIST",
+      "wikipediaId": "605735"
+    },
+    {
+      "name": "Nicholas Flamel",
+      "occupation": "WRITER",
+      "wikipediaId": "204975"
+    },
+    {
+      "name": "Walter Benjamin",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "227111"
+    },
+    {
+      "name": "Christoph Willibald Gluck",
+      "occupation": "COMPOSER",
+      "wikipediaId": "99636"
+    },
+    {
+      "name": "Apollonius of Rhodes",
+      "occupation": "WRITER",
+      "wikipediaId": "314182"
+    },
+    {
+      "name": "Elias Canetti",
+      "occupation": "WRITER",
+      "wikipediaId": "9505"
+    },
+    {
+      "name": "Sinan",
+      "occupation": "ARCHITECT",
+      "wikipediaId": "561874"
+    },
+    {
+      "name": "Archytas",
+      "occupation": "MATHEMATICIAN",
+      "wikipediaId": "243369"
+    },
+    {
+      "name": "Herbert Spencer",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "248859"
+    },
+    {
+      "name": "Vincenzo Bellini",
+      "occupation": "COMPOSER",
+      "wikipediaId": "32668"
+    },
+    {
+      "name": "Zhu Xi",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "244468"
+    },
+    {
+      "name": "Jean-Paul Marat",
+      "occupation": "SOCIAL ACTIVIST",
+      "wikipediaId": "62182"
+    },
+    {
+      "name": "Mozi",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "196578"
+    },
+    {
+      "name": "Gustav I of Sweden",
+      "occupation": "SOCIAL ACTIVIST",
+      "wikipediaId": "49109"
+    },
+    {
+      "name": "Yukio Mishima",
+      "occupation": "WRITER",
+      "wikipediaId": "101631"
+    },
+    {
+      "name": "Theocritus",
+      "occupation": "WRITER",
+      "wikipediaId": "152771"
+    },
+    {
+      "name": "Jacques Lacan",
+      "occupation": "PSYCHOLOGIST",
+      "wikipediaId": "16153"
+    },
+    {
+      "name": "Nikolai Rimsky-Korsakov",
+      "occupation": "COMPOSER",
+      "wikipediaId": "75847"
+    },
+    {
+      "name": "Henri Poincar¨¦",
+      "occupation": "MATHEMATICIAN",
+      "wikipediaId": "48740"
+    },
+    {
+      "name": "Posidonius",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "87868"
+    },
+    {
+      "name": "John of Damascus",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "42927"
+    },
+    {
+      "name": "Karl Benz",
+      "occupation": "INVENTOR",
+      "wikipediaId": "16912"
+    },
+    {
+      "name": "Carl Orff",
+      "occupation": "COMPOSER",
+      "wikipediaId": "57634"
+    },
+    {
+      "name": "Mikhail Lermontov",
+      "occupation": "WRITER",
+      "wikipediaId": "185576"
+    },
+    {
+      "name": "Vilfredo Pareto",
+      "occupation": "ECONOMIST",
+      "wikipediaId": "32680"
+    },
+    {
+      "name": "Apollonius of Perga",
+      "occupation": "MATHEMATICIAN",
+      "wikipediaId": "257242"
+    },
+    {
+      "name": "Antonio Gramsci",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "56244"
+    },
+    {
+      "name": "Torquato Tasso",
+      "occupation": "WRITER",
+      "wikipediaId": "48227"
+    },
+    {
+      "name": "Paul C¨¦zanne",
+      "occupation": "PAINTER",
+      "wikipediaId": "24472"
+    },
+    {
+      "name": "Albert Speer",
+      "occupation": "ARCHITECT",
+      "wikipediaId": "954"
+    },
+    {
+      "name": "Pierre Corneille",
+      "occupation": "WRITER",
+      "wikipediaId": "58193"
+    },
+    {
+      "name": "Aldous Huxley",
+      "occupation": "WRITER",
+      "wikipediaId": "628"
+    },
+    {
+      "name": "Anton van Leeuwenhoek",
+      "occupation": "BIOLOGIST",
+      "wikipediaId": "42001"
+    },
+    {
+      "name": "Athanasius of Alexandria",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "3225"
+    },
+    {
+      "name": "Niels Henrik Abel",
+      "occupation": "MATHEMATICIAN",
+      "wikipediaId": "21573"
+    },
+    {
+      "name": "Karl Jaspers",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "332245"
+    },
+    {
+      "name": "Constantine VII",
+      "occupation": "WRITER",
+      "wikipediaId": "253480"
+    },
+    {
+      "name": "Callimachus",
+      "occupation": "WRITER",
+      "wikipediaId": "97080"
+    },
+    {
+      "name": "Alcaeus",
+      "occupation": "WRITER",
+      "wikipediaId": "1577"
+    },
+    {
+      "name": "Andr¨¦ Breton",
+      "occupation": "WRITER",
+      "wikipediaId": "55167"
+    },
+    {
+      "name": "August Strindberg",
+      "occupation": "WRITER",
+      "wikipediaId": "49645"
+    },
+    {
+      "name": "Jean-Fran?ois Champollion",
+      "occupation": "ARCHAEOLOGIST",
+      "wikipediaId": "55434"
+    },
+    {
+      "name": "Walt Whitman",
+      "occupation": "WRITER",
+      "wikipediaId": "33870"
+    },
+    {
+      "name": "Sully Prudhomme",
+      "occupation": "WRITER",
+      "wikipediaId": "50722"
+    },
+    {
+      "name": "Yasunari Kawabata",
+      "occupation": "WRITER",
+      "wikipediaId": "291698"
+    },
+    {
+      "name": "¨¦variste Galois",
+      "occupation": "MATHEMATICIAN",
+      "wikipediaId": "9815"
+    },
+    {
+      "name": "Henry the Navigator",
+      "occupation": "EXPLORER",
+      "wikipediaId": "14092"
+    },
+    {
+      "name": "E.T.A. Hoffmann",
+      "occupation": "WRITER",
+      "wikipediaId": "10151"
+    },
+    {
+      "name": "Abel Tasman",
+      "occupation": "EXPLORER",
+      "wikipediaId": "1988"
+    },
+    {
+      "name": "Fr¨¦d¨¦ric Mistral",
+      "occupation": "WRITER",
+      "wikipediaId": "7628795"
+    },
+    {
+      "name": "Hendrik Lorentz",
+      "occupation": "PHYSICIST",
+      "wikipediaId": "88183"
+    },
+    {
+      "name": "Giovanni Bellini",
+      "occupation": "PAINTER",
+      "wikipediaId": "214193"
+    },
+    {
+      "name": "Vangelis",
+      "occupation": "COMPOSER",
+      "wikipediaId": "32472"
+    },
+    {
+      "name": "Truman Capote",
+      "occupation": "WRITER",
+      "wikipediaId": "155736"
+    },
+    {
+      "name": "Andrea del Verrocchio",
+      "occupation": "PAINTER",
+      "wikipediaId": "214865"
+    },
+    {
+      "name": "Gregory of Nazianzus",
+      "occupation": "PHYSICIAN",
+      "wikipediaId": "13172"
+    },
+    {
+      "name": "Wilhelm von Humboldt",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "33110"
+    },
+    {
+      "name": "Carl von Clausewitz",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "6066"
+    },
+    {
+      "name": "Vesalius",
+      "occupation": "PHYSICIAN",
+      "wikipediaId": "32491"
+    },
+    {
+      "name": "Pope Silvester II",
+      "occupation": "MATHEMATICIAN",
+      "wikipediaId": "24614"
+    },
+    {
+      "name": "Cyril of Alexandria",
+      "occupation": "PHYSICIAN",
+      "wikipediaId": "7383"
+    },
+    {
+      "name": "Jean-Philippe Rameau",
+      "occupation": "COMPOSER",
+      "wikipediaId": "152682"
+    },
+    {
+      "name": "Boris Pasternak",
+      "occupation": "WRITER",
+      "wikipediaId": "4667"
+    },
+    {
+      "name": "Hafez",
+      "occupation": "WRITER",
+      "wikipediaId": "204260"
+    },
+    {
+      "name": "Charles-Augustin de Coulomb",
+      "occupation": "PHYSICIST",
+      "wikipediaId": "211439"
+    },
+    {
+      "name": "Marcus Annaeus Lucanus",
+      "occupation": "WRITER",
+      "wikipediaId": "53926"
+    },
+    {
+      "name": "Bede",
+      "occupation": "HISTORIAN",
+      "wikipediaId": "4041"
+    },
+    {
+      "name": "Gustav Klimt",
+      "occupation": "PAINTER",
+      "wikipediaId": "12425"
+    },
+    {
+      "name": "Pytheas",
+      "occupation": "EXPLORER",
+      "wikipediaId": "23348"
+    },
+    {
+      "name": "Pierre Bourdieu",
+      "occupation": "SOCIOLOGIST",
+      "wikipediaId": "109275"
+    },
+    {
+      "name": "Ernst Haeckel",
+      "occupation": "BIOLOGIST",
+      "wikipediaId": "9668"
+    },
+    {
+      "name": "Arnold Schoenberg",
+      "occupation": "COMPOSER",
+      "wikipediaId": "67025"
+    },
+    {
+      "name": "John Napier",
+      "occupation": "MATHEMATICIAN",
+      "wikipediaId": "15993"
+    },
+    {
+      "name": "Daniel Bernoulli",
+      "occupation": "PHYSICIST",
+      "wikipediaId": "46784"
+    },
+    {
+      "name": "Henry David Thoreau",
+      "occupation": "WRITER",
+      "wikipediaId": "43421"
+    },
+    {
+      "name": "Porphyry",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "794399"
+    },
+    {
+      "name": "Orlande de Lassus",
+      "occupation": "COMPOSER",
+      "wikipediaId": "185691"
+    },
+    {
+      "name": "Roger van der Weyden",
+      "occupation": "ARTIST",
+      "wikipediaId": "192488"
+    },
+    {
+      "name": "Gioacchino Rossini",
+      "occupation": "COMPOSER",
+      "wikipediaId": "12406"
+    },
+    {
+      "name": "Alcuin",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "1408"
+    },
+    {
+      "name": "Egon Schiele",
+      "occupation": "PAINTER",
+      "wikipediaId": "50835"
+    },
+    {
+      "name": "Friedrich H?lderlin",
+      "occupation": "WRITER",
+      "wikipediaId": "162742"
+    },
+    {
+      "name": "T. S. Eliot",
+      "occupation": "WRITER",
+      "wikipediaId": "30273"
+    },
+    {
+      "name": "Max Ernst",
+      "occupation": "PAINTER",
+      "wikipediaId": "42649"
+    },
+    {
+      "name": "Geber",
+      "occupation": "CHEMIST",
+      "wikipediaId": "63140"
+    },
+    {
+      "name": "Kurt G?del",
+      "occupation": "MATHEMATICIAN",
+      "wikipediaId": "16736"
+    },
+    {
+      "name": "Gotthold Ephraim Lessing",
+      "occupation": "WRITER",
+      "wikipediaId": "12305"
+    },
+    {
+      "name": "Edward Jenner",
+      "occupation": "PHYSICIAN",
+      "wikipediaId": "9506"
+    },
+    {
+      "name": "Khalil Gibran",
+      "occupation": "WRITER",
+      "wikipediaId": "182080"
+    },
+    {
+      "name": "Giovanni Pico della Mirandola",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "152575"
+    },
+    {
+      "name": "Frans Hals",
+      "occupation": "PAINTER",
+      "wikipediaId": "46089"
+    },
+    {
+      "name": "Theodor W. Adorno",
+      "occupation": "SOCIOLOGIST",
+      "wikipediaId": "30391"
+    },
+    {
+      "name": "Georges Braque",
+      "occupation": "PAINTER",
+      "wikipediaId": "12317"
+    },
+    {
+      "name": "Ludovico Ariosto",
+      "occupation": "WRITER",
+      "wikipediaId": "17901"
+    },
+    {
+      "name": "William Herschel",
+      "occupation": "ASTRONOMER",
+      "wikipediaId": "33971"
+    },
+    {
+      "name": "Lu Xun",
+      "occupation": "WRITER",
+      "wikipediaId": "65861"
+    },
+    {
+      "name": "Pierre-Joseph Proudhon",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "49944"
+    },
+    {
+      "name": "Paolo Uccello",
+      "occupation": "PAINTER",
+      "wikipediaId": "24067"
+    },
+    {
+      "name": "Claude Debussy",
+      "occupation": "COMPOSER",
+      "wikipediaId": "6260"
+    },
+    {
+      "name": "Simonides of Ceos",
+      "occupation": "WRITER",
+      "wikipediaId": "78375"
+    },
+    {
+      "name": "Louis Braille",
+      "occupation": "INVENTOR",
+      "wikipediaId": "61410"
+    },
+    {
+      "name": "Appian",
+      "occupation": "WRITER",
+      "wikipediaId": "447030"
+    },
+    {
+      "name": "Melissus of Samos",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "489002"
+    },
+    {
+      "name": "Roland Barthes",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "174415"
+    },
+    {
+      "name": "Emiliano Zapata",
+      "occupation": "SOCIAL ACTIVIST",
+      "wikipediaId": "86692"
+    },
+    {
+      "name": "Fran?ois-Ren¨¦ de Chateaubriand",
+      "occupation": "WRITER",
+      "wikipediaId": "165723"
+    },
+    {
+      "name": "David Livingstone",
+      "occupation": "EXPLORER",
+      "wikipediaId": "53528"
+    },
+    {
+      "name": "Myron",
+      "occupation": "SCULPTOR",
+      "wikipediaId": "82512"
+    },
+    {
+      "name": "William Harvey",
+      "occupation": "PHYSICIAN",
+      "wikipediaId": "50203"
+    },
+    {
+      "name": "Johannes Scotus Eriugena",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "1082384"
+    },
+    {
+      "name": "Livius Andronicus",
+      "occupation": "WRITER",
+      "wikipediaId": "185220"
+    },
+    {
+      "name": "Jacques Derrida",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "53255"
+    },
+    {
+      "name": "Hans Holbein the Younger",
+      "occupation": "ARTIST",
+      "wikipediaId": "48321"
+    },
+    {
+      "name": "St¨¦phane Mallarm¨¦",
+      "occupation": "WRITER",
+      "wikipediaId": "28824"
+    },
+    {
+      "name": "Eug¨¨ne Ionesco",
+      "occupation": "WRITER",
+      "wikipediaId": "72590"
+    },
+    {
+      "name": "Giambattista Vico",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "165190"
+    },
+    {
+      "name": "Sextus Empiricus",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "177582"
+    },
+    {
+      "name": "Lucas Cranach the Elder",
+      "occupation": "ARTIST",
+      "wikipediaId": "79884"
+    },
+    {
+      "name": "Frank Gehry",
+      "occupation": "ARCHITECT",
+      "wikipediaId": "53404"
+    },
+    {
+      "name": "Sextus Propertius",
+      "occupation": "WRITER",
+      "wikipediaId": "769387"
+    },
+    {
+      "name": "Amedeo Avogadro",
+      "occupation": "CHEMIST",
+      "wikipediaId": "42009"
+    },
+    {
+      "name": "Michail Aleksandrovich Sholokhov",
+      "occupation": "WRITER",
+      "wikipediaId": "248333"
+    },
+    {
+      "name": "Gerolamo Cardano",
+      "occupation": "MATHEMATICIAN",
+      "wikipediaId": "13145"
+    },
+    {
+      "name": "Vladimir Mayakovsky",
+      "occupation": "WRITER",
+      "wikipediaId": "162145"
+    },
+    {
+      "name": "Ennius",
+      "occupation": "WRITER",
+      "wikipediaId": "9820"
+    },
+    {
+      "name": "Mikhail Bulgakov",
+      "occupation": "WRITER",
+      "wikipediaId": "39449"
+    },
+    {
+      "name": "Francesco Borromini",
+      "occupation": "ARCHITECT",
+      "wikipediaId": "11125"
+    },
+    {
+      "name": "Alexandre Dumas",
+      "occupation": "WRITER",
+      "wikipediaId": "157272"
+    },
+    {
+      "name": "Richard Dawkins",
+      "occupation": "BIOLOGIST",
+      "wikipediaId": "25867"
+    },
+    {
+      "name": "Carlo Goldoni",
+      "occupation": "WRITER",
+      "wikipediaId": "5790"
+    },
+    {
+      "name": "Georg Cantor",
+      "occupation": "MATHEMATICIAN",
+      "wikipediaId": "12216"
+    },
+    {
+      "name": "Procopius",
+      "occupation": "HISTORIAN",
+      "wikipediaId": "23624"
+    },
+    {
+      "name": "Ralph Waldo Emerson",
+      "occupation": "WRITER",
+      "wikipediaId": "26202"
+    },
+    {
+      "name": "Christopher Marlowe",
+      "occupation": "WRITER",
+      "wikipediaId": "5771"
+    },
+    {
+      "name": "William James",
+      "occupation": "PSYCHOLOGIST",
+      "wikipediaId": "90682"
+    },
+    {
+      "name": "Nestorius",
+      "occupation": "PHYSICIAN",
+      "wikipediaId": "61540"
+    },
+    {
+      "name": "Muhammad al-Idrisi",
+      "occupation": "GEOGRAPHER",
+      "wikipediaId": "420360"
+    },
+    {
+      "name": "Lactantius",
+      "occupation": "WRITER",
+      "wikipediaId": "18385"
+    },
+    {
+      "name": "Isaac Bashevis Singer",
+      "occupation": "WRITER",
+      "wikipediaId": "15511"
+    },
+    {
+      "name": "Friedrich Wilhelm Joseph Schelling",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "177557"
+    },
+    {
+      "name": "Lope de Vega",
+      "occupation": "WRITER",
+      "wikipediaId": "379771"
+    },
+    {
+      "name": "Antonio Canova",
+      "occupation": "ARTIST",
+      "wikipediaId": "2064"
+    },
+    {
+      "name": "Rabindranath Tagore",
+      "occupation": "WRITER",
+      "wikipediaId": "5052533"
+    },
+    {
+      "name": "Joseph John Thomson",
+      "occupation": "PHYSICIST",
+      "wikipediaId": "70085"
+    },
+    {
+      "name": "Johann Gottfried Herder",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "294037"
+    },
+    {
+      "name": "Guido d'Arezzo",
+      "occupation": "COMPOSER",
+      "wikipediaId": "69402"
+    },
+    {
+      "name": "Theodor Herzl",
+      "occupation": "WRITER",
+      "wikipediaId": "8233758"
+    },
+    {
+      "name": "Yuri Gagarin",
+      "occupation": "ASTRONAUT",
+      "wikipediaId": "34226"
+    },
+    {
+      "name": "Gregory of Tours",
+      "occupation": "WRITER",
+      "wikipediaId": "50851"
+    },
+    {
+      "name": "Fernando Pessoa",
+      "occupation": "WRITER",
+      "wikipediaId": "11431"
+    },
+    {
+      "name": "William-Adolphe Bouguereau",
+      "occupation": "PAINTER",
+      "wikipediaId": "399747"
+    },
+    {
+      "name": "Roald Dahl",
+      "occupation": "WRITER",
+      "wikipediaId": "55490"
+    },
+    {
+      "name": "Jean-Fran?ois Millet",
+      "occupation": "PAINTER",
+      "wikipediaId": "16312"
+    },
+    {
+      "name": "Benvenuto Cellini",
+      "occupation": "SCULPTOR",
+      "wikipediaId": "161136"
+    },
+    {
+      "name": "Georges Simenon",
+      "occupation": "WRITER",
+      "wikipediaId": "182032"
+    },
+    {
+      "name": "Arrian",
+      "occupation": "HISTORIAN",
+      "wikipediaId": "101411"
+    },
+    {
+      "name": "Ivan Bunin",
+      "occupation": "WRITER",
+      "wikipediaId": "164425"
+    },
+    {
+      "name": "Alfred Sisley",
+      "occupation": "ARTIST",
+      "wikipediaId": "291939"
+    },
+    {
+      "name": "Xuanzang",
+      "occupation": "EXPLORER",
+      "wikipediaId": "204310"
+    },
+    {
+      "name": "Wernher von Braun",
+      "occupation": "ENGINEER",
+      "wikipediaId": "33783"
+    },
+    {
+      "name": "Sergei Prokofiev",
+      "occupation": "COMPOSER",
+      "wikipediaId": "27681"
+    },
+    {
+      "name": "Henry Cavendish",
+      "occupation": "PHYSICIST",
+      "wikipediaId": "102338"
+    },
+    {
+      "name": "Eudoxus of Cnidus",
+      "occupation": "MATHEMATICIAN",
+      "wikipediaId": "48388"
+    },
+    {
+      "name": "Adam Mickiewicz",
+      "occupation": "WRITER",
+      "wikipediaId": "158252"
+    },
+    {
+      "name": "Jean-Antoine Watteau",
+      "occupation": "PAINTER",
+      "wikipediaId": "242867"
+    },
+    {
+      "name": "Alexis de Tocqueville",
+      "occupation": "HISTORIAN",
+      "wikipediaId": "164153"
+    },
+    {
+      "name": "Heinrich Schliemann",
+      "occupation": "ARCHAEOLOGIST",
+      "wikipediaId": "13628"
+    },
+    {
+      "name": "Anthony van Dyck",
+      "occupation": "PAINTER",
+      "wikipediaId": "294462"
+    },
+    {
+      "name": "Thomas Young",
+      "occupation": "PHYSICIST",
+      "wikipediaId": "51624"
+    },
+    {
+      "name": "Tibullus",
+      "occupation": "WRITER",
+      "wikipediaId": "162217"
+    },
+    {
+      "name": "Vitus Bering",
+      "occupation": "EXPLORER",
+      "wikipediaId": "57931"
+    },
+    {
+      "name": "Alfred Adler",
+      "occupation": "PSYCHOLOGIST",
+      "wikipediaId": "81590"
+    },
+    {
+      "name": "Luigi Galvani",
+      "occupation": "PHYSICIST",
+      "wikipediaId": "88344"
+    },
+    {
+      "name": "Carl Philipp Emanuel Bach",
+      "occupation": "COMPOSER",
+      "wikipediaId": "58237"
+    },
+    {
+      "name": "Charles Fourier",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "237186"
+    },
+    {
+      "name": "Jack Kerouac",
+      "occupation": "WRITER",
+      "wikipediaId": "15890"
+    },
+    {
+      "name": "Gabriel Fahrenheit",
+      "occupation": "PHYSICIST",
+      "wikipediaId": "8663"
+    },
+    {
+      "name": "Gottlieb Daimler",
+      "occupation": "ENGINEER",
+      "wikipediaId": "185490"
+    },
+    {
+      "name": "Edwin Hubble",
+      "occupation": "ASTRONOMER",
+      "wikipediaId": "10489"
+    },
+    {
+      "name": "Henry James",
+      "occupation": "WRITER",
+      "wikipediaId": "83117"
+    },
+    {
+      "name": "Pedro ¨¢lvares Cabral",
+      "occupation": "EXPLORER",
+      "wikipediaId": "246843"
+    },
+    {
+      "name": "Alexander Borodin",
+      "occupation": "COMPOSER",
+      "wikipediaId": "143605"
+    },
+    {
+      "name": "Tommaso Campanella",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "163720"
+    },
+    {
+      "name": "Linus Pauling",
+      "occupation": "CHEMIST",
+      "wikipediaId": "37342"
+    },
+    {
+      "name": "Cassiodorus",
+      "occupation": "WRITER",
+      "wikipediaId": "223318"
+    },
+    {
+      "name": "Robert Musil",
+      "occupation": "WRITER",
+      "wikipediaId": "25701"
+    },
+    {
+      "name": "Jacob Bernoulli",
+      "occupation": "MATHEMATICIAN",
+      "wikipediaId": "64740"
+    },
+    {
+      "name": "M. C. Escher",
+      "occupation": "ARTIST",
+      "wikipediaId": "20127"
+    },
+    {
+      "name": "Henry Miller",
+      "occupation": "WRITER",
+      "wikipediaId": "63083"
+    },
+    {
+      "name": "Aulus Gellius",
+      "occupation": "WRITER",
+      "wikipediaId": "78426"
+    },
+    {
+      "name": "Henryk Sienkiewicz",
+      "occupation": "WRITER",
+      "wikipediaId": "13433"
+    },
+    {
+      "name": "Gerhart Hauptmann",
+      "occupation": "WRITER",
+      "wikipediaId": "230776"
+    },
+    {
+      "name": "Cyrano de Bergerac",
+      "occupation": "WRITER",
+      "wikipediaId": "70369"
+    },
+    {
+      "name": "Jordanes",
+      "occupation": "WRITER",
+      "wikipediaId": "16239"
+    },
+    {
+      "name": "Prodicus",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "98377"
+    },
+    {
+      "name": "Jorge Luis Borges",
+      "occupation": "WRITER",
+      "wikipediaId": "15781"
+    },
+    {
+      "name": "William Wordsworth",
+      "occupation": "WRITER",
+      "wikipediaId": "33925"
+    },
+    {
+      "name": "Luca Pacioli",
+      "occupation": "MATHEMATICIAN",
+      "wikipediaId": "18473"
+    },
+    {
+      "name": "Peter Kropotkin",
+      "occupation": "BIOLOGIST",
+      "wikipediaId": "51074"
+    },
+    {
+      "name": "Chr¨¦tien de Troyes",
+      "occupation": "WRITER",
+      "wikipediaId": "170987"
+    },
+    {
+      "name": "\"William Thomson, 1st Baron Kelvin\"",
+      "occupation": "PHYSICIST",
+      "wikipediaId": "33302"
+    },
+    {
+      "name": "Mikhail Lomonosov",
+      "occupation": "PHYSICIST",
+      "wikipediaId": "63375"
+    },
+    {
+      "name": "Leonard Bernstein",
+      "occupation": "COMPOSER",
+      "wikipediaId": "43282"
+    },
+    {
+      "name": "Paul Val¨¦ry",
+      "occupation": "WRITER",
+      "wikipediaId": "23519"
+    },
+    {
+      "name": "Matthias Gr¨¹newald",
+      "occupation": "PAINTER",
+      "wikipediaId": "306574"
+    },
+    {
+      "name": "Cornelius Nepos",
+      "occupation": "WRITER",
+      "wikipediaId": "652574"
+    },
+    {
+      "name": "K¨¡lid¨¡sa",
+      "occupation": "WRITER",
+      "wikipediaId": "291884"
+    },
+    {
+      "name": "Jos¨¦ Saramago",
+      "occupation": "WRITER",
+      "wikipediaId": "48422"
+    },
+    {
+      "name": "Emanuel Swedenborg",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "224173"
+    },
+    {
+      "name": "Augustin Louis Cauchy",
+      "occupation": "MATHEMATICIAN",
+      "wikipediaId": "1842"
+    },
+    {
+      "name": "Lysias",
+      "occupation": "WRITER",
+      "wikipediaId": "493166"
+    },
+    {
+      "name": "Fran?ois Boucher",
+      "occupation": "PAINTER",
+      "wikipediaId": "44517"
+    },
+    {
+      "name": "Domenico Ghirlandaio",
+      "occupation": "PAINTER",
+      "wikipediaId": "199689"
+    },
+    {
+      "name": "Pausanias",
+      "occupation": "GEOGRAPHER",
+      "wikipediaId": "416255"
+    },
+    {
+      "name": "Th¨¦odore G¨¦ricault",
+      "occupation": "ARTIST",
+      "wikipediaId": "511567"
+    },
+    {
+      "name": "Andrei Rublev",
+      "occupation": "PAINTER",
+      "wikipediaId": "658590"
+    },
+    {
+      "name": "Xun Zi",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "608209"
+    },
+    {
+      "name": "Dieterich Buxtehude",
+      "occupation": "COMPOSER",
+      "wikipediaId": "87145"
+    },
+    {
+      "name": "Joseph Louis Gay-Lussac",
+      "occupation": "CHEMIST",
+      "wikipediaId": "52051"
+    },
+    {
+      "name": "Rudolf Christoph Eucken",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "228637"
+    },
+    {
+      "name": "Richard Feynman",
+      "occupation": "PHYSICIST",
+      "wikipediaId": "25523"
+    },
+    {
+      "name": "Duccio",
+      "occupation": "ARTIST",
+      "wikipediaId": "217057"
+    },
+    {
+      "name": "Werner Heisenberg",
+      "occupation": "PHYSICIST",
+      "wikipediaId": "33130"
+    },
+    {
+      "name": "Bonaventure",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "95429"
+    },
+    {
+      "name": "Marsilio Ficino",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "19963"
+    },
+    {
+      "name": "Alessandro Scarlatti",
+      "occupation": "COMPOSER",
+      "wikipediaId": "2363"
+    },
+    {
+      "name": "John Keats",
+      "occupation": "WRITER",
+      "wikipediaId": "16455"
+    },
+    {
+      "name": "Johann Strauss II",
+      "occupation": "COMPOSER",
+      "wikipediaId": "133392"
+    },
+    {
+      "name": "Percy Bysshe Shelley",
+      "occupation": "WRITER",
+      "wikipediaId": "20502020"
+    },
+    {
+      "name": "Ole R?mer",
+      "occupation": "ASTRONOMER",
+      "wikipediaId": "22459"
+    },
+    {
+      "name": "Luigi Pirandello",
+      "occupation": "WRITER",
+      "wikipediaId": "18707"
+    },
+    {
+      "name": "Wolfram von Eschenbach",
+      "occupation": "WRITER",
+      "wikipediaId": "165337"
+    },
+    {
+      "name": "Max Born",
+      "occupation": "PHYSICIST",
+      "wikipediaId": "61866"
+    },
+    {
+      "name": "Alexander Pope",
+      "occupation": "WRITER",
+      "wikipediaId": "48344"
+    },
+    {
+      "name": "Herbert Marcuse",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "13784"
+    },
+    {
+      "name": "Hans Memling",
+      "occupation": "PAINTER",
+      "wikipediaId": "192503"
+    },
+    {
+      "name": "Alcmaeon of Croton",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "2139512"
+    },
+    {
+      "name": "Carl Rogers",
+      "occupation": "PSYCHOLOGIST",
+      "wikipediaId": "7554"
+    },
+    {
+      "name": "William Butler Yeats",
+      "occupation": "WRITER",
+      "wikipediaId": "33684"
+    },
+    {
+      "name": "Gerardus Mercator",
+      "occupation": "GEOGRAPHER",
+      "wikipediaId": "61002"
+    },
+    {
+      "name": "Ibn Arabi",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "200354"
+    },
+    {
+      "name": "Robert Owen",
+      "occupation": "SOCIAL ACTIVIST",
+      "wikipediaId": "323481"
+    },
+    {
+      "name": "Duns Scotus",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "34293405"
+    },
+    {
+      "name": "Frederick Winslow Taylor",
+      "occupation": "ENGINEER",
+      "wikipediaId": "204995"
+    },
+    {
+      "name": "Wilhelm Ostwald",
+      "occupation": "CHEMIST",
+      "wikipediaId": "34131"
+    },
+    {
+      "name": "Martin Buber",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "228980"
+    },
+    {
+      "name": "Jacques-Yves Cousteau",
+      "occupation": "EXPLORER",
+      "wikipediaId": "16252"
+    },
+    {
+      "name": "Paul Dirac",
+      "occupation": "PHYSICIST",
+      "wikipediaId": "24742"
+    },
+    {
+      "name": "Joseph Schumpeter",
+      "occupation": "ECONOMIST",
+      "wikipediaId": "15827"
+    },
+    {
+      "name": "Imre Kert¨¦sz",
+      "occupation": "WRITER",
+      "wikipediaId": "105311"
+    },
+    {
+      "name": "Johann Christian Bach",
+      "occupation": "COMPOSER",
+      "wikipediaId": "250979"
+    },
+    {
+      "name": "Gabriel Faur¨¦",
+      "occupation": "COMPOSER",
+      "wikipediaId": "73087"
+    },
+    {
+      "name": "Polycarp",
+      "occupation": "PHYSICIAN",
+      "wikipediaId": "24955"
+    },
+    {
+      "name": "Haruki Murakami",
+      "occupation": "WRITER",
+      "wikipediaId": "229198"
+    },
+    {
+      "name": "Dionysius of Halicarnassus",
+      "occupation": "WRITER",
+      "wikipediaId": "159387"
+    },
+    {
+      "name": "Honor¨¦ Daumier",
+      "occupation": "PAINTER",
+      "wikipediaId": "337688"
+    },
+    {
+      "name": "Lev Vygotsky",
+      "occupation": "PSYCHOLOGIST",
+      "wikipediaId": "95176"
+    },
+    {
+      "name": "Niels Henrik David Bohr",
+      "occupation": "PHYSICIST",
+      "wikipediaId": "21210"
+    },
+    {
+      "name": "Jackson Pollock",
+      "occupation": "PAINTER",
+      "wikipediaId": "16307"
+    },
+    {
+      "name": "Pieter Zeeman",
+      "occupation": "PHYSICIST",
+      "wikipediaId": "209271"
+    },
+    {
+      "name": "Michael Ende",
+      "occupation": "WRITER",
+      "wikipediaId": "100938"
+    },
+    {
+      "name": "Man Ray",
+      "occupation": "PAINTER",
+      "wikipediaId": "62038"
+    },
+    {
+      "name": "Hippias",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "75837"
+    },
+    {
+      "name": "Kazimir Malevich",
+      "occupation": "PAINTER",
+      "wikipediaId": "17300"
+    },
+    {
+      "name": "Otto Hahn",
+      "occupation": "CHEMIST",
+      "wikipediaId": "46825"
+    },
+    {
+      "name": "Max Stirner",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "112282"
+    },
+    {
+      "name": "Walther von der Vogelweide",
+      "occupation": "WRITER",
+      "wikipediaId": "209350"
+    },
+    {
+      "name": "John Wycliffe",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "16483"
+    },
+    {
+      "name": "Al-Biruni",
+      "occupation": "MATHEMATICIAN",
+      "wikipediaId": "271975"
+    },
+    {
+      "name": "Charles Gounod",
+      "occupation": "COMPOSER",
+      "wikipediaId": "87319"
+    },
+    {
+      "name": "Ernst Mach",
+      "occupation": "PHYSICIST",
+      "wikipediaId": "55285"
+    },
+    {
+      "name": "\"Alfred Tennyson, 1st Baron Tennyson\"",
+      "occupation": "WRITER",
+      "wikipediaId": "59209"
+    },
+    {
+      "name": "Aleksandr Solzhenitsyn",
+      "occupation": "WRITER",
+      "wikipediaId": "1625"
+    },
+    {
+      "name": "John Cage",
+      "occupation": "COMPOSER",
+      "wikipediaId": "65954"
+    },
+    {
+      "name": "Bartolom¨¦ Est¨¦ban Murillo",
+      "occupation": "ARTIST",
+      "wikipediaId": "176037"
+    },
+    {
+      "name": "Karl Ferdinand Braun",
+      "occupation": "INVENTOR",
+      "wikipediaId": "17297"
+    },
+    {
+      "name": "Alfons Mucha",
+      "occupation": "PAINTER",
+      "wikipediaId": "102989"
+    },
+    {
+      "name": "Jean-Baptiste Camille Corot",
+      "occupation": "PAINTER",
+      "wikipediaId": "208687"
+    },
+    {
+      "name": "Ivo Andri?",
+      "occupation": "WRITER",
+      "wikipediaId": "55016"
+    },
+    {
+      "name": "Wolfgang Pauli",
+      "occupation": "PHYSICIST",
+      "wikipediaId": "33972"
+    },
+    {
+      "name": "Bartolom¨¦ de Las Casas",
+      "occupation": "WRITER",
+      "wikipediaId": "69830"
+    },
+    {
+      "name": "Gottlob Frege",
+      "occupation": "MATHEMATICIAN",
+      "wikipediaId": "48416"
+    },
+    {
+      "name": "Ramon Llull",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "69677"
+    },
+    {
+      "name": "Filippo Lippi",
+      "occupation": "PAINTER",
+      "wikipediaId": "871252"
+    },
+    {
+      "name": "Henri Rousseau",
+      "occupation": "ARTIST",
+      "wikipediaId": "572862"
+    },
+    {
+      "name": "Konrad Lorenz",
+      "occupation": "BIOLOGIST",
+      "wikipediaId": "17077"
+    },
+    {
+      "name": "Aram Khachaturian",
+      "occupation": "COMPOSER",
+      "wikipediaId": "232847"
+    },
+    {
+      "name": "Justus von Liebig",
+      "occupation": "CHEMIST",
+      "wikipediaId": "16024"
+    },
+    {
+      "name": "Pierre de Coubertin",
+      "occupation": "HISTORIAN",
+      "wikipediaId": "25055"
+    },
+    {
+      "name": "George Stephenson",
+      "occupation": "INVENTOR",
+      "wikipediaId": "12578"
+    },
+    {
+      "name": "Gustav Kirchhoff",
+      "occupation": "PHYSICIST",
+      "wikipediaId": "12332"
+    },
+    {
+      "name": "Giovanni Battista Pergolesi",
+      "occupation": "COMPOSER",
+      "wikipediaId": "38099"
+    },
+    {
+      "name": "Jeremy Bentham",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "46038"
+    },
+    {
+      "name": "Alban Berg",
+      "occupation": "COMPOSER",
+      "wikipediaId": "2406"
+    },
+    {
+      "name": "Georges-Pierre Seurat",
+      "occupation": "ARTIST",
+      "wikipediaId": "62031"
+    },
+    {
+      "name": "George Boole",
+      "occupation": "MATHEMATICIAN",
+      "wikipediaId": "38298"
+    },
+    {
+      "name": "Saadi",
+      "occupation": "WRITER",
+      "wikipediaId": "7270459"
+    },
+    {
+      "name": "Paul Johann Ludwig von Heyse",
+      "occupation": "WRITER",
+      "wikipediaId": "164389"
+    },
+    {
+      "name": "William Golding",
+      "occupation": "WRITER",
+      "wikipediaId": "34126"
+    },
+    {
+      "name": "Hecataeus",
+      "occupation": "HISTORIAN",
+      "wikipediaId": "220378"
+    },
+    {
+      "name": "Gilles Deleuze",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "12557"
+    },
+    {
+      "name": "Joseph Priestley",
+      "occupation": "PHILOSOPHER",
+      "wikipediaId": "40176"
+    }
+  ]
+}
